@@ -1,0 +1,68 @@
+{
+ "acts": [
+  "gr/803.110"
+ ],
+ "acts_considered": 284,
+ "acts_with_differences": 1,
+ "acts_without_parsed_file": [],
+ "by_class": {
+  "missing": 0,
+  "repealed_live": 1
+ },
+ "by_class_pair": {
+  "missing": {
+   "de-rm": 0,
+   "it-rm": 0,
+   "rm-de": 0,
+   "rm-it": 0
+  },
+  "repealed_live": {
+   "de-rm": 0,
+   "it-rm": 1,
+   "rm-de": 0,
+   "rm-it": 0
+  }
+ },
+ "by_group": {
+  "candidate": 1
+ },
+ "by_group_class_pair": {
+  "candidate": {
+   "repealed_live it-rm": 1
+  }
+ },
+ "gr_html_acts_in_second_plan": 284,
+ "label": "single rendering (swisslaw-git), unverified candidates",
+ "note": "one rendering of the portal data (swisslaw-git, parsed by tools/parse_md_canton.py); no kernel check, no second reader, no portal check; the primary source (benjamin-arfa/swiss-law) has no Romansh",
+ "pairs": [
+  "de-rm",
+  "rm-de",
+  "rm-it",
+  "it-rm"
+ ],
+ "repealed_live_by_rule_src": {
+  "blank": 1
+ },
+ "rows": 1,
+ "weak": {
+  "by_class_pair": {
+   "missing": {
+    "de-rm": 0,
+    "it-rm": 0,
+    "rm-de": 0,
+    "rm-it": 0
+   },
+   "repealed_live": {
+    "de-rm": 0,
+    "it-rm": 1,
+    "rm-de": 0,
+    "rm-it": 0
+   }
+  },
+  "rows_with_weak_rule": 1,
+  "weak_rules": [
+   "blank",
+   "blank_note"
+  ]
+ }
+}

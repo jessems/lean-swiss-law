@@ -1,0 +1,2 @@
+label,actid,canton,number,src,dst,pair,class,eid,kind,des,ctx_src,ctx_dst,id_kind_src,id_kind_dst,live_src,live_dst,rule_src,rule_dst,weak,group,version,url_src,url_dst
+"single rendering (swisslaw-git), unverified candidates",gr/803.110,GR,803.110,it,rm,it-rm,repealed_live,art_21/para_2,paragraph,2,body,body,designation,designation,false,true,blank,,true,candidate,2013-01-01,https://www.gr-lex.gr.ch/app/it/texts_of_law/803.110,https://www.gr-lex.gr.ch/app/rm/texts_of_law/803.110

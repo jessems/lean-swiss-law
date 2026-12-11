@@ -1,0 +1,251 @@
+{
+ "cantons": {
+  "BE": {
+   "acts_in_both": 710,
+   "acts_primary": 1088,
+   "acts_second": 711,
+   "class_crosstab_primary_second": {
+    "html|html": 636,
+    "missing_language|html": 71,
+    "not_in_force|html": 3
+   },
+   "compared_in_both": 636,
+   "primary_compared_second_other_class": {},
+   "primary_newer_than_second_all": 8,
+   "primary_newer_than_second_compared": 8,
+   "primary_only_compared": 2,
+   "relation_all": {
+    "equal": 696,
+    "mixed": 0,
+    "primary_newer": 8,
+    "second_newer": 6,
+    "unknown": 0
+   },
+   "relation_compared": {
+    "equal": 628,
+    "mixed": 0,
+    "primary_newer": 8,
+    "second_newer": 0,
+    "unknown": 0
+   },
+   "relation_compared_by_class_primary_second": {
+    "html|html": {
+     "equal": 628,
+     "mixed": 0,
+     "primary_newer": 8,
+     "second_newer": 0,
+     "unknown": 0
+    }
+   },
+   "second_compared_primary_other_class": {
+    "missing_language": 71,
+    "not_in_force": 3
+   },
+   "second_newer_than_primary_all": 6,
+   "second_newer_than_primary_compared": 0,
+   "second_only_compared": 1
+  },
+  "FR": {
+   "acts_in_both": 811,
+   "acts_primary": 1598,
+   "acts_second": 812,
+   "class_crosstab_primary_second": {
+    "html|html": 706,
+    "not_in_force|html": 16,
+    "not_in_force|pdf": 2,
+    "pdf|pdf": 82,
+    "version_mismatch|pdf": 5
+   },
+   "compared_in_both": 788,
+   "primary_compared_second_other_class": {},
+   "primary_newer_than_second_all": 9,
+   "primary_newer_than_second_compared": 8,
+   "primary_only_compared": 6,
+   "relation_all": {
+    "equal": 714,
+    "mixed": 0,
+    "primary_newer": 9,
+    "second_newer": 32,
+    "unknown": 56
+   },
+   "relation_compared": {
+    "equal": 699,
+    "mixed": 0,
+    "primary_newer": 8,
+    "second_newer": 31,
+    "unknown": 50
+   },
+   "relation_compared_by_class_primary_second": {
+    "html|html": {
+     "equal": 699,
+     "mixed": 0,
+     "primary_newer": 7,
+     "second_newer": 0,
+     "unknown": 0
+    },
+    "pdf|pdf": {
+     "equal": 0,
+     "mixed": 0,
+     "primary_newer": 1,
+     "second_newer": 31,
+     "unknown": 50
+    }
+   },
+   "second_compared_primary_other_class": {
+    "not_in_force": 18,
+    "version_mismatch": 5
+   },
+   "second_newer_than_primary_all": 32,
+   "second_newer_than_primary_compared": 31,
+   "second_only_compared": 1
+  },
+  "GR": {
+   "acts_in_both": 419,
+   "acts_primary": 669,
+   "acts_second": 419,
+   "class_crosstab_primary_second": {
+    "html|html": 277,
+    "html|missing_language": 1,
+    "html|pdf": 83,
+    "not_in_force|html": 7,
+    "not_in_force|pdf": 1,
+    "pdf|missing_language": 1,
+    "pdf|pdf": 43,
+    "version_mismatch|pdf": 6
+   },
+   "compared_in_both": 403,
+   "primary_compared_second_other_class": {
+    "missing_language": 2
+   },
+   "primary_newer_than_second_all": 44,
+   "primary_newer_than_second_compared": 43,
+   "primary_only_compared": 0,
+   "relation_all": {
+    "equal": 330,
+    "mixed": 0,
+    "primary_newer": 44,
+    "second_newer": 29,
+    "unknown": 16
+   },
+   "relation_compared": {
+    "equal": 322,
+    "mixed": 0,
+    "primary_newer": 43,
+    "second_newer": 27,
+    "unknown": 11
+   },
+   "relation_compared_by_class_primary_second": {
+    "html|html": {
+     "equal": 270,
+     "mixed": 0,
+     "primary_newer": 7,
+     "second_newer": 0,
+     "unknown": 0
+    },
+    "html|pdf": {
+     "equal": 48,
+     "mixed": 0,
+     "primary_newer": 35,
+     "second_newer": 0,
+     "unknown": 0
+    },
+    "pdf|pdf": {
+     "equal": 4,
+     "mixed": 0,
+     "primary_newer": 1,
+     "second_newer": 27,
+     "unknown": 11
+    }
+   },
+   "second_compared_primary_other_class": {
+    "not_in_force": 8,
+    "version_mismatch": 6
+   },
+   "second_newer_than_primary_all": 29,
+   "second_newer_than_primary_compared": 27,
+   "second_only_compared": 0
+  },
+  "VS": {
+   "acts_in_both": 691,
+   "acts_primary": 916,
+   "acts_second": 691,
+   "class_crosstab_primary_second": {
+    "html|html": 354,
+    "html|pdf": 308,
+    "missing_language|html": 4,
+    "missing_language|pdf": 12,
+    "not_in_force|html": 9,
+    "not_in_force|pdf": 4
+   },
+   "compared_in_both": 662,
+   "primary_compared_second_other_class": {},
+   "primary_newer_than_second_all": 52,
+   "primary_newer_than_second_compared": 48,
+   "primary_only_compared": 2,
+   "relation_all": {
+    "equal": 637,
+    "mixed": 0,
+    "primary_newer": 52,
+    "second_newer": 2,
+    "unknown": 0
+   },
+   "relation_compared": {
+    "equal": 614,
+    "mixed": 0,
+    "primary_newer": 48,
+    "second_newer": 0,
+    "unknown": 0
+   },
+   "relation_compared_by_class_primary_second": {
+    "html|html": {
+     "equal": 351,
+     "mixed": 0,
+     "primary_newer": 3,
+     "second_newer": 0,
+     "unknown": 0
+    },
+    "html|pdf": {
+     "equal": 263,
+     "mixed": 0,
+     "primary_newer": 45,
+     "second_newer": 0,
+     "unknown": 0
+    }
+   },
+   "second_compared_primary_other_class": {
+    "missing_language": 16,
+    "not_in_force": 13
+   },
+   "second_newer_than_primary_all": 2,
+   "second_newer_than_primary_compared": 0,
+   "second_only_compared": 0
+  }
+ },
+ "definitions": {
+  "compared": "primary class html or pdf (in force, compared) and second reader class html or pdf",
+  "primary_only": "primary act of class html/pdf with no act of the same canton and number in the second plan",
+  "relation": "per act over the languages present in both plans: equal | primary_newer | second_newer | mixed (languages disagree on the direction) | unknown (a version is null in some common language)",
+  "second_only": "second reader act of class html/pdf with no act of the same canton and number in the primary plan"
+ },
+ "label": "version drift between the primary (benjamin-arfa/swiss-law) and the second reader (swisslaw-git)",
+ "total": {
+  "acts_in_both": 2631,
+  "compared_in_both": 2489,
+  "primary_only_compared": 10,
+  "relation_all": {
+   "equal": 2377,
+   "mixed": 0,
+   "primary_newer": 113,
+   "second_newer": 69,
+   "unknown": 72
+  },
+  "relation_compared": {
+   "equal": 2263,
+   "mixed": 0,
+   "primary_newer": 107,
+   "second_newer": 58,
+   "unknown": 61
+  },
+  "second_only_compared": 2
+ }
+}
