@@ -96,6 +96,13 @@ export const CANTON_NAMES = {
 
 export const DICT = {
   en: {
+    hero2_eyebrow: "Swiss law as Lean 4 data",
+    hero2_title_a: "Swiss law, checked",
+    hero2_title_b: "canton by canton.",
+    hero2_lead: "Federal acts are compared across their German, French and Italian versions; cantonal acts are checked against their own numbering. Every list of differences is proved by the Lean 4 kernel. Pick a canton.",
+    hero2_stat_federal: "federal acts, compared in three languages",
+    hero2_stat_cantonal: "cantonal act versions checked",
+    hero2_stat_cantons: "cantons read",
     xmap_num_leg_uv: "Read from a third-party rendering only (portal unreachable): not coloured",
     xmap_num_prec_note: "The precision figures apply to the cantons read from the third-party rendering (checked on a sample of official portal pages). Cantons read directly from their official portal show the official text itself; the readers were checked by hand on samples.",
     xmap_num_reason_pdf_official: "the canton publishes its consolidated texts as PDF only",
@@ -738,6 +745,13 @@ export const DICT = {
   },
 
   de: {
+    hero2_eyebrow: "Schweizer Recht als Lean-4-Daten",
+    hero2_title_a: "Schweizer Recht, geprüft",
+    hero2_title_b: "Kanton für Kanton.",
+    hero2_lead: "Bundeserlasse werden in ihrer deutschen, französischen und italienischen Fassung verglichen; kantonale Erlasse werden auf ihre eigene Nummerierung geprüft. Jede Liste von Abweichungen ist vom Lean-4-Kern bewiesen. Wählen Sie einen Kanton.",
+    hero2_stat_federal: "Bundeserlasse, in drei Sprachen verglichen",
+    hero2_stat_cantonal: "geprüfte kantonale Erlassfassungen",
+    hero2_stat_cantons: "gelesene Kantone",
     xmap_num_leg_uv: "Nur aus der Wiedergabe eines Dritten gelesen (Portal nicht erreichbar): nicht eingefärbt",
     xmap_num_prec_note: "Die Präzisionswerte gelten für die Kantone, die aus der Wiedergabe eines Dritten gelesen wurden (Stichprobe auf den amtlichen Portalen geprüft). Kantone, die direkt aus ihrem amtlichen Portal gelesen wurden, zeigen den amtlichen Text selbst; die Leseprogramme wurden stichprobenweise von Hand geprüft.",
     xmap_num_reason_pdf_official: "der Kanton veröffentlicht seine bereinigten Texte nur als PDF",
@@ -1366,6 +1380,13 @@ export const DICT = {
   },
 
   fr: {
+    hero2_eyebrow: "Le droit suisse en données Lean 4",
+    hero2_title_a: "Le droit suisse, vérifié",
+    hero2_title_b: "canton par canton.",
+    hero2_lead: "Les actes fédéraux sont comparés dans leurs versions allemande, française et italienne ; les actes cantonaux sont vérifiés par rapport à leur propre numérotation. Chaque liste de différences est prouvée par le noyau Lean 4. Choisissez un canton.",
+    hero2_stat_federal: "actes fédéraux, comparés en trois langues",
+    hero2_stat_cantonal: "versions d’actes cantonaux vérifiées",
+    hero2_stat_cantons: "cantons lus",
     xmap_num_leg_uv: "Lu uniquement dans le rendu d’un tiers (portail injoignable) : non coloré",
     xmap_num_prec_note: "Les taux de précision valent pour les cantons lus dans le rendu d’un tiers (échantillon vérifié sur les portails officiels). Les cantons lus directement sur leur portail officiel montrent le texte officiel lui-même ; les lecteurs ont été vérifiés à la main sur des échantillons.",
     xmap_num_reason_pdf_official: "le canton ne publie ses textes consolidés qu’en PDF",
@@ -1994,6 +2015,13 @@ export const DICT = {
   },
 
   it: {
+    hero2_eyebrow: "Il diritto svizzero come dati Lean 4",
+    hero2_title_a: "Il diritto svizzero, verificato",
+    hero2_title_b: "cantone per cantone.",
+    hero2_lead: "Gli atti federali sono confrontati nelle versioni tedesca, francese e italiana; gli atti cantonali sono verificati rispetto alla propria numerazione. Ogni elenco di differenze è dimostrato dal nucleo Lean 4. Scegli un cantone.",
+    hero2_stat_federal: "atti federali, confrontati in tre lingue",
+    hero2_stat_cantonal: "versioni di atti cantonali verificate",
+    hero2_stat_cantons: "cantoni letti",
     xmap_num_leg_uv: "Letto solo dalla resa di terzi (portale irraggiungibile): non colorato",
     xmap_num_prec_note: "I tassi di precisione valgono per i cantoni letti dalla resa di terzi (campione verificato sui portali ufficiali). I cantoni letti direttamente dal loro portale ufficiale mostrano il testo ufficiale stesso; i lettori sono stati verificati a mano su campioni.",
     xmap_num_reason_pdf_official: "il cantone pubblica i testi consolidati solo in PDF",

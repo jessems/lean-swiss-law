@@ -311,16 +311,34 @@ export async function renderHomeView(root, ctx) {
 
   root.innerHTML = `
     <div class="container">
-      <section class="hero-v2" aria-labelledby="hero-title">
+      <section class="hero-map" aria-labelledby="hero-title">
+        <div class="hero-map-grid">
+          <div class="hero-map-copy">
+            <p class="eyebrow">${escHtml(t("hero2_eyebrow"))}</p>
+            <h1 id="hero-title" class="hero-map-title">${escHtml(t("hero2_title_a"))} <span class="hero-map-accent">${escHtml(t("hero2_title_b"))}</span></h1>
+            <p class="lead hero-map-lead">${escHtml(t("hero2_lead"))}</p>
+            <dl class="hero-map-stats">
+              <div><dd data-count="${f.checked}">${escHtml(fmtNum(f.checked, lang))}</dd><dt>${escHtml(t("hero2_stat_federal"))}</dt></div>
+              <div><dd id="hero-stat-cantonal" data-count="0">–</dd><dt>${escHtml(t("hero2_stat_cantonal"))}</dt></div>
+              <div><dd id="hero-stat-cantons">–</dd><dt>${escHtml(t("hero2_stat_cantons"))}</dt></div>
+            </dl>
+            <div class="hero-v2-ctas">
+              <a class="btn btn-primary" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>
+              <a class="btn" href="#/method">${escHtml(t("hero_cta_method"))}</a>
+              <a class="btn btn-ghost" href="#/cantons">${escHtml(t("hero_cta_cantons"))}</a>
+            </div>
+          </div>
+          <div class="hero-map-stage" id="explore-map">
+            <p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_loading"))}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero-v2 one-law" aria-labelledby="one-law-title">
         <div class="hero-v2-copy">
           <p class="eyebrow">${escHtml(t("landing_eyebrow"))}</p>
-          <h1 id="hero-title" class="hero-v2-title">${escHtml(t("hero_title_a"))} <span class="hero-langs" aria-hidden="true"><span class="hl-de">DE</span><span class="hl-fr">FR</span><span class="hl-it">IT</span></span> ${escHtml(t("hero_title_b"))}</h1>
+          <h2 id="one-law-title" class="hero-v2-title one-law-title">${escHtml(t("hero_title_a"))} <span class="hero-langs" aria-hidden="true"><span class="hl-de">DE</span><span class="hl-fr">FR</span><span class="hl-it">IT</span></span> ${escHtml(t("hero_title_b"))}</h2>
           <p class="lead hero-v2-lead">${escHtml(t("landing_intro"))}</p>
-          <div class="hero-v2-ctas">
-            <a class="btn btn-primary" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>
-            <a class="btn" href="#/method">${escHtml(t("hero_cta_method"))}</a>
-            <a class="btn btn-ghost" href="#/cantons">${escHtml(t("hero_cta_cantons"))}</a>
-          </div>
           <dl class="hero-v2-stats">
             <div><dt>${escHtml(t("hero_stat_acts"))}</dt><dd>${escHtml(fmtNum(f.checked, lang))}</dd></div>
             <div><dt>${escHtml(t("hero_stat_provisions"))}</dt><dd>${escHtml(fmtNum(lean.nodes_total, lang))}</dd></div>
@@ -328,12 +346,6 @@ export async function renderHomeView(root, ctx) {
           </dl>
         </div>
         <figure class="hero-v2-visual" id="hero-diagram" aria-live="polite"></figure>
-      </section>
-
-      <section class="section-block xmap-section" id="explore-map-section" aria-labelledby="xmap-title">
-        <div class="chart-card xmap-card" id="explore-map">
-          <p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_loading"))}</p>
-        </div>
       </section>
 
       <section class="panel" id="worked-examples-panel" aria-labelledby="worked-heading">
@@ -543,41 +555,47 @@ export async function renderHomeView(root, ctx) {
 
   // Lazy-load canton_map.json + cantons/summary.json when scrolled near the cantonal map section
   const xmapEl = root.querySelector("#explore-map");
+  const countUp = (el, target) => {
+    if (!el) return;
+    const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion) { el.textContent = fmtNum(target, lang); return; }
+    const t0 = performance.now();
+    const step = (now) => {
+      const k = Math.min(1, (now - t0) / 1400);
+      el.textContent = fmtNum(Math.round(target * (1 - Math.pow(1 - k, 4))), lang);
+      if (k < 1 && document.body.contains(el)) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  root.querySelectorAll(".hero-map-stats dd[data-count]").forEach((el) => {
+    const n = Number(el.dataset.count);
+    if (n) countUp(el, n);
+  });
   if (xmapEl && loadCantonMap && loadCantonSummary && loadLanguageMap) {
-    let started = false;
-    const triggerXmap = async () => {
-      if (started) return;
-      started = true;
+    (async () => {
       try {
-        const [mod, cantonMap, cantonSummary, langMap, consistency] = await Promise.all([
+        const [mod, cantonMap, cantonSummary, langMap] = await Promise.all([
           import("./exploremap.js"), loadCantonMap(), loadCantonSummary(), loadLanguageMap(),
-          fetch(ASSET_VERSION === "dev" ? "./data/cantons/consistency.json" : `./data/cantons/consistency.json?v=${ASSET_VERSION}`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
         ]);
-        if (document.body.contains(xmapEl)) {
-          mod.renderExploreMap(xmapEl, { cantonMap, langMap, cantonSummary, consistency, t, lang });
+        const consistency = await mod.loadConsistency();
+        if (!document.body.contains(xmapEl)) return;
+        mod.renderExploreMap(xmapEl, { cantonMap, langMap, cantonSummary, consistency, t, lang,
+          initialMode: consistency ? "numbering" : "coverage", variant: "hero" });
+        if (consistency) {
+          const checked = Object.values(consistency.cantons).filter((c) => c.status === "checked");
+          const versions = checked.reduce((a, c) => a + Object.values(c.by_language).reduce((x, l) => x + (l.acts || 0), 0), 0);
+          countUp(root.querySelector("#hero-stat-cantonal"), versions);
+          const cEl = root.querySelector("#hero-stat-cantons");
+          if (cEl) cEl.textContent = `${checked.length} / 26`;
         }
       } catch {
         if (document.body.contains(xmapEl)) {
           xmapEl.innerHTML = `<p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_error"))}</p>`;
         }
       }
-    };
-    if ("IntersectionObserver" in window) {
-      const obsX = new IntersectionObserver(
-        (entries) => {
-          if (entries.some((e) => e.isIntersecting)) {
-            obsX.disconnect();
-            triggerXmap();
-          }
-        },
-        { rootMargin: "300px 0px" }
-      );
-      obsX.observe(xmapEl);
-      window.addEventListener("beforeprint", () => { obsX.disconnect(); triggerXmap(); }, { once: true });
-    } else {
-      triggerXmap();
-    }
+    })();
   }
+
 
   // Load corpus_map.json lazily (excluded from 300 KB initial bundle)
   const mapEl = root.querySelector("#chart-corpus-map");

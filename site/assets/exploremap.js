@@ -32,7 +32,10 @@ export function loadConsistency() {
   return fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 }
 
-export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, consistency, t, lang, initialMode = "coverage" }) {
+let instances = 0;
+
+export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, consistency, t, lang, initialMode = "coverage", variant = "default" }) {
+  const uid = `xm${++instances}`;  // unique ids for SVG defs when several maps are on one page
   const W = cantonMap.width;
   const H = cantonMap.height;
   const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -57,9 +60,9 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
   const chips = (ls) => ls.map((l) => `<span class="xmap-chip xmap-chip-${l}">${escHtml(l.toUpperCase())}</span>`).join("");
 
   mount.innerHTML = `
-    <div class="xmap" data-mode="coverage">
+    <div class="xmap xmap--${variant} xmap-intro" data-mode="coverage">
       <div class="xmap-head">
-        <div>
+        <div class="${variant === "hero" ? "sr-only" : ""}">
           <p class="eyebrow" style="margin-bottom:0.2rem">${escHtml(t("xmap_eyebrow"))}</p>
           <h2 id="xmap-title" style="margin:0">${escHtml(t("xmap_title"))}</h2>
           <p class="muted xmap-sub">${escHtml(t("xmap_sub"))}</p>
@@ -78,14 +81,21 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
           <svg class="xmap-svg" viewBox="0 0 ${W} ${H}" role="group" aria-labelledby="xmap-title" aria-describedby="xmap-desc">
             <desc id="xmap-desc">${escHtml(t("xmap_desc"))}</desc>
             <defs>
-              <pattern id="xmap-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <pattern id="${uid}-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
                 <line x1="0" y1="0" x2="0" y2="5" class="xmap-hatch-line"/>
               </pattern>
+              <filter id="${uid}-shadow" x="-10%" y="-10%" width="120%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.35"/>
+              </filter>
+              <filter id="${uid}-glow" x="-30%" y="-30%" width="160%" height="160%">
+                <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000" flood-opacity="0.45"/>
+              </filter>
             </defs>
             <g class="xmap-viewport">
               <g class="xmap-langs" aria-hidden="true">
                 ${(langMap.regions || []).map((r) => `<path d="${r.d}" class="xmap-lang xmap-lang-${r.id}"/>`).join("")}
               </g>
+              <g class="xmap-depth" aria-hidden="true" filter="url(#${uid}-shadow)"></g>
               <g class="xmap-cantons"></g>
               <path class="xmap-lakes" d="${langMap.lakes_d || ""}" aria-hidden="true"/>
               <g class="xmap-labels" aria-hidden="true"></g>
@@ -101,6 +111,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
         </div>
         <aside class="xmap-panel" aria-live="polite"></aside>
       </div>
+      ${variant === "hero" ? '<div class="xmap-summary" aria-live="polite"></div>' : ""}
       <div class="xmap-legend"></div>
       <div class="xmap-table-wrap" hidden></div>
       <p class="xmap-source">${escHtml(t("xmap_source", { snapshot }))}</p>
@@ -109,17 +120,32 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
   const root = mount.querySelector(".xmap");
   const svg = root.querySelector(".xmap-svg");
   const cantonsG = root.querySelector(".xmap-cantons");
+  const depthG = root.querySelector(".xmap-depth");
+  // the hatch pattern id is per instance
+  root.style.setProperty("--xmap-hatch", `url(#${uid}-hatch)`);
+  root.style.setProperty("--xmap-glow", `url(#${uid}-glow)`);
   const labelsG = root.querySelector(".xmap-labels");
   const tip = root.querySelector(".xmap-tip");
-  const panel = root.querySelector(".xmap-panel");
+  const panelEl = root.querySelector(".xmap-panel");
+  const summaryEl = root.querySelector(".xmap-summary");
+  let panel = panelEl;  // where renderPanel writes: the hero shows the overview in a strip under the map
   const stage = root.querySelector(".xmap-stage");
   const legend = root.querySelector(".xmap-legend");
   const tableWrap = root.querySelector(".xmap-table-wrap");
 
   // ---- cantons -----------------------------------------------------------
   const pathById = {};
+  // intro order: west to east (by label x), so the country assembles like a wave
+  const order = [...cantonMap.cantons].sort((a, b) => a.lx - b.lx).map((c) => c.id);
   for (const c of cantonMap.cantons) {
+    const d = document.createElementNS(SVGNS, "path");  // the side face (depth) under each canton
+    d.setAttribute("d", c.d);
+    d.setAttribute("class", "xmap-side");
+    d.setAttribute("transform", "translate(0 4)");
+    d.style.setProperty("--i", order.indexOf(c.id));
+    depthG.appendChild(d);
     const p = document.createElementNS(SVGNS, "path");
+    p.style.setProperty("--i", order.indexOf(c.id));
     p.setAttribute("d", c.d);
     p.setAttribute("class", `xmap-canton ${CHECKED.includes(c.id) ? "is-checked" : "is-single"}`);
     p.dataset.num = numBucket(c.id);
@@ -133,6 +159,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     tx.setAttribute("x", c.lx);
     tx.setAttribute("y", c.ly + 3);
     tx.setAttribute("class", `xmap-label${CHECKED.includes(c.id) ? " is-checked" : ""}`);
+    tx.style.setProperty("--i", order.indexOf(c.id));
     tx.textContent = c.id;
     labelsG.appendChild(tx);
   }
@@ -236,7 +263,9 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     let w = b.width + 2 * pad;
     let h = b.height + 2 * pad;
     if (w / h > W / H) h = (w * H) / W; else w = (h * W) / H;
-    animateTo({ x: b.x + b.width / 2 - w / 2, y: b.y + b.height / 2 - h / 2, w, h });
+    // hero: the panel covers the right part of the map, so put the canton in the left part
+    const shift = summaryEl && window.matchMedia("(min-width: 1101px)").matches ? w * 0.2 : 0;
+    animateTo({ x: b.x + b.width / 2 - w / 2 + shift, y: b.y + b.height / 2 - h / 2, w, h });
   }
   function reset() {
     select(null);
@@ -321,6 +350,21 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
   }
 
   function renderPanel() {
+    if (summaryEl) {
+      // hero: the overview always sits in a strip under the map; the canton panel slides in over
+      // the map only while a canton is selected
+      const keep = selected;
+      selected = null;
+      panel = summaryEl;
+      renderPanelInner();
+      selected = keep;
+      panelEl.hidden = !selected;
+      if (!selected) { panelEl.innerHTML = ""; return; }
+      panel = panelEl;
+    }
+    renderPanelInner();
+  }
+  function renderPanelInner() {
     if (mode === "numbering") return renderNumberingPanel();
     if (!selected) {
       const totalActs = CHECKED.reduce((a, c) => a + ((sums[c] && sums[c].acts.compared) || 0), 0);
@@ -499,4 +543,6 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
 
   applyView(view);
   setMode(consistency || initialMode !== "numbering" ? initialMode : "coverage");
+  // drop the intro class once the entrance has played, so hover transforms are not overridden
+  setTimeout(() => root.classList.remove("xmap-intro"), reduce ? 0 : 1600);
 }
