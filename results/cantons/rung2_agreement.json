@@ -1,0 +1,482 @@
+{
+ "cantons": {
+  "BE": {
+   "counts": {
+    "common": 14200,
+    "files": 116,
+    "identical_files": 98,
+    "live_disagree": 2,
+    "primary_keys": 14318,
+    "second_keys": 14276,
+    "version_differs": 4
+   },
+   "sample": [
+    "be/105.233",
+    "be/105.43",
+    "be/151.41-1",
+    "be/151.43-1",
+    "be/152.053.4",
+    "be/152.211.2",
+    "be/153.01",
+    "be/155.21",
+    "be/161.1",
+    "be/161.13",
+    "be/162.621",
+    "be/163.21",
+    "be/212.121",
+    "be/212.223.1",
+    "be/212.223.3",
+    "be/212.225.11",
+    "be/213.221",
+    "be/213.318",
+    "be/213.361",
+    "be/222.100",
+    "be/222.153.11",
+    "be/341.13",
+    "be/410.111",
+    "be/410.334",
+    "be/414.522",
+    "be/426.111",
+    "be/426.221",
+    "be/426.41",
+    "be/426.51",
+    "be/430.251.1",
+    "be/431.511",
+    "be/432.213.11",
+    "be/435.111.2",
+    "be/435.111.5",
+    "be/435.111.7",
+    "be/435.411",
+    "be/436.111.5",
+    "be/436.723",
+    "be/436.811",
+    "be/439.60",
+    "be/525.2",
+    "be/559.16",
+    "be/559.16-1",
+    "be/661.113",
+    "be/669.721",
+    "be/682.2-1",
+    "be/741.111",
+    "be/761.111",
+    "be/762.412",
+    "be/762.413",
+    "be/762.415",
+    "be/762.5",
+    "be/763.1",
+    "be/767.1",
+    "be/767.31",
+    "be/836.11",
+    "be/915.11",
+    "be/930.11",
+    "be/943.521",
+    "be/945.1-1"
+   ],
+   "top_patterns": [
+    [
+     "only_primary:art_aN-N/para_N/let_N",
+     88,
+     "be/153.01 de art_a1-1/para_1/let_15"
+    ],
+    [
+     "only_second:art_aN-N/para_N/let_N/let_N_N",
+     46,
+     "be/212.223.3 de art_a1-1/para_1/let_2/let_2_6"
+    ],
+    [
+     "only_second:art_N/para_N/let_L",
+     24,
+     "be/153.01 de art_86/para_1/let_e"
+    ],
+    [
+     "only_primary:art_N/para_N",
+     8,
+     "be/762.415 de art_7/para_4"
+    ],
+    [
+     "only_primary:art_N-N/para_N",
+     6,
+     "be/432.213.11 de art_12-15/para_2"
+    ],
+    [
+     "only_primary:para_N",
+     4,
+     "be/153.01 de para_3"
+    ],
+    [
+     "only_primary:art_N/para_N/let_L/let_N",
+     4,
+     "be/161.1 de art_18/para_1/let_c/let_1"
+    ],
+    [
+     "only_second:art_N/para_N/let_L/let_N",
+     4,
+     "be/161.1 de art_18/para_1/let_h/let_1"
+    ],
+    [
+     "only_primary:art_aN-N/para_N/let_N-N",
+     4,
+     "be/410.111 de art_a1-4/para_1/let_2-3"
+    ],
+    [
+     "only_second:art_N/para_N",
+     2,
+     "be/153.01 de art_115/para_3"
+    ],
+    [
+     "live:art_N/para_N/let_L",
+     2,
+     "be/212.223.3 de art_1/para_1/let_b"
+    ],
+    [
+     "only_primary:art_Nb/para_N",
+     2,
+     "be/212.223.3 de art_11b/para_4"
+    ]
+   ]
+  },
+  "FR": {
+   "counts": {
+    "common": 12890,
+    "files": 118,
+    "identical_files": 108,
+    "live_disagree": 2,
+    "no_second": 2,
+    "primary_keys": 12902,
+    "second_keys": 12908
+   },
+   "sample": [
+    "fr/10.42",
+    "fr/115.1",
+    "fr/115.6",
+    "fr/122.28.32",
+    "fr/122.3.21",
+    "fr/122.70.51",
+    "fr/122.72.16",
+    "fr/122.72.28",
+    "fr/17.3",
+    "fr/190.5",
+    "fr/214.2.13",
+    "fr/222.3.1",
+    "fr/411.0.71",
+    "fr/412.0.1",
+    "fr/412.0.16",
+    "fr/412.0.42",
+    "fr/412.3.11",
+    "fr/415.4.42",
+    "fr/430.11",
+    "fr/431.0.1",
+    "fr/432.12.16",
+    "fr/481.0.1",
+    "fr/481.0.11",
+    "fr/481.3.11",
+    "fr/52.21",
+    "fr/551.14",
+    "fr/551.34",
+    "fr/616.11",
+    "fr/631.33",
+    "fr/635.6.1",
+    "fr/637.21",
+    "fr/710.12",
+    "fr/721.3.32",
+    "fr/721.3.34",
+    "fr/721.3.35",
+    "fr/725.11",
+    "fr/725.3",
+    "fr/725.31",
+    "fr/753.72",
+    "fr/772.1.1",
+    "fr/782.5",
+    "fr/810.21",
+    "fr/821.40.11",
+    "fr/821.40.76",
+    "fr/821.44.32",
+    "fr/834.2.12",
+    "fr/836.4",
+    "fr/841.3.11",
+    "fr/865.51",
+    "fr/87.27",
+    "fr/912.4.111",
+    "fr/914.10.6",
+    "fr/917.16",
+    "fr/921.1",
+    "fr/922.11",
+    "fr/931.1",
+    "fr/940.11",
+    "fr/940.21",
+    "fr/942.11",
+    "fr/958.32"
+   ],
+   "top_patterns": [
+    [
+     "only_second:art_Ncbis/para_N",
+     10,
+     "fr/431.0.1 de art_10cbis/para_4"
+    ],
+    [
+     "only_primary:art_N/para_N",
+     4,
+     "fr/115.6 de art_7/para_3"
+    ],
+    [
+     "only_primary:art_Nc/para_N",
+     4,
+     "fr/431.0.1 de art_10c/para_4"
+    ],
+    [
+     "only_second:art_N/para_N/let_L/let_N_N",
+     4,
+     "fr/917.16 de art_6/para_1/let_c/let_2_2"
+    ],
+    [
+     "only_primary:art_N/para_Na",
+     2,
+     "fr/115.1 de art_144/para_4a"
+    ],
+    [
+     "only_second:art_N/para_N/let_L",
+     2,
+     "fr/115.1 de art_1/para_1/let_bbis"
+    ],
+    [
+     "only_primary:para_N",
+     2,
+     "fr/115.6 de para_1"
+    ],
+    [
+     "only_second:art_Ncbis",
+     2,
+     "fr/431.0.1 de art_10cbis"
+    ],
+    [
+     "live:art_N",
+     2,
+     "fr/841.3.11 de art_13"
+    ]
+   ]
+  },
+  "GR": {
+   "counts": {
+    "common": 11764,
+    "files": 84,
+    "identical_files": 78,
+    "live_disagree": 16,
+    "no_second": 2,
+    "primary_keys": 11788,
+    "second_is_pdf": 34,
+    "second_keys": 11772
+   },
+   "sample": [
+    "gr/110.200",
+    "gr/150.100",
+    "gr/170.140",
+    "gr/170.420",
+    "gr/170.800",
+    "gr/171.110",
+    "gr/173.000",
+    "gr/173.125",
+    "gr/173.130",
+    "gr/173.135",
+    "gr/173.170",
+    "gr/173.200",
+    "gr/180.500",
+    "gr/210.370",
+    "gr/215.020",
+    "gr/217.100",
+    "gr/217.340",
+    "gr/219.400",
+    "gr/350.325",
+    "gr/370.140",
+    "gr/425.110",
+    "gr/425.140",
+    "gr/440.100",
+    "gr/490.010",
+    "gr/496.150",
+    "gr/500.700",
+    "gr/500.800",
+    "gr/506.000",
+    "gr/507.420",
+    "gr/535.100",
+    "gr/542.100",
+    "gr/542.120",
+    "gr/544.000",
+    "gr/544.300",
+    "gr/730.200",
+    "gr/740.000",
+    "gr/740.050",
+    "gr/740.200",
+    "gr/780.100",
+    "gr/801.100",
+    "gr/803.600",
+    "gr/812.100",
+    "gr/815.100",
+    "gr/815.210",
+    "gr/820.200",
+    "gr/820.400",
+    "gr/830.110",
+    "gr/850.100",
+    "gr/850.110",
+    "gr/870.120",
+    "gr/873.450",
+    "gr/910.050",
+    "gr/910.175",
+    "gr/910.810",
+    "gr/914.000",
+    "gr/915.100",
+    "gr/920.100",
+    "gr/932.200",
+    "gr/947.200",
+    "gr/960.110"
+   ],
+   "top_patterns": [
+    [
+     "only_primary:art_N/para_N/let_L",
+     10,
+     "gr/150.100 de art_35/para_2/let_c"
+    ],
+    [
+     "live:art_N/para_N/let_L",
+     6,
+     "gr/150.100 de art_35/para_1/let_c"
+    ],
+    [
+     "only_primary:art_Na/para_N",
+     6,
+     "gr/150.100 de art_27a/para_3"
+    ],
+    [
+     "only_primary:art_N/para_N",
+     4,
+     "gr/150.100 de art_33/para_2"
+    ],
+    [
+     "live:art_N",
+     4,
+     "gr/730.200 de art_17"
+    ],
+    [
+     "only_second:art_No/para_N",
+     4,
+     "gr/801.100 de art_19o/para_2"
+    ],
+    [
+     "live:art_Nj/para_N",
+     2,
+     "gr/150.100 de art_19j/para_2"
+    ],
+    [
+     "only_primary:art_N/para_Nbis",
+     2,
+     "gr/150.100 de art_34/para_1bis"
+    ],
+    [
+     "only_primary:art_Na",
+     2,
+     "gr/150.100 de art_27a"
+    ],
+    [
+     "only_second:art_N/para_N/let_L",
+     2,
+     "gr/170.140 de art_11/para_4/let_ubis"
+    ],
+    [
+     "live:art_Na",
+     2,
+     "gr/542.100 de art_21a"
+    ],
+    [
+     "only_second:art_No",
+     2,
+     "gr/801.100 de art_19o"
+    ]
+   ]
+  },
+  "VS": {
+   "counts": {
+    "common": 8184,
+    "files": 64,
+    "identical_files": 54,
+    "no_second": 2,
+    "primary_keys": 8188,
+    "second_is_pdf": 54,
+    "second_keys": 8194
+   },
+   "sample": [
+    "vs/141.1",
+    "vs/142.400",
+    "vs/143.300",
+    "vs/160.500",
+    "vs/170.210",
+    "vs/172.130",
+    "vs/172.211",
+    "vs/172.230",
+    "vs/173.102",
+    "vs/211.100",
+    "vs/211.15",
+    "vs/211.610",
+    "vs/311.210",
+    "vs/311.300",
+    "vs/343.330",
+    "vs/400.120",
+    "vs/411.100",
+    "vs/411.5",
+    "vs/413.105",
+    "vs/413.112",
+    "vs/414.733",
+    "vs/414.75",
+    "vs/416.110",
+    "vs/417.030",
+    "vs/417.4",
+    "vs/420.104",
+    "vs/451.119",
+    "vs/451.120",
+    "vs/451.320",
+    "vs/501.20",
+    "vs/520.1",
+    "vs/550.3",
+    "vs/550.600",
+    "vs/613.100",
+    "vs/642.400",
+    "vs/645.100",
+    "vs/701.6",
+    "vs/725.100",
+    "vs/747.2",
+    "vs/800.6",
+    "vs/805.1",
+    "vs/805.2",
+    "vs/810.41",
+    "vs/811.900",
+    "vs/814.201",
+    "vs/823.1",
+    "vs/823.102",
+    "vs/850.3",
+    "vs/850.610",
+    "vs/901.100",
+    "vs/910.100",
+    "vs/916.4",
+    "vs/916.472",
+    "vs/923.100",
+    "vs/931.1",
+    "vs/935.1",
+    "vs/935.505",
+    "vs/935.510",
+    "vs/935.701",
+    "vs/941.4"
+   ],
+   "top_patterns": [
+    [
+     "only_second:art_N/para_N/let_L",
+     10,
+     "vs/550.3 de art_6/para_1/let_abis"
+    ],
+    [
+     "only_primary:art_N/para_N",
+     4,
+     "vs/520.1 de art_44/para_8"
+    ]
+   ]
+  }
+ },
+ "n_per_canton": 60,
+ "seed": 20261211
+}
