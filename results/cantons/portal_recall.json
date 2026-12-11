@@ -1,0 +1,783 @@
+{
+ "acts": [
+  {
+   "actid": "be/105.235.1-10",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    14,
+    14
+   ],
+   "official_versions": [
+    "2026-01-01",
+    "2026-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/152.04",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    365,
+    365
+   ],
+   "official_versions": [
+    "2026-09-01",
+    "2026-09-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/152.091",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    248,
+    248
+   ],
+   "official_versions": [
+    "2026-11-01",
+    "2026-11-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/153.011.5",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    77,
+    77
+   ],
+   "official_versions": [
+    "2026-09-01",
+    "2026-09-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/162.16",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    112,
+    112
+   ],
+   "official_versions": [
+    "2026-04-01",
+    "2026-04-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/410.334",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    5,
+    5
+   ],
+   "official_versions": [
+    "1864-06-22",
+    "1864-06-22"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/421.228",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    21,
+    21
+   ],
+   "official_versions": [
+    "1996-03-06",
+    "1996-03-06"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/432.210",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    702,
+    702
+   ],
+   "official_versions": [
+    "2026-09-01",
+    "2026-09-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/439.60-1",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    63,
+    63
+   ],
+   "official_versions": [
+    "2009-08-01",
+    "2009-08-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/767.11",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    93,
+    93
+   ],
+   "official_versions": [
+    "2025-01-01",
+    "2025-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/860.1",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    517,
+    517
+   ],
+   "official_versions": [
+    "2026-09-01",
+    "2026-09-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "be/945.3-1",
+   "canton": "BE",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    35,
+    35
+   ],
+   "official_versions": [
+    "2021-01-01",
+    "2021-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/122.90.21",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    16,
+    16
+   ],
+   "official_versions": [
+    "2026-12-11",
+    "2026-12-11"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/413.1.12",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    8,
+    8
+   ],
+   "official_versions": [
+    "2013-01-01",
+    "2013-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/52.11",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    230,
+    230
+   ],
+   "official_versions": [
+    "2026-10-01",
+    "2026-10-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/721.3.15",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    15,
+    15
+   ],
+   "official_versions": [
+    "2019-04-01",
+    "2019-04-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/772.0.2",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    51,
+    51
+   ],
+   "official_versions": [
+    "2003-11-01",
+    "2003-11-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/810.23",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    7,
+    7
+   ],
+   "official_versions": [
+    "2003-01-01",
+    "2003-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/821.0.16",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    49,
+    49
+   ],
+   "official_versions": [
+    "2022-10-01",
+    "2022-10-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/821.0.17",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    65,
+    65
+   ],
+   "official_versions": [
+    "2003-01-01",
+    "2003-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/821.30.11",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    146,
+    146
+   ],
+   "official_versions": [
+    "2019-01-01",
+    "2019-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/834.1.21",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    293,
+    293
+   ],
+   "official_versions": [
+    "2022-02-01",
+    "2022-02-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/842.1.24",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    6,
+    6
+   ],
+   "official_versions": [
+    "2026-01-01",
+    "2026-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "fr/923.171",
+   "canton": "FR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    62,
+    62
+   ],
+   "official_versions": [
+    "2022-01-01",
+    "2022-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/172.514",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    4,
+    4
+   ],
+   "official_versions": [
+    "2020-01-01",
+    "2020-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/176.1",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    71,
+    71
+   ],
+   "official_versions": [
+    "2023-07-21",
+    "2023-07-21"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/177.700",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    65,
+    65
+   ],
+   "official_versions": [
+    "2023-07-01",
+    "2023-07-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/405.3",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    208,
+    208
+   ],
+   "official_versions": [
+    "2024-09-01",
+    "2024-09-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/440.102",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    86,
+    86
+   ],
+   "official_versions": [
+    "2026-09-01",
+    "2026-09-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/451.345",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    53,
+    53
+   ],
+   "official_versions": [
+    "2005-12-02",
+    "2005-12-02"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/520.1",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    249,
+    249
+   ],
+   "official_versions": [
+    "2025-01-01",
+    "2025-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/540.103",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    19,
+    19
+   ],
+   "official_versions": [
+    "2026-08-01",
+    "2026-08-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/620.310",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    3,
+    3
+   ],
+   "official_versions": [
+    "1982-09-15",
+    "1982-09-15"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/850.110",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    22,
+    22
+   ],
+   "official_versions": [
+    "2008-01-01",
+    "2008-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/900.120",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    39,
+    39
+   ],
+   "official_versions": [
+    "2024-12-04",
+    "2024-12-04"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "vs/935.505",
+   "canton": "VS",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    53,
+    53
+   ],
+   "official_versions": [
+    "2026-10-01",
+    "2026-10-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/130.100",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    106,
+    106
+   ],
+   "official_versions": [
+    "2026-01-01",
+    "2026-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/150.200",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    127,
+    127
+   ],
+   "official_versions": [
+    "2026-01-01",
+    "2026-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/173.200",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    149,
+    149
+   ],
+   "official_versions": [
+    "2025-01-01",
+    "2025-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/177.100",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    121,
+    121
+   ],
+   "official_versions": [
+    "2024-04-01",
+    "2024-04-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/210.200",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    74,
+    74
+   ],
+   "official_versions": [
+    "2025-01-01",
+    "2025-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/217.100",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    121,
+    121
+   ],
+   "official_versions": [
+    "2025-01-01",
+    "2025-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/219.210",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    16,
+    16
+   ],
+   "official_versions": [
+    "2007-01-01",
+    "2007-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/425.130",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    77,
+    77
+   ],
+   "official_versions": [
+    "2026-07-01",
+    "2026-07-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/430.350",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    42,
+    42
+   ],
+   "official_versions": [
+    "2008-01-01",
+    "2008-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/548.200",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    48,
+    48
+   ],
+   "official_versions": [
+    "2025-01-01",
+    "2025-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/870.100",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    67,
+    67
+   ],
+   "official_versions": [
+    "2019-01-01",
+    "2019-01-01"
+   ],
+   "status": "ok"
+  },
+  {
+   "actid": "gr/910.400",
+   "canton": "GR",
+   "kernel_list_for_act": [],
+   "official_diffs": [],
+   "official_diffs_in_kernel_list": [],
+   "official_keys": [
+    34,
+    34
+   ],
+   "official_versions": [
+    "2023-07-01",
+    "2023-07-01"
+   ],
+   "status": "ok"
+  }
+ ],
+ "per_canton": 12,
+ "seed": 20261212,
+ "summary": {
+  "acts_sampled": 48,
+  "acts_with_official_diffs": 0,
+  "acts_with_structured_text": 48,
+  "kernel_entries_for_sampled_acts": 0,
+  "official_diffs": 0,
+  "official_diffs_in_kernel_list": 0,
+  "requests_used_total": 129
+ }
+}
