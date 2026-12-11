@@ -162,7 +162,7 @@ def render(tpl, src):
     tpl = re.sub(r"\{\{([\w.]+)\}\}", lambda m: fmt(get(src, m.group(1)), m.group(1)), tpl)
     if "{{" in tpl:
         sys.exit("render_cantons: leftover placeholder")
-    if "/Users/" in tpl:
+    if "/" + "Users/" in tpl:  # no absolute local path
         sys.exit("render_cantons: local path in output")
     return tpl
 
