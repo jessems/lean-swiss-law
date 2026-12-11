@@ -1,0 +1,252 @@
+# Continuous verification: every push and pull request is kernel-checked from a clean checkout.
+#
+# build      one job per Lake target (layer): installs the toolchain pinned in lean-toolchain (elan,
+#            core Lean only) and runs `lake build <target>`, measuring time and memory.
+# guards     the Python guards that need no network and no source cache (tools/ci_guards.sh).
+# mutation   the mutation tests: a wrong fact planted in a copy of a data module must fail the build.
+# summary    one table (layers, modules, theorems, pass/fail, time, memory) in the job summary.
+#
+# Skips. A job's inputs are hashed (tools/ci_verify.py hash): for a layer, the import closure of its
+# root module plus the Lake files, this workflow and the CI scripts. When a marker for exactly that
+# hash exists, these sources were already checked green and the job only reports so (site-only and
+# docs-only commits therefore finish in about a minute and still report a status). A marker is
+# saved only after a green run (`if: success()`), and cache entries are immutable, so a failed
+# result is never reused as a pass. The .lake build cache is restored from the newest entry of the
+# same layer and toolchain, so unchanged modules are not rebuilt; Lake re-checks each module whose
+# source or imports changed (its traces hash the inputs), and failed modules leave no .olean.
+name: verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+env:
+  ELAN_VERSION: v4.5.0
+
+jobs:
+  build:
+    name: lake build (${{ matrix.layer }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - layer: federal
+            target: ChLaw
+          - layer: cantons
+            target: ChLawCantons
+          - layer: consistency
+            target: ChLawConsistency
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Hash the layer's sources
+        id: h
+        run: |
+          echo "hash=$(python3 -I tools/ci_verify.py hash ${{ matrix.layer }})" >> "$GITHUB_OUTPUT"
+          echo "toolchain=$(tr -c 'A-Za-z0-9.\n' '-' < lean-toolchain)" >> "$GITHUB_OUTPUT"
+
+      - name: Already verified?
+        id: marker
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ci-marker
+          key: verified-${{ matrix.layer }}-${{ steps.h.outputs.hash }}
+          lookup-only: true
+
+      - name: Install elan and the pinned Lean toolchain
+        if: steps.marker.outputs.cache-hit != 'true'
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/elan.tar.gz" \
+            "https://github.com/leanprover/elan/releases/download/$ELAN_VERSION/elan-x86_64-unknown-linux-gnu.tar.gz"
+          tar -xzf "$RUNNER_TEMP/elan.tar.gz" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/elan-init" -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+          "$HOME/.elan/bin/lean" --version
+          nproc; free -g
+
+      - name: Restore the Lake build cache
+        if: steps.marker.outputs.cache-hit != 'true'
+        id: lake
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: .lake
+          key: lake-${{ steps.h.outputs.toolchain }}-${{ matrix.layer }}-${{ steps.h.outputs.hash }}
+          restore-keys: lake-${{ steps.h.outputs.toolchain }}-${{ matrix.layer }}-
+
+      - name: lake build ${{ matrix.target }}
+        if: steps.marker.outputs.cache-hit != 'true'
+        run: sh tools/ci_build_layer.sh ${{ matrix.layer }} ${{ matrix.target }} ci-out
+
+      - name: Save the Lake build cache (green builds only)
+        if: success() && steps.marker.outputs.cache-hit != 'true' && steps.lake.outputs.cache-hit != 'true'
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: .lake
+          key: lake-${{ steps.h.outputs.toolchain }}-${{ matrix.layer }}-${{ steps.h.outputs.hash }}
+
+      - name: Write the marker (green builds only)
+        if: success() && steps.marker.outputs.cache-hit != 'true'
+        run: mkdir -p ci-marker && cp ci-out/${{ matrix.layer }}.json ci-marker/
+
+      - name: Save the marker (green builds only)
+        if: success() && steps.marker.outputs.cache-hit != 'true'
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ci-marker
+          key: verified-${{ matrix.layer }}-${{ steps.h.outputs.hash }}
+
+      - name: Report a layer that was already verified
+        if: steps.marker.outputs.cache-hit == 'true'
+        run: |
+          mkdir -p ci-out
+          echo '{"layer": "${{ matrix.layer }}", "status": "already verified", "seconds": null}' > ci-out/${{ matrix.layer }}.json
+          echo "These exact sources (hash ${{ steps.h.outputs.hash }}) were already kernel-checked green."
+
+      - name: Upload the result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: result-${{ matrix.layer }}
+          path: ci-out/*.json
+          if-no-files-found: ignore
+
+  guards:
+    name: guards
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0 # check_federal_unchanged.py diffs against the last federal commit
+
+      - name: Hash the guards' inputs
+        id: h
+        run: echo "hash=$(python3 -I tools/ci_verify.py hash guards)" >> "$GITHUB_OUTPUT"
+
+      - name: Already verified?
+        id: marker
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ci-marker
+          key: verified-guards-${{ steps.h.outputs.hash }}
+          lookup-only: true
+
+      - name: Run the guards
+        if: steps.marker.outputs.cache-hit != 'true'
+        run: sh tools/ci_guards.sh ci-out
+
+      - name: Save the marker (green runs only)
+        if: success() && steps.marker.outputs.cache-hit != 'true'
+        run: mkdir -p ci-marker && cp ci-out/guards.json ci-marker/
+
+      - name: Save the marker (green runs only)
+        if: success() && steps.marker.outputs.cache-hit != 'true'
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ci-marker
+          key: verified-guards-${{ steps.h.outputs.hash }}
+
+      - name: Report guards that were already verified
+        if: steps.marker.outputs.cache-hit == 'true'
+        run: |
+          mkdir -p ci-out
+          echo '{"all guards": "already verified"}' > ci-out/guards.json
+
+      - name: Upload the result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: result-guards
+          path: ci-out/guards.json
+          if-no-files-found: ignore
+
+  mutation:
+    name: mutation tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Hash the inputs
+        id: h
+        run: echo "hash=$(python3 -I tools/ci_verify.py hash guards)" >> "$GITHUB_OUTPUT"
+
+      - name: Already verified?
+        id: marker
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ci-marker
+          key: verified-mutation-${{ steps.h.outputs.hash }}
+          lookup-only: true
+
+      - name: Install elan and the pinned Lean toolchain
+        if: steps.marker.outputs.cache-hit != 'true'
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/elan.tar.gz" \
+            "https://github.com/leanprover/elan/releases/download/$ELAN_VERSION/elan-x86_64-unknown-linux-gnu.tar.gz"
+          tar -xzf "$RUNNER_TEMP/elan.tar.gz" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/elan-init" -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+
+      - name: Federal mutation test
+        if: steps.marker.outputs.cache-hit != 'true'
+        run: sh tools/mutation_test.sh
+
+      - name: Cantonal mutation test
+        if: steps.marker.outputs.cache-hit != 'true'
+        run: sh tools/mutation_test_cantons.sh
+
+      - name: Save the marker (green runs only)
+        if: success() && steps.marker.outputs.cache-hit != 'true'
+        run: mkdir -p ci-marker && echo passed > ci-marker/mutation
+
+      - name: Save the marker (green runs only)
+        if: success() && steps.marker.outputs.cache-hit != 'true'
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ci-marker
+          key: verified-mutation-${{ steps.h.outputs.hash }}
+
+  summary:
+    name: summary
+    needs: [build, guards, mutation]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Download the results
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: result-*
+          path: ci-out
+          merge-multiple: true
+
+      - name: Job summary
+        run: |
+          rc=0
+          python3 -I tools/ci_verify.py summary ci-out >> "$GITHUB_STEP_SUMMARY" || rc=$?
+          echo "| Job | Result |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          echo "| build | ${{ needs.build.result }} |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| guards | ${{ needs.guards.result }} |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| mutation tests | ${{ needs.mutation.result }} |" >> "$GITHUB_STEP_SUMMARY"
+          cat "$GITHUB_STEP_SUMMARY"
+          [ "$rc" -eq 0 ] || exit 1
+          [ "${{ needs.build.result }}" = success ] && [ "${{ needs.guards.result }}" = success ] && [ "${{ needs.mutation.result }}" = success ]
