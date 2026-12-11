@@ -173,6 +173,133 @@ export function renderTriColumnComparison(finding, t, uiLang) {
 // ---------------------------------------------------------------------------
 // 1. Landing View (#/)
 // ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
+// Landing hero: alignment diagram of a real worked example (DE | FR | IT columns,
+// connectors between provisions with the same eId, the differing provision highlighted).
+// Hand-written SVG; cycles through the examples, pauses on hover/focus, static under
+// prefers-reduced-motion.
+// ---------------------------------------------------------------------------
+let heroTimer = null;
+function renderHeroDiagram(fig, exList, t, lang, navigate) {
+  if (!fig || !exList.length) return;
+  if (heroTimer) { clearInterval(heroTimer); heroTimer = null; }
+  const LANGS = ["de", "fr", "it"];
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let idx = 0;
+  let paused = false;
+
+  function snippet(txt, max) {
+    const s = (txt || "").replace(/\s+/g, " ").trim();
+    if (!s || /^[.…\s]+$/.test(s)) return "…";
+    if (s.length <= max) return s;
+    const cut = s.slice(0, max);
+    const sp = cut.lastIndexOf(" ");
+    return (sp > max * 0.55 ? cut.slice(0, sp) : cut).replace(/[,;:]$/, "") + "…";
+  }
+
+  function draw() {
+    const ex = exList[idx];
+    // Row order: union of eIds across the three languages, in document order of the richest language
+    const cols = {};
+    let order = [];
+    for (const l of LANGS) {
+      const exc = (ex.excerpts || {})[l] || {};
+      cols[l] = new Map((exc.items || []).map((it) => [it.eid, it]));
+      if ((exc.items || []).length > order.length) order = (exc.items || []).map((it) => it.eid);
+    }
+    for (const l of LANGS) for (const e of cols[l].keys()) if (!order.includes(e)) order.push(e);
+    order = order.slice(0, 7);
+
+    const W = 560, colW = 160, gap = 40, top = 54, rowH = 44, boxH = 34;
+    const H = top + order.length * rowH + 16;
+    const x0 = (W - (3 * colW + 2 * gap)) / 2;
+    const colX = (i) => x0 + i * (colW + gap);
+    const target = ex.eid;
+    let svg = `<svg viewBox="0 0 ${W} ${H}" class="hero-diagram-svg" role="img" aria-labelledby="hero-dg-title hero-dg-desc">
+      <title id="hero-dg-title">${escHtml(t("hero_diagram_title"))}</title>
+      <desc id="hero-dg-desc">${escHtml(t(`ex_${ex.key}`))}</desc>
+      <defs>
+        <pattern id="hero-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="6" class="hd-hatch-line"/>
+        </pattern>
+      </defs>`;
+    LANGS.forEach((l, i) => {
+      svg += `<text x="${colX(i) + colW / 2}" y="26" text-anchor="middle" class="hd-col-head hd-${l}">${l.toUpperCase()}</text>
+        <line x1="${colX(i)}" x2="${colX(i) + colW}" y1="38" y2="38" class="hd-rule hd-${l}-rule"/>`;
+    });
+    // connectors first (behind boxes)
+    order.forEach((eid, r) => {
+      const y = top + r * rowH + boxH / 2;
+      for (let i = 0; i < 2; i++) {
+        const a = cols[LANGS[i]].get(eid), b = cols[LANGS[i + 1]].get(eid);
+        if (!a || !b) continue;
+        const mismatch = a.live !== b.live;
+        svg += `<path d="M${colX(i) + colW} ${y} C ${colX(i) + colW + gap / 2} ${y}, ${colX(i + 1) - gap / 2} ${y}, ${colX(i + 1)} ${y}"
+          class="hd-link${mismatch ? " hd-link-bad" : ""}${eid === target ? " hd-link-target" : ""}" style="--d:${r * 70}ms"/>`;
+      }
+    });
+    order.forEach((eid, r) => {
+      const y = top + r * rowH;
+      LANGS.forEach((l, i) => {
+        const it = cols[l].get(eid);
+        const isT = eid === target;
+        const x = colX(i);
+        if (!it) {
+          svg += `<g class="hd-cell hd-absent" style="--d:${r * 70}ms"><rect x="${x}" y="${y}" width="${colW}" height="${boxH}" rx="7"/>
+            <text x="${x + colW / 2}" y="${y + boxH / 2 + 4}" text-anchor="middle">${escHtml(t("hero_diagram_absent"))}</text></g>`;
+          return;
+        }
+        const label = (it.num || eid.split("/").pop()).replace(/\s+/g, "");
+        svg += `<g class="hd-cell ${it.live ? "hd-live" : "hd-stub"}${isT ? " hd-target" : ""}" style="--d:${r * 70}ms">
+          <rect x="${x}" y="${y}" width="${colW}" height="${boxH}" rx="7"/>
+          ${it.live ? "" : `<rect x="${x}" y="${y}" width="${colW}" height="${boxH}" rx="7" fill="url(#hero-hatch)" class="hd-hatch"/>`}
+          <text x="${x + 10}" y="${y + boxH / 2 + 4}" class="hd-num">${escHtml(label)}</text>
+          <text x="${x + 34}" y="${y + boxH / 2 + 4}" class="hd-snip">${escHtml(snippet(it.text, 17))}</text>
+        </g>`;
+      });
+    });
+    svg += `</svg>`;
+
+    const short = ex.shorts[lang] || ex.shorts.de || `SR ${ex.sr}`;
+    fig.innerHTML = `
+      <div class="hero-diagram-card${reduce ? "" : " hd-animate"}">
+        <div class="hero-diagram-top">
+          <span class="badge ${ex.cls === "repealed_live" ? "badge-repealed" : "badge-missing"}">${escHtml(t(ex.cls === "repealed_live" ? "cls_repealed_live" : "cls_missing"))}</span>
+          <span class="mono hero-diagram-where">${escHtml(short)} · SR ${escHtml(ex.sr)} · ${escHtml(ex.where || "")}</span>
+        </div>
+        ${svg}
+        <figcaption class="hero-diagram-caption">${escHtml(t(`ex_${ex.key}`))}</figcaption>
+        <div class="hero-diagram-foot">
+          <div class="hero-legend">
+            <span><i class="lg lg-live"></i>${escHtml(t("hero_diagram_live"))}</span>
+            <span><i class="lg lg-stub"></i>${escHtml(t("hero_diagram_stub"))}</span>
+            <span><i class="lg lg-absent"></i>${escHtml(t("hero_diagram_absent"))}</span>
+          </div>
+          <div class="hero-dots" role="tablist" aria-label="${escHtml(t("hero_diagram_title"))}">
+            ${exList.map((e, i) => `<button type="button" role="tab" class="hero-dot" aria-selected="${i === idx}" aria-label="${i + 1}" data-i="${i}"></button>`).join("")}
+          </div>
+          <a class="btn btn-sm" href="#/finding/${encodeURIComponent(ex.fid)}">${escHtml(t("hero_diagram_open"))}</a>
+        </div>
+      </div>`;
+    fig.querySelectorAll(".hero-dot").forEach((b) =>
+      b.addEventListener("click", () => { idx = Number(b.dataset.i); draw(); }));
+  }
+
+  fig.addEventListener("mouseenter", () => { paused = true; });
+  fig.addEventListener("mouseleave", () => { paused = false; });
+  fig.addEventListener("focusin", () => { paused = true; });
+  fig.addEventListener("focusout", () => { paused = false; });
+  draw();
+  if (!reduce && exList.length > 1) {
+    heroTimer = setInterval(() => {
+      if (!document.body.contains(fig)) { clearInterval(heroTimer); heroTimer = null; return; }
+      if (paused || document.hidden) return;
+      idx = (idx + 1) % exList.length;
+      draw();
+    }, 7000);
+  }
+}
+
 export async function renderHomeView(root, ctx) {
   const { summary, examples, t, lang, navigate, loadCorpusMap, loadLanguageMap, loadCantonMap, loadCantonSummary } = ctx;
   const f = summary.funnel;
@@ -182,10 +309,23 @@ export async function renderHomeView(root, ctx) {
 
   root.innerHTML = `
     <div class="container">
-      <section class="hero" style="margin-bottom:1.5rem">
-        <p class="eyebrow">${escHtml(t("landing_eyebrow"))}</p>
-        <h1>${escHtml(t("landing_title"))}</h1>
-        <p class="lead">${escHtml(t("landing_intro"))}</p>
+      <section class="hero-v2" aria-labelledby="hero-title">
+        <div class="hero-v2-copy">
+          <p class="eyebrow">${escHtml(t("landing_eyebrow"))}</p>
+          <h1 id="hero-title" class="hero-v2-title">${escHtml(t("hero_title_a"))} <span class="hero-langs" aria-hidden="true"><span class="hl-de">DE</span><span class="hl-fr">FR</span><span class="hl-it">IT</span></span> ${escHtml(t("hero_title_b"))}</h1>
+          <p class="lead hero-v2-lead">${escHtml(t("landing_intro"))}</p>
+          <div class="hero-v2-ctas">
+            <a class="btn btn-primary" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>
+            <a class="btn" href="#/method">${escHtml(t("hero_cta_method"))}</a>
+            <a class="btn btn-ghost" href="#/cantons">${escHtml(t("hero_cta_cantons"))}</a>
+          </div>
+          <dl class="hero-v2-stats">
+            <div><dt>${escHtml(t("hero_stat_acts"))}</dt><dd>${escHtml(fmtNum(f.checked, lang))}</dd></div>
+            <div><dt>${escHtml(t("hero_stat_provisions"))}</dt><dd>${escHtml(fmtNum(lean.nodes_total, lang))}</dd></div>
+            <div class="hero-stat-accent"><dt>${escHtml(t("hero_stat_diffs"))}</dt><dd>${escHtml(fmtNum(hl.unique_provisions, lang))}</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-v2-visual" id="hero-diagram" aria-live="polite"></figure>
       </section>
 
       <section class="panel" id="worked-examples-panel" aria-labelledby="worked-heading">
@@ -289,6 +429,8 @@ export async function renderHomeView(root, ctx) {
         </div>
       </section>
     </div>`;
+
+  renderHeroDiagram(root.querySelector("#hero-diagram"), examples.examples || [], t, lang, navigate);
 
   // Worked examples stepper
   const exList = examples.examples || [];
