@@ -35,6 +35,8 @@ export function parseHash(hashStr) {
   const segs = cleanPath.split("/").filter(Boolean);
   if (segs.length === 0) return { route: "home", id: "", params };
   if (segs[0] === "browse") return { route: "browse", id: "", params };
+  if (segs[0] === "authorities") return { route: "authorities", id: "", params };
+  if (segs[0] === "authority" && segs[1]) return { route: "authority", id: decodeURIComponent(segs[1]), params };
   if (segs[0] === "findings") return { route: "findings", id: "", params };
   if (segs[0] === "act" && segs[1]) return { route: "act", id: decodeURIComponent(segs[1]), params };
   if (segs[0] === "finding" && segs[1]) return { route: "finding", id: decodeURIComponent(segs[1]), params };
@@ -115,6 +117,65 @@ export function scoreFederalAct(r, q, tokens) {
   }
   score += Math.min(20, r[10] + r[11] > 0 ? 15 : 0);
   return score;
+}
+
+export function authorityName(inst, lang = "en") {
+  if (!inst) return "";
+  const labels = inst.labels || {};
+  return labels[lang] || labels.de || labels.fr || labels.it || labels.en || inst.id || "";
+}
+
+export function authorityAbbr(inst, lang = "en") {
+  if (!inst) return "";
+  const alts = inst.alt_labels || {};
+  return alts[lang] || alts.de || alts.fr || alts.it || alts.en || "";
+}
+
+// Search institutions across all languages (de, fr, it, en, rm), abbreviations, and id
+export function searchAuthorities(institutions, query, limit = 6) {
+  const q = foldText(query);
+  if (!q || !Array.isArray(institutions)) return [];
+  const tokens = q.split(/\s+/).filter(Boolean);
+  const scored = [];
+
+  for (let i = 0; i < institutions.length; i++) {
+    const inst = institutions[i];
+    const idLow = foldText(inst.id);
+    const labelVals = Object.values(inst.labels || {}).map(foldText).filter(Boolean);
+    const altVals = Object.values(inst.alt_labels || {}).map(foldText).filter(Boolean);
+
+    let score = 0;
+    if (altVals.some((a) => a === q)) {
+      score = 960;
+    } else if (labelVals.some((l) => l === q)) {
+      score = 920;
+    } else if (idLow === q) {
+      score = 840;
+    } else if (altVals.some((a) => a.startsWith(q))) {
+      score = 760;
+    } else if (labelVals.some((l) => l.startsWith(q))) {
+      score = 680;
+    } else {
+      const hay = [idLow, ...altVals, ...labelVals].join(" ");
+      let ok = true;
+      for (const tok of tokens) {
+        if (!hay.includes(tok)) {
+          ok = false;
+          break;
+        }
+      }
+      if (!ok) continue;
+      score = labelVals.some((l) => l.includes(q)) ? 540 : 360;
+    }
+    score += Math.min(20, (inst.hl_unique || 0) > 0 ? 15 : 0);
+    scored.push({ score, inst });
+  }
+
+  scored.sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    return (b.inst.hl_unique || 0) - (a.inst.hl_unique || 0) || (b.inst.acts_checked || 0) - (a.inst.acts_checked || 0);
+  });
+  return scored.slice(0, limit).map((x) => x.inst);
 }
 
 // Search index rows: [actid, sr, sr1, s_de, s_fr, s_it, t_de, t_fr, t_it, nodes, hl_m, hl_r, ka, dup]
@@ -219,13 +280,14 @@ export function searchAllActs(fedRows, cantonRows, query, limit = 15) {
   return scored.slice(0, limit);
 }
 
-// Headline findings rows: [fid, actid, sr, sr1, cls, src, dst, odd, odd_role, eid, kind, des, ctx, link]
+// Headline findings rows: [fid, actid, sr, sr1, cls, src, dst, odd, odd_role, eid, kind, des, ctx, link, insts]
 export function filterHeadlineFindings(rows, filters) {
   const cls = filters.cls || "";
   const pair = filters.pair || "";
   const odd = filters.odd || "";
   const sr1 = filters.sr1 || "";
   const ctx = filters.ctx || "";
+  const auth = filters.auth || "";
   const q = foldText(filters.q || "");
 
   const out = [];
@@ -236,6 +298,14 @@ export function filterHeadlineFindings(rows, filters) {
     if (odd && r[7] !== odd) continue;
     if (sr1 && r[3] !== sr1) continue;
     if (ctx && r[12] !== ctx) continue;
+    if (auth) {
+      const insts = r[14] || [];
+      if (auth === "none") {
+        if (insts.length !== 0) continue;
+      } else if (!insts.includes(auth)) {
+        continue;
+      }
+    }
     if (q) {
       const hay = `${r[2]} ${r[9]} ${r[11]} ${r[10]}`.toLowerCase();
       if (!hay.includes(q)) continue;
@@ -245,11 +315,12 @@ export function filterHeadlineFindings(rows, filters) {
   return out;
 }
 
-// Kept-apart rows: [actid, sr, cls, src, dst, eid, kind, des, ctx, reason, link]
+// Kept-apart rows: [actid, sr, cls, src, dst, eid, kind, des, ctx, reason, link, insts]
 export function filterKeptApartRows(rows, filters) {
   const cls = filters.cls || "";
   const pair = filters.pair || "";
   const reason = filters.reason || "";
+  const auth = filters.auth || "";
   const q = foldText(filters.q || "");
 
   const out = [];
@@ -261,6 +332,14 @@ export function filterKeptApartRows(rows, filters) {
       if (reason.startsWith("non_body:") || reason === "generated_id" || reason === "dup_conflict") {
         if (r[9] !== reason) continue;
       } else if (r[8] !== reason) {
+        continue;
+      }
+    }
+    if (auth) {
+      const insts = r[11] || [];
+      if (auth === "none") {
+        if (insts.length !== 0) continue;
+      } else if (!insts.includes(auth)) {
         continue;
       }
     }

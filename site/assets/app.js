@@ -1,9 +1,20 @@
 // Dashboard bootstrap, shard cache, keyboard-first search, i18n/theme persistence, and hash router.
 
 import { DICT, createTranslator } from "./i18n.js";
-import { escHtml, parseHash, searchAllActs } from "./state.js";
+import {
+  authorityAbbr,
+  authorityName,
+  buildHash,
+  escHtml,
+  parseHash,
+  searchActs,
+  searchAllActs,
+  searchAuthorities,
+} from "./state.js";
 import {
   renderActView,
+  renderAuthoritiesView,
+  renderAuthorityView,
   renderBrowseView,
   renderDownloadsView,
   renderFindingView,
@@ -16,14 +27,6 @@ const STORAGE_LANG = "lsl_ui_lang";
 const STORAGE_THEME = "lsl_ui_theme";
 
 const cache = new Map();
-let cantonsModPromise = null;
-
-function loadCantonsModule() {
-  if (!cantonsModPromise) {
-    cantonsModPromise = import("./cantons.js");
-  }
-  return cantonsModPromise;
-}
 
 async function fetchJson(relPath) {
   if (cache.has(relPath)) return cache.get(relPath);
@@ -40,7 +43,29 @@ async function fetchJson(relPath) {
   }
 }
 
+let cantonsModPromise = null;
+
+function loadCantonsModule() {
+  if (!cantonsModPromise) {
+    cantonsModPromise = import("./cantons.js");
+  }
+  return cantonsModPromise;
+}
+
+function getUrlLang() {
+  const parsed = parseHash(window.location.hash);
+  const fromHash = (parsed.params.lang || "").toLowerCase();
+  if (fromHash && DICT[fromHash]) return fromHash;
+  try {
+    const fromQuery = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
+    if (fromQuery && DICT[fromQuery]) return fromQuery;
+  } catch {}
+  return "";
+}
+
 function getInitialLang() {
+  const fromUrl = getUrlLang();
+  if (fromUrl) return fromUrl;
   try {
     const saved = localStorage.getItem(STORAGE_LANG);
     if (saved && DICT[saved]) return saved;
@@ -125,31 +150,32 @@ function navigate(hash) {
 }
 
 // ---------------------------------------------------------------------------
-// Keyboard-first instant search combobox (federal + cantonal acts, lazy-loaded)
+// Keyboard-first instant search combobox (offices in all languages + federal and cantonal acts)
 // ---------------------------------------------------------------------------
 function setupSearch() {
   const input = document.getElementById("global-search");
   const dropdown = document.getElementById("search-results");
   if (!input || !dropdown) return;
 
-  let fedRows = null;
+  let searchRows = null;
+  let authRows = null;
   let cantonRows = null;
   let loadingPromise = null;
   let currentMatches = [];
   let activeIndex = -1;
 
   async function ensureIndex() {
-    if (fedRows !== null) return { fedRows, cantonRows };
+    if (searchRows && authRows && cantonRows) return { searchRows, authRows, cantonRows };
     if (!loadingPromise) {
       loadingPromise = Promise.all([
-        fetchJson("./data/search_index.json").then((d) => d.rows || []),
-        fetchJson("./data/cantons/search_index.json")
-          .then((d) => d.rows || [])
-          .catch(() => []),
-      ]).then(([fed, cant]) => {
-        fedRows = fed;
-        cantonRows = cant;
-        return { fedRows, cantonRows };
+        fetchJson("./data/search_index.json"),
+        fetchJson("./data/authorities/index.json").catch(() => ({ institutions: [] })),
+        fetchJson("./data/cantons/search_index.json").catch(() => ({ rows: [] })),
+      ]).then(([actData, authData, cantData]) => {
+        searchRows = actData.rows || [];
+        authRows = authData.institutions || [];
+        cantonRows = cantData.rows || [];
+        return { searchRows, authRows, cantonRows };
       });
     }
     return loadingPromise;
@@ -161,83 +187,104 @@ function setupSearch() {
     activeIndex = -1;
   }
 
-  function matchHref(m) {
-    if (m.kind === "canton") {
-      return `#/cact/${encodeURIComponent(m.row[1].toLowerCase())}/${encodeURIComponent(m.row[2])}`;
-    }
-    return `#/act/${encodeURIComponent(m.row[0])}`;
-  }
-
-  function renderResults(matches) {
+  function renderResults(authMatches, actMatches) {
     const t = createTranslator(uiLang);
-    currentMatches = matches;
-    activeIndex = matches.length ? 0 : -1;
+    const items = [];
+    for (const inst of authMatches) {
+      items.push({ kind: "authority", hash: `#/authority/${encodeURIComponent(inst.id)}`, item: inst });
+    }
+    for (const m of actMatches) {
+      const hash = m.kind === "canton"
+        ? `#/cact/${encodeURIComponent(m.row[1].toLowerCase())}/${encodeURIComponent(m.row[2])}`
+        : `#/act/${encodeURIComponent(m.row[0])}`;
+      items.push({ kind: m.kind === "canton" ? "canton" : "act", hash, item: m.row });
+    }
+    currentMatches = items;
+    activeIndex = items.length ? 0 : -1;
 
     if (!input.value.trim()) {
       closeDropdown();
       return;
     }
 
-    if (!matches.length) {
+    if (!items.length) {
       dropdown.innerHTML = `<div class="search-empty">${escHtml(t("search_empty"))}</div>`;
       dropdown.hidden = false;
       input.setAttribute("aria-expanded", "true");
       return;
     }
 
-    dropdown.innerHTML = matches
-      .map((m, i) => {
-        const href = matchHref(m);
+    const parts = [];
+    let idx = 0;
+
+    if (authMatches.length) {
+      parts.push(`<div class="search-group-head">${escHtml(t("search_group_authorities"))}</div>`);
+      for (const inst of authMatches) {
+        const i = idx++;
+        const name = authorityName(inst, uiLang);
+        const abbr = authorityAbbr(inst, uiLang);
+        const allAbbrs = [...new Set(Object.values(inst.alt_labels || {}).filter(Boolean))];
+        const abbrHint = allAbbrs.length ? allAbbrs.slice(0, 3).join(" / ") : abbr;
+        const meta = inst.hl_unique > 0
+          ? `${inst.hl_unique} prov. · ${inst.acts_checked} acts`
+          : `${inst.acts_checked} acts`;
+        parts.push(`<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="#/authority/${encodeURIComponent(inst.id)}" data-idx="${i}">
+          <div class="search-item-top">
+            <span><span class="badge badge-muted">${escHtml(t("search_office_tag"))}</span>${abbrHint ? ` <span class="search-abbr">${escHtml(abbrHint)}</span>` : ""}</span>
+            <span class="search-meta">${escHtml(meta)}</span>
+          </div>
+          <div class="search-title">${escHtml(name)}</div>
+        </a>`);
+      }
+    }
+
+    if (actMatches.length) {
+      if (authMatches.length) {
+        parts.push(`<div class="search-group-head">${escHtml(t("search_group_acts"))}</div>`);
+      }
+      const titleIdx = uiLang === "fr" ? 7 : uiLang === "it" ? 8 : 6;
+      for (const m of actMatches) {
+        const i = idx++;
         if (m.kind === "canton") {
           const r = m.row; // [actid, canton, number, slug, cls, t_de, t_fr, t_it, nodes_max, hl, f_total]
-          const title =
-            (uiLang === "fr" && r[6]) ||
-            (uiLang === "it" && r[7]) ||
-            r[5] ||
-            r[6] ||
-            r[7] ||
-            `${r[1]} ${r[2]}`;
-          const meta =
-            r[9] > 0
-              ? `${r[9]} headline`
-              : r[10] > 0
-              ? `${r[10]} kept apart`
-              : `${r[8]} nodes`;
-          return `<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="${href}" data-idx="${i}">
-            <div class="search-item-top">
-              <span><span class="badge badge-kernel search-layer-tag">${escHtml(r[1])}</span><span class="search-sr">${escHtml(r[2])}</span>${r[4] === "pdf" ? ` <span class="badge badge-heuristic search-layer-tag">pdf</span>` : ""}</span>
-              <span class="search-meta">${escHtml(meta)}</span>
-            </div>
-            <div class="search-title">${escHtml(title)}</div>
-          </a>`;
+          const title = (uiLang === "fr" && r[6]) || (uiLang === "it" && r[7]) || r[5] || r[6] || r[7] || `${r[1]} ${r[2]}`;
+          const meta = r[9] > 0 ? `${r[9]} headline` : r[10] > 0 ? `${r[10]} kept apart` : `${r[8]} nodes`;
+          parts.push(`<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="${items[i].hash}" data-idx="${i}">
+          <div class="search-item-top">
+            <span><span class="badge badge-kernel search-layer-tag">${escHtml(r[1])}</span><span class="search-sr">${escHtml(r[2])}</span>${r[4] === "pdf" ? ` <span class="badge badge-heuristic search-layer-tag">pdf</span>` : ""}</span>
+            <span class="search-meta">${escHtml(meta)}</span>
+          </div>
+          <div class="search-title">${escHtml(title)}</div>
+        </a>`);
+          continue;
         }
         const r = m.row;
-        const titleIdx = uiLang === "fr" ? 7 : uiLang === "it" ? 8 : 6;
         const abbrs = [r[3], r[4], r[5]].filter(Boolean);
         const uniqAbbrs = [...new Set(abbrs)].join(" / ");
         const hl = r[10] + r[11];
-        return `<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="${href}" data-idx="${i}">
+        parts.push(`<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="#/act/${encodeURIComponent(r[0])}" data-idx="${i}">
           <div class="search-item-top">
-            <span><span class="badge badge-muted search-layer-tag">SR</span> <span class="search-sr">SR ${escHtml(r[1])}</span>${uniqAbbrs ? ` · <span class="search-abbr">${escHtml(uniqAbbrs)}</span>` : ""}</span>
+            <span><span class="search-sr">SR ${escHtml(r[1])}</span>${uniqAbbrs ? ` · <span class="search-abbr">${escHtml(uniqAbbrs)}</span>` : ""}</span>
             <span class="search-meta">${hl > 0 ? `${hl} headline` : `${r[9]} nodes`}</span>
           </div>
           <div class="search-title">${escHtml(r[titleIdx] || r[6])}</div>
-        </a>`;
-      })
-      .join("");
+        </a>`);
+      }
+    }
 
+    dropdown.innerHTML = parts.join("");
     dropdown.hidden = false;
     input.setAttribute("aria-expanded", "true");
 
     dropdown.querySelectorAll(".search-item").forEach((el) => {
       el.addEventListener("mousedown", (e) => {
         e.preventDefault();
-        const idx = Number(el.dataset.idx);
-        const m = currentMatches[idx];
+        const i = Number(el.dataset.idx);
+        const m = currentMatches[i];
         if (m) {
           closeDropdown();
           input.blur();
-          navigate(matchHref(m));
+          navigate(m.hash);
         }
       });
     });
@@ -251,9 +298,15 @@ function setupSearch() {
     });
   }
 
+  function runSearch(q) {
+    const authMatches = searchAuthorities(authRows, q, 6);
+    const actMatches = searchAllActs(searchRows, cantonRows, q, 12);
+    renderResults(authMatches, actMatches);
+  }
+
   input.addEventListener("focus", () => {
-    ensureIndex().then(({ fedRows: f, cantonRows: c }) => {
-      if (input.value.trim()) renderResults(searchAllActs(f, c, input.value, 15));
+    ensureIndex().then(() => {
+      if (input.value.trim()) runSearch(input.value);
     });
   });
 
@@ -263,8 +316,8 @@ function setupSearch() {
       closeDropdown();
       return;
     }
-    const { fedRows: f, cantonRows: c } = await ensureIndex();
-    renderResults(searchAllActs(f, c, q, 15));
+    await ensureIndex();
+    runSearch(q);
   });
 
   input.addEventListener("keydown", (e) => {
@@ -288,7 +341,7 @@ function setupSearch() {
       if (target) {
         closeDropdown();
         input.blur();
-        navigate(matchHref(target));
+        navigate(target.hash);
       }
     }
   });
@@ -300,7 +353,7 @@ function setupSearch() {
   // Global "/" shortcut to focus search
   document.addEventListener("keydown", (e) => {
     if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
-    const tag = ((document.activeElement && document.activeElement.tagName) || "").toLowerCase();
+    const tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
     if (tag === "input" || tag === "textarea" || tag === "select") return;
     e.preventDefault();
     input.focus();
@@ -317,11 +370,21 @@ async function routeNow() {
   if (!main || !summary) return;
 
   const parsed = parseHash(window.location.hash);
+
+  // Respect explicit ?lang=de|fr|it|en in URL (e.g. emailed authority links)
+  const urlLang = (parsed.params.lang || "").toLowerCase();
+  if (urlLang && DICT[urlLang] && urlLang !== uiLang) {
+    uiLang = urlLang;
+    applyLangChrome();
+  }
+
   const t = createTranslator(uiLang);
 
   // Update active nav link
   const navRoute =
-    parsed.route === "canton" || parsed.route === "cact" || parsed.route === "cfinding"
+    parsed.route === "authority"
+      ? "authorities"
+      : parsed.route === "canton" || parsed.route === "cact" || parsed.route === "cfinding"
       ? "cantons"
       : parsed.route;
   document.querySelectorAll("#main-nav a").forEach((a) => {
@@ -339,15 +402,18 @@ async function routeNow() {
     navigate,
     loadCorpusMap: () => fetchJson("./data/corpus_map.json"),
     loadLanguageMap: () => fetchJson("./data/language_map.json"),
+    loadChapter: (ch) => fetchJson(`./data/chapters/sr_${encodeURIComponent(ch)}.json`),
+    loadHeadlineFindings: () => fetchJson("./data/findings_headline.json"),
+    loadKeptApartChapter: (ch) => fetchJson(`./data/kept_apart/sr_${encodeURIComponent(ch)}.json`),
+    loadAct: (actid) => fetchJson(`./data/acts/${encodeURIComponent(actid)}.json`),
+    loadAuthoritiesIndex: () => fetchJson("./data/authorities/index.json"),
+    loadAuthority: (id) => fetchJson(`./data/authorities/${encodeURIComponent(id)}.json`),
+    loadReports: () => fetchJson("./data/reports.json").catch(() => ({})),
     loadCantonMap: () => fetchJson("./data/canton_map.json"),
     loadCantonSummary: () => fetchJson("./data/cantons/summary.json"),
     loadCantonActs: (ct) => fetchJson(`./data/cantons/acts_${encodeURIComponent(ct)}.json`),
     loadCantonActFindings: (ct, slug) =>
       fetchJson(`./data/cantons/findings/${encodeURIComponent(ct)}/${encodeURIComponent(slug)}.json`),
-    loadChapter: (ch) => fetchJson(`./data/chapters/sr_${encodeURIComponent(ch)}.json`),
-    loadHeadlineFindings: () => fetchJson("./data/findings_headline.json"),
-    loadKeptApartChapter: (ch) => fetchJson(`./data/kept_apart/sr_${encodeURIComponent(ch)}.json`),
-    loadAct: (actid) => fetchJson(`./data/acts/${encodeURIComponent(actid)}.json`),
   };
 
   // Hide any lingering corpus map tooltip on route change
@@ -358,12 +424,6 @@ async function routeNow() {
     await renderHomeView(main, ctx);
   } else if (parsed.route === "browse") {
     await renderBrowseView(main, ctx, parsed.params);
-  } else if (parsed.route === "findings") {
-    await renderFindingsView(main, ctx, parsed.params);
-  } else if (parsed.route === "act") {
-    await renderActView(main, ctx, parsed.id);
-  } else if (parsed.route === "finding") {
-    await renderFindingView(main, ctx, parsed.id);
   } else if (parsed.route === "cantons") {
     const mod = await loadCantonsModule();
     await mod.renderCantonsView(main, ctx);
@@ -376,6 +436,16 @@ async function routeNow() {
   } else if (parsed.route === "cfinding") {
     const mod = await loadCantonsModule();
     await mod.renderCantonFindingView(main, ctx, parsed.canton, parsed.number, parsed.id);
+  } else if (parsed.route === "authorities") {
+    await renderAuthoritiesView(main, ctx, parsed.params);
+  } else if (parsed.route === "authority") {
+    await renderAuthorityView(main, ctx, parsed.id, parsed.params);
+  } else if (parsed.route === "findings") {
+    await renderFindingsView(main, ctx, parsed.params);
+  } else if (parsed.route === "act") {
+    await renderActView(main, ctx, parsed.id);
+  } else if (parsed.route === "finding") {
+    await renderFindingView(main, ctx, parsed.id);
   } else if (parsed.route === "method") {
     renderMethodView(main, ctx);
   } else if (parsed.route === "downloads") {
@@ -409,6 +479,15 @@ async function init() {
         try {
           localStorage.setItem(STORAGE_LANG, uiLang);
         } catch {}
+        // If current hash explicitly carries ?lang=..., update it so it doesn't revert
+        const parsed = parseHash(window.location.hash);
+        if (parsed.params.lang) {
+          const pathPart = (window.location.hash || "#/").replace(/^#/, "").split("?")[0] || "/";
+          const nextHash = buildHash(pathPart, { ...parsed.params, lang: uiLang });
+          try {
+            history.replaceState(null, "", nextHash);
+          } catch {}
+        }
         applyLangChrome();
         routeNow();
       }
