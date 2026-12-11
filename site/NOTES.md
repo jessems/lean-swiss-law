@@ -11,7 +11,7 @@
    - Headline findings in `results/faults_structure.csv.gz` are recorded per ordered language pair (1,804 `missing` + 34 `repealed_live` = 1,838 rows across 919 unique `(actid, class, eid)` provisions in 125 acts).
    - Each unique `(actid, class, eid)` gets a deterministic, ASCII-safe permalink ID `<actid>~<sha256(class + "\0" + eid)[:10]>`. Because the ID starts with `<actid>`, reloading `#/finding/<fid>` fetches only `./data/acts/<actid>.json` without requiring a global finding lookup table.
    - The Findings Explorer shows ordered-pair rows so every count and CSV export matches `results/counts.json` directly (e.g., filtering `class=missing`, `pair=de-fr` yields 366 rows).
-   - Initial landing load (`index.html`, `config.json`, `assets/*`, `data/summary.json`, `data/examples.json`) is ~263 KB uncompressed (excluding `corpus_map.json`, which loads asynchronously for the corpus map). `search_index.json` loads lazily on first search focus; `findings_headline.json`, `chapters/sr_*.json`, `kept_apart/sr_*.json`, and `acts/<actid>.json` load on demand and are cached in memory.
+   - Initial landing load (`index.html`, `favicon.svg`, `config.json`, `assets/*`, `data/summary.json`, `data/examples.json`) is ~278 KB uncompressed (excluding `corpus_map.json`, which loads asynchronously for the corpus map, and `language_map.json`, which lazy-loads via `IntersectionObserver` when scrolled near "Why three languages matter"). `search_index.json` loads lazily on first search focus; `findings_headline.json`, `chapters/sr_*.json`, `kept_apart/sr_*.json`, and `acts/<actid>.json` load on demand and are cached in memory.
 
 3. **Disjoint kept-apart partition**
    - In `results/counts.json`, `classes.missing.total` (46,384) and `classes.repealed_live.total` (187) include body, generated-ID, and duplicate-eId rows. To prevent double-counting in the context chart, `tools/build_site.py` partitions all 46,571 rows of `faults_structure.csv.gz` into strictly disjoint buckets: headline body (1,804 `missing`, 34 `repealed_live`), body `generated_id` excluding `dup_conflict` (18,917), body `dup_conflict` (8,720), and non-body (`annex` 9,712, `transitional_final` 7,210, `amending` 162, `preamble` 12). Total kept-apart rows = 44,733.
@@ -32,6 +32,28 @@
    - Colour-blind-safe palette (Okabe-Ito derived), WCAG AA contrast in both light and dark modes, `prefers-reduced-motion` support, accessible `<desc>` / `aria-label` text alternatives, and a **"Show as table"** toggle on every visual.
    - Full UI translation in EN, DE, FR, IT (`site/assets/i18n.js`); law text always renders in its original language. Theme and UI language persist in `localStorage`.
 
+7. **Swiss language regions map (`site/data/language_map.json`, `tools/build_map.py`)**
+   - Illustrates Switzerland's four language regions inside the landing page's *"Why three languages matter"* section only — never findings by region, because federal law applies identically everywhere in Switzerland.
+   - Built deterministically with Python 3 standard library only (`python3 -I tools/build_map.py`) using topology-preserving Douglas-Peucker simplification (450 m tolerance on language regions, 400 m on major lakes) so shared borders match cleanly and the committed JSON stays compact (~22.3 KB, well below 150 KB). Raw downloads are cached under `.cache/map/` and never committed.
+   - **Geodata source:**
+     - Dataset: *Kartengeometrien ThemaKart – Set 2026* (`mb-x-00.07.01.01-26`, BFS asset ID `36390072`), layers `K4sprg20220501gf_ch2007Poly` (language regions *Sprachgebiete*) and `k4seenyyyymmdd11_ch2007Poly` (major lakes).
+     - Publisher: Swiss Federal Statistical Office (BFS / OFS).
+     - Reference year: Set 2026 (language regions delineation: 2020 revision, state 2022-05-01).
+     - Source URL: `https://www.bfs.admin.ch/asset/de/36390072` (master archive: `https://dam-api.bfs.admin.ch/hub/api/dam/assets/36390072/master`).
+     - Licence: Swiss OGD `OPEN-BY` (*Open use – Must provide the source* / *Freie Nutzung – Quellenangabe ist Pflicht*).
+     - Download date: `2026-12-11`.
+   - **Population shares by language region (accessible table view):**
+     - Dataset: *Permanent resident population by language area, citizenship (category), sex and age* (`DF_STATPOP_REGLING_PERM`, `36734372@bundesamt-fur-statistik-bfs`).
+     - Publisher: Swiss Federal Statistical Office (BFS / OFS), STATPOP.
+     - Reference year: 2025 definitive (9,127,125 total permanent residents: German 6,456,604 / 70.7%, French 2,274,155 / 24.9%, Italian 375,493 / 4.1%, Romansh 20,873 / 0.2%).
+     - Source URL: `https://www.bfs.admin.ch/asset/en/DF_STATPOP_REGLING_PERM` (SDMX CSV: `https://disseminate.stats.swiss/rest/data/CH1.STATPOP,DF_STATPOP_REGLING_PERM,1.0.0/._T._T._T.A?startPeriod=2025&endPeriod=2025&dimensionAtObservation=AllDimensions`).
+     - Licence: Swiss OGD `terms_by` (`https://opendata.swiss/terms-of-use#terms_by`, *Open use – Must provide the source*).
+     - Download date: `2026-12-11`.
+   - **Official legal sources cited for the map caption:**
+     - Federal Constitution of the Swiss Confederation (SR 101, `https://www.fedlex.admin.ch/eli/cc/1999/404/en`): Art. 4 (German, French, Italian, and Romansh are the four national languages) and Art. 70 para. 1 (German, French, and Italian are the official languages of the Confederation; Romansh is also an official language when communicating with Romansh speakers).
+     - Federal Act on the Compilations of Federal Legislation and the Federal Gazette (Publications Act, PublG, SR 170.512, `https://www.fedlex.admin.ch/eli/cc/2004/745/en`): Art. 14 para. 1 (simultaneous publication in German, French, and Italian, with all three versions of enactments equally binding) and Art. 14 para. 5 (publication in Romansh governed by Art. 11 Languages Act).
+     - Federal Act on the National Languages and Understanding between the Linguistic Communities (Languages Act, SpG, SR 441.1, `https://www.fedlex.admin.ch/eli/cc/2009/821/en`): Art. 11 (texts of particular importance designated by the Federal Chancellery, plus federal vote and election documentation, are also published in Romansh).
+
 ## Known Gaps
 
 - **Kept-apart Explorer pagination by chapter:** Kept-apart structural differences (44,733 rows) are sharded by SR chapter (`site/data/kept_apart/sr_<1..9>.json`) to keep browser memory low, so filtering kept-apart rows works one SR chapter at a time rather than across all 9 chapters simultaneously.
@@ -48,6 +70,9 @@ From the repository root:
 ```sh
 # Optional: rebuild site/data/ from results/, data/, and .cache/
 python3 -I tools/build_site.py
+
+# Optional: rebuild site/data/language_map.json from .cache/map/ (add --fetch to download BFS sources)
+python3 -I tools/build_map.py
 
 # Serve at root
 python3 -m http.server --directory site 8000

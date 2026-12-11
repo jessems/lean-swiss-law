@@ -40,6 +40,15 @@
   --diff-live-bg: #e5f5ef;
   --diff-live-border: #007d5b;
 
+  /* Swiss language regions map (Okabe-Ito derived, colour-blind-safe) */
+  --map-de: #5a9bc8;
+  --map-fr: #e6a832;
+  --map-it: #2e9e7d;
+  --map-rm: #9e5498;
+  --map-lake: #e7eff5;
+  --map-lake-stroke: #a8bfd0;
+  --map-stroke: #ffffff;
+
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
   --radius: 4px;
@@ -84,6 +93,14 @@
   --diff-stub-border: #b685d9;
   --diff-live-bg: #142c24;
   --diff-live-border: #3ec49d;
+
+  --map-de: #2f6f99;
+  --map-fr: #c78d24;
+  --map-it: #258a6d;
+  --map-rm: #a865a8;
+  --map-lake: #15202b;
+  --map-lake-stroke: #3a5064;
+  --map-stroke: #181c22;
 
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.55);
@@ -988,10 +1005,10 @@ table.data-table th button.sort-btn {
 .pill:hover { border-color: var(--border-strong); color: var(--ink); }
 .pill.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 
-/* Explain 3-column cards on landing */
+/* Explain cards on landing */
 .explain-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
   margin-top: 1rem;
 }
@@ -999,9 +1016,113 @@ table.data-table th button.sort-btn {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 1.1rem;
+  padding: 1.15rem;
+  box-shadow: var(--shadow);
 }
 .explain-card h3 { margin-bottom: 0.45rem; }
+.explain-card.explain-wide { grid-column: 1 / -1; }
+
+.explain-why-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 460px);
+  gap: 1.15rem 1.75rem;
+  align-items: start;
+}
+.explain-why-prose p:last-child { margin-bottom: 0; }
+
+/* Swiss language regions illustrative map */
+.lang-map-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 0.85rem;
+  min-width: 0;
+}
+.lang-map-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.45rem;
+}
+.lang-map-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+.lang-map-svg-wrap {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+}
+.lang-map-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.lang-map-region {
+  stroke: var(--map-stroke);
+  stroke-width: 0.9;
+  stroke-linejoin: round;
+  transition: opacity 0.15s ease;
+}
+.lang-map-svg.has-highlight .lang-map-region { opacity: 0.38; }
+.lang-map-svg.has-highlight .lang-map-region.is-active {
+  opacity: 1;
+  stroke: var(--ink);
+  stroke-width: 1.3;
+}
+.lang-map-lakes {
+  fill: var(--map-lake);
+  stroke: var(--map-lake-stroke);
+  stroke-width: 0.65;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.lang-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  font-size: 0.78rem;
+  color: var(--ink);
+  margin-top: 0.45rem;
+}
+.lang-map-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: default;
+  padding: 0.08rem 0.2rem;
+  border-radius: 3px;
+}
+.lang-map-legend-item.is-active {
+  background: var(--surface);
+  font-weight: 600;
+}
+.lang-map-caption {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  margin: 0.55rem 0 0;
+}
+.lang-map-source {
+  font-size: 0.73rem;
+  line-height: 1.4;
+  color: var(--ink-faint);
+  margin: 0.35rem 0 0;
+}
+.lang-map-table-wrap {
+  margin-top: 0.35rem;
+}
+.lang-map-table-wrap table.data-table {
+  font-size: 0.8rem;
+}
+.lang-map-table-wrap table.data-table th,
+.lang-map-table-wrap table.data-table td {
+  padding: 0.38rem 0.5rem;
+}
 
 /* Act metadata grid */
 .meta-grid {
@@ -1100,6 +1221,7 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
   .tri-grid { grid-template-columns: 1fr; }
   .charts-grid { grid-template-columns: 1fr; }
   .explain-grid { grid-template-columns: 1fr; }
+  .explain-why-layout { grid-template-columns: 1fr; }
   .footer-meta { text-align: left; }
   .footer-links { justify-content: flex-start; }
 }

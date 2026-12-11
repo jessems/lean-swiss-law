@@ -16,6 +16,7 @@ import {
   renderCorpusMap,
   renderFunnelChart,
   renderLanguageMatrix,
+  renderLanguageRegionsMap,
   renderPrecisionChart,
 } from "./charts.js";
 
@@ -168,7 +169,7 @@ export function renderTriColumnComparison(finding, t, uiLang) {
 // 1. Landing View (#/)
 // ---------------------------------------------------------------------------
 export async function renderHomeView(root, ctx) {
-  const { summary, examples, t, lang, navigate, loadCorpusMap } = ctx;
+  const { summary, examples, t, lang, navigate, loadCorpusMap, loadLanguageMap } = ctx;
   const f = summary.funnel;
   const hl = summary.headline;
   const ka = summary.kept_apart;
@@ -249,9 +250,17 @@ export async function renderHomeView(root, ctx) {
 
       <section class="section-block" aria-label="Explanations">
         <div class="explain-grid">
-          <article class="explain-card">
-            <h3>${escHtml(t("explain_why_title"))}</h3>
-            <p class="muted">${escHtml(t("explain_why_body"))}</p>
+          <article class="explain-card explain-wide">
+            <div class="explain-why-layout">
+              <div class="explain-why-prose">
+                <h3>${escHtml(t("explain_why_title"))}</h3>
+                <p class="muted">${escHtml(t("explain_why_body"))}</p>
+                <p class="lang-map-caption">${escHtml(t("lang_map_caption"))}</p>
+              </div>
+              <figure class="lang-map-box" id="chart-language-map" style="margin:0">
+                <p class="muted" style="margin:0;font-size:0.84rem">${escHtml(t("lang_map_loading"))}</p>
+              </figure>
+            </div>
           </article>
           <article class="explain-card">
             <h3>${escHtml(t("explain_proof_title"))}</h3>
@@ -337,6 +346,44 @@ export async function renderHomeView(root, ctx) {
   });
   renderContextChart(root.querySelector("#chart-context"), summary, t, lang);
   renderPrecisionChart(root.querySelector("#chart-precision"), summary, t, lang);
+
+  // Lazy-load language_map.json when scrolled near the "Why three languages matter" section
+  const langMapEl = root.querySelector("#chart-language-map");
+  if (langMapEl && loadLanguageMap) {
+    let langMapStarted = false;
+    const triggerLangMap = async () => {
+      if (langMapStarted) return;
+      langMapStarted = true;
+      try {
+        const langMapData = await loadLanguageMap();
+        if (document.body.contains(langMapEl)) {
+          renderLanguageRegionsMap(langMapEl, langMapData, t, lang);
+        }
+      } catch {
+        if (document.body.contains(langMapEl)) {
+          langMapEl.innerHTML = `<p class="muted" style="margin:0;font-size:0.84rem">${escHtml(t("lang_map_error"))}</p>`;
+        }
+      }
+    };
+    if ("IntersectionObserver" in window) {
+      const obs = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            obs.disconnect();
+            triggerLangMap();
+          }
+        },
+        { rootMargin: "250px 0px" }
+      );
+      obs.observe(langMapEl);
+      window.addEventListener("beforeprint", () => {
+        obs.disconnect();
+        triggerLangMap();
+      }, { once: true });
+    } else {
+      triggerLangMap();
+    }
+  }
 
   // Load corpus_map.json lazily (excluded from 300 KB initial bundle)
   const mapEl = root.querySelector("#chart-corpus-map");
