@@ -1,0 +1,135 @@
+{
+ "cantons": {
+  "BE": {
+   "second_html_acts": 711,
+   "second_html_diffs": 3,
+   "second_html_diffs_absent_in_primary": 2,
+   "second_html_diffs_also_in_primary": 1
+  },
+  "FR": {
+   "second_html_acts": 722,
+   "second_html_diffs": 1,
+   "second_html_diffs_absent_in_primary": 1,
+   "second_html_diffs_also_in_primary": 0,
+   "second_pdf_acts": 90,
+   "second_pdf_diffs": 654,
+   "second_pdf_diffs_primary_not_comparable": 654
+  },
+  "GR": {
+   "second_html_acts": 284,
+   "second_html_diffs": 1,
+   "second_html_diffs_absent_in_primary": 1,
+   "second_html_diffs_also_in_primary": 0,
+   "second_pdf_acts": 133,
+   "second_pdf_diffs": 246,
+   "second_pdf_diffs_absent_in_primary": 80,
+   "second_pdf_diffs_also_in_primary": 0,
+   "second_pdf_diffs_primary_not_comparable": 166
+  },
+  "VS": {
+   "second_html_acts": 367,
+   "second_html_diffs": 2,
+   "second_html_diffs_absent_in_primary": 2,
+   "second_html_diffs_also_in_primary": 0,
+   "second_pdf_acts": 324,
+   "second_pdf_diffs": 551,
+   "second_pdf_diffs_absent_in_primary": 436,
+   "second_pdf_diffs_also_in_primary": 0,
+   "second_pdf_diffs_primary_not_comparable": 115
+  }
+ },
+ "examples": {
+  "BE": [
+   [
+    "be/211.1",
+    "fr",
+    "de",
+    "repealed_live",
+    "art_174"
+   ]
+  ],
+  "FR": [
+   [
+    "fr/917.1",
+    "fr",
+    "de",
+    "repealed_live",
+    "art_160"
+   ]
+  ],
+  "GR": [
+   [
+    "gr/170.360",
+    "de",
+    "it",
+    "missing",
+    "art_1/let_e"
+   ],
+   [
+    "gr/170.420",
+    "de",
+    "it",
+    "missing",
+    "art_4/para_1"
+   ],
+   [
+    "gr/310.250",
+    "it",
+    "de",
+    "missing",
+    "art_10/let_3"
+   ],
+   [
+    "gr/370.120",
+    "it",
+    "de",
+    "missing",
+    "hd_1985"
+   ],
+   [
+    "gr/433.150",
+    "de",
+    "it",
+    "missing",
+    "hd_iv"
+   ]
+  ],
+  "VS": [
+   [
+    "vs/111.21",
+    "fr",
+    "de",
+    "missing",
+    "art_9/para_3/let_a"
+   ],
+   [
+    "vs/112.1",
+    "fr",
+    "de",
+    "missing",
+    "art_1"
+   ],
+   [
+    "vs/141.1",
+    "de",
+    "fr",
+    "missing",
+    "hd_kap_5"
+   ],
+   [
+    "vs/142.400",
+    "de",
+    "fr",
+    "missing",
+    "art_23"
+   ],
+   [
+    "vs/170.1",
+    "de",
+    "fr",
+    "missing",
+    "art_23/para_1"
+   ]
+  ]
+ }
+}
