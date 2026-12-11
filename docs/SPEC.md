@@ -287,3 +287,69 @@ footnote ("Gegenstandslose UeB.", "hat eine neue Fassung") stay `live`.
 - 21:55-23:00 parser stub rule made text-based (see CORRECTIONS.md); class `repealed_live` now means "stub without text in X, text in Y".
 - 22:30 link index includes consolidation abstracts without SR number.
 - 23:59 `ChLaw/Correct.lean` (hand-written, part of the default build) proves that `merge`/`cross` compute the set difference by key and the stub/text mismatches (`cross_spec`, `sel0_merge`..`sel3_merge`), and that `findE`/`linkStatus`/`linkReport` meet a plain `find?` specification on a checked index.
+
+## 8. Federal numbering consistency and duplicate designations (added 2026-12-11)
+
+Each language version of each act of the federal corpus (the 1,761 checked acts of `results/acts.csv`; de, fr
+and it each on its own) is checked against itself. Nothing here changes a number of sections 1-7.
+
+**8.1 Pipeline.** `tools/fedcons_extract.py` runs the parser's own walker (`parse_akn.Walker`, unchanged) over
+the cached XML and records every structural element in document order, *including* the repeats of an eId that
+the parser drops (SPEC 5.7), with the position of its nearest structural ancestor and, for articles, the heading
+text -> `.cache/fedcons/<actid>/<lang>.json` (the kept elements are byte-for-byte the parser's nodes; checked on
+all 5,283 files). `tools/fedcons_build.py` builds the sequences and groups, computes the findings, writes
+`ChLaw/FedConsistency/D/F00..F47.lean` (data), `C/F00..F47.lean` (one theorem per act and language), `All.lean`,
+and `results/fedcons/{findings.csv.gz,acts.csv,counts.json}`. `tools/check_fedcons.py` checks the CSV and
+counts against the claims; `tools/mutation_test_fedcons.sh` plants a wrong fact. Deterministic.
+
+**8.2 Kernel** (`ChLaw/FedConsistency/Basic.lean`, hand-written, core only). The numbering findings reuse the
+cantonal functions unchanged: `ChLaw.Consistency.checkAll` (each sequence read with a leading 0) and `jumps`
+(consecutive pairs `(x, y)` with `y ≠ x + 1`), specified by `jumps_spec`; `checkAll_spec` restates `checkAll`
+with `jumpsSpec`. New: `dups` (each element that already occurred earlier in its group; one pass with a
+running maximum, membership test only when the element is not above every earlier one), proved equal to the
+plain `dupsRef` for every list (`dups_spec`); `dupsAll` decodes group keys and codes through a names table.
+`report a = (checkAll a.seqs, dupsAll a.names a.des, dupsAll a.names a.eids)`. Generated theorem:
+`theorem a_<actid>_<lang>_ok : report D.Fk.a_<actid>_<lang> = (...) := by decide +kernel`.
+
+**8.3 Designations** (`tools/fedcons_desig.py`). An article designation (`Art.`, `Art`, `Artikel`, `Article`,
+`Articolo`, `§`; "Article premier", "1er" = 1; roman numerals read as numbers) is read into tokens
+`(number, letter, latin)`: letter suffix a=1 ... z=26, aa=27, ab=28 ... (SR 641.711 Art. 146aa-146ai); Latin
+suffix bis=1, ter=2, ... (nonies = novies, tredecies = terdecies). Connectors: ranges `–`, `-`, `−`, `bis`
+(de), `à` (fr), `a` (it); lists `und`, `et`, `e`, `,`. A range covers every designation in it ("Art. 130–142c" =
+130 ... 142, 142a ... 142c). When the heading starts with the rest of the designation (`<num>Art. 697l</num>
+<heading>e Art. 697m`, `Art. 80d` + `novies…`, `Art. 66` + `a– 66e`), the start of the heading is read with
+it. Dotted numbers ("Art. 13.11a") and unreadable designations are not a plain sequence: the whole article
+context is kept apart. Paragraph numbers: "1", "1bis", "2a" (one letter at most: "3te", "4et" are unreadable;
+the paragraph group is kept apart), ranges and lists as for articles; unnumbered paragraphs are skipped. List
+labels: letters (`a.`, `a)`, `abis.`, doubled `aa.`), numbers (`1.`, `2bis.`, `1a.`), roman numerals (a list
+starting `i` with a multi-letter roman label); any other label (bullets, `[tab]`, `1.1`, `A1`) makes the list
+not checkable (kept apart). Letters: a list (or the suffixes of one article number) that has `k` and no `j` is
+read in the alphabet without j (older acts: OR Art. 266i, 266k).
+
+**8.4 Sequences and groups.** Articles that sit inside another article (quoted amendments) are not in any
+sequence. An article's numbering context is its eId prefix (`""` = the main sequence, `disp_u1`, `annex_u1`,
+...); within it a new context starts where the context label changes and the designation is not after the
+previous one (Art. 1 again in final provisions). Per context: the article numbers in document order,
+consecutive repeats collapsed; per article number, the letter suffixes and the Latin suffixes (also after a
+letter: 66abis). Per element, the paragraph numbers of its paragraphs (and their suffixes). Per element, its
+lists: items under another list wrapper or after another structural child continue the list unless their label
+restarts it (a, 1, i) - Fedlex splits one list around a table into several wrappers. Groups for duplicates: the
+canonical designations of each article context, each paragraph group and each list; the last eId segment of
+every element under each eId prefix.
+
+**8.5 Classes** (never merged; each with its own precision). Numbering, per kind (article, article suffix,
+paragraph, paragraph suffix, label, label suffix): `_gap` (`y > x + 1`, `x > 0`), `_start` (`x = 0`, `y > 1`),
+`_order` (`y ≤ x`). Duplicates: `dup_article`, `dup_paragraph`, `dup_label` (a designation twice in one group);
+`dup_eid` (one eId on two elements in the same context); `dup_eid_restart` (one eId in two contexts - body and
+final provisions or annex - where the numbering legitimately restarts: kept apart); `dup_eid_generated` (a
+generated eId such as `lbl_tab` or `*_uN`: kept apart). Main figure: context `body` only (the context of the
+element at the right of the jump, or of the group's element); preambles, transitional/final provisions,
+amending provisions and annexes are counted apart. A finding is *language-specific* when the same finding (same
+key and values) is not in all three languages; a language-specific gap whose missing eId is an existing
+`missing` entry (results/faults_structure.csv.gz, absent in this language, present in another) references that
+entry (`missing_ref`) and is not a new cross-language difference. Precision: council of three blind seats on
+the body findings (`tools/council_fedcons.py`, seed 20261211, all members up to 60, else 60), threshold 90 %
+(section 4).
+
+**8.6 Trust boundaries.** As for the other layers: the kernel proves the lists from the generated sequences
+and groups; which designations enter them (8.3, 8.4) is decided in Python, not by the kernel.
