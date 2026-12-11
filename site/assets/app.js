@@ -287,6 +287,7 @@ async function routeNow() {
     t,
     navigate,
     loadCorpusMap: () => fetchJson("./data/corpus_map.json"),
+    loadLanguageMap: () => fetchJson("./data/language_map.json"),
     loadChapter: (ch) => fetchJson(`./data/chapters/sr_${encodeURIComponent(ch)}.json`),
     loadHeadlineFindings: () => fetchJson("./data/findings_headline.json"),
     loadKeptApartChapter: (ch) => fetchJson(`./data/kept_apart/sr_${encodeURIComponent(ch)}.json`),

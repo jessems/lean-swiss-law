@@ -873,3 +873,120 @@ export function renderPrecisionChart(mount, summary, t, lang) {
     t
   );
 }
+
+// ---------------------------------------------------------------------------
+// 7. Swiss Language Regions Illustrative Map (hand-written SVG, BFS ThemaKart)
+// ---------------------------------------------------------------------------
+export function renderLanguageRegionsMap(mount, mapData, t, lang) {
+  const regions = mapData.regions || [];
+  const year = mapData.population_year || 2025;
+  const totalPop = mapData.population_total || 0;
+
+  const colorVar = {
+    de: "var(--map-de)",
+    fr: "var(--map-fr)",
+    it: "var(--map-it)",
+    rm: "var(--map-rm)",
+  };
+
+  function fmtPct(pct) {
+    const loc = lang === "de" ? "de-CH" : lang === "fr" ? "fr-CH" : lang === "it" ? "it-CH" : "en-US";
+    const num = new Intl.NumberFormat(loc, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(pct);
+    return lang === "fr" ? `${num} %` : `${num}%`;
+  }
+
+  const pathsSvg = regions
+    .map((r) => {
+      const label = t(`lang_map_${r.id}`);
+      const shareStr = fmtPct(r.share_pct);
+      return `<path class="lang-map-region" data-lang="${escHtml(r.id)}" d="${escHtml(r.d)}" fill="${colorVar[r.id] || "var(--cb-slate)"}" fill-rule="evenodd"><title>${escHtml(label)} (${escHtml(shareStr)})</title></path>`;
+    })
+    .join("");
+
+  const lakesSvg = mapData.lakes_d
+    ? `<path class="lang-map-lakes" d="${escHtml(mapData.lakes_d)}" fill-rule="evenodd" aria-hidden="true" />`
+    : "";
+
+  const altParts = regions.map((r) => `${t(`lang_map_${r.id}`)}: ${fmtPct(r.share_pct)}`);
+  const altText = `${t("lang_map_title")} (${altParts.join(", ")}).`;
+
+  const legendItems = regions
+    .map((r) => {
+      const label = t(`lang_map_${r.id}`);
+      return `<span class="lang-map-legend-item" data-lang="${escHtml(r.id)}"><span class="legend-swatch" style="background:${colorVar[r.id] || "var(--cb-slate)"}"></span>${escHtml(label)}</span>`;
+    })
+    .join("");
+
+  const tableRows = regions
+    .map((r) => {
+      const label = t(`lang_map_${r.id}`);
+      const status = r.id === "rm" ? t("lang_map_status_rm") : t("lang_map_status_official");
+      return `<tr>
+        <td><span class="legend-swatch" style="background:${colorVar[r.id] || "var(--cb-slate)"}"></span><strong>${escHtml(label)}</strong></td>
+        <td class="num">${escHtml(fmtNum(r.population, lang))}</td>
+        <td class="num">${escHtml(fmtPct(r.share_pct))}</td>
+        <td>${escHtml(status)}</td>
+      </tr>`;
+    })
+    .join("");
+
+  mount.innerHTML = `
+    <div class="lang-map-head">
+      <h4 class="lang-map-title">${escHtml(t("lang_map_title"))}</h4>
+      <button type="button" class="btn btn-sm js-toggle" aria-pressed="false">${escHtml(t("show_as_table"))}</button>
+    </div>
+    <div class="js-chart">
+      <div class="lang-map-svg-wrap">
+        <svg class="lang-map-svg" viewBox="${escHtml(mapData.viewBox || "0 0 600 390")}" role="img" aria-label="${escHtml(altText)}">
+          <desc>${escHtml(altText)}</desc>
+          <g class="lang-map-regions">${pathsSvg}</g>
+          ${lakesSvg}
+        </svg>
+      </div>
+      <div class="lang-map-legend" aria-label="${escHtml(t("lang_map_title"))}">${legendItems}</div>
+    </div>
+    <div class="table-wrap lang-map-table-wrap js-table" hidden>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>${escHtml(t("lang_map_col_region"))}</th>
+            <th class="num">${escHtml(t("lang_map_col_pop", { year }))}</th>
+            <th class="num">${escHtml(t("lang_map_col_share"))}</th>
+            <th>${escHtml(t("lang_map_col_status"))}</th>
+          </tr>
+        </thead>
+        <tbody>${tableRows}</tbody>
+      </table>
+      <p class="faint" style="font-size:0.74rem;padding:0.45rem 0.55rem;margin:0">${escHtml(t("lang_map_table_note", { year, total: fmtNum(totalPop, lang) }))}</p>
+    </div>
+    <p class="lang-map-source">${escHtml(t("lang_map_source", { year }))}</p>`;
+
+  const svgEl = mount.querySelector(".lang-map-svg");
+  const regionEls = mount.querySelectorAll(".lang-map-region");
+  const legendEls = mount.querySelectorAll(".lang-map-legend-item");
+
+  function setHighlight(code) {
+    if (!svgEl) return;
+    svgEl.classList.toggle("has-highlight", Boolean(code));
+    regionEls.forEach((el) => el.classList.toggle("is-active", el.dataset.lang === code));
+    legendEls.forEach((el) => el.classList.toggle("is-active", el.dataset.lang === code));
+  }
+
+  regionEls.forEach((el) => {
+    el.addEventListener("mouseenter", () => setHighlight(el.dataset.lang));
+    el.addEventListener("mouseleave", () => setHighlight(""));
+  });
+  legendEls.forEach((el) => {
+    el.addEventListener("mouseenter", () => setHighlight(el.dataset.lang));
+    el.addEventListener("mouseleave", () => setHighlight(""));
+  });
+
+  bindTableToggle(
+    mount,
+    mount.querySelector(".js-chart"),
+    mount.querySelector(".js-table"),
+    mount.querySelector(".js-toggle"),
+    t
+  );
+}
+
