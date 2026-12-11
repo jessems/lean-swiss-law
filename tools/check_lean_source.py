@@ -9,7 +9,7 @@ contain words like "extern"). Fails on any of:
     native code run by the compiler instead of the kernel);
   - implemented_by, extern, unsafe, opaque, partial (escape hatches that skip checking);
   - `set_option` other than maxRecDepth / maxHeartbeats, and skipKernelTC (kernel bypass);
-  - in ChLaw/C/*.lean, ChLaw/Cantons/C/*.lean and ChLaw/Index.lean: any `theorem`, `lemma` or `example` that
+  - in ChLaw/C/*.lean, ChLaw/Cantons/C/*.lean, ChLaw/Consistency/C/*.lean and ChLaw/Index.lean: any `theorem`, `lemma` or `example` that
     is not one line ending `:= by decide +kernel`. `lemma` and `example` are not allowed there at all.
 Also scans lakefile.toml for skipKernelTC. `noncomputable` (ChLaw/Basic.lean) is allowed.
 """
@@ -67,7 +67,7 @@ def code_only(src):
 def is_check_module(rel):
     """Generated check modules: the federal ChLaw/C/*.lean, the cantonal ChLaw/Cantons/C/*.lean, ChLaw/Index.lean."""
     rel = rel.replace(os.sep, "/")
-    return rel.startswith(("ChLaw/C/", "ChLaw/Cantons/C/")) or rel == "ChLaw/Index.lean"
+    return rel.startswith(("ChLaw/C/", "ChLaw/Cantons/C/", "ChLaw/Consistency/C/")) or rel == "ChLaw/Index.lean"
 
 
 def lean_files(root):

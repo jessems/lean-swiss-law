@@ -1,6 +1,6 @@
 name = "lean-swiss-law"
 version = "0.1.0"
-defaultTargets = ["ChLaw", "ChLawCantons"]
+defaultTargets = ["ChLaw", "ChLawCantons", "ChLawConsistency"]
 
 [[lean_lib]]
 name = "ChLaw"
@@ -8,3 +8,7 @@ name = "ChLaw"
 [[lean_lib]]
 name = "ChLawCantons"
 roots = ["ChLaw.Cantons.All"]
+
+[[lean_lib]]
+name = "ChLawConsistency"
+roots = ["ChLaw.Consistency.All"]

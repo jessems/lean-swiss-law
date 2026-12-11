@@ -1,0 +1,164 @@
+{
+ "cantons": {
+  "AG/de": {
+   "acts": 401,
+   "acts_with_findings": 5,
+   "article_gap": 1,
+   "articles": 9619,
+   "label_gap": 2,
+   "paragraph_gap": 2,
+   "pdf_derived_skipped": 60
+  },
+  "AR/de": {
+   "acts": 266,
+   "acts_with_findings": 9,
+   "articles": 6252,
+   "label_gap": 12,
+   "pdf_derived_skipped": 60
+  },
+  "BE/de": {
+   "acts": 720,
+   "acts_with_findings": 33,
+   "articles": 11974,
+   "label_gap": 53,
+   "paragraph_gap": 1
+  },
+  "BE/fr": {
+   "acts": 638,
+   "acts_with_findings": 31,
+   "articles": 10791,
+   "label_gap": 52
+  },
+  "BL/de": {
+   "acts": 859,
+   "acts_with_findings": 15,
+   "article_gap": 8,
+   "articles": 14795,
+   "label_gap": 7,
+   "paragraph_gap": 4
+  },
+  "BS/de": {
+   "acts": 1065,
+   "acts_with_findings": 15,
+   "article_gap": 2,
+   "articles": 16310,
+   "label_gap": 10,
+   "paragraph_gap": 5,
+   "pdf_derived_skipped": 2
+  },
+  "FR/de": {
+   "acts": 707,
+   "acts_with_findings": 1,
+   "articles": 16181,
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 92
+  },
+  "FR/fr": {
+   "acts": 707,
+   "acts_with_findings": 1,
+   "articles": 16181,
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 92
+  },
+  "GL/de": {
+   "acts": 470,
+   "acts_with_findings": 12,
+   "articles": 9352,
+   "label_gap": 14,
+   "paragraph_gap": 2,
+   "pdf_derived_skipped": 7
+  },
+  "GR/de": {
+   "acts": 361,
+   "acts_with_findings": 2,
+   "articles": 8785,
+   "label_gap": 3,
+   "pdf_derived_skipped": 50
+  },
+  "GR/it": {
+   "acts": 361,
+   "acts_with_findings": 2,
+   "articles": 8785,
+   "label_gap": 3,
+   "pdf_derived_skipped": 50
+  },
+  "LU/de": {
+   "acts": 583,
+   "acts_with_findings": 17,
+   "article_order": 1,
+   "articles": 12467,
+   "label_gap": 17,
+   "paragraph_gap": 5,
+   "pdf_derived_skipped": 38
+  },
+  "SG/de": {
+   "acts": 719,
+   "acts_with_findings": 7,
+   "article_gap": 3,
+   "articles": 13792,
+   "label_gap": 3,
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 10
+  },
+  "SO/de": {
+   "acts": 416,
+   "acts_with_findings": 7,
+   "article_gap": 1,
+   "article_order": 1,
+   "articles": 9858,
+   "label_gap": 5,
+   "pdf_derived_skipped": 138
+  },
+  "TG/de": {
+   "acts": 456,
+   "acts_with_findings": 10,
+   "article_gap": 3,
+   "articles": 10371,
+   "label_gap": 6,
+   "paragraph_gap": 5,
+   "pdf_derived_skipped": 1
+  },
+  "VS/de": {
+   "acts": 680,
+   "acts_with_findings": 11,
+   "article_gap": 2,
+   "articles": 12362,
+   "label_gap": 3,
+   "paragraph_gap": 6
+  },
+  "VS/fr": {
+   "acts": 664,
+   "acts_with_findings": 11,
+   "article_gap": 2,
+   "articles": 12115,
+   "label_gap": 3,
+   "paragraph_gap": 6
+  },
+  "ZG/de": {
+   "acts": 628,
+   "acts_with_findings": 10,
+   "article_gap": 3,
+   "article_order": 1,
+   "articles": 8636,
+   "label_gap": 4,
+   "paragraph_gap": 3,
+   "pdf_derived_skipped": 60
+  }
+ },
+ "not_checkable": {
+  "AI": "PDF-derived text only in the source",
+  "GE": "format not read yet",
+  "JU": "PDF-derived text only in the source",
+  "NE": "format not read yet",
+  "NW": "PDF-derived text only in the source",
+  "OW": "PDF-derived text only in the source",
+  "SH": "PDF-derived text only in the source",
+  "SZ": "PDF-derived text only in the source",
+  "TI": "PDF-derived text only in the source",
+  "UR": "PDF-derived text only in the source",
+  "VD": "PDF-derived text only in the source",
+  "ZH": "format not read yet"
+ },
+ "theorems": 10701,
+ "total_findings": 267
+}
