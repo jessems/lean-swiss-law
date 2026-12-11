@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b06",
+  "votes": [
+    {"item": 126, "vote": "artefact", "why": "Text cites the repealed 2007 VIntA; program missed date after '(VIntA)' and resolved to 2018 VIntA."},
+    {"item": 127, "vote": "real", "why": "Leftover reference to Art. 265 Abs. 3 ZGB (SR 210), removed in the 2018 adoption reform."},
+    {"item": 128, "vote": "real", "why": "Cites Art. 5 FZA (SR 0.142.112.681), an in-force international treaty outside the corpus."},
+    {"item": 129, "vote": "real", "why": "Cites Art. 38 HEsÜ (SR 0.211.232.1), an in-force international treaty outside the corpus."},
+    {"item": 130, "vote": "real", "why": "Cites federal DSG (SR 235.1), which is in force and outside the local federal text corpus."},
+    {"item": 131, "vote": "real", "why": "Explicitly cites federal DSG (SR 235.1), in force and outside the local text corpus."},
+    {"item": 132, "vote": "real", "why": "Explicitly cites the 2020 federal DSG (SR 235.1), in force and outside the local text corpus."},
+    {"item": 133, "vote": "real", "why": "Explicitly cites Art. 13 of the 2020 federal DSG (SR 235.1), outside the local text corpus."},
+    {"item": 134, "vote": "real", "why": "Cites Art. 6 Ziff. 1 EMRK (SR 0.101), an in-force international treaty outside the corpus."},
+    {"item": 135, "vote": "real", "why": "Cites Art. 6 Ziff. 1 EMRK (SR 0.101), an in-force international treaty outside the corpus."},
+    {"item": 136, "vote": "real", "why": "Explicitly cites SR 0.814.01 (UNFCCC), an in-force treaty outside the corpus."},
+    {"item": 137, "vote": "real", "why": "Explicitly cites SR 0.814.021 (Montreal Protocol), an in-force treaty outside the corpus."},
+    {"item": 138, "vote": "real", "why": "Explicitly cites SR 0.814.32 (CLRTAP), an in-force treaty outside the corpus."},
+    {"item": 139, "vote": "real", "why": "Explicitly cites SR 0.822.719.9 (ILO Convention 98), an in-force treaty outside the corpus."},
+    {"item": 140, "vote": "real", "why": "Cites Art. 6 EMRK (SR 0.101), an in-force international treaty outside the corpus."},
+    {"item": 141, "vote": "real", "why": "Cites federal DSG (SR 235.1), which is in force and outside the local text corpus."},
+    {"item": 142, "vote": "real", "why": "Cites Art. 6 Ziff. 1 EMRK (SR 0.101), an in-force international treaty outside the corpus."},
+    {"item": 143, "vote": "real", "why": "Cites the 1852 railway treaty with Baden (SR 0.742.140.313.61), an in-force treaty outside the corpus."},
+    {"item": 144, "vote": "real", "why": "Cites Annex I Art. 4 FZA (SR 0.142.112.681), an in-force international treaty outside the corpus."},
+    {"item": 145, "vote": "real", "why": "Cites federal DSG (SR 235.1), which is in force and outside the local text corpus."},
+    {"item": 146, "vote": "real", "why": "Cites Art. 39 Ziff. 1 LugÜ (SR 0.275.12), an in-force international treaty outside the corpus."},
+    {"item": 147, "vote": "real", "why": "Cites Art. 53 and 54 LugÜ (SR 0.275.12), an in-force international treaty outside the corpus."},
+    {"item": 148, "vote": "real", "why": "Explicitly cites SR 0.822.728.2 (ILO Convention 182), an in-force treaty outside the corpus."},
+    {"item": 149, "vote": "real", "why": "Explicitly cites federal DSG (SR 235.1), in force and outside the local text corpus."},
+    {"item": 150, "vote": "real", "why": "Explicitly cites SR 0.814.021 (Montreal Protocol), an in-force treaty outside the corpus."}
+  ]
+}

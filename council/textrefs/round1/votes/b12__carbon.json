@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b12",
+  "votes": [
+    {"item": 276, "vote": "artefact", "why": "Cites Valais's cantonal agriculture act of 28 September 1993, not the 1998 federal LAgr (SR 910.1)."},
+    {"item": 277, "vote": "real", "why": "Range Art. 7-9 OTerm (SR 910.91) includes Art. 7, which is repealed."},
+    {"item": 278, "vote": "real", "why": "Leftover reference to Art. 6 al. 2-3 LPart (SR 211.231), repealed in 2022."},
+    {"item": 279, "vote": "real", "why": "Cites Art. 53 al. 3 OASA (SR 142.201), which no longer exists in Art. 53."},
+    {"item": 280, "vote": "real", "why": "Leftover undated reference to Art. 31ter of the 1874 Constitution, absent in current Cst. (SR 101)."},
+    {"item": 281, "vote": "real", "why": "Leftover reference to Art. 50e al. 3 LAVS (SR 831.10), repealed in 2022."},
+    {"item": 282, "vote": "real", "why": "Range Art. 875-883 CC (SR 210) includes Art. 876-883, repealed in 2012."},
+    {"item": 283, "vote": "real", "why": "Leftover reference to Art. 142 CC (SR 210), repealed and absent from current CC."},
+    {"item": 284, "vote": "artefact", "why": "Text explicitly cites the repealed 1931 LSEE; program resolved reused RS 142.20 to the 2005 LEI."},
+    {"item": 285, "vote": "artefact", "why": "Art. 72a-72c LPP exist and are in force; case-sensitive lookup missed Geneva's uppercase '72A à 72C'."},
+    {"item": 286, "vote": "real", "why": "Text cites Art. 3a let. a LETC (SR 946.51), which does not exist in LETC."},
+    {"item": 287, "vote": "real", "why": "Text cites Art. 3a let. c LETC (SR 946.51), which does not exist in LETC."},
+    {"item": 288, "vote": "real", "why": "Leftover reference to Art. 24e LMSI (SR 120), repealed as part of Art. 24d-24e."},
+    {"item": 289, "vote": "real", "why": "Leftover reference to Art. 13 LAMal (SR 832.10), repealed when LSAMal entered into force."},
+    {"item": 290, "vote": "real", "why": "Leftover reference to Art. 111c al. 2 of the 1910 ORF, absent in 2011 ORF (SR 211.432.1)."},
+    {"item": 291, "vote": "real", "why": "Leftover reference to Art. 111m of the 1910 ORF, absent in 2011 ORF (SR 211.432.1)."},
+    {"item": 292, "vote": "real", "why": "Leftover reference to Art. 106a and 111l of the 1910 ORF, absent in 2011 ORF (SR 211.432.1)."},
+    {"item": 293, "vote": "real", "why": "Leftover reference to Art. 38 CP (SR 311.0), repealed in the 2018 sanctions reform."},
+    {"item": 294, "vote": "real", "why": "Leftover reference to Art. 368 CP (SR 311.0), repealed and absent from current CP."},
+    {"item": 295, "vote": "artefact", "why": "Cites Vaud's cantonal Loi sur les finances (BLV 611.01), not the federal LFC (SR 611.0)."},
+    {"item": 296, "vote": "artefact", "why": "Excerpt cites OPC-AVS/AI (SR 831.301); program truncated at dash and resolved to SR 281.41."},
+    {"item": 297, "vote": "artefact", "why": "Excerpt cites OPC-AVS/AI (SR 831.301); program truncated at dash and resolved to SR 281.41."},
+    {"item": 298, "vote": "artefact", "why": "Excerpt cites OPC-AVS/AI (SR 831.301); program truncated at dash and resolved to SR 281.41."},
+    {"item": 299, "vote": "real", "why": "Leftover reference to Art. 27 al. 1 OMAS (SR 914.11), repealed with Section 2 of OMAS."},
+    {"item": 300, "vote": "artefact", "why": "Excerpt explicitly cites 'Cst. cant' (Valais Cantonal Constitution), wrongly resolved to Federal Constitution (SR 101)."}
+  ]
+}

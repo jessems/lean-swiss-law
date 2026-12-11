@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b21",
+  "votes": [
+    {
+      "item": 501,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 40 of SGF 481.0.11) repealing the 1993 Library Regulation (481.2.11) on 2026-10-01."
+    },
+    {
+      "item": 502,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 40 of SGF 481.0.11) repealing the 1993 Art and History Museum Regulation on 2026-10-01."
+    },
+    {
+      "item": 503,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 40 of SGF 481.0.11) repealing the 1993 Natural History Museum Regulation on 2026-10-01."
+    },
+    {
+      "item": 504,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 40 of SGF 481.0.11) repealing the 2004 Conservatory Ordinance (481.4.11) on 2026-10-01."
+    },
+    {
+      "item": 505,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2004 Conservatory Ordinance (SGF 481.4.11), repealed on 2026-10-01."
+    },
+    {
+      "item": 506,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2004 Conservatory Ordinance (SGF 481.4.11), repealed on 2026-10-01."
+    },
+    {
+      "item": 507,
+      "vote": "real",
+      "why": "States Art. 67 of the 2004 Conservatory Ordinance remains in force, though 481.4.11 was repealed on 2026-10-01."
+    },
+    {
+      "item": 508,
+      "vote": "real",
+      "why": "Declares Arts. 63-67 of the 2004 Conservatory Ordinance (SGF 481.4.11) applicable, repealed on 2026-10-01."
+    },
+    {
+      "item": 509,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2010 civil protection training ordinance (SGF 52.22), repealed on 2026-10-01."
+    },
+    {
+      "item": 510,
+      "vote": "artefact",
+      "why": "Cites 2011 Faculty of Humanities study regulations, wrongly resolved to Mediation Certificate regulations (SRL 540f)."
+    },
+    {
+      "item": 511,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 512,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 513,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 514,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 515,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 516,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 517,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 518,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 519,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 520,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 521,
+      "vote": "real",
+      "why": "Ingress cites Obwalden's 1994 Building Ordinance (GDB 710.11), repealed on 2026-03-01."
+    },
+    {
+      "item": 522,
+      "vote": "artefact",
+      "why": "Cites Solothurn's 1997 Premium Reduction Ordinance (VO PV), wrongly resolved to the 2013 parameters regulation (832.213)."
+    },
+    {
+      "item": 523,
+      "vote": "artefact",
+      "why": "Cites Solothurn's 1997 Premium Reduction Ordinance (VO PV), wrongly resolved to the 2013 parameters regulation (832.213)."
+    },
+    {
+      "item": 524,
+      "vote": "artefact",
+      "why": "Cites Solothurn's 1997 Premium Reduction Ordinance (VO PV), wrongly resolved to the 2013 parameters regulation (832.213)."
+    },
+    {
+      "item": 525,
+      "vote": "real",
+      "why": "Cites Bern's 2018 ICT Ordinance (OTIC/ICTV, BSG 152.042), repealed on 2023-03-01."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b14",
+  "votes": [
+    {
+      "item": 326,
+      "vote": "real",
+      "why": "Art. 41 LAI (SR 831.20) was repealed on 2003-01-01."
+    },
+    {
+      "item": 327,
+      "vote": "real",
+      "why": "Art. 26 cpv. 4 LAI (SR 831.20) was repealed on 2022-01-01."
+    },
+    {
+      "item": 328,
+      "vote": "real",
+      "why": "Art. 106 LAMal (SR 832.10) was repealed on 2015-01-01."
+    },
+    {
+      "item": 329,
+      "vote": "real",
+      "why": "Art. 102 LAINF (SR 832.20) was repealed on 2003-01-01 by LPGA."
+    },
+    {
+      "item": 330,
+      "vote": "real",
+      "why": "Art. 113 LAINF (SR 832.20) was repealed on 2017-01-01."
+    },
+    {
+      "item": 331,
+      "vote": "real",
+      "why": "Art. 63 cpv. 4 LAVS (SR 831.10) was repealed on 2024-01-01."
+    },
+    {
+      "item": 332,
+      "vote": "real",
+      "why": "Art. 71 LADI (SR 837.0) was repealed on 2003-07-01."
+    },
+    {
+      "item": 333,
+      "vote": "artefact",
+      "why": "LIG here is Graubuenden's cantonal tax law (Legge sulle imposte), misresolved to federal Genetic Engineering Act."
+    },
+    {
+      "item": 334,
+      "vote": "artefact",
+      "why": "LIG here is Graubuenden's cantonal tax law (Legge sulle imposte), misresolved to federal Genetic Engineering Act."
+    },
+    {
+      "item": 335,
+      "vote": "real",
+      "why": "Art. 41bis from the old 1892 Graubuenden Constitution is absent in the current 2003 Constitution (SR 131.226)."
+    },
+    {
+      "item": 336,
+      "vote": "artefact",
+      "why": "LCP here is Ticino's cantonal pension fund law (Legge sulla Cassa pensioni), misresolved to federal Hunting Act."
+    },
+    {
+      "item": 337,
+      "vote": "real",
+      "why": "Art. 36 cpv. 3 CP (conversion into community service) was repealed in 2018 and is absent."
+    },
+    {
+      "item": 338,
+      "vote": "real",
+      "why": "Art. 51-53 LEspr (SR 711) were repealed in the 2021 expropriation act revision."
+    },
+    {
+      "item": 339,
+      "vote": "real",
+      "why": "Text cites Art. 321a CP (SR 311.0), which does not exist in the Penal Code."
+    },
+    {
+      "item": 340,
+      "vote": "real",
+      "why": "Art. 106c LAMal (SR 832.10) was repealed into collapsed stub art_106_a_106_c."
+    },
+    {
+      "item": 341,
+      "vote": "real",
+      "why": "Art. 108 LAINF (SR 832.20) on Federal Council approval was later repealed and is absent."
+    },
+    {
+      "item": 342,
+      "vote": "real",
+      "why": "Art. 105-108 LAINF (SR 832.20) were repealed by LPGA and are absent."
+    },
+    {
+      "item": 343,
+      "vote": "real",
+      "why": "Cites Dublin Association Agreement (SR 0.142.392.68), an international treaty outside the corpus."
+    },
+    {
+      "item": 344,
+      "vote": "real",
+      "why": "Cites Art. 8 ECHR (SR 0.101), an international convention outside the corpus."
+    },
+    {
+      "item": 345,
+      "vote": "real",
+      "why": "Cites Art. 6 ECHR (SR 0.101), an international convention outside the corpus."
+    },
+    {
+      "item": 346,
+      "vote": "real",
+      "why": "Cites 2015 Goods Transport Act (LTM, SR 742.41), repealed on 2026-01-01."
+    },
+    {
+      "item": 347,
+      "vote": "real",
+      "why": "Art. 39 cpv. 1 OPT (SR 700.1) was repealed on 2026-01-01."
+    },
+    {
+      "item": 348,
+      "vote": "legit",
+      "why": "Deliberately cites the repealed 2012 parish decree in its frozen historical state ('Stand 31.12.2019')."
+    },
+    {
+      "item": 349,
+      "vote": "legit",
+      "why": "Deliberately cites the repealed 2012 parish decree in its frozen historical state ('Stand 31.12.2019')."
+    },
+    {
+      "item": 350,
+      "vote": "legit",
+      "why": "Provision explicitly orders removing BSG 439.25 from the systematic collection on 2018-12-31."
+    }
+  ]
+}

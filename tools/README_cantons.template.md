@@ -31,6 +31,34 @@ A second check works for every canton, including those with one official languag
 
 The precision below is for the cantons read from the rendering; "same in the official text" means the canton's official structured text on its portal shows the same jump. Cantons read from their official portal show the official text itself; the readers were checked by hand on samples, and every reading rule that a sample showed to be wrong was fixed (CORRECTIONS.md). A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
 
+### Text checks: impossible dates and references (one language at a time)
+
+Three more checks read the text of the same {{tc.act_versions}} act versions as the numbering check, from the same sources and caches. Each finding is a fact about the text as rendered by the named source; only a finding confirmed on the canton's official portal (or read from it) is called a fact about the official text. Precision of the reference checks was judged by AI language models ({{derived.seats}}), not by lawyers.
+
+**Official status of the citing acts.** benjamin-arfa/swiss-law marks repealed acts only partly (`is_active`, rarely with a date). The official status (in force, or repealed with its date) was read for {{derived.st_cantons}} cantons: for {{derived.st_lexwork}} cantons from the LexWork portal's own index of acts with repealed acts shown (one request per canton) and the record of each repealed act (its repeal date); for Geneva, Vaud and Ticino from the official page or index already read (status of acts in force only, no dates). Of {{derived.st_compared}} acts present in both, the rendering lists {{derived.st_disagree_inforce}} as in force that the official source lists as repealed, and {{derived.st_disagree_repealed}} as repealed that it lists as in force. {{derived.st_checked_not_in_force}} of the checked act versions are not in force according to the official source (or were not found in its index); findings in them are kept in a class of their own and never counted with the others.
+
+{{> status_table}}
+
+**Check 1: impossible calendar dates.** Every date written with a month name ("31. Juni 2004", "1er mars", "29 febbraio 1900") is read as day, month and year; the kernel decides whether it exists (`ChLaw/Dates/Basic.lean`: `validDate`, Gregorian leap years, specified for all inputs by `validDate_iff`; `invalid_spec`), and for each act version a theorem states the exact list of impossible dates ({{tc.lean.dates}} theorems, federal acts included). Dates in footnotes and editorial notes, and dates inside the cited title of another act, are separate classes. {{tc.dates.total.dates}} dates were read in the cantonal acts; **{{tc.dates.impossible}}** do not exist, and {{tc.dates.portal_same}} of {{tc.dates.portal_judged}} are the same in the official text ({{tc.dates.precision}} %, 95 % interval {{tc.dates.wilson_low}}–{{tc.dates.wilson_high}} %; published as {{tc.dates.published_as}}). The same check on the federal corpus ({{tc.dates.federal.acts}} acts in three languages, {{tc.dates.federal.dates}} dates) finds {{tc.dates.federal.impossible}} impossible dates, reported separately and never added to a cantonal number.
+
+{{> dates_items}}
+
+{{> dates_table}}
+
+**Check 2: references to federal acts.** Citations such as "Art. 682 Abs. 3 ZGB", "art. 41 al. 1 let. a LAVS", "Bundesgesetz vom 20. Dezember 1946 über die AHV" or "SR 832.10" are found with the federal Tier B grammar and resolved against the whole Fedlex index, repealed acts included (titles, short titles and repeal dates from Fedlex). A name, abbreviation or SR number shared by several federal acts is decided by a date written after it, else by the act in force; one that is also the abbreviation, name or collection number of an act of the citing canton is left unresolved. For each act version the kernel proves the exact list of references whose target act is not in force or outside the corpus, or whose cited provision is absent or a repealed stub in the current federal text (`ChLaw/Refs/Basic.lean`: `refStatus`, `refReport`; `refStatus_eq_spec` for all inputs; the federal index and trees are those of the federal layer). {{derived.fr_refs}} references were found, {{derived.fr_resolved}} resolved ({{derived.fr_ok}} to a provision or act in force) and {{derived.fr_unresolved}} left unresolved. Age of breakage (snapshot {{tc.fedrefs.snapshot}}): {{> fedrefs_age}}.
+
+{{> fedrefs_table}}
+
+{{> fedrefs_precision}}
+
+**Check 3: references to acts of the same canton.** References by collection number ("BSG 661.11", "SG 371.100", "SRL Nr. 2"), by dated title ("Gesetz vom 18. Mai 2011 über ...", resolved by the enactment date and the words of the title) and by abbreviation after an article ("§ 5 EG ZGB") are resolved against the canton's official index; the kernel checks each against that index with the federal link-status function (`linkStatus`, `linkReport`; per canton an index module with `indexOk` proved). {{derived.cr_cantons}} cantons were checked; {{derived.cr_not_checkable}} are not checkable (see the table). {{derived.cr_refs}} references were found, {{derived.cr_resolved}} resolved ({{derived.cr_ok}} to an act in force) and {{derived.cr_unresolved}} left unresolved. Age of breakage: {{> canrefs_age}}.
+
+{{> canrefs_table}}
+
+{{> canrefs_precision}}
+
+A class is published as findings only at 90 % or more measured precision and with at least 10 members (the rule of the numbering check); the others are unverified candidates, with the measured figure. Classes are never merged. The tables give the second council round: a first round on earlier rules showed systematic resolver errors (for example the 2019 public-procurement agreement IVöB/AIMP read as its 1994 predecessor in the SR, a bare "ordinanza" read as an act title); the rules were changed, the first round is kept in `council/textrefs/round1/` and every change is in CORRECTIONS.md. A reference in a provision that repeals or amends the cited act, in a footnote or editorial note, or in an act that is not officially in force, is kept apart and never published as a finding. Lists: `results/cantons/dates/findings.csv`, `results/cantons/fedrefs/findings.csv`, `results/cantons/canrefs/findings.csv` (and `refs.csv.gz` with every reference), `results/cantons/status/`.
+
 ### Version drift between the two renderings
 
 {{> drift_table}}

@@ -1,0 +1,530 @@
+{
+ "batch": "b14",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "800.93",
+   "lang": "fr",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "RS 235.11",
+   "excerpt": "Ordonnance du 31.08.2022 sur la protection des données, RS 235.11",
+   "resolved_to": {
+    "sr": "235.11",
+    "title": "Ordonnance du 31 août 2022 sur la protection des données (OPDo)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 326
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "800.93",
+   "lang": "fr",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "RS 235.13",
+   "excerpt": "Ordonnance du 31.08.2022 sur les certifications en matière de protection des données, RS 235.13",
+   "resolved_to": {
+    "sr": "235.13",
+    "title": "Ordonnance du 31 août 2022 sur les certifications en matière de protection des données (OCPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 327
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "810.03.1",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 328
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "810.03.1",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 329
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "810.03.1",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 330
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "814.31.1.2",
+   "lang": "fr",
+   "where": "Art. 22",
+   "context": "body",
+   "citation": "RS 0.741.621",
+   "excerpt": "Accord européen du 30.09.1957 relatif au transport international des marchandises dangereuses par route (RS 0.741.621)",
+   "resolved_to": {
+    "sr": "0.741.621",
+    "title": "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 331
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.43",
+   "lang": "fr",
+   "where": "Art. 35",
+   "context": "body",
+   "citation": "RS 0.107",
+   "excerpt": "Convention du 20.11.1989 relative aux droits de l'enfant, RS 0.107",
+   "resolved_to": {
+    "sr": "0.107",
+    "title": "Convention du 20 novembre 1989 relative aux droits de l'enfant",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 332
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "935.97",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "La législation de la Confédération sur la protection des données (LPD, RS 235.1 et ordonnances d'exécution)[G] s'applique par analogie à la protection des données.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 333
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "935.97",
+   "lang": "fr",
+   "where": "Art. 73",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 334
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "362.1",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "article 6 alinéa 1 AAD",
+   "excerpt": "…a Confédération et les cantons présentent aux comités mixtes un rapport au sens des article 9 alinéa 1 AAS et article 6 alinéa 1 AAD sur l'interprétation et l'application de l'acquis de Schengen et de Dublin par les autorités administratives…",
+   "resolved_to": {
+    "sr": "0.142.392.68",
+    "title": "Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l'État responsable de l'examen d'une demande d'asile introduite dans un État membre ou en Suisse (avec acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 335
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "850.1",
+   "lang": "fr",
+   "where": "Art. 60",
+   "context": "body",
+   "citation": "article 35 de la loi fédérale sur la protection des données",
+   "excerpt": "…nt elles prennent connaissance dans le cadre de leur activité. En cas de violation du devoir de discrétion, l'article 35 de la loi fédérale sur la protection des données (LPD) est appliqué.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 336
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "935.53",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "La législation de la Confédération sur la protection des données (LPD, RS 235.1 et ordonnances d’exécution) s’applique par analogie à la protection des données.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 337
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 50a",
+   "context": "body",
+   "citation": "article 16 OMPr.",
+   "excerpt": "La promotion dans les EC avec MP est régie par l'article 16 OMPr. Comptent également pour la promotion la branche «domaine de compétences opérationnelles e» et la branche «con…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 338
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 53a",
+   "context": "body",
+   "citation": "article 15, alinéa 2 OMPr.",
+   "excerpt": "La CCMP est l’autorité compétente pour accorder les dispenses au sens de l’article 15, alinéa 2 OMPr.",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 339
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 54",
+   "context": "body",
+   "citation": "article 21, alinéa 2 OMPr.",
+   "excerpt": "…proposition des directions d’école les branches qui peuvent faire l’objet d’un examen anticipé en vertu de l’article 21, alinéa 2 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 340
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 55",
+   "context": "body",
+   "citation": "article 23 OMPr.",
+   "excerpt": "L'évaluation des prestations et l'établissement des notes sont régis par l'article 23 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 341
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 63",
+   "context": "body",
+   "citation": "article 25 OMPr.",
+   "excerpt": "La répétition de l'examen de maturité professionnelle est régie par l'article 25 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 342
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "412.3.11",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance fédérale du 24 juin 2009",
+   "excerpt": "Vu l'ordonnance fédérale du 24 juin 2009 sur la maturité professionnelle fédérale;",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 343
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.31",
+   "excerpt": "…28 juin 2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D - RS 814.812.31), au permis pour l'emploi des pesticides en général (OPer-P - RS 814.812.32) et au permis pour l'emploi des f…",
+   "resolved_to": {
+    "sr": "814.812.31",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 344
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.32",
+   "excerpt": "…des piscines publiques (OPer-D - RS 814.812.31), au permis pour l'emploi des pesticides en général (OPer-P - RS 814.812.32) et au permis pour l'emploi des fumigants (OPer-Fu - RS 814.812.33) ;",
+   "resolved_to": {
+    "sr": "814.812.32",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 345
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.33",
+   "excerpt": "…emploi des pesticides en général (OPer-P - RS 814.812.32) et au permis pour l'emploi des fumigants (OPer-Fu - RS 814.812.33) ;",
+   "resolved_to": {
+    "sr": "814.812.33",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 346
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.34",
+   "excerpt": "…relatives au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH - RS 814.812.34), au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S - RS 814.812.35), au…",
+   "resolved_to": {
+    "sr": "814.812.34",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 347
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.35",
+   "excerpt": "…AH - RS 814.812.34), au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S - RS 814.812.35), au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo - RS 814.812.36), a…",
+   "resolved_to": {
+    "sr": "814.812.35",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 348
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.36",
+   "excerpt": "…S - RS 814.812.35), au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo - RS 814.812.36), au permis pour l'emploi de produits pour la conservation du bois (OPer-B - RS 814.812.37) et au permis pour…",
+   "resolved_to": {
+    "sr": "814.812.36",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 349
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.31",
+   "excerpt": "…donnance du 28.06.2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (RS 814.812.31)",
+   "resolved_to": {
+    "sr": "814.812.31",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 350
+  }
+ ]
+}

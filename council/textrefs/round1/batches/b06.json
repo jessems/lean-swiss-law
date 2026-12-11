@@ -1,0 +1,538 @@
+{
+ "batch": "b06",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "153.3",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Art. 17a Abs. 5 der Verordnung über die Integration von Ausländerinnen und Ausländern",
+   "excerpt": "…1 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005 sowie Art. 17a Abs. 5 der Verordnung über die Integration von Ausländerinnen und Ausländern (VIntA) vom 24. Oktober 2007 soweit die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA 20…",
+   "resolved_to": {
+    "sr": "142.205",
+    "title": "Verordnung vom 15. August 2018 über die Integration von Ausländerinnen und Ausländern (VIntA)",
+    "eId": "art_17_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_17"
+   ],
+   "resolution_note": null,
+   "item": 126
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "211.1",
+   "lang": "de",
+   "where": "§ 43",
+   "context": "body",
+   "citation": "Art. 265 Abs. 3 ZGB);",
+   "excerpt": "* d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_265/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_265",
+    "art_265_a",
+    "art_265_b",
+    "art_265_c",
+    "art_265_d"
+   ],
+   "resolution_note": null,
+   "item": 127
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "311.213",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Artikel 5 FZA",
+   "excerpt": "…alifikationen von Osteopathinnen und Osteopathen, die ihren Beruf als Dienstleistungserbringende im Sinne von Artikel 5 FZA ausüben wollen.",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 128
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "662.111",
+   "lang": "de",
+   "where": "§ 12",
+   "context": "body",
+   "citation": "Art. 38 des Übereinkommens über den internationalen Schutz von Erwachsenen",
+   "excerpt": "…g über die Berechtigung zum Handeln und die übertragenen Befugnisse (für den Beistand von Erwachsenen) gemäss Art. 38 des Übereinkommens über den internationalen Schutz von Erwachsenen vom 13. Januar 2000 (Haager Erwachsenenschutzübereinkommen, HEsÜ); nach Kosten und Bedeutung | Fr. 50.– bis F…",
+   "resolved_to": {
+    "sr": "0.211.232.1",
+    "title": "Übereinkommen vom 13. Januar 2000 über den internationalen Schutz von Erwachsenen",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 129
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "959.200",
+   "lang": "de",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "Artikeln 27, 30 und 31 DSG.",
+   "excerpt": "…sationsreglement eine unabhängige Datenschutzaufsichtsstelle. Deren Aufgaben richten sich sinngemäss nach den Artikeln 27, 30 und 31 DSG. Die übrigen Bestimmungen des 5. Abschnitts des DSG sind nicht anwendbar.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 130
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "955.35",
+   "lang": "de",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "SR 235.1",
+   "excerpt": "Der Datenschutz richtet sich sinngemäss nach der Gesetzgebung des Bundes über den Datenschutz (DSG; SR 235.1 und Ausführungserlasse).",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 131
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "152.04",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Bundesgesetz vom 25. September 2020",
+   "excerpt": "* a) ist das Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG) sinngemäss anwendbar,",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 132
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "152.091",
+   "lang": "de",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "Artikel 13 des Bundesgesetzes vom 25. September 2020 über den Datenschutz",
+   "excerpt": "* a) die ICT-Mittel oder -Dienstleistungen nach Artikel 13 des Bundesgesetzes vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG) hinsichtlich der Informations- und Datensicherheit zertifiziert sind oder",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 133
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "155.21",
+   "lang": "de",
+   "where": "Art. 36",
+   "context": "body",
+   "citation": "Artikel 6 Ziffer 1 EMRK",
+   "excerpt": "Mündliche Schlussverhandlungen im Sinne von Artikel 6 Ziffer 1 EMRK sind unter Vorbehalt der konventionsrechtlichen Ausschlussgründe öffentlich.",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 134
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "162.625",
+   "lang": "de",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten",
+   "excerpt": "Mündliche Schlussverhandlungen im Sinne von Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) sind unter Vorbehalt der konventionsrechtlichen Ausschlussgründe öffentlich.",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 135
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2-1",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.01",
+   "excerpt": "Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen vom 9. Mai 1992 (SR 0.814.01);",
+   "resolved_to": {
+    "sr": "0.814.01",
+    "title": "Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 136
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2-1",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.021",
+   "excerpt": "…schlossene Montrealer Protokoll vom 16. September 1987 über die Stoffe, die zum Abbau der Ozonschicht führen (SR 0.814.021);",
+   "resolved_to": {
+    "sr": "0.814.021",
+    "title": "Montrealer Protokoll vom 16. September 1987 über Stoffe, die zu einem Abbau der Ozonschicht führen (mit Anlage)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 137
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2-1",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.32",
+   "excerpt": "…vom 13. November 1979 und die im Rahmen dieses Übereinkommens von der Schweiz ratifizierten acht Protokolle (SR 0.814.32).",
+   "resolved_to": {
+    "sr": "0.814.32",
+    "title": "Übereinkommen vom 13. November 1979 über weiträumige grenzüberschreitende Luftverunreinigung",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 138
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2-1",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.822.719.9",
+   "excerpt": "…uli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen (SR 0.822.719.9);",
+   "resolved_to": {
+    "sr": "0.822.719.9",
+    "title": "Übereinkommen Nr. 98 vom 1. Juli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 139
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "271",
+   "lang": "de",
+   "where": "§ 44",
+   "context": "body",
+   "citation": "Art. 6 EMRK",
+   "excerpt": "Mit Ausnahme der Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen im Sinne von Art. 6 EMRK ist die Beschwerde im weiteren unzulässig gegen:",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 140
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "543.4",
+   "lang": "de",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "Art. 27, 30 und 31 DSG.",
+   "excerpt": "…sationsreglement eine unabhängige Datenschutzaufsichtsstelle. Deren Aufgaben richten sich sinngemäss nach den Art. 27, 30 und 31 DSG. Die übrigen Bestimmungen des 5. Abschnitts des DSG sind nicht anwendbar.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 141
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "270.100",
+   "lang": "de",
+   "where": "§ 25",
+   "context": "body",
+   "citation": "Art. 6 Ziff. 1 EMRK",
+   "excerpt": "…Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen oder strafrechtliche Anklagen im Sinne von Art. 6 Ziff. 1 EMRK findet eine mündliche Verhandlung statt, sofern die Parteien nicht darauf verzichten.",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 142
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "721.840",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 34 und 36 des Vertrages vom 27. Juli 1852 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Baden betreffend die Weiterführung der badischen Eisenbahnen über schweizerisches Gebiet,",
+   "excerpt": "in Erfüllung der Art. 34 und 36 des Vertrages vom 27. Juli 1852 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Baden betreffend die Weiterführung der badischen Eisenbahnen über schweizerisches Gebiet,",
+   "resolved_to": {
+    "sr": "0.742.140.313.61",
+    "title": "Vertrag vom 27. Juli 1852 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Baden betreffend die Weiterführung der badischen Eisenbahnen über schweizerisches Gebiet (mit nachträglicher Erkl.)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 143
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "114.22.16",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Art. 4 FZA",
+   "excerpt": "…n eines Vertragsstaates des FZA oder eines Mitgliedstaates der EFTA sind und ein Verbleiberecht nach Anhang I Art. 4 FZA oder nach Anhang K Anlage 1 Art. 4 des EFTA-Übereinkommens erworben haben, beträgt die Höchstgebühr für das B…",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 144
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "232.1",
+   "lang": "de",
+   "where": "Art. 27",
+   "context": "body",
+   "citation": "Art. 37 Abs. 2 DSG",
+   "excerpt": "Die Aufsichtsstelle ist das Kontrollorgan im Sinne von Art. 37 Abs. 2 DSG und:",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 145
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "271.5",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Art. 39 Ziff. 1 LugÜ);",
+   "excerpt": "die Feststellung der Vollstreckbarkeit von Entscheiden (Art. 39 Ziff. 1 LugÜ);",
+   "resolved_to": {
+    "sr": "0.275.12",
+    "title": "Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ) (mit Prot. und Anhängen)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 146
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "271.5",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "Art. 53 und 54 LugÜ;",
+   "excerpt": "…ie systematische und nummerierte Zusammenfassung aller eigenen Beweismittel, insbesondere der Urkunden gemäss Art. 53 und 54 LugÜ;",
+   "resolved_to": {
+    "sr": "0.275.12",
+    "title": "Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ) (mit Prot. und Anhängen)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 147
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "612.2",
+   "lang": "de",
+   "where": "Art. 64",
+   "context": "body",
+   "citation": "SR 0.822.728.2",
+   "excerpt": "…ni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit (SR 0.822.728.2).",
+   "resolved_to": {
+    "sr": "0.822.728.2",
+    "title": "Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 148
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "975.42",
+   "lang": "de",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "SR 235.1",
+   "excerpt": "Der Datenschutz richtet sich sinngemäss nach der Gesetzgebung des Bundes über den Datenschutz (DSG; SR 235.1 und Ausführungserlasse).",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 149
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "172.610",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.021",
+   "excerpt": "…schlossene Montrealer Protokoll vom 16. September 1987 über die Stoffe, die zum Abbau der Ozonschicht führen (SR 0.814.021)",
+   "resolved_to": {
+    "sr": "0.814.021",
+    "title": "Montrealer Protokoll vom 16. September 1987 über Stoffe, die zu einem Abbau der Ozonschicht führen (mit Anlage)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 150
+  }
+ ]
+}

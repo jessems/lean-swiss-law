@@ -1,0 +1,600 @@
+{
+ "batch": "b04",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "411.0.1",
+   "lang": "de",
+   "where": "Art. 57",
+   "context": "body",
+   "citation": "Artikel 371a des Schweizerischen Strafgesetzbuchs",
+   "excerpt": "…, die regelmässigen Kontakt mit Minderjährigen umfasst, einen Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument verlangen.",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_371_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_371_a"
+   ],
+   "resolution_note": null,
+   "item": 76
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "841.1.1",
+   "lang": "de",
+   "where": "Art. 30",
+   "context": "body",
+   "citation": "Artikeln 87–89 AHVG",
+   "excerpt": "Die Verfolgung und Beurteilung strafbarer Handlungen, die in den Artikeln 87–89 AHVG und in Artikel 70 IVG genannt sind, obliegen den ordentlichen Straf- und Gerichtsbehörden.",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)",
+    "eId": "art_89"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2022-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_89"
+   ],
+   "resolution_note": null,
+   "item": 77
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "III F/1/1",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Art. 7 Abs. 3 Jagdgesetz;",
+   "excerpt": "10\\. | Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) | 100.–",
+   "resolved_to": {
+    "sr": "922.0",
+    "title": "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)",
+    "eId": "art_7/para_2_3"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-12-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_7",
+    "art_7_a"
+   ],
+   "resolution_note": null,
+   "item": 78
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "645",
+   "lang": "de",
+   "where": "§ 7",
+   "context": "body",
+   "citation": "Artikel 620 ZGB,",
+   "excerpt": "Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB, so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu berechnen. Vorbehalten bleibt § 3 Ziff…",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_620_625"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "1994-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_620_625"
+   ],
+   "resolution_note": null,
+   "item": 79
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "744.1",
+   "lang": "de",
+   "where": "Art. 9c",
+   "context": "body",
+   "citation": "Art. 60 Abs. 5, Art. 72a Abs. 4 und Art. 72c AVIG",
+   "excerpt": "Die Kosten der arbeitsmarktlichen Massnahmen, insbesondere jene gemäss Art. 60 Abs. 5, Art. 72a Abs. 4 und Art. 72c AVIG gehen zulasten des Kantons. *",
+   "resolved_to": {
+    "sr": "837.0",
+    "title": "Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG)",
+    "eId": "art_72_a_72_c"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_72",
+    "art_72_a_72_c"
+   ],
+   "resolution_note": null,
+   "item": 80
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "213.11",
+   "lang": "de",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "Art. 5 bis 10 VAV)",
+   "excerpt": "3. Inhalt der amtlichen Vermessung (Art. 5 bis 10 VAV)",
+   "resolved_to": {
+    "sr": "211.432.2",
+    "title": "Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)",
+    "eId": "art_10"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 81
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "780.11",
+   "lang": "de",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "Art. 24, 24a und 24b LSV);",
+   "excerpt": "erstellt die Mehrjahrespläne für die Sanierungsmassnahmen an National- und Kantonsstrassen (Art. 24, 24a und 24b LSV);",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_24_a_24_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_24",
+    "art_24_a_24_b"
+   ],
+   "resolution_note": null,
+   "item": 82
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "921.1",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Art. 97a LwG",
+   "excerpt": "…ftsgesetzgebung sowie des bäuerlichen Boden- und Pachtrechts durch Programmvereinbarungen mit dem Bund gemäss Art. 97a LwG und Art. 27a des Staatsverwaltungsgesetzes, durch Leistungsaufträge sowie die Aufsicht sicher;",
+   "resolved_to": {
+    "sr": "910.1",
+    "title": "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)",
+    "eId": "art_97_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2025-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_97",
+    "art_97_a"
+   ],
+   "resolution_note": null,
+   "item": 83
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "811.1",
+   "lang": "de",
+   "where": "Art. 91",
+   "context": "body",
+   "citation": "Art. 670 OR",
+   "excerpt": "…eine Kürzung der Ermässigung nach Art. 90 Abs. 3 dieses Gesetzes zur Folge hatten. Nach einer Aufwertung nach Art. 670 OR werden die Gestehungskosten entsprechend erhöht. Bei Beteiligungen, die bei einer erfolgsneutralen Umstruktur…",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+    "eId": "art_670"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_670"
+   ],
+   "resolution_note": null,
+   "item": 84
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "613.31",
+   "lang": "de",
+   "where": "§ 14",
+   "context": "body",
+   "citation": "Art. 102 Abs. 4 und 167 DBG",
+   "excerpt": "Erlass; Art. 102 Abs. 4 und 167 DBG",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)",
+    "eId": "art_102/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_102"
+   ],
+   "resolution_note": null,
+   "item": 85
+  },
+  {
+   "check": "federal",
+   "canton": "TG",
+   "act": "221.253",
+   "lang": "de",
+   "where": "§ 31",
+   "context": "body",
+   "citation": "Art. 52 bis Art. 55 der Verordnung 1 zum Arbeitsgesetz.",
+   "excerpt": "…ndliche Angestellte gelten die Schutzvorschriften über das Mindestalter im Art. 30 des Arbeitsgesetzes und in Art. 52 bis Art. 55 der Verordnung 1 zum Arbeitsgesetz.",
+   "resolved_to": {
+    "sr": "822.111",
+    "title": "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)",
+    "eId": "art_47_59"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2008-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_47_59"
+   ],
+   "resolution_note": null,
+   "item": 86
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "30.2117",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Artikel 64a Epidemienverordnung",
+   "excerpt": "Impfungen gegen COVID-19. Die Vorgaben von Artikel 64a Epidemienverordnung (SR 818.101.1) sind zu beachten",
+   "resolved_to": {
+    "sr": "818.101.1",
+    "title": "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)",
+    "eId": "art_64_a_64_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_64",
+    "art_64_a_64_b",
+    "art_64_c",
+    "art_64_d",
+    "art_64_d_bis",
+    "art_64_e_64_f",
+    "art_64_g_64_j"
+   ],
+   "resolution_note": null,
+   "item": 87
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "50.5111",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "Artikel 60 und 61 EBG.",
+   "excerpt": "Die Höhe solcher Investitionsbeiträge richtet sich nach Artikel 60 und 61 EBG.",
+   "resolved_to": {
+    "sr": "742.101",
+    "title": "Eisenbahngesetz vom 20. Dezember 1957 (EBG)",
+    "eId": "art_60_61"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2010-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_60_61"
+   ],
+   "resolution_note": null,
+   "item": 88
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "9.2111",
+   "lang": "de",
+   "where": "Art. 95",
+   "context": "body",
+   "citation": "Art. 882 ZGB).",
+   "excerpt": "Der Grundbuchverwalter überwacht die Auslosung und Tilgung von Gültanleihenstiteln (Art. 882 ZGB).",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_876_883"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2012-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_876_883"
+   ],
+   "resolution_note": null,
+   "item": 89
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "173.101",
+   "lang": "de",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "Artikel 369 StGB",
+   "excerpt": "Für die Einsichtnahme in die archivierten Akten gelten die Bestimmungen der Artikel 369 StGB und Artikel 103 StPO sowie des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Arch…",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_365_369"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_365_369"
+   ],
+   "resolution_note": null,
+   "item": 90
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "746.10",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 22 RLG);",
+   "excerpt": "…2 und 5 RLG) und dass diese verpflichtet sind, das Ausführungsprojekt in den Gemeinden öffentlich aufzulegen (Art. 22 RLG);",
+   "resolved_to": {
+    "sr": "746.1",
+    "title": "Bundesgesetz vom 4. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG)",
+    "eId": "art_22"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_22",
+    "art_22_a",
+    "art_22_b"
+   ],
+   "resolution_note": null,
+   "item": 91
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "831.103",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Artikel 50 AHVG",
+   "excerpt": "Sie sind verpflichtet über ihre Wahrnehmungen im Sinne von Artikel 50 AHVG Verschwiegenheit zu bewahren.",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)",
+    "eId": "art_50"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_50",
+    "art_50_a",
+    "art_50_b",
+    "art_50_c",
+    "art_50_d_50_g"
+   ],
+   "resolution_note": null,
+   "item": 92
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "837.101",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Artikel 83 Absatz 1 Buchstaben c und d, 110 und 111 AVIG.",
+   "excerpt": "Die Kontrolle der Geschäftsführung, die Revision der Zahlungen sowie die Aufsicht erfolgt im Sinne der Artikel 83 Absatz 1 Buchstaben c und d, 110 und 111 AVIG.",
+   "resolved_to": {
+    "sr": "837.0",
+    "title": "Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG)",
+    "eId": "art_111_112"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_111_112"
+   ],
+   "resolution_note": null,
+   "item": 93
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "211.1",
+   "lang": "de",
+   "where": "§ 4",
+   "context": "body",
+   "citation": "Art. 916 ZGB",
+   "excerpt": "* 5) Art. 916 ZGB (Bezeichnung der Pfandbriefanstalten);",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_916_918"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "1931-02-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_916_918"
+   ],
+   "resolution_note": null,
+   "item": 94
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "211.1",
+   "lang": "de",
+   "where": "§ 5",
+   "context": "body",
+   "citation": "Art. 30 Abs. 1 und 2 ZGB",
+   "excerpt": "* 1) Art. 30 Abs. 1 und 2 ZGB (Namensänderung);",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_30/para_2"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2013-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_30",
+    "art_30_a",
+    "art_30_b"
+   ],
+   "resolution_note": null,
+   "item": 95
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "613.16",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Art. 12 des Covid-19-Gesetzes",
+   "excerpt": "…Unternehmen, die aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den Folgen von Covid-19 im Sinne von Art. 12 des Covid-19-Gesetzes besonders betroffen sind (Härtefälle), stehen für die Ausrichtung von rückzahlbaren Darlehen und für die Gewä…",
+   "resolved_to": {
+    "sr": "818.102",
+    "title": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)",
+    "eId": "art_12"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_12",
+    "art_12_a",
+    "art_12_b"
+   ],
+   "resolution_note": null,
+   "item": 96
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "841.1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 54 und 84 des Bundesgesetzes über die Invalidenversicherung",
+   "excerpt": "…tober 2006, Art. 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, Art. 54 und 84 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 und gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung, *",
+   "resolved_to": {
+    "sr": "831.20",
+    "title": "Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)",
+    "eId": "art_84"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "1991-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_84"
+   ],
+   "resolution_note": null,
+   "item": 97
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "393.111",
+   "lang": "de",
+   "where": "§ 16",
+   "context": "body",
+   "citation": "Art. 61a Abs. 3 TSchV).",
+   "excerpt": "Es legt Art und Dauer allfälliger Abweichungen von den Haltungsvorschriften fest (Art. 61a Abs. 3 TSchV). *",
+   "resolved_to": {
+    "sr": "455.1",
+    "title": "Tierschutzverordnung vom 23. April 2008 (TSchV)",
+    "eId": "art_61_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_61"
+   ],
+   "resolution_note": null,
+   "item": 98
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "393.111",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Art. 64c bis 64i TSchV.",
+   "excerpt": "Die Fleischkontrolleure vollziehen die Tierschutzgesetzgebung in Schlachtbetrieben im Sinne von Art. 64c bis 64i TSchV.",
+   "resolved_to": {
+    "sr": "455.1",
+    "title": "Tierschutzverordnung vom 23. April 2008 (TSchV)",
+    "eId": "art_64_i"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_64"
+   ],
+   "resolution_note": null,
+   "item": 99
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "393.111",
+   "lang": "de",
+   "where": "§ 9",
+   "context": "body",
+   "citation": "Art. 11 Abs. 3 TSchV).",
+   "excerpt": "* c) die Ausnahmebewilligung für Personen ohne Fähigkeitsausweis (Art. 11 Abs. 3 TSchV).",
+   "resolved_to": {
+    "sr": "455.1",
+    "title": "Tierschutzverordnung vom 23. April 2008 (TSchV)",
+    "eId": "art_11/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_11"
+   ],
+   "resolution_note": null,
+   "item": 100
+  }
+ ]
+}

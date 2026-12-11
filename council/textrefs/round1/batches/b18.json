@@ -1,0 +1,532 @@
+{
+ "batch": "b18",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "177.300",
+   "lang": "it",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "art. 10 cpv. 3 LCP,",
+   "excerpt": "…i funzionari il cui stipendio assicurato aumenta a causa del cambiamento del massimo assicurabile secondo l’ art. 10 cpv. 3 LCP, viene versato alla Cassa pensioni il relativo capitale di copertura, a carico dello Stato per il 62% e del di…",
+   "resolved_to": {
+    "sr": "922.0",
+    "title": "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)",
+    "eId": "art_10/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 426
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "341.110",
+   "lang": "it",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "art. 36 cpv. 3 e 106 cpv. 5 CP).",
+   "excerpt": "…zione dell’importo dell’aliquota giornaliera o della multa o sulla conversione in lavoro di utilità pubblica (art. 36 cpv. 3 e 106 cpv. 5 CP).",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_36/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_36"
+   ],
+   "resolution_note": null,
+   "item": 427
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "343.400",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 368, 373 e 374 del Codice penale",
+   "excerpt": "Visti gli art. 368, 373 e 374 del Codice penale svizzero, i Cantoni che fanno parte del presente concordato convengono che le disposizioni seguenti disciplin…",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_368"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 428
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "710.110",
+   "lang": "it",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "articoli 51-53 LEspr;",
+   "excerpt": "a)dell’anticipata immissione in possesso in virtù degli articoli 51-53 LEspr;",
+   "resolved_to": {
+    "sr": "711",
+    "title": "Legge federale del 20 giugno 1930 sull'espropriazione (LEspr)",
+    "eId": "art_51"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 429
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "801.100",
+   "lang": "it",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "articolo 321a del Codice penale",
+   "excerpt": "d)la raccolta e la comunicazione di dati statistici, epidemiologici, di morbilità o altri in conformità all’articolo 321a del Codice penale svizzero;",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_321_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_321",
+    "art_321_bis",
+    "art_321_ter"
+   ],
+   "resolution_note": null,
+   "item": 430
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "853.100",
+   "lang": "it",
+   "where": "Art. 43a",
+   "context": "body",
+   "citation": "art. 106-106c LAMal)",
+   "excerpt": "A. Richiedenti la riduzione dei premi (art. 106-106c LAMal)",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)",
+    "eId": "art_106_c"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_106",
+    "art_106_a_106_c"
+   ],
+   "resolution_note": null,
+   "item": 431
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "articolo 108 cpv. 2 della LAINF.",
+   "excerpt": "…egge entra in vigore con effetto al 1° gennaio 1984, dopo l’approvazione del Consiglio federale ai sensi dell’articolo 108 cpv. 2 della LAINF.",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_108"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 432
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "art. 105-108 LAINF)",
+   "excerpt": "a) Autorità di ricorso (art. 105-108 LAINF)",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_108"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 433
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "171.110",
+   "lang": "it",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "articolo 8 dell'ordinanza sulla protezione dei dati.",
+   "excerpt": "…uno Stato, un territorio, un determinato settore di uno Stato o un organismo internazionale conformemente all'articolo 8 dell'ordinanza sulla protezione dei dati.",
+   "resolved_to": {
+    "sr": "235.11",
+    "title": "Ordinanza del 31 agosto 2022 sulla protezione dei dati (OPDa)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 434
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "120.500",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "articolo 6 capoverso 1 AAD",
+   "excerpt": "…erazione e i Cantoni presentano ai comitati misti un rapporto ai sensi dell’articolo 9 capoverso 1 AAS e dell’articolo 6 capoverso 1 AAD sull’interpretazione e l’applicazione dell’acquis di Schengen e di Dublino da parte delle autorità amministra…",
+   "resolved_to": {
+    "sr": "0.142.392.68",
+    "title": "Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l'esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (con atto finale)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 435
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "163.115",
+   "lang": "it",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 8 CEDU)",
+   "excerpt": "…si tratta può fare valere i diritti istituiti dalla LPDP oppure dal diritto superiore (art. 13 cpv. 2 Cost. e art. 8 CEDU) chiedendo il giudizio della Commissione cantonale per la protezione dei dati (art. 31a cpv. 1 LPDP).",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 436
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "163.115",
+   "lang": "it",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 6 CEDU.",
+   "excerpt": "Il denunciante/ ricorrente ha il diritto di chiedere una seduta pubblica in applicazione dell’art. 6 CEDU.",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 437
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "872.150",
+   "lang": "it",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "articolo 23 della legge federale sul trasporto di merci da parte di imprese ferroviarie e di navigazione;",
+   "excerpt": "* c) la decisione in merito a controversie conformemente all'articolo 23 della legge federale sul trasporto di merci da parte di imprese ferroviarie e di navigazione;",
+   "resolved_to": {
+    "sr": "742.41",
+    "title": "Legge federale del 25 settembre 2015 sul trasporto di merci da parte di imprese ferroviarie e di navigazione (Legge sul trasporto di merci, LTM)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 438
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "701.100",
+   "lang": "it",
+   "where": "Art. 70",
+   "context": "body",
+   "citation": "art. 39 cpv. 1 OPT.",
+   "excerpt": "…’insediamento duraturo dev’essere rafforzato in vista dello sviluppo auspicabile del territorio ai sensi dell’art. 39 cpv. 1 OPT.",
+   "resolved_to": {
+    "sr": "700.1",
+    "title": "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)",
+    "eId": "art_39/para_1"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_39"
+   ],
+   "resolution_note": null,
+   "item": 439
+  },
+  {
+   "check": "cantonal",
+   "canton": "AG",
+   "act": "153.560",
+   "lang": "de",
+   "where": "§ 9",
+   "context": "body",
+   "citation": "Dekrets amtierenden Mitglieder des Regierungsrats gilt das Dekret über die Ruhegehälter der Mitglieder des Regierungsrates vom 27. Mai 1975",
+   "how_found": "title",
+   "excerpt": "… Für die bereits vor Inkraftsetzung dieses Dekrets amtierenden Mitglieder des Regierungsrats gilt das Dekret über die Ruhegehälter der Mitglieder des Regierungsrates vom 27. Mai 1975 weiterhin (Besitzstand). …",
+   "resolved_to": {
+    "number": "153.550",
+    "official_title": "Dekret über die Ruhegehälter der Mitglieder des Regierungsrates"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2017-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 440
+  },
+  {
+   "check": "cantonal",
+   "canton": "AG",
+   "act": "210.700",
+   "lang": "de",
+   "where": "§ 18",
+   "context": "body",
+   "citation": "Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau vom 29. Juni 2011",
+   "how_found": "title",
+   "excerpt": "… Die Amtsperiode des gestützt auf die Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau vom 29. Juni 2011 gewählten Verwaltungsrats dauert bis zum 31. Dezember 2013. …",
+   "resolved_to": {
+    "number": "210.117",
+    "official_title": "Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2013-08-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 441
+  },
+  {
+   "check": "cantonal",
+   "canton": "AG",
+   "act": "253.710",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Strafprozessordnung, StPO",
+   "how_found": "abbreviation",
+   "excerpt": "… gestützt auf § 19 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958, * …",
+   "resolved_to": {
+    "number": "251.100",
+    "official_title": "Gesetz über die Strafrechtspflege"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 442
+  },
+  {
+   "check": "cantonal",
+   "canton": "AG",
+   "act": "400.400",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969 (SR 279) finden Anwendung. …",
+   "resolved_to": {
+    "number": "220.300",
+    "official_title": "Konkordat über die Schiedsgerichtsbarkeit"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 443
+  },
+  {
+   "check": "cantonal",
+   "canton": "AG",
+   "act": "761.560",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Gesetzes über die Ausübung der Fischerei vom 15. Mai 1862",
+   "how_found": "title",
+   "excerpt": "… 42 sowie § 82 Abs. 1 lit. g der Kantonsverfassung, § 159 Abs. 2 des Baugesetzes vom 2. Februar 1971, § 2 des Gesetzes über die Ausübung der Fischerei vom 15. Mai 1862 und § 3 des aargauischen Jagdgesetzes vom 25. Februar 1969, …",
+   "resolved_to": {
+    "number": "935.100",
+    "official_title": "Gesetz über die Ausübung der Fischerei"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2013-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 444
+  },
+  {
+   "check": "cantonal",
+   "canton": "AI",
+   "act": "817.212",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Tierseuchenverordnung vom 9. Februar 2009",
+   "how_found": "title",
+   "excerpt": "… vom 25. Juni 2007, Art. 12 der Verordnung über die Fleischhygiene vom 24. Februar 1997 und Art. 2 Abs. 1 der Tierseuchenverordnung vom 9. Februar 2009, …",
+   "resolved_to": {
+    "number": "916.410",
+    "official_title": "Tierseuchenverordnung"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 445
+  },
+  {
+   "check": "cantonal",
+   "canton": "AR",
+   "act": "233.3",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Zivilprozessordnung vom 27. April 1980",
+   "how_found": "title",
+   "excerpt": "… gestützt auf Art. 70 der Kantonsverfassung, Art. 77 Abs. 2 der Zivilprozessordnung vom 27. April 1980 und Art. 2 der Strafprozessordnung vom 30. April 1978, …",
+   "resolved_to": {
+    "number": "231.1",
+    "official_title": "Zivilprozessordnung für den Kanton Appenzell A.Rh."
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 446
+  },
+  {
+   "check": "cantonal",
+   "canton": "AR",
+   "act": "341.11",
+   "lang": "de",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "Strafprozessordnung",
+   "how_found": "abbreviation",
+   "excerpt": "… Bewilligt die Verfahrensleitung den vorzeitigen Vollzugsantritt nach Art. 236 der Strafprozessordnung, trifft die Vollzugsbehörde die erforderlichen Massnahmen. …",
+   "resolved_to": {
+    "number": "321.1",
+    "official_title": "Gesetz über den Strafprozess (Strafprozessordnung)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 447
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "153.011.1",
+   "lang": "de",
+   "where": "Art. 226",
+   "context": "body",
+   "citation": "Verordnung vom 13. September 2006",
+   "how_found": "title",
+   "excerpt": "… Die Verordnung vom 13. September 2006 über das Anfangsgehalt und den Gehaltssaufstieg nach einer beruflichen Grundausbildung (Einstiegstufenverordn …",
+   "resolved_to": {
+    "number": "153.011.3",
+    "official_title": "Verordnung über das Anfangsgehalt und den Gehaltsaufstieg nach einer beruflichen Grundausbildung (Einstiegsstufenverordnung, ESV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2017-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 448
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "439.27",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "Regierungsratsbeschluss vom 1. November 2000",
+   "how_found": "title",
+   "excerpt": "… chulbereich (Zusammenarbeitsvereinbarung) vom 14. Dezember 2000 wird auf den 31. Dezember 2018 gekündigt. Der Regierungsratsbeschluss vom 1. November 2000 betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Ho …",
+   "resolved_to": {
+    "number": "439.26",
+    "official_title": "Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich (Zusammenarbeitsvereinbarung)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-12-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 449
+  },
+  {
+   "check": "cantonal",
+   "canton": "BL",
+   "act": "834",
+   "lang": "de",
+   "where": "§ 12",
+   "context": "body",
+   "citation": "Dekret vom 22. April 2004",
+   "how_found": "title",
+   "excerpt": "… * c) den Kosten für die Kapitalisierung des nach dem Dekret vom 22. April 2004 über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK-Dekret) umlagefinanzierten Te …",
+   "resolved_to": {
+    "number": "834.2",
+    "official_title": "Dekret über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK Dekret)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2015-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 450
+  }
+ ]
+}

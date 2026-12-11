@@ -1,0 +1,587 @@
+{
+ "batch": "b04",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "568.400",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Art. 20 Abs. 4 der Sprengstoffverordnung)",
+   "excerpt": "…oder pyrotechnische Gegenstände für technische und industrielle sowie land- und forstwirtschaftliche Zwecke (Art. 20 Abs. 4 der Sprengstoffverordnung) bei der Kantonspolizei zu beantragen. Sie haben sich darüber auszuweisen, dass sie Gewähr für eine gesetzesko…",
+   "resolved_to": {
+    "sr": "941.411",
+    "title": "Sprengstoffverordnung vom 27. November 2000 (SprstV)",
+    "eId": "art_20/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_20"
+   ],
+   "resolution_note": null,
+   "item": 76
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "911.200",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Art. 73 Abs. 3 Landwirtschaftsgesetz",
+   "excerpt": "c) Direktzahlungen gemäss Art. 70 bis 77 Landwirtschaftsgesetz, insbesondere Biodiversitätsbeiträge gemäss Art. 73 Abs. 3 Landwirtschaftsgesetz und Landschaftsqualitätsbeiträge gemäss Art. 74 Abs. 4 Landwirtschaftsgesetz sowie Abgeltungsbeiträge gemäss…",
+   "resolved_to": {
+    "sr": "910.1",
+    "title": "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)",
+    "eId": "art_73/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_73"
+   ],
+   "resolution_note": null,
+   "item": 77
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "810.14",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Artikel 1 Abs. 3, 5, 6, 9, 10, 11 und 25 StFV.",
+   "excerpt": "Das Amt ist Vollzugsbehörde der Artikel 1 Abs. 3, 5, 6, 9, 10, 11 und 25 StFV.",
+   "resolved_to": {
+    "sr": "814.012",
+    "title": "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)",
+    "eId": "art_1/para_6"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_1"
+   ],
+   "resolution_note": null,
+   "item": 78
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "810.14",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Artikel 1 Abs. 3, 5, 6, 9, 10, 11 und 25 StFV.",
+   "excerpt": "Das Amt ist Vollzugsbehörde der Artikel 1 Abs. 3, 5, 6, 9, 10, 11 und 25 StFV.",
+   "resolved_to": {
+    "sr": "814.012",
+    "title": "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)",
+    "eId": "art_1/para_10"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_1"
+   ],
+   "resolution_note": null,
+   "item": 79
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "821.20.211",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Artikel 27a VAM",
+   "excerpt": "…hekerin oder der Kantonsapotheker erstellt die Liste mit den Arzneimitteln, die von den Berufskategorien nach Artikel 27a VAM in Ausübung ihres Berufes angewandt werden dürfen. Wenn nötig, legt sie oder er die besonderen Anforderungen…",
+   "resolved_to": {
+    "sr": "812.212.21",
+    "title": "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM)",
+    "eId": "art_27_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_27"
+   ],
+   "resolution_note": null,
+   "item": 80
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Art. 8 Abs. 1 lit. a, lit. abis und lit. f StG)",
+   "excerpt": "1\\. Andere steuerbare Werte (Art. 8 Abs. 1 lit. a, lit. abis und lit. f StG) *",
+   "resolved_to": {
+    "sr": "641.10",
+    "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)",
+    "eId": "art_8/para_1/lbl_f"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_8"
+   ],
+   "resolution_note": null,
+   "item": 81
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "de",
+   "where": "Art. 1b",
+   "context": "body",
+   "citation": "Artikel 10 Absatz 5 StG",
+   "excerpt": "…t besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge werden die Steuerfaktoren des Kindes im Sinne von Artikel 10 Absatz 5 StG dem Elternteil zugerechnet, welchem die Entlastung gemäss Artikel 39 Absatz 3 StG gewährt wird.",
+   "resolved_to": {
+    "sr": "641.10",
+    "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)",
+    "eId": "art_10/para_5"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 82
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "877.100",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Artikel 138 bis 142 der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr",
+   "excerpt": "…tzgebung festzustellen oder feststellen zu lassen. Artikel 55 des Bundesgesetzes über den Strassenverkehr und Artikel 138 bis 142 der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr sind sinngemäss anwendbar. *",
+   "resolved_to": {
+    "sr": "741.51",
+    "title": "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)",
+    "eId": "art_142"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 83
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "200",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Art. 89bis ZGB).",
+   "excerpt": "* c) Aufsicht über Stiftungen der beruflichen Vorsorge, insbesondere über Personalfürsorgestiftungen (Art. 89bis ZGB).",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_89_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_89",
+    "art_89_a",
+    "art_89_b",
+    "art_89_c"
+   ],
+   "resolution_note": null,
+   "item": 84
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "881b",
+   "lang": "de",
+   "where": "§ 5",
+   "context": "body",
+   "citation": "Artikel 14 Absatz 3a ELG",
+   "excerpt": "…d der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten abgezogen. Der Mindestbetrag nach Artikel 14 Absatz 3a ELG darf jedoch nicht unterschritten werden.",
+   "resolved_to": {
+    "sr": "831.30",
+    "title": "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)",
+    "eId": "art_14/para_3_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_14"
+   ],
+   "resolution_note": null,
+   "item": 85
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "211.611",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Art. 52bis Abs. 3 AHVV).",
+   "excerpt": "Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52bis Abs. 3 AHVV).",
+   "resolved_to": {
+    "sr": "831.101",
+    "title": "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)",
+    "eId": "art_52_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_52",
+    "art_52_a",
+    "art_52_b",
+    "art_52_c",
+    "art_52_d",
+    "art_52_d_bis",
+    "art_52_d_quater",
+    "art_52_d_ter",
+    "art_52_e",
+    "art_52_f",
+    "art_52_f_bis",
+    "art_52_g"
+   ],
+   "resolution_note": null,
+   "item": 86
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "211.431",
+   "lang": "de",
+   "where": "§ 20",
+   "context": "body",
+   "citation": "Art. 13 Abs. 4 GBV",
+   "excerpt": "Wird die Grundbuchanmeldung im Sinne von Art. 13 Abs. 4 GBV telefonisch übermittelt, sind der Name der anrufenden Person, die Bezeichnung der Behörde oder des Gerichts u…",
+   "resolved_to": {
+    "sr": "211.432.1",
+    "title": "Grundbuchverordnung vom 23. September 2011 (GBV)",
+    "eId": "art_13/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_13"
+   ],
+   "resolution_note": null,
+   "item": 87
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "211.431",
+   "lang": "de",
+   "where": "§ 29",
+   "context": "body",
+   "citation": "Art. 33b Abs. 2 und 33c Abs. 3 GBV).",
+   "excerpt": "…ner im Stockwerkeigentum stehenden Baute ganze in sich abgeschlossene Raumeinheiten mit eigenem Zugange sind (Art. 33b Abs. 2 und 33c Abs. 3 GBV).",
+   "resolved_to": {
+    "sr": "211.432.1",
+    "title": "Grundbuchverordnung vom 23. September 2011 (GBV)",
+    "eId": "art_33_c"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_33"
+   ],
+   "resolution_note": null,
+   "item": 88
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "641.111",
+   "lang": "de",
+   "where": "Art. 35",
+   "context": "body",
+   "citation": "Art. 35 Abs. 1 lit. p StG",
+   "excerpt": "Art. 35 Abs. 1 lit. p StG",
+   "resolved_to": {
+    "sr": "641.10",
+    "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)",
+    "eId": "art_35/para_1/lbl_p"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_35"
+   ],
+   "resolution_note": null,
+   "item": 89
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "741.100",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Art. 96 Abs. 8 der Signalisationsverordnung",
+   "excerpt": "Ausnahmebewilligungen gemäss Art. 96 Abs. 8 der Signalisationsverordnung",
+   "resolved_to": {
+    "sr": "741.21",
+    "title": "Signalisationsverordnung vom 5. September 1979 (SSV)",
+    "eId": "art_96/para_8"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_96"
+   ],
+   "resolution_note": null,
+   "item": 90
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "512.211",
+   "lang": "de",
+   "where": "§ 3ter",
+   "context": "body",
+   "citation": "Artikel 10 Absatz 3 des Waffengesetzes",
+   "excerpt": "Ist der Erwerb einer Waffe sowie ihrer wesentlichen Bestandteile gemäss Artikel 10 Absatz 3 des Waffengesetzes ohne Erwerbsschein zulässig, muss die übertragende Person der Kantonspolizei innerhalb von 30 Tagen nach Vert…",
+   "resolved_to": {
+    "sr": "514.54",
+    "title": "Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)",
+    "eId": "art_10/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10",
+    "art_10_a"
+   ],
+   "resolution_note": null,
+   "item": 91
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "733.11",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Artikel 57bis SVG",
+   "excerpt": "Interkantonale Vereinbarungen gestützt auf Artikel 57bis SVG (Polizei auf Autobahnen) bleiben vorbehalten.",
+   "resolved_to": {
+    "sr": "741.01",
+    "title": "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)",
+    "eId": "art_57_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_57",
+    "art_57_a",
+    "art_57_b",
+    "art_57_c",
+    "art_57_d"
+   ],
+   "resolution_note": null,
+   "item": 92
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "733.11",
+   "lang": "de",
+   "where": "§ 7",
+   "context": "body",
+   "citation": "Artikel 104 Absatz 5 SVG;",
+   "excerpt": "* q) die Bekanntgabe der Namen von Fahrzeughaltern und ihrer Versicherer nach Artikel 104 Absatz 5 SVG;",
+   "resolved_to": {
+    "sr": "741.01",
+    "title": "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)",
+    "eId": "art_104/para_5"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_104",
+    "art_104_a_104_b",
+    "art_104_c_104_d"
+   ],
+   "resolution_note": null,
+   "item": 93
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "832.214",
+   "lang": "de",
+   "where": "§ 4",
+   "context": "body",
+   "citation": "Art. 3c Abs. 1 Bst. g ELG).",
+   "excerpt": "…mögen, auf das verzichtet worden ist, nach den Bestimmungen des Bundesgesetzes über die Ergänzungsleistungen (Art. 3c Abs. 1 Bst. g ELG).",
+   "resolved_to": {
+    "sr": "831.30",
+    "title": "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)",
+    "eId": "art_3_c"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_3"
+   ],
+   "resolution_note": null,
+   "item": 94
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "60.4111",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Artikel 33 Absatz 2 LPG",
+   "excerpt": "Der ortsübliche Bewirtschaftungsbereich im Sinne von Artikel 33 Absatz 2 LPG erstreckt sich auf eine Distanz von fünf Kilometer zum Betrieb des Zupächters.",
+   "resolved_to": {
+    "sr": "221.213.2",
+    "title": "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)",
+    "eId": "art_33"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 95
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "150.700",
+   "lang": "de",
+   "where": "§ 31",
+   "context": "body",
+   "citation": "Art. 37 Abs. 2 des Bundesgesetzes über den Datenschutz.",
+   "excerpt": "Die beauftragte Person für Öffentlichkeit und Datenschutz ist kantonales Kontrollorgan im Sinne von Art. 37 Abs. 2 des Bundesgesetzes über den Datenschutz.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 96
+  },
+  {
+   "check": "federal",
+   "canton": "AI",
+   "act": "935.540",
+   "lang": "de",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "SR 235.1",
+   "excerpt": "Der Datenschutz richtet sich sinngemäss nach der Gesetzgebung des Bundes über den Datenschutz (DSG; SR 235.1 und Ausführungserlasse).",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 97
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2-1",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.02",
+   "excerpt": "Wiener Übereinkommen vom 22. März 1985 zum Schutz der Ozonschicht (SR 0.814.02) und das im Rahmen dieses Übereinkommens geschlossene Montrealer Protokoll vom 16. September 1987 über die St…",
+   "resolved_to": {
+    "sr": "0.814.02",
+    "title": "Wiener Übereinkommen vom 22. März 1985 zum Schutz der Ozonschicht (mit Anlagen)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 98
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2-1",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.03",
+   "excerpt": "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (SR 0.814.03);",
+   "resolved_to": {
+    "sr": "0.814.03",
+    "title": "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 99
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2-1",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.05",
+   "excerpt": "…März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (SR 0.814.05);",
+   "resolved_to": {
+    "sr": "0.814.05",
+    "title": "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 100
+  }
+ ]
+}

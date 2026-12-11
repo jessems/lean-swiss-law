@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b17",
+  "votes": [
+    {
+      "item": 401,
+      "vote": "real",
+      "why": "Cites repealed Uri procurement ordinance (RB 3.3112), dropped from the official index."
+    },
+    {
+      "item": 402,
+      "vote": "real",
+      "why": "Cites repealed Uri Criminal Procedure Code (RB 3.9222), dropped from the official index."
+    },
+    {
+      "item": 403,
+      "vote": "real",
+      "why": "Cites repealed summary procedure regulation (RB 9.2231), dropped from Uri's official index."
+    },
+    {
+      "item": 404,
+      "vote": "real",
+      "why": "Cites repealed Uri tax valuation ordinance (RB 3.2215), dropped from the official index."
+    },
+    {
+      "item": 405,
+      "vote": "real",
+      "why": "Cites repealed Uri tax valuation ordinance (RB 3.2215), dropped from the official index."
+    },
+    {
+      "item": 406,
+      "vote": "legit",
+      "why": "Historical commencement clause putting a 2011 indirect amendment of the 2009 BRSD into force on 2012-07-01."
+    },
+    {
+      "item": 407,
+      "vote": "real",
+      "why": "Still states Art. 67 of the 2004 Conservatory Ordinance (481.4.11) remains in force; ordinance repealed 2026-10-01."
+    },
+    {
+      "item": 408,
+      "vote": "real",
+      "why": "Declares Art. 63-67 of the 2004 Conservatory Ordinance (481.4.11) applicable; ordinance repealed 2026-10-01."
+    },
+    {
+      "item": 409,
+      "vote": "artefact",
+      "why": "Text cites 1997 VO PV; program misresolved it to the 2013 premium reduction parameters regulation (832.213)."
+    },
+    {
+      "item": 410,
+      "vote": "real",
+      "why": "Cites 2018 ICT ordinance (OTIC/ICTV, 152.042), repealed on 2023-03-01."
+    },
+    {
+      "item": 411,
+      "vote": "real",
+      "why": "Cites 2018 ICT ordinance (OTIC/ICTV, 152.042), repealed on 2023-03-01."
+    },
+    {
+      "item": 412,
+      "vote": "real",
+      "why": "Cites 2018 ICT ordinance (OTIC/ICTV, 152.042), repealed on 2023-03-01."
+    },
+    {
+      "item": 413,
+      "vote": "real",
+      "why": "Cites 1995 gaming machines ordinance (OAJ/SpV, 935.551), repealed on 2021-01-01."
+    },
+    {
+      "item": 414,
+      "vote": "legit",
+      "why": "Deliberately cites the repealed 2012 parish decree in its frozen historical state ('etat au 31 decembre 2019')."
+    },
+    {
+      "item": 415,
+      "vote": "legit",
+      "why": "Transitional provision keeping specified articles of the repealed 2005 OPIS applicable ('continuent de s'appliquer')."
+    },
+    {
+      "item": 416,
+      "vote": "real",
+      "why": "Cites 1971 special allowances decree (866.1), repealed on 2016-01-01."
+    },
+    {
+      "item": 417,
+      "vote": "legit",
+      "why": "Transitional rule governing validity of decisions rendered under the repealed 2013 special pedagogy ordinance."
+    },
+    {
+      "item": 418,
+      "vote": "legit",
+      "why": "Explicit removal clause ('est retiree des publications systematiques') withdrawing RSF 141.1.2."
+    },
+    {
+      "item": 419,
+      "vote": "real",
+      "why": "Cites 1967 Fribourg Roads Act (741.1), which was subsequently repealed on 2023-01-01."
+    },
+    {
+      "item": 420,
+      "vote": "real",
+      "why": "Cites 2017 subsidized functions classification ordinance (122.72.821), repealed on 2021-01-01."
+    },
+    {
+      "item": 421,
+      "vote": "real",
+      "why": "Cites 1965 fire police regulation (731.0.11), repealed on 2018-07-01."
+    },
+    {
+      "item": 422,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites RSF 818.11 (poisons execution decree), repealed on 2018-01-01."
+    },
+    {
+      "item": 423,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites RSF 821.41.24 (swimming pool hygiene ordinance), repealed on 2019-01-01."
+    },
+    {
+      "item": 424,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites RSF 914.10.511 (waste as animal feed ordinance), repealed on 2014-05-01."
+    },
+    {
+      "item": 425,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites 1993 animal feed waste ordinance (914.10.511), repealed on 2014-05-01."
+    }
+  ]
+}

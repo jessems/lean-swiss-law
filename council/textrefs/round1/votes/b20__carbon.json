@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b20",
+  "votes": [
+    {
+      "item": 476,
+      "vote": "legit",
+      "why": "Final repeal/withdrawal list (Art. 171 Justizgesetz) terminating the 1992 criminal legal assistance concordat (SGF 35.1)."
+    },
+    {
+      "item": 477,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 1996 cantonal Criminal Procedure Code (SGF 32.1), repealed and absent from official index."
+    },
+    {
+      "item": 478,
+      "vote": "artefact",
+      "why": "'NG 211 und 221' refers to systematic collection chapters (ZGB/OR implementing acts), not an act numbered 211."
+    },
+    {
+      "item": 479,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (NG 262.2), repealed in 2011 and removed from the official index."
+    },
+    {
+      "item": 480,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (NG 262.2), repealed in 2011 and removed from the official index."
+    },
+    {
+      "item": 481,
+      "vote": "cannot",
+      "why": "Truncated list excerpt omits Art. 1's governing clause, leaving unclear whether it repeals or applies the 1967 ordinance."
+    },
+    {
+      "item": 482,
+      "vote": "legit",
+      "why": "Final repeal provision (Art. 16) abolishing specific sections of the 1982 cantonal veterinary ordinance (NG 826.11)."
+    },
+    {
+      "item": 483,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (NG 262.2), repealed in 2011 and removed from the official index."
+    },
+    {
+      "item": 484,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (sGS 961.71), repealed in 2011 and removed from the official index."
+    },
+    {
+      "item": 485,
+      "vote": "legit",
+      "why": "Transitional tax rule explicitly citing 'in der Fassung gemäss Verordnung ... vom 22. November 2005'."
+    },
+    {
+      "item": 486,
+      "vote": "legit",
+      "why": "Transitional provision keeping the unamended 1994 IVöB (sGS 841.31) applicable toward cantons not adopting 2001 revisions."
+    },
+    {
+      "item": 487,
+      "vote": "artefact",
+      "why": "Explicitly cites Art. 299 of the federal Swiss ZPO (SR 272), wrongly resolved to Thurgau's repealed cantonal ZPO."
+    },
+    {
+      "item": 488,
+      "vote": "artefact",
+      "why": "Explicitly cites Art. 347 of the federal Swiss ZPO (SR 272), wrongly resolved to Thurgau's repealed cantonal ZPO."
+    },
+    {
+      "item": 489,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (RB 279), repealed and absent from Thurgau's official index."
+    },
+    {
+      "item": 490,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (RB 279), repealed and absent from Thurgau's official index."
+    },
+    {
+      "item": 491,
+      "vote": "real",
+      "why": "Statutory typo '(RB 3.211)' (for in-force FHV, RB 3.2111); number 3.211 is absent from Uri's index."
+    },
+    {
+      "item": 492,
+      "vote": "real",
+      "why": "Cites Uri's repealed cantonal Criminal Procedure Code (RB 3.9222), absent from the official index."
+    },
+    {
+      "item": 493,
+      "vote": "real",
+      "why": "Cites repealed Uri summary-procedure regulation (RB 9.2231), absent from the official index."
+    },
+    {
+      "item": 494,
+      "vote": "real",
+      "why": "Cites repealed Uri property tax valuation ordinance (RB 3.2215), absent from the official index."
+    },
+    {
+      "item": 495,
+      "vote": "real",
+      "why": "Cites Art. 3 EGBGZ (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 496,
+      "vote": "real",
+      "why": "Cites Art. 24 EGBGZ (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 497,
+      "vote": "real",
+      "why": "Cites Art. 31-32 EGBGZ (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 498,
+      "vote": "real",
+      "why": "Cites Art. 16 EGBGZ (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 499,
+      "vote": "real",
+      "why": "Ingress cites Zug's repealed 1983 child allowance ordinance (844.411), absent from the official index."
+    },
+    {
+      "item": 500,
+      "vote": "legit",
+      "why": "Historical commencement clause setting the 1 July 2012 entry into force of a 2011 amendment to BRSD (161.11)."
+    }
+  ]
+}

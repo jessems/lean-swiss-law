@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b19",
+  "votes": [
+    {
+      "item": 451,
+      "vote": "legit",
+      "why": "Transitional provision regulating the term of office of the board elected under the repealed 2004 BLPK-Dekret."
+    },
+    {
+      "item": 452,
+      "vote": "cannot",
+      "why": "Truncated list item omits § 1's governing verb, leaving unclear whether it repeals or applies the 1995 ordinance."
+    },
+    {
+      "item": 453,
+      "vote": "cannot",
+      "why": "Truncated list item omits § 18's governing clause, leaving unclear whether it repeals or reserves the 1937 act."
+    },
+    {
+      "item": 454,
+      "vote": "artefact",
+      "why": "Volksschule ordinance (411.350) cites general school disciplinary ordinance, wrongly resolved to repealed vocational-school ordinance 420.220."
+    },
+    {
+      "item": 455,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (SG 222.200), repealed in January 2011."
+    },
+    {
+      "item": 456,
+      "vote": "real",
+      "why": "Riehen municipal regulation ingress cites Basel-Stadt's 1993 Public Dental Care Act (328.200), repealed in 2012."
+    },
+    {
+      "item": 457,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 1967 Roads Act (SGF 741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 458,
+      "vote": "artefact",
+      "why": "Cites 2 July 1968 implementing decree, wrongly resolved to same-date commission organization decree (SGF 721.0.12)."
+    },
+    {
+      "item": 459,
+      "vote": "real",
+      "why": "Cites SGF 821.41.24 on public swimming pool hygiene, repealed on 2019-01-01."
+    },
+    {
+      "item": 460,
+      "vote": "real",
+      "why": "Cites SGF 903.1 on national economic supply, repealed on 2025-07-01."
+    },
+    {
+      "item": 461,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2003 Lottery Tax Fund Ordinance (SGF 958.15), repealed on 2021-01-01."
+    },
+    {
+      "item": 462,
+      "vote": "artefact",
+      "why": "Cites Art. 306-307 of the federal Criminal Procedure Code (SR 312.0), wrongly resolved to OW's repealed cantonal StPO."
+    },
+    {
+      "item": 463,
+      "vote": "artefact",
+      "why": "Explicitly cites the federal StPO of 5 October 2007 (SR 312.0), wrongly resolved to OW's repealed cantonal StPO."
+    },
+    {
+      "item": 464,
+      "vote": "real",
+      "why": "Ingress cites the 1999 EDK teacher diploma recognition regulation (sGS 230.323), repealed on 2020-01-01."
+    },
+    {
+      "item": 465,
+      "vote": "legit",
+      "why": "Transitional rule applying the provision to ongoing COVID-19 credits granted under the expired April 2020 emergency ordinance."
+    },
+    {
+      "item": 466,
+      "vote": "real",
+      "why": "Ingress cites Solothurn's 1909 Kantonsschule Act (414.111), repealed on 2007-01-01."
+    },
+    {
+      "item": 467,
+      "vote": "real",
+      "why": "Ingress cites Solothurn's 1928 Roads Act (725.111), repealed on 2003-01-01."
+    },
+    {
+      "item": 468,
+      "vote": "real",
+      "why": "Delegation clause cites Zug's 1965 civil defense bandage ordinance (531.912), repealed in June 2016."
+    },
+    {
+      "item": 469,
+      "vote": "artefact",
+      "why": "Amends the 2005-2008 staffing decree of 16 December 2004, wrongly resolved to the 2009-2011 decree (154.212)."
+    },
+    {
+      "item": 470,
+      "vote": "real",
+      "why": "Cites Basel-Stadt's 2010 Foreigners Coercive Measures Enforcement Act (123.300), repealed and absent from official index."
+    },
+    {
+      "item": 471,
+      "vote": "artefact",
+      "why": "'SG 06.10.1829' is a chronological 1829 enactment date, misparsed as a systematic collection number."
+    },
+    {
+      "item": 472,
+      "vote": "artefact",
+      "why": "'SG 12.07.1834' is a chronological 1834 enactment date, misparsed as a systematic collection number."
+    },
+    {
+      "item": 473,
+      "vote": "legit",
+      "why": "Final repeal/withdrawal list (Art. 171 Justizgesetz) terminating the 1977 civil judgment enforcement concordat (SGF 276.1)."
+    },
+    {
+      "item": 474,
+      "vote": "legit",
+      "why": "Final repeal/withdrawal list (Art. 171 Justizgesetz) terminating the 1992 criminal legal assistance concordat (SGF 35.1)."
+    },
+    {
+      "item": 475,
+      "vote": "legit",
+      "why": "Final repeal/withdrawal list (Art. 171 Justizgesetz) terminating the 1974 civil legal assistance concordat (SGF 274.1)."
+    }
+  ]
+}

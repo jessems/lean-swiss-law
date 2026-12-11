@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b09",
+  "votes": [
+    {"item": 201, "vote": "real", "why": "Explicitly cites the 1995 ORM (SR 413.11), repealed on 2024-08-01."},
+    {"item": 202, "vote": "real", "why": "Preamble cites the 2002 LPPCi (SR 520.1), repealed on 2021-01-01."},
+    {"item": 203, "vote": "artefact", "why": "Substring extracted from the title of a cited Vaud cantonal amending act (RSVM 817.01), not a federal reference."},
+    {"item": 204, "vote": "real", "why": "Explicitly cites the 1877 Water Police Act (RS 721.10), repealed on 2013-01-01."},
+    {"item": 205, "vote": "real", "why": "Explicitly cites the 1994 OACE (RS 721.100.1), repealed on 2025-08-01."},
+    {"item": 206, "vote": "real", "why": "Preamble cites the 1983 pipeline safety ordinance (SR 746.2), repealed on 2007-05-01."},
+    {"item": 207, "vote": "real", "why": "Preamble cites the 2008 Goods Transport Act (SR 742.41), repealed on 2016-07-01."},
+    {"item": 208, "vote": "real", "why": "Explicitly cites the 1976 LSIT (RS 819.1), repealed on 2010-07-01."},
+    {"item": 209, "vote": "real", "why": "Explicitly cites the 1976 LSIT (RS 819.1), repealed on 2010-07-01."},
+    {"item": 210, "vote": "real", "why": "Explicitly cites the 1976 LSIT (RS 819.1), repealed on 2010-07-01."},
+    {"item": 211, "vote": "real", "why": "Explicitly cites the 2005 pilot project ordinance (RS 831.203), which has been repealed."},
+    {"item": 212, "vote": "real", "why": "Explicitly cites the 2005 pilot project ordinance (RS 831.203), which has been repealed."},
+    {"item": 213, "vote": "real", "why": "Explicitly cites the 2001 OQE (RS 910.14), repealed on 2014-01-01."},
+    {"item": 214, "vote": "artefact", "why": "Cites Art. 100 of Fribourg's in-force 2004 Constitution (SR 131.219), wrongly resolved to the 1857 Constitution."},
+    {"item": 215, "vote": "real", "why": "Cites Art. 16 al. 2 of the federal LHES (SR 414.71), repealed on 2015-01-01."},
+    {"item": 216, "vote": "artefact", "why": "LPCi here is Valais's cantonal civil protection law (RS-VS 520.1), not the repealed 1994 federal LPCi."},
+    {"item": 217, "vote": "real", "why": "Cites Art. 1 OTSC (SR 743.21), repealed on 2007-01-01."},
+    {"item": 218, "vote": "artefact", "why": "Cites Art. 63 of AIMP 2019, wrongly resolved to the 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 219, "vote": "artefact", "why": "Cites Art. 61 al. 2 let. b of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 220, "vote": "artefact", "why": "Cites Art. 51 al. 1 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 221, "vote": "artefact", "why": "Cites Art. 51 al. 4 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 222, "vote": "artefact", "why": "Cites Art. 44 and 45 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 223, "vote": "artefact", "why": "Cites Art. 36 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 224, "vote": "artefact", "why": "Cites Art. 45 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 225, "vote": "artefact", "why": "Cites Art. 52 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."}
+  ]
+}

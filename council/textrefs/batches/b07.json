@@ -1,0 +1,534 @@
+{
+ "batch": "b07",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "416.113.1",
+   "lang": "de",
+   "where": "§ 24",
+   "context": "body",
+   "citation": "Artikel 27 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "…Folgen des Nichtbestehens der Berufsmaturitätsprüfung während der beruflichen Grundbildung richten sich nach Artikel 27 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV).",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 151
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "416.113.1",
+   "lang": "de",
+   "where": "§ 25",
+   "context": "body",
+   "citation": "Artikel 26 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "Die Wiederholung der Prüfung richtet sich nach Artikel 26 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV).",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 152
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "812.61",
+   "lang": "de",
+   "where": "§ 11",
+   "context": "body",
+   "citation": "Artikel 30 LSV",
+   "excerpt": "Die Einhaltung von Artikel 30 LSV gewährleistet die Baubehörde; für Ausnahmen ist das Bau- und Justizdepartement zuständig.",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 153
+  },
+  {
+   "check": "federal",
+   "canton": "TG",
+   "act": "814.03",
+   "lang": "de",
+   "where": "§ 31",
+   "context": "body",
+   "citation": "Art. 30 LSV",
+   "excerpt": "…emeinde hat bei der Ausscheidung neuer Bauzonen nach Art. 29 LSV oder bei der Erschliessung von Bauzonen nach Art. 30 LSV nachzuweisen, dass die Planungswerte eingehalten sind.",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 154
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Artikel 16 der Verordnung über die eidgenössische Berufsmaturität",
+   "excerpt": "…Semesters dokumentiert die Schule die von den Lernenden erbrachten Leistungen in Form eines Zeugnisses gemäss Artikel 16 der Verordnung über die eidgenössische Berufsmaturität (BMV) und Artikel 19 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenöss…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 155
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "154.11",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "article 69, alinéa 4 LFP",
+   "excerpt": "Les prestations supplémentaires au sens de l'article 69, alinéa 4 LFP sont facturées en supplément. Cela concerne en particulier des enquêtes, expertises et d'autres prestations s…",
+   "resolved_to": {
+    "sr": "951.31",
+    "title": "Loi fédérale du 18 mars 1994 sur les fonds de placement (LFP)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 156
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "154.21",
+   "lang": "fr",
+   "where": "Art. 2a",
+   "context": "body",
+   "citation": "art. 22 LFP).",
+   "excerpt": "…re des coûts est évaluée sur la base des éléments de coûts présentés dans le calcul des marges contributives (art. 22 LFP).",
+   "resolved_to": {
+    "sr": "951.31",
+    "title": "Loi fédérale du 18 mars 1994 sur les fonds de placement (LFP)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 157
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "215.341",
+   "lang": "fr",
+   "where": "Art. 58",
+   "context": "body",
+   "citation": "art. 3, al. 3 OFMO).",
+   "excerpt": "…nes pour l’abornement de la zone III à hauteur de 30 pour cent des frais pris en compte par la Confédération (art. 3, al. 3 OFMO).",
+   "resolved_to": {
+    "sr": "211.432.27",
+    "title": "Ordonnance de l'Assemblée fédérale du 6 octobre 2006 sur le financement de la mensuration officielle (OFMO)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 158
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "914.10.6",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "art. 10 OELDA).",
+   "excerpt": "…les denrées alimentaires contaminées par les agents d'une maladie contagieuse pour l'homme ou pour l'animal (art. 10 OELDA).",
+   "resolved_to": {
+    "sr": "916.441.22",
+    "title": "Ordonnance du 3 février 1993 concernant l'élimination des déchets animaux (OELDA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 159
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "914.10.6",
+   "lang": "fr",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "art. 17 al. 3 OELDA);",
+   "excerpt": "…es denrées alimentaires qui ne sont pas à même d'assurer l'élimination des déchets animaux qu'ils produisent (art. 17 al. 3 OELDA);",
+   "resolved_to": {
+    "sr": "916.441.22",
+    "title": "Ordonnance du 3 février 1993 concernant l'élimination des déchets animaux (OELDA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 160
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "L 5 05.24",
+   "lang": "fr",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "article 38 de la loi fédérale sur le commerce des denrées alimentaires et de divers objets usuels,",
+   "excerpt": "Les contrevenants au présent règlement sont passibles des dispositions de l’article 38 de la loi fédérale sur le commerce des denrées alimentaires et de divers objets usuels, du 8 décembre 1905, et de l’article 137 de la loi sur les constructions et les installations diverses, du 14…",
+   "resolved_to": {
+    "sr": "817.0",
+    "title": "Loi fédérale sur le commerce des denrées alimentaires et de divers objets usuels",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1995-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 161
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.01.1",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "art. 22, al. 1 LCH)",
+   "excerpt": "la communication de renseignements à des particuliers (art. 22, al. 1 LCH) [A] ,",
+   "resolved_to": {
+    "sr": "935.12",
+    "title": "Loi fédérale du 1er juillet 1966 sur l'encouragement du crédit à l'hôtellerie et aux stations de villégiature",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-12-15",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 162
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.01.1",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "article 3 et 5 LCH.",
+   "excerpt": "les frais d'instruction ou rappel si l'habitant ne fait pas ses déclarations conformément à l'article 3 et 5 LCH.",
+   "resolved_to": {
+    "sr": "935.12",
+    "title": "Loi fédérale du 1er juillet 1966 sur l'encouragement du crédit à l'hôtellerie et aux stations de villégiature",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-12-15",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 163
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.01.1",
+   "lang": "fr",
+   "where": "Art. 18",
+   "context": "body",
+   "citation": "article 22, alinéa 3, LCH",
+   "excerpt": "L'autorité qui autorise la transmission de données en application de l'article 22, alinéa 3, LCH [A] fixe dans sa décision le montant de l'émolument perçu, en fonction de l'ampleur et de la difficulté du tr…",
+   "resolved_to": {
+    "sr": "935.12",
+    "title": "Loi fédérale du 1er juillet 1966 sur l'encouragement du crédit à l'hôtellerie et aux stations de villégiature",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-12-15",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 164
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "173.32",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "loi fédérale du 9 octobre 1992",
+   "excerpt": "loi du 28 octobre 2008 modifiant celle du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (RSVM 817.01) ;",
+   "resolved_to": {
+    "sr": "817.0",
+    "title": "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 165
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "413.04.1",
+   "lang": "fr",
+   "where": "Art. 41",
+   "context": "body",
+   "citation": "RS 412.101.221.73",
+   "excerpt": "…rofessionnelle initiale d’employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC), RS 412.101.221.73",
+   "resolved_to": {
+    "sr": "412.101.221.73",
+    "title": "Ordonnance du SEFRI du 26 septembre 2011 sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 166
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "419.01",
+   "lang": "fr",
+   "where": "Art. 85",
+   "context": "body",
+   "citation": "Loi fédérale du 6 octobre 1995",
+   "excerpt": "Loi fédérale du 6 octobre 1995 sur les Hautes écoles spécialisées",
+   "resolved_to": {
+    "sr": "414.71",
+    "title": "Loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 167
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "648.11",
+   "lang": "fr",
+   "where": "Art. 81",
+   "context": "body",
+   "citation": "RS 170.21",
+   "excerpt": "…10 de la loi fédérale du 26.03.1934 sur les garanties politiques et de police en faveur de la Confédération (RS 170.21); art.123 de la loi fédérale du 03.02.1995 sur l'armée et l'administration militaire (RS 510.10); art.21 de l…",
+   "resolved_to": {
+    "sr": "170.21",
+    "title": "Loi fédérale du 26 mars 1934 sur les garanties politiques et de police en faveur de la Confédération (Loi sur les garanties politiques, LGar)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-12-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 168
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "648.11",
+   "lang": "fr",
+   "where": "Art. 81",
+   "context": "body",
+   "citation": "RS 170.21",
+   "excerpt": "…10 de la loi fédérale du 26.03.1934 sur les garanties politiques et de police en faveur de la Confédération (RS 170.21); art.123 de la loi fédérale du 03.02.1995 sur l'armée et l'administration militaire (RS 510.10); art.21 de l…",
+   "resolved_to": {
+    "sr": "170.21",
+    "title": "Loi fédérale du 26 mars 1934 sur les garanties politiques et de police en faveur de la Confédération (Loi sur les garanties politiques, LGar)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-12-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 169
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "648.21",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "loi fédérale du 9 octobre 1992",
+   "excerpt": "loi du 28 octobre 2008 modifiant celle du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (RSVM 817.01) ;",
+   "resolved_to": {
+    "sr": "817.0",
+    "title": "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 170
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "721.01",
+   "lang": "fr",
+   "where": "Art. 55",
+   "context": "body",
+   "citation": "RS 721.10",
+   "excerpt": "Loi fédérale du 22.06.1877 sur la police des eaux (RS 721.10)",
+   "resolved_to": {
+    "sr": "721.10",
+    "title": "Loi fédérale du 22 juin 1877 sur la police des eaux",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2013-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 171
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 813.11",
+   "excerpt": "l'ordonnance du 18 mai 2005 sur les produits chimiques (OChim - RS 813.11)[B] ;",
+   "resolved_to": {
+    "sr": "813.11",
+    "title": "Ordonnance du 18 mai 2005 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2015-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 172
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "814.11.1",
+   "lang": "fr",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "article 19 OTD",
+   "excerpt": "pour les installations de traitement de déchets, les éléments prévus à l'article 19 OTD [C] .",
+   "resolved_to": {
+    "sr": "814.600",
+    "title": "Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 173
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "818.00.300322.1",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance fédérale du 16 février 2022",
+   "excerpt": "abrogeant celui du 16 février 2022 d'application de l'ordonnance fédérale du 16 février 2022 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière",
+   "resolved_to": {
+    "sr": "818.101.26",
+    "title": "Ordonnance du 16 février 2022 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 174
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "822.05.1",
+   "lang": "fr",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "ordonnance fédérale du 24 décembre 1954",
+   "excerpt": "Les explosifs doivent être entreposés à part, conformément aux dispositions de l'ordonnance fédérale du 24 décembre 1954 concernant la prévention des accidents dans les travaux exécutés à l'aide d'explosifs [H] .",
+   "resolved_to": {
+    "sr": "832.314.11",
+    "title": "Ordonnance du 24 décembre 1954 concernant la prévention des accidents dans les travaux exécutés à l'aide d'explosifs",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1980-06-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 175
+  }
+ ]
+}

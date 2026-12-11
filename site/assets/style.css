@@ -2388,3 +2388,6 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
 .hero-lean-stat span { font-size: clamp(1.9rem, 1.2rem + 1.6vw, 2.7rem); font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums;
   background: linear-gradient(90deg, #3fb950, var(--cb-blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero-map-title { margin-bottom: 0.7rem; }
+
+/* text checks block in the canton panel (numbering view) */
+.xmap-subhead { margin: 1rem 0 0.35rem; font-size: 0.95rem; font-weight: 600; }

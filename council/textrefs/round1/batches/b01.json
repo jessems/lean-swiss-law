@@ -1,0 +1,530 @@
+{
+ "batch": "b01",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "811.12",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 11, 21, 22 und 24 des Bundesgesetzes vom 18. Dezember 1970",
+   "excerpt": "gestützt auf Art. 11, 21, 22 und 24 des Bundesgesetzes vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten der Menschen und Art. 33 des Gesetzes vom 25. April 1965 über d…",
+   "resolved_to": {
+    "sr": "818.101",
+    "title": "Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 1
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "439.32-1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 1a des Bundesgesetzes vom 6. Oktober 1995 über die Fachhochschulen",
+   "excerpt": "gestützt auf Artikel 1a des Bundesgesetzes vom 6. Oktober 1995 über die Fachhochschulen (FHSG),",
+   "resolved_to": {
+    "sr": "414.71",
+    "title": "Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz, FHSG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 2
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "486.1",
+   "lang": "de",
+   "where": "Art. 82",
+   "context": "body",
+   "citation": "Art. 82 der Vollziehungsverordnung zum Luftfahrtgesetz",
+   "excerpt": "Art. 82 der Vollziehungsverordnung zum Luftfahrtgesetz",
+   "resolved_to": {
+    "sr": "748.01",
+    "title": "Vollziehungsverordnung vom 5. Juni 1950 zum Luftfahrtgesetz",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1974-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 3
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "923",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 22 und 73 des Bundesgesetzes über die Kranken- und Unfallversicherung",
+   "excerpt": "Der Regierungsrat des Kantons Basel-Landschaft, in Ausführung der Artikel 22 und 73 des Bundesgesetzes über die Kranken- und Unfallversicherung vom 13. Juni 1911, beschliesst:",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Bundesgesetz über die Kranken- und Unfallversicherung",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1996-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 4
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "214.320",
+   "lang": "de",
+   "where": "§ 36",
+   "context": "body",
+   "citation": "Art. 88 TVAV)",
+   "excerpt": "Archivierung (Art. 88 TVAV)",
+   "resolved_to": {
+    "sr": "211.432.21",
+    "title": "Technische Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung (TVAV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 5
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "340.800",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 29 der Verordnung über das Inverkehrbringen von Düngern",
+   "excerpt": "…g über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 5. Juni 2015, Art. 29 der Verordnung über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV) vom 10. Januar 2001, sowie auf § 4 des Gesetzes über die Verwaltungsgebühren vom 9.…",
+   "resolved_to": {
+    "sr": "916.171",
+    "title": "Verordnung vom 10. Januar 2001 über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 6
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "419.900",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Art. 16 Abs. 2 des Fachhochschulgesetzes",
+   "excerpt": "Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes. *",
+   "resolved_to": {
+    "sr": "414.71",
+    "title": "Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz, FHSG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 7
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "BaB 153.840",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 38 des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts",
+   "excerpt": "…29. April 1992 sowie §§ 1 und 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972, in Anwendung von Art. 38 des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG) vom 29. September 1952,",
+   "resolved_to": {
+    "sr": "141.0",
+    "title": "Bundesgesetz vom 29. September 1952 über Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2018-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 8
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "432.12.1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Bundesgesetz vom 6. Oktober 1995",
+   "excerpt": "gestützt auf das Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (FHSG);",
+   "resolved_to": {
+    "sr": "414.71",
+    "title": "Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz, FHSG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 9
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "866.2.16",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Artikel 14 VEP:",
+   "excerpt": "d) | Von den Höchstzahlen ausgenommene Bewilligung für höchstens 90 Arbeitstage gemäss Artikel 14 VEP: | Fr. 200",
+   "resolved_to": {
+    "sr": "142.203",
+    "title": "Verordnung vom 23. Mai 2001 über die schrittweise Einführung des freien Personenverkehrs zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten (Verordnung über die Einführung des freien Personenverkehrs, VEP)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2002-06-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 10
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "866.3.3",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Bundesgesetz vom 20. Dezember 1985",
+   "excerpt": "gestützt auf das Bundesgesetz vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven;",
+   "resolved_to": {
+    "sr": "823.33",
+    "title": "Bundesgesetz vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 11
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "914.10.6",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Artikel 19 VETA",
+   "excerpt": "* b) Er schliesst die erforderlichen Vereinbarungen mit anderen Kantonen ab, um die Region mit der in Artikel 19 VETA vorgesehenen Infrastruktur zu versehen.",
+   "resolved_to": {
+    "sr": "916.441.22",
+    "title": "Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 12
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "914.10.6",
+   "lang": "de",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "Art. 11 VETA).",
+   "excerpt": "* a) Es erteilt die Bewilligungen für die Entsorgung tierischer Abfälle (Art. 11 VETA).",
+   "resolved_to": {
+    "sr": "916.441.22",
+    "title": "Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 13
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "736",
+   "lang": "de",
+   "where": "§ 39",
+   "context": "body",
+   "citation": "Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000",
+   "excerpt": "Die Dienststelle Raum und Wirtschaft kann gestützt auf Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000",
+   "resolved_to": {
+    "sr": "746.11",
+    "title": "Rohrleitungsverordnung vom 2. Februar 2000 (RLV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2019-08-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 14
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "775a",
+   "lang": "de",
+   "where": "§ 14",
+   "context": "body",
+   "citation": "Artikel 32 ff. VPK,",
+   "excerpt": "Im Übrigen regeln die Vorschriften des Bundes, namentlich die Artikel 32 ff. VPK, die Erteilung, Erneuerung, Änderung und Übertragung der Bewilligung.",
+   "resolved_to": {
+    "sr": "744.11",
+    "title": "Verordnung vom 25. November 1998 über die Personenbeförderungskonzession (VPK)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 15
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "811.1",
+   "lang": "de",
+   "where": "Art. 28a",
+   "context": "body",
+   "citation": "Bundesgesetz vom 21. März 1997",
+   "excerpt": "Für die bestehenden Investitionshilfedarlehen gelten bis zu deren vollständigen Rückzahlungen das Bundesgesetz vom 21. März 1997 über Investitionshilfen für Berggebiete (IHG) sowie die eidgenössischen und kantonalen Ausführungsbestimmunge…",
+   "resolved_to": {
+    "sr": "901.1",
+    "title": "Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2008-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 16
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "862.1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Bundesgesetzes vom 9. Juni 1977",
+   "excerpt": "gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 9. Juni 1977 über das Messwesen (Messgesetz),",
+   "resolved_to": {
+    "sr": "941.20",
+    "title": "Bundesgesetz vom 9. Juni 1977 über das Messwesen",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2013-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 17
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "912.3",
+   "lang": "de",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "Art. 4 der BWIS-Abgeltungsverordnung",
+   "excerpt": "Für die vom Bund als ausserordentliches Ereignis gestützt auf Art. 4 der BWIS-Abgeltungsverordnung deklarierten Anlässe gelten die IKAPOL-Ansätze.",
+   "resolved_to": {
+    "sr": "120.6",
+    "title": "Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-09-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 18
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "111.21",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Art. 47 Abs. 2 des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts",
+   "excerpt": "erhebt gemäss Art. 47 Abs. 2 des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts Beschwerde.",
+   "resolved_to": {
+    "sr": "141.0",
+    "title": "Bundesgesetz vom 29. September 1952 über Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2018-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 19
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "720.31",
+   "lang": "de",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "Art. 3 der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile.",
+   "excerpt": "Verteilt werden die Mittel aus den Mineralölsteuererträgen gemäss Art. 3 der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile.",
+   "resolved_to": {
+    "sr": "725.116.25",
+    "title": "Verordnung vom 9. Dezember 1985 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2008-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 20
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "431.1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 54 Abs. 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung",
+   "excerpt": "in Ausführung von Art. 54 Abs. 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 8. Oktober 1982 und Art. 17 Abs. 2 der Verordnung über die Organisation der wirtschaftlichen Landesversor…",
+   "resolved_to": {
+    "sr": "531",
+    "title": "Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-06-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 21
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "738.3",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Art. 5 lit. d IHG)",
+   "excerpt": "Leistungen des Staates (Art. 5 lit. d IHG)",
+   "resolved_to": {
+    "sr": "901.1",
+    "title": "Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2008-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 22
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "190.103",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Art. 300 ff. des Bundesgesetzes über die Bundesstrafrechtspflege",
+   "excerpt": "…derhandlung in Büsingen begangen hat, das Recht, gegen die Strafverfügung des zuständigen Departements gemäss Art. 300 ff. des Bundesgesetzes über die Bundesstrafrechtspflege die gerichtliche Beurteilung anzurufen; der Gerichtsstand ist bei den für Schaffhausen zuständigen Gerichten…",
+   "resolved_to": {
+    "sr": "312.0",
+    "title": "Bundesgesetz vom 15. Juni 1934 über die Bundesstrafrechtspflege",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2011-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 23
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "354.113",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "SR 741.03",
+   "excerpt": "Ordnungsbussengesetz (OBG) vom 24. Juni 1970 (SR 741.03)",
+   "resolved_to": {
+    "sr": "741.03",
+    "title": "Ordnungsbussengesetz vom 24. Juni 1970 (OBG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2020-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 24
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "941.292",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 13 f. des Bundesgesetzes über das Messwesen",
+   "excerpt": "gestützt auf Art. 13 f. des Bundesgesetzes über das Messwesen vom 9. Juni 1977, die Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 20…",
+   "resolved_to": {
+    "sr": "941.20",
+    "title": "Bundesgesetz vom 9. Juni 1977 über das Messwesen",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2013-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 25
+  }
+ ]
+}

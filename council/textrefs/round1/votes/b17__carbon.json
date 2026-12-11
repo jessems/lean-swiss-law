@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b17",
+  "votes": [
+    {
+      "item": 401,
+      "vote": "real",
+      "why": "Cites 1969 Intercantonal Arbitration Concordat (RS 279), no longer in the SR."
+    },
+    {
+      "item": 402,
+      "vote": "real",
+      "why": "Cites 1951 cableway concordat (SR 743.22), no longer published in the SR."
+    },
+    {
+      "item": 403,
+      "vote": "real",
+      "why": "Cites Art. 113 LAINF (SR 832.20), repealed on 2017-01-01."
+    },
+    {
+      "item": 404,
+      "vote": "artefact",
+      "why": "Cites Graubünden's cantonal tax act (LIG, BR 720.000), not federal Genetic Engineering Act (SR 814.91)."
+    },
+    {
+      "item": 405,
+      "vote": "real",
+      "why": "Cites Art. 371 CP on criminal record extracts, repealed in January 2023 by StReG."
+    },
+    {
+      "item": 406,
+      "vote": "real",
+      "why": "Cites Art. 74 OSC (SR 211.112.2), repealed in July 2013."
+    },
+    {
+      "item": 407,
+      "vote": "real",
+      "why": "Cites Art. 107 CP on community service, repealed in the 2018 sanctions reform."
+    },
+    {
+      "item": 408,
+      "vote": "real",
+      "why": "Cites Art. 107 CP, repealed in the 2018 sanctions reform."
+    },
+    {
+      "item": 409,
+      "vote": "artefact",
+      "why": "Cites Art. 56(1) of Ticino's cantonal Expropriation Act (RL 710.100, LEspr), not federal LEspr (SR 711)."
+    },
+    {
+      "item": 410,
+      "vote": "real",
+      "why": "Range Art. 752-760 CO includes Art. 752 CO (prospectus liability), repealed in 2020."
+    },
+    {
+      "item": 411,
+      "vote": "real",
+      "why": "Cites Art. 126 OAC (SR 741.51), repealed on 2019-01-01."
+    },
+    {
+      "item": 412,
+      "vote": "real",
+      "why": "Range Art. 752-761 CO includes Art. 752 CO, repealed on 2020-01-01."
+    },
+    {
+      "item": 413,
+      "vote": "real",
+      "why": "Range Art. 752-761 CO includes Art. 761 CO, repealed on 2001-01-01."
+    },
+    {
+      "item": 414,
+      "vote": "real",
+      "why": "Cites Art. 20 OIAt (SR 814.318.142.1), repealed on 2022-01-01."
+    },
+    {
+      "item": 415,
+      "vote": "real",
+      "why": "Range Art. 28-41 LAI ends at Art. 41 LAI (SR 831.20), repealed in 2003."
+    },
+    {
+      "item": 416,
+      "vote": "real",
+      "why": "Cites Art. 26(4) LAI (SR 831.20), repealed on 2022-01-01."
+    },
+    {
+      "item": 417,
+      "vote": "real",
+      "why": "Range Art. 106-106c LAMal includes Art. 106 LAMal (SR 832.10), repealed in 2015."
+    },
+    {
+      "item": 418,
+      "vote": "real",
+      "why": "Cites Art. 102 LAINF (SR 832.20) on secrecy, repealed in 2003 by LPGA."
+    },
+    {
+      "item": 419,
+      "vote": "real",
+      "why": "Cites Art. 113 LAINF (SR 832.20), repealed on 2017-01-01."
+    },
+    {
+      "item": 420,
+      "vote": "real",
+      "why": "Cites Art. 97 LAVS (SR 831.10) on suspensive effect, repealed in 2021."
+    },
+    {
+      "item": 421,
+      "vote": "real",
+      "why": "Cites Art. 63(4) LAVS (SR 831.10), repealed on 2024-01-01."
+    },
+    {
+      "item": 422,
+      "vote": "real",
+      "why": "Range Art. 68-71 LADI includes Art. 71 LADI (SR 837.0), repealed in July 2003."
+    },
+    {
+      "item": 423,
+      "vote": "artefact",
+      "why": "Cites Graubünden's cantonal tax act (LIG, BR 720.000), not federal Genetic Engineering Act (SR 814.91)."
+    },
+    {
+      "item": 424,
+      "vote": "artefact",
+      "why": "Cites Graubünden's cantonal tax act (LIG, BR 720.000), not federal Genetic Engineering Act (SR 814.91)."
+    },
+    {
+      "item": 425,
+      "vote": "real",
+      "why": "Undated citation to Art. 41bis of Graubünden's Constitution (from 1892 text), absent in 2003 Constitution (SR 131.226)."
+    }
+  ]
+}

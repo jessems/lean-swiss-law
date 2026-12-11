@@ -1,0 +1,591 @@
+{
+ "batch": "b17",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "422.400",
+   "lang": "it",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "RS 279",
+   "excerpt": "4Sono applicabili le disposizioni del concordato intercantonale sull’arbitrato del 27 marzo 1969 (RS 279).",
+   "resolved_to": {
+    "sr": "279",
+    "title": "Concordato sull'arbitrato del 27 marzo 1969",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 401
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "770.310",
+   "lang": "it",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "art. 13 cpv. 2 del concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale",
+   "excerpt": "b)a una tassa ai sensi dell’art. 13 cpv. 2 del concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale del 15 ottobre 1951 compresa tra un minimo di fr. 50.-- e un massimo di fr. 10’000.-- stabilita in base all’a…",
+   "resolved_to": {
+    "sr": "743.22",
+    "title": "Concordato del 15 ottobre 1951 concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 402
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "530.100",
+   "lang": "it",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "articolo 113 LAINF",
+   "excerpt": "Le contravvenzioni secondo l'articolo 60 in combinazione con l'articolo 61 capoverso 2 LL, l'articolo 113 LAINF e l'articolo 12 LLD sono giudicate dal Dipartimento. La procedura si conforma alle disposizioni concernenti l…",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_113"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2017-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_113"
+   ],
+   "resolution_note": null,
+   "item": 403
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "it",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "art. 35 cpv. 2 LIG))",
+   "excerpt": "13\\. Manutenzione di immobili (art. 35 cpv. 2 LIG))",
+   "resolved_to": {
+    "sr": "814.91",
+    "title": "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)",
+    "eId": "art_35/para_2"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2010-08-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_35",
+    "art_35_a"
+   ],
+   "resolution_note": null,
+   "item": 404
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "150.100",
+   "lang": "it",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "articolo 371 del Codice penale",
+   "excerpt": "…eleggibilità sono determinanti le condanne che figurano nell’estratto del casellario giudiziale ai sensi dell’articolo 371 del Codice penale svizzero.",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_370_371"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_370_371"
+   ],
+   "resolution_note": null,
+   "item": 405
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "212.150",
+   "lang": "it",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "art. 73 e 74 OSC);",
+   "excerpt": "…t. 43 cpv. 2 e 44 cpv. 2 della legge federale sul diritto internazionale privato del 18 dicembre 1987 - LDIP; art. 73 e 74 OSC);",
+   "resolved_to": {
+    "sr": "211.112.2",
+    "title": "Ordinanza del 28 aprile 2004 sullo stato civile (OSC)",
+    "eId": "art_74"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2013-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_74",
+    "art_74_a"
+   ],
+   "resolution_note": null,
+   "item": 406
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "311.100",
+   "lang": "it",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "art. 107 CP",
+   "excerpt": "2È pure applicabile l’art. 107 CP concernente il lavoro di pubblica utilità.",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_107"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_107"
+   ],
+   "resolution_note": null,
+   "item": 407
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "311.100",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "art. 106 cpv. 2-5 e 107 CP.",
+   "excerpt": "2Per le contravvenzioni a leggi cantonali si applicano gli art. 106 cpv. 2-5 e 107 CP.",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_107"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_107"
+   ],
+   "resolution_note": null,
+   "item": 408
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "710.110",
+   "lang": "it",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "art. 56, capoverso 1 LEspr.",
+   "excerpt": "c)dell’immissione in possesso per l’acquisto del diritto oggetto dell’espropriazione secondo l’art. 56, capoverso 1 LEspr.",
+   "resolved_to": {
+    "sr": "711",
+    "title": "Legge federale del 20 giugno 1930 sull'espropriazione (LEspr)",
+    "eId": "art_55_56"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_55_56"
+   ],
+   "resolution_note": null,
+   "item": 409
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "743.100",
+   "lang": "it",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "articoli 752-760 del Codice delle obbligazioni.",
+   "excerpt": "…disposizioni del diritto privato. Sono in particolare applicabili a titolo di diritto pubblico suppletivo gli articoli 752-760 del Codice delle obbligazioni.",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)",
+    "eId": "art_752"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2020-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_752"
+   ],
+   "resolution_note": null,
+   "item": 410
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "760.110",
+   "lang": "it",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "art. 126 OAC;",
+   "excerpt": "…i e dei loro assicuratori qualora il richiedente renda verosimile un sufficiente interesse come previsto dall’art. 126 OAC;",
+   "resolved_to": {
+    "sr": "741.51",
+    "title": "Ordinanza del 27 ottobre 1976 sull'ammissione alla circolazione di persone e veicoli (Ordinanza sull'ammissione alla circolazione, OAC)",
+    "eId": "art_125_126"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2019-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_125_126"
+   ],
+   "resolution_note": null,
+   "item": 411
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "832.100",
+   "lang": "it",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "art. 752 a 761 CO",
+   "excerpt": "In deroga alla legge sulla responsabilità civile dello Stato gli art. 752 a 761 CO sono applicabili a titolo di diritto pubblico suppletivo.",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)",
+    "eId": "art_752"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2020-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_752"
+   ],
+   "resolution_note": null,
+   "item": 412
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "832.100",
+   "lang": "it",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "art. 752 a 761 CO",
+   "excerpt": "In deroga alla legge sulla responsabilità civile dello Stato gli art. 752 a 761 CO sono applicabili a titolo di diritto pubblico suppletivo.",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)",
+    "eId": "art_761"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2001-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_761"
+   ],
+   "resolution_note": null,
+   "item": 413
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "834.350",
+   "lang": "it",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "art. 20 OIAt,",
+   "excerpt": "…alimentati a legna (esigenze per la messa in commercio) utilizzati come riscaldamento, oltre ai disposti dell’art. 20 OIAt, devono avere almeno il seguente rendimento di combustione espresso come efficienza energetica η:",
+   "resolved_to": {
+    "sr": "814.318.142.1",
+    "title": "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)",
+    "eId": "art_20"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2022-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_20",
+    "art_20_a",
+    "art_20_b",
+    "art_20_c",
+    "art_20_d_20_e"
+   ],
+   "resolution_note": null,
+   "item": 414
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "851.400",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "art. 28-41 LAI);",
+   "excerpt": "b)le decisioni che accordano o rifiutano il diritto ad una rendita (art. 28-41 LAI);",
+   "resolved_to": {
+    "sr": "831.20",
+    "title": "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)",
+    "eId": "art_41"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_41"
+   ],
+   "resolution_note": null,
+   "item": 415
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "851.400",
+   "lang": "it",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 26 cpv. 4 LAI.",
+   "excerpt": "…ione della facoltà di curare gli assicurati o di fornire loro medicamenti o mezzi ausiliari conformemente all’art. 26 cpv. 4 LAI.",
+   "resolved_to": {
+    "sr": "831.20",
+    "title": "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)",
+    "eId": "art_26/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2022-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_26",
+    "art_26_bis"
+   ],
+   "resolution_note": null,
+   "item": 416
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "853.100",
+   "lang": "it",
+   "where": "Art. 43a",
+   "context": "body",
+   "citation": "art. 106-106c LAMal)",
+   "excerpt": "A. Richiedenti la riduzione dei premi (art. 106-106c LAMal)",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)",
+    "eId": "art_106"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_106",
+    "art_106_a_106_c"
+   ],
+   "resolution_note": null,
+   "item": 417
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "art. 102 LAINF)",
+   "excerpt": "Obbligo del segreto (art. 102 LAINF)",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_102"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_102",
+    "art_102_a"
+   ],
+   "resolution_note": null,
+   "item": 418
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "articolo 113 LAINF,",
+   "excerpt": "2Le contravvenzioni per negligenza ai sensi dell’articolo 113 LAINF, alla presente legge ed alle sue disposizioni esecutive sono punite con la multa fino a fr. 5000.--. La decisi…",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_113"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2017-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_113"
+   ],
+   "resolution_note": null,
+   "item": 419
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "855.100",
+   "lang": "it",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "art. 97 LAVS);",
+   "excerpt": "f.all’effetto sospensivo (art. 97 LAVS);",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)",
+    "eId": "art_97"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_97"
+   ],
+   "resolution_note": null,
+   "item": 420
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "856.100",
+   "lang": "it",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 63 cpv. 4 LAVS,",
+   "excerpt": "2Conformemente all’art. 63 cpv. 4 LAVS, l’amministrazione della Cassa cantonale di compensazione per gli assegni familiari è affidata alla Cassa cant…",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)",
+    "eId": "art_63/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_63",
+    "art_63_a",
+    "art_63_b"
+   ],
+   "resolution_note": null,
+   "item": 421
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "857.100",
+   "lang": "it",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 68-71 della LADI,",
+   "excerpt": "…gli assicurati che fruiscono delle prestazioni per occupazione fuori della regione di domicilio, in base agli art. 68-71 della LADI, tramite un’indennità di trasloco di un importo massimo di 5’000 franchi.",
+   "resolved_to": {
+    "sr": "837.0",
+    "title": "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)",
+    "eId": "art_71"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_71",
+    "art_71_a",
+    "art_71_b",
+    "art_71_c",
+    "art_71_d"
+   ],
+   "resolution_note": null,
+   "item": 422
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "it",
+   "where": "Art. 1b",
+   "context": "body",
+   "citation": "art. 10 cpv. 6 LIG)",
+   "excerpt": "2\\. Fattori fiscali del figlio (art. 10 cpv. 6 LIG)",
+   "resolved_to": {
+    "sr": "814.91",
+    "title": "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)",
+    "eId": "art_10/para_6"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 423
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "it",
+   "where": "Art. 1b",
+   "context": "body",
+   "citation": "articolo 10 capoverso 5 LIG",
+   "excerpt": "…ntribuenti tassati separatamente con autorità parentale congiunta, i fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 LIG vengono assegnati al titolare dell'autorità parentale a cui viene concesso lo sgravio conformemente all'artic…",
+   "resolved_to": {
+    "sr": "814.91",
+    "title": "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)",
+    "eId": "art_10/para_5"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 424
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "820.100",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 41bis della Costituzione del Cantone dei Grigioni",
+   "excerpt": "…sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb) del 7 ottobre 1983, nonché dell'art. 41bis della Costituzione del Cantone dei Grigioni",
+   "resolved_to": {
+    "sr": "131.226",
+    "title": "Costituzione del Cantone dei Grigioni, del 14 settembre 2003",
+    "eId": "art_41_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_41"
+   ],
+   "resolution_note": null,
+   "item": 425
+  }
+ ]
+}

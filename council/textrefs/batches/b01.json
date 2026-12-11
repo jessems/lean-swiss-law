@@ -1,0 +1,530 @@
+{
+ "batch": "b01",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "AI",
+   "act": "812.001",
+   "lang": "de",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "Art. 27a Abs. 2 der Verordnung über die Arzneimittel",
+   "excerpt": "Personen gemäss Art. 27a Abs. 2 der Verordnung über die Arzneimittel vom 17. Oktober 2001 (VAM) sind berechtigt, die in einer durch das Departement geführten Liste verzeichneten…",
+   "resolved_to": {
+    "sr": "812.212.21",
+    "title": "Verordnung vom 17. Oktober 2001 über die Arzneimittel (Arzneimittelverordnung, VAM)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2019-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 1
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "841.1",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Art. 14 des Bundesgesetzes über Massnahmen zur Förderung des Wohnungsbaues",
+   "excerpt": "Darlehensnehmerin für die gemäss Art. 14 des Bundesgesetzes über Massnahmen zur Förderung des Wohnungsbaues vorgesehenen Bundesdarlehen ist die Appenzell-Ausserrhodische Kantonalbank.",
+   "resolved_to": {
+    "sr": "842",
+    "title": "Bundesgesetz vom 19. März 1965 über Massnahmen zur Förderung des Wohnungsbaues",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-10-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 2
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "768.1",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Artikel 19 der Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien",
+   "excerpt": "…satz 2 der Verordnung des Bundesrates vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) und Artikel 19 der Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK) zu erlassen. *",
+   "resolved_to": {
+    "sr": "748.941",
+    "title": "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 3
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "486.1",
+   "lang": "de",
+   "where": "Art. 57",
+   "context": "body",
+   "citation": "Art. 57 und 60 der Vollziehungsverordnung zum Luftfahrtgesetz",
+   "excerpt": "Art. 57 und 60 der Vollziehungsverordnung zum Luftfahrtgesetz",
+   "resolved_to": {
+    "sr": "748.01",
+    "title": "Vollziehungsverordnung vom 5. Juni 1950 zum Luftfahrtgesetz",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1974-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 4
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "515.11",
+   "lang": "de",
+   "where": "§ 2",
+   "context": "body",
+   "citation": "Art. 14 Abs. 1 Bst. b–g sowie i der Strukturverbesserungsverordnung",
+   "excerpt": "Als bauliche Werke gelten alle Projekte gemäss Art. 14 Abs. 1 Bst. b–g sowie i der Strukturverbesserungsverordnung vom 7. Dezember 1998.",
+   "resolved_to": {
+    "sr": "913.1",
+    "title": "Verordnung vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 5
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "515.11",
+   "lang": "de",
+   "where": "§ 76",
+   "context": "body",
+   "citation": "Art. 15 und Art. 15a SVV;",
+   "excerpt": "* a) Kosten gemäss Art. 15 und Art. 15a SVV;",
+   "resolved_to": {
+    "sr": "913.1",
+    "title": "Verordnung vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 6
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "563.1",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Bundesgesetzes vom 9. Juni 1977",
+   "excerpt": "Die Aufsicht über den Vollzug des Bundesgesetzes vom 9. Juni 1977 über das Messwesen und der Ausführungserlasse obliegt der Volkswirtschafts- und Sanitätsdirektion.",
+   "resolved_to": {
+    "sr": "941.20",
+    "title": "Bundesgesetz vom 9. Juni 1977 über das Messwesen",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2013-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 7
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "419.903",
+   "lang": "de",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "Art. 84 Abs. 1 lit. a und b des Bundesgesetzes über die Organisation der Bundesrechtspflege",
+   "excerpt": "Die Beschwerdeentscheide des SRK und die Entscheide der SDK sind gemäss Art. 84 Abs. 1 lit. a und b des Bundesgesetzes über die Organisation der Bundesrechtspflege vom 16. Dezember 1943 beim Bundesgericht mit der staatsrechtlichen Beschwerde anfechtbar.",
+   "resolved_to": {
+    "sr": "173.110",
+    "title": "Bundesgesetz vom 16. Dezember 1943 über die Organisation der Bundesrechtspflege (Bundesrechtspflegegesetz, OG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 8
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "576.800",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Art. 6 Abs. 2 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz",
+   "excerpt": "Gemäss Art. 6 Abs. 2 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002, BZG (Stand 2. Dezember 2003), regeln die Kantone die interkantonale Zusammenarbeit.",
+   "resolved_to": {
+    "sr": "520.1",
+    "title": "Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 9
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "789.100",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 24sexies Abs. 1 der Bundesverfassung",
+   "excerpt": "im Sinne eines Gegenvorschlages zum «Initiativbegehren für einen wirksamen Naturschutz», gestützt auf Art. 24sexies Abs. 1 der Bundesverfassung vom 29. Mai 1874,",
+   "resolved_to": {
+    "sr": "101",
+    "title": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2000-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 10
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "914.10.6",
+   "lang": "de",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "Art. 16 Abs. 2 VETA).",
+   "excerpt": "…die Schlachtbetriebe und die Betriebe, in denen Abfälle anfallen, mit den Entsorgungsbetrieben abschliessen (Art. 16 Abs. 2 VETA).",
+   "resolved_to": {
+    "sr": "916.441.22",
+    "title": "Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 11
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "VIII A/3/6",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Art. 12b Abs. 6 Satz 1 IKV).",
+   "excerpt": "…hlüsse werden von den zuständigen Stellen unverzüglich dem SRK mitgeteilt, das diese Daten im NAREG einträgt (Art. 12b Abs. 6 Satz 1 IKV).",
+   "resolved_to": {
+    "sr": "512.41",
+    "title": "Verordnung vom 21. November 1990 über das Instruktionskorps (IKV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2002-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 12
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "VIII A/3/6",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Artikel 12b Absatz 9 Satz 4 IKV",
+   "excerpt": "m. * | den Vermerk «gelöscht» nach Artikel 12b Absatz 9 Satz 4 IKV sowie das Datum des Vermerks.",
+   "resolved_to": {
+    "sr": "512.41",
+    "title": "Verordnung vom 21. November 1990 über das Instruktionskorps (IKV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2002-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 13
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "VIII D/6/1",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "Verordnung des Bundesrates vom 6. Oktober 1986",
+   "excerpt": "Vorbehalten bleiben die Bestimmungen der Verordnung des Bundesrates vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer.",
+   "resolved_to": {
+    "sr": "823.21",
+    "title": "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2008-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 14
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "268.11",
+   "lang": "de",
+   "where": "§ 58",
+   "context": "body",
+   "citation": "Art. 63 bis 66 und 68 des Beamtengesetzes.",
+   "excerpt": "Für das Verfahren gelten sinngemäss die Bestimmungen der Art. 63 bis 66 und 68 des Beamtengesetzes.",
+   "resolved_to": {
+    "sr": "172.221.10",
+    "title": "Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2008-08-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 15
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "311.52",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Artikel 12ter Absatz 6 Satz 1 IKV).",
+   "excerpt": "…hlüsse werden von den zuständigen Stellen unverzüglich dem SRK mitgeteilt, das diese Daten im NAREG einträgt (Artikel 12ter Absatz 6 Satz 1 IKV).",
+   "resolved_to": {
+    "sr": "512.41",
+    "title": "Verordnung vom 21. November 1990 über das Instruktionskorps (IKV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2002-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 16
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "652.1",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Art. 27 der Verordnung über die Abgeltung des regionalen Personenverkehrs",
+   "excerpt": "Die Direktion erarbeitet gemäss Art. 27 der Verordnung über die Abgeltung des regionalen Personenverkehrs (ARPV) in Abstimmung mit den betroffenen Kantonen zuhanden des Bundes eine Ausschreibungsplanung.",
+   "resolved_to": {
+    "sr": "745.16",
+    "title": "Verordnung vom 11. November 2009 über die Abgeltung des regionalen Personenverkehrs (ARPV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2025-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 17
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "652.1",
+   "lang": "de",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "Art. 10 ARPV",
+   "excerpt": "…nehmen mit dem Bund und den Transportunternehmen festzulegen, ob den Einheimischen vergünstigte Tarife gemäss Art. 10 ARPV angeboten werden.",
+   "resolved_to": {
+    "sr": "745.16",
+    "title": "Verordnung vom 11. November 2009 über die Abgeltung des regionalen Personenverkehrs (ARPV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2025-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 18
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "780.11",
+   "lang": "de",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "Art. 11 TVA);",
+   "excerpt": "überwacht die Verbrennungspflicht bzw. die thermische Behandlung von Abfällen (Art. 11 TVA);",
+   "resolved_to": {
+    "sr": "814.600",
+    "title": "Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 19
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "780.11",
+   "lang": "de",
+   "where": "Art. 22",
+   "context": "body",
+   "citation": "Art. 6 und 7 TVA);",
+   "excerpt": "sorgen für die getrennte Sammlung der Siedlungsabfälle und die Verwertung der kompostierbaren Abfälle (Art. 6 und 7 TVA);",
+   "resolved_to": {
+    "sr": "814.600",
+    "title": "Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 20
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "312.32",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Art. 12ter Abs. 9 Satz 4 IKV",
+   "excerpt": "m)* | den Vermerk «gelöscht» nach Art. 12ter Abs. 9 Satz 4 IKV sowie das Datum des Vermerks.",
+   "resolved_to": {
+    "sr": "512.41",
+    "title": "Verordnung vom 21. November 1990 über das Instruktionskorps (IKV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2002-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 21
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "730.001",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Art. 9–13 ENV",
+   "excerpt": "Das Baudepartement ist für die Erteilung der gemäss Art. 9–13 ENV erforderlichen Bewilligungen zuständig. Es kann die Zuständigkeit zur Erteilung von Bewilligungen für ortsfes…",
+   "resolved_to": {
+    "sr": "730.01",
+    "title": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1999-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 22
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "814.100",
+   "lang": "de",
+   "where": "Art. 24",
+   "context": "body",
+   "citation": "Art. 20 TVA)",
+   "excerpt": "Die Koordination der verschiedenen Bewilligungsverfahren (Art. 20 TVA) richtet sich nach Art. 66 des Baugesetzes. Leitverfahren für die im Zusammenhang mit dem Anlagenbau erforderl…",
+   "resolved_to": {
+    "sr": "814.600",
+    "title": "Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 23
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "2.3322",
+   "lang": "de",
+   "where": "Art. 33",
+   "context": "body",
+   "citation": "SR 641.811",
+   "excerpt": "Vollzug der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe (SR 641.811)",
+   "resolved_to": {
+    "sr": "641.811",
+    "title": "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2024-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 24
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "50.1311",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "SR 641.811",
+   "excerpt": "die Schwerverkehrsabgabeverordnung (SR 641.811) und die Nationalstrassenabgabeverordnung (SR 741.711) zu vollziehen",
+   "resolved_to": {
+    "sr": "641.811",
+    "title": "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2024-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 25
+  }
+ ]
+}

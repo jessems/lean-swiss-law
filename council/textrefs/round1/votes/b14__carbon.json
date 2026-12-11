@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b14",
+  "votes": [
+    {"item": 326, "vote": "real", "why": "Explicitly cites RS 235.11 (2022 OPDo), in force and outside the local text corpus."},
+    {"item": 327, "vote": "real", "why": "Explicitly cites RS 235.13 (2022 OCPD), in force and outside the local text corpus."},
+    {"item": 328, "vote": "artefact", "why": "Excerpt explicitly cites the repealed 1992 LPD; program resolved reused RS 235.1 to the 2020 LPD."},
+    {"item": 329, "vote": "artefact", "why": "Excerpt explicitly cites the repealed 1992 LPD; program resolved reused RS 235.1 to the 2020 LPD."},
+    {"item": 330, "vote": "artefact", "why": "Excerpt explicitly cites the repealed 1992 LPD; program resolved reused RS 235.1 to the 2020 LPD."},
+    {"item": 331, "vote": "real", "why": "Explicitly cites RS 0.741.621 (ADR Agreement), an in-force treaty outside the corpus."},
+    {"item": 332, "vote": "real", "why": "Explicitly cites RS 0.107 (UN CRC), an in-force treaty outside the corpus."},
+    {"item": 333, "vote": "real", "why": "Cites undated federal LPD (RS 235.1), in force and outside the local text corpus."},
+    {"item": 334, "vote": "artefact", "why": "Excerpt explicitly cites the repealed 1992 LPD; program resolved reused RS 235.1 to the 2020 LPD."},
+    {"item": 335, "vote": "real", "why": "Cites Art. 6 al. 1 AAD (SR 0.142.392.68, Dublin Agreement), outside the corpus."},
+    {"item": 336, "vote": "real", "why": "Cites undated federal LPD (SR 235.1), in force and outside the local text corpus."},
+    {"item": 337, "vote": "real", "why": "Cites undated federal LPD (RS 235.1), in force and outside the local text corpus."},
+    {"item": 338, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 339, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 340, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 341, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 342, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 343, "vote": "real", "why": "Preamble explicitly cites the 24 June 2009 OMPr (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 344, "vote": "real", "why": "Explicitly cites the 2005 OPer-D (RS 814.812.31), repealed on 2026-01-01."},
+    {"item": 345, "vote": "real", "why": "Explicitly cites the 2005 OPer-P (RS 814.812.32), repealed on 2026-01-01."},
+    {"item": 346, "vote": "real", "why": "Explicitly cites the 2005 OPer-Fu (RS 814.812.33), repealed on 2026-01-01."},
+    {"item": 347, "vote": "real", "why": "Explicitly cites the 2005 OPer-AH (RS 814.812.34), repealed on 2026-01-01."},
+    {"item": 348, "vote": "real", "why": "Explicitly cites the 2005 OPer-S (RS 814.812.35), repealed on 2026-01-01."},
+    {"item": 349, "vote": "real", "why": "Explicitly cites the 2005 OPer-Fo (RS 814.812.36), repealed on 2026-01-01."},
+    {"item": 350, "vote": "real", "why": "Explicitly cites the 2005 OPer-D (RS 814.812.31), repealed on 2026-01-01."}
+  ]
+}

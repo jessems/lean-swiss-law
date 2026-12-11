@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b01",
+  "votes": [
+    {"item": 1, "vote": "real", "why": "Cites repealed 2001 Arzneimittelverordnung (VAM) by exact date; replaced in 2019."},
+    {"item": 2, "vote": "real", "why": "Cites Art. 14 of repealed 1965 federal Wohnungsbaugesetz (SR 842, repealed 2003)."},
+    {"item": 3, "vote": "real", "why": "Cites repealed 1994 UVEK ordinance VLK (SR 748.941, repealed 2023) by exact date."},
+    {"item": 4, "vote": "real", "why": "Leftover reference to Vollziehungsverordnung zum Luftfahrtgesetz (SR 748.01, repealed 1974)."},
+    {"item": 5, "vote": "real", "why": "Cites repealed 1998 Strukturverbesserungsverordnung (SR 913.1, repealed 2023) by exact date."},
+    {"item": 6, "vote": "real", "why": "Cites Art. 15 and 15a SVV, referring to the 1998 SVV cited in § 2 (repealed 2023)."},
+    {"item": 7, "vote": "real", "why": "Cites repealed 1977 federal Messgesetz (SR 941.20, repealed 2013) by exact date."},
+    {"item": 8, "vote": "real", "why": "Cites repealed 1943 Bundesrechtspflegegesetz (OG, SR 173.110, repealed 2007) by exact date."},
+    {"item": 9, "vote": "real", "why": "Cites repealed 2002 Bevölkerungs- und Zivilschutzgesetz (BZG, repealed 2021) by exact date."},
+    {"item": 10, "vote": "real", "why": "Ingress still cites repealed 1874 Federal Constitution (SR 101, repealed 2000)."},
+    {"item": 11, "vote": "real", "why": "Leftover citation to Art. 16 Abs. 2 VETA (SR 916.441.22, repealed 2004)."},
+    {"item": 12, "vote": "artefact", "why": "IKV here (SRK/NAREG context) is intercantonal diploma recognition concordat, not military ordinance SR 512.41."},
+    {"item": 13, "vote": "artefact", "why": "IKV here (NAREG register) is intercantonal diploma recognition concordat, not federal military ordinance SR 512.41."},
+    {"item": 14, "vote": "real", "why": "Cites repealed 1986 federal ordinance BVO (SR 823.21, repealed 2008) by exact date."},
+    {"item": 15, "vote": "artefact", "why": "Unqualified Beamtengesetz in Nidwalden ordinance refers to cantonal Beamtengesetz, not federal BtG SR 172.221.10."},
+    {"item": 16, "vote": "artefact", "why": "IKV here (SRK/NAREG context) is intercantonal diploma recognition concordat, not federal military ordinance SR 512.41."},
+    {"item": 17, "vote": "real", "why": "Cites 2009 ARPV (SR 745.16, repealed 2025) by its pre-2025 title."},
+    {"item": 18, "vote": "real", "why": "Uses abbreviation ARPV defined in Art. 15 for the 2009 ordinance repealed in 2025."},
+    {"item": 19, "vote": "real", "why": "Leftover citation to Art. 11 TVA (SR 814.600, repealed 2016)."},
+    {"item": 20, "vote": "real", "why": "Leftover citation to Art. 6 and 7 TVA (SR 814.600, repealed 2016)."},
+    {"item": 21, "vote": "artefact", "why": "IKV here (NAREG deletion entry) is intercantonal diploma concordat, not federal military ordinance SR 512.41."},
+    {"item": 22, "vote": "real", "why": "Leftover citation to Art. 9-13 ENV (SR 730.01, repealed 1999)."},
+    {"item": 23, "vote": "real", "why": "Leftover citation to Art. 20 TVA (SR 814.600, repealed 2016)."},
+    {"item": 24, "vote": "artefact", "why": "Undated citation to SR 641.811 and title matches new 2024 SVAV currently in force under SR 641.811."},
+    {"item": 25, "vote": "artefact", "why": "Undated citation to Schwerverkehrsabgabeverordnung (SR 641.811) matches new 2024 SVAV in force under SR 641.811."}
+  ]
+}

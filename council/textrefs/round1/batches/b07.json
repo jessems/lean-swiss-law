@@ -1,0 +1,562 @@
+{
+ "batch": "b07",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "172.610",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.814.32",
+   "excerpt": "…vom 13. November 1979 und die im Rahmen dieses Übereinkommens von der Schweiz ratifizierten acht Protokolle (SR 0.814.32)",
+   "resolved_to": {
+    "sr": "0.814.32",
+    "title": "Übereinkommen vom 13. November 1979 über weiträumige grenzüberschreitende Luftverunreinigung",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 151
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "211.1",
+   "lang": "de",
+   "where": "Art. 441",
+   "context": "body",
+   "citation": "Artikel 35 HKsÜ.",
+   "excerpt": "…ständige Behörde im Bereiche des Schutzes des persönlichen Verkehrs gemäss Artikel 11 ESÜ, Artikel 21 HKÜ und Artikel 35 HKsÜ.",
+   "resolved_to": {
+    "sr": "0.211.231.011",
+    "title": "Übereinkommen vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern (Haager Kindesschutzübereinkommen, HKsÜ)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 152
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "2.2511",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Artikel 16 des Bundesgesetzes über den Datenschutz",
+   "excerpt": "…nur bekannt gegeben werden, wenn zusätzlich zu den Voraussetzungen nach Absatz 1 eine der Voraussetzungen von Artikel 16 des Bundesgesetzes über den Datenschutz (SR 235.1) erfüllt ist.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 153
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "2.2511",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "SR 235.1",
+   "excerpt": "…oraussetzungen nach Absatz 1 eine der Voraussetzungen von Artikel 16 des Bundesgesetzes über den Datenschutz (SR 235.1) erfüllt ist.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 154
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "3.3111",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.822.713.9",
+   "excerpt": "Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit (SR 0.822.713.9)",
+   "resolved_to": {
+    "sr": "0.822.713.9",
+    "title": "Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 155
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "3.3111",
+   "lang": "de",
+   "where": "Art. 65",
+   "context": "body",
+   "citation": "SR 0.822.721.1",
+   "excerpt": "Übereinkommen Nr. 111 vom 25. Juni 1958 über die Diskriminierung in Beschäftigung und Beruf (SR 0.822.721.1)",
+   "resolved_to": {
+    "sr": "0.822.721.1",
+    "title": "Übereinkommen Nr. 111 vom 25. Juni 1958 über die Diskriminierung in Beschäftigung und Beruf (mit Empfehlung)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 156
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "213.41",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 9 des Übereinkommens über die Rechte des Kindes",
+   "excerpt": "…inkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) vom 22. Juni 2001, Art. 9 des Übereinkommens über die Rechte des Kindes vom 20. November 1989, die eidgenössische Verordnung über die Adoption (Adoptionsverordnung, AdoV) vom 29. Ju…",
+   "resolved_to": {
+    "sr": "0.107",
+    "title": "Übereinkommen vom 20. November 1989 über die Rechte des Kindes",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 157
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "422.251",
+   "lang": "de",
+   "where": "§ 11",
+   "context": "body",
+   "citation": "Art. 8 Abs. 1 lit. c der Verordnung über die eidgenössische Berufsmaturität",
+   "excerpt": "Neben Englisch gemäss Art. 8 Abs. 1 lit. c der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung; BMV) vom 13. Juni 2025 sind folgende Landessprachen Grundlagenfächer für sämtlic…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 158
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "423.155",
+   "lang": "de",
+   "where": "§ 4a",
+   "context": "body",
+   "citation": "Art. 22 Abs. 5 der Verordnung über die eidgenössische Berufsmaturität",
+   "excerpt": "…innen und Schüler mit einem anerkannten Fremdsprachendiplom gemäss § 17 gilt die Dispensationsregelung gemäss Art. 22 Abs. 5 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 13. Juni 2025. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 159
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "914.111",
+   "lang": "de",
+   "where": "§ 4",
+   "context": "body",
+   "citation": "Art. 82 und 82a DZV,",
+   "excerpt": "…hlungen und von weiteren Beiträgen, mit Ausnahme der Beiträge im Sömmerungsgebiet und der Beiträge gemäss den Art. 82 und 82a DZV, sind beim DFR jährlich zwischen dem 15. Februar und 15. März einzureichen.",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)",
+    "eId": "art_82"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_82",
+    "art_82_a",
+    "art_82_b_82_c",
+    "art_82_d_82_g",
+    "art_82_h"
+   ],
+   "resolution_note": null,
+   "item": 160
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "991.111",
+   "lang": "de",
+   "where": "§ 4",
+   "context": "body",
+   "citation": "Art. 94–95 VRV;",
+   "excerpt": "…) * | die Bewilligung motorsportlicher Veranstaltungen auf allen öffentlichen Strassen gemäss Art. 52 SVG und Art. 94–95 VRV;",
+   "resolved_to": {
+    "sr": "741.11",
+    "title": "Verkehrsregelnverordnung vom 13. November 1962 (VRV)",
+    "eId": "art_94"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_94"
+   ],
+   "resolution_note": null,
+   "item": 161
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "920.17",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 63 und 64 der Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft",
+   "excerpt": "gestützt auf Art. 74 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft, Art. 63 und 64 der Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft und Art. 30 Abs. 2 des Gesetzes vom 7. Juni 1998 über die Landwirtschaft,",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)",
+    "eId": "art_63_64"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_63_64"
+   ],
+   "resolution_note": null,
+   "item": 162
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "920.17",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 74 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft,",
+   "excerpt": "gestützt auf Art. 74 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft, Art. 63 und 64 der Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft und Art. 30…",
+   "resolved_to": {
+    "sr": "910.1",
+    "title": "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)",
+    "eId": "art_74"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_74"
+   ],
+   "resolution_note": null,
+   "item": 163
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "920.18",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 61 und 62 der Verordnung über die Direktzahlungen an die Landwirtschaft",
+   "excerpt": "gestützt auf Art. 73 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998, Art. 61 und 62 der Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013 und auf Art. 15 Abs. 3 des Gesetzes über die Landwirtschaft vom 7. Juni 1998,",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)",
+    "eId": "art_61_62"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_61_62"
+   ],
+   "resolution_note": null,
+   "item": 164
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "824.761",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Artikel 30 LSV.",
+   "excerpt": "…s Amt für Gemeinden und Raumordnung gestattet Ausnahmen für die Erschliessung kleiner Teile von Bauzonen nach Artikel 30 LSV. *",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 165
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "842.11",
+   "lang": "de",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "Artikel 48 KVG",
+   "excerpt": "* d) setzt den Rahmentarif nach Artikel 48 KVG fest;",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)",
+    "eId": "art_48"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_48"
+   ],
+   "resolution_note": null,
+   "item": 166
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "910.112",
+   "lang": "de",
+   "where": "Art. 20a",
+   "context": "body",
+   "citation": "Artikeln 63 und 64 DZV.",
+   "excerpt": "…der DZV haben; Voraussetzungen und Rahmenbedingungen der Beitragsausrichtung richten sich im Übrigen nach den Artikeln 63 und 64 DZV.",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)",
+    "eId": "art_63_64"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_63_64"
+   ],
+   "resolution_note": null,
+   "item": 167
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "640.21",
+   "lang": "de",
+   "where": "§ 61",
+   "context": "body",
+   "citation": "Art. 17 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "a. * | die Promotionsbedingungen gemäss Art. 17 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) sind erfüllt;",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 168
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "640.221",
+   "lang": "de",
+   "where": "§ 2",
+   "context": "body",
+   "citation": "Art. 14 Abs. 3 der Verordnung über die eidgenössische Berufsmaturität",
+   "excerpt": "…n, mit denen eine Vereinbarung besteht, gelten die Bestimmungen der entsprechenden Vereinbarung, wobei gemäss Art. 14 Abs. 3 der Verordnung über die eidgenössische Berufsmaturität (BMV) vom 24. Juni 2009 zum Berufsmaturitätsunterricht zugelassen ist, wer im Wohnsitzkanton das Zulassungsve…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 169
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "911.200",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Art. 141 bis 143 Landwirtschaftsgesetz.",
+   "excerpt": "f) Förderung der Tierzucht gemäss Art. 141 bis 143 Landwirtschaftsgesetz. Der Kanton Basel-Stadt anerkennt die Beiträge des Kantons Basel-Landschaft zugunsten von Organisationen und Z…",
+   "resolved_to": {
+    "sr": "910.1",
+    "title": "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)",
+    "eId": "art_142_144"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_142_144"
+   ],
+   "resolution_note": null,
+   "item": 170
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "952.200",
+   "lang": "de",
+   "where": "§ 15",
+   "context": "body",
+   "citation": "Art. 94 und 95 VRV)",
+   "excerpt": "…tliche Strassen und Plätze beansprucht, so erfolgt das Bewilligungsverfahren der Kantonspolizei (Art. 52 SVG, Art. 94 und 95 VRV) im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes. *",
+   "resolved_to": {
+    "sr": "741.11",
+    "title": "Verkehrsregelnverordnung vom 13. November 1962 (VRV)",
+    "eId": "art_94"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_94"
+   ],
+   "resolution_note": null,
+   "item": 171
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "842.1.18",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 48 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung",
+   "excerpt": "gestützt auf den Artikel 48 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG);",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)",
+    "eId": "art_48"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_48"
+   ],
+   "resolution_note": null,
+   "item": 172
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "842.1.23",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 48 KVG",
+   "excerpt": "# Verordnung zur Festsetzung des Rahmentarifs gemäss Artikel 48 KVG für die Einkaufsgemeinschaft HSK AG",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)",
+    "eId": "art_48"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_48"
+   ],
+   "resolution_note": null,
+   "item": 173
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "735",
+   "lang": "de",
+   "where": "§ 181",
+   "context": "body",
+   "citation": "Art. 39 Abs. 1 Raumplanungsverordnung),",
+   "excerpt": "* d) Bauten in Streusiedlungsgebieten (Art. 39 Abs. 1 Raumplanungsverordnung),",
+   "resolved_to": {
+    "sr": "700.1",
+    "title": "Raumplanungsverordnung vom 28. Juni 2000 (RPV)",
+    "eId": "art_39/para_1"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_39"
+   ],
+   "resolution_note": null,
+   "item": 174
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "721.11",
+   "lang": "de",
+   "where": "§ 24",
+   "context": "body",
+   "citation": "Art. 30 LSV);",
+   "excerpt": "bewilligt Ausnahmen bei der Erschliessung kleiner Teile von Bauzonen (Art. 30 LSV);",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 175
+  }
+ ]
+}

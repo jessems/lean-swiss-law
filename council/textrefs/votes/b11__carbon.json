@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b11",
+  "votes": [
+    {
+      "item": 251,
+      "vote": "real",
+      "why": "Cites Free Movement of Persons Agreement (SR 0.142.112.681), an international treaty outside the corpus."
+    },
+    {
+      "item": 252,
+      "vote": "real",
+      "why": "Cites 2020 LPD (SR 235.1), which is in force and outside the corpus."
+    },
+    {
+      "item": 253,
+      "vote": "real",
+      "why": "Cites EFTA Convention (RS 0.632.31), an international treaty outside the corpus."
+    },
+    {
+      "item": 254,
+      "vote": "real",
+      "why": "Undated citation to LPD (RS 235.1) resolves to current 2020 LPD, which is outside the corpus."
+    },
+    {
+      "item": 255,
+      "vote": "real",
+      "why": "Cites European Outline Convention on Transfrontier Co-operation (RS 0.131.1), outside the corpus."
+    },
+    {
+      "item": 256,
+      "vote": "real",
+      "why": "Cites Swiss-UK Citizens' Rights Agreement (RS 0.142.113.672), outside the corpus."
+    },
+    {
+      "item": 257,
+      "vote": "real",
+      "why": "Cites UN Convention on the Rights of the Child (RS 0.107), outside the corpus."
+    },
+    {
+      "item": 258,
+      "vote": "real",
+      "why": "Cites UN Convention on the Rights of the Child (RS 0.107), outside the corpus."
+    },
+    {
+      "item": 259,
+      "vote": "real",
+      "why": "Cites UN Convention on the Rights of the Child (RS 0.107), outside the corpus."
+    },
+    {
+      "item": 260,
+      "vote": "real",
+      "why": "Cites ICERD (RS 0.104), an international convention outside the corpus."
+    },
+    {
+      "item": 261,
+      "vote": "artefact",
+      "why": "Text explicitly cites repealed 1992 LPD, not 2020 LPD; wrong act resolved and wrong status reported."
+    },
+    {
+      "item": 262,
+      "vote": "real",
+      "why": "Cites Free Movement of Persons Agreement (RS 0.142.112.681), outside the corpus."
+    },
+    {
+      "item": 263,
+      "vote": "real",
+      "why": "Cites EFTA Convention (RS 0.632.31), outside the corpus."
+    },
+    {
+      "item": 264,
+      "vote": "real",
+      "why": "Cites 1954 Hague Cultural Property Convention (RS 0.520.3), outside the corpus."
+    },
+    {
+      "item": 265,
+      "vote": "real",
+      "why": "Cites 1924 Swiss-Italian Conciliation Treaty (RS 0.193.414.54), outside the corpus."
+    },
+    {
+      "item": 266,
+      "vote": "real",
+      "why": "Cites 2020 LPD (RS 235.1), which is in force and outside the corpus."
+    },
+    {
+      "item": 267,
+      "vote": "real",
+      "why": "Cites 2022 OPDo (RS 235.11), which is in force and outside the corpus."
+    },
+    {
+      "item": 268,
+      "vote": "real",
+      "why": "Cites 2022 OCPD (RS 235.13), which is in force and outside the corpus."
+    },
+    {
+      "item": 269,
+      "vote": "artefact",
+      "why": "Text explicitly cites repealed 1992 LPD, not 2020 LPD; wrong act resolved and wrong status reported."
+    },
+    {
+      "item": 270,
+      "vote": "artefact",
+      "why": "Text explicitly cites repealed 1992 LPD, not 2020 LPD; wrong act resolved and wrong status reported."
+    },
+    {
+      "item": 271,
+      "vote": "real",
+      "why": "Cites ADR Agreement (RS 0.741.621), an international treaty outside the corpus."
+    },
+    {
+      "item": 272,
+      "vote": "real",
+      "why": "Cites UN Convention on the Rights of the Child (RS 0.107), outside the corpus."
+    },
+    {
+      "item": 273,
+      "vote": "real",
+      "why": "Cites Dublin Association Agreement (SR 0.142.392.68), an international treaty outside the corpus."
+    },
+    {
+      "item": 274,
+      "vote": "real",
+      "why": "Undated citation to LPD (RS 235.1) resolves to current 2020 LPD, which is outside the corpus."
+    },
+    {
+      "item": 275,
+      "vote": "real",
+      "why": "Cites Art. 27, 30 and 31 of the 2020 LPD (SR 235.1), which is outside the corpus."
+    }
+  ]
+}

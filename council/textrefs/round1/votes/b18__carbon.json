@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b18",
+  "votes": [
+    {
+      "item": 426,
+      "vote": "artefact",
+      "why": "Cites Ticino's cantonal pension fund act (LCP), not the federal Hunting Act (SR 922.0)."
+    },
+    {
+      "item": 427,
+      "vote": "real",
+      "why": "Cites former Art. 36(3) CP on community service conversion, removed in the 2018 sanctions reform."
+    },
+    {
+      "item": 428,
+      "vote": "real",
+      "why": "Concordat ingress cites old Art. 368 CP, which no longer exists in the current Criminal Code."
+    },
+    {
+      "item": 429,
+      "vote": "artefact",
+      "why": "Cites Art. 51-53 of Ticino's cantonal Expropriation Act (RL 710.100, LEspr), not federal LEspr (SR 711)."
+    },
+    {
+      "item": 430,
+      "vote": "real",
+      "why": "Cites non-existent Art. 321a CP (the medical research secrecy exception is Art. 321bis CP)."
+    },
+    {
+      "item": 431,
+      "vote": "real",
+      "why": "Cites Art. 106c LAMal, repealed in 2015 and collapsed into repealed range stub art_106_a_106_c."
+    },
+    {
+      "item": 432,
+      "vote": "legit",
+      "why": "Historical 1984 commencement clause recording Federal Council approval under then-applicable Art. 108(2) LAINF."
+    },
+    {
+      "item": 433,
+      "vote": "real",
+      "why": "Section heading cites Art. 105-108 LAINF on appeals, repealed in 2003 by LPGA."
+    },
+    {
+      "item": 434,
+      "vote": "real",
+      "why": "Accurately resolves citation to federal Data Protection Ordinance (SR 235.11), outside the local corpus."
+    },
+    {
+      "item": 435,
+      "vote": "real",
+      "why": "Accurately resolves citation to the Dublin Association Agreement (SR 0.142.392.68), outside the corpus."
+    },
+    {
+      "item": 436,
+      "vote": "real",
+      "why": "Accurately resolves citation to Art. 8 ECHR (SR 0.101), an international treaty outside the corpus."
+    },
+    {
+      "item": 437,
+      "vote": "real",
+      "why": "Accurately resolves citation to Art. 6 ECHR (SR 0.101), an international treaty outside the corpus."
+    },
+    {
+      "item": 438,
+      "vote": "real",
+      "why": "Cites the 2015 Goods Transport Act (SR 742.41) by its former long title, repealed on 2026-01-01."
+    },
+    {
+      "item": 439,
+      "vote": "real",
+      "why": "Cites Art. 39(1) OPT (SR 700.1), repealed on 2026-01-01 in the RPG 2 spatial planning revision."
+    },
+    {
+      "item": 440,
+      "vote": "legit",
+      "why": "Transitional grandfathering clause (Besitzstand) keeping the repealed 1975 pension decree applicable to prior incumbents."
+    },
+    {
+      "item": 441,
+      "vote": "legit",
+      "why": "Transitional rule fixing the term of office of the board elected under the repealed 2011 ordinance."
+    },
+    {
+      "item": 442,
+      "vote": "real",
+      "why": "Ingress still cites Aargau's 1958 cantonal Criminal Procedure Act (251.100), repealed in 2011."
+    },
+    {
+      "item": 443,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (SAR 220.300), repealed in 2011."
+    },
+    {
+      "item": 444,
+      "vote": "real",
+      "why": "Ingress cites Aargau's 1862 Fishing Act (935.100), repealed in July 2013."
+    },
+    {
+      "item": 445,
+      "vote": "real",
+      "why": "Ingress cites Appenzell Innerrhoden's 2009 Epizootics Ordinance (916.410), repealed on 2025-01-01."
+    },
+    {
+      "item": 446,
+      "vote": "real",
+      "why": "Ingress cites Appenzell Ausserrhoden's 1980 Civil Procedure Code (231.1), repealed in 2011."
+    },
+    {
+      "item": 447,
+      "vote": "artefact",
+      "why": "Cites Art. 236 of the federal Criminal Procedure Code (SR 312.0), wrongly resolved to AR's repealed cantonal StPO."
+    },
+    {
+      "item": 448,
+      "vote": "legit",
+      "why": "Repeal clause (Art. 226 PV) abolishing Bern's 2006 Einstiegsstufenverordnung (153.011.3)."
+    },
+    {
+      "item": 449,
+      "vote": "legit",
+      "why": "Repeal clause abolishing the 2000 Government Council approval decree upon agreement termination on 2018-12-31."
+    },
+    {
+      "item": 450,
+      "vote": "legit",
+      "why": "Deliberately cites the former 2004 BLPK-Dekret to define capitalization costs of its prior pay-as-you-go portion."
+    }
+  ]
+}

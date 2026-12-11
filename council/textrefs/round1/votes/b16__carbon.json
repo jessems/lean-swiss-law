@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b16",
+  "votes": [
+    {"item": 376, "vote": "artefact", "why": "Cites cantonal administrative costs ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 377, "vote": "artefact", "why": "Cites Graubünden's cantonal ordinanza sul liceo; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 378, "vote": "artefact", "why": "Cites Graubünden's cantonal ordinanza sul liceo; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 379, "vote": "artefact", "why": "Cites Graubünden's cantonal ordinanza sul liceo; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 380, "vote": "artefact", "why": "Cites National Park ordinance; program matched bare word 'ordinanza' to SR 781.01 (1970 OLO-PTT)."},
+    {"item": 381, "vote": "artefact", "why": "Cites Graubünden's cantonal health ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 382, "vote": "artefact", "why": "Cites Graubünden's cantonal health ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 383, "vote": "artefact", "why": "Cites Graubünden's cantonal health ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 384, "vote": "real", "why": "Preamble explicitly cites the 1992 LDerr (SR 817.0), repealed on 2017-05-01."},
+    {"item": 385, "vote": "artefact", "why": "Cites Graubünden's cantonal AHV/IV implementing ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 386, "vote": "artefact", "why": "Cites Graubünden's cantonal personnel ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 387, "vote": "artefact", "why": "Cites Graubünden's cantonal finance ordinance (OGFC); program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 388, "vote": "artefact", "why": "Cites federal climate protection ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 389, "vote": "artefact", "why": "Cites cantonal road traffic implementing ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 390, "vote": "artefact", "why": "Cites federal OTV (SR 745.11); program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 391, "vote": "artefact", "why": "Undated citation refers to cantonal or in-force 2022 OMSt (SR 913.1), not the repealed 1998 OMSt."},
+    {"item": 392, "vote": "artefact", "why": "Cites Graubünden's cantonal agriculture ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 393, "vote": "artefact", "why": "Cites federal verification fees ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 394, "vote": "real", "why": "Cites Art. 10a cpv. 4 RRF (1910 land register regulation, SR 211.432.1), repealed on 2012-01-01."},
+    {"item": 395, "vote": "artefact", "why": "LTP here is Ticino's cantonal Legge sui trasporti pubblici (RL 752.100), not federal SR 742.40."},
+    {"item": 396, "vote": "artefact", "why": "Excerpt explicitly cites CIAP of 15 November 2019; program resolved to the 1994 CIAP (SR 172.056.4)."},
+    {"item": 397, "vote": "real", "why": "Cites the 1944 penal execution costs concordat (formerly SR 342), no longer published in the SR."},
+    {"item": 398, "vote": "real", "why": "Cites the 1970 Schulkonkordat (formerly SR 411.9), which is no longer published in the SR."},
+    {"item": 399, "vote": "real", "why": "Cites the 1970 Schulkonkordat (formerly SR 411.9), which is no longer published in the SR."},
+    {"item": 400, "vote": "real", "why": "Explicitly cites the 1969 Arbitration Concordat (RS 279), no longer published in the SR."}
+  ]
+}

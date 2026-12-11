@@ -1,0 +1,530 @@
+{
+ "batch": "b11",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "114.22.16",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 4 ALCP",
+   "excerpt": "…n Etat partie à l'ALCP ou d'un Etat membre de l'AELE, ayant obtenu un droit de demeurer au sens de l'annexe I art. 4 ALCP ou de l'annexe K appendice 1 art. 4 de la Convention instituant l'AELE, paient un émolument de 65 francs au m…",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 251
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "B 6 05.01",
+   "lang": "fr",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "article 16, alinéa 1, de la loi fédérale sur la protection des données,",
+   "excerpt": "…bergée en Suisse ou dans un Etat offrant un niveau de protection adéquat pour les personnes physiques selon l’article 16, alinéa 1, de la loi fédérale sur la protection des données, du 25 septembre 2020;(12)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 252
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "C 1 19",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "RS 0.632.31",
+   "excerpt": "2 RS 0.632.31.",
+   "resolved_to": {
+    "sr": "0.632.31",
+    "title": "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 253
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "I 3 16",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "1 La législation de la Confédération sur la protection des données (LPD, RS 235.1 et ordonnances d’exécution) s’applique par analogie à la protection des données.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 254
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "111.25",
+   "lang": "fr",
+   "where": "Art. 18",
+   "context": "body",
+   "citation": "RS 0.131.1",
+   "excerpt": "…re européenne du 21.05.1980 sur la coopération transfrontalière des collectivités ou autorités territoriales (RS 0.131.1)",
+   "resolved_to": {
+    "sr": "0.131.1",
+    "title": "Convention-cadre européenne du 21 mai 1980 sur la coopération transfrontalière des collectivités ou autorités territoriales (avec annexe)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 255
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.11.1",
+   "lang": "fr",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "RS 0.142.113.672",
+   "excerpt": "…e-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’UE, RS 0.142.113.672",
+   "resolved_to": {
+    "sr": "0.142.113.672",
+    "title": "Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l'Union européenne et de la fin de l'applicabilité de l'accord sur la libre circulation des personnes (avec annexe)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 256
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.21",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 0.107",
+   "excerpt": "Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)",
+   "resolved_to": {
+    "sr": "0.107",
+    "title": "Convention du 20 novembre 1989 relative aux droits de l'enfant",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 257
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.21",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 0.107",
+   "excerpt": "Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)",
+   "resolved_to": {
+    "sr": "0.107",
+    "title": "Convention du 20 novembre 1989 relative aux droits de l'enfant",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 258
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.21",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 0.107",
+   "excerpt": "Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)",
+   "resolved_to": {
+    "sr": "0.107",
+    "title": "Convention du 20 novembre 1989 relative aux droits de l'enfant",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 259
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.52",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "RS 0.104",
+   "excerpt": "Convention internationale du 21.12.1965 sur l’élimination de toutes les formes de discrimination raciale (RS 0.104)",
+   "resolved_to": {
+    "sr": "0.104",
+    "title": "Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 260
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "170.21.1",
+   "lang": "fr",
+   "where": "Art. 38",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 261
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "400.94.3",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "RS 0.142.112.681",
+   "excerpt": "…part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (RS 0.142.112.681)",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 262
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "416.91",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "RS 0.632.31",
+   "excerpt": "Convention du 04.01.1960 instituant l’Association européenne de Libre-Echange (RS 0.632.31)",
+   "resolved_to": {
+    "sr": "0.632.31",
+    "title": "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 263
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "524.11",
+   "lang": "fr",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "RS 0.520.3",
+   "excerpt": "Convention de La Haye du 14.05.1954 pour la protection des biens culturels en cas de conflit armé (RS 0.520.3)",
+   "resolved_to": {
+    "sr": "0.520.3",
+    "title": "Convention de La Haye du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 264
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "725.91",
+   "lang": "fr",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "RS 0.193.414.54",
+   "excerpt": "Traité de conciliation et de règlement judiciaire du 20.09.1924 entre la Suisse et l'Italie (RS 0.193.414.54)",
+   "resolved_to": {
+    "sr": "0.193.414.54",
+    "title": "Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 265
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "800.93",
+   "lang": "fr",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale 25.09.2020 sur la protection des données, RS 235.1",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 266
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "800.93",
+   "lang": "fr",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "RS 235.11",
+   "excerpt": "Ordonnance du 31.08.2022 sur la protection des données, RS 235.11",
+   "resolved_to": {
+    "sr": "235.11",
+    "title": "Ordonnance du 31 août 2022 sur la protection des données (OPDo)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 267
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "800.93",
+   "lang": "fr",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "RS 235.13",
+   "excerpt": "Ordonnance du 31.08.2022 sur les certifications en matière de protection des données, RS 235.13",
+   "resolved_to": {
+    "sr": "235.13",
+    "title": "Ordonnance du 31 août 2022 sur les certifications en matière de protection des données (OCPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 268
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "810.03.1",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 269
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "810.03.1",
+   "lang": "fr",
+   "where": "Art. 77",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 270
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "814.31.1.2",
+   "lang": "fr",
+   "where": "Art. 22",
+   "context": "body",
+   "citation": "RS 0.741.621",
+   "excerpt": "Accord européen du 30.09.1957 relatif au transport international des marchandises dangereuses par route (RS 0.741.621)",
+   "resolved_to": {
+    "sr": "0.741.621",
+    "title": "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 271
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.43",
+   "lang": "fr",
+   "where": "Art. 35",
+   "context": "body",
+   "citation": "RS 0.107",
+   "excerpt": "Convention du 20.11.1989 relative aux droits de l'enfant, RS 0.107",
+   "resolved_to": {
+    "sr": "0.107",
+    "title": "Convention du 20 novembre 1989 relative aux droits de l'enfant",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 272
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "362.1",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "article 6 alinéa 1 AAD",
+   "excerpt": "…a Confédération et les cantons présentent aux comités mixtes un rapport au sens des article 9 alinéa 1 AAS et article 6 alinéa 1 AAD sur l'interprétation et l'application de l'acquis de Schengen et de Dublin par les autorités administratives…",
+   "resolved_to": {
+    "sr": "0.142.392.68",
+    "title": "Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l'État responsable de l'examen d'une demande d'asile introduite dans un État membre ou en Suisse (avec acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 273
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "935.53",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "La législation de la Confédération sur la protection des données (LPD, RS 235.1 et ordonnances d’exécution) s’applique par analogie à la protection des données.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 274
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "935.53",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "articles 27, 30 et 31 LPD",
+   "excerpt": "…nent une autorité indépendante de surveillance de la protection des données. Leurs tâches sont régies par les articles 27, 30 et 31 LPD applicables par analogie. Les autres dispositions de la section 5 de la LPD ne sont pas applicables.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 275
+  }
+ ]
+}

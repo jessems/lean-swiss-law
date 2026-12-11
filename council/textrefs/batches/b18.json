@@ -1,0 +1,485 @@
+{
+ "batch": "b18",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "ordonnance du 29 juin 2004",
+   "how_found": "title",
+   "excerpt": "… * 12) ordonnance du 29 juin 2004 concernant l'hygiène des piscines et des plages de baignade publiques (RSF 821.41.24); …",
+   "resolved_to": {
+    "number": "821.41.24",
+    "official_title": "Ordonnance concernant l'hygiène des piscines et des plages de baignade publiques"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2019-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 426
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 30",
+   "context": "body",
+   "citation": "RSF 903.1",
+   "how_found": "number",
+   "excerpt": "… * 2) Loi du 9 février 2012 sur l'approvisionnement économique du pays (RSF 903.1) …",
+   "resolved_to": {
+    "number": "903.1",
+    "official_title": "Loi sur l'approvisionnement économique du pays"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 427
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "741.62",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi du 15 décembre 1967",
+   "how_found": "title",
+   "excerpt": "… # Décret relatif à l'application de l'article 66 de la loi du 15 décembre 1967 sur les routes (subventions) …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 428
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "741.62",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "loi du 15 décembre 1967",
+   "how_found": "title",
+   "excerpt": "… En application des alinéas 1 et 2 de l'article 66 de la loi du 15 décembre 1967 sur les routes, le coût minimal des travaux d'aménagement de routes communales qui peuvent être mis au bénéfi …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 429
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "781.1",
+   "lang": "fr",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "ordonnance du 13 novembre 1962",
+   "how_found": "title",
+   "excerpt": "… * b) elles accordent les exceptions prévues à l'article 20 de l'ordonnance du 13 novembre 1962 sur les règles de la circulation routière; …",
+   "resolved_to": {
+    "number": "741.11",
+    "official_title": "Règlement d'exécution de la loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 430
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "781.16",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "ordonnance du 13 novembre 1962",
+   "how_found": "title",
+   "excerpt": "… orts spéciaux avec poids et/ou dimensions dépassant les limites légales, sans excéder les normes fixées par l'ordonnance du 13 novembre 1962 sur les règles de la circulation routière (ci-après: OCR), selon l'importance du travail, mais au maximum: | …",
+   "resolved_to": {
+    "number": "741.11",
+    "official_title": "Règlement d'exécution de la loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 431
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "810.15",
+   "lang": "fr",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "loi du 15 décembre 1967",
+   "how_found": "title",
+   "excerpt": "… * Annexe 2: Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 15 décembre 1967 sur les routes (art. 6) …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 432
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "814.11",
+   "lang": "fr",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "LR",
+   "how_found": "abbreviation",
+   "excerpt": "… 4 Subventions à l'assainissement des routes existantes (art. 21ss OPB et art. 72c et 72d LR) …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 433
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "910.11",
+   "lang": "fr",
+   "where": "Art. 105",
+   "context": "body",
+   "citation": "RSF 741.8",
+   "how_found": "number",
+   "excerpt": "… * b) loi du 14 février 1961 d'application de la loi fédérale du 8 mars 1960 sur les routes nationales (RSF 741.8): ... …",
+   "resolved_to": {
+    "number": "741.8",
+    "official_title": "Loi d'application de la loi fédérale du 8 mars 1960 sur les routes nationales"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 434
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "917.11",
+   "lang": "fr",
+   "where": "Art. 47",
+   "context": "body",
+   "citation": "loi du 7 novembre 2003",
+   "how_found": "title",
+   "excerpt": "… L'article 22 de la loi du 7 novembre 2003 sur la mensuration officielle est applicable aux adaptations. …",
+   "resolved_to": {
+    "number": "214.6.1",
+    "official_title": "Loi sur la mensuration officielle"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2024-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 435
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "312.2",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "ordonnance sur les addictions du 30 mai 2012",
+   "how_found": "title",
+   "excerpt": "… substances psychotropes du 3 octobre 1951 (LStup): les autorités compétentes selon l'article 16 alinéa 3 de l'ordonnance sur les addictions du 30 mai 2012; …",
+   "resolved_to": {
+    "number": "812.10",
+    "official_title": "Ordonnance sur les addictions"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-05-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 436
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "800.10",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "loi sur les établissements et institutions sanitaires du 12 octobre 2006",
+   "how_found": "title",
+   "excerpt": "… Si le canton aliène une infrastructure qui lui a été transférée en application de la loi sur les établissements et institutions sanitaires du 12 octobre 2006, jusqu'au 31 janvier 2057, l'ancien propriétaire a droit au minimum à 50 pour cent du bénéfice. …",
+   "resolved_to": {
+    "number": "172.5",
+    "official_title": "Loi régissant les institutions étatiques de prévoyance"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 437
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "810.10",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "ordonnance précise et complète les dispositions de la loi sur les établissements et institutions sanitaires du 12 octobre 2006",
+   "how_found": "title",
+   "excerpt": "… La présente ordonnance précise et complète les dispositions de la loi sur les établissements et institutions sanitaires du 12 octobre 2006 (LEIS) concernant la planification sanitaire et le subventionnement des établissements et institutions sanita …",
+   "resolved_to": {
+    "number": "172.5",
+    "official_title": "Loi régissant les institutions étatiques de prévoyance"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 438
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 274.1",
+   "how_found": "number",
+   "excerpt": "… * a) le concordat du 9 novembre 1974 sur l'entraide judiciaire en matière civile (RSF 274.1); …",
+   "resolved_to": {
+    "number": "274.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 439
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 276.1",
+   "how_found": "number",
+   "excerpt": "… * b) le concordat du 10 mars 1977 sur l'exécution des jugements civils (RSF 276.1); …",
+   "resolved_to": {
+    "number": "276.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 440
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 279.1",
+   "how_found": "number",
+   "excerpt": "… * c) le concordat du 27 mars 1969 sur l'arbitrage (RSF 279.1); …",
+   "resolved_to": {
+    "number": "279.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 441
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 28.2",
+   "how_found": "number",
+   "excerpt": "… ) le concordat du 28 octobre 1971 sur l'entraide judiciaire pour l'exécution des prétentions de droit public (RSF 28.2); …",
+   "resolved_to": {
+    "number": "28.2",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 442
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 35.1",
+   "how_found": "number",
+   "excerpt": "… le concordat du 5 novembre 1992 sur l'entraide judiciaire et la coopération intercantonale en matière pénale (RSF 35.1). …",
+   "resolved_to": {
+    "number": "35.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 443
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "190.5",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "RSF 279.1",
+   "how_found": "number",
+   "excerpt": "… Pour le surplus, le concordat intercantonal du 27 mars 1969 sur l'arbitrage (RSF 279.1) est applicable. …",
+   "resolved_to": {
+    "number": "279.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 444
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 7 septembre 2004",
+   "how_found": "title",
+   "excerpt": "… Il convient toutefois de rappeler que l'article 67 de l'ordonnance du 7 septembre 2004 concernant le Conservatoire, relatif aux réductions de taxes, demeure en vigueur. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 445
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "fr",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "ordonnance du 7 septembre 2004",
+   "how_found": "title",
+   "excerpt": "… Les dispositions relatives aux taxes de cours et d'examens, consignées dans les articles 63 à 67 de l'ordonnance du 7 septembre 2004 concernant le Conservatoire, sont applicables. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 446
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "350.500",
+   "lang": "it",
+   "where": "Art. 51",
+   "context": "body",
+   "citation": "legge sulla giustizia penale dell'8 giugno 1958",
+   "how_found": "title",
+   "excerpt": "… Se disposizioni della legge sulla giustizia penale dell'8 giugno 1958 vengono modificate dalla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti t …",
+   "resolved_to": {
+    "number": "350.000",
+    "official_title": "Gesetz über die Strafrechtspflege (StPO)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 447
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "350.510",
+   "lang": "it",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "LGP",
+   "how_found": "abbreviation",
+   "excerpt": "… * n) disposizione della carcerazione di sicurezza (art. 364a LGP). …",
+   "resolved_to": {
+    "number": "350.000",
+    "official_title": "Gesetz über die Strafrechtspflege (StPO)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 448
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "498.200",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "LGP",
+   "how_found": "abbreviation",
+   "excerpt": "… Gli organi di sorveglianza del Parco possono prelevare un deposito di multa ai sensi dell'articolo 268 LGP da persone che contravvengono all'ordinanza. Questo va trasmesso all'autorità competente insieme alla denunci …",
+   "resolved_to": {
+    "number": "350.000",
+    "official_title": "Gesetz über die Strafrechtspflege (StPO)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 449
+  }
+ ]
+}

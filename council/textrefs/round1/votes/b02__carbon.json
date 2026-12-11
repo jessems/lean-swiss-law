@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b02",
+  "votes": [
+    {"item": 26, "vote": "real", "why": "Explicitly cites the 1995 Maturitäts-Anerkennungsverordnung (SR 413.11), repealed on 2024-08-01."},
+    {"item": 27, "vote": "real", "why": "Cites Art. 4 Abs. 3 RLSV (SR 746.12), repealed on 2021-07-01."},
+    {"item": 28, "vote": "real", "why": "Ingress cites SR 901.3, which was repealed on 2008-01-01."},
+    {"item": 29, "vote": "real", "why": "Ingress cites the 1985 ABRG (SR 823.33), repealed on 2016-01-01."},
+    {"item": 30, "vote": "real", "why": "Cites Art. 16 Abs. 2 of the federal Fachhochschulgesetz (SR 414.71), repealed in 2015."},
+    {"item": 31, "vote": "real", "why": "Cites the 1970 Schulkonkordat (formerly SR 411.9), which is no longer published in the SR."},
+    {"item": 32, "vote": "legit", "why": "Abrogation provision governing the repeal date of Art. 2 of the 1970 Schulkonkordat."},
+    {"item": 33, "vote": "real", "why": "Cites the 1970 Schulkonkordat (formerly SR 411.9), which is no longer published in the SR."},
+    {"item": 34, "vote": "real", "why": "Cites the 1970 Schulkonkordat (formerly SR 411.9), which is no longer published in the SR."},
+    {"item": 35, "vote": "artefact", "why": "Cites the in-force intercantonal IVöB 2019, wrongly resolved to the old 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 36, "vote": "artefact", "why": "Cites Art. 21 Abs. 1 of IVöB 2019, wrongly resolved to the 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 37, "vote": "artefact", "why": "Cites Art. 48 of IVöB 2019 (1994/2001 IVöB had fewer articles), wrongly resolved to SR 172.056.5."},
+    {"item": 38, "vote": "artefact", "why": "Cites Art. 12 and 31 of IVöB 2019, wrongly resolved to the 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 39, "vote": "artefact", "why": "Cites Art. 12 of IVöB 2019, wrongly resolved to the 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 40, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 41, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 42, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 43, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 44, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 45, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 46, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 47, "vote": "artefact", "why": "Excerpt explicitly says IVöB 2019; program truncated year and resolved to 1994/2001 IVöB (SR 172.056.5)."},
+    {"item": 48, "vote": "artefact", "why": "KSG here is Fribourg's cantonal church-state act (SGF 190.1), not the 1969 Arbitration Concordat (SR 279)."},
+    {"item": 49, "vote": "artefact", "why": "KSG here is Fribourg's cantonal church-state act (SGF 190.1), not the 1969 Arbitration Concordat (SR 279)."},
+    {"item": 50, "vote": "real", "why": "Cites the 1970 Schulkonkordat (formerly SR 411.9), which is no longer published in the SR."}
+  ]
+}

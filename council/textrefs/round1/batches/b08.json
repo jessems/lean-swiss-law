@@ -1,0 +1,542 @@
+{
+ "batch": "b08",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "416.214",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 14 der Verordnung über die eidgenössische Berufsmaturität",
+   "excerpt": "…on Artikel 25 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 und Artikel 14 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009,",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 176
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "780.11",
+   "lang": "de",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "Art. 30 LSV).",
+   "excerpt": "erteilt Ausnahmebewilligungen zur Erschliessung der Bauzonen für Gebäude mit lärmempfindlichen Räumen (Art. 30 LSV).",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 177
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "921.113",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Art. 61 bis 64 der Direktzahlungsverordnung",
+   "excerpt": "…aftsqualitätsprojekten sowie von Vernetzungsprojekten werden ausgerichtet, wenn diese die Voraussetzungen von Art. 61 bis 64 der Direktzahlungsverordnung erfüllen. *",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)",
+    "eId": "art_61_62"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_61_62"
+   ],
+   "resolution_note": null,
+   "item": 178
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "814.101",
+   "lang": "de",
+   "where": "§ 48",
+   "context": "body",
+   "citation": "Art. 30 LSV",
+   "excerpt": "Zuständig für die Bewilligung von Ausnahmen nach Art. 30 LSV ist der Regierungsrat.",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 179
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "416.113.1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 8 Absatz 2, 14 Absatz 1, 20 Absatz 1, 27 Absatz 2 und 34 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "gestützt auf die Artikel 8 Absatz 2, 14 Absatz 1, 20 Absatz 1, 27 Absatz 2 und 34 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) sowie § 44 Absatz 1 Buchstabe a des Gesetzes über die Berufsbildung (GBB) v…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 180
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "416.113.1",
+   "lang": "de",
+   "where": "§ 14",
+   "context": "body",
+   "citation": "Artikel 17 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "Die Promotion richtet sich nach Artikel 17 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV).",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 181
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "416.113.1",
+   "lang": "de",
+   "where": "§ 18",
+   "context": "body",
+   "citation": "Art. 21 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "Die Prüfungsfächer und der Prüfungsstoff richten sich nach Art. 21 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV), nach dem Rahmenlehrplan des Bundes und dem kantonalen Lehrplan.",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 182
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "416.113.1",
+   "lang": "de",
+   "where": "§ 24",
+   "context": "body",
+   "citation": "Artikel 27 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "…Folgen des Nichtbestehens der Berufsmaturitätsprüfung während der beruflichen Grundbildung richten sich nach Artikel 27 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV).",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 183
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "416.113.1",
+   "lang": "de",
+   "where": "§ 25",
+   "context": "body",
+   "citation": "Artikel 26 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität",
+   "excerpt": "Die Wiederholung der Prüfung richtet sich nach Artikel 26 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV).",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 184
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "812.61",
+   "lang": "de",
+   "where": "§ 11",
+   "context": "body",
+   "citation": "Art. 29, 30 LSV)",
+   "excerpt": "(Art. 29, 30 LSV)",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 185
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "812.61",
+   "lang": "de",
+   "where": "§ 11",
+   "context": "body",
+   "citation": "Artikel 30 LSV",
+   "excerpt": "Die Einhaltung von Artikel 30 LSV gewährleistet die Baubehörde; für Ausnahmen ist das Bau- und Justizdepartement zuständig.",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_30"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-04-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 186
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "741.110",
+   "lang": "de",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "Artikel 94 und 95 der Verkehrsregelnverordnung",
+   "excerpt": "…anstaltungen auf den Bahnen gelten die Bestimmungen von Artikel 52 und 72 des Strassenverkehrsgesetzes (SVG), Artikel 94 und 95 der Verkehrsregelnverordnung (VRV) sowie Artikel 30 und 31 der Verkehrsversicherungsverordnung (VVV).",
+   "resolved_to": {
+    "sr": "741.11",
+    "title": "Verkehrsregelnverordnung vom 13. November 1962 (VRV)",
+    "eId": "art_94"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_94"
+   ],
+   "resolution_note": null,
+   "item": 187
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "129.1.2",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "article 49 al. 2 de la Constitution fédérale",
+   "excerpt": "# Loi modifiant la formule du serment en application de l'article 49 al. 2 de la Constitution fédérale du 29 mai 1874",
+   "resolved_to": {
+    "sr": "101",
+    "title": "Constitution fédérale de la Confédération suisse du 29 mai 1874",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2000-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 188
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "412.0.17",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi fédérale du 19 avril 1978",
+   "excerpt": "Vu la loi fédérale du 19 avril 1978 sur la formation professionnelle et l'ordonnance du Conseil fédéral du 7 novembre 1979 sur la formation profe…",
+   "resolved_to": {
+    "sr": "412.10",
+    "title": "Loi fédérale du 19 avril 1978 sur la formation professionnelle (LFPr)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 189
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "52.11",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance fédérale du 9 décembre 2003",
+   "excerpt": "Vu l'ordonnance fédérale du 9 décembre 2003 concernant les fonctions, les grades et la solde de la protection civile (OFGS);",
+   "resolved_to": {
+    "sr": "520.112",
+    "title": "Ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile (OFGS)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 190
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "550.12",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance fédérale du 4 mars 2011",
+   "excerpt": "Vu l'ordonnance fédérale du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP);",
+   "resolved_to": {
+    "sr": "120.4",
+    "title": "Ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 191
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "811.11",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance fédérale du 9 juin 1986",
+   "excerpt": "Vu l'article 60 et l'annexe 4.5 de l'ordonnance fédérale du 9 juin 1986 sur les substances dangereuses pour l'environnement (Osubst);",
+   "resolved_to": {
+    "sr": "814.013",
+    "title": "Ordonnance du 9 juin 1986 sur les substances dangereuses pour l'environnement (Ordonnance sur les substances, Osubst)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2005-08-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 192
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "821.31.16",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance fédérale du 23 novembre 2005",
+   "excerpt": "Vu l'ordonnance fédérale du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV);",
+   "resolved_to": {
+    "sr": "817.190",
+    "title": "Ordonnance du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 193
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "821.32.11",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi fédérale du 8 octobre 1982",
+   "excerpt": "Vu la loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays;",
+   "resolved_to": {
+    "sr": "531",
+    "title": "Loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-06-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 194
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "E 1 05",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 15, al. 4, de la loi fédérale sur la protection des données,",
+   "excerpt": "…nstance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux données personnelles (art. 15, al. 4, de la loi fédérale sur la protection des données, du 19 juin 1992).",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 19 juin 1992 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-09-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 195
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "K 1 15.01",
+   "lang": "fr",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "articles 11 de la loi fédérale sur la lutte contre la tuberculose,",
+   "excerpt": "En application des articles 11 de la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928, et 42 de son ordonnance d’exécution, du 20 juin 1930, relatifs à l’hygiène des habitations,…",
+   "resolved_to": {
+    "sr": "818.102",
+    "title": "Loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 196
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "120.15",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "RS 120.2",
+   "excerpt": "Ordonnance du 27.06.2001 sur les mesures visant au maintien de la sûreté intérieure (RS 120.2)",
+   "resolved_to": {
+    "sr": "120.2",
+    "title": "Ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté intérieure (OMSI)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 197
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.01.1",
+   "lang": "fr",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "article 7, alinéa 2, LCH",
+   "excerpt": "Les formalités accomplies en vertu de l'article 7, alinéa 2, LCH [A] sont exemptes d'émolument.",
+   "resolved_to": {
+    "sr": "935.12",
+    "title": "Loi fédérale du 1er juillet 1966 sur l'encouragement du crédit à l'hôtellerie et aux stations de villégiature",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-12-15",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 198
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.01.1",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "article 24 LCH",
+   "excerpt": "Les contraventions au présent règlement sont réprimées conformément à l'article 24 LCH [A] .",
+   "resolved_to": {
+    "sr": "935.12",
+    "title": "Loi fédérale du 1er juillet 1966 sur l'encouragement du crédit à l'hôtellerie et aux stations de villégiature",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2003-12-15",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 199
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "413.03",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "loi fédérale du 9 octobre 1992",
+   "excerpt": "loi du 28 octobre 2008 modifiant celle du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (RSVM 817.01) ;",
+   "resolved_to": {
+    "sr": "817.0",
+    "title": "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 200
+  }
+ ]
+}

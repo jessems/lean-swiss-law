@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b02",
+  "votes": [
+    {"item": 26, "vote": "real", "why": "Cites SR 211.112.1 (1953 ZStV, repealed); current 2004 ZStV has SR 211.112.2."},
+    {"item": 27, "vote": "artefact", "why": "Undated citation mentioning Handlungskompetenzbereiche (HKB) refers to in-force 2021 KV ordinance (SR 412.101.221.73), not repealed 2011 one."},
+    {"item": 28, "vote": "real", "why": "Leftover citation to Art. 1 VLOB (SR 743.21, repealed 2007)."},
+    {"item": 29, "vote": "artefact", "why": "IKV in ZG health act refers to intercantonal diploma concordat (NAREG), not federal military ordinance SR 512.41."},
+    {"item": 30, "vote": "real", "why": "Ingress cites repealed 1888 federal Fischereigesetz (SR 923.0, repealed 1976)."},
+    {"item": 31, "vote": "artefact", "why": "Federal Pflegeausbildungsförderungsgesetz (SR 811.22) exists and is in force since July 2024."},
+    {"item": 32, "vote": "artefact", "why": "Art. 8 of federal Pflegeausbildungsförderungsgesetz (SR 811.22) exists and is in force since July 2024."},
+    {"item": 33, "vote": "artefact", "why": "Art. 5 of federal Pflegeausbildungsförderungsgesetz (SR 811.22) exists and is in force since July 2024."},
+    {"item": 34, "vote": "artefact", "why": "Federal Pflegeausbildungsförderungsgesetz (SR 811.22) exists and is in force since July 2024."},
+    {"item": 35, "vote": "artefact", "why": "Federal Überbrückungsleistungsgesetz (ÜLG, SR 837.2) exists and is in force since July 2021."},
+    {"item": 36, "vote": "real", "why": "Leftover citation to repealed Art. 51 LPG (Eidg. Pachtrekurskommission, repealed 2007)."},
+    {"item": 37, "vote": "real", "why": "Cites Art. 101 DBG, which was repealed in 2021."},
+    {"item": 38, "vote": "real", "why": "Cites Art. 371a StGB, repealed in January 2023 when moved to StReG."},
+    {"item": 39, "vote": "real", "why": "Cites Art. 25 VAV, repealed in January 2024."},
+    {"item": 40, "vote": "real", "why": "Cites Art. 28b BetmG, repealed in January 2020 when moved to OBG."},
+    {"item": 41, "vote": "real", "why": "Cites Art. 670 OR (revaluation gains), repealed in January 2023."},
+    {"item": 42, "vote": "real", "why": "Cites Art. 102 Abs. 4 DBG (federal tax remission commission), repealed in 2016."},
+    {"item": 43, "vote": "artefact", "why": "Unqualified Jagdgesetz (Jagdvorschriften/Wildtransport) in Glarus fine schedule is cantonal Jagdgesetz, not federal JSG SR 922.0."},
+    {"item": 44, "vote": "artefact", "why": "Unqualified Jagdgesetz (Jagdvorschriften/Motorfahrzeuge) in Glarus fine schedule is cantonal Jagdgesetz, not federal JSG SR 922.0."},
+    {"item": 45, "vote": "real", "why": "Cites Art. 101 DBG, repealed in January 2021."},
+    {"item": 46, "vote": "real", "why": "Cites Art. 30 Abs. 2 ZGB, repealed in January 2013."},
+    {"item": 47, "vote": "real", "why": "Cites Art. 48 DBG, which is repealed."},
+    {"item": 48, "vote": "real", "why": "Cites repealed Art. 30 Abs. 2 of 1914 federal Fabrikgesetz (SR 821.41)."},
+    {"item": 49, "vote": "real", "why": "Cites repealed Art. 86 KVV (SR 832.102, repealed 2016)."},
+    {"item": 50, "vote": "real", "why": "Cites Art. 27 VAV, repealed in January 2024."}
+  ]
+}

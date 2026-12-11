@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b10",
+  "votes": [
+    {
+      "item": 226,
+      "vote": "real",
+      "why": "Art. 13 LAMal (SR 832.10) was repealed when supervision moved to LSAMal."
+    },
+    {
+      "item": 227,
+      "vote": "real",
+      "why": "Art. 142 CC (SR 210) was repealed when the Swiss Civil Procedure Code took effect."
+    },
+    {
+      "item": 228,
+      "vote": "legit",
+      "why": "Explicitly cites historical version ('art. 882, al. 2 CC, teneur de 1907') for legacy series bonds."
+    },
+    {
+      "item": 229,
+      "vote": "real",
+      "why": "Art. 111c ORF (SR 211.432.1) from the 1910 ordinance no longer exists in the 2011 ORF."
+    },
+    {
+      "item": 230,
+      "vote": "real",
+      "why": "Art. 111m ORF (SR 211.432.1) from the 1910 ordinance no longer exists in the 2011 ORF."
+    },
+    {
+      "item": 231,
+      "vote": "real",
+      "why": "Art. 38 CP (SR 311.0, community service) was repealed in the 2018 sanctions reform."
+    },
+    {
+      "item": 232,
+      "vote": "real",
+      "why": "Art. 39 CP (SR 311.0, community service) was repealed in the 2018 sanctions reform."
+    },
+    {
+      "item": 233,
+      "vote": "real",
+      "why": "Current Art. 97 LCR (SR 741.01) was restructured into al. 1-2 and has no ch. 1 or al. 3."
+    },
+    {
+      "item": 234,
+      "vote": "real",
+      "why": "Art. 87 al. 5 OChim (SR 813.11) is absent in the current 2015 chemicals ordinance."
+    },
+    {
+      "item": 235,
+      "vote": "artefact",
+      "why": "Text cites OPC-AVS/AI (SR 831.301), where Art. 17 al. 4-5 exist; misresolved to SR 281.41."
+    },
+    {
+      "item": 236,
+      "vote": "real",
+      "why": "Art. 71 al. 3 LAgr (SR 910.1) no longer exists in the consolidated agriculture act."
+    },
+    {
+      "item": 237,
+      "vote": "real",
+      "why": "Art. 213 LIFD (SR 642.11) was repealed when temporal assessment rules were unified into Art. 35 LIFD."
+    },
+    {
+      "item": 238,
+      "vote": "real",
+      "why": "Art. 369 CP (SR 311.0) was repealed in January 2023 by the Criminal Records Act."
+    },
+    {
+      "item": 239,
+      "vote": "real",
+      "why": "Art. 764a CO (SR 220) was repealed and is absent from the Code of Obligations."
+    },
+    {
+      "item": 240,
+      "vote": "real",
+      "why": "Art. 265 al. 3 CC (SR 210) was removed in the 2018 adoption law revision."
+    },
+    {
+      "item": 241,
+      "vote": "real",
+      "why": "Art. 882 CC (SR 210) was repealed in 2012; cited here without a historical version qualifier."
+    },
+    {
+      "item": 242,
+      "vote": "real",
+      "why": "Art. 366 CP (SR 311.0) was repealed in January 2023 by the Criminal Records Act."
+    },
+    {
+      "item": 243,
+      "vote": "real",
+      "why": "LAPG (SR 834.1) has Art. 16a-16j on maternity allowance, not Art. 16bis."
+    },
+    {
+      "item": 244,
+      "vote": "real",
+      "why": "Art. 213 LIFD (SR 642.11) was repealed and is absent in the current act."
+    },
+    {
+      "item": 245,
+      "vote": "real",
+      "why": "Art. 8 al. 4 OChP (SR 922.01) is absent in the current hunting ordinance."
+    },
+    {
+      "item": 246,
+      "vote": "real",
+      "why": "Cites Dublin Association Agreement (SR 0.142.392.68), an international treaty outside the corpus."
+    },
+    {
+      "item": 247,
+      "vote": "real",
+      "why": "Cites 2020 Federal Data Protection Act (SR 235.1), which is in force and outside the corpus."
+    },
+    {
+      "item": 248,
+      "vote": "real",
+      "why": "Cites ECHR (SR 0.101), an international treaty outside the corpus."
+    },
+    {
+      "item": 249,
+      "vote": "real",
+      "why": "Cites 2022 ODiv (SR 812.219), which is in force and outside the corpus."
+    },
+    {
+      "item": 250,
+      "vote": "real",
+      "why": "Cites Art. 27, 30 and 31 of the 2020 LPD (SR 235.1), which is outside the corpus."
+    }
+  ]
+}

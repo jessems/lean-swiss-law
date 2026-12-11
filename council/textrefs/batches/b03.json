@@ -1,0 +1,585 @@
+{
+ "batch": "b03",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "113.21",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "Art. 91 Abs. 4 AsylG",
+   "excerpt": "Für die angemessene Beteiligung an den Integrationskosten gemäss Art. 91 Abs. 4 AsylG ist für Personen, die in Art. 22 Abs. 1 dieser Verordnung aufgeführt sind, der Kanton zuständig. Für Kosten f…",
+   "resolved_to": {
+    "sr": "142.31",
+    "title": "Asylgesetz vom 26. Juni 1998 (AsylG)",
+    "eId": "art_91/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2014-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_91"
+   ],
+   "resolution_note": null,
+   "item": 51
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "131.5",
+   "lang": "de",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "Art. 44 bis 47 GeoIV",
+   "excerpt": "…n für den Zugang zu Geobasisdaten und deren Nutzung gemäss den Grundsätzen von Art. 15 Abs. 2 und 3 GeoIG und Art. 44 bis 47 GeoIV fest.",
+   "resolved_to": {
+    "sr": "510.620",
+    "title": "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)",
+    "eId": "art_47"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2021-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_47"
+   ],
+   "resolution_note": null,
+   "item": 52
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "780.11",
+   "lang": "de",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "Art. 24, 24a und 24b LSV);",
+   "excerpt": "erstellt die Mehrjahrespläne für die Sanierungsmassnahmen an National- und Kantonsstrassen (Art. 24, 24a und 24b LSV);",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)",
+    "eId": "art_24_a_24_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_24",
+    "art_24_a_24_b"
+   ],
+   "resolution_note": null,
+   "item": 53
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "910.114",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Art. 12 des Covid-19-Gesetzes,",
+   "excerpt": "Diese Ausführungsbestimmungen regeln die Unterstützung von Unternehmen im Kanton Obwalden im Sinne von Art. 12 des Covid-19-Gesetzes, welche aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den Folgen der Covid-19-Epidemie besonders bet…",
+   "resolved_to": {
+    "sr": "818.102",
+    "title": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)",
+    "eId": "art_12"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_12",
+    "art_12_a",
+    "art_12_b"
+   ],
+   "resolution_note": null,
+   "item": 54
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "571.3",
+   "lang": "de",
+   "where": "Art. 18",
+   "context": "body",
+   "citation": "Art. 13 des Covid-19-Gesetzes",
+   "excerpt": "…Covid-19-Epidemie für Klubs des professionellen und semiprofessionellen Mannschaftssports, die Darlehen nach Art. 13 des Covid-19-Gesetzes beziehen, Sicherheiten im Umfang von 25 Prozent der Darlehenssumme bereitstellen.",
+   "resolved_to": {
+    "sr": "818.102",
+    "title": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)",
+    "eId": "art_13"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_13"
+   ],
+   "resolution_note": null,
+   "item": 55
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "165.111",
+   "lang": "de",
+   "where": "§ 5",
+   "context": "body",
+   "citation": "Art. 77–82 des Bundesgesetzes über die politischen Rechte",
+   "excerpt": "Das Beschwerdeverfahren richtet sich nach Art. 77–82 des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976.",
+   "resolved_to": {
+    "sr": "161.1",
+    "title": "Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte (BPR)",
+    "eId": "art_81_82"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_81_82"
+   ],
+   "resolution_note": null,
+   "item": 56
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "814.101",
+   "lang": "de",
+   "where": "§ 3",
+   "context": "body",
+   "citation": "Art. 6 USG).",
+   "excerpt": "Die Vollzugsbehörden sind in ihrem Bereich für Information und Beratung zuständig (Art. 6 USG).",
+   "resolved_to": {
+    "sr": "814.01",
+    "title": "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)",
+    "eId": "art_6"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2014-06-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_6"
+   ],
+   "resolution_note": null,
+   "item": 57
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "212.431",
+   "lang": "de",
+   "where": "§ 2",
+   "context": "body",
+   "citation": "Art. 9 Abs. 1 lit. b BewG",
+   "excerpt": "Hauptwohnung Art. 9 Abs. 1 lit. b BewG",
+   "resolved_to": {
+    "sr": "211.412.41",
+    "title": "Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland (BewG)",
+    "eId": "art_9/para_1/lbl_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "1997-10-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_9"
+   ],
+   "resolution_note": null,
+   "item": 58
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "613.31",
+   "lang": "de",
+   "where": "§ 13",
+   "context": "body",
+   "citation": "Art. 89, 101, 196 und 197 DBG",
+   "excerpt": "Abrechnung mit dem Bund und den andern Kantonen; Art. 89, 101, 196 und 197 DBG",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 59
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "613.31",
+   "lang": "de",
+   "where": "§ 14",
+   "context": "body",
+   "citation": "Art. 102 Abs. 4 und 167 DBG",
+   "excerpt": "Erlass; Art. 102 Abs. 4 und 167 DBG",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)",
+    "eId": "art_102/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_102"
+   ],
+   "resolution_note": null,
+   "item": 60
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "725.21",
+   "lang": "de",
+   "where": "§ 12",
+   "context": "body",
+   "citation": "Art. 24 Abs. 2 und 3 NSG)",
+   "excerpt": "Die Befugnisse des Bundes (Art. 24 Abs. 2 und 3 NSG) und die Baubewilligung der örtlichen Baubehörde bleiben vorbehalten.",
+   "resolved_to": {
+    "sr": "725.11",
+    "title": "Bundesgesetz vom 8. März 1960 über die Nationalstrassen (NSG)",
+    "eId": "art_24/para_3"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2000-01-01",
+   "target_text": "...",
+   "target_act_articles_with_this_number": [
+    "art_24"
+   ],
+   "resolution_note": null,
+   "item": 61
+  },
+  {
+   "check": "federal",
+   "canton": "TG",
+   "act": "725.10",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Art. 9 des Bundesgesetzes über den Umweltschutz",
+   "excerpt": "Ist für ein Ausführungsprojekt eine Umweltverträglichkeitsprüfung nach Art. 9 des Bundesgesetzes über den Umweltschutz erforderlich, hat die zuständige Behörde nach Durchführung der öffentlichen Auflage und der Bereinigung allfä…",
+   "resolved_to": {
+    "sr": "814.01",
+    "title": "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)",
+    "eId": "art_9"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2007-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_9"
+   ],
+   "resolution_note": null,
+   "item": 62
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "511.74",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Art. 360 StGB).",
+   "excerpt": "Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches über die Nacheile (Art. 360 StGB).",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_358_361"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_358_361"
+   ],
+   "resolution_note": null,
+   "item": 63
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "613.17",
+   "lang": "de",
+   "where": "§ 3",
+   "context": "body",
+   "citation": "Art. 12 des Covid-19-Gesetzes",
+   "excerpt": "Sollte der Bund die finanzielle Unterstützung von Unternehmen im Sinne von Art. 12 des Covid-19-Gesetzes künftig erhöhen oder ausweiten, wird der Regierungsrat ermächtigt, die Rahmenkredite gemäss § 1, § 2 und § 2a…",
+   "resolved_to": {
+    "sr": "818.102",
+    "title": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)",
+    "eId": "art_12"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_12",
+    "art_12_a",
+    "art_12_b"
+   ],
+   "resolution_note": null,
+   "item": 64
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "841.1",
+   "lang": "de",
+   "where": "§ 11",
+   "context": "body",
+   "citation": "Art. 19 des BG vom 19. Juni 1959 über die Invalidenversicherung),",
+   "excerpt": "…n der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 des BG vom 19. Juni 1959 über die Invalidenversicherung), bis ein kantonales Sonderschulkonzept vorliegt, mindestens jedoch während drei Jahren. Die Finanzierung der K…",
+   "resolved_to": {
+    "sr": "831.20",
+    "title": "Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)",
+    "eId": "art_19"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2008-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_19"
+   ],
+   "resolution_note": null,
+   "item": 65
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "393.111",
+   "lang": "de",
+   "where": "§ 16",
+   "context": "body",
+   "citation": "Art. 63a Abs. 2 TSchV",
+   "excerpt": "Der kantonale Veterinärdienst erstattet dem Bundesamt die in Art. 63a Abs. 2 TSchV vorgesehenen Meldungen. *",
+   "resolved_to": {
+    "sr": "455.1",
+    "title": "Tierschutzverordnung vom 23. April 2008 (TSchV)",
+    "eId": "art_63_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_63"
+   ],
+   "resolution_note": null,
+   "item": 66
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "393.111",
+   "lang": "de",
+   "where": "§ 18",
+   "context": "body",
+   "citation": "Art. 15 Abs. 3 TSchG,",
+   "excerpt": "* a) die Versuchstiere gemäss den Vorschriften der Tierschutzgesetzgebung gehalten werden (Art. 15 Abs. 3 TSchG, Art. 58 und 59 TSchV);",
+   "resolved_to": {
+    "sr": "455",
+    "title": "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)",
+    "eId": "art_15/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_15",
+    "art_15_a"
+   ],
+   "resolution_note": null,
+   "item": 67
+  },
+  {
+   "check": "federal",
+   "canton": "AI",
+   "act": "221.310",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Art. 33 LPG)",
+   "excerpt": "Zur Einsprache gegen übermässige Zupacht und Fernpacht ausserhalb des ortsüblichen Bewirtschaftungsbereiches (Art. 33 LPG) sowie gegen den Pachtzins für Grundstücke (Art. 43 LPG) sind berechtigt:",
+   "resolved_to": {
+    "sr": "221.213.2",
+    "title": "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)",
+    "eId": "art_33"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 68
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "211.1",
+   "lang": "de",
+   "where": "Art. 35a",
+   "context": "body",
+   "citation": "Art. 85, 86 und 89bis Abs. 6 ZGB,",
+   "excerpt": "Die kantonale Stiftungsaufsicht ist Umwandlungsbehörde für alle Stiftungen mit Sitz im Kanton (Art. 85, 86 und 89bis Abs. 6 ZGB, Art. 62 Abs. 2 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge).",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_89_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_89",
+    "art_89_a",
+    "art_89_b",
+    "art_89_c"
+   ],
+   "resolution_note": null,
+   "item": 69
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "621.111",
+   "lang": "de",
+   "where": "Art. 30c",
+   "context": "body",
+   "citation": "Art. 39b StG",
+   "excerpt": "Sofern sich aus Art. 39b StG und aus den Bestimmungen dieses Artikels nichts anderes ergibt, gelten die Bestimmungen des StG und dieser Ve…",
+   "resolved_to": {
+    "sr": "641.10",
+    "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)",
+    "eId": "art_39_b"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_39",
+    "art_39_a"
+   ],
+   "resolution_note": null,
+   "item": 70
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "921.3",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Art. 33–35 LPG),",
+   "excerpt": "* d) Entscheide gegen übermässige Zupacht und Fernpacht (Art. 33–35 LPG),",
+   "resolved_to": {
+    "sr": "221.213.2",
+    "title": "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)",
+    "eId": "art_33"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 71
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "361.12",
+   "lang": "de",
+   "where": "§ 2",
+   "context": "body",
+   "citation": "Artikeln 42, 43, 44 und 100bis StGB,",
+   "excerpt": "* f) die Massnahmen gemäss den Artikeln 42, 43, 44 und 100bis StGB,",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_100_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_100"
+   ],
+   "resolution_note": null,
+   "item": 72
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "513.11",
+   "lang": "de",
+   "where": "§ 2",
+   "context": "body",
+   "citation": "Art. 33 ff. LPG);",
+   "excerpt": "* a) gegen Zupacht (Art. 33 ff. LPG);",
+   "resolved_to": {
+    "sr": "221.213.2",
+    "title": "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)",
+    "eId": "art_33"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 73
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "930.133",
+   "lang": "de",
+   "where": "§ 3",
+   "context": "body",
+   "citation": "Artikel 49.1 KVG",
+   "excerpt": "Als stationäre Behandlung nach Artikel 49.1 KVG gelten Aufenthalte im Spital von mindestens 24 Stunden zur Untersuchung, Behandlung und Pflege. Aufenthalte i…",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)",
+    "eId": "art_49_1"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_49",
+    "art_49_a"
+   ],
+   "resolution_note": null,
+   "item": 74
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "258.600",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 35, 36 und 37bis StGB);",
+   "excerpt": "* b) die Zuchthaus- und Gefängnisstrafen (Art. 35, 36 und 37bis StGB);",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_37_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_37_39"
+   ],
+   "resolution_note": null,
+   "item": 75
+  }
+ ]
+}

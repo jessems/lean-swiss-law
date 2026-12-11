@@ -1,0 +1,530 @@
+{
+ "batch": "b12",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 50a",
+   "context": "body",
+   "citation": "article 16 OMPr.",
+   "excerpt": "La promotion dans les EC avec MP est régie par l'article 16 OMPr. Comptent également pour la promotion la branche «domaine de compétences opérationnelles e» et la branche «con…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 276
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 53a",
+   "context": "body",
+   "citation": "article 15, alinéa 2 OMPr.",
+   "excerpt": "La CCMP est l’autorité compétente pour accorder les dispenses au sens de l’article 15, alinéa 2 OMPr.",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 277
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 54",
+   "context": "body",
+   "citation": "article 21, alinéa 2 OMPr.",
+   "excerpt": "…proposition des directions d’école les branches qui peuvent faire l’objet d’un examen anticipé en vertu de l’article 21, alinéa 2 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 278
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 55",
+   "context": "body",
+   "citation": "article 23 OMPr.",
+   "excerpt": "L'évaluation des prestations et l'établissement des notes sont régis par l'article 23 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 279
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "435.111.1",
+   "lang": "fr",
+   "where": "Art. 63",
+   "context": "body",
+   "citation": "article 25 OMPr.",
+   "excerpt": "La répétition de l'examen de maturité professionnelle est régie par l'article 25 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 280
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.31",
+   "excerpt": "…28 juin 2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D - RS 814.812.31), au permis pour l'emploi des pesticides en général (OPer-P - RS 814.812.32) et au permis pour l'emploi des f…",
+   "resolved_to": {
+    "sr": "814.812.31",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 281
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.32",
+   "excerpt": "…des piscines publiques (OPer-D - RS 814.812.31), au permis pour l'emploi des pesticides en général (OPer-P - RS 814.812.32) et au permis pour l'emploi des fumigants (OPer-Fu - RS 814.812.33) ;",
+   "resolved_to": {
+    "sr": "814.812.32",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 282
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.33",
+   "excerpt": "…emploi des pesticides en général (OPer-P - RS 814.812.32) et au permis pour l'emploi des fumigants (OPer-Fu - RS 814.812.33) ;",
+   "resolved_to": {
+    "sr": "814.812.33",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 283
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.34",
+   "excerpt": "…relatives au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH - RS 814.812.34), au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S - RS 814.812.35), au…",
+   "resolved_to": {
+    "sr": "814.812.34",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 284
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.35",
+   "excerpt": "…AH - RS 814.812.34), au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S - RS 814.812.35), au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo - RS 814.812.36), a…",
+   "resolved_to": {
+    "sr": "814.812.35",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 285
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RS 814.812.36",
+   "excerpt": "…S - RS 814.812.35), au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo - RS 814.812.36), au permis pour l'emploi de produits pour la conservation du bois (OPer-B - RS 814.812.37) et au permis pour…",
+   "resolved_to": {
+    "sr": "814.812.36",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 286
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.31",
+   "excerpt": "…donnance du 28.06.2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (RS 814.812.31)",
+   "resolved_to": {
+    "sr": "814.812.31",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 287
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.31",
+   "excerpt": "…donnance du 28.06.2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (RS 814.812.31)",
+   "resolved_to": {
+    "sr": "814.812.31",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 288
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.32",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des pesticides en général RS 814.812.32)",
+   "resolved_to": {
+    "sr": "814.812.32",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 289
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.32",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des pesticides en général RS 814.812.32)",
+   "resolved_to": {
+    "sr": "814.812.32",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 290
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.33",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des fumigants (RS 814.812.33)",
+   "resolved_to": {
+    "sr": "814.812.33",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 291
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.33",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des fumigants (RS 814.812.33)",
+   "resolved_to": {
+    "sr": "814.812.33",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 292
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.34",
+   "excerpt": "…28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (RS 814.812.34)",
+   "resolved_to": {
+    "sr": "814.812.34",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 293
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.34",
+   "excerpt": "…28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (RS 814.812.34)",
+   "resolved_to": {
+    "sr": "814.812.34",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 294
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.35",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (RS 814.812.35)",
+   "resolved_to": {
+    "sr": "814.812.35",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 295
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.35",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (RS 814.812.35)",
+   "resolved_to": {
+    "sr": "814.812.35",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 296
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.36",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (RS 814.812.36)",
+   "resolved_to": {
+    "sr": "814.812.36",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 297
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.36",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (RS 814.812.36)",
+   "resolved_to": {
+    "sr": "814.812.36",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 298
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "article 16 de l'ordonnance sur la maturité professionnelle fédérale",
+   "excerpt": "…cole documente sous forme d'un bulletin de notes les prestations fournies par les apprentis, conformément à l'article 16 de l'ordonnance sur la maturité professionnelle fédérale (OMPr) et à l'article 19 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de com…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 299
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "fr",
+   "where": "Art. 23",
+   "context": "body",
+   "citation": "article 23 OMPr.",
+   "excerpt": "Le calcul des notes finales des branches MP est fixé par l'article 23 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 300
+  }
+ ]
+}

@@ -1,0 +1,598 @@
+{
+ "batch": "b09",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "211.11",
+   "lang": "fr",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "art. 4, al. 6 OEC).",
+   "excerpt": "…taires à la fonction d'officier d'état civil, à la formation et à la prise en charge de la formation de base (art. 4, al. 6 OEC).",
+   "resolved_to": {
+    "sr": "211.112.2",
+    "title": "Ordonnance du 28 avril 2004 sur l'état civil (OEC)",
+    "eId": "art_4/para_6"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2024-11-11",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_4"
+   ],
+   "resolution_note": null,
+   "item": 201
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "280.05",
+   "lang": "fr",
+   "where": "Art. 42c",
+   "context": "body",
+   "citation": "art. 293 à 350 LP)",
+   "excerpt": "statuer en matière de concordat, de règlement amiable des dettes et de sursis extraordinaire (art. 293 à 350 LP) ;",
+   "resolved_to": {
+    "sr": "281.1",
+    "title": "Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)",
+    "eId": "art_350"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_350"
+   ],
+   "resolution_note": null,
+   "item": 202
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "658.11.1",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "articles 89 et 101 LIFD",
+   "excerpt": "Les décomptes relatifs à l'impôt fédéral direct perçu à la source, au sens des articles 89 et 101 LIFD [A] , sont établis par l'Administration cantonale de l'impôt fédéral direct.",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 203
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "814.01.1",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "art. 19 OPB",
+   "excerpt": "…le Service de lutte contre les nuisances élaborent conjointement les programmes d'assainissement des routes (art. 19 OPB [F] ) en collaboration avec le Service de l'aménagement du territoire.",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)",
+    "eId": "art_19"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_19"
+   ],
+   "resolution_note": null,
+   "item": 204
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "831.11.1",
+   "lang": "fr",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "article 50 LAVS",
+   "excerpt": "…ner une déclaration certifiant qu'il a pris connaissance de l'obligation de garder le secret conformément à l'article 50 LAVS [D] et conformément à la législation sur les fichiers informatiques et la protection des données personnelles…",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)",
+    "eId": "art_50"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_50",
+    "art_50_a",
+    "art_50_b",
+    "art_50_c",
+    "art_50_d_50_g"
+   ],
+   "resolution_note": null,
+   "item": 205
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.053.1",
+   "lang": "fr",
+   "where": "Art. 14a",
+   "context": "body",
+   "citation": "articles 15 et 17b à 17e OPC",
+   "excerpt": "…obligation juridique et sans avoir reçu en échange une contre-prestation équivalente, selon les modalités des articles 15 et 17b à 17e OPC –AVS/AI[F].",
+   "resolved_to": {
+    "sr": "281.41",
+    "title": "Ordonnance du 17 janvier 1923 concernant la saisie et la réalisation de parts de communautés (OPC)",
+    "eId": "art_15"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_15"
+   ],
+   "resolution_note": null,
+   "item": 206
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "178.104",
+   "lang": "fr",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "art. 647, 650, 651a, 653i, 734, 736 ch. 2, 751, 764 al. 2, 764a al. 2, 780, 781, 782, 788, 821 al. 2, 874 al. 2 CO",
+   "excerpt": "| 1\\. | procès-verbal d'assemblée de sociétés déjà constituées et modification des statuts (art. 647, 650, 651a, 653i, 734, 736 ch. 2, 751, 764 al. 2, 764a al. 2, 780, 781, 782, 788, 821 al. 2, 874 al. 2 CO notamment) | entre 200 francs et 1'200 francs",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_651_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_651",
+    "art_651_a"
+   ],
+   "resolution_note": null,
+   "item": 207
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "211.1",
+   "lang": "fr",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "art. 30 al. 1 et 2 CC);",
+   "excerpt": "* a) autoriser le changement de nom (art. 30 al. 1 et 2 CC);",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_30/para_2"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_30",
+    "art_30_a",
+    "art_30_b"
+   ],
+   "resolution_note": null,
+   "item": 208
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "211.41",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "art. 9 al. 1 let. b LFAIE);",
+   "excerpt": "…à une personne physique au lieu de son domicile légalement constitué et effectif, tant que celui-ci subsiste (art. 9 al. 1 let. b LFAIE);",
+   "resolved_to": {
+    "sr": "211.412.41",
+    "title": "Loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE)",
+    "eId": "art_9/para_1/lbl_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_9"
+   ],
+   "resolution_note": null,
+   "item": 209
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "281.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "article 20a alinéa 1 LP",
+   "excerpt": "Il n'est pas perçu d'émolument, ni accordé d'indemnité à titre de dépens. Demeure réservé l'article 20a alinéa 1 LP en cas de procédés téméraires ou de mauvaise foi.",
+   "resolved_to": {
+    "sr": "281.1",
+    "title": "Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)",
+    "eId": "art_20_a/para_1"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_20",
+    "art_20_a"
+   ],
+   "resolution_note": null,
+   "item": 210
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "311.200",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "art. 369 et 369a CP);",
+   "excerpt": "* d) le contrôle et, si nécessaire, l’exécution des éliminations qui doivent être opérées d’office (art. 369 et 369a CP);",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_369_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_369_a"
+   ],
+   "resolution_note": null,
+   "item": 211
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "311.200",
+   "lang": "fr",
+   "where": "Art. 31",
+   "context": "body",
+   "citation": "art. 371 CP)",
+   "excerpt": "La communication d’extraits du casier judiciaire à des particuliers (art. 371 CP) est du ressort exclusif de l’Office fédéral de la justice. Les demandes d’extrait du casier judiciaire peuven…",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_370_371"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_370_371"
+   ],
+   "resolution_note": null,
+   "item": 212
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "658.1",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 89, 101, 196 LIFD);",
+   "excerpt": "…dresse chaque année avec la Confédération et les autres cantons un décompte des montants d'impôts encaissés (art. 89, 101, 196 LIFD);",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 213
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "837.101",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "articles 83 alinéa 1 lettres c et d, 110 et 111 LACI.",
+   "excerpt": "…tion, la révision des paiements et la surveillance sont effectués conformément aux dispositions contenues aux articles 83 alinéa 1 lettres c et d, 110 et 111 LACI.",
+   "resolved_to": {
+    "sr": "837.0",
+    "title": "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)",
+    "eId": "art_111_112"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_111_112"
+   ],
+   "resolution_note": null,
+   "item": 214
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "916.500",
+   "lang": "fr",
+   "where": "Art. 19",
+   "context": "body",
+   "citation": "art. 7 à 9 de l'ordonnance sur la terminologie agricole",
+   "excerpt": "Dans les exploitations de pâturage ou exploitations d'estivage (art. 7 à 9 de l'ordonnance sur la terminologie agricole et la reconnaissance des formes d’exploitation; ordonnance sur la terminologie agricole, OTerm) dans lesquell…",
+   "resolved_to": {
+    "sr": "910.91",
+    "title": "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)",
+    "eId": "art_7"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_7"
+   ],
+   "resolution_note": null,
+   "item": 215
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "215.126.1",
+   "lang": "fr",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "article 26s LFAIE",
+   "excerpt": "La compétence du juge civil pour connaître des actions au sens de l'article 26s LFAIE et celle du juge pénal pour connaître des infractions au sens de l'article 28ss LFAIE demeurent réservées.",
+   "resolved_to": {
+    "sr": "211.412.41",
+    "title": "Loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE)",
+    "eId": "art_26_s"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_26"
+   ],
+   "resolution_note": null,
+   "item": 216
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "842.111.1",
+   "lang": "fr",
+   "where": "Art. 22c",
+   "context": "body",
+   "citation": "article 86 OAMal.",
+   "excerpt": "…64a, alinéa 3 LAMal est en règle générale l’organe de révision externe de l’assureur-maladie conformément à l’article 86 OAMal. En cas de circonstances particulières, il est possible de désigner un autre organe de révision.",
+   "resolved_to": {
+    "sr": "832.102",
+    "title": "Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)",
+    "eId": "art_86"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_86_88"
+   ],
+   "resolution_note": null,
+   "item": 217
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "184.1",
+   "lang": "fr",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "article 50e al. 3 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants,",
+   "excerpt": "En application de l'article 50e al. 3 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants, l'utilisation systématique du numéro AVS dans le Référentiel cantonal est autorisée dans les buts suivants:",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)",
+    "eId": "art_50_e"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_50",
+    "art_50_a",
+    "art_50_b",
+    "art_50_c",
+    "art_50_d_50_g"
+   ],
+   "resolution_note": null,
+   "item": 218
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "211.2.11",
+   "lang": "fr",
+   "where": "Art. 8a",
+   "context": "body",
+   "citation": "art. 6 al. 2 et 3 LPart;",
+   "excerpt": "Abus liés à la législation sur les étrangers (art. 97a CCS; art. 6 al. 2 et 3 LPart; art. 74a OEC)",
+   "resolved_to": {
+    "sr": "211.231",
+    "title": "Loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (Loi sur le partenariat, LPart)",
+    "eId": "art_6"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 219
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "866.2.16",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 83 al. 1 let. c et 53 al. 3 OASA):",
+   "excerpt": "i) | Autorisation d'exercer une activité lucrative indépendante (art. 83 al. 1 let. c et 53 al. 3 OASA): | Fr. 200",
+   "resolved_to": {
+    "sr": "142.201",
+    "title": "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)",
+    "eId": "art_53/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_53",
+    "art_53_a"
+   ],
+   "resolution_note": null,
+   "item": 220
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "F 1 25",
+   "lang": "fr",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "article 369 du code pénal suisse, du 21 décembre 1937,",
+   "excerpt": "…de bonne vie et mœurs si la moitié de la durée déterminante pour l'élimination de l'inscription en vertu de l'article 369 du code pénal suisse, du 21 décembre 1937, est écoulée.(11)",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_369"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_369_a"
+   ],
+   "resolution_note": null,
+   "item": 221
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "F 2 12.08",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "articles 13a à 13d de la loi sur le séjour et l'établissement des étrangers, du 26 mars 1931 (RS 142.20",
+   "excerpt": "…tive des étrangers (détention de phase préparatoire et détention en vue du refoulement), telle que prévue aux articles 13a à 13d de la loi sur le séjour et l'établissement des étrangers, du 26 mars 1931 (RS 142.20 – ci-après : LSEE), introduits par la loi fédérale sur les mesures de contrainte, du 18 mars 1994 (RO 1995 146…",
+   "resolved_to": {
+    "sr": "142.20",
+    "title": "Loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI)",
+    "eId": "art_13_d"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_13"
+   ],
+   "resolution_note": null,
+   "item": 222
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "L 5 07",
+   "lang": "fr",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "Art. 3a, lettre a, de la loi fédérale sur les entraves techniques au commerce",
+   "excerpt": "1 Art. 3a, lettre a, de la loi fédérale sur les entraves techniques au commerce (LETC) du 6 octobre 1995, en vigueur depuis le 1er juillet 1996; RS 946.51.",
+   "resolved_to": {
+    "sr": "946.51",
+    "title": "Loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)",
+    "eId": "art_3_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_3"
+   ],
+   "resolution_note": null,
+   "item": 223
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "L 5 07",
+   "lang": "fr",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "Art. 3a, lettre c, LETC.",
+   "excerpt": "3 Art. 3a, lettre c, LETC.",
+   "resolved_to": {
+    "sr": "946.51",
+    "title": "Loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)",
+    "eId": "art_3_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_3"
+   ],
+   "resolution_note": null,
+   "item": 224
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "120.15",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 24e LMSI).",
+   "excerpt": "prononcer la garde à vue (art. 24e LMSI).",
+   "resolved_to": {
+    "sr": "120",
+    "title": "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)",
+    "eId": "art_24_e"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_24",
+    "art_24_a",
+    "art_24_b",
+    "art_24_c",
+    "art_24_d_24_e",
+    "art_24_f",
+    "art_24_g",
+    "art_24_h"
+   ],
+   "resolution_note": null,
+   "item": 225
+  }
+ ]
+}

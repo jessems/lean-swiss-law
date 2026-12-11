@@ -28,8 +28,13 @@ const ASSET_VERSION = "dev";
 
 /** site/data/cantons/consistency.json (numbering view), or null if absent. */
 export function loadConsistency() {
-  const url = ASSET_VERSION === "dev" ? "./data/cantons/consistency.json" : `./data/cantons/consistency.json?v=${ASSET_VERSION}`;
-  return fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const v = ASSET_VERSION === "dev" ? "" : `?v=${ASSET_VERSION}`;
+  const get = (name) => fetch(`./data/cantons/${name}.json${v}`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  // the text checks (site/data/cantons/textchecks.json) ride along with the numbering data
+  return Promise.all([get("consistency"), get("textchecks")]).then(([c, tc]) => {
+    if (c && tc) c.textchecks = tc;
+    return c;
+  });
 }
 
 let instances = 0;
@@ -288,6 +293,56 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     return `<div class="xmap-stat${accent ? " is-accent" : ""}"><dt>${escHtml(label)}</dt><dd>${escHtml(value)}</dd></div>`;
   }
 
+  // ---- text checks (dates, references) in the numbering panel ---------------
+  const TC = (consistency && consistency.textchecks) || null;
+  const FED_CLS = ["act_repealed", "act_no_longer_in_sr", "article_repealed", "article_absent", "recent_lt_1y"];
+  const CAN_CLS = ["target_repealed", "target_not_found", "recent_lt_1y"];
+  function pubBadge(p) {
+    if (!p) return "";
+    const pub = p.startsWith("findings");
+    return `<span class="xmap-pub ${pub ? "is-pub" : ""}">${escHtml(pub ? t("xmap_pub_findings") : t("xmap_pub_unverified"))}</span>`;
+  }
+  function clsList(classes, names, published) {
+    const items = names.filter((k) => (classes[k] || 0) > 0)
+      .map((k) => `<li>${escHtml(t(`tc_cls_${k}`))}: <strong>${escHtml(fmtNum(classes[k], lang))}</strong> ${pubBadge(published[k])}</li>`);
+    return items.length ? `<ul class="xmap-gaps">${items.join("")}</ul>` : "";
+  }
+  function textBlock(id) {
+    if (!TC) return "";
+    const c = TC.cantons[id] || {};
+    const out = [];
+    const st = c.status;
+    if (!st || st.source === "none") out.push(`<p class="muted">${escHtml(t("tc_status_none", { reason: (st && st.reason) || "" }))}</p>`);
+    else if (st.source === "page") out.push(`<p>${escHtml(t("tc_status_page", { n: fmtNum(st.checked_not_in_force, lang) }))}</p>`);
+    else out.push(`<p>${escHtml(t("tc_status_line", { inforce: fmtNum(st.official_in_force, lang), repealed: fmtNum(st.official_abrogated, lang),
+      dis: fmtNum(st.rendering_in_force_official_repealed + st.rendering_repealed_official_in_force, lang), n: fmtNum(st.checked_not_in_force, lang) }))}</p>`);
+    if (c.dates) {
+      const items = (c.dates.items || []).map((i) => `<li><span class="mono">${escHtml(id)} ${escHtml(i.number)}</span> ${escHtml(i.where)}: «${escHtml(i.written)}»
+        ${i.portal === "official" || i.portal === "official_source" ? `<span class="badge badge-portal badge-portal-confirmed">${escHtml(t("xmap_gap_official"))}</span>` : ""}
+        ${i.page ? `<a href="${escHtml(i.page)}" target="_blank" rel="noopener noreferrer">↗</a>` : ""}</li>`).join("");
+      out.push(`<p>${escHtml(t("tc_dates_line", { dates: fmtNum(c.dates.dates, lang), imp: fmtNum(c.dates.impossible, lang), conf: fmtNum(c.dates.confirmed, lang) }))}
+        ${c.dates.impossible ? pubBadge(TC.dates.published_as) : ""}</p>${items ? `<ul class="xmap-gaps">${items}</ul>` : ""}`);
+    }
+    if (c.fedrefs) {
+      out.push(`<p>${escHtml(t("tc_fed_line", { refs: fmtNum(c.fedrefs.references, lang), res: fmtNum(c.fedrefs.resolved, lang) }))}</p>`
+        + clsList(c.fedrefs.classes, FED_CLS, TC.fedrefs.published));
+    }
+    if (c.canrefs) {
+      out.push(`<p>${escHtml(t("tc_can_line", { refs: fmtNum(c.canrefs.references, lang), res: fmtNum(c.canrefs.resolved, lang) }))}</p>`
+        + clsList(c.canrefs.classes, CAN_CLS, TC.canrefs.published));
+    } else if (TC.canrefs.not_checkable[id]) {
+      out.push(`<p class="muted">${escHtml(t("tc_can_none", { reason: TC.canrefs.not_checkable[id] }))}</p>`);
+    }
+    return `<h4 class="xmap-subhead">${escHtml(t("tc_title"))}</h4>${out.join("")}<p class="muted xmap-caveat">${escHtml(t("tc_caveat"))}</p>`;
+  }
+  function textOverview() {
+    if (!TC) return "";
+    const sum = (blk, names) => Object.values(TC.cantons).reduce((a, c) => a + (c[blk] ? names.reduce((b, k) => b + (c[blk].classes[k] || 0), 0) : 0), 0);
+    return `<h4 class="xmap-subhead">${escHtml(t("tc_title"))}</h4>
+      <p>${escHtml(t("tc_overview", { dates: fmtNum(TC.dates.impossible, lang), fed: fmtNum(sum("fedrefs", FED_CLS), lang), can: fmtNum(sum("canrefs", CAN_CLS), lang) }))}</p>
+      <p class="muted xmap-caveat">${escHtml(t("tc_caveat"))}</p>`;
+  }
+
   function renderNumberingPanel() {
     const kindLine = (k) => {
       const v = consKinds[k];
@@ -310,7 +365,8 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
         </dl>
         <ul class="xmap-kinds">${["article_gap", "paragraph_gap", "label_gap", "article_order"].map(kindLine).join("")}</ul>
         <p class="muted xmap-caveat">${escHtml(t("xmap_num_prec_note"))}</p>
-        <p class="muted xmap-caveat">${escHtml(t("xmap_num_caveat"))}</p>`;
+        <p class="muted xmap-caveat">${escHtml(t("xmap_num_caveat"))}</p>
+        ${textOverview()}`;
       return;
     }
     const id = selected;
@@ -345,7 +401,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
         ${gaps ? `<ul class="xmap-gaps">${gaps}</ul>` : `<p class="muted">${escHtml(t("xmap_num_none"))}</p>`}
         <p class="muted xmap-caveat">${escHtml(t("xmap_num_caveat"))}</p>`;
     }
-    panel.innerHTML = head + body;
+    panel.innerHTML = head + body + textBlock(id);
     panel.querySelector(".xmap-close").addEventListener("click", reset);
   }
 

@@ -1,0 +1,7608 @@
+{
+ "classes": [
+  {
+   "artefact": 4,
+   "cannot": 0,
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "judged": 25,
+   "lang": "de",
+   "legit": 6,
+   "population": 25,
+   "precision": 60.0,
+   "published_as": "unverified candidates",
+   "real": 15,
+   "split": 0,
+   "wilson_high": 76.6,
+   "wilson_low": 40.7
+  },
+  {
+   "artefact": 4,
+   "cannot": 0,
+   "check": "canrefs",
+   "class": "target_not_found",
+   "judged": 27,
+   "lang": "de",
+   "legit": 7,
+   "population": 123,
+   "precision": 59.3,
+   "published_as": "unverified candidates",
+   "real": 16,
+   "split": 3,
+   "wilson_high": 75.5,
+   "wilson_low": 40.7
+  },
+  {
+   "artefact": 5,
+   "cannot": 0,
+   "check": "canrefs",
+   "class": "target_repealed",
+   "judged": 27,
+   "lang": "de",
+   "legit": 7,
+   "population": 225,
+   "precision": 55.6,
+   "published_as": "unverified candidates",
+   "real": 15,
+   "split": 3,
+   "wilson_high": 72.4,
+   "wilson_low": 37.3
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "judged": 8,
+   "lang": "fr",
+   "legit": 4,
+   "population": 8,
+   "precision": 50.0,
+   "published_as": "unverified candidates",
+   "real": 4,
+   "split": 0,
+   "wilson_high": 78.5,
+   "wilson_low": 21.5
+  },
+  {
+   "artefact": 14,
+   "cannot": 1,
+   "check": "canrefs",
+   "class": "target_not_found",
+   "judged": 29,
+   "lang": "fr",
+   "legit": 7,
+   "population": 69,
+   "precision": 24.1,
+   "published_as": "unverified candidates",
+   "real": 7,
+   "split": 1,
+   "wilson_high": 42.1,
+   "wilson_low": 12.2
+  },
+  {
+   "artefact": 7,
+   "cannot": 0,
+   "check": "canrefs",
+   "class": "target_repealed",
+   "judged": 30,
+   "lang": "fr",
+   "legit": 5,
+   "population": 61,
+   "precision": 60.0,
+   "published_as": "unverified candidates",
+   "real": 18,
+   "split": 0,
+   "wilson_high": 75.4,
+   "wilson_low": 42.3
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "check": "canrefs",
+   "class": "target_not_found",
+   "judged": 1,
+   "lang": "it",
+   "legit": 0,
+   "population": 1,
+   "precision": 100.0,
+   "published_as": "findings",
+   "real": 1,
+   "split": 0,
+   "wilson_high": 100.0,
+   "wilson_low": 20.7
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "check": "canrefs",
+   "class": "target_repealed",
+   "judged": 4,
+   "lang": "it",
+   "legit": 1,
+   "population": 4,
+   "precision": 75.0,
+   "published_as": "unverified candidates",
+   "real": 3,
+   "split": 0,
+   "wilson_high": 95.4,
+   "wilson_low": 30.1
+  },
+  {
+   "artefact": 15,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "judged": 30,
+   "lang": "de",
+   "legit": 3,
+   "population": 86,
+   "precision": 40.0,
+   "published_as": "unverified candidates",
+   "real": 12,
+   "split": 0,
+   "wilson_high": 57.7,
+   "wilson_low": 24.6
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "judged": 30,
+   "lang": "de",
+   "legit": 0,
+   "population": 152,
+   "precision": 100.0,
+   "published_as": "findings",
+   "real": 30,
+   "split": 0,
+   "wilson_high": 100.0,
+   "wilson_low": 88.6
+  },
+  {
+   "artefact": 1,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "judged": 30,
+   "lang": "de",
+   "legit": 1,
+   "population": 556,
+   "precision": 93.3,
+   "published_as": "findings",
+   "real": 28,
+   "split": 0,
+   "wilson_high": 98.2,
+   "wilson_low": 78.7
+  },
+  {
+   "artefact": 7,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "judged": 7,
+   "lang": "de",
+   "legit": 0,
+   "population": 7,
+   "precision": 0.0,
+   "published_as": "unverified candidates",
+   "real": 0,
+   "split": 0,
+   "wilson_high": 35.4,
+   "wilson_low": 0.0
+  },
+  {
+   "artefact": 7,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "article_absent",
+   "judged": 30,
+   "lang": "de",
+   "legit": 0,
+   "population": 168,
+   "precision": 76.7,
+   "published_as": "unverified candidates",
+   "real": 23,
+   "split": 0,
+   "wilson_high": 88.2,
+   "wilson_low": 59.1
+  },
+  {
+   "artefact": 2,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "judged": 30,
+   "lang": "de",
+   "legit": 0,
+   "population": 396,
+   "precision": 93.3,
+   "published_as": "findings",
+   "real": 28,
+   "split": 0,
+   "wilson_high": 98.2,
+   "wilson_low": 78.7
+  },
+  {
+   "artefact": 2,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "judged": 30,
+   "lang": "de",
+   "legit": 0,
+   "population": 55,
+   "precision": 93.3,
+   "published_as": "findings",
+   "real": 28,
+   "split": 0,
+   "wilson_high": 98.2,
+   "wilson_low": 78.7
+  },
+  {
+   "artefact": 21,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "judged": 30,
+   "lang": "fr",
+   "legit": 0,
+   "population": 126,
+   "precision": 30.0,
+   "published_as": "unverified candidates",
+   "real": 9,
+   "split": 0,
+   "wilson_high": 47.9,
+   "wilson_low": 16.7
+  },
+  {
+   "artefact": 6,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "judged": 30,
+   "lang": "fr",
+   "legit": 0,
+   "population": 52,
+   "precision": 80.0,
+   "published_as": "unverified candidates",
+   "real": 24,
+   "split": 0,
+   "wilson_high": 90.5,
+   "wilson_low": 62.7
+  },
+  {
+   "artefact": 3,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "judged": 29,
+   "lang": "fr",
+   "legit": 3,
+   "population": 375,
+   "precision": 79.3,
+   "published_as": "unverified candidates",
+   "real": 23,
+   "split": 1,
+   "wilson_high": 90.2,
+   "wilson_low": 61.6
+  },
+  {
+   "artefact": 8,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "article_absent",
+   "judged": 30,
+   "lang": "fr",
+   "legit": 0,
+   "population": 86,
+   "precision": 73.3,
+   "published_as": "unverified candidates",
+   "real": 22,
+   "split": 0,
+   "wilson_high": 85.8,
+   "wilson_low": 55.6
+  },
+  {
+   "artefact": 3,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "judged": 29,
+   "lang": "fr",
+   "legit": 1,
+   "population": 64,
+   "precision": 86.2,
+   "published_as": "unverified candidates",
+   "real": 25,
+   "split": 1,
+   "wilson_high": 94.5,
+   "wilson_low": 69.4
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "judged": 28,
+   "lang": "fr",
+   "legit": 0,
+   "population": 28,
+   "precision": 100.0,
+   "published_as": "findings",
+   "real": 28,
+   "split": 0,
+   "wilson_high": 100.0,
+   "wilson_low": 87.9
+  },
+  {
+   "artefact": 1,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "judged": 7,
+   "lang": "it",
+   "legit": 0,
+   "population": 7,
+   "precision": 85.7,
+   "published_as": "unverified candidates",
+   "real": 6,
+   "split": 0,
+   "wilson_high": 97.4,
+   "wilson_low": 48.7
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "judged": 4,
+   "lang": "it",
+   "legit": 0,
+   "population": 4,
+   "precision": 100.0,
+   "published_as": "findings",
+   "real": 4,
+   "split": 0,
+   "wilson_high": 100.0,
+   "wilson_low": 51.0
+  },
+  {
+   "artefact": 26,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "judged": 30,
+   "lang": "it",
+   "legit": 0,
+   "population": 85,
+   "precision": 13.3,
+   "published_as": "unverified candidates",
+   "real": 4,
+   "split": 0,
+   "wilson_high": 29.7,
+   "wilson_low": 5.3
+  },
+  {
+   "artefact": 4,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "article_absent",
+   "judged": 11,
+   "lang": "it",
+   "legit": 1,
+   "population": 11,
+   "precision": 54.5,
+   "published_as": "unverified candidates",
+   "real": 6,
+   "split": 0,
+   "wilson_high": 78.7,
+   "wilson_low": 28.0
+  },
+  {
+   "artefact": 1,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "judged": 20,
+   "lang": "it",
+   "legit": 0,
+   "population": 20,
+   "precision": 95.0,
+   "published_as": "findings",
+   "real": 19,
+   "split": 0,
+   "wilson_high": 99.1,
+   "wilson_low": 76.4
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "judged": 2,
+   "lang": "it",
+   "legit": 0,
+   "population": 2,
+   "precision": 100.0,
+   "published_as": "findings",
+   "real": 2,
+   "split": 0,
+   "wilson_high": 100.0,
+   "wilson_low": 34.2
+  }
+ ],
+ "items": [
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 1,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 2,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 3,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 4,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 5,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 6,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 7,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 8,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 9,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 10,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 11,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 12,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 13,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 14,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 15,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 16,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 17,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 18,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 19,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 20,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 21,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 22,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 23,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 24,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 25,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 26,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 27,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 28,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 29,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 30,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 31,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 32,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 33,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 34,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 35,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 36,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 37,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 38,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 39,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 40,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 41,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 42,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 43,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 44,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 45,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 46,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 47,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 48,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 49,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 50,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 51,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 52,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 53,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 54,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 55,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 56,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 57,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 58,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 59,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 60,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "id": 61,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "id": 62,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "id": 63,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "id": 64,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "id": 65,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "id": 66,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_status_unknown",
+   "id": 67,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 68,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 69,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 70,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 71,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 72,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 73,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 74,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 75,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 76,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 77,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 78,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 79,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 80,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 81,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 82,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 83,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 84,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 85,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 86,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 87,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 88,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 89,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 90,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 91,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 92,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 93,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 94,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 95,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 96,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 97,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 98,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 99,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 100,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 101,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 102,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 103,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 104,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 105,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 106,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 107,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 108,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 109,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 110,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 111,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 112,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 113,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 114,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 115,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 116,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 117,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 118,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 119,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 120,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 121,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 122,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 123,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 124,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 125,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 126,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 127,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 128,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 129,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 130,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 131,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 132,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 133,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 134,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 135,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 136,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 137,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 138,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 139,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 140,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 141,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 142,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 143,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 144,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 145,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 146,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 147,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 148,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 149,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 150,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 151,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 152,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 153,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 154,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 155,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 156,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 157,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 158,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 159,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 160,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 161,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 162,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 163,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 164,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 165,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 166,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 167,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 168,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 169,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 170,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 171,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 172,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 173,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 174,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 175,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 176,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 177,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 178,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 179,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 180,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 181,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 182,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 183,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 184,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 185,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 186,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 187,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 188,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 189,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 190,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 191,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 192,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 193,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 194,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 195,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 196,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 197,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 198,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 199,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 200,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 201,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 202,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 203,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 204,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 205,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 206,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 207,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 208,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 209,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 210,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 211,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 212,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 213,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 214,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "cannot"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 215,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 216,
+   "lang": "fr",
+   "verdict": "split",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 217,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 218,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 219,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 220,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 221,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 222,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 223,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 224,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 225,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 226,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 227,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 228,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 229,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 230,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 231,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 232,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 233,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 234,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 235,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 236,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 237,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 238,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 239,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 240,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 241,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 242,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 243,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 244,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 245,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 246,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 247,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 248,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 249,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 250,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 251,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 252,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 253,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 254,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 255,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 256,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 257,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 258,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 259,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 260,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 261,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 262,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 263,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 264,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 265,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 266,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 267,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 268,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 269,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 270,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 271,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 272,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 273,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 274,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 275,
+   "lang": "fr",
+   "verdict": "split",
+   "votes": {
+    "carbon": "legit",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 276,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 277,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 278,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 279,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 280,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 281,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 282,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 283,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 284,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "legit",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 285,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 286,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 287,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 288,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 289,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 290,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 291,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 292,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 293,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 294,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 295,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 296,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 297,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 298,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 299,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 300,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 301,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 302,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 303,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 304,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 305,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 306,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 307,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 308,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 309,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 310,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 311,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 312,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 313,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 314,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 315,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 316,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 317,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 318,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 319,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 320,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 321,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 322,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 323,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 324,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 325,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 326,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 327,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 328,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 329,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 330,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 331,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 332,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 333,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 334,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 335,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 336,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 337,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 338,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 339,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 340,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 341,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 342,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 343,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 344,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 345,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 346,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 347,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 348,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 349,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 350,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 351,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 352,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 353,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 354,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 355,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 356,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 357,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 358,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 359,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 360,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 361,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 362,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 363,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 364,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 365,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 366,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 367,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 368,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 369,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 370,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 371,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 372,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 373,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 374,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 375,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 376,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 377,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 378,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 379,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 380,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 381,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 382,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 383,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 384,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 385,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 386,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 387,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 388,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 389,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 390,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 391,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 392,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 393,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 394,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_repealed",
+   "id": 395,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 396,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 397,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 398,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 399,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 400,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 401,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_no_longer_in_sr",
+   "id": 402,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 403,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 404,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 405,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 406,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 407,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 408,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 409,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 410,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 411,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 412,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 413,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 414,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 415,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 416,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 417,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 418,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 419,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 420,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 421,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_repealed",
+   "id": 422,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 423,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 424,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 425,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 426,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 427,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 428,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 429,
+   "lang": "it",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 430,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 431,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 432,
+   "lang": "it",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "article_absent",
+   "id": 433,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 434,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 435,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 436,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "act_outside_corpus",
+   "id": 437,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 438,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "fedrefs",
+   "class": "recent_lt_1y",
+   "id": 439,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 440,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 441,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 442,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 443,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 444,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 445,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 446,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 447,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 448,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 449,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 450,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 451,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 452,
+   "lang": "de",
+   "verdict": "split",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 453,
+   "lang": "de",
+   "verdict": "split",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 454,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 455,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 456,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 457,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 458,
+   "lang": "de",
+   "verdict": "split",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 459,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 460,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 461,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 462,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 463,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 464,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 465,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 466,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 467,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 468,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 469,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 470,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 471,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 472,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 473,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 474,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 475,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 476,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 477,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 478,
+   "lang": "de",
+   "verdict": "split",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "cannot"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 479,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 480,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 481,
+   "lang": "de",
+   "verdict": "split",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 482,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 483,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 484,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 485,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 486,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 487,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 488,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 489,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 490,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 491,
+   "lang": "de",
+   "verdict": "split",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "cannot"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 492,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 493,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 494,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 495,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 496,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 497,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 498,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 499,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 500,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 501,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 502,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 503,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 504,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 505,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 506,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 507,
+   "lang": "de",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 508,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 509,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 510,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 511,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 512,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 513,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 514,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 515,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 516,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 517,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 518,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 519,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 520,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 521,
+   "lang": "de",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 522,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 523,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 524,
+   "lang": "de",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 525,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 526,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 527,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 528,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 529,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 530,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 531,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 532,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 533,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 534,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 535,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 536,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 537,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 538,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 539,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 540,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 541,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 542,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 543,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 544,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 545,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 546,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 547,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 548,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 549,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 550,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 551,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 552,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 553,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 554,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 555,
+   "lang": "fr",
+   "verdict": "cannot",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "cannot"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 556,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "artefact",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 557,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "artefact",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 558,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 559,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 560,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 561,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 562,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 563,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 564,
+   "lang": "fr",
+   "verdict": "split",
+   "votes": {
+    "carbon": "legit",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 565,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 566,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 567,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 568,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 569,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "real",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 570,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 571,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 572,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 573,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 574,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 575,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 576,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 577,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 578,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 579,
+   "lang": "fr",
+   "verdict": "artefact",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "cannot"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 580,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 581,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 582,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 583,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 584,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 585,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 586,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 587,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "real",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 588,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 589,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 590,
+   "lang": "fr",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 591,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "recent_lt_1y",
+   "id": 592,
+   "lang": "fr",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 593,
+   "lang": "it",
+   "verdict": "legit",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 594,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 595,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_repealed",
+   "id": 596,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "check": "canrefs",
+   "class": "target_not_found",
+   "id": 597,
+   "lang": "it",
+   "verdict": "real",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  }
+ ],
+ "seats": {
+  "carbon": "gemini-4-carbon",
+  "grok": "grok-4.7",
+  "sonnet": "claude-sonnet-5-5"
+ },
+ "seed": 20261211
+}

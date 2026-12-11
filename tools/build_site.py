@@ -1938,6 +1938,11 @@ def main() -> None:
         [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_consistency.py")],
         check=True,
     )
+    # Text checks (dates, references, official status) into site/data/cantons/textchecks.json
+    subprocess.run(
+        [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_textchecks.py")],
+        check=True,
+    )
 
 
 if __name__ == "__main__":
