@@ -63,6 +63,16 @@ The portal confirmation rate of the headline cannot be computed: the headline is
 
 {{> drift_table}}
 
+## Numbering consistency (all cantons, one language at a time)
+
+A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **{{derived.cons_versions}}** act versions in **{{derived.cons_cantons}}** cantons were checked. **{{derived.cons_not_checkable}}** cantons cannot be checked yet: in the primary source their text is read from PDFs, or its format is not read yet.
+
+{{> consistency_table}}
+
+"Same in the official text" means the canton's official structured text on its portal shows the same jump. A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
+
+Tools: `tools/consistency_pilot.py` (pilot and artefact filters), `tools/consistency_build.py` (sequences, findings, Lean modules), `tools/check_consistency.py` (guard), `tools/consistency_precision.py` (portal sample, fixed seed), `tools/build_site_consistency.py` (map data).
+
 ## Five findings (each read by the orchestrating model against both renderings and the portal; not checked by a lawyer)
 
 1. **BE 945.1-1 (Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse), Art. 12 para. 3**: **confirmed on the official portal.** The German text has a paragraph number 3 with no text; its paragraph 1 holds two sentences that the French text splits into paragraphs 1 and 2, so the French paragraph 3 ("La dénonciation devient effective …") is the German paragraph 2. Kept apart (the article sits under "7 Schlussbestimmungen", context transitional/final), so it is not in the headline. https://www.belex.sites.be.ch/app/de/texts_of_law/945.1-1 · https://www.belex.sites.be.ch/app/fr/texts_of_law/945.1-1

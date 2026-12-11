@@ -100,6 +100,21 @@ The portal confirmation rate of the headline cannot be computed: the headline is
 | Valais | 662 | 48 | 0 | 2 | 0 |
 | Graubünden | 403 | 43 | 27 | 0 | 0 |
 
+## Numbering consistency (all cantons, one language at a time)
+
+A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **10,701** act versions in **14** cantons were checked. **12** cantons cannot be checked yet: in the primary source their text is read from PDFs, or its format is not read yet.
+
+| Check | Listed (kernel-checked) | Judged on the official portals | Same in the official text | Rendering only | Precision | 95 % interval | Published as |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Article numbers skip (Art. 11 → Art. 14) | 25 | 24 | 22 | 2 | 91.7 % | 74.2–97.7 % | findings |
+| Paragraph numbers skip (1, 2, 4) | 42 | 29 | 22 | 7 | 75.9 % | 57.9–87.8 % | unverified candidates |
+| List letters or numbers skip (a, b, d) | 197 | 30 | 23 | 7 | 76.7 % | 59.1–88.2 % | unverified candidates |
+| Article order breaks | 3 | 3 | 2 | 1 | 66.7 % | 20.8–93.9 % | unverified candidates |
+
+"Same in the official text" means the canton's official structured text on its portal shows the same jump. A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
+
+Tools: `tools/consistency_pilot.py` (pilot and artefact filters), `tools/consistency_build.py` (sequences, findings, Lean modules), `tools/check_consistency.py` (guard), `tools/consistency_precision.py` (portal sample, fixed seed), `tools/build_site_consistency.py` (map data).
+
 ## Five findings (each read by the orchestrating model against both renderings and the portal; not checked by a lawyer)
 
 1. **BE 945.1-1 (Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse), Art. 12 para. 3**: **confirmed on the official portal.** The German text has a paragraph number 3 with no text; its paragraph 1 holds two sentences that the French text splits into paragraphs 1 and 2, so the French paragraph 3 ("La dénonciation devient effective …") is the German paragraph 2. Kept apart (the article sits under "7 Schlussbestimmungen", context transitional/final), so it is not in the headline. https://www.belex.sites.be.ch/app/de/texts_of_law/945.1-1 · https://www.belex.sites.be.ch/app/fr/texts_of_law/945.1-1

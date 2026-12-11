@@ -1933,6 +1933,11 @@ def main() -> None:
         [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_cantons.py")],
         check=True,
     )
+    # Numbering-consistency layer (all 26 cantons) into site/data/cantons/consistency.json
+    subprocess.run(
+        [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_consistency.py")],
+        check=True,
+    )
 
 
 if __name__ == "__main__":

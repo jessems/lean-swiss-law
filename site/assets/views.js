@@ -546,11 +546,12 @@ export async function renderHomeView(root, ctx) {
       if (started) return;
       started = true;
       try {
-        const [mod, cantonMap, cantonSummary, langMap] = await Promise.all([
+        const [mod, cantonMap, cantonSummary, langMap, consistency] = await Promise.all([
           import("./exploremap.js"), loadCantonMap(), loadCantonSummary(), loadLanguageMap(),
+          fetch("./data/cantons/consistency.json").then((r) => (r.ok ? r.json() : null)).catch(() => null),
         ]);
         if (document.body.contains(xmapEl)) {
-          mod.renderExploreMap(xmapEl, { cantonMap, langMap, cantonSummary, t, lang });
+          mod.renderExploreMap(xmapEl, { cantonMap, langMap, cantonSummary, consistency, t, lang });
         }
       } catch {
         if (document.body.contains(xmapEl)) {

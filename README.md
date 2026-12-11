@@ -149,6 +149,19 @@ Every number in this section is filled in by `tools/render_cantons.py` from [`re
 
 Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted blind on Markdown excerpts in each language; the majority counts. "Real" means the two Markdown renderings differ as reported. That is a fact about the renderings: it says nothing about the official text, which only the portal check above speaks to. A class is published as findings only at 90 % or more. None of the cantonal classes is published as findings; they are unverified candidates or kept apart.
 
+### Numbering consistency (all cantons, one language at a time)
+
+A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **10,701** act versions in **14** cantons were checked. **12** cantons cannot be checked yet: in the primary source their text is read from PDFs, or its format is not read yet.
+
+| Check | Listed (kernel-checked) | Judged on the official portals | Same in the official text | Rendering only | Precision | 95 % interval | Published as |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Article numbers skip (Art. 11 → Art. 14) | 25 | 24 | 22 | 2 | 91.7 % | 74.2–97.7 % | findings |
+| Paragraph numbers skip (1, 2, 4) | 42 | 29 | 22 | 7 | 75.9 % | 57.9–87.8 % | unverified candidates |
+| List letters or numbers skip (a, b, d) | 197 | 30 | 23 | 7 | 76.7 % | 59.1–88.2 % | unverified candidates |
+| Article order breaks | 3 | 3 | 2 | 1 | 66.7 % | 20.8–93.9 % | unverified candidates |
+
+"Same in the official text" means the canton's official structured text on its portal shows the same jump. A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
+
 ### Version drift between the two renderings
 
 | Canton | Acts compared in both sources | Primary newer than second reader | Second reader newer | Only in the primary | Only in the second reader |

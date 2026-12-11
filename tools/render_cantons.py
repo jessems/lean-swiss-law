@@ -33,7 +33,9 @@ def load():
            "drift": j("results/cantons/version_drift_summary.json"), "romansh": j("results/cantons/romansh_summary.json"),
            "council": j("council/cantons/precision.json"), "rung2": j("results/cantons/rung2_agreement.json"),
            "pilot": j("results/cantons/pilot_portal_agreement.json"),
-           "prm": j("results/cantons/portal_romansh.json")}
+           "prm": j("results/cantons/portal_romansh.json"),
+           "cons": j("results/cantons/consistency/summary.json"),
+           "consprec": j("results/cantons/consistency/precision.json")}
     snap = (ROOT / "SNAPSHOT_CANTONS").read_text().splitlines()
     src["snapshot"] = {"primary_commit": re.search(r"benjamin-arfa/swiss-law main ([0-9a-f]{40})", "\n".join(snap)).group(1),
                        "primary_date": re.search(r"\(commit (\d{4}-\d\d-\d\d)", "\n".join(snap)).group(1),
@@ -50,6 +52,9 @@ def load():
         "findings_total": sum(src["counts"]["cantons"][c]["findings"]["total"] for c in CANTONS),
         "compared_total_acts": sum(src["counts"]["cantons"][c]["acts"]["compared"] for c in CANTONS),
         "requests_used": src["portal"].get("requests_used_total"),
+        "cons_cantons": len({k.split("/")[0] for k in src["cons"].get("cantons", {})}),
+        "cons_versions": src["cons"].get("theorems"),
+        "cons_not_checkable": len(src["cons"].get("not_checkable", {})),
     }
     return src
 
@@ -183,7 +188,23 @@ def second_table(src):
     return "\n".join(rows)
 
 
-PARTIALS = {"second_table": second_table, "groups_table": groups_table, "canton_table": canton_table, "council_table": council_table, "drift_table": drift_table,
+def consistency_table(src):
+    k = src["consprec"].get("kinds", {})
+    label = {"article_gap": "Article numbers skip (Art. 11 → Art. 14)", "paragraph_gap": "Paragraph numbers skip (1, 2, 4)",
+             "label_gap": "List letters or numbers skip (a, b, d)", "article_order": "Article order breaks"}
+    rows = ["| Check | Listed (kernel-checked) | Judged on the official portals | Same in the official text | Rendering only | Precision | 95 % interval | Published as |",
+            "|---|---:|---:|---:|---:|---:|---:|---|"]
+    for kind in ("article_gap", "paragraph_gap", "label_gap", "article_order"):
+        v = k.get(kind)
+        if not v:
+            continue
+        pub = "findings" if (v["precision"] or 0) >= 90 and v["population"] >= 10 else "unverified candidates"
+        rows.append(f"| {label[kind]} | {v['population']} | {v['official'] + v['rendering']} | {v['official']} | {v['rendering']} | "
+                    f"{fmt(v['precision'], kind)} % | {fmt(v['wilson_low'], kind)}–{fmt(v['wilson_high'], kind)} % | {pub} |")
+    return "\n".join(rows)
+
+
+PARTIALS = {"consistency_table": consistency_table, "second_table": second_table, "groups_table": groups_table, "canton_table": canton_table, "council_table": council_table, "drift_table": drift_table,
             "portal_table": portal_table, "agreement_table": agreement_table}
 
 

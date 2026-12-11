@@ -2033,7 +2033,7 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
 .xmap-seg button { border: 0; background: transparent; color: var(--ink-muted); font: inherit; font-size: 0.84rem; font-weight: 600; padding: 0.35rem 0.85rem; border-radius: 999px; cursor: pointer; }
 .xmap-seg button[aria-checked="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.18); }
 .xmap-seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.xmap-body { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(16rem, 1fr); gap: 1.25rem; align-items: stretch; }
+.xmap-body { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(16rem, 1fr); gap: 1.25rem; align-items: start; }
 .xmap-stage {
   position: relative;
   border-radius: var(--radius-lg);
@@ -2132,3 +2132,22 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
 .xmap[data-mode="languages"] .xmap-canton { stroke: color-mix(in srgb, var(--surface) 70%, var(--ink)); }
 .xmap[data-mode="languages"] .xmap-canton.is-checked { stroke: var(--ink); }
 .xmap[data-mode="languages"] .xmap-canton.is-selected { stroke: var(--accent); }
+
+/* Map view 3: numbering consistency (acts with an article-numbering gap per 100 acts) */
+.xmap[data-mode="numbering"] .xmap-langs { opacity: 0; }
+.xmap[data-mode="numbering"] .xmap-canton { fill-opacity: 1; }
+.xmap[data-mode="numbering"] .xmap-canton[data-num="na"] { fill: url(#xmap-hatch); }
+.xmap[data-mode="numbering"] .xmap-canton[data-num="0"] { fill: color-mix(in srgb, var(--cb-teal) 22%, var(--surface)); }
+.xmap[data-mode="numbering"] .xmap-canton[data-num="1"] { fill: color-mix(in srgb, var(--cb-amber) 45%, var(--surface)); }
+.xmap[data-mode="numbering"] .xmap-canton[data-num="2"] { fill: color-mix(in srgb, var(--cb-vermilion) 60%, var(--surface)); }
+.xmap[data-mode="numbering"] .xmap-canton[data-num="3"] { fill: var(--cb-vermilion); }
+.xmap[data-mode="numbering"] .xmap-label { fill: var(--ink); stroke: var(--surface-alt); font-size: calc(10px * var(--xmap-k, 1)); }
+.xmap.has-selection[data-mode="numbering"] .xmap-canton:not(.is-selected) { fill-opacity: 0.45; }
+.xl-num0 { background: color-mix(in srgb, var(--cb-teal) 22%, var(--surface)); border: 1px solid var(--border-strong); }
+.xl-num1 { background: color-mix(in srgb, var(--cb-amber) 45%, var(--surface)); }
+.xl-num2 { background: color-mix(in srgb, var(--cb-vermilion) 60%, var(--surface)); }
+.xl-num3 { background: var(--cb-vermilion); }
+.xmap-kinds, .xmap-gaps { margin: 0.2rem 0 0.6rem; padding-left: 1.1rem; font-size: 0.82rem; display: grid; gap: 0.3rem; }
+.xmap-gaps a { margin-left: 0.2rem; }
+.xmap-pub { display: inline-block; margin-left: 0.3rem; font-size: 0.7rem; font-weight: 700; padding: 0 0.35rem; border-radius: 4px; border: 1px solid var(--border-strong); color: var(--ink-muted); }
+.xmap-pub.is-pub { color: var(--cb-teal); border-color: var(--cb-teal); }

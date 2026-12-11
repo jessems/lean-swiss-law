@@ -207,3 +207,13 @@ python3 -I tools/build_site.py
 The portal steps read cached records when they exist, so a rerun makes no new requests. Romansh (Graubünden) is
 not in the primary source: `tools/romansh_report.py` compares it in the second reader only, in Python, and its output
 is a list of unverified candidates, never kernel-checked.
+
+### Numbering consistency (all cantons)
+
+```sh
+python3 -I tools/consistency_build.py            # sequences, findings, ChLaw/Consistency/{D,C}
+LEAN_NUM_THREADS=3 lake build ChLawConsistency
+python3 -I tools/check_consistency.py
+python3 -I tools/consistency_precision.py         # official portals, cached in .cache/portal/
+python3 -I tools/build_site_consistency.py        # also run by tools/build_site.py
+```

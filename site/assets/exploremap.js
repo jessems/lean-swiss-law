@@ -23,11 +23,20 @@ const CHECKED = ["BE", "FR", "VS", "GR"];
 const NOT_IN_SECOND_READER = ["SZ", "TI"];
 const SVGNS = "http://www.w3.org/2000/svg";
 
-export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, lang }) {
+export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, consistency, t, lang }) {
   const W = cantonMap.width;
   const H = cantonMap.height;
   const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const sums = (cantonSummary && cantonSummary.cantons) || {};
+  const cons = (consistency && consistency.cantons) || {};
+  const consKinds = (consistency && consistency.kinds) || {};
+  // numbering view: bucket of acts with an article-numbering gap per 100 acts
+  const numBucket = (id) => {
+    const c = cons[id];
+    if (!c || c.status !== "checked") return "na";
+    const v = c.article_gap_per_100_acts || 0;
+    return v === 0 ? "0" : v < 0.3 ? "1" : v < 0.6 ? "2" : "3";
+  };
   const snapshot = (cantonSummary && cantonSummary.sources && cantonSummary.sources.snapshot_date) || "";
   let mode = "coverage";
   let selected = null;
@@ -49,6 +58,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
           <div class="xmap-seg" role="radiogroup" aria-label="${escHtml(t("xmap_view"))}">
             <button type="button" role="radio" aria-checked="true" data-mode="coverage">${escHtml(t("xmap_mode_coverage"))}</button>
             <button type="button" role="radio" aria-checked="false" data-mode="languages">${escHtml(t("xmap_mode_languages"))}</button>
+            ${consistency ? `<button type="button" role="radio" aria-checked="false" data-mode="numbering">${escHtml(t("xmap_mode_numbering"))}</button>` : ""}
           </div>
           <button type="button" class="btn btn-sm" data-act="table" aria-expanded="false">${escHtml(t("show_as_table"))}</button>
         </div>
@@ -102,6 +112,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
     const p = document.createElementNS(SVGNS, "path");
     p.setAttribute("d", c.d);
     p.setAttribute("class", `xmap-canton ${CHECKED.includes(c.id) ? "is-checked" : "is-single"}`);
+    p.dataset.num = numBucket(c.id);
     p.setAttribute("tabindex", "0");
     p.setAttribute("role", "button");
     p.setAttribute("aria-label", `${cantonName(c.id, lang)} (${c.id}): ${statusShort(c.id)}`);
@@ -123,7 +134,22 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
   }
 
   // ---- tooltip -----------------------------------------------------------
+  function numTip(id) {
+    const c = cons[id];
+    if (!c || c.status !== "checked") return t("xmap_num_not_checkable", { reason: numReason(id) });
+    return t("xmap_num_tip", { n: fmtNum(c.acts_with_article_gap, lang), acts: fmtNum(c.acts_checked, lang) });
+  }
+  function numReason(id) {
+    const r = (cons[id] && cons[id].reason) || "";
+    return r.startsWith("PDF") ? t("xmap_num_reason_pdf") : r.startsWith("format") ? t("xmap_num_reason_format") : t("xmap_num_reason_none");
+  }
   function showTip(id, evt) {
+    if (mode === "numbering") {
+      tip.innerHTML = `<strong>${escHtml(cantonName(id, lang))}</strong> ${chips(OFFICIAL[id] || [])}<div class="xmap-tip-status">${escHtml(numTip(id))}</div>`;
+      tip.hidden = false;
+      placeTip(id, evt);
+      return;
+    }
     const s = sums[id];
     const extra = s
       ? `<div class="xmap-tip-num">${escHtml(t("xmap_tip_acts", { n: fmtNum(s.acts.compared, lang) }))}</div>`
@@ -131,6 +157,9 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
     tip.innerHTML = `<strong>${escHtml(cantonName(id, lang))}</strong> ${chips(OFFICIAL[id] || [])}
       <div class="xmap-tip-status">${escHtml(statusShort(id))}</div>${extra}`;
     tip.hidden = false;
+    placeTip(id, evt);
+  }
+  function placeTip(id, evt) {
     const r = stage.getBoundingClientRect();
     let x, y;
     if (evt && evt.clientX) {
@@ -216,7 +245,64 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
     return `<div class="xmap-stat${accent ? " is-accent" : ""}"><dt>${escHtml(label)}</dt><dd>${escHtml(value)}</dd></div>`;
   }
 
+  function renderNumberingPanel() {
+    const kindLine = (k) => {
+      const v = consKinds[k];
+      if (!v) return "";
+      return `<li><strong>${escHtml(t(`xmap_kind_${k}`))}</strong>: ${escHtml(t("xmap_kind_line", {
+        n: fmtNum(v.population, lang), prec: v.precision == null ? "—" : String(v.precision),
+        lo: String(v.wilson_low ?? "—"), hi: String(v.wilson_high ?? "—"), judged: fmtNum(v.official + v.rendering, lang) }))}
+        <span class="xmap-pub ${v.published_as === "findings" ? "is-pub" : ""}">${escHtml(v.published_as === "findings" ? t("xmap_pub_findings") : t("xmap_pub_unverified"))}</span></li>`;
+    };
+    if (!selected) {
+      const checked = Object.values(cons).filter((c) => c.status === "checked");
+      panel.innerHTML = `
+        <h3>${escHtml(t("xmap_num_intro_title"))}</h3>
+        <p class="muted">${escHtml(t("xmap_num_intro"))}</p>
+        <dl class="xmap-stats">
+          ${stat(t("xmap_num_stat_cantons"), `${checked.length} / 26`)}
+          ${stat(t("xmap_num_stat_acts"), fmtNum(checked.reduce((a, c) => a + c.acts_checked, 0), lang))}
+          ${stat(t("xmap_num_stat_gap_acts"), fmtNum(checked.reduce((a, c) => a + c.acts_with_article_gap, 0), lang), true)}
+        </dl>
+        <ul class="xmap-kinds">${["article_gap", "paragraph_gap", "label_gap", "article_order"].map(kindLine).join("")}</ul>
+        <p class="muted xmap-caveat">${escHtml(t("xmap_num_caveat"))}</p>`;
+      return;
+    }
+    const id = selected;
+    const c = cons[id];
+    const head = `
+      <div class="xmap-panel-head">
+        <span class="xmap-code">${escHtml(id)}</span>
+        <div><h3>${escHtml(cantonName(id, lang))}</h3>
+          <div class="xmap-langs-line">${escHtml(t("xmap_official"))} ${chips(OFFICIAL[id] || [])}</div></div>
+        <button type="button" class="xmap-close" aria-label="${escHtml(t("xmap_reset"))}">×</button>
+      </div>`;
+    let body;
+    if (!c || c.status !== "checked") {
+      body = `<p>${escHtml(t("xmap_num_not_checkable", { reason: numReason(id) }))}</p>`;
+    } else {
+      const bl = Object.values(c.by_language);
+      const sum = (k) => bl.reduce((a, x) => Math.max(a, x[k] || 0), 0);
+      const gaps = c.article_gaps.slice(0, 8).map((g) => `<li><span class="mono">${escHtml(id)} ${escHtml(g.number)}</span> (${escHtml(g.lang.toUpperCase())}): ${escHtml(t("xmap_gap_line", { from: String(g.from), to: String(g.to) }))}
+          ${g.portal === "official" ? `<span class="badge badge-portal badge-portal-confirmed">${escHtml(t("xmap_gap_official"))}</span>` : g.portal === "rendering" ? `<span class="badge badge-portal badge-portal-not-confirmed">${escHtml(t("xmap_gap_rendering"))}</span>` : ""}
+          ${g.portal_page ? `<a href="${escHtml(g.portal_page)}" target="_blank" rel="noopener noreferrer">↗</a>` : ""}</li>`).join("");
+      body = `
+        <p class="xmap-compared">${escHtml(t("xmap_num_checked_langs"))} ${chips(c.languages)}</p>
+        <dl class="xmap-stats">
+          ${stat(t("xmap_num_stat_acts"), fmtNum(c.acts_checked, lang))}
+          ${stat(t("xmap_num_stat_gap_acts"), fmtNum(c.acts_with_article_gap, lang), true)}
+          ${stat(t("xmap_num_stat_para"), fmtNum(sum("paragraph_gap"), lang))}
+          ${stat(t("xmap_num_stat_label"), fmtNum(sum("label_gap"), lang))}
+        </dl>
+        ${gaps ? `<ul class="xmap-gaps">${gaps}</ul>` : `<p class="muted">${escHtml(t("xmap_num_none"))}</p>`}
+        <p class="muted xmap-caveat">${escHtml(t("xmap_num_caveat"))}</p>`;
+    }
+    panel.innerHTML = head + body;
+    panel.querySelector(".xmap-close").addEventListener("click", reset);
+  }
+
   function renderPanel() {
+    if (mode === "numbering") return renderNumberingPanel();
     if (!selected) {
       const totalActs = CHECKED.reduce((a, c) => a + ((sums[c] && sums[c].acts.compared) || 0), 0);
       const totalProv = CHECKED.reduce((a, c) => a + ((sums[c] && sums[c].provisions.compared) || 0), 0);
@@ -274,6 +360,13 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
 
   // ---- legend, table, modes -----------------------------------------------
   function renderLegend() {
+    if (mode === "numbering") {
+      legend.innerHTML = `<span><i class="xl xl-num0"></i>0</span><span><i class="xl xl-num1"></i>&lt; 0.3</span>
+        <span><i class="xl xl-num2"></i>0.3–0.6</span><span><i class="xl xl-num3"></i>≥ 0.6</span>
+        <span class="muted">${escHtml(t("xmap_num_leg_unit"))}</span>
+        <span><i class="xl xl-single"></i>${escHtml(t("xmap_num_leg_na"))}</span>`;
+      return;
+    }
     legend.innerHTML = mode === "coverage"
       ? `<span><i class="xl xl-checked"></i>${escHtml(t("xmap_leg_checked"))}</span>
          <span><i class="xl xl-single"></i>${escHtml(t("xmap_leg_single"))}</span>
@@ -288,6 +381,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
     root.dataset.mode = m;
     root.querySelectorAll(".xmap-seg button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.mode === m)));
     renderLegend();
+    renderPanel();
   }
   function renderTable() {
     const rows = cantonMap.cantons
@@ -300,11 +394,12 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, t, 
           <td>${escHtml(statusShort(c.id))}</td>
           <td class="num">${s ? escHtml(fmtNum(s.acts.compared, lang)) : "—"}</td>
           <td class="num">${s ? escHtml(fmtNum(s.provisions.compared, lang)) : "—"}</td>
-          <td class="num">${s ? escHtml(fmtNum((s.corroboration.headline || {}).total || 0, lang)) : "—"}</td></tr>`;
+          <td class="num">${s ? escHtml(fmtNum((s.corroboration.headline || {}).total || 0, lang)) : "—"}</td>
+          <td class="num">${cons[c.id] && cons[c.id].status === "checked" ? escHtml(`${fmtNum(cons[c.id].acts_with_article_gap, lang)} / ${fmtNum(cons[c.id].acts_checked, lang)}`) : escHtml(t("xmap_num_na_short"))}</td></tr>`;
       }).join("");
     tableWrap.innerHTML = `<div class="table-scroll"><table class="data-table">
       <thead><tr><th>${escHtml(t("xmap_th_canton"))}</th><th>${escHtml(t("xmap_official"))}</th><th>${escHtml(t("xmap_th_status"))}</th>
-      <th class="num">${escHtml(t("xmap_stat_acts"))}</th><th class="num">${escHtml(t("xmap_stat_provisions"))}</th><th class="num">${escHtml(t("xmap_stat_headline"))}</th></tr></thead>
+      <th class="num">${escHtml(t("xmap_stat_acts"))}</th><th class="num">${escHtml(t("xmap_stat_provisions"))}</th><th class="num">${escHtml(t("xmap_stat_headline"))}</th><th class="num">${escHtml(t("xmap_num_stat_gap_acts"))}</th></tr></thead>
       <tbody>${rows}</tbody></table></div>`;
   }
 
