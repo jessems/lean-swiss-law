@@ -411,6 +411,7 @@ async function routeNow() {
     loadReports: () => fetchJson("./data/reports.json").catch(() => ({})),
     loadCantonMap: () => fetchJson("./data/canton_map.json"),
     loadCantonSummary: () => fetchJson("./data/cantons/summary.json"),
+    loadCantonAuthorities: () => fetchJson("./data/cantons/authorities.json"),
     loadCantonActs: (ct) => fetchJson(`./data/cantons/acts_${encodeURIComponent(ct)}.json`),
     loadCantonActFindings: (ct, slug) =>
       fetchJson(`./data/cantons/findings/${encodeURIComponent(ct)}/${encodeURIComponent(slug)}.json`),
@@ -439,7 +440,12 @@ async function routeNow() {
   } else if (parsed.route === "authorities") {
     await renderAuthoritiesView(main, ctx, parsed.params);
   } else if (parsed.route === "authority") {
-    await renderAuthorityView(main, ctx, parsed.id, parsed.params);
+    if (String(parsed.id || "").toLowerCase().startsWith("canton-")) {
+      const mod = await loadCantonsModule();
+      await mod.renderCantonAuthorityView(main, ctx, parsed.id, parsed.params);
+    } else {
+      await renderAuthorityView(main, ctx, parsed.id, parsed.params);
+    }
   } else if (parsed.route === "findings") {
     await renderFindingsView(main, ctx, parsed.params);
   } else if (parsed.route === "act") {

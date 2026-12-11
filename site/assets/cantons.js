@@ -114,7 +114,7 @@ export function renderBiColumnComparison(finding, languages, portal, t, uiLang) 
     } else if (cls === "repealed_live") {
       statusBadge = ex.live
         ? `<span class="badge badge-live">${escHtml(t("status_live"))}</span>`
-        : `<span class="badge badge-repealed">${escHtml(t("status_stub"))}</span>`;
+        : `<span class="badge badge-repealed">${escHtml(t("cantons_status_stub"))}</span>`;
     } else {
       statusBadge = `<span class="badge badge-kernel">${escHtml(t("status_present"))}</span>`;
     }
@@ -542,6 +542,7 @@ export async function renderCantonDetailView(root, ctx, ctCode) {
             <h1>${escHtml(cname)} (${escHtml(ct)})</h1>
           </div>
           <div style="display:flex;gap:0.45rem;flex-wrap:wrap">
+            <a class="btn btn-sm btn-primary" href="#/authority/canton-${encodeURIComponent(ct.toLowerCase())}">${escHtml(t("canton_open_authority_page"))}</a>
             <a class="btn btn-sm" href="${escHtml(info.portal.url)}" target="_blank" rel="noopener noreferrer">${escHtml(t("canton_portal_label"))}: ${escHtml(info.portal.name)} ↗</a>
           </div>
         </div>
@@ -1273,3 +1274,710 @@ export function renderMethodCantonSection(mount, cs, t, lang) {
       </div>
     </section>`;
 }
+
+// ---------------------------------------------------------------------------
+// 6. Cantonal Authority Pages (#/authority/canton-<ct> & section on #/authorities)
+// ---------------------------------------------------------------------------
+const UI_LANGS = ["de", "fr", "it", "en"];
+
+function getCanonicalCantonAuthorityUrl(authId, langCode) {
+  const base = window.location.href.split("#")[0];
+  const hash = langCode
+    ? `#/authority/${encodeURIComponent(authId)}?lang=${encodeURIComponent(langCode)}`
+    : `#/authority/${encodeURIComponent(authId)}`;
+  return base + hash;
+}
+
+function cantonAuthorityTitle(ct, entry, t, lang) {
+  const key = `cauth_title_${ct}`;
+  const loc = t(key);
+  if (loc && loc !== key) return loc;
+  return (entry && entry.authority && entry.authority.title_en) || cantonName(ct, lang);
+}
+
+function cantonVerifiedOfficeName(authority, uiLang) {
+  if (!authority || !authority.office_verified || !authority.office) return "";
+  const o = authority.office;
+  return o[uiLang] || o.de || o.fr || o.it || Object.values(o).find(Boolean) || "";
+}
+
+function countDistinctProvisions(byAct) {
+  let n = 0;
+  for (const a of byAct || []) {
+    n += (a.provisions || []).length;
+  }
+  return n;
+}
+
+function keptApartReasonText(p, t) {
+  const grp = p.group || "";
+  if (grp === "ctx_transitional_final") return t("cauth_reason_ctx_transitional_final");
+  if (grp === "ctx_annex") return t("cauth_reason_ctx_annex");
+  if (grp === "ctx_amending") return t("cauth_reason_ctx_amending");
+  if (grp === "ctx_preamble") return t("cauth_reason_ctx_preamble");
+  if (grp === "act_pdf") return t("cauth_reason_act_pdf");
+  if (grp === "dup_conflict") return t("cauth_reason_dup_conflict");
+  if (grp === "range_or_positional") return t("cauth_reason_range_or_positional");
+  if (p.ctx === "transitional_final") return t("cauth_reason_ctx_transitional_final");
+  if (p.ctx === "annex") return t("cauth_reason_ctx_annex");
+  if (p.ctx === "amending") return t("cauth_reason_ctx_amending");
+  if (p.ctx === "preamble") return t("cauth_reason_ctx_preamble");
+  return t("cauth_reason_uncorroborated", { status: p.second_status || grp || "kept_apart" });
+}
+
+function secondStatusShortLabel(status, t) {
+  if (status === "corroborated") return t("cfinding_status_corroborated");
+  if (status === "contradicted") return t("cfinding_status_contradicted");
+  if (status === "not_comparable") return t("cfinding_status_not_comparable");
+  return status || "";
+}
+
+function renderCantonReportingStatus(reports, authId, t) {
+  const entries = (reports && Array.isArray(reports[authId]) && reports[authId]) || [];
+  if (!entries.length) {
+    return `<div class="auth-report-status"><span class="meta-k">${escHtml(t("auth_reporting_label"))}:</span> <span class="muted">${escHtml(t("auth_reporting_none"))}</span></div>`;
+  }
+  const items = entries
+    .map((e) => `<li><span class="mono">${escHtml(e.date)}</span> \u2014 ${escHtml(e.note)}</li>`)
+    .join("");
+  return `<div class="auth-report-status"><span class="meta-k">${escHtml(t("auth_reporting_label"))}:</span><ul class="auth-report-list">${items}</ul></div>`;
+}
+
+export function renderCantonAuthoritiesSection(mount, authData, cs, t, lang) {
+  const order = (cs && cs.canton_order) || ["BE", "FR", "VS", "GR"];
+  const cantonsMap = (authData && authData.cantons) || {};
+
+  const rowsHtml = order
+    .map((ct) => {
+      const entry = cantonsMap[ct];
+      const info = cs && cs.cantons && cs.cantons[ct];
+      if (!entry || !info) return "";
+      const a = entry.authority || {};
+      const title = cantonAuthorityTitle(ct, entry, t, lang);
+      const authHref = `#/authority/${encodeURIComponent(entry.id)}`;
+      const cantonHref = `#/canton/${encodeURIComponent(ct.toLowerCase())}`;
+      const langsStr = (info.languages || []).map((l) => l.toUpperCase()).join(" / ");
+      const officeCell = a.office_verified
+        ? `<span lang="${escHtml(a.office && a.office[lang] ? lang : "de")}">${escHtml(cantonVerifiedOfficeName(a, lang))}</span>`
+        : `<span class="badge badge-heuristic">${escHtml(t("cauth_office_unverified_short"))}</span>`;
+      const hlProvs = entry.headline_provisions || 0;
+      const kaConfProvs = countDistinctProvisions(entry.kept_apart_confirmed_by_act);
+
+      return `<tr>
+        <td>
+          <a href="${authHref}" style="font-weight:600;color:var(--ink);text-decoration:none">${escHtml(title)}</a>
+          <div class="faint" style="font-size:0.78rem;margin-top:0.15rem">
+            <span class="mono">${escHtml(ct)}</span> \u00b7
+            <a href="${cantonHref}">${escHtml(t("cauth_canton_page_link", { canton: cantonName(ct, lang) }))}</a>
+          </div>
+        </td>
+        <td>${officeCell}</td>
+        <td class="mono" style="white-space:nowrap">${escHtml(langsStr)}</td>
+        <td class="num">${escHtml(fmtNum(info.acts.compared, lang))}</td>
+        <td class="num">${hlProvs ? `<strong style="color:var(--cb-vermilion)">${escHtml(fmtNum(hlProvs, lang))}</strong>` : "0"}</td>
+        <td class="num">${kaConfProvs ? `<strong>${escHtml(fmtNum(kaConfProvs, lang))}</strong>` : "0"}</td>
+        <td style="white-space:nowrap"><a class="btn btn-sm" href="${authHref}">${escHtml(t("cauth_open_page"))}</a></td>
+      </tr>`;
+    })
+    .join("");
+
+  mount.innerHTML = `
+    <section class="canton-landing-section" id="authorities-cantons-section" aria-labelledby="cauth-section-heading">
+      <div class="canton-landing-head">
+        <p class="eyebrow">${escHtml(t("canton_section_eyebrow"))}</p>
+        <h2 id="cauth-section-heading">${escHtml(t("cauth_section_title"))}</h2>
+        <p class="muted">${escHtml(t("cauth_section_sub"))}</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>${escHtml(t("cauth_col_collection"))}</th>
+              <th>${escHtml(t("cauth_col_office"))}</th>
+              <th>${escHtml(t("cauth_col_langs"))}</th>
+              <th class="num">${escHtml(t("cauth_kpi_acts"))}</th>
+              <th class="num">${escHtml(t("cauth_col_hl_provs"))}</th>
+              <th class="num">${escHtml(t("cauth_col_ka_confirmed"))}</th>
+              <th>${escHtml(t("col_action"))}</th>
+            </tr>
+          </thead>
+          <tbody>${rowsHtml}</tbody>
+        </table>
+      </div>
+    </section>`;
+}
+
+export async function renderCantonAuthorityView(root, ctx, authId, _params) {
+  const { summary, config, t, lang, loadCantonAuthorities, loadCantonSummary, loadReports, loadCantonActFindings } = ctx;
+  const rawId = String(authId || "").toLowerCase();
+  const ct = rawId.startsWith("canton-") ? rawId.slice("canton-".length).toUpperCase() : "";
+
+  if (!VALID_CANTONS.has(ct)) {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    return;
+  }
+
+  root.innerHTML = `<div class="container"><p class="muted">${escHtml(t("loading"))}</p></div>`;
+
+  let authData;
+  let cs;
+  let reports = {};
+  try {
+    [authData, cs, reports] = await Promise.all([loadCantonAuthorities(), loadCantonSummary(), loadReports()]);
+  } catch (err) {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    return;
+  }
+
+  const entry = authData && authData.cantons && authData.cantons[ct];
+  const info = cs && cs.cantons && cs.cantons[ct];
+  if (!entry || !info) {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    return;
+  }
+
+  const a = entry.authority || {};
+  const portal = entry.portal || info.portal || {};
+  const langs = info.languages || [];
+  const langsStr = langs.map((l) => l.toUpperCase()).join(" / ");
+  const langsPipe = langs.map((l) => l.toUpperCase()).join(" | ");
+  const prefLang = langs.includes(lang) ? lang : langs[0] || "de";
+  const cname = cantonName(ct, lang);
+  const displayTitle = cantonAuthorityTitle(ct, entry, t, lang);
+  const pageUrl = getCanonicalCantonAuthorityUrl(entry.id, lang);
+
+  const snap = (cs.sources && cs.sources.snapshot_date) || "";
+  const primaryRepo = (cs.sources && cs.sources.primary && cs.sources.primary.repo) || "benjamin-arfa/swiss-law";
+  const secondRepo = (cs.sources && cs.sources.second_reader && cs.sources.second_reader.repo) || "jonashertner/swisslaw-git";
+  const verifiedOn = (authData && authData.verified_on) || "";
+
+  const hlActs = entry.headline_by_act || [];
+  const kaConfActs = entry.kept_apart_confirmed_by_act || [];
+  const hlProvs = entry.headline_provisions || 0;
+  const hlRows = entry.headline_rows || 0;
+  const kaConfProvs = countDistinctProvisions(kaConfActs);
+
+  // Preload tiny per-act finding files for listed acts so we show localized titles, version dates & instant excerpts
+  const actFindingsCache = new Map();
+  const uniqueListed = new Map();
+  for (const act of [...hlActs, ...kaConfActs]) {
+    if (act && act.slug && !uniqueListed.has(act.slug)) uniqueListed.set(act.slug, act);
+  }
+  if (uniqueListed.size > 0 && uniqueListed.size <= 15 && loadCantonActFindings) {
+    await Promise.all(
+      [...uniqueListed.keys()].map(async (slug) => {
+        try {
+          const fData = await loadCantonActFindings(ct.toLowerCase(), slug);
+          actFindingsCache.set(slug, fData);
+        } catch {}
+      })
+    );
+  }
+
+  // Verified office display & other language labels
+  const primaryOffice = cantonVerifiedOfficeName(a, lang);
+  const officeLangItems = [];
+  if (a.office_verified && a.office) {
+    const officeLangOrder = [...new Set([lang, ...langs, ...Object.keys(a.office)])];
+    for (const l of officeLangOrder) {
+      const lbl = a.office[l];
+      if (!lbl) continue;
+      officeLangItems.push(
+        `<span class="auth-other-lang"><strong class="mono">${escHtml(l.toUpperCase())}:</strong> <span lang="${escHtml(l)}">${escHtml(lbl)}</span></span>`
+      );
+    }
+  }
+
+  // Collection names strictly in the languages read on the portal
+  const collectionItems = [];
+  if (a.collection) {
+    for (const [l, name] of Object.entries(a.collection)) {
+      if (!name) continue;
+      collectionItems.push(
+        `<span class="cauth-coll-item"><strong class="mono">${escHtml(l.toUpperCase())}:</strong> <span lang="${escHtml(l)}">${escHtml(name)}</span></span>`
+      );
+    }
+  }
+
+  // Evidence links
+  const evidenceLinksHtml = (a.evidence_urls || [])
+    .map(
+      (u) =>
+        `<a href="${escHtml(u)}" target="_blank" rel="noopener noreferrer" class="mono cauth-url">${escHtml(u)} \u2197</a>`
+    )
+    .join(" \u00b7 ");
+
+  // Metadata rows (mirroring federal .auth-vocab-meta; no contact details, no names of officials)
+  const metaRows = [];
+  if (a.office_verified && primaryOffice) {
+    metaRows.push(
+      `<div><span class="meta-k">${escHtml(t("cauth_office_verified_label"))}:</span> <strong lang="${escHtml(a.office && a.office[lang] ? lang : "de")}">${escHtml(primaryOffice)}</strong></div>`
+    );
+  } else {
+    metaRows.push(
+      `<div><span class="meta-k">${escHtml(t("cauth_office_verified_label"))}:</span> <span class="muted">${escHtml(t("cauth_office_unverified_note"))}</span></div>`
+    );
+  }
+  if (collectionItems.length) {
+    metaRows.push(
+      `<div><span class="meta-k">${escHtml(t("cauth_collection_label"))}:</span> ${collectionItems.join(" \u00b7 ")}</div>`
+    );
+  }
+  if (a.evidence) {
+    metaRows.push(
+      `<div><span class="meta-k">${escHtml(t("cauth_evidence_label", { date: verifiedOn }))}:</span> <span>${escHtml(a.evidence)}</span>${
+        evidenceLinksHtml
+          ? `<div class="cauth-evidence-urls"><span class="faint">${escHtml(t("cauth_evidence_links_label"))}:</span> ${evidenceLinksHtml}</div>`
+          : ""
+      }</div>`
+    );
+  }
+  const portalHref = a.portal || portal.url || "";
+  if (portalHref) {
+    metaRows.push(
+      `<div><span class="meta-k">${escHtml(t("cauth_portal_label"))}:</span> <a href="${escHtml(portalHref)}" target="_blank" rel="noopener noreferrer">${escHtml(portal.name || portalHref)} \u2197</a> <span class="mono faint">(${escHtml(portal.host || "")})</span></div>`
+    );
+  }
+  metaRows.push(
+    `<div><span class="meta-k">${escHtml(t("canton_map_col_canton"))}:</span> <a href="#/canton/${encodeURIComponent(ct.toLowerCase())}">${escHtml(t("cauth_canton_page_link", { canton: `${cname} (${ct})` }))}</a> <span class="faint">\u00b7 ${escHtml(t("cauth_scope_note"))}</span></div>`
+  );
+
+  // KPI values & recall sample from summary.json
+  const htmlCnt = (info.acts.compared_by_class && info.acts.compared_by_class.html) || 0;
+  const pdfCnt = (info.acts.compared_by_class && info.acts.compared_by_class.pdf) || 0;
+  const hlRate = fmtRate(info.corroboration?.headline?.per_1000_compared_provisions ?? 0, lang);
+  const pc = info.portal_confirmation || {};
+  const rs = pc.recall_sample || null;
+  const rsActs = rs ? rs.acts || 0 : 0;
+  const rsDiff = rs ? rs.acts_with_official_differences || 0 : 0;
+  const rsLo = rs && rs.share_wilson_low_pct !== null && rs.share_wilson_low_pct !== undefined ? fmtPctVal(rs.share_wilson_low_pct, lang) : "\u2014";
+  const rsHi = rs && rs.share_wilson_high_pct !== null && rs.share_wilson_high_pct !== undefined ? fmtPctVal(rs.share_wilson_high_pct, lang) : "\u2014";
+
+  // Neutral plain-text summary for "Copy summary"
+  const officeLine = a.office_verified
+    ? t("cauth_summary_office_verified", { office: primaryOffice })
+    : t("cauth_summary_office_unverified");
+  const summaryText = t("cauth_summary_tpl", {
+    title: displayTitle,
+    office_line: officeLine,
+    primary_repo: primaryRepo,
+    snapshot: snap,
+    acts_compared: fmtNum(info.acts.compared, lang),
+    provs_compared: fmtNum(info.provisions.compared, lang),
+    hl_provs: fmtNum(hlProvs, lang),
+    hl_rows: fmtNum(hlRows, lang),
+    ka_conf_provs: fmtNum(kaConfProvs, lang),
+    recall_diff: fmtNum(rsDiff, lang),
+    recall_acts: fmtNum(rsActs, lang),
+    portal_name: portal.name || "",
+    portal_host: portal.host || "",
+    url: pageUrl,
+  });
+
+  const langCopyBtns = UI_LANGS.map(
+    (l) =>
+      `<button type="button" class="btn btn-sm auth-copy-lang-btn" data-copy-lang="${l}">${l.toUpperCase()}</button>`
+  ).join("");
+
+  // Official-reader notice (two-layers caveat)
+  const reportHtml =
+    config && config.contact_url
+      ? ` ${escHtml(t("auth_notice_report_prefix"))} <a href="${escHtml(config.contact_url)}" target="_blank" rel="noopener noreferrer">${escHtml(t("auth_notice_report_link"))} \u2197</a>.`
+      : "";
+  const noticeHtml = `
+    <section class="panel auth-notice" aria-label="${escHtml(t("cauth_notice_title"))}">
+      <h2 class="auth-notice-title">${escHtml(t("cauth_notice_title"))}</h2>
+      <p class="auth-notice-body">${escHtml(
+        t("cauth_notice_body", {
+          langs: langsStr,
+          primary_repo: primaryRepo,
+          snapshot: snap,
+          second_repo: secondRepo,
+          portal_name: portal.name || "",
+          portal_host: portal.host || "",
+        })
+      )}${reportHtml}</p>
+    </section>`;
+
+  // Helper to resolve per-language portal URLs for an act or provision
+  function buildLangUrls(actObj, provObj) {
+    const fData = actFindingsCache.get(actObj.slug);
+    const urls = { ...((fData && fData.act && fData.act.urls) || {}) };
+    if (provObj && provObj.pairs && provObj.pairs.length) {
+      const [sLang, dLang] = provObj.pairs[0];
+      if (sLang && provObj.url_src && !urls[sLang]) urls[sLang] = provObj.url_src;
+      if (dLang && provObj.url_dst && !urls[dLang]) urls[dLang] = provObj.url_dst;
+    }
+    return urls;
+  }
+
+  function renderPortalLangLinks(urlsMap) {
+    const links = langs
+      .map((l) =>
+        urlsMap[l]
+          ? `<a href="${escHtml(urlsMap[l])}" target="_blank" rel="noopener noreferrer">${l.toUpperCase()} \u2197</a>`
+          : ""
+      )
+      .filter(Boolean);
+    return links.join(" \u00b7 ");
+  }
+
+  function renderActCards(actsList, isKeptApartSection) {
+    return (actsList || [])
+      .map((act) => {
+        const fData = actFindingsCache.get(act.slug);
+        const actMeta = fData && fData.act;
+        const actTitle =
+          (actMeta && actMeta.titles && (actMeta.titles[prefLang] || actMeta.titles[langs[0]])) || "";
+        const actHref = `#/cact/${encodeURIComponent(ct.toLowerCase())}/${encodeURIComponent(act.number)}`;
+        const firstProv = (act.provisions || [])[0];
+        const actUrls = buildLangUrls(act, firstProv);
+        const actPortalLinks = renderPortalLangLinks(actUrls);
+        const provCount = (act.provisions || []).length;
+
+        const provRowsHtml = (act.provisions || [])
+          .map((p) => {
+            const isRep = p.cls === "repealed_live";
+            const badgeCls = isRep ? "badge-repealed" : "badge-missing";
+            const pairsText = (p.pairs || []).map((pr) => `${pr[0].toUpperCase()} \u2192 ${pr[1].toUpperCase()}`).join(", ");
+            const finHref = `#/cfinding/${encodeURIComponent(ct.toLowerCase())}/${encodeURIComponent(act.number)}/${encodeURIComponent(p.fid)}`;
+            const provPortalLinks = renderPortalLangLinks(buildLangUrls(act, p));
+            const reasonLine = isKeptApartSection
+              ? `<div class="cauth-kept-apart-reason">
+                   <strong>${escHtml(t("cauth_kept_apart_reason_label"))}:</strong>
+                   ${escHtml(keptApartReasonText(p, t))}
+                   <span class="mono faint">(${escHtml(p.group || p.ctx || "")}${p.ctx && p.group && p.group !== p.ctx ? ` \u00b7 ${escHtml(p.ctx)}` : ""})</span>
+                   ${p.second_status ? ` \u00b7 <span class="faint">${escHtml(t("cfinding_corr_label"))}: ${escHtml(secondStatusShortLabel(p.second_status, t))}</span>` : ""}
+                 </div>`
+              : `<div class="auth-finding-status">
+                   <span class="faint">${escHtml(t("finding_pairs_label"))}:</span> <span class="mono">${escHtml(pairsText)}</span>
+                   ${p.second_status ? ` \u00b7 <span class="faint">${escHtml(t("cfinding_corr_label"))}:</span> ${escHtml(secondStatusShortLabel(p.second_status, t))}` : ""}
+                 </div>`;
+
+            return `
+              <div class="auth-finding-row">
+                <div class="auth-finding-head">
+                  <div class="auth-finding-id">
+                    <span class="badge ${badgeCls}">${escHtml(p.cls)}</span>
+                    <strong class="mono">${escHtml(p.eid)}</strong>
+                    ${p.des ? `<span class="muted">(${escHtml(p.des)})</span>` : ""}
+                    ${p.kind ? `<span class="faint">${escHtml(p.kind)}</span>` : ""}
+                    ${portalStatusBadgeHtml(p.portal_status, t)}
+                  </div>
+                  <div class="auth-finding-links">
+                    <a href="${finHref}">${escHtml(t("auth_permalink"))}</a>
+                    <span class="faint">\u00b7</span>
+                    <a href="${actHref}">${escHtml(t("open_act"))}</a>
+                    ${provPortalLinks ? `<span class="faint">\u00b7</span><span>${escHtml(portal.name || "Portal")}: ${provPortalLinks}</span>` : ""}
+                  </div>
+                </div>
+                ${isKeptApartSection ? `<div class="auth-finding-status"><span class="faint">${escHtml(t("finding_pairs_label"))}:</span> <span class="mono">${escHtml(pairsText)}</span></div>` : ""}
+                ${reasonLine}
+                <details class="auth-excerpt-details cauth-excerpt-details" data-slug="${escHtml(act.slug)}" data-fid="${escHtml(p.fid)}">
+                  <summary>${escHtml(t("cauth_show_excerpt", { langs: langsPipe }))}</summary>
+                  <div class="auth-excerpt-mount"><p class="muted" style="margin:0.5rem 0 0">${escHtml(t("cauth_loading_excerpt"))}</p></div>
+                </details>
+              </div>`;
+          })
+          .join("");
+
+        return `
+          <article class="auth-act-card">
+            <div class="auth-act-head">
+              <div>
+                <span class="mono" style="font-weight:700"><a href="${actHref}">${escHtml(ct)} ${escHtml(act.number)}</a></span>
+                <span class="badge ${isKeptApartSection ? "badge-portal badge-portal-confirmed" : "badge-kernel"}" style="margin-left:0.4rem">${escHtml(t("auth_prov_count", { n: provCount }))}</span>
+                ${actTitle ? `<div class="auth-act-title">${escHtml(actTitle)}</div>` : ""}
+              </div>
+              <div class="auth-act-meta">
+                ${actMeta && actMeta.version ? `<span class="mono faint">${escHtml(t("cact_version_label"))}: ${escHtml(actMeta.version)}</span>` : ""}
+                ${actPortalLinks ? `<span class="auth-fedlex-row">${escHtml(portal.name || "Portal")}: ${actPortalLinks}</span>` : ""}
+              </div>
+            </div>
+            <div class="auth-finding-list">${provRowsHtml}</div>
+          </article>`;
+      })
+      .join("");
+  }
+
+  const hlActsHtml = renderActCards(hlActs, false);
+  const kaConfActsHtml = renderActCards(kaConfActs, true);
+  const hasAnyProvisions = hlProvs > 0 || kaConfProvs > 0;
+
+  const grNoteHtml =
+    ct === "GR"
+      ? `<div class="callout callout-info" style="margin:0.75rem 0 0">${escHtml(t("canton_map_gr_note"))}.</div>`
+      : "";
+
+  root.innerHTML = `
+    <div class="container">
+      <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
+        <a href="#/authorities">${escHtml(t("auth_back_index"))}</a>
+        <span>/</span>
+        <span>${escHtml(displayTitle)}</span>
+      </nav>
+
+      <header class="panel auth-header">
+        <div class="auth-title-row">
+          <div>
+            <p class="eyebrow" style="margin-bottom:0.2rem">${escHtml(t("cauth_eyebrow", { langs: langsStr }))}</p>
+            <h1>${escHtml(displayTitle)}</h1>
+            ${officeLangItems.length ? `<div class="auth-other-langs">${officeLangItems.join(" ")}</div>` : ""}
+          </div>
+          ${!a.office_verified ? `<span class="badge badge-heuristic">${escHtml(t("cauth_office_unverified_badge"))}</span>` : ""}
+        </div>
+
+        ${!a.office_verified ? `<div class="callout callout-warn" style="margin:0.75rem 0 0">${escHtml(t("cauth_office_unverified_note"))}</div>` : ""}
+        ${grNoteHtml}
+
+        <div class="auth-vocab-meta">${metaRows.join("")}</div>
+
+        ${renderCantonReportingStatus(reports, entry.id, t)}
+
+        <div class="auth-tools no-print">
+          <div class="auth-copy-group">
+            <span class="faint" style="font-size:0.8rem">${escHtml(t("auth_copy_lang_links"))}:</span>
+            ${langCopyBtns}
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+            <button type="button" class="btn btn-sm" id="cauth-copy-summary">${escHtml(t("auth_copy_summary"))}</button>
+            <button type="button" class="btn btn-sm btn-primary" id="cauth-csv">${escHtml(t("download_csv"))}</button>
+            <button type="button" class="btn btn-sm" id="cauth-print">${escHtml(t("auth_print_report"))}</button>
+          </div>
+        </div>
+      </header>
+
+      ${noticeHtml}
+
+      <section class="kpi-grid auth-kpi-grid">
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("cauth_kpi_acts"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(info.acts.compared, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("canton_kpi_compared_sub", { html: fmtNum(htmlCnt, lang), pdf: fmtNum(pdfCnt, lang), total: fmtNum(info.acts.total, lang) }))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("cauth_kpi_provs"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(info.provisions.compared, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("canton_kpi_provs_sub"))}</div>
+        </div>
+        <div class="kpi-tile kpi-accent">
+          <div class="kpi-label">${escHtml(t("cauth_kpi_hl"))}</div>
+          <div class="kpi-val" style="color:${hlProvs ? "var(--cb-vermilion)" : "var(--ink)"}">${escHtml(fmtNum(hlProvs, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("cauth_kpi_hl_sub", { rows: fmtNum(hlRows, lang), rate: hlRate }))}</div>
+        </div>
+        <div class="kpi-tile kpi-stub">
+          <div class="kpi-label">${escHtml(t("cauth_kpi_ka_conf"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(kaConfProvs, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("cauth_kpi_ka_conf_sub", { portal: portal.name || "" }))}</div>
+        </div>
+        <div class="kpi-tile kpi-muted">
+          <div class="kpi-label">${escHtml(t("cauth_kpi_recall"))}</div>
+          <div class="kpi-val" style="font-size:1.35rem">${escHtml(t("cauth_kpi_recall_val", { with_diff: fmtNum(rsDiff, lang), acts: fmtNum(rsActs, lang) }))}</div>
+          <div class="kpi-sub">${escHtml(t("cauth_kpi_recall_sub", { lo: rsLo, hi: rsHi }))}</div>
+        </div>
+      </section>
+
+      <section class="section-block" id="cauth-headline-section">
+        <div class="panel-header" style="margin-bottom:0.75rem">
+          <h2 style="margin:0">${escHtml(t("cauth_hl_heading"))} <span class="badge badge-kernel">${escHtml(fmtNum(hlProvs, lang))}</span></h2>
+          ${
+            hlProvs > 0
+              ? `<div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
+                   <button type="button" class="btn btn-sm" id="cauth-expand-all">${escHtml(t("auth_expand_all"))}</button>
+                   <button type="button" class="btn btn-sm" id="cauth-collapse-all">${escHtml(t("auth_collapse_all"))}</button>
+                   <a class="btn btn-sm" href="#/canton/${encodeURIComponent(ct.toLowerCase())}">${escHtml(t("cauth_canton_page_link", { canton: ct }))}</a>
+                 </div>`
+              : ""
+          }
+        </div>
+        ${
+          hlActsHtml ||
+          `<div class="panel">
+             <p style="margin:0 0 0.5rem;font-weight:600">${escHtml(t("cauth_hl_empty_title"))}</p>
+             <p class="muted" style="margin:0 0 0.75rem;font-size:0.88rem">${escHtml(
+               t("cauth_hl_empty_stats", {
+                 snapshot: snap,
+                 acts: fmtNum(info.acts.compared, lang),
+                 html: fmtNum(htmlCnt, lang),
+                 pdf: fmtNum(pdfCnt, lang),
+                 provs: fmtNum(info.provisions.compared, lang),
+                 recall_acts: fmtNum(rsActs, lang),
+                 recall_diff: fmtNum(rsDiff, lang),
+                 recall_lo: rsLo,
+                 recall_hi: rsHi,
+               })
+             )}</p>
+             <a class="btn btn-sm no-print" href="#/canton/${encodeURIComponent(ct.toLowerCase())}">${escHtml(t("cauth_hl_empty_canton_link"))}</a>
+           </div>`
+        }
+      </section>
+
+      <section class="section-block" id="cauth-kept-apart-confirmed-section">
+        <div class="panel-header" style="margin-bottom:0.75rem">
+          <h2 style="margin:0">${escHtml(t("cauth_ka_conf_heading"))} <span class="badge ${kaConfProvs ? "badge-portal badge-portal-confirmed" : "badge-muted"}">${escHtml(fmtNum(kaConfProvs, lang))}</span></h2>
+          ${
+            kaConfProvs > 0 && hlProvs === 0
+              ? `<div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
+                   <button type="button" class="btn btn-sm" id="cauth-expand-all">${escHtml(t("auth_expand_all"))}</button>
+                   <button type="button" class="btn btn-sm" id="cauth-collapse-all">${escHtml(t("auth_collapse_all"))}</button>
+                 </div>`
+              : ""
+          }
+        </div>
+        <p class="muted" style="font-size:0.88rem;margin-top:0">${escHtml(t("cauth_ka_conf_intro", { portal: portal.name || "" }))}</p>
+        ${
+          kaConfActsHtml ||
+          `<div class="panel">
+             <p class="muted" style="margin:0">${escHtml(t("cauth_ka_conf_empty"))}</p>
+             ${
+               pc.pdf_findings_not_checkable > 0
+                 ? `<p class="faint" style="margin:0.45rem 0 0;font-size:0.82rem">${escHtml(t("cauth_ka_conf_pdf_note", { n: fmtNum(pc.pdf_findings_not_checkable, lang) }))}</p>`
+                 : ""
+             }
+           </div>`
+        }
+      </section>
+
+      <footer class="print-report-footer">
+        ${escHtml(
+          t("cauth_print_footer", {
+            snapshot: snap,
+            verified_on: verifiedOn,
+            commit: (summary && summary.git && summary.git.commit) || "",
+            url: pageUrl,
+          })
+        )}
+      </footer>
+    </div>`;
+
+  // Wire lazy 2-column side-by-side excerpts
+  async function hydrateCantonExcerpt(det) {
+    if (det.dataset.loaded === "1") return;
+    const slug = det.dataset.slug;
+    const fid = det.dataset.fid;
+    const mount = det.querySelector(".auth-excerpt-mount");
+    if (!slug || !fid || !mount) return;
+    det.dataset.loaded = "loading";
+    try {
+      let fData = actFindingsCache.get(slug);
+      if (!fData && loadCantonActFindings) {
+        fData = await loadCantonActFindings(ct.toLowerCase(), slug);
+        actFindingsCache.set(slug, fData);
+      }
+      const fullFinding = ((fData && fData.findings) || []).find((x) => x.fid === fid);
+      if (!document.body.contains(mount)) return;
+      if (fullFinding) {
+        mount.innerHTML = renderBiColumnComparison(fullFinding, langs, portal, t, lang);
+      } else {
+        mount.innerHTML = `<p class="muted">${escHtml(t("not_found_body"))}</p>`;
+      }
+      det.dataset.loaded = "1";
+    } catch (err) {
+      det.dataset.loaded = "";
+      if (document.body.contains(mount)) {
+        mount.innerHTML = `<p class="muted">${escHtml(err.message)}</p>`;
+      }
+    }
+  }
+
+  root.querySelectorAll(".cauth-excerpt-details").forEach((det) => {
+    det.addEventListener("toggle", () => {
+      if (det.open) hydrateCantonExcerpt(det);
+    });
+  });
+
+  if (hasAnyProvisions) {
+    const expBtn = root.querySelector("#cauth-expand-all");
+    if (expBtn) {
+      expBtn.addEventListener("click", () => {
+        root.querySelectorAll(".cauth-excerpt-details").forEach((det) => {
+          det.open = true;
+          hydrateCantonExcerpt(det);
+        });
+      });
+    }
+    const colBtn = root.querySelector("#cauth-collapse-all");
+    if (colBtn) {
+      colBtn.addEventListener("click", () => {
+        root.querySelectorAll(".cauth-excerpt-details").forEach((det) => {
+          det.open = false;
+        });
+      });
+    }
+  }
+
+  // Copy per-language links (?lang=de|fr|it|en)
+  root.querySelectorAll(".auth-copy-lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const l = btn.dataset.copyLang;
+      copyText(getCanonicalCantonAuthorityUrl(entry.id, l), btn, t("copied"));
+    });
+  });
+
+  // Copy neutral summary
+  const copySumBtn = root.querySelector("#cauth-copy-summary");
+  copySumBtn.dataset.copyPayload = summaryText;
+  copySumBtn.addEventListener("click", () => copyText(summaryText, copySumBtn, t("copied")));
+
+  // Print report
+  root.querySelector("#cauth-print").addEventListener("click", () => window.print());
+
+  // CSV export (headline + kept-apart-confirmed rows, with portal status)
+  root.querySelector("#cauth-csv").addEventListener("click", () => {
+    const hdr = [
+      "authority_id",
+      "canton",
+      "section",
+      "actid",
+      "number",
+      "title",
+      "eid",
+      "kind",
+      "des",
+      "class",
+      "ctx",
+      "group",
+      "pairs",
+      "second_status",
+      "portal_status",
+      "finding_id",
+      "url_src",
+      "url_dst",
+    ];
+    const rows = [];
+    function appendSection(actsList, sectionName) {
+      for (const act of actsList || []) {
+        const fData = actFindingsCache.get(act.slug);
+        const actMeta = fData && fData.act;
+        const title =
+          (actMeta && actMeta.titles && (actMeta.titles[prefLang] || actMeta.titles[langs[0]])) || "";
+        for (const p of act.provisions || []) {
+          rows.push([
+            entry.id,
+            ct,
+            sectionName,
+            act.actid,
+            act.number,
+            title,
+            p.eid,
+            p.kind || "",
+            p.des || "",
+            p.cls,
+            p.ctx || "",
+            p.group || "",
+            (p.pairs || []).map((pr) => `${pr[0]}->${pr[1]}`).join(";"),
+            p.second_status || "",
+            p.portal_status || "not_checked",
+            p.fid,
+            p.url_src || "",
+            p.url_dst || "",
+          ]);
+        }
+      }
+    }
+    appendSection(hlActs, "headline");
+    appendSection(kaConfActs, "kept_apart_confirmed");
+    triggerCsvDownload(`lean-swiss-law-authority-${entry.id}-${snap || "snapshot"}.csv`, hdr, rows);
+  });
+}
+

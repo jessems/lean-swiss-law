@@ -1759,6 +1759,7 @@ export async function renderAuthoritiesView(root, ctx, params) {
 
       <p class="faint" id="auth-shown" style="font-size:0.82rem;margin-top:0.25rem"></p>
       <div id="auth-table-mount"></div>
+      <div id="auth-cantons-mount"></div>
     </div>`;
 
   const qInput = root.querySelector("#auth-q");
@@ -1953,6 +1954,21 @@ export async function renderAuthoritiesView(root, ctx, params) {
   });
 
   renderTable();
+
+  // Populate separate Cantons: systematic collections section (never mixed into federal totals)
+  const cantonsMount = root.querySelector("#auth-cantons-mount");
+  if (cantonsMount && ctx.loadCantonAuthorities && ctx.loadCantonSummary) {
+    try {
+      const [mod, cAuth, cSum] = await Promise.all([
+        import("./cantons.js"),
+        ctx.loadCantonAuthorities(),
+        ctx.loadCantonSummary(),
+      ]);
+      if (document.body.contains(cantonsMount)) {
+        mod.renderCantonAuthoritiesSection(cantonsMount, cAuth, cSum, t, lang);
+      }
+    } catch {}
+  }
 }
 
 // ---------------------------------------------------------------------------
