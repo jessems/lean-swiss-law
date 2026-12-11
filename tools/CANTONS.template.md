@@ -78,7 +78,7 @@ See `results/cantons/generator_stats.json` and the build logs (`logs/build-canto
 
 ## What was not done
 
-- Romansh is not kernel-checked (the primary has none); the Romansh comparison is a Python report on one rendering (unverified candidates).
+- Romansh is not kernel-checked (the primary has none). The Romansh comparison is a Python report on one rendering (swisslaw-git; **{{romansh.acts_with_differences}}** of **{{romansh.acts_considered}}** structured acts with a difference involving Romansh, unverified). On the official portal, the Romansh structure of **{{prm.summary.with_structured_text}}** Graubünden acts (the recall sample) was compared with German and Italian: **{{prm.summary.official_rm_diffs}}** differences.
 - PDF-derived acts were not checked against the official PDFs (the portal has no structured text for them).
 - Annex documents and old amendment tables are not read by the primary parser; unnumbered paragraphs and headings are not nodes.
 - In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force.

@@ -32,7 +32,8 @@ def load():
            "portal": j("results/cantons/portal_confirmation.json"), "reverse": j("results/cantons/second_reader_diffs.json"),
            "drift": j("results/cantons/version_drift_summary.json"), "romansh": j("results/cantons/romansh_summary.json"),
            "council": j("council/cantons/precision.json"), "rung2": j("results/cantons/rung2_agreement.json"),
-           "pilot": j("results/cantons/pilot_portal_agreement.json")}
+           "pilot": j("results/cantons/pilot_portal_agreement.json"),
+           "prm": j("results/cantons/portal_romansh.json")}
     snap = (ROOT / "SNAPSHOT_CANTONS").read_text().splitlines()
     src["snapshot"] = {"primary_commit": re.search(r"benjamin-arfa/swiss-law main ([0-9a-f]{40})", "\n".join(snap)).group(1),
                        "primary_date": re.search(r"\(commit (\d{4}-\d\d-\d\d)", "\n".join(snap)).group(1),
