@@ -299,6 +299,68 @@ function renderHeroDiagram(fig, exList, t, lang, navigate) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Hero proof card: real generated theorems (copied verbatim from the Lean sources by
+// tools/build_site_consistency.py), typed out, then marked as checked by the kernel.
+// ---------------------------------------------------------------------------
+let leanTimer = null;
+function leanHighlight(src) {
+  const esc = escHtml(src);
+  return esc
+    .replace(/(&quot;.*?&quot;)/g, '<span class="lk-str">$1</span>')
+    .replace(/\b(theorem|by|decide)\b/g, '<span class="lk-kw">$1</span>')
+    .replace(/(\+kernel)/g, '<span class="lk-kw">$1</span>')
+    .replace(/(:=)/g, '<span class="lk-op">$1</span>')
+    .replace(/\b(some|crossL|cross|check)\b/g, '<span class="lk-fn">$1</span>')
+    .replace(/(⟨|⟩)/g, '<span class="lk-op">$1</span>');
+}
+function leanFormat(line) {
+  // break the one-line theorem at its natural joints for reading (content unchanged)
+  return line.replace(/ = /, "\n  = ").replace(/ := by /, "\n  := by ").replace(/⟩, ⟨/g, "⟩,\n      ⟨");
+}
+function renderLeanCard(card, items, t) {
+  if (!card || !items.length) return;
+  if (leanTimer) { clearTimeout(leanTimer); leanTimer = null; }
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fileEl = card.querySelector(".lean-file");
+  const code = card.querySelector(".lean-code code");
+  const status = card.querySelector(".lean-status");
+  const cap = card.querySelector(".lean-caption");
+  let i = 0;
+  const show = () => {
+    if (!document.body.contains(card)) return;
+    const it = items[i % items.length];
+    const text = leanFormat(it.line);
+    fileEl.textContent = it.file;
+    cap.textContent = t(`lean_caption_${it.kind}`, { where: it.where });
+    status.className = "lean-status";
+    status.textContent = "";
+    const done = () => {
+      code.innerHTML = leanHighlight(text);
+      status.className = "lean-status is-checking";
+      status.textContent = t("lean_checking");
+      leanTimer = setTimeout(() => {
+        status.className = "lean-status is-ok";
+        status.textContent = `✓ ${t("lean_checked")}`;
+        i += 1;
+        if (!reduce) leanTimer = setTimeout(show, 5200);
+      }, reduce ? 0 : 650);
+    };
+    if (reduce) { done(); return; }
+    let n = 0;
+    const per = Math.max(2, Math.ceil(text.length / 70));  // about 70 frames per theorem
+    const tick = () => {
+      if (!document.body.contains(card)) return;
+      n = Math.min(text.length, n + per);
+      code.textContent = text.slice(0, n);
+      if (n < text.length) requestAnimationFrame(tick); else done();
+    };
+    tick();
+  };
+  card.addEventListener("click", () => { if (leanTimer) clearTimeout(leanTimer); show(); });
+  show();
+}
+
 // Replaced by the commit id at deploy time (see app.js)
 const ASSET_VERSION = "dev";
 
@@ -316,7 +378,14 @@ export async function renderHomeView(root, ctx) {
           <div class="hero-map-copy">
             <p class="eyebrow">${escHtml(t("hero2_eyebrow"))}</p>
             <h1 id="hero-title" class="hero-map-title">${escHtml(t("hero2_title_a"))} <span class="hero-map-accent">${escHtml(t("hero2_title_b"))}</span></h1>
+            <p class="hero-lean-stat"><span id="hero-stat-theorems">–</span> ${escHtml(t("hero2_stat_theorems"))}</p>
             <p class="lead hero-map-lead">${escHtml(t("hero2_lead"))}</p>
+            <figure class="lean-card" id="lean-card" aria-label="${escHtml(t("lean_card_label"))}">
+              <div class="lean-card-bar"><span class="lean-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="lean-file mono">ChLaw/…</span><span class="lean-tag">Lean 4</span></div>
+              <pre class="lean-code"><code>theorem …</code></pre>
+              <div class="lean-status" aria-live="polite"></div>
+              <figcaption class="lean-caption"></figcaption>
+            </figure>
             <dl class="hero-map-stats">
               <div><dd data-count="${f.checked}">${escHtml(fmtNum(f.checked, lang))}</dd><dt>${escHtml(t("hero2_stat_federal"))}</dt></div>
               <div><dd id="hero-stat-cantonal" data-count="0">–</dd><dt>${escHtml(t("hero2_stat_cantonal"))}</dt></div>
@@ -587,6 +656,10 @@ export async function renderHomeView(root, ctx) {
           countUp(root.querySelector("#hero-stat-cantonal"), versions);
           const cEl = root.querySelector("#hero-stat-cantons");
           if (cEl) cEl.textContent = `${checked.length} / 26`;
+          if (consistency.lean) {
+            countUp(root.querySelector("#hero-stat-theorems"), consistency.lean.total);
+            renderLeanCard(root.querySelector("#lean-card"), consistency.lean.showcase || [], t);
+          }
         }
       } catch {
         if (document.body.contains(xmapEl)) {

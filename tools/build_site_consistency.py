@@ -28,6 +28,44 @@ ALL = ["ZH", "BE", "LU", "UR", "SZ", "OW", "NW", "GL", "ZG", "FR", "SO", "BS", "
 THRESHOLD = 90.0
 
 
+def _first_theorem(path):
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("theorem "):
+            return line
+    raise SystemExit(f"no theorem in {path}")
+
+
+def lean_showcase():
+    """Real generated theorems, copied verbatim from the Lean sources (deterministic choice):
+    the shortest federal comparison with a finding, the cantonal comparison of BE 945.1-1 (the
+    difference confirmed on the official portal), and the shortest numbering theorem with a finding
+    read from an official portal (Ticino)."""
+    empty = '= some [⟨"de", "fr", [], []⟩, ⟨"fr", "de", [], []⟩, ⟨"de", "it", [], []⟩, ⟨"it", "de", [], []⟩, ⟨"fr", "it", [], []⟩, ⟨"it", "fr", [], []⟩]'
+    fed = []
+    for f in sorted((ROOT / "ChLaw" / "C").glob("*.lean")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.startswith("theorem cross_ok") and empty not in line:
+                fed.append((len(line), f.name, line))
+    _, fname, fline = min(fed)
+    actid = fname[2:-5]
+    sr = ""
+    for r in csv.reader(open(ROOT / "results" / "acts.csv")):
+        if r and r[0] == actid:
+            sr = r[1]
+    cpath = ROOT / "ChLaw" / "Cantons" / "C" / "A_be_945_1_1.lean"
+    num = []
+    for line in (ROOT / "ChLaw" / "Consistency" / "C" / "TI_it.lean").read_text(encoding="utf-8").splitlines():
+        if line.startswith("theorem ") and "= [] :=" not in line:
+            num.append((len(line), line))
+    nline = min(num)[1]
+    m = __import__("re").match(r"theorem x_(\S+)_ok", nline)
+    return [
+        {"kind": "federal", "where": f"SR {sr}", "file": f"ChLaw/C/{fname}", "line": fline},
+        {"kind": "cantonal", "where": "BE 945.1-1", "file": "ChLaw/Cantons/C/A_be_945_1_1.lean", "line": _first_theorem(cpath)},
+        {"kind": "numbering", "where": "TI " + m.group(1).replace("_", "."), "file": "ChLaw/Consistency/C/TI_it.lean", "line": nline},
+    ]
+
+
 def main():
     summ = json.loads((RES / "summary.json").read_text())
     prec = json.loads((RES / "precision.json").read_text())
@@ -71,6 +109,12 @@ def main():
                             for l, v in sorted(langs.items())},
             "article_gaps": sorted(gaps[ct], key=lambda g: (g["number"], g["lang"], g["from"])),
         }
+    # Lean: theorem totals (from the results files) and a few generated theorems shown verbatim
+    fed = json.loads((ROOT / "results" / "counts.json").read_text())["lean"]["theorems"]
+    cant = json.loads((ROOT / "results" / "counts_cantons.json").read_text())["lean"]["theorems"]
+    out["lean"] = {"federal": fed, "cantonal_comparison": cant, "numbering": summ["theorems"],
+                   "total": fed + cant + summ["theorems"]}
+    out["lean"]["showcase"] = lean_showcase()
     OUT.write_text(json.dumps(out, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {sum(1 for v in out['cantons'].values() if v['status'] == 'checked')} cantons checked")
 
