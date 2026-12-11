@@ -1,0 +1,775 @@
+{
+ "batch": "b1",
+ "items": [
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "1",
+   "dst": "fr",
+   "eid": "art_t4-2/para_1",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 1,
+   "kind": "paragraph",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "2",
+   "dst": "fr",
+   "eid": "art_t4-2/para_2",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 2,
+   "kind": "paragraph",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "3",
+   "dst": "fr",
+   "eid": "art_t4-2/para_3",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 3,
+   "kind": "paragraph",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "a)",
+   "dst": "fr",
+   "eid": "art_t4-2/para_3/let_a",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 4,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d",
+     "let_e",
+     "let_f"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "b)",
+   "dst": "fr",
+   "eid": "art_t4-2/para_3/let_b",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 5,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d",
+     "let_e",
+     "let_f"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "c)",
+   "dst": "fr",
+   "eid": "art_t4-2/para_3/let_c",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 6,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d",
+     "let_e",
+     "let_f"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "d)",
+   "dst": "fr",
+   "eid": "art_t4-2/para_3/let_d",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 7,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d",
+     "let_e",
+     "let_f"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "e)",
+   "dst": "fr",
+   "eid": "art_t4-2/para_3/let_e",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 8,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d",
+     "let_e",
+     "let_f"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "f)",
+   "dst": "fr",
+   "eid": "art_t4-2/para_3/let_f",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 9,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d",
+     "let_e",
+     "let_f"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "4",
+   "dst": "fr",
+   "eid": "art_t4-2/para_4",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 10,
+   "kind": "paragraph",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4"
+    ],
+    "fr": []
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "repealed_live",
+   "ctx": "transitional_final",
+   "des": "Art. T4-1",
+   "dst": "fr",
+   "eid": "art_t4-1",
+   "excerpts": {
+    "de": "Art. T4-1 *****\n\n**Art. 16**\n1\n\nFür natürliche Personen, die nicht das Schweizer Bürgerrecht haben und zum Zeitpunkt des Inkrafttretens von Artikel 16 nach dem Aufwandbesteuert werden, gilt Artikel 16 in den nächsten fünf Jahren in der folgenden Fassung[73]:[74]\n\nArt. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.",
+    "fr": "Art. T4-1 *****\n\n1\n\nL’article 16 s’applique dans la teneur ci-dessous[82] pendant encore cinq ans aux personnes physiques qui n’ont pas la nationalité suisse et qui sont déjà imposées d’après la dépense à l’entrée en vigueur de l’article 16:[83]\n\nArt. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions."
+   },
+   "item": 11,
+   "kind": "article",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "art_291",
+     "art_292",
+     "art_293",
+     "art_t1-1",
+     "art_t2-1",
+     "art_t3-1",
+     "art_t4-1†",
+     "art_t4-2",
+     "art_t5-1",
+     "art_t6-1",
+     "art_t7-1",
+     "art_t7-2"
+    ],
+    "fr": [
+     "art_291",
+     "art_292",
+     "art_293",
+     "art_t1-1",
+     "art_t2-1",
+     "art_t3-1",
+     "art_t4-1",
+     "art_t4-2†",
+     "art_t5-1",
+     "art_t6-1",
+     "art_t7-1",
+     "art_t7-2"
+    ]
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "e)",
+   "dst": "de",
+   "eid": "art_16/para_3/let_e",
+   "excerpts": {
+    "de": "**Art. 16 *******\nBesteuerung nach dem Aufwand\n\n1\n\nNatürliche Personen haben das Recht, anstelle der Einkommens- und Vermögenssteuern eine Steuer nach dem Aufwand zu entrichten, wenn sie\n\n  * a) nicht das Schweizer Bürgerrecht haben,\n\nb ***** |  in der Schweiz erstmals oder nach mindestens zehnjähriger Landesabwesenheit steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und\n  * c) in der Schweiz keine Erwerbstätigkeit ausüben.\n\n2\n\nEhegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide die Voraussetzungen nach Absatz 1 erfüllen. *****\n\n3\n\nDie Einkommenssteuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen: *****\n\n  * a) 400'000 Franken,\n\n  * b) für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder des Mietwerts nach Artikel 25 Absatz 1 Buchstabe b,\n\n  * c) für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach Absatz 1 Buchstabe b,\n\nd ***** |  …\n4\n\nSieht das Bundesgesetz über die direkte Bundessteuer für die Minimalansätze nach Absatz 3 tiefere Werte vor, finden diese Anwendung.\n\n5\n\nDie Einkommenssteuer wird nach dem ordentlichen Steuertarif (Art. 42 Abs. 1 und 2) berechnet.\n\n6\n\nDer Vermögenssteuer unterliegen die im Kanton Bern gelegenen Grundstücke.\n\n7\n\nSie wird nach dem ordentlichen Steuertarif (Art. 65) berechnet.\n\n8\n\nDie Steuer nach dem Aufwand muss mindestens gleich hoch sein wie die Summe der nach den ordentlichen Tarifen berechneten Einkommens- und Vermögenssteuern vom gesamten Bruttobetrag *****",
+    "fr": "**Art. 16 *******\nImposition d'après la dépense\n\n1\n\nLes personnes physiques ont le droit de payer un impôt calculé d’après leur dépense en lieu et place des impôts sur le revenu et sur la fortune si elles\n\n  * a) n’ont pas la nationalité suisse;\n\nb ***** |  élisent domicile ou séjournent en Suisse au regard du droit fiscal pour la première fois ou reviennent s’y installer après une absence d’au moins dix ans et\n  * c) n’exercent aucune activité lucrative en Suisse.\n\n2\n\nLes époux vivant en ménage commun doivent tous deux remplir les conditions énoncées à l’alinéa 1. *****\n\n3\n\nL’impôt sur le revenu est calculé en fonction du montant annuel des frais d’entretien courant que la personne contribuable a engagés sur la période d’évaluation en Suisse et à l’étranger, pour elle et les personnes dont elle a la charge, mais au moins sur le plus élevé des montants suivants: *****\n\n  * a) 400'000 francs;\n\n  * b) pour les personnes contribuables tenant ménage indépendant: le septuple de leur loyer annuel ou de la valeur locative visée à l’article 25, alinéa 1, lettre b;\n\n  * c) pour les autres personnes contribuables: le triple de la pension annuelle qu’elles versent pour leur logement et leur alimentation au lieu de séjour visé à l’alinéa 1, lettre b;\n\nd ***** |  …\n4\n\nSi la loi fédérale sur l’impôt fédéral direct prévoit des montants moins élevés pour les bases d’imposition minimales visées à l’alinéa 3, ceux-ci s’appliquent.\n\n5\n\nL’impôt sur le revenu est calculé d’après le barème d’imposition ordinaire (art. 42, al. 1 et 2).\n\n6\n\nL’impôt sur la fortune est calculé sur la valeur des immeubles sis dans le canton de Berne."
+   },
+   "item": 12,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d†"
+    ],
+    "fr": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d†",
+     "let_e",
+     "let_f"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "f)",
+   "dst": "de",
+   "eid": "art_16/para_3/let_f",
+   "excerpts": {
+    "de": "**Art. 16 *******\nBesteuerung nach dem Aufwand\n\n1\n\nNatürliche Personen haben das Recht, anstelle der Einkommens- und Vermögenssteuern eine Steuer nach dem Aufwand zu entrichten, wenn sie\n\n  * a) nicht das Schweizer Bürgerrecht haben,\n\nb ***** |  in der Schweiz erstmals oder nach mindestens zehnjähriger Landesabwesenheit steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und\n  * c) in der Schweiz keine Erwerbstätigkeit ausüben.\n\n2\n\nEhegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide die Voraussetzungen nach Absatz 1 erfüllen. *****\n\n3\n\nDie Einkommenssteuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen: *****\n\n  * a) 400'000 Franken,\n\n  * b) für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder des Mietwerts nach Artikel 25 Absatz 1 Buchstabe b,\n\n  * c) für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach Absatz 1 Buchstabe b,\n\nd ***** |  …\n4\n\nSieht das Bundesgesetz über die direkte Bundessteuer für die Minimalansätze nach Absatz 3 tiefere Werte vor, finden diese Anwendung.\n\n5\n\nDie Einkommenssteuer wird nach dem ordentlichen Steuertarif (Art. 42 Abs. 1 und 2) berechnet.\n\n6\n\nDer Vermögenssteuer unterliegen die im Kanton Bern gelegenen Grundstücke.\n\n7\n\nSie wird nach dem ordentlichen Steuertarif (Art. 65) berechnet.\n\n8\n\nDie Steuer nach dem Aufwand muss mindestens gleich hoch sein wie die Summe der nach den ordentlichen Tarifen berechneten Einkommens- und Vermögenssteuern vom gesamten Bruttobetrag *****",
+    "fr": "**Art. 16 *******\nImposition d'après la dépense\n\n1\n\nLes personnes physiques ont le droit de payer un impôt calculé d’après leur dépense en lieu et place des impôts sur le revenu et sur la fortune si elles\n\n  * a) n’ont pas la nationalité suisse;\n\nb ***** |  élisent domicile ou séjournent en Suisse au regard du droit fiscal pour la première fois ou reviennent s’y installer après une absence d’au moins dix ans et\n  * c) n’exercent aucune activité lucrative en Suisse.\n\n2\n\nLes époux vivant en ménage commun doivent tous deux remplir les conditions énoncées à l’alinéa 1. *****\n\n3\n\nL’impôt sur le revenu est calculé en fonction du montant annuel des frais d’entretien courant que la personne contribuable a engagés sur la période d’évaluation en Suisse et à l’étranger, pour elle et les personnes dont elle a la charge, mais au moins sur le plus élevé des montants suivants: *****\n\n  * a) 400'000 francs;\n\n  * b) pour les personnes contribuables tenant ménage indépendant: le septuple de leur loyer annuel ou de la valeur locative visée à l’article 25, alinéa 1, lettre b;\n\n  * c) pour les autres personnes contribuables: le triple de la pension annuelle qu’elles versent pour leur logement et leur alimentation au lieu de séjour visé à l’alinéa 1, lettre b;\n\nd ***** |  …\n4\n\nSi la loi fédérale sur l’impôt fédéral direct prévoit des montants moins élevés pour les bases d’imposition minimales visées à l’alinéa 3, ceux-ci s’appliquent.\n\n5\n\nL’impôt sur le revenu est calculé d’après le barème d’imposition ordinaire (art. 42, al. 1 et 2).\n\n6\n\nL’impôt sur la fortune est calculé sur la valeur des immeubles sis dans le canton de Berne."
+   },
+   "item": 13,
+   "kind": "item",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d†"
+    ],
+    "fr": [
+     "let_a",
+     "let_b",
+     "let_c",
+     "let_d†",
+     "let_e",
+     "let_f"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "transitional_final",
+   "des": "1",
+   "dst": "de",
+   "eid": "art_t4-1/para_1",
+   "excerpts": {
+    "de": "Art. T4-1 *****\n\n**Art. 16**\n1\n\nFür natürliche Personen, die nicht das Schweizer Bürgerrecht haben und zum Zeitpunkt des Inkrafttretens von Artikel 16 nach dem Aufwandbesteuert werden, gilt Artikel 16 in den nächsten fünf Jahren in der folgenden Fassung[73]:[74]\n\nArt. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.",
+    "fr": "Art. T4-1 *****\n\n1\n\nL’article 16 s’applique dans la teneur ci-dessous[82] pendant encore cinq ans aux personnes physiques qui n’ont pas la nationalité suisse et qui sont déjà imposées d’après la dépense à l’entrée en vigueur de l’article 16:[83]\n\nArt. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions."
+   },
+   "item": 14,
+   "kind": "paragraph",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.11",
+   "canton": "BE",
+   "class": "repealed_live",
+   "ctx": "transitional_final",
+   "des": "Art. T4-2",
+   "dst": "de",
+   "eid": "art_t4-2",
+   "excerpts": {
+    "de": "Art. T4-2 *****\n\n1\n\nNatürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode an Stelle der Einkommens- und Vermögenssteuer eine Pauschalsteuer nach demAufwand zu entrichten.\n\n2\n\nSind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.\n\n3\n\nDie Steuer wird nach dem Aufwand der steuerpflichtigen Person und deren Familie bemessen und nach den ordentlichen Tarifen der Einkommens- und Vermögenssteuer berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechnete Steuer vom gesamten Bruttovermögen und vom Bruttoertrag\n\n  * a) des in der Schweiz gelegenen unbeweglichen Vermögens und dessen Ertrags,\n\n  * b) der in der Schweiz gelegenen Fahrnis und deren Ertrags,\n\n  * c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und dessen Ertrags,\n\n  * d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechten und deren Ertrags,\n\n  * e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,\n\n  * f) der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.\n\n4\n\nDer Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten steuerpflichtigen Personen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.",
+    "fr": "Art. T4-2 *****\n\n**Art. 16**\n1\n\nLes personnes physiques qui, pour la première fois ou après une absence d’au moins dix ans, prennent domicile ou séjournent en Suisse au regard du droit fiscal, sans y exercer d’activité lucrative, ont le droit, jusqu’à la fin de la période fiscale en cours, de payer un impôt à forfait calculé sur la dépense au lieu des impôts sur le revenu et sur la fortune.\n\n2\n\nLorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l’impôt calculé sur la dépense est accordé au-delà de cette limite.\n\n3\n\nL’impôt est calculé sur la base de la dépense de la personne contribuable et de sa famille et il est perçu d’après les barèmes des impôts ordinaires sur le revenu et la fortune. Il ne doit toutefois pas être inférieur aux impôts calculés d’après les barèmes ordinaires sur l’ensemble des éléments de fortune et de rendement bruts suivants:\n\n  * a) la fortune immobilière sise en Suisse et son rendement;\n\n  * b) les objets mobiliers se trouvant en Suisse et leur rendement;\n\n  * c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier, et leur rendement;\n\n  * d) les droits d’auteurs, les brevets et autres droits semblables exploités en Suisse et leur rendement;\n\n  * e) les retraites, rentes et pensions de source suisse;\n\n  * f) les revenus pour lesquels la personne contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention conclue par la Suisse en vue d’éviter les doubles impositions.\n\n4\n\nLe Conseil-exécutif édicte les dispositions nécessaires à la perception de l’impôt calculé sur la dépense. Il peut arrêter des bases d’imposition et un mode de calcul de l’impôt dérogeant au 3e alinéa si cela est nécessaire pour permettre aux personnes contribuables mentionnées aux 1er et 2e alinéas d’obtenir le dégrèvement des impôts d’un Etat étranger avec lequel la Suisse a conclu une convention en vue d’éviter les doubles impositions."
+   },
+   "item": 15,
+   "kind": "article",
+   "number": "661.11",
+   "siblings_under_parent": {
+    "de": [
+     "art_292",
+     "art_293",
+     "art_t1-1",
+     "art_t2-1",
+     "art_t3-1",
+     "art_t4-1†",
+     "art_t4-2",
+     "art_t5-1",
+     "art_t6-1",
+     "art_t7-1",
+     "art_t7-2"
+    ],
+    "fr": [
+     "art_292",
+     "art_293",
+     "art_t1-1",
+     "art_t2-1",
+     "art_t3-1",
+     "art_t4-1",
+     "art_t4-2†",
+     "art_t5-1",
+     "art_t6-1",
+     "art_t7-1",
+     "art_t7-2"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.521.1",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "body",
+   "des": "5a",
+   "dst": "fr",
+   "eid": "hd_5a",
+   "excerpts": {
+    "de": "5a Veranlagungsverfahren für die Grundstückgewinnsteuer *****\n\n**Art. 7a *******\nMeldepflicht\n\n1\n\nDie Grundbuchämter melden der kantonalen Steuerverwaltung jeden ihnen bekannt gewordenen Tatbestand, der zu einer Besteuerung eines Grundstückgewinns Anlass geben kann.\n\n2\n\nBei Vorliegen einer wirtschaftlichen Handänderung nach Artikel 130 Absatz 2 Buchstabe a StG hat die steuerpflichtige Person den Tatbestand innert Monatsfrist seit Abschluss des Vertrags der kantonalen Steuerverwaltung zu melden.\n\n3\n\nAufgrund der Meldung stellt die kantonale Steuerverwaltung bei Vorliegen eines Grundstückgewinnsteuerfalls der steuerpflichtigen Person eine Steuererklärung zu.\n\n**Art. 7b *******\nKurzdeklaration\n\n1\n\nMit der Anmeldung einer Grundstückveräusserung kann eine Kurzdeklaration des mutmasslichen Grundstückgewinns beim Grundbuchamt eingereicht werden.\n\n2\n\nIn den folgenden Fällen ist die Einreichung einer Kurzdeklaration zwingend:\n\n  * a) bei Handänderungen, welche der Einkommenssteuer (Art. 21 Abs. 4 StG) oder der Gewinnsteuer (Art. 85 Abs. 4 StG) unterliegen;\n\n  * b) bei unentgeltlichen Handänderungen nach Artikel 131 StG, wobei gleichzeitig der der Handänderung zugrunde liegende Vertrag einzureichen ist.\n\n3\n\nDas Einreichen der Kurzdeklaration entbindet nicht von der Pflicht zur Einreichung der Steuererklärung und allfälliger Belege gemäss Artikel 177 Absatz 2 StG.\n\n6 Schlussbestimmung\n\n**Art. 8**\n1\n\nDiese Verordnung tritt rückwirkend auf den 1. Januar 2002 in Kraft.\n\nBern, 30. Januar 2002\n\nIm Namen des Regierungsrates\n\nDer Präsident: Luginbühl\n\nDer Staatsschreiber: Nuspliger\n\n02-13\n\n  1. [1] BSG 661.11",
+    "fr": "**Art. 8**\n1\n\nLa présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 2002.\n\nBerne, le 30 janvier 2002\n\nAu nom du Conseil-exécutif,\n\nle président: Luginbühl\n\nle chancelier: Nuspliger\n\n02-13\n\n  1. [1] RSB 661.11\n  2. [2] Abrogée par O du 28. 10. 2009 sur la rémunération des prestations de services en procédure fiscale (ORPS); RSB 661.113\n  3. [3] RSB 661.11\n  4. [4] RSB 661.11\n  5. [5] RSB 661.11\n\n#  Tableau des modifications par date de décision\n\nDécision  |  Entrée en vigueur  |  Elément  |  Modification  |  Référence ROB\n---|---|---|---|---\n30.01.2002  |  01.01.2002  |  Texte législatif  |  première version  |  02-13\n17.10.2007  |  01.01.2008  |  Titre de l'acte législatif  |  modifié  |  07-112\n17.10.2007  |  01.01.2008  |  Art. 1 al. 1  |  modifié  |  07-112\n17.10.2007  |  01.01.2008  |  Titre 2  |  modifié  |  07-112\n17.10.2007  |  01.01.2008  |  Art. 2  |  titre modifié  |  07-112\n17.10.2007  |  01.01.2008  |  Titre 3  |  abrogé  |  07-112\n17.10.2007  |  01.01.2008  |  Titre 4  |  abrogé  |  07-112\n17.10.2007  |  01.01.2008  |  Art. 6  |  modifié  |  07-112\n17.10.2007  |  01.01.2008  |  Titre 5  |  introduit  |  07-112\n17.10.2007  |  01.01.2008  |  Art. 7  |  titre modifié  |  07-112\n17.10.2007  |  01.01.2008  |  Titre 5a  |  introduit  |  07-112\n17.10.2007  |  01.01.2008  |  Art. 7a  |  introduit  |  07-112\n17.10.2007  |  01.01.2008  |  Art. 7b  |  introduit  |  07-112\n16.09.2015  |  01.01.2016  |  Art. 7  |  titre modifié  |  15-68\n16.09.2015  |  01.01.2016  |  Art. 7 al. 3  |  introduit  |  15-68\n16.09.2015  |  01.01.2016  |  Art. 7 al. 4  |  introduit  |  15-68"
+   },
+   "item": 16,
+   "kind": "heading",
+   "number": "661.521.1",
+   "siblings_under_parent": {
+    "de": [
+     "art_5",
+     "art_6",
+     "art_7",
+     "art_7a",
+     "art_7b",
+     "art_8"
+    ],
+    "fr": [
+     "art_5",
+     "art_6",
+     "art_7",
+     "art_7a",
+     "art_7b",
+     "art_8"
+    ]
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/661.521.1",
+   "canton": "BE",
+   "class": "missing",
+   "ctx": "body",
+   "des": "5a",
+   "dst": "de",
+   "eid": "art_7/para_5a",
+   "excerpts": {
+    "de": "**Art. 7**\nVeranlagung und Eröffnung von Verfügungen *****\n\n1\n\nDie kantonale Steuerverwaltung ist zuständig für die Veranlagung.\n\n2\n\nVerfügungen und Entscheide werden der steuerpflichtigen Person schriftlich eröffnet. Die Eröffnung an die Gemeinden kann auch in anderer Form (z.B. auf Datenträger oder mittels EDV-Auskunftssystem) erfolgen.\n\n3\n\nDie Zustellung an die Steuerpflichtigen erfolgt in der Regel mit gewöhnlicher Post. Die Steuerverwaltung kann als Option eine Zustellung auf dem Weg der E-Rechnung anbieten. Die Bedingungen und die konkrete Abwicklung werden auf der Internetseite der kantonalen Steuerverwaltung bekannt gegeben. *****\n\n4\n\nEine Zustellung auf dem Weg der E-Rechnung erfolgt nur auf Wunsch der Steuerpflichtigen. An- und Abmeldung sind jederzeit möglich. *****\n\n5\n\nBei der Zustellung auf dem Weg der E-Rechnung werden Verfügungen ins E-Banking/Postfinance-Portal der steuerpflichtigen Person zugestellt. Gleichzeitig erfolgt eine Information über die Zustellung per E-Mail an die bei der Registrierung angegebene E-Mail-Adresse. *****\n\n6\n\nDie Nutzungsbedingungen halten fest, dass der Fristenlauf zur Erhebung eines Rechtsmittels mit der Zustellung ins E-Banking/Postfinance-Portal beginnt und dass die regelmässige Prüfung des E-Banking/Postfinance-Portals in der Verantwortung der steuerpflichtigen Person liegt. *****\n\n5a Veranlagungsverfahren für die Grundstückgewinnsteuer *****\n\n**Art. 7a *******\nMeldepflicht\n\n1\n\nDie Grundbuchämter melden der kantonalen Steuerverwaltung jeden ihnen bekannt gewordenen Tatbestand, der zu einer Besteuerung eines Grundstückgewinns Anlass geben kann.",
+    "fr": "**Art. 7**\nTaxation et notification des décisions *****\n\n1\n\nLa taxation ressortit à l'Intendance cantonale des impôts.\n\n2\n\nLes décisions et les décisions sur réclamation sont notifiées par écrit à la personne contribuable. Leur notification aux communes peut intervenir sous une autre forme (ex: sur supports de données ou par système de communication informatique).\n\n3\n\nLa notification à la personne contribuable se fait en règle générale par courrier ordinaire. L’Intendance cantonale des impôts peut, en option, proposer la notification par e-facture. Elle communique les conditions et le fonctionnement concret de ce service sur son site Internet. *****\n\n4\n\nLa notification par e-facture est réservée aux personnes contribuables qui le souhaitent. L’inscription et la désinscription à ce service sont possibles à tout moment. *****\n\n5\n\nLes décisions notifiées par e-facture sont envoyées sur le cyberportail de l’établissement financier (banque ou Postfinance) de la personne contribuable. Simultanément, celle-ci en est avisée par courriel envoyé à l’adresse de messagerie électronique communiquée lors de son inscription. *****\n\n6\n\nLes conditions d’utilisation indiquent que le délai pour saisir la voie de droit commence à courir dès la notification sur le cyberportail de l’établissement financier (banque ou Postfinance) et que la vérification régulière du cyberportail est de la responsabilité de la personne contribuable. *****\n\n5a *****\n\n**Art. 7a *******\nObligation d’annoncer\n\n1\n\nLes bureaux du registre foncier annoncent à l’Intendance cantonale des impôts chaque fait parvenu à leur connaissance pouvant donner matière à l’imposition d’un gain immobilier."
+   },
+   "item": 17,
+   "kind": "paragraph",
+   "number": "661.521.1",
+   "siblings_under_parent": {
+    "de": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4",
+     "para_5",
+     "para_6"
+    ],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4",
+     "para_5",
+     "para_6",
+     "para_5a†"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "html",
+   "actid": "be/945.1-1",
+   "canton": "BE",
+   "class": "repealed_live",
+   "ctx": "transitional_final",
+   "des": "3",
+   "dst": "fr",
+   "eid": "art_12/para_3",
+   "excerpts": {
+    "de": "**Art. 12**\nBeitritt und Austritt\n\n1\n\nDer Beitritt zur Vereinbarung oder der Austritt aus dieser ist dem Interkantonalen Organ gegenüber zu erklären, das diesen dem Bund mitteilt. Bis zum Inkrafttreten der Vereinbarung hat die Mitteilung an die Konferenz der Kantonsregierungen zu erfolgen.\n\n2\n\nDer Austritt tritt in Kraft auf Ende des dritten der Austrittserklärung folgenden Kalenderjahres.\n\n3\n\n**Art. 13**\nInkrafttreten\n\n1\n\nDiese Vereinbarung tritt in Kraft, wenn ihr 18 Kantone beigetreten sind und sie in der Amtlichen Sammlung der Bundesgesetze veröffentlicht ist; für später beigetretene Kantone tritt die Vereinbarung mit der Veröffentlichung ihres Beitritts im gleichen Organ in Kraft.\n\nVon der Konferenz der Kantonsregierungen beschlossen in Bern am 23. Oktober 1998\n\nDer Präsident: Annoni\n\nDer Sekretär: Baltensperger\n\n00-71\n\n  1. [1] Art. 3 lit. a des Bundesgesetzes vom 6. Oktober 1995 über technische Handelshemmnisse (THG), in Kraft seit 1. Juli 1996; SR 946.51\n  2. [2] Art. 3 lit. b THG\n  3. [3] Art. 3 lit. c THG\n  4. [4] Art. 4 Ziff. 5 der Bauprodukterichtlinien (Richtlinie 89/106/EWG des Rates vom 21.Dezember 1988 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten der EU über Bauprodukte; Abl. Nr. L 40 vom 12.2.1989, S. 12. Geändert durch die Richtlinie 93/68/EWG des Rates vom 22.7.1993; Abl. Nr. L 220 vom 30.8.1993, S. 1. Der Text der Richtlinie kann bei der Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern, oder beim Schweiz. Informationszentrum für technische Regeln, switec, Mühlebachstr. 54, 8008 Zürich, bezogen werden.)\n  5. [5] Protokollerklärung Nr. 2 zur Bauprodukterichtlinie",
+    "fr": "**Art. 12**\nAdhésion et dénonciation\n\n1\n\nL'adhésion au présent accord ou la dénonciation doit être déclarée à l'autorité intercantonale qui en informera la Confédération.\n\n2\n\nJusqu'à l'entrée en vigueur de l'accord, ces communications doivent être faites à la Conférence des gouvernements cantonaux.\n\n3\n\nLa dénonciation devient effective à la fin de la troisième année civile qui la suit.\n\n**Art. 13**\nEntrée en vigueur\n\n1\n\nLe présent accord entrera en vigueur dès que dix-huit cantons au moins y auront adhéré et qu'il aura été publié dans le Recueil officiel des lois fédérales; pour les cantons qui y adhèrent plus tard, l'accord entrera en vigueur avec la publication de leur adhésion dans le Recueil officiel des lois fédérales.\n\nAdopté par la Conférence des gouvernements cantonaux à Berne le 23 octobre 1998.\n\nLe président: Annoni\n\nLe secrétaire: Baltensperger\n\n00-71\n\n  1. [1] Art. 3, lit. a de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC), en vigueur depuis le 1er juillet 1996; RS 946.51\n  2. [2] Art. 3, lit. b LETC\n  3. [3] Art. 3, lit. c LETC\n  4. [4] Art. 4 (5) de la Directive sur les produits de construction (Directive 89/106/CEE relative au rapprochement des prescriptions juridiques et administratives des Etats membres de l'UE sur les produits de construction; JOCE n° L 40 du 12.2.1989, p.12, modifiée par la directive 93/68/CE du Conseil du 22.7.1993 (JOCE n° L 220 du 30.8.1993, p.1); cette directive peut être obtenue auprès de l'Office central fédéral des imprimés et du matériel, 3003 Berne ou auprès du Centre suisse d'informations pour les règles techniques (switec), Mühlebachstrasse 54, 8008 Zurich)"
+   },
+   "item": 18,
+   "kind": "paragraph",
+   "number": "945.1-1",
+   "siblings_under_parent": {
+    "de": [
+     "para_1",
+     "para_2",
+     "para_3†"
+    ],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3"
+    ]
+   },
+   "src": "de"
+  },
+  {
+   "act_class": "pdf",
+   "actid": "fr/412.1.8",
+   "canton": "FR",
+   "class": "missing",
+   "ctx": "body",
+   "des": "2",
+   "dst": "de",
+   "eid": "art_9/para_2",
+   "excerpts": {
+    "de": "Reglement fest. Im Übrigen organisiert sich die Kommission\nselbst.\n\nArt. 9       Buchführung\n1Der Kanton Waadt führt Buch über die Finanzierung des Baus\nund die damit verbundenen Kosten. Der Kanton Freiburg\nbegleicht seinen Teil auf der Grundlage einer dreimonatlichen\nAbrechnung.\n2Nach Abschluss der Arbeiten wird eine Schlussabrechnung\nerstellt und den beiden Kantonen zur Genehmigung vorgelegt.\n\nArt. 10      Erstinvestitionskosten\n\nNach Abzug der Subventionen übernimmt jeder Kanton die\nHälfte der Erstinvestitionskosten, das sind die Kosten für:\n\na) Studien und Bau der Gebäude;\n\nb) Infrastruktur und Umgebungsarbeiten;\nc) Erstausrüstung.\n\n\n\nInterkantonales Gymnasium der Region Broye – Vereinbarung   412.1.8\n\nArt. 11      Spätere Investitionskosten\nFür allfällige spätere Investitionen, das sind einmalige Ausgaben\nvon mehr als 500 000 Franken, gelten die Artikel 8, 9 und 10\ndieser Vereinbarung.\n\nArt. 12      Baurecht\n\nNach Abschluss der Arbeiten, spätestens jedoch ein Jahr nach der\ndefinitiven Abnahme des Baus, begründen die Kantone für das\nGymnasium ein unveräusserliches Baurecht, das alle Gebäude\nbetrifft. Es wird keine Gebühr erhoben.\n\n3. KAPITEL\nOrganisation der Schule\nArt. 13      Organe\nDie Organe des Gymnasiums sind:\n\na) der Aufsichtsrat;\n\nb) das Büro des Aufsichtsrats (das Büro);\n\nc) der Direktor;\n\nd) die Lehrerkonferenz;\n\ne) die Schülerversammlung;\n\nf) die Prüfungskommission;\n\ng) die beratende Kommission;\nh) die Beschwerdekommission.\n\n\n\nInterkantonales Gymnasium der Region Broye – Vereinbarung   412.1.8\n\nArt. 14      Aufsichtsrat\n             a) Zusammensetzung, Konstitution, Arbeitsweise",
+    "fr": "matière d’adjudication. Pour le surplus, elle s’organise elle-\nmême.\n\nArt. 9        Comptabilité\n1 Le canton de Vaud tient la comptabilité relative au financement\nde la construction et des frais qui y sont liés. Le canton de\nFribourg s’acquitte de sa part sur la base d’un décompte\ntrimestriel.\n2 A la fin des travaux, un décompte final est établi et soumis à\nl’approbation des deux cantons.\n\nArt. 10       Frais d’investissement initial\n\nAprès déduction des subventions, chaque canton prend à sa\ncharge la moitié des dépenses d’investissement initial, à savoir :\n\na) études et construction des bâtiments ;\n\nb) infrastructure et aménagements extérieurs ;\n\nc) équipement initial.\n\nArt. 11       Frais d’investissements ultérieurs\n\nPour les éventuels investissements ultérieurs, à savoir les\ndépenses uniques d’un montant supérieur à 500 000 francs, les\narticles 8, 9 et 10 de la présente convention sont applicables.\n\n\nGymnase intercantonal de la Broye – Convention               412.1.8\n\nArt. 12       Droit de superficie\nA l’achèvement de la construction, mais au plus tard une année\naprès la réception définitive de l’ouvrage, les deux cantons\nconstituent en faveur du Gymnase un droit de superficie,\nincessible, portant sur tous les bâtiments. Il n’est pas perçu de\nredevance.\n\nCHAPITRE 3\nOrganisation de l’établissement\nArt. 13       Organes\n\nLes organes du Gymnase sont :\na) le Conseil du Gymnase ;\n\nb) le Bureau du Conseil du Gymnase (ci-après : le Bureau) ;\n\nc) le directeur ;\n\nd) la conférence des maîtres ;\n\ne) l’assemblée des élèves ;\n\nf) le jury des examens ;\n\ng) la Commission consultative ;"
+   },
+   "item": 19,
+   "kind": "paragraph",
+   "number": "412.1.8",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1",
+     "para_2"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "pdf",
+   "actid": "fr/427.2",
+   "canton": "FR",
+   "class": "missing",
+   "ctx": "body",
+   "des": "3",
+   "dst": "de",
+   "eid": "art_13/para_3",
+   "excerpts": {
+    "de": "d) genehmigt sie die Berichterstattung der Geschäftsstelle.\n3 Die Beschlüsse gemäss Absatz 2 Bst. a–c bedürfen der Mehrheit von zwei\n\nDritteln der Konferenzmitglieder.\nArt. 13   Geschäftsstelle\n1Die Geschäftsstelle wird vom Generalsekretariat der Schweizerischen\nKonferenz der kantonalen Erziehungsdirektoren geführt.\n2 Der Geschäftsstelle obliegen insbesondere die folgenden Aufgaben:\n\na) die Liste der beitragsberechtigten Bildungsgänge zu führen,\nb) für die Erhebung der Kosten für die Bildungsgänge der höheren\n   Fachschulen gemäss Artikel 6 zu sorgen,\nc) die Geschäfte, für deren Entscheid die Konferenz der\n   Vereinbarungskantone zuständig ist, vorzubereiten,\nd) Vorschläge für die Anpassung der Beiträge auszuarbeiten und zu\n   überprüfen,\ne) Koordinationsaufgaben wahrzunehmen,\nf) Verfahrensfragen zu regeln, darunter namentlich Regelungen betreffend\n   die Rechnungslegung, die Beitragszahlung, die Termine und Stichdaten\n   festzulegen, und\ng) der Konferenz der Vereinbarungskantone jährlich Bericht zu erstatten.\n3 Die Kosten für den Vollzug dieser Vereinbarung werden durch die\nVereinbarungskantone nach Massgabe der Bevölkerungszahl getragen. Sie\nwerden ihnen jährlich in Rechnung gestellt.\nArt. 14     Streitbeilegung\n1 Auf Streitigkeiten, die sich aus der vorliegenden Vereinbarung ergeben,\n\nwird das Streitbeilegungsverfahren gemäss der Rahmenvereinbarung für die\ninterkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung,\nIRV) vom 24. Juni 2005 angewendet.\n2 Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin\n\ndas Bundesgericht gemäss Artikel 120 Absatz 1 Bst. b des Bundesgesetzes",
+    "fr": "d) approuver le rapport du secrétariat AES.\n3 Les décisions prises en vertu de l’alinéa 2 let. a à c requièrent la majorité\n\ndes deux tiers des membres de la Conférence.\nArt. 13      Secrétariat\n1 Le Secrétariat général de la Conférence suisse des directeurs cantonaux de\nl’instruction publique (CDIP) assume les fonctions de secrétariat de\nl’accord.\n2 Il s’acquitte notamment des tâches suivantes :\n\na) tenir à jour la liste des formations donnant droit à des contributions,\nb) relever le coût des filières de formation des écoles supérieures\n   conformément à l’article 6,\nc) préparer les dossiers qui seront soumis, pour décision, à la Conférence\n   des cantons signataires,\nd) élaborer ou vérifier des propositions en vue d’adapter les contributions,\ne) assurer la coordination,\nf) régler les questions de procédure, notamment définir les règles\n   concernant la présentation des comptes, le paiement des contributions,\n   les délais ainsi que les dates de référence, et\ng) informer chaque année la Conférence des cantons signataires.\n3 Les frais de secrétariat liés à l’exécution du présent accord sont à la\ncharge des cantons signataires et répartis au prorata du nombre de leurs\nhabitants. Ils leur sont facturés annuellement.\n\n\nEcoles supérieure, contributions - Accord intercantonal                427.2\n\nArt. 14      Règlement des litiges\n1 Le règlement des litiges qui pourraient survenir entre cantons signataires\n\ndans le cadre de l’application du présent accord intervient selon la\nprocédure définie dans l’accord-cadre du 24 juin 2005 pour la collaboration\nintercantonale assortie d’une compensation des charges (accord-cadre,"
+   },
+   "item": 20,
+   "kind": "paragraph",
+   "number": "427.2",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "pdf",
+   "actid": "fr/559.4",
+   "canton": "FR",
+   "class": "missing",
+   "ctx": "body",
+   "des": "1",
+   "dst": "de",
+   "eid": "art_1/para_1",
+   "excerpts": {
+    "de": "Art. 1      Gegenstand der Vereinbarung\n  Diese Vereinbarung regelt die Zusammenarbeit zwischen den Kantonen,\ndie Partei dieser Vereinbarung sind, sowie zwischen diesen Kantonen und\n\n\n\nHarmonisierung der Polizeitechnik und -informatik – Vereinbarung       559.4\n\nden beteiligten Bundesstellen im Bereich der Polizeitechnik und -informatik\n(PTI).\n  Sie regelt insbesondere die Gründung und die Arbeitsweise der\nKörperschaft «PTI Schweiz»\n    Zur PTI gehören insbesondere:\na) polizeiliche Einsatzmittel;\nb) Informatiklösungen, die insbesondere der Kommunikation sowie der\n   gemeinsamen Verwaltung und dem Austausch von Daten zur Erfüllung\n   von Polizeiaufgaben und damit verwandten öffentlichen Aufgaben\n   dienen.\n\nArt. 2        Grundsätze der Zusammenarbeit\n  Die Parteien dieser Vereinbarung streben eine Harmonisierung der PTI\nund, wo es angezeigt ist, deren gemeinsame Bereitstellung an.\n  PTI Schweiz und ihre Partner, insbesondere die Parteien dieser\nVereinbarung, sorgen für die gegenseitige Information und die gegenseitige\nAbstimmung der Tätigkeiten, insbesondere was Beschaffungstätigkeiten, die\nInformatikarchitektur, den Datenschutz und die Informationssicherheit\nbetrifft. Zu diesem Zweck sorgen sie insbesondere dafür, dass ihre Behörden\naller Stufen sowie die Organe von PTI Schweiz:\na) einander frühzeitig über laufende und über geplante Vorhaben\n   informieren;\nb) geplante und laufende Vorhaben auf ihre Relevanz für die betroffenen\n   Anwendungen und Systeme von PTI Schweiz sowie von Bund und\n   Kantonen prüfen und bei der Führung eigener Projekte die Interessen der\n   anderen Stellen berücksichtigen.",
+    "fr": "Art. 1      Objet de la convention\n1 La présente convention régit la coopération entre les cantons parties à la\nconvention, ainsi qu’entre les cantons et les organes fédéraux dans le\ndomaine de la technique et de l’informatique policières (TIP).\n2 Elle règle en particulier la fondation et le fonctionnement de la corporation\n\n«TIP Suisse».\n\n\nHarmonisation de la technique et de l’informatique policières– Convention   559.4\n\n3 Font notamment partie des TIP:\n\na) les moyens d’intervention policiers;\nb) les solutions informatiques servant en particulier la communication, la\n   gestion commune et l’échange de données dans l’exécution des tâches de\n   police et des tâches publiques connexes.\n\nArt. 2        Principes de la coopération\n1 Les parties à la présente convention œuvrent à l’harmonisation des TIP et,\n\nlorsque cela paraît indiqué, la mise à disposition commune de celles-ci.\n2 TIP Suisse et ses partenaires, notamment les parties à la présente\n\nconvention, veillent à s’informer et à coordonner mutuellement leurs\nactivités, en particulier pour ce qui concerne leurs activités de marchés\npublics, l’architecture informatique ainsi que la sûreté de l’information et la\nprotection des données. A cet effet, elles veillent en particulier à ce que leurs\nautorités, à tous les niveaux, ainsi que les organes de TIP Suisse:\na) s’informent à temps des projets en cours ou prévus;\nb) examinent les implications de tels projets pour les applications et les\n   systèmes concernés de TIP Suisse ainsi que de la Confédération et des\n   cantons et prennent en considération les intérêts des partenaires dans la"
+   },
+   "item": 21,
+   "kind": "paragraph",
+   "number": "559.4",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "pdf",
+   "actid": "fr/559.4",
+   "canton": "FR",
+   "class": "missing",
+   "ctx": "body",
+   "des": "2",
+   "dst": "de",
+   "eid": "art_1/para_2",
+   "excerpts": {
+    "de": "Art. 1      Gegenstand der Vereinbarung\n  Diese Vereinbarung regelt die Zusammenarbeit zwischen den Kantonen,\ndie Partei dieser Vereinbarung sind, sowie zwischen diesen Kantonen und\n\n\n\nHarmonisierung der Polizeitechnik und -informatik – Vereinbarung       559.4\n\nden beteiligten Bundesstellen im Bereich der Polizeitechnik und -informatik\n(PTI).\n  Sie regelt insbesondere die Gründung und die Arbeitsweise der\nKörperschaft «PTI Schweiz»\n    Zur PTI gehören insbesondere:\na) polizeiliche Einsatzmittel;\nb) Informatiklösungen, die insbesondere der Kommunikation sowie der\n   gemeinsamen Verwaltung und dem Austausch von Daten zur Erfüllung\n   von Polizeiaufgaben und damit verwandten öffentlichen Aufgaben\n   dienen.\n\nArt. 2        Grundsätze der Zusammenarbeit\n  Die Parteien dieser Vereinbarung streben eine Harmonisierung der PTI\nund, wo es angezeigt ist, deren gemeinsame Bereitstellung an.\n  PTI Schweiz und ihre Partner, insbesondere die Parteien dieser\nVereinbarung, sorgen für die gegenseitige Information und die gegenseitige\nAbstimmung der Tätigkeiten, insbesondere was Beschaffungstätigkeiten, die\nInformatikarchitektur, den Datenschutz und die Informationssicherheit\nbetrifft. Zu diesem Zweck sorgen sie insbesondere dafür, dass ihre Behörden\naller Stufen sowie die Organe von PTI Schweiz:\na) einander frühzeitig über laufende und über geplante Vorhaben\n   informieren;\nb) geplante und laufende Vorhaben auf ihre Relevanz für die betroffenen\n   Anwendungen und Systeme von PTI Schweiz sowie von Bund und\n   Kantonen prüfen und bei der Führung eigener Projekte die Interessen der\n   anderen Stellen berücksichtigen.",
+    "fr": "Art. 1      Objet de la convention\n1 La présente convention régit la coopération entre les cantons parties à la\nconvention, ainsi qu’entre les cantons et les organes fédéraux dans le\ndomaine de la technique et de l’informatique policières (TIP).\n2 Elle règle en particulier la fondation et le fonctionnement de la corporation\n\n«TIP Suisse».\n\n\nHarmonisation de la technique et de l’informatique policières– Convention   559.4\n\n3 Font notamment partie des TIP:\n\na) les moyens d’intervention policiers;\nb) les solutions informatiques servant en particulier la communication, la\n   gestion commune et l’échange de données dans l’exécution des tâches de\n   police et des tâches publiques connexes.\n\nArt. 2        Principes de la coopération\n1 Les parties à la présente convention œuvrent à l’harmonisation des TIP et,\n\nlorsque cela paraît indiqué, la mise à disposition commune de celles-ci.\n2 TIP Suisse et ses partenaires, notamment les parties à la présente\n\nconvention, veillent à s’informer et à coordonner mutuellement leurs\nactivités, en particulier pour ce qui concerne leurs activités de marchés\npublics, l’architecture informatique ainsi que la sûreté de l’information et la\nprotection des données. A cet effet, elles veillent en particulier à ce que leurs\nautorités, à tous les niveaux, ainsi que les organes de TIP Suisse:\na) s’informent à temps des projets en cours ou prévus;\nb) examinent les implications de tels projets pour les applications et les\n   systèmes concernés de TIP Suisse ainsi que de la Confédération et des\n   cantons et prennent en considération les intérêts des partenaires dans la"
+   },
+   "item": 22,
+   "kind": "paragraph",
+   "number": "559.4",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "pdf",
+   "actid": "fr/559.4",
+   "canton": "FR",
+   "class": "missing",
+   "ctx": "body",
+   "des": "3",
+   "dst": "de",
+   "eid": "art_13/para_3",
+   "excerpts": {
+    "de": "  Die Fachgruppen setzen sich aus Fachleuten zusammen. Diese werden von\nden Leistungsbezügern gestellt. Bei Bedarf können weitere Fachleute\nbeigezogen werden.\n  Die Fachgruppen vertreten die gemeinsamen Interessen der\nLeistungsbezüger und fördern die Zusammenarbeit unter diesen.\n\nArt. 13      Beschlussfassung in den Versammlungen und Ausschüssen\n  In der strategischen Versammlung entfallen auf jeden Kanton zwei\nStimmen. Die Vorsteherin oder der Vorsteher des EJPD und die Präsidentin\noder der Präsident der KSSD haben je eine Stimme. In der operativen\nVersammlung und in beiden Ausschüssen hat jedes Mitglied eine Stimme.\n  Die Versammlungen und die Ausschüsse sind beschlussfähig, wenn\nmindestens die Hälfte der Stimmen vertreten ist.\n  Sachentscheide der Versammlungen und der Ausschüsse bedürfen der\nMehrheit der Stimmen der anwesenden stimmberechtigten Mitglieder. Bei\nStimmengleichheit entscheidet die Präsidentin oder der Präsident.\n  Ein Sachentscheid der strategischen Versammlung kommt nicht zustande,\nwenn ihn das EJPD ablehnt.\n  Bei Entscheiden der Versammlungen über ein Produkt sind nach dem\nfolgenden Zeitpunkt nur diejenigen Mitglieder stimmberechtigt, deren\nGemeinwesen sich am Produkt beteiligen:\na) bei Produkten von nationaler und strategischer Bedeutung: nach der\n   Verabschiedung des Projektauftrags;\nb) bei den übrigen Produkten: nach dem Abschluss der Vorstudien.\n  An der Beschlussfassung über Produkte, an denen der Bund sich nicht\nbeteiligt, nehmen seine Vertreterinnen und Vertreter in allen Organen nur\nmit beratender Stimme teil, und das EJPD kann einen Entscheid nicht nach",
+    "fr": "Harmonisation de la technique et de l’informatique policières– Convention   559.4\n\n4 Les groupes spécialisés représentent les intérêts collectifs des bénéficiaires\n\nde prestation et encouragent la coopération entre ceux-ci.\n\nArt. 13     Décisions des assemblées et des comités\n1 Dans l’assemblée stratégique, chaque canton dispose de deux voix. Le chef\n\ndu DFJP et le président de la CDSVS disposent chacun d’une voix. Chaque\nmembre dispose d’une voix à l’assemblée opérationnelle et dans les deux\ncomités.\n2 Le quorum des assemblées et comités est atteint si au moins la moitié des\n\nvoix est représentée.\n3 Les décisions des assemblées et des comités requièrent la majorité des voix\ndes membres présents ayant le droit de vote. En cas d’égalité des voix, celle\ndu Président est prépondérante.\n4 Une décision de l’assemblée stratégique n’aboutit pas si le DFJP la rejette.\n\n5 Lorsque les assemblées votent sur un produit, seuls les membres dont les\n\ncollectivités participent au produit en question ont un droit de vote après le\nmoment suivant:\na) pour les produits d’importance nationale et stratégique: après l’adoption\n    du mandat de projet;\nb) pour les autres produits: après l’achèvement des études préliminaires.\n6 Lorsqu’une décision est prise en relation avec des produits auxquels la\n\nConfédération ne participe pas, ses représentants ont uniquement une voix\nconsultative dans chaque organe et le DFJP ne peut rejeter cette décision en\nvertu de l’al. 4.\n7 Lors   des élections, l’organe de décision pourvoit chaque siège\nindividuellement et le candidat qui obtient le plus de voix est élu. Un"
+   },
+   "item": 23,
+   "kind": "paragraph",
+   "number": "559.4",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4",
+     "para_5",
+     "para_6",
+     "para_7",
+     "para_8",
+     "para_9"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "pdf",
+   "actid": "fr/559.4",
+   "canton": "FR",
+   "class": "missing",
+   "ctx": "body",
+   "des": "5",
+   "dst": "de",
+   "eid": "art_13/para_5",
+   "excerpts": {
+    "de": "  Die Fachgruppen setzen sich aus Fachleuten zusammen. Diese werden von\nden Leistungsbezügern gestellt. Bei Bedarf können weitere Fachleute\nbeigezogen werden.\n  Die Fachgruppen vertreten die gemeinsamen Interessen der\nLeistungsbezüger und fördern die Zusammenarbeit unter diesen.\n\nArt. 13      Beschlussfassung in den Versammlungen und Ausschüssen\n  In der strategischen Versammlung entfallen auf jeden Kanton zwei\nStimmen. Die Vorsteherin oder der Vorsteher des EJPD und die Präsidentin\noder der Präsident der KSSD haben je eine Stimme. In der operativen\nVersammlung und in beiden Ausschüssen hat jedes Mitglied eine Stimme.\n  Die Versammlungen und die Ausschüsse sind beschlussfähig, wenn\nmindestens die Hälfte der Stimmen vertreten ist.\n  Sachentscheide der Versammlungen und der Ausschüsse bedürfen der\nMehrheit der Stimmen der anwesenden stimmberechtigten Mitglieder. Bei\nStimmengleichheit entscheidet die Präsidentin oder der Präsident.\n  Ein Sachentscheid der strategischen Versammlung kommt nicht zustande,\nwenn ihn das EJPD ablehnt.\n  Bei Entscheiden der Versammlungen über ein Produkt sind nach dem\nfolgenden Zeitpunkt nur diejenigen Mitglieder stimmberechtigt, deren\nGemeinwesen sich am Produkt beteiligen:\na) bei Produkten von nationaler und strategischer Bedeutung: nach der\n   Verabschiedung des Projektauftrags;\nb) bei den übrigen Produkten: nach dem Abschluss der Vorstudien.\n  An der Beschlussfassung über Produkte, an denen der Bund sich nicht\nbeteiligt, nehmen seine Vertreterinnen und Vertreter in allen Organen nur\nmit beratender Stimme teil, und das EJPD kann einen Entscheid nicht nach",
+    "fr": "Harmonisation de la technique et de l’informatique policières– Convention   559.4\n\n4 Les groupes spécialisés représentent les intérêts collectifs des bénéficiaires\n\nde prestation et encouragent la coopération entre ceux-ci.\n\nArt. 13     Décisions des assemblées et des comités\n1 Dans l’assemblée stratégique, chaque canton dispose de deux voix. Le chef\n\ndu DFJP et le président de la CDSVS disposent chacun d’une voix. Chaque\nmembre dispose d’une voix à l’assemblée opérationnelle et dans les deux\ncomités.\n2 Le quorum des assemblées et comités est atteint si au moins la moitié des\n\nvoix est représentée.\n3 Les décisions des assemblées et des comités requièrent la majorité des voix\ndes membres présents ayant le droit de vote. En cas d’égalité des voix, celle\ndu Président est prépondérante.\n4 Une décision de l’assemblée stratégique n’aboutit pas si le DFJP la rejette.\n\n5 Lorsque les assemblées votent sur un produit, seuls les membres dont les\n\ncollectivités participent au produit en question ont un droit de vote après le\nmoment suivant:\na) pour les produits d’importance nationale et stratégique: après l’adoption\n    du mandat de projet;\nb) pour les autres produits: après l’achèvement des études préliminaires.\n6 Lorsqu’une décision est prise en relation avec des produits auxquels la\n\nConfédération ne participe pas, ses représentants ont uniquement une voix\nconsultative dans chaque organe et le DFJP ne peut rejeter cette décision en\nvertu de l’al. 4.\n7 Lors   des élections, l’organe de décision pourvoit chaque siège\nindividuellement et le candidat qui obtient le plus de voix est élu. Un"
+   },
+   "item": 24,
+   "kind": "paragraph",
+   "number": "559.4",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4",
+     "para_5",
+     "para_6",
+     "para_7",
+     "para_8",
+     "para_9"
+    ]
+   },
+   "src": "fr"
+  },
+  {
+   "act_class": "pdf",
+   "actid": "fr/559.4",
+   "canton": "FR",
+   "class": "missing",
+   "ctx": "body",
+   "des": "6",
+   "dst": "de",
+   "eid": "art_13/para_6",
+   "excerpts": {
+    "de": "  Die Fachgruppen setzen sich aus Fachleuten zusammen. Diese werden von\nden Leistungsbezügern gestellt. Bei Bedarf können weitere Fachleute\nbeigezogen werden.\n  Die Fachgruppen vertreten die gemeinsamen Interessen der\nLeistungsbezüger und fördern die Zusammenarbeit unter diesen.\n\nArt. 13      Beschlussfassung in den Versammlungen und Ausschüssen\n  In der strategischen Versammlung entfallen auf jeden Kanton zwei\nStimmen. Die Vorsteherin oder der Vorsteher des EJPD und die Präsidentin\noder der Präsident der KSSD haben je eine Stimme. In der operativen\nVersammlung und in beiden Ausschüssen hat jedes Mitglied eine Stimme.\n  Die Versammlungen und die Ausschüsse sind beschlussfähig, wenn\nmindestens die Hälfte der Stimmen vertreten ist.\n  Sachentscheide der Versammlungen und der Ausschüsse bedürfen der\nMehrheit der Stimmen der anwesenden stimmberechtigten Mitglieder. Bei\nStimmengleichheit entscheidet die Präsidentin oder der Präsident.\n  Ein Sachentscheid der strategischen Versammlung kommt nicht zustande,\nwenn ihn das EJPD ablehnt.\n  Bei Entscheiden der Versammlungen über ein Produkt sind nach dem\nfolgenden Zeitpunkt nur diejenigen Mitglieder stimmberechtigt, deren\nGemeinwesen sich am Produkt beteiligen:\na) bei Produkten von nationaler und strategischer Bedeutung: nach der\n   Verabschiedung des Projektauftrags;\nb) bei den übrigen Produkten: nach dem Abschluss der Vorstudien.\n  An der Beschlussfassung über Produkte, an denen der Bund sich nicht\nbeteiligt, nehmen seine Vertreterinnen und Vertreter in allen Organen nur\nmit beratender Stimme teil, und das EJPD kann einen Entscheid nicht nach",
+    "fr": "Harmonisation de la technique et de l’informatique policières– Convention   559.4\n\n4 Les groupes spécialisés représentent les intérêts collectifs des bénéficiaires\n\nde prestation et encouragent la coopération entre ceux-ci.\n\nArt. 13     Décisions des assemblées et des comités\n1 Dans l’assemblée stratégique, chaque canton dispose de deux voix. Le chef\n\ndu DFJP et le président de la CDSVS disposent chacun d’une voix. Chaque\nmembre dispose d’une voix à l’assemblée opérationnelle et dans les deux\ncomités.\n2 Le quorum des assemblées et comités est atteint si au moins la moitié des\n\nvoix est représentée.\n3 Les décisions des assemblées et des comités requièrent la majorité des voix\ndes membres présents ayant le droit de vote. En cas d’égalité des voix, celle\ndu Président est prépondérante.\n4 Une décision de l’assemblée stratégique n’aboutit pas si le DFJP la rejette.\n\n5 Lorsque les assemblées votent sur un produit, seuls les membres dont les\n\ncollectivités participent au produit en question ont un droit de vote après le\nmoment suivant:\na) pour les produits d’importance nationale et stratégique: après l’adoption\n    du mandat de projet;\nb) pour les autres produits: après l’achèvement des études préliminaires.\n6 Lorsqu’une décision est prise en relation avec des produits auxquels la\n\nConfédération ne participe pas, ses représentants ont uniquement une voix\nconsultative dans chaque organe et le DFJP ne peut rejeter cette décision en\nvertu de l’al. 4.\n7 Lors   des élections, l’organe de décision pourvoit chaque siège\nindividuellement et le candidat qui obtient le plus de voix est élu. Un"
+   },
+   "item": 25,
+   "kind": "paragraph",
+   "number": "559.4",
+   "siblings_under_parent": {
+    "de": [],
+    "fr": [
+     "para_1",
+     "para_2",
+     "para_3",
+     "para_4",
+     "para_5",
+     "para_6",
+     "para_7",
+     "para_8",
+     "para_9"
+    ]
+   },
+   "src": "fr"
+  }
+ ]
+}
