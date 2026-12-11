@@ -42,10 +42,16 @@ def main():
     for r in csv.DictReader(gzip.open(RES / "findings.csv.gz", "rt")):
         if r["kind"] == "article_gap":
             key = (r["canton"], r["lang"], r["number"], r["kind"], r["where"], r["from"], r["to"])
+            src = r.get("source", "arfa")
+            if src == "arfa":
+                v = verdict.get(key, "not_sampled")
+                page = pf.page_url(r["canton"], r["lang"], r["number"]) if r["canton"] in pf.HOSTS else ""
+            elif src == "ne-rendering":
+                v, page = "portal_unreachable", ""
+            else:
+                v, page = "read_from_official", r.get("page", "")
             gaps[r["canton"]].append({"lang": r["lang"], "number": r["number"], "from": int(r["from"]),
-                                      "to": int(r["to"]), "portal": verdict.get(key, "not_sampled"),
-                                      "portal_page": pf.page_url(r["canton"], r["lang"], r["number"])
-                                      if r["canton"] in pf.HOSTS else ""})
+                                      "to": int(r["to"]), "portal": v, "portal_page": page})
             acts_gap[r["canton"]].add(r["number"])
     out = {"threshold": THRESHOLD, "kinds": kinds, "cantons": {}}
     for ct in ALL:
@@ -55,8 +61,9 @@ def main():
             continue
         acts = max(v.get("acts", 0) for v in langs.values())
         n_gap = len(acts_gap[ct])
+        srcs = sorted({summ.get("sources", {}).get(f"{ct}/{l}", "arfa") for l in langs})
         out["cantons"][ct] = {
-            "status": "checked", "languages": sorted(langs), "acts_checked": acts,
+            "status": "checked", "source": srcs[0] if len(srcs) == 1 else "mixed", "languages": sorted(langs), "acts_checked": acts,
             "acts_with_article_gap": n_gap,
             "article_gap_per_100_acts": round(100 * n_gap / acts, 2) if acts else None,
             "by_language": {l: {k: v.get(k, 0) for k in ("acts", "articles", "acts_with_findings", "article_gap",

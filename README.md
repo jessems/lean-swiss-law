@@ -151,16 +151,45 @@ Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted 
 
 ### Numbering consistency (all cantons, one language at a time)
 
-A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **10,701** act versions in **14** cantons were checked. **12** cantons cannot be checked yet: in the primary source their text is read from PDFs, or its format is not read yet.
+A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **16,882** act versions in **23** cantons were checked. Where the third-party rendering has no structured text, the act is read directly from the canton's official portal: one reader per publication system (`tools/official_reader.py`), with GET requests only, robots.txt respected (including Geneva's 5-second crawl delay), at most 1 request per second per host, and every response cached. **3** cantons cannot be checked. Zurich and Jura publish their consolidated texts only as PDF. Schwyz's website asks AI crawlers not to fetch it, so it was not crawled.
+
+| Canton | Read from | Acts checked | Acts with an article-numbering gap |
+|---|---|---:|---:|
+| AG | benjamin-arfa/swiss-law rendering (portal-checked sample) | 401 | 1 |
+| AI | official portal (LexWork) | 389 | 2 |
+| AR | benjamin-arfa/swiss-law rendering (portal-checked sample) | 266 | 0 |
+| BE | benjamin-arfa/swiss-law rendering (portal-checked sample) | 720 | 0 |
+| BL | benjamin-arfa/swiss-law rendering (portal-checked sample) | 859 | 7 |
+| BS | benjamin-arfa/swiss-law rendering (portal-checked sample) | 1,065 | 2 |
+| FR | benjamin-arfa/swiss-law rendering (portal-checked sample) | 707 | 0 |
+| GE | official portal (silgeneve.ch) | 831 | 4 |
+| GL | benjamin-arfa/swiss-law rendering (portal-checked sample) | 470 | 0 |
+| GR | benjamin-arfa/swiss-law rendering (portal-checked sample) | 361 | 0 |
+| JU | not checkable: official consolidated text is published as PDF only | – | – |
+| LU | benjamin-arfa/swiss-law rendering (portal-checked sample) | 583 | 0 |
+| NE | benjamin-arfa/swiss-law only (portal unreachable): unverified | 793 | 56 |
+| NW | official portal (LexWork) | 377 | 0 |
+| OW | official portal (LexWork) | 390 | 1 |
+| SG | benjamin-arfa/swiss-law rendering (portal-checked sample) | 719 | 3 |
+| SH | official portal (LexWork) | 429 | 1 |
+| SO | benjamin-arfa/swiss-law rendering (portal-checked sample) | 416 | 1 |
+| SZ | not checkable: the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled | – | – |
+| TG | benjamin-arfa/swiss-law rendering (portal-checked sample) | 456 | 2 |
+| TI | official portal (Raccolta delle leggi) | 611 | 8 |
+| UR | official portal (LexWork) | 373 | 2 |
+| VD | official portal (BLV) | 1,988 | 14 |
+| VS | benjamin-arfa/swiss-law rendering (portal-checked sample) | 680 | 2 |
+| ZG | benjamin-arfa/swiss-law rendering (portal-checked sample) | 628 | 3 |
+| ZH | not checkable: official consolidated text is published as PDF only | – | – |
 
 | Check | Listed (kernel-checked) | Judged on the official portals | Same in the official text | Rendering only | Precision | 95 % interval | Published as |
 |---|---:|---:|---:|---:|---:|---:|---|
 | Article numbers skip (Art. 11 → Art. 14) | 25 | 24 | 22 | 2 | 91.7 % | 74.2–97.7 % | findings |
 | Paragraph numbers skip (1, 2, 4) | 42 | 29 | 22 | 7 | 75.9 % | 57.9–87.8 % | unverified candidates |
-| List letters or numbers skip (a, b, d) | 197 | 30 | 23 | 7 | 76.7 % | 59.1–88.2 % | unverified candidates |
+| List letters or numbers skip (a, b, d) | 196 | 30 | 22 | 8 | 73.3 % | 55.6–85.8 % | unverified candidates |
 | Article order breaks | 3 | 3 | 2 | 1 | 66.7 % | 20.8–93.9 % | unverified candidates |
 
-"Same in the official text" means the canton's official structured text on its portal shows the same jump. A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
+The precision below is for the cantons read from the rendering; "same in the official text" means the canton's official structured text on its portal shows the same jump. Cantons read from their official portal show the official text itself; the readers were checked by hand on samples, and every reading rule that a sample showed to be wrong was fixed (CORRECTIONS.md). A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
 
 ### Version drift between the two renderings
 

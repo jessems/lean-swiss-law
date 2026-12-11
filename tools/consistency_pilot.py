@@ -60,8 +60,8 @@ def structured(fm, text):
     return bool(re.search(r"^\*\*(Art\.|Article|Articolo|§)", text, re.M))
 
 
-DESIG = re.compile(r"^\**\s*(?:§|Art\.?|Article|Articolo|Artikel)\s*(\d+)([a-z]*)(?:\s*(?:–|bis zu|à|-)\s*(\d+)[a-z]*)?\b", re.I)
-PARA_RANGE = re.compile(r"^(\d+)[a-z]?\s*[–-]\s*(\d+)[a-z]?\s*(?:\*+)?\s*$")
+DESIG = re.compile(r"^\**\s*(?:§|Art\.?|Article|Articolo|Artikel)\s*(\d+)([a-z]*)(?:\s*(?:–|−|bis zu|à|-)\s*(\d+)[a-z]*)?\b", re.I)
+PARA_RANGE = re.compile(r"^(\d+)[a-z]?\s*[–−-]\s*(\d+)[a-z]?\s*(?:\*+)?\s*$")
 
 
 def check_act(nodes, anomalies, lines):

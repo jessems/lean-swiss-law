@@ -9,6 +9,15 @@
    "paragraph_gap": 2,
    "pdf_derived_skipped": 60
   },
+  "AI/de": {
+   "acts": 389,
+   "acts_with_findings": 6,
+   "article_gap": 2,
+   "articles": 6211,
+   "label_gap": 3,
+   "paragraph_gap": 1,
+   "skipped_no_structured_text": 7
+  },
   "AR/de": {
    "acts": 266,
    "acts_with_findings": 9,
@@ -60,6 +69,17 @@
    "paragraph_gap": 1,
    "pdf_derived_skipped": 92
   },
+  "GE/fr": {
+   "acts": 831,
+   "acts_with_findings": 64,
+   "article_gap": 6,
+   "article_order": 3,
+   "articles": 21817,
+   "label_gap": 21,
+   "paragraph_gap": 91,
+   "skipped_no_articles": 29,
+   "skipped_not_fetched": 5
+  },
   "GL/de": {
    "acts": 470,
    "acts_with_findings": 12,
@@ -77,9 +97,9 @@
   },
   "GR/it": {
    "acts": 361,
-   "acts_with_findings": 2,
+   "acts_with_findings": 1,
    "articles": 8785,
-   "label_gap": 3,
+   "label_gap": 2,
    "pdf_derived_skipped": 50
   },
   "LU/de": {
@@ -91,6 +111,35 @@
    "paragraph_gap": 5,
    "pdf_derived_skipped": 38
   },
+  "NE/fr": {
+   "acts": 793,
+   "acts_with_findings": 134,
+   "article_gap": 81,
+   "article_order": 31,
+   "articles": 18908,
+   "label_gap": 38,
+   "label_order": 15,
+   "paragraph_gap": 56,
+   "paragraph_order": 15,
+   "skipped_no_articles": 17
+  },
+  "NW/de": {
+   "acts": 377,
+   "acts_with_findings": 7,
+   "articles": 10221,
+   "label_gap": 6,
+   "paragraph_gap": 1,
+   "skipped_no_structured_text": 2
+  },
+  "OW/de": {
+   "acts": 390,
+   "acts_with_findings": 13,
+   "article_gap": 1,
+   "articles": 7098,
+   "label_gap": 11,
+   "paragraph_gap": 2,
+   "skipped_no_structured_text": 121
+  },
   "SG/de": {
    "acts": 719,
    "acts_with_findings": 7,
@@ -99,6 +148,14 @@
    "label_gap": 3,
    "paragraph_gap": 1,
    "pdf_derived_skipped": 10
+  },
+  "SH/de": {
+   "acts": 429,
+   "acts_with_findings": 13,
+   "article_gap": 1,
+   "articles": 8764,
+   "label_gap": 10,
+   "paragraph_gap": 3
   },
   "SO/de": {
    "acts": 416,
@@ -117,6 +174,37 @@
    "label_gap": 6,
    "paragraph_gap": 5,
    "pdf_derived_skipped": 1
+  },
+  "TI/it": {
+   "acts": 611,
+   "acts_with_findings": 51,
+   "article_gap": 9,
+   "article_order": 14,
+   "articles": 15818,
+   "label_gap": 8,
+   "label_order": 15,
+   "paragraph_gap": 39,
+   "paragraph_order": 11,
+   "skipped_no_articles": 12
+  },
+  "UR/de": {
+   "acts": 373,
+   "acts_with_findings": 6,
+   "article_gap": 2,
+   "articles": 7658,
+   "label_gap": 2,
+   "paragraph_gap": 3
+  },
+  "VD/fr": {
+   "acts": 1988,
+   "acts_with_findings": 18,
+   "article_gap": 14,
+   "article_order": 2,
+   "articles": 25468,
+   "label_order": 1,
+   "paragraph_gap": 1,
+   "skipped_no_articles": 3,
+   "skipped_not_fetched_or_not_in_force": 4
   },
   "VS/de": {
    "acts": 680,
@@ -146,19 +234,39 @@
   }
  },
  "not_checkable": {
-  "AI": "PDF-derived text only in the source",
-  "GE": "format not read yet",
-  "JU": "PDF-derived text only in the source",
-  "NE": "format not read yet",
-  "NW": "PDF-derived text only in the source",
-  "OW": "PDF-derived text only in the source",
-  "SH": "PDF-derived text only in the source",
-  "SZ": "PDF-derived text only in the source",
-  "TI": "PDF-derived text only in the source",
-  "UR": "PDF-derived text only in the source",
-  "VD": "PDF-derived text only in the source",
-  "ZH": "format not read yet"
+  "JU": "official consolidated text is published as PDF only",
+  "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
+  "ZH": "official consolidated text is published as PDF only"
  },
- "theorems": 10701,
- "total_findings": 267
+ "sources": {
+  "AG/de": "arfa",
+  "AI/de": "lexwork",
+  "AR/de": "arfa",
+  "BE/de": "arfa",
+  "BE/fr": "arfa",
+  "BL/de": "arfa",
+  "BS/de": "arfa",
+  "FR/de": "arfa",
+  "FR/fr": "arfa",
+  "GE/fr": "ge-html",
+  "GL/de": "arfa",
+  "GR/de": "arfa",
+  "GR/it": "arfa",
+  "LU/de": "arfa",
+  "NE/fr": "ne-rendering",
+  "NW/de": "lexwork",
+  "OW/de": "lexwork",
+  "SG/de": "arfa",
+  "SH/de": "lexwork",
+  "SO/de": "arfa",
+  "TG/de": "arfa",
+  "TI/it": "ti-html",
+  "UR/de": "lexwork",
+  "VD/fr": "vd-akn",
+  "VS/de": "arfa",
+  "VS/fr": "arfa",
+  "ZG/de": "arfa"
+ },
+ "theorems": 16882,
+ "total_findings": 785
 }

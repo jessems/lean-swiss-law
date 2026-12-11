@@ -44,17 +44,16 @@ import parse_md_arfa as P  # noqa: E402
 LEAN = ROOT / "ChLaw" / "Consistency"
 RES = ROOT / "results" / "cantons" / "consistency"
 POS = "abcdefghiklmnopqrstuvwxyz"  # j is skipped in Swiss drafting
+POS_IT = "abcdefghilmnopqrstuvz"      # Italian drafting also skips k (and w, x, y)
 # Cantons whose structured text the parser reads (pilot: NE, ZH, GE formats are not read yet)
 READABLE = ["be", "lu", "gl", "zg", "fr", "so", "bs", "bl", "ar", "sg", "gr", "ag", "tg", "vs"]
-NOT_READABLE = {"ne": "format not read yet", "zh": "format not read yet", "ge": "format not read yet"}
-PDF_ONLY = ["ur", "sz", "ow", "nw", "sh", "ai", "ti", "vd", "ju"]
 
 
 def jumps(seq):
     return [(a, b) for a, b in zip(seq, seq[1:]) if b != a + 1]
 
 
-def sequences(nodes, lines):
+def sequences(nodes, lines, lang="de"):
     seq = sorted((n for n in nodes if n.get("ctx") != "annex"), key=lambda n: n.get("order", 0))
     present, compound = set(), False
     for raw in lines:
@@ -64,7 +63,7 @@ def sequences(nodes, lines):
         a = int(m.group(1))
         present.add(a)
         if m.group(3):
-            if "–" in raw or " à " in raw or "bis zu" in raw:
+            if "–" in raw or "−" in raw or " à " in raw or "bis zu" in raw:
                 present.update(range(a, int(m.group(3)) + 1))
             else:
                 compound = True
@@ -117,10 +116,11 @@ def sequences(nodes, lines):
                         cov.update(range(int(m.group(1)), int(m.group(2)) + 1))
                 paras.append((parent, sorted(x for x in cov if 1 <= x <= max(nums))))
         labels = [k["eid"].rsplit("/", 1)[1][4:] for k in ks if k["eid"].rsplit("/", 1)[1].startswith("let_")]
-        plain = [x for x in labels if len(x) == 1 and x in POS]
-        if (len(plain) >= 2 and plain == sorted(plain, key=POS.index) and plain[0] == "a"
+        pos = POS_IT if lang == "it" else POS
+        plain = [x for x in labels if len(x) == 1 and x in pos]
+        if (len(plain) >= 2 and plain == sorted(plain, key=pos.index) and plain[0] == "a"
                 and len(plain) == len([x for x in labels if x.isalpha()])):
-            lets.append((parent, [POS.index(x) + 1 for x in plain]))
+            lets.append((parent, [pos.index(x) + 1 for x in plain]))
         digits = [int(x) for x in labels if x.isdigit()]
         if len(digits) >= 2 and digits == sorted(digits) and digits[0] == 1:
             lets.append((parent + "#n", digits))
@@ -152,75 +152,112 @@ def ident(number):
     return "x_" + re.sub(r"[^A-Za-z0-9]", lambda m: "_" if m.group(0) == "." else f"_{ord(m.group(0)):x}_", number)
 
 
+OFFICIAL_SEQ = ROOT / ".cache" / "official" / "sequences"
+SOURCE_LABEL = {"arfa": "benjamin-arfa/swiss-law (structured rendering)",
+                "lexwork": "official portal (LexWork structured text)",
+                "ti-html": "official portal (Raccolta delle leggi, HTML)",
+                "ge-html": "official portal (silgeneve.ch, HTML)",
+                "vd-akn": "official portal (BLV, Akoma Ntoso HTML)",
+                "ne-rendering": "benjamin-arfa/swiss-law (copied from rsn.ne.ch; portal unreachable)"}
+NOT_CHECKABLE = {"ZH": "official consolidated text is published as PDF only",
+                 "JU": "official consolidated text is published as PDF only",
+                 "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}
+
+
+def arfa_entries(ct, lang):
+    c, entries = Counter(), []
+    for p in CP.files(ct, lang):
+        text, _ = P.read_file(p)
+        fm, _, _ = P.split_front_matter(text)
+        if str(fm.get("is_active")).lower() == "false":
+            continue
+        if not CP.structured(fm, text):
+            c["pdf_derived_skipped"] += 1
+            continue
+        try:
+            fm, _, nodes, _ = P.parse_file(p, ct, lang, p.stem, "structured")
+        except Exception:  # noqa: BLE001
+            c["parse_error"] += 1
+            continue
+        number = str(p.relative_to(CP.ARFA / ct / lang).with_suffix(""))
+        arts, paras, lets = sequences(nodes, text.splitlines(), lang)
+        entries.append((number, arts, paras, lets, ""))
+    return c, entries
+
+
+def official_entries(path):
+    d = json.loads(path.read_text())
+    c = Counter({f"skipped_{k}": v for k, v in d.get("skipped", {}).items()})
+    entries = [(a["number"], a["arts"], [tuple(x) for x in a["paras"]], [tuple(x) for x in a["lets"]], a.get("page", ""))
+               for a in sorted(d["acts"], key=lambda a: a["number"])]
+    return d["canton"], d["lang"], d["reader"], c, entries
+
+
 def main():
     LEAN.joinpath("D").mkdir(parents=True, exist_ok=True)
     LEAN.joinpath("C").mkdir(parents=True, exist_ok=True)
     RES.mkdir(parents=True, exist_ok=True)
     rows, acts_rows, mods = [], [], []
-    summ = {"cantons": {}, "not_checkable": {}}
+    summ = {"cantons": {}, "not_checkable": {}, "sources": {}}
+
+    def emit(CT, lang, source, c, entries):
+        mod = f"{CT}_{lang}"
+        mods.append(mod)
+        names = {}
+        dl = [f"import ChLaw.Consistency.Basic\n\n/-! GENERATED by `python3 -I tools/consistency_build.py` -- do not edit.\n"
+              f"Numbering sequences of the acts in force of {CT} ({lang}), as read from\n{SOURCE_LABEL[source]}. -/\n\n"
+              f"set_option maxRecDepth 100000\n\nnamespace ChLaw.Consistency.D.{mod}\nopen ChLaw.Consistency\n"]
+        cl = [f"import ChLaw.Consistency.D.{mod}\n\n/-! GENERATED by `python3 -I tools/consistency_build.py` -- do not edit. -/\n\n"
+              f"set_option maxRecDepth 100000\n\nnamespace ChLaw.Consistency.C.{mod}\nopen ChLaw.Consistency\n"]
+        for number, arts, paras, lets, page in entries:
+            fs = findings(arts, paras, lets)
+            c["acts"] += 1
+            c["articles"] += len(arts)
+            c["acts_with_findings"] += bool(fs)
+            for eid, a, b in fs:
+                kind = ("article" if eid == "" else "label" if ("/" in eid or eid.endswith("#n")) else "paragraph")
+                kind_full = f"{kind}_{'gap' if b > a + 1 else 'order'}"
+                c[kind_full] += 1
+                rows.append([CT, lang, number, kind_full, eid.replace("#n", ""), a, b, P.slug_of(number), source, page])
+            acts_rows.append([CT, lang, number, len(arts), len(paras), len(lets), len(fs), source])
+            nm = ident(number)
+            assert nm not in names, (CT, lang, number)
+            names[nm] = number
+            dl.append(f"/-- {CT} {number} -/\ndef {nm} : Nums := ⟨{lean_nats(arts)}, {lean_pairs(paras)}, {lean_pairs(lets)}⟩")
+            claim = "[" + ", ".join(f"({lean_str(e)}, {a}, {b})" for e, a, b in fs) + "]"
+            cl.append(f"theorem {nm}_ok : check D.{mod}.{nm} = {claim} := by decide +kernel")
+        dl.append(f"\nend ChLaw.Consistency.D.{mod}\n")
+        cl.append(f"\nend ChLaw.Consistency.C.{mod}\n")
+        (LEAN / "D" / f"{mod}.lean").write_text("\n".join(dl))
+        (LEAN / "C" / f"{mod}.lean").write_text("\n".join(cl))
+        summ["cantons"][f"{CT}/{lang}"] = dict(sorted(c.items()))
+        summ["sources"][f"{CT}/{lang}"] = source
+        print(CT, lang, source, dict(sorted(c.items())), flush=True)
+
     for ct in READABLE:
         for lang in CP.LANGS[ct]:
-            c = Counter()
-            entries = []
-            for p in CP.files(ct, lang):
-                text, _ = P.read_file(p)
-                fm, _, _ = P.split_front_matter(text)
-                if str(fm.get("is_active")).lower() == "false":
-                    continue
-                if not CP.structured(fm, text):
-                    c["pdf_derived_skipped"] += 1
-                    continue
-                try:
-                    fm, _, nodes, _ = P.parse_file(p, ct, lang, p.stem, "structured")
-                except Exception:  # noqa: BLE001
-                    c["parse_error"] += 1
-                    continue
-                number = str(p.relative_to(CP.ARFA / ct / lang).with_suffix(""))
-                arts, paras, lets = sequences(nodes, text.splitlines())
-                fs = findings(arts, paras, lets)
-                c["acts"] += 1
-                c["articles"] += len(arts)
-                c["acts_with_findings"] += bool(fs)
-                for eid, a, b in fs:
-                    kind = ("article" if eid == "" else "label" if ("/" in eid or eid.endswith("#n")) else "paragraph")
-                    kind_full = f"{kind}_{'gap' if b > a + 1 else 'order'}"
-                    c[kind_full] += 1
-                    rows.append([ct.upper(), lang, number, kind_full, eid.replace("#n", ""), a, b,
-                                 f"{P.slug_of(number)}"])
-                acts_rows.append([ct.upper(), lang, number, len(arts), len(paras), len(lets), len(fs)])
-                entries.append((number, arts, paras, lets, fs))
-            mod = f"{ct.upper()}_{lang}"
-            mods.append(mod)
-            names = {}
-            dl = [f"import ChLaw.Consistency.Basic\n\n/-! GENERATED by `python3 -I tools/consistency_build.py` -- do not edit.\n"
-                  f"Numbering sequences of the acts in force of {ct.upper()} ({lang}), as read from\nbenjamin-arfa/swiss-law. -/\n\n"
-                  f"set_option maxRecDepth 100000\n\nnamespace ChLaw.Consistency.D.{mod}\nopen ChLaw.Consistency\n"]
-            cl = [f"import ChLaw.Consistency.D.{mod}\n\n/-! GENERATED by `python3 -I tools/consistency_build.py` -- do not edit. -/\n\n"
-                  f"set_option maxRecDepth 100000\n\nnamespace ChLaw.Consistency.C.{mod}\nopen ChLaw.Consistency\n"]
-            for number, arts, paras, lets, fs in entries:
-                nm = ident(number)
-                assert nm not in names, (ct, lang, number)
-                names[nm] = number
-                dl.append(f"/-- {ct.upper()} {number} -/\ndef {nm} : Nums := ⟨{lean_nats(arts)}, {lean_pairs(paras)}, {lean_pairs(lets)}⟩")
-                claim = "[" + ", ".join(f"({lean_str(e)}, {a}, {b})" for e, a, b in fs) + "]"
-                cl.append(f"theorem {nm}_ok : check D.{mod}.{nm} = {claim} := by decide +kernel")
-            dl.append(f"\nend ChLaw.Consistency.D.{mod}\n")
-            cl.append(f"\nend ChLaw.Consistency.C.{mod}\n")
-            (LEAN / "D" / f"{mod}.lean").write_text("\n".join(dl))
-            (LEAN / "C" / f"{mod}.lean").write_text("\n".join(cl))
-            summ["cantons"][f"{ct.upper()}/{lang}"] = dict(sorted(c.items()))
-            print(ct, lang, dict(sorted(c.items())), flush=True)
-    for ct, why in NOT_READABLE.items():
-        summ["not_checkable"][ct.upper()] = why
-    for ct in PDF_ONLY:
-        summ["not_checkable"][ct.upper()] = "PDF-derived text only in the source"
+            c, entries = arfa_entries(ct, lang)
+            emit(ct.upper(), lang, "arfa", c, entries)
+    for path in sorted(OFFICIAL_SEQ.glob("*.json")) if OFFICIAL_SEQ.is_dir() else []:
+        CT, lang, reader, c, entries = official_entries(path)
+        if f"{CT}/{lang}" in summ["cantons"]:
+            continue
+        emit(CT, lang, reader, c, entries)
+    checked = {k.split("/")[0] for k in summ["cantons"]}
+    for ct, why in NOT_CHECKABLE.items():
+        if ct not in checked:
+            summ["not_checkable"][ct] = why
+    for ct in ["ZH", "BE", "LU", "UR", "SZ", "OW", "NW", "GL", "ZG", "FR", "SO", "BS", "BL", "SH", "AR", "AI",
+               "SG", "GR", "AG", "TG", "TI", "VD", "VS", "NE", "GE", "JU"]:
+        if ct not in checked and ct not in summ["not_checkable"]:
+            summ["not_checkable"][ct] = "official text not read yet"
     (LEAN / "All.lean").write_text("-- GENERATED by `python3 -I tools/consistency_build.py` -- do not edit.\n"
                                    "import ChLaw.Consistency.Basic\n" +
                                    "".join(f"import ChLaw.Consistency.C.{m}\n" for m in mods))
     rows.sort()
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["canton", "lang", "number", "kind", "where", "from", "to", "slug"])
+    w.writerow(["canton", "lang", "number", "kind", "where", "from", "to", "slug", "source", "page"])
     w.writerows(rows)
     with gzip.GzipFile(RES / "findings.csv.gz", "wb", mtime=0) as f:
         f.write(buf.getvalue().encode())
@@ -228,7 +265,7 @@ def main():
     with open(RES / "acts.csv", "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["canton", "lang", "number", "articles_in_sequence", "articles_with_paragraph_sequence",
-                    "label_sequences", "findings"])
+                    "label_sequences", "findings", "source"])
         w.writerows(acts_rows)
     summ["total_findings"] = len(rows)
     summ["theorems"] = len(acts_rows)

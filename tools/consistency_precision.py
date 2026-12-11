@@ -75,7 +75,7 @@ def main():
     rows = list(csv.DictReader(gzip.open(RES / "findings.csv.gz", "rt")))
     by = defaultdict(list)
     for r in rows:
-        if r["canton"] in pf.HOSTS:
+        if r["canton"] in pf.HOSTS and r.get("source", "arfa") == "arfa":
             by[r["kind"]].append(r)
     rng = random.Random(SEED)
     items = []

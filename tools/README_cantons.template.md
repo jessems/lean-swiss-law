@@ -23,11 +23,13 @@ Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted 
 
 ### Numbering consistency (all cantons, one language at a time)
 
-A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **{{derived.cons_versions}}** act versions in **{{derived.cons_cantons}}** cantons were checked. **{{derived.cons_not_checkable}}** cantons cannot be checked yet: in the primary source their text is read from PDFs, or its format is not read yet.
+A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **{{derived.cons_versions}}** act versions in **{{derived.cons_cantons}}** cantons were checked. Where the third-party rendering has no structured text, the act is read directly from the canton's official portal: one reader per publication system (`tools/official_reader.py`), with GET requests only, robots.txt respected (including Geneva's 5-second crawl delay), at most 1 request per second per host, and every response cached. **{{derived.cons_not_checkable}}** cantons cannot be checked. Zurich and Jura publish their consolidated texts only as PDF. Schwyz's website asks AI crawlers not to fetch it, so it was not crawled.
+
+{{> consistency_sources}}
 
 {{> consistency_table}}
 
-"Same in the official text" means the canton's official structured text on its portal shows the same jump. A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
+The precision below is for the cantons read from the rendering; "same in the official text" means the canton's official structured text on its portal shows the same jump. Cantons read from their official portal show the official text itself; the readers were checked by hand on samples, and every reading rule that a sample showed to be wrong was fixed (CORRECTIONS.md). A gap is usually editorial practice, not a mistake: provisions are dropped after they took effect, or repealed articles are printed without a stub. Only the article-number check reaches the 90 % threshold.
 
 ### Version drift between the two renderings
 

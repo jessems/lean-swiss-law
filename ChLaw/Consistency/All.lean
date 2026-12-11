@@ -18,3 +18,12 @@ import ChLaw.Consistency.C.AG_de
 import ChLaw.Consistency.C.TG_de
 import ChLaw.Consistency.C.VS_fr
 import ChLaw.Consistency.C.VS_de
+import ChLaw.Consistency.C.AI_de
+import ChLaw.Consistency.C.GE_fr
+import ChLaw.Consistency.C.NE_fr
+import ChLaw.Consistency.C.NW_de
+import ChLaw.Consistency.C.OW_de
+import ChLaw.Consistency.C.SH_de
+import ChLaw.Consistency.C.TI_it
+import ChLaw.Consistency.C.UR_de
+import ChLaw.Consistency.C.VD_fr

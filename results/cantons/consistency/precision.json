@@ -8,8 +8,10 @@
    "number": "155.615",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://gesetzessammlungen.ag.ch/app/de/texts_of_law/155.615",
    "slug": "155.615",
+   "source": "arfa",
    "to": "9",
    "verdict": "official",
    "where": ""
@@ -24,8 +26,10 @@
    "official_lacks": [
     "art_47"
    ],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/211",
    "slug": "211",
+   "source": "arfa",
    "to": "47",
    "verdict": "rendering",
    "where": ""
@@ -38,8 +42,10 @@
    "number": "211",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/211",
    "slug": "211",
+   "source": "arfa",
    "to": "104",
    "verdict": "official",
    "where": ""
@@ -52,8 +58,10 @@
    "number": "211.201",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/211.201",
    "slug": "211.201",
+   "source": "arfa",
    "to": "99",
    "verdict": "official",
    "where": ""
@@ -66,8 +74,10 @@
    "number": "543.4",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/543.4",
    "slug": "543.4",
+   "source": "arfa",
    "to": "42",
    "verdict": "official",
    "where": ""
@@ -80,8 +90,10 @@
    "number": "790.442",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/790.442",
    "slug": "790.442",
+   "source": "arfa",
    "to": "11",
    "verdict": "official",
    "where": ""
@@ -94,8 +106,10 @@
    "number": "790.533",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/790.533",
    "slug": "790.533",
+   "source": "arfa",
    "to": "8",
    "verdict": "official",
    "where": ""
@@ -108,8 +122,10 @@
    "number": "834.400",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/834.400",
    "slug": "834.400",
+   "source": "arfa",
    "to": "99",
    "verdict": "official",
    "where": ""
@@ -122,8 +138,10 @@
    "number": "980.11",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/980.11",
    "slug": "980.11",
+   "source": "arfa",
    "to": "43",
    "verdict": "official",
    "where": ""
@@ -136,8 +154,10 @@
    "number": "832.700",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/832.700",
    "slug": "832.700",
+   "source": "arfa",
    "to": "24",
    "verdict": "official",
    "where": ""
@@ -148,8 +168,10 @@
    "kind": "article_gap",
    "lang": "de",
    "number": "BeE 750.100",
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeE 750.100",
    "slug": "BeE_750.100",
+   "source": "arfa",
    "to": "15",
    "verdict": "unclear",
    "where": ""
@@ -162,8 +184,10 @@
    "number": "751.12",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/751.12",
    "slug": "751.12",
+   "source": "arfa",
    "to": "14",
    "verdict": "official",
    "where": ""
@@ -176,8 +200,10 @@
    "number": "912.4",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/912.4",
    "slug": "912.4",
+   "source": "arfa",
    "to": "17",
    "verdict": "official",
    "where": ""
@@ -190,8 +216,10 @@
    "number": "963.70",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/963.70",
    "slug": "963.70",
+   "source": "arfa",
    "to": "46",
    "verdict": "official",
    "where": ""
@@ -204,8 +232,10 @@
    "number": "423.581.2",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.so.ch/app/de/texts_of_law/423.581.2",
    "slug": "423.581.2",
+   "source": "arfa",
    "to": "27",
    "verdict": "official",
    "where": ""
@@ -218,8 +248,10 @@
    "number": "170.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.1",
    "slug": "170.1",
+   "source": "arfa",
    "to": "129",
    "verdict": "official",
    "where": ""
@@ -232,8 +264,10 @@
    "number": "831.2",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.2",
    "slug": "831.2",
+   "source": "arfa",
    "to": "6",
    "verdict": "official",
    "where": ""
@@ -246,8 +280,10 @@
    "number": "831.2",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.2",
    "slug": "831.2",
+   "source": "arfa",
    "to": "15",
    "verdict": "official",
    "where": ""
@@ -260,8 +296,10 @@
    "number": "800.102",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/de/texts_of_law/800.102",
    "slug": "800.102",
+   "source": "arfa",
    "to": "8",
    "verdict": "official",
    "where": ""
@@ -274,8 +312,10 @@
    "number": "850.100",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/de/texts_of_law/850.100",
    "slug": "850.100",
+   "source": "arfa",
    "to": "87",
    "verdict": "official",
    "where": ""
@@ -288,8 +328,10 @@
    "number": "800.102",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/fr/texts_of_law/800.102",
    "slug": "800.102",
+   "source": "arfa",
    "to": "8",
    "verdict": "official",
    "where": ""
@@ -302,8 +344,10 @@
    "number": "850.100",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/fr/texts_of_law/850.100",
    "slug": "850.100",
+   "source": "arfa",
    "to": "87",
    "verdict": "official",
    "where": ""
@@ -316,8 +360,10 @@
    "number": "154.11",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/154.11",
    "slug": "154.11",
+   "source": "arfa",
    "to": "32",
    "verdict": "official",
    "where": ""
@@ -332,8 +378,10 @@
    "official_lacks": [
     "art_702"
    ],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/211.1",
    "slug": "211.1",
+   "source": "arfa",
    "to": "702",
    "verdict": "rendering",
    "where": ""
@@ -346,8 +394,10 @@
    "number": "312.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/312.1",
    "slug": "312.1",
+   "source": "arfa",
    "to": "30",
    "verdict": "official",
    "where": ""
@@ -360,8 +410,10 @@
    "number": "543a",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://srl.lu.ch/app/de/texts_of_law/543a",
    "slug": "543a",
+   "source": "arfa",
    "to": "1",
    "verdict": "official",
    "where": ""
@@ -374,8 +426,10 @@
    "number": "831.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.so.ch/app/de/texts_of_law/831.1",
    "slug": "831.1",
+   "source": "arfa",
    "to": "59",
    "verdict": "official",
    "where": ""
@@ -390,8 +444,10 @@
    "official_lacks": [
     "art_702"
    ],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/211.1",
    "slug": "211.1",
+   "source": "arfa",
    "to": "115",
    "verdict": "rendering",
    "where": ""
@@ -404,8 +460,10 @@
    "number": "811.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://ar.clex.ch/app/de/texts_of_law/811.1",
    "slug": "811.1",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_6/para_1"
@@ -418,8 +476,10 @@
    "number": "152.221.111",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/152.221.111",
    "slug": "152.221.111",
+   "source": "arfa",
    "to": "13",
    "verdict": "official",
    "where": "art_4/para_1"
@@ -432,8 +492,10 @@
    "number": "152.221.141",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/152.221.141",
    "slug": "152.221.141",
+   "source": "arfa",
    "to": "7",
    "verdict": "official",
    "where": "art_11/para_1"
@@ -446,8 +508,10 @@
    "number": "152.221.191",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/152.221.191",
    "slug": "152.221.191",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_2/para_1"
@@ -460,8 +524,10 @@
    "number": "170.511",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/170.511",
    "slug": "170.511",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_24/para_1"
@@ -474,8 +540,10 @@
    "number": "170.511",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/170.511",
    "slug": "170.511",
+   "source": "arfa",
    "to": "7",
    "verdict": "official",
    "where": "art_24/para_1"
@@ -488,8 +556,10 @@
    "number": "811.111",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/811.111",
    "slug": "811.111",
+   "source": "arfa",
    "to": "20",
    "verdict": "official",
    "where": "art_2/para_1"
@@ -502,8 +572,10 @@
    "number": "811.111",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/811.111",
    "slug": "811.111",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_5/para_1"
@@ -516,8 +588,10 @@
    "number": "811.111",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/811.111",
    "slug": "811.111",
+   "source": "arfa",
    "to": "6",
    "verdict": "official",
    "where": "art_75/para_4"
@@ -530,8 +604,10 @@
    "number": "101.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/101.1",
    "slug": "101.1",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_99/para_1"
@@ -544,8 +620,10 @@
    "number": "152.221.111",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/152.221.111",
    "slug": "152.221.111",
+   "source": "arfa",
    "to": "20",
    "verdict": "official",
    "where": "art_4/para_1"
@@ -558,8 +636,10 @@
    "number": "152.221.131",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/152.221.131",
    "slug": "152.221.131",
+   "source": "arfa",
    "to": "11",
    "verdict": "official",
    "where": "art_1/para_1"
@@ -572,8 +652,10 @@
    "number": "153.011.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/153.011.1",
    "slug": "153.011.1",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_196/para_1"
@@ -586,8 +668,10 @@
    "number": "170.511",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/170.511",
    "slug": "170.511",
+   "source": "arfa",
    "to": "7",
    "verdict": "official",
    "where": "art_24/para_1"
@@ -600,8 +684,10 @@
    "number": "170.511",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/170.511",
    "slug": "170.511",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_31/para_1"
@@ -617,8 +703,10 @@
     "art_7/para_1/let_4/let_1",
     "art_7/para_1/let_4/let_3"
    ],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/661.312.59",
    "slug": "661.312.59",
+   "source": "arfa",
    "to": "3",
    "verdict": "rendering",
    "where": "art_7/para_1/let_4"
@@ -631,8 +719,10 @@
    "number": "811.111",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/811.111",
    "slug": "811.111",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_3/para_1"
@@ -647,8 +737,10 @@
     "art_9/para_2/let_e"
    ],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/fr/texts_of_law/842.111.1",
    "slug": "842.111.1",
+   "source": "arfa",
    "to": "6",
    "verdict": "rendering",
    "where": "art_9/para_2"
@@ -664,8 +756,10 @@
     "art_14/para_1/let_7/let_2",
     "art_14/para_1/let_7/let_4"
    ],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/211.71",
    "slug": "211.71",
+   "source": "arfa",
    "to": "4",
    "verdict": "rendering",
    "where": "art_14/para_1/let_7"
@@ -681,8 +775,10 @@
     "art_29/para_1/let_3",
     "art_29/para_1/let_5"
    ],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/154.810",
    "slug": "154.810",
+   "source": "arfa",
    "to": "5",
    "verdict": "rendering",
    "where": "art_29/para_1"
@@ -695,73 +791,83 @@
    "number": "710.150",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gr-lex.gr.ch/app/it/texts_of_law/710.150",
    "slug": "710.150",
+   "source": "arfa",
    "to": "6",
    "verdict": "official",
    "where": "art_6/para_1"
-  },
-  {
-   "canton": "LU",
-   "from": "2",
-   "kind": "label_gap",
-   "lang": "de",
-   "number": "430",
-   "official_has_missing": [
-    "art_37/para_1/let_c"
-   ],
-   "official_lacks": [],
-   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/430",
-   "slug": "430",
-   "to": "4",
-   "verdict": "rendering",
-   "where": "art_37/para_1"
-  },
-  {
-   "canton": "LU",
-   "from": "6",
-   "kind": "label_gap",
-   "lang": "de",
-   "number": "546j",
-   "official_has_missing": [],
-   "official_lacks": [],
-   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/546j",
-   "slug": "546j",
-   "to": "8",
-   "verdict": "official",
-   "where": "art_6/para_5"
-  },
-  {
-   "canton": "LU",
-   "from": "3",
-   "kind": "label_gap",
-   "lang": "de",
-   "number": "755",
-   "official_has_missing": [
-    "art_19/para_1/let_d"
-   ],
-   "official_lacks": [],
-   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/755",
-   "slug": "755",
-   "to": "5",
-   "verdict": "rendering",
-   "where": "art_19/para_1"
   },
   {
    "canton": "LU",
    "from": "4",
    "kind": "label_gap",
    "lang": "de",
-   "number": "855",
+   "number": "430",
    "official_has_missing": [
-    "art_6/para_1/let_e"
+    "art_37/para_1/let_e"
    ],
    "official_lacks": [],
-   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/855",
-   "slug": "855",
+   "page": "",
+   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/430",
+   "slug": "430",
+   "source": "arfa",
    "to": "6",
    "verdict": "rendering",
-   "where": "art_6/para_1"
+   "where": "art_37/para_1"
+  },
+  {
+   "canton": "LU",
+   "from": "3",
+   "kind": "label_gap",
+   "lang": "de",
+   "number": "547f",
+   "official_has_missing": [],
+   "official_lacks": [],
+   "page": "",
+   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/547f",
+   "slug": "547f",
+   "source": "arfa",
+   "to": "5",
+   "verdict": "official",
+   "where": "art_7/para_4"
+  },
+  {
+   "canton": "LU",
+   "from": "1",
+   "kind": "label_gap",
+   "lang": "de",
+   "number": "855",
+   "official_has_missing": [
+    "art_10/para_1/let_b"
+   ],
+   "official_lacks": [],
+   "page": "",
+   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/855",
+   "slug": "855",
+   "source": "arfa",
+   "to": "3",
+   "verdict": "rendering",
+   "where": "art_10/para_1"
+  },
+  {
+   "canton": "LU",
+   "from": "2",
+   "kind": "label_gap",
+   "lang": "de",
+   "number": "902",
+   "official_has_missing": [
+    "art_33/para_4/let_c"
+   ],
+   "official_lacks": [],
+   "page": "",
+   "portal_page": "https://srl.lu.ch/app/de/texts_of_law/902",
+   "slug": "902",
+   "source": "arfa",
+   "to": "4",
+   "verdict": "rendering",
+   "where": "art_33/para_4"
   },
   {
    "canton": "SO",
@@ -771,25 +877,32 @@
    "number": "121.2",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.so.ch/app/de/texts_of_law/121.2",
    "slug": "121.2",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_5bis/para_1"
   },
   {
-   "canton": "TG",
-   "from": "3",
+   "canton": "VS",
+   "from": "12",
    "kind": "label_gap",
    "lang": "de",
-   "number": "832.10",
+   "number": "400.200",
    "official_has_missing": [],
-   "official_lacks": [],
-   "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.10",
-   "slug": "832.10",
-   "to": "6",
-   "verdict": "official",
-   "where": "art_5/para_1"
+   "official_lacks": [
+    "art_54/para_1/let_g/let_12",
+    "art_54/para_1/let_g/let_14"
+   ],
+   "page": "",
+   "portal_page": "https://lex.vs.ch/app/de/texts_of_law/400.200",
+   "slug": "400.200",
+   "source": "arfa",
+   "to": "14",
+   "verdict": "rendering",
+   "where": "art_54/para_1/let_g"
   },
   {
    "canton": "VS",
@@ -799,8 +912,10 @@
    "number": "725.109",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/fr/texts_of_law/725.109",
    "slug": "725.109",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_3/para_3"
@@ -813,8 +928,10 @@
    "number": "154.21",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/154.21",
    "slug": "154.21",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_40/para_1"
@@ -827,8 +944,10 @@
    "number": "753.5",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/753.5",
    "slug": "753.5",
+   "source": "arfa",
    "to": "9",
    "verdict": "official",
    "where": "art_1/para_2"
@@ -841,8 +960,10 @@
    "number": "515.211",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://gesetzessammlungen.ag.ch/app/de/texts_of_law/515.211",
    "slug": "515.211",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_8g"
@@ -855,8 +976,10 @@
    "number": "439.32-1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.belex.sites.be.ch/app/de/texts_of_law/439.32-1",
    "slug": "439.32-1",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_65"
@@ -871,8 +994,10 @@
    "official_lacks": [
     "art_40/para_10"
    ],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/700.11",
    "slug": "700.11",
+   "source": "arfa",
    "to": "10",
    "verdict": "rendering",
    "where": "art_40"
@@ -885,8 +1010,10 @@
    "number": "902",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/902",
    "slug": "902",
+   "source": "arfa",
    "to": "2",
    "verdict": "official",
    "where": "art_23"
@@ -899,8 +1026,10 @@
    "number": "902",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bl.clex.ch/app/de/texts_of_law/902",
    "slug": "902",
+   "source": "arfa",
    "to": "11",
    "verdict": "official",
    "where": "art_23"
@@ -915,8 +1044,10 @@
     "art_14/para_1"
    ],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/119.100",
    "slug": "119.100",
+   "source": "arfa",
    "to": "2",
    "verdict": "rendering",
    "where": "art_14"
@@ -931,8 +1062,10 @@
     "art_14/para_10"
    ],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/166.100",
    "slug": "166.100",
+   "source": "arfa",
    "to": "11",
    "verdict": "rendering",
    "where": "art_14"
@@ -947,8 +1080,10 @@
     "art_20/para_1"
    ],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/510.200",
    "slug": "510.200",
+   "source": "arfa",
    "to": "2",
    "verdict": "rendering",
    "where": "art_20"
@@ -961,8 +1096,10 @@
    "number": "510.500",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/510.500",
    "slug": "510.500",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_4"
@@ -975,8 +1112,10 @@
    "number": "640.100",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/640.100",
    "slug": "640.100",
+   "source": "arfa",
    "to": "30",
    "verdict": "official",
    "where": "art_234"
@@ -991,8 +1130,10 @@
     "art_29/para_1"
    ],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bdlf.fr.ch/app/de/texts_of_law/725.3",
    "slug": "725.3",
+   "source": "arfa",
    "to": "2",
    "verdict": "rendering",
    "where": "art_29"
@@ -1007,8 +1148,10 @@
     "art_29/para_1"
    ],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bdlf.fr.ch/app/fr/texts_of_law/725.3",
    "slug": "725.3",
+   "source": "arfa",
    "to": "2",
    "verdict": "rendering",
    "where": "art_29"
@@ -1019,8 +1162,10 @@
    "kind": "paragraph_gap",
    "lang": "de",
    "number": "VII B/532/17",
+   "page": "",
    "portal_page": "https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/17",
    "slug": "VII_B_532_17",
+   "source": "arfa",
    "to": "3",
    "verdict": "unclear",
    "where": "art_6"
@@ -1033,8 +1178,10 @@
    "number": "228",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://srl.lu.ch/app/de/texts_of_law/228",
    "slug": "228",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_18"
@@ -1047,8 +1194,10 @@
    "number": "542",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://srl.lu.ch/app/de/texts_of_law/542",
    "slug": "542",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_14"
@@ -1061,8 +1210,10 @@
    "number": "545n",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://srl.lu.ch/app/de/texts_of_law/545n",
    "slug": "545n",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_2"
@@ -1075,8 +1226,10 @@
    "number": "547c",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://srl.lu.ch/app/de/texts_of_law/547c",
    "slug": "547c",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_22"
@@ -1091,8 +1244,10 @@
     "art_37/para_2"
    ],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.21",
    "slug": "188.21",
+   "source": "arfa",
    "to": "3",
    "verdict": "rendering",
    "where": "art_37"
@@ -1105,8 +1260,10 @@
    "number": "411.11",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.11",
    "slug": "411.11",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_41c"
@@ -1119,8 +1276,10 @@
    "number": "413.226",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.226",
    "slug": "413.226",
+   "source": "arfa",
    "to": "2",
    "verdict": "official",
    "where": "art_3"
@@ -1133,8 +1292,10 @@
    "number": "832.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.1",
    "slug": "832.1",
+   "source": "arfa",
    "to": "6",
    "verdict": "official",
    "where": "art_22b"
@@ -1147,8 +1308,10 @@
    "number": "173.7",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/de/texts_of_law/173.7",
    "slug": "173.7",
+   "source": "arfa",
    "to": "4",
    "verdict": "official",
    "where": "art_26"
@@ -1161,8 +1324,10 @@
    "number": "178.101",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/de/texts_of_law/178.101",
    "slug": "178.101",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_36"
@@ -1175,8 +1340,10 @@
    "number": "281.100",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/de/texts_of_law/281.100",
    "slug": "281.100",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_14"
@@ -1189,8 +1356,10 @@
    "number": "400.102",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/de/texts_of_law/400.102",
    "slug": "400.102",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_11"
@@ -1203,8 +1372,10 @@
    "number": "178.101",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/fr/texts_of_law/178.101",
    "slug": "178.101",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_36"
@@ -1217,8 +1388,10 @@
    "number": "281.100",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/fr/texts_of_law/281.100",
    "slug": "281.100",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_14"
@@ -1231,8 +1404,10 @@
    "number": "400.102",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://lex.vs.ch/app/fr/texts_of_law/400.102",
    "slug": "400.102",
+   "source": "arfa",
    "to": "5",
    "verdict": "official",
    "where": "art_11"
@@ -1245,8 +1420,10 @@
    "number": "141.111",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/141.111",
    "slug": "141.111",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_9"
@@ -1259,8 +1436,10 @@
    "number": "171.1",
    "official_has_missing": [],
    "official_lacks": [],
+   "page": "",
    "portal_page": "https://bgs.zg.ch/app/de/texts_of_law/171.1",
    "slug": "171.1",
+   "source": "arfa",
    "to": "3",
    "verdict": "official",
    "where": "art_57b"
@@ -1288,14 +1467,14 @@
    "wilson_low": 20.8
   },
   "label_gap": {
-   "official": 23,
-   "population": 197,
-   "precision": 76.7,
-   "rendering": 7,
+   "official": 22,
+   "population": 196,
+   "precision": 73.3,
+   "rendering": 8,
    "sampled": 30,
    "unclear": 0,
-   "wilson_high": 88.2,
-   "wilson_low": 59.1
+   "wilson_high": 85.8,
+   "wilson_low": 55.6
   },
   "paragraph_gap": {
    "official": 22,
@@ -1309,6 +1488,6 @@
   }
  },
  "per_kind": 30,
- "requests_used_total": 253,
+ "requests_used_total": 291,
  "seed": 20261211
 }

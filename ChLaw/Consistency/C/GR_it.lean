@@ -242,7 +242,7 @@ theorem x_710_110_ok : check D.GR_it.x_710_110 = [] := by decide +kernel
 theorem x_710_150_ok : check D.GR_it.x_710_150 = [("art_6/para_1", 1, 3), ("art_6/para_1", 3, 6)] := by decide +kernel
 theorem x_710_400_ok : check D.GR_it.x_710_400 = [] := by decide +kernel
 theorem x_710_600_ok : check D.GR_it.x_710_600 = [] := by decide +kernel
-theorem x_720_000_ok : check D.GR_it.x_720_000 = [("art_38/para_1", 3, 5)] := by decide +kernel
+theorem x_720_000_ok : check D.GR_it.x_720_000 = [] := by decide +kernel
 theorem x_720_015_ok : check D.GR_it.x_720_015 = [] := by decide +kernel
 theorem x_720_200_ok : check D.GR_it.x_720_200 = [] := by decide +kernel
 theorem x_730_200_ok : check D.GR_it.x_730_200 = [] := by decide +kernel

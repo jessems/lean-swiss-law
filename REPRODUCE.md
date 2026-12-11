@@ -217,3 +217,7 @@ python3 -I tools/check_consistency.py
 python3 -I tools/consistency_precision.py         # official portals, cached in .cache/portal/
 python3 -I tools/build_site_consistency.py        # also run by tools/build_site.py
 ```
+# official portals for cantons without a structured rendering (GET only, robots.txt respected, cached)
+python3 -I tools/official_reader.py fetch --canton ur ow nw sh ai ti ge vd
+python3 -I tools/official_reader.py read --canton ur ow nw sh ai ti ge vd ne
+python3 -I tools/consistency_build.py            # rerun to include them

@@ -188,6 +188,22 @@ def second_table(src):
     return "\n".join(rows)
 
 
+def consistency_sources(src):
+    import json as _j
+    site = _j.loads((ROOT / "site" / "data" / "cantons" / "consistency.json").read_text())
+    label = {"arfa": "benjamin-arfa/swiss-law rendering (portal-checked sample)", "lexwork": "official portal (LexWork)",
+             "ti-html": "official portal (Raccolta delle leggi)", "ge-html": "official portal (silgeneve.ch)",
+             "vd-akn": "official portal (BLV)", "ne-rendering": "benjamin-arfa/swiss-law only (portal unreachable): unverified",
+             "mixed": "mixed"}
+    rows = ["| Canton | Read from | Acts checked | Acts with an article-numbering gap |", "|---|---|---:|---:|"]
+    for ct, v in sorted(site["cantons"].items()):
+        if v["status"] == "checked":
+            rows.append(f"| {ct} | {label.get(v['source'], v['source'])} | {v['acts_checked']:,} | {v['acts_with_article_gap']:,} |")
+        else:
+            rows.append(f"| {ct} | not checkable: {v['reason']} | – | – |")
+    return "\n".join(rows)
+
+
 def consistency_table(src):
     k = src["consprec"].get("kinds", {})
     label = {"article_gap": "Article numbers skip (Art. 11 → Art. 14)", "paragraph_gap": "Paragraph numbers skip (1, 2, 4)",
@@ -204,7 +220,7 @@ def consistency_table(src):
     return "\n".join(rows)
 
 
-PARTIALS = {"consistency_table": consistency_table, "second_table": second_table, "groups_table": groups_table, "canton_table": canton_table, "council_table": council_table, "drift_table": drift_table,
+PARTIALS = {"consistency_sources": consistency_sources, "consistency_table": consistency_table, "second_table": second_table, "groups_table": groups_table, "canton_table": canton_table, "council_table": council_table, "drift_table": drift_table,
             "portal_table": portal_table, "agreement_table": agreement_table}
 
 
