@@ -96,6 +96,7 @@ export const CANTON_NAMES = {
 
 export const DICT = {
   en: {
+    cantons_no_own_text: "(no text of its own in this rendering)",
     brand_sub: "Federal & cantonal law structure",
     nav_overview: "Overview",
     nav_browse: "Browse SR",
@@ -461,6 +462,12 @@ export const DICT = {
 
     cfinding_group_label: "Classification group",
     cfinding_corr_label: "Second reader",
+    cfinding_portal_status_label: "Portal status",
+    portal_status_confirmed: "Confirmed on the official portal",
+    portal_status_not_confirmed: "Not confirmed on the official portal",
+    portal_status_not_found: "Not in the official text of the source language",
+    portal_status_pdf_only: "Portal publishes PDF only: not checked",
+    portal_status_not_checked: "Not checked",
     cfinding_status_corroborated: "Corroborated (headline)",
     cfinding_status_contradicted: "Renderings disagree",
     cfinding_status_not_comparable: "Not comparable",
@@ -484,6 +491,7 @@ export const DICT = {
   },
 
   de: {
+    cantons_no_own_text: "(in dieser Wiedergabe ohne eigenen Text)",
     brand_sub: "Strukturvergleich Bundes- & Kantonsrecht",
     nav_overview: "Übersicht",
     nav_browse: "SR durchsuchen",
@@ -837,6 +845,12 @@ export const DICT = {
 
     cfinding_group_label: "Einordnung",
     cfinding_corr_label: "Zweitleser",
+    cfinding_portal_status_label: "Portalstatus",
+    portal_status_confirmed: "Auf dem amtlichen Portal bestätigt",
+    portal_status_not_confirmed: "Auf dem amtlichen Portal nicht bestätigt",
+    portal_status_not_found: "Im amtlichen Text der Ausgangssprache nicht vorhanden",
+    portal_status_pdf_only: "Portal veröffentlicht nur PDF: nicht geprüft",
+    portal_status_not_checked: "Nicht geprüft",
     cfinding_status_corroborated: "Bestätigt (Hauptbefund)",
     cfinding_status_contradicted: "Aufbereitungen weichen ab",
     cfinding_status_not_comparable: "Nicht vergleichbar",
@@ -860,6 +874,7 @@ export const DICT = {
   },
 
   fr: {
+    cantons_no_own_text: "(sans texte propre dans ce rendu)",
     brand_sub: "Structure du droit fédéral & cantonal",
     nav_overview: "Aperçu",
     nav_browse: "Parcourir le RS",
@@ -1213,6 +1228,12 @@ export const DICT = {
 
     cfinding_group_label: "Groupe de classification",
     cfinding_corr_label: "Second lecteur",
+    cfinding_portal_status_label: "Statut sur le portail",
+    portal_status_confirmed: "Confirmé sur le portail officiel",
+    portal_status_not_confirmed: "Non confirmé sur le portail officiel",
+    portal_status_not_found: "Absent du texte officiel de la langue source",
+    portal_status_pdf_only: "Le portail publie uniquement en PDF : non vérifié",
+    portal_status_not_checked: "Non vérifié",
     cfinding_status_corroborated: "Corroboré (principal)",
     cfinding_status_contradicted: "Restitutions divergentes",
     cfinding_status_not_comparable: "Non comparable",
@@ -1236,6 +1257,7 @@ export const DICT = {
   },
 
   it: {
+    cantons_no_own_text: "(senza testo proprio in questa resa)",
     brand_sub: "Struttura del diritto federale e cantonale",
     nav_overview: "Panoramica",
     nav_browse: "Sfoglia RS",
@@ -1589,6 +1611,12 @@ export const DICT = {
 
     cfinding_group_label: "Gruppo di classificazione",
     cfinding_corr_label: "Secondo lettore",
+    cfinding_portal_status_label: "Stato sul portale",
+    portal_status_confirmed: "Confermato sul portale ufficiale",
+    portal_status_not_confirmed: "Non confermato sul portale ufficiale",
+    portal_status_not_found: "Assente nel testo ufficiale della lingua di origine",
+    portal_status_pdf_only: "Il portale pubblica solo in PDF: non verificato",
+    portal_status_not_checked: "Non verificato",
     cfinding_status_corroborated: "Corroborato (principale)",
     cfinding_status_contradicted: "Restituzioni discordanti",
     cfinding_status_not_comparable: "Non confrontabile",

@@ -61,8 +61,12 @@ async function copyText(text, btn, copiedLabel) {
   }
 }
 
+function isHeadlineFinding(f) {
+  return Boolean(f && f.is_headline && f.group === "candidate");
+}
+
 function statusBadgeHtml(f, t) {
-  if (f.is_headline) {
+  if (isHeadlineFinding(f)) {
     return `<span class="badge badge-kernel">${escHtml(t("cfinding_status_corroborated"))}</span>`;
   }
   if (f.second_status === "contradicted") {
@@ -73,6 +77,23 @@ function statusBadgeHtml(f, t) {
     return `<span class="badge badge-muted">${escHtml(t("cfinding_status_not_comparable"))}${why}</span>`;
   }
   return `<span class="badge badge-muted">${escHtml(f.second_status || t("cfinding_status_kept_apart"))}</span>`;
+}
+
+function portalStatusBadgeHtml(portalStatus, t) {
+  const st = portalStatus || "not_checked";
+  if (st === "confirmed") {
+    return `<span class="badge badge-portal badge-portal-confirmed">${escHtml(t("portal_status_confirmed"))}</span>`;
+  }
+  if (st === "not_confirmed") {
+    return `<span class="badge badge-portal badge-portal-not-confirmed">${escHtml(t("portal_status_not_confirmed"))}</span>`;
+  }
+  if (st === "not_found") {
+    return `<span class="badge badge-portal badge-portal-not-found">${escHtml(t("portal_status_not_found"))}</span>`;
+  }
+  if (st === "pdf_only") {
+    return `<span class="badge badge-portal badge-portal-pdf">${escHtml(t("portal_status_pdf_only"))}</span>`;
+  }
+  return `<span class="badge badge-portal badge-portal-unchecked">${escHtml(t("portal_status_not_checked"))}</span>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -144,7 +165,7 @@ export function renderBiColumnComparison(finding, languages, portal, t, uiLang) 
             <span class="prov-num">${escHtml(numHead)}</span>
             <span class="prov-eid">${escHtml(it.eid)}</span>
           </div>
-          <div class="prov-text">${escHtml(it.text || (it.live ? "" : "…"))}</div>
+          <div class="prov-text">${it.text ? escHtml(it.text) : (it.live ? "" : `<em class="muted">${escHtml(t("cantons_no_own_text"))}</em>`)}</div>
           ${fnHtml}
         </div>`);
     }
@@ -478,6 +499,7 @@ export async function renderCantonDetailView(root, ctx, ctCode) {
         <td class="mono">${escHtml(f.eid)}</td>
         <td class="mono">${escHtml(f.group)}</td>
         <td>${statusBadgeHtml(f, t)}</td>
+        <td>${portalStatusBadgeHtml(f.portal_status, t)}</td>
         <td><a class="btn btn-sm" href="${finHref}">${escHtml(t("cact_open_finding"))}</a></td>
       </tr>`;
     })
@@ -630,6 +652,7 @@ export async function renderCantonDetailView(root, ctx, ctCode) {
                        <th>${escHtml(t("col_eid"))}</th>
                        <th>${escHtml(t("cfinding_group_label"))}</th>
                        <th>${escHtml(t("cfinding_corr_label"))}</th>
+                       <th>${escHtml(t("cfinding_portal_status_label"))}</th>
                        <th>${escHtml(t("col_action"))}</th>
                      </tr>
                    </thead>
@@ -682,8 +705,8 @@ export async function renderCantonDetailView(root, ctx, ctCode) {
   const fCsvBtn = root.querySelector("#canton-findings-csv");
   if (fCsvBtn) {
     fCsvBtn.addEventListener("click", () => {
-      const hdr = ["actid", "number", "class", "src", "dst", "eid", "kind", "ctx", "group", "is_headline", "second_status", "second_reason", "url_src", "url_dst"];
-      const rows = actsData.findings.map((f) => [f.actid, f.number, f.cls, f.src, f.dst, f.eid, f.kind, f.ctx, f.group, f.is_headline, f.second_status, f.second_reason, f.url_src, f.url_dst]);
+      const hdr = ["actid", "number", "class", "src", "dst", "eid", "kind", "ctx", "group", "is_headline", "second_status", "second_reason", "portal_status", "url_src", "url_dst"];
+      const rows = actsData.findings.map((f) => [f.actid, f.number, f.cls, f.src, f.dst, f.eid, f.kind, f.ctx, f.group, f.is_headline, f.second_status, f.second_reason, f.portal_status || "not_checked", f.url_src, f.url_dst]);
       triggerCsvDownload(`lean-swiss-law-canton-${ct.toLowerCase()}-findings.csv`, hdr, rows);
     });
   }
@@ -873,12 +896,48 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
 
   const nodesStr = langs.map((l) => `${l.toUpperCase()}: ${fmtNum(act.nodes[l] || 0, lang)}`).join(" · ");
 
-  const hlFindings = findingsList.filter((f) => f.is_headline);
-  const kaFindings = findingsList.filter((f) => !f.is_headline);
+  const hlFindings = findingsList.filter((f) => isHeadlineFinding(f));
+  const kaFindings = findingsList.filter((f) => !isHeadlineFinding(f));
+
+  function renderFindingsTable(list) {
+    const rows = list
+      .map((f) => {
+        const pairsStr = f.pairs.map((p) => `${p[0].toUpperCase()} → ${p[1].toUpperCase()}`).join(", ");
+        const finHref = `#/cfinding/${encodeURIComponent(ct.toLowerCase())}/${encodeURIComponent(act.number)}/${encodeURIComponent(f.fid)}`;
+        return `<tr>
+          <td><span class="badge ${f.cls === "repealed_live" ? "badge-repealed" : "badge-missing"}">${escHtml(f.cls)}</span></td>
+          <td class="mono">${escHtml(pairsStr)}</td>
+          <td class="mono">${escHtml(f.eid)}</td>
+          <td class="mono">${escHtml(f.group)}</td>
+          <td>${statusBadgeHtml(f, t)}</td>
+          <td>${portalStatusBadgeHtml(f.portal_status, t)}</td>
+          <td><a class="btn btn-sm" href="${finHref}">${escHtml(t("cact_open_finding"))}</a></td>
+        </tr>`;
+      })
+      .join("");
+    return `
+      <div class="table-wrap" style="margin-bottom:0.85rem">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>${escHtml(t("col_class"))}</th>
+              <th>${escHtml(t("col_pair"))}</th>
+              <th>${escHtml(t("col_eid"))}</th>
+              <th>${escHtml(t("cfinding_group_label"))}</th>
+              <th>${escHtml(t("cfinding_corr_label"))}</th>
+              <th>${escHtml(t("cfinding_portal_status_label"))}</th>
+              <th>${escHtml(t("col_action"))}</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>`;
+  }
 
   function renderFindingCards(list) {
     return list
       .map((f) => {
+        const isHl = isHeadlineFinding(f);
         const pairsStr = f.pairs.map((p) => `${p[0].toUpperCase()} → ${p[1].toUpperCase()}`).join(", ");
         const finHref = `#/cfinding/${encodeURIComponent(ct.toLowerCase())}/${encodeURIComponent(act.number)}/${encodeURIComponent(f.fid)}`;
         const clsBadge =
@@ -888,12 +947,14 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
         return `
           <article class="panel" style="margin-top:0.85rem">
             <div class="panel-header">
-              <div>
+              <div class="cfinding-badges">
                 ${clsBadge}
+                <span class="badge ${isHl ? "badge-kernel" : "badge-muted"}">${escHtml(isHl ? t("cfinding_status_headline") : t("cfinding_status_kept_apart"))}</span>
                 <span class="badge badge-muted">${escHtml(f.group)}</span>
                 ${statusBadgeHtml(f, t)}
-                <strong class="mono" style="margin-left:0.45rem">${escHtml(f.eid)}</strong>
-                ${f.des ? `<span class="muted" style="margin-left:0.35rem">(${escHtml(f.des)})</span>` : ""}
+                ${portalStatusBadgeHtml(f.portal_status, t)}
+                <strong class="mono" style="margin-left:0.25rem">${escHtml(f.eid)}</strong>
+                ${f.des ? `<span class="muted">(${escHtml(f.des)})</span>` : ""}
               </div>
               <div style="display:flex;gap:0.45rem;align-items:center;flex-wrap:wrap">
                 <span class="faint mono" style="font-size:0.78rem">${escHtml(pairsStr)}</span>
@@ -970,6 +1031,7 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
               hlFindings.length
                 ? `<section class="section-block">
                      <h2>${escHtml(t("cact_hl_section"))} <span class="badge badge-kernel">${fmtNum(hlFindings.length, lang)}</span></h2>
+                     ${renderFindingsTable(hlFindings)}
                      ${renderFindingCards(hlFindings)}
                    </section>`
                 : ""
@@ -978,6 +1040,7 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
               kaFindings.length
                 ? `<section class="section-block">
                      <h2>${escHtml(t("cact_ka_section"))} <span class="badge badge-muted">${fmtNum(kaFindings.length, lang)}</span></h2>
+                     ${renderFindingsTable(kaFindings)}
                      ${renderFindingCards(kaFindings)}
                    </section>`
                 : ""
@@ -1017,6 +1080,7 @@ export async function renderCantonFindingView(root, ctx, ctCode, number, fid) {
     return;
   }
 
+  const isHl = isHeadlineFinding(finding);
   const act = fData.act;
   const langs = fData.languages || cs.cantons[ct].languages;
   const portal = fData.portal || cs.cantons[ct].portal;
@@ -1047,10 +1111,11 @@ export async function renderCantonFindingView(root, ctx, ctCode, number, fid) {
       <div class="panel">
         <div class="panel-header">
           <div>
-            <div style="margin-bottom:0.35rem">
+            <div class="cfinding-badges" style="margin-bottom:0.35rem">
               ${clsBadge}
-              <span class="badge ${finding.is_headline ? "badge-kernel" : "badge-muted"}">${escHtml(finding.is_headline ? t("cfinding_status_headline") : t("cfinding_status_kept_apart"))}</span>
+              <span class="badge ${isHl ? "badge-kernel" : "badge-muted"}">${escHtml(isHl ? t("cfinding_status_headline") : t("cfinding_status_kept_apart"))}</span>
               ${statusBadgeHtml(finding, t)}
+              ${portalStatusBadgeHtml(finding.portal_status, t)}
             </div>
             <h1 class="mono" style="font-size:1.35rem">${escHtml(ct)} ${escHtml(act.number)} · ${escHtml(finding.eid)}</h1>
             <p class="muted" style="margin:0.2rem 0 0"><a href="${actHref}">${escHtml(actTitle)}</a></p>
@@ -1070,11 +1135,15 @@ export async function renderCantonFindingView(root, ctx, ctCode, number, fid) {
           </div>
           <div class="meta-box">
             <div class="meta-k">${escHtml(t("cfinding_group_label"))}</div>
-            <div class="meta-v mono">${escHtml(finding.group)}</div>
+            <div class="meta-v mono">${escHtml(finding.group)} <span class="badge ${isHl ? "badge-kernel" : "badge-muted"}" style="margin-left:0.25rem">${escHtml(isHl ? t("cfinding_status_headline") : t("cfinding_status_kept_apart"))}</span></div>
           </div>
           <div class="meta-box">
             <div class="meta-k">${escHtml(t("cfinding_corr_label"))}</div>
             <div class="meta-v mono">${escHtml(finding.second_status)}${finding.second_reason ? ` (${escHtml(finding.second_reason)})` : ""}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("cfinding_portal_status_label"))}</div>
+            <div class="meta-v">${portalStatusBadgeHtml(finding.portal_status, t)}</div>
           </div>
           <div class="meta-box">
             <div class="meta-k">${escHtml(t("col_kind"))} / ${escHtml(t("col_ctx"))}</div>

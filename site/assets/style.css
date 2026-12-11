@@ -542,6 +542,18 @@ p { margin: 0 0 0.75rem; }
 .badge-live { background: var(--cb-teal-soft); color: var(--cb-teal); border-color: var(--cb-teal); }
 .badge-heuristic { background: var(--cb-amber-soft); color: var(--cb-amber); border-color: var(--cb-amber); }
 .badge-muted { background: var(--surface-alt); color: var(--ink-muted); border-color: var(--border); }
+.badge-portal { white-space: normal; line-height: 1.25; }
+.badge-portal-confirmed { background: var(--cb-teal-soft); color: var(--cb-teal); border-color: var(--cb-teal); }
+.badge-portal-not-confirmed { background: var(--cb-amber-soft); color: var(--cb-amber); border-color: var(--cb-amber); }
+.badge-portal-not-found { background: var(--cb-slate-soft); color: var(--cb-slate); border-color: var(--cb-slate); }
+.badge-portal-pdf,
+.badge-portal-unchecked { background: var(--surface-alt); color: var(--ink-muted); border-color: var(--border); }
+.cfinding-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
 
 /* Callout / banners */
 .callout {

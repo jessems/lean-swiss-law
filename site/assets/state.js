@@ -195,6 +195,7 @@ export function searchAllActs(fedRows, cantonRows, query, limit = 15) {
   const q = foldText(query);
   if (!q) return [];
   const tokens = q.split(/\s+/).filter(Boolean);
+  const cantonFirst = /^(be|fr|vs|gr)[\s/]+\d/.test(q);
   const scored = [];
   if (fedRows) {
     for (let i = 0; i < fedRows.length; i++) {
@@ -211,6 +212,7 @@ export function searchAllActs(fedRows, cantonRows, query, limit = 15) {
     }
   }
   scored.sort((a, b) => {
+    if (cantonFirst && a.kind !== b.kind) return a.kind === "canton" ? -1 : 1;
     if (b.score !== a.score) return b.score - a.score;
     return compareSr(a.key, b.key);
   });
