@@ -43,7 +43,12 @@ def main():
         raw[ab] = [q for q in (bm.quantize_ring(r) for r in rings) if len(q) >= 3]
     bm.LANG_ORDER = tuple(ABBR[n] for n in sorted(ABBR))  # the function iterates this global
     simp = bm.simplify_regions_topology_preserving(raw, EPS_M)
-    min_x, min_y, max_x, max_y = bbox
+    # Same projection as site/data/language_map.json (tools/build_map.py): the bounding box is the
+    # union of the language-region and lake layers, so the two maps can be overlaid exactly.
+    sb, _ = bm.read_shp_polygons(zf.read(bm.SPRG_BASE + ".shp"))
+    lb, _ = bm.read_shp_polygons(zf.read(bm.LAKES_BASE + ".shp"))
+    min_x, min_y = min(sb[0], lb[0]), min(sb[1], lb[1])
+    max_x, max_y = max(sb[2], lb[2]), max(sb[3], lb[3])
     w, h, pad = bm.SVG_WIDTH, bm.SVG_HEIGHT, bm.SVG_PAD
     scale = min((w - 2 * pad) / (max_x - min_x), (h - 2 * pad) / (max_y - min_y))
     off_x = (w - (max_x - min_x) * scale) / 2.0

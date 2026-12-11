@@ -132,3 +132,10 @@ Open `http://127.0.0.1:8000/lean-swiss-law/`.
 2. Push the branch containing `site/` and `.github/workflows/pages.yml` to the repository's default branch (`main`).
 3. In repository settings → **Pages**, set **Source** to **GitHub Actions**.
 4. The workflow `.github/workflows/pages.yml` uploads `site/` (including `site/.nojekyll`) using the official GitHub Pages actions (`configure-pages`, `upload-pages-artifact`, `deploy-pages`).
+
+10. **Interactive map on the landing page (`site/assets/exploremap.js`)**
+   - Full-width section below the hero, lazy-loaded when scrolled near (module, `canton_map.json`, `language_map.json` and `cantons/summary.json` are not part of the initial load).
+   - Two views of the 26 cantons: *Cantons compared* (BE, FR, VS, GR filled; the 22 cantons with one official language hatched and labelled "nothing to compare", never "fault-free") and *Language regions* (BFS language regions under the canton borders, with resident shares).
+   - Hover/focus tooltip; click or Enter selects a canton, zooms to it (animated `viewBox`, static under `prefers-reduced-motion`) and fills the side panel with its numbers from `cantons/summary.json` and links (canton page, authority page, official portal). Zoom buttons, Ctrl/⌘ + wheel, drag to pan when zoomed, Escape resets. "Show as table" gives the same content as a table.
+   - Official languages per canton are a constant in the module (cantonal constitutions).
+   - `tools/build_canton_map.py` now projects the cantons with the same bounding box as `tools/build_map.py` (union of language regions and lakes), so both layers overlay exactly. The previous bottom-of-page canton map section was replaced by this one; the Cantons page keeps its own map.

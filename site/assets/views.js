@@ -15,7 +15,6 @@ import {
 } from "./state.js";
 import { LANG_NAMES, fmtBytes, fmtNum, srChapterName } from "./i18n.js";
 import {
-  renderCantonMap,
   renderChapterBarChart,
   renderContextChart,
   renderCorpusMap,
@@ -328,6 +327,12 @@ export async function renderHomeView(root, ctx) {
         <figure class="hero-v2-visual" id="hero-diagram" aria-live="polite"></figure>
       </section>
 
+      <section class="section-block xmap-section" id="explore-map-section" aria-labelledby="xmap-title">
+        <div class="chart-card xmap-card" id="explore-map">
+          <p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_loading"))}</p>
+        </div>
+      </section>
+
       <section class="panel" id="worked-examples-panel" aria-labelledby="worked-heading">
         <div class="panel-header">
           <div>
@@ -418,16 +423,6 @@ export async function renderHomeView(root, ctx) {
         </div>
       </section>
 
-      <section class="section-block canton-landing-section" id="landing-canton-section" aria-labelledby="canton-landing-heading">
-        <div class="canton-landing-head">
-          <p class="eyebrow">${escHtml(t("canton_section_eyebrow"))}</p>
-          <h2 id="canton-landing-heading">${escHtml(t("canton_section_title"))}</h2>
-          <p class="muted" style="max-width:52rem">${escHtml(t("canton_section_sub"))}</p>
-        </div>
-        <div class="chart-card" id="chart-canton-map">
-          <p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_loading"))}</p>
-        </div>
-      </section>
     </div>`;
 
   renderHeroDiagram(root.querySelector("#hero-diagram"), examples.examples || [], t, lang, navigate);
@@ -544,44 +539,39 @@ export async function renderHomeView(root, ctx) {
   }
 
   // Lazy-load canton_map.json + cantons/summary.json when scrolled near the cantonal map section
-  const cantonMapEl = root.querySelector("#chart-canton-map");
-  if (cantonMapEl && loadCantonMap && loadCantonSummary) {
-    let cantonMapStarted = false;
-    const triggerCantonMap = async () => {
-      if (cantonMapStarted) return;
-      cantonMapStarted = true;
+  const xmapEl = root.querySelector("#explore-map");
+  if (xmapEl && loadCantonMap && loadCantonSummary && loadLanguageMap) {
+    let started = false;
+    const triggerXmap = async () => {
+      if (started) return;
+      started = true;
       try {
-        const [cMapData, cSumData] = await Promise.all([loadCantonMap(), loadCantonSummary()]);
-        if (document.body.contains(cantonMapEl)) {
-          renderCantonMap(cantonMapEl, cMapData, cSumData, t, lang, { showOverviewLink: true });
+        const [mod, cantonMap, cantonSummary, langMap] = await Promise.all([
+          import("./exploremap.js"), loadCantonMap(), loadCantonSummary(), loadLanguageMap(),
+        ]);
+        if (document.body.contains(xmapEl)) {
+          mod.renderExploreMap(xmapEl, { cantonMap, langMap, cantonSummary, t, lang });
         }
       } catch {
-        if (document.body.contains(cantonMapEl)) {
-          cantonMapEl.innerHTML = `<p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_error"))}</p>`;
+        if (document.body.contains(xmapEl)) {
+          xmapEl.innerHTML = `<p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_error"))}</p>`;
         }
       }
     };
     if ("IntersectionObserver" in window) {
-      const obsC = new IntersectionObserver(
+      const obsX = new IntersectionObserver(
         (entries) => {
           if (entries.some((e) => e.isIntersecting)) {
-            obsC.disconnect();
-            triggerCantonMap();
+            obsX.disconnect();
+            triggerXmap();
           }
         },
-        { rootMargin: "250px 0px" }
+        { rootMargin: "300px 0px" }
       );
-      obsC.observe(cantonMapEl);
-      window.addEventListener(
-        "beforeprint",
-        () => {
-          obsC.disconnect();
-          triggerCantonMap();
-        },
-        { once: true }
-      );
+      obsX.observe(xmapEl);
+      window.addEventListener("beforeprint", () => { obsX.disconnect(); triggerXmap(); }, { once: true });
     } else {
-      triggerCantonMap();
+      triggerXmap();
     }
   }
 
