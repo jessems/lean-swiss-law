@@ -1,0 +1,204 @@
+{
+ "cantons": {
+  "AG": {
+   "acts": 981,
+   "compared": 761,
+   "disagree_rendering_repealed_official_in_force": 2,
+   "in_rendering": 981,
+   "official_abrogated": 298,
+   "official_in_force": 463,
+   "official_not_on_portal": 220
+  },
+  "AI": {
+   "acts": 508,
+   "compared": 470,
+   "disagree_rendering_repealed_official_in_force": 3,
+   "in_rendering": 484,
+   "official_abrogated": 73,
+   "official_in_force": 421,
+   "official_not_on_portal": 14
+  },
+  "AR": {
+   "acts": 450,
+   "compared": 417,
+   "in_rendering": 441,
+   "official_abrogated": 94,
+   "official_in_force": 332,
+   "official_not_on_portal": 24
+  },
+  "BE": {
+   "acts": 1089,
+   "compared": 835,
+   "disagree_rendering_in_force_official_repealed": 11,
+   "disagree_rendering_repealed_official_in_force": 2,
+   "in_rendering": 1088,
+   "official_abrogated": 124,
+   "official_in_force": 712,
+   "official_not_on_portal": 253
+  },
+  "BL": {
+   "acts": 1150,
+   "compared": 982,
+   "disagree_rendering_in_force_official_repealed": 4,
+   "disagree_rendering_repealed_official_in_force": 5,
+   "in_rendering": 1148,
+   "official_abrogated": 124,
+   "official_in_force": 860,
+   "official_not_on_portal": 166
+  },
+  "BS": {
+   "acts": 1539,
+   "compared": 1407,
+   "disagree_rendering_in_force_official_repealed": 2,
+   "disagree_rendering_repealed_official_in_force": 1,
+   "in_rendering": 1522,
+   "official_abrogated": 358,
+   "official_in_force": 1066,
+   "official_not_on_portal": 115
+  },
+  "FR": {
+   "acts": 1602,
+   "compared": 1138,
+   "disagree_rendering_repealed_official_in_force": 12,
+   "in_rendering": 1598,
+   "official_abrogated": 331,
+   "official_in_force": 811,
+   "official_not_on_portal": 460,
+   "rendering_in_force_not_on_portal": 1
+  },
+  "GL": {
+   "acts": 732,
+   "compared": 632,
+   "disagree_rendering_in_force_official_repealed": 1,
+   "disagree_rendering_repealed_official_in_force": 13,
+   "in_rendering": 732,
+   "official_abrogated": 143,
+   "official_in_force": 489,
+   "official_not_on_portal": 100
+  },
+  "GR": {
+   "acts": 669,
+   "compared": 591,
+   "disagree_rendering_repealed_official_in_force": 8,
+   "in_rendering": 669,
+   "official_abrogated": 172,
+   "official_in_force": 419,
+   "official_not_on_portal": 78
+  },
+  "LU": {
+   "acts": 1019,
+   "compared": 807,
+   "disagree_rendering_repealed_official_in_force": 9,
+   "in_rendering": 1019,
+   "official_abrogated": 177,
+   "official_in_force": 630,
+   "official_not_on_portal": 212
+  },
+  "NW": {
+   "acts": 730,
+   "compared": 413,
+   "disagree_rendering_repealed_official_in_force": 1,
+   "in_rendering": 706,
+   "official_abrogated": 36,
+   "official_in_force": 401,
+   "official_not_on_portal": 293
+  },
+  "OW": {
+   "acts": 873,
+   "compared": 597,
+   "disagree_rendering_repealed_official_in_force": 5,
+   "in_rendering": 870,
+   "official_abrogated": 83,
+   "official_in_force": 517,
+   "official_not_on_portal": 273
+  },
+  "SG": {
+   "acts": 1406,
+   "compared": 1077,
+   "disagree_rendering_repealed_official_in_force": 2,
+   "in_rendering": 1405,
+   "official_abrogated": 347,
+   "official_in_force": 731,
+   "official_not_on_portal": 328
+  },
+  "SH": {
+   "acts": 621,
+   "compared": 436,
+   "disagree_rendering_repealed_official_in_force": 3,
+   "in_rendering": 621,
+   "official_abrogated": 4,
+   "official_in_force": 432,
+   "official_not_on_portal": 185
+  },
+  "SO": {
+   "acts": 1520,
+   "compared": 1069,
+   "disagree_rendering_in_force_official_repealed": 28,
+   "in_rendering": 1098,
+   "official_abrogated": 951,
+   "official_in_force": 540,
+   "official_not_on_portal": 29
+  },
+  "TG": {
+   "acts": 609,
+   "compared": 520,
+   "disagree_rendering_repealed_official_in_force": 4,
+   "in_rendering": 609,
+   "official_abrogated": 59,
+   "official_in_force": 461,
+   "official_not_on_portal": 89
+  },
+  "UR": {
+   "acts": 484,
+   "compared": 377,
+   "disagree_rendering_repealed_official_in_force": 4,
+   "in_rendering": 482,
+   "official_in_force": 379,
+   "official_not_on_portal": 105
+  },
+  "VS": {
+   "acts": 916,
+   "compared": 744,
+   "disagree_rendering_repealed_official_in_force": 13,
+   "in_rendering": 900,
+   "official_abrogated": 67,
+   "official_in_force": 693,
+   "official_not_on_portal": 156
+  },
+  "ZG": {
+   "acts": 915,
+   "compared": 832,
+   "disagree_rendering_repealed_official_in_force": 2,
+   "in_rendering": 915,
+   "official_abrogated": 142,
+   "official_in_force": 690,
+   "official_not_on_portal": 83
+  }
+ },
+ "not_readable": {
+  "JU": "official consolidated text is published as PDF only",
+  "NE": "the official portal (rsn.ne.ch) did not answer",
+  "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
+  "ZH": "official consolidated text is published as PDF only"
+ },
+ "page_cantons": {
+  "GE": {
+   "acts": 831,
+   "compared": 831,
+   "disagree_rendering_repealed_official_in_force": 8,
+   "official_in_force": 831
+  },
+  "TI": {
+   "acts": 611,
+   "compared": 611,
+   "disagree_rendering_repealed_official_in_force": 3,
+   "official_in_force": 611
+  },
+  "VD": {
+   "acts": 1988,
+   "compared": 951,
+   "disagree_rendering_repealed_official_in_force": 79,
+   "official_in_force": 1988
+  }
+ }
+}

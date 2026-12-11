@@ -1,0 +1,670 @@
+number,official_status,abrogation_date,source,page,rendering_flag,rendering_repealed_date,title,note
+110.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/110.100,in_force,,Verfassung des Kantons Graubünden,
+110.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/110.200,in_force,,Gesetz über die Einteilung des Kantons Graubünden in Regionen,
+110.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/110.300,in_force,,"Verordnung zum Vollzug des Bundesgesetzes über den Schutz des Schweizerwappens und anderer öffentlicher Zeichen (Kantonale Wappenschutzverordnung, KWSchV)",
+130.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/130.100,in_force,,Bürgerrechtsgesetz des Kantons Graubünden (KBüG),
+130.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/130.110,in_force,,Verordnung zum Bürgerrechtsgesetz des Kantons Graubünden (KBüV),
+130.200,abrogated,2010-12-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/130.200,repealed,,Gesetz über die Niederlassung der Schweizer,Ausser Kraft! (aufgehoben am 15.06.2010 per 01.12.2010 - 2010-021)
+130.250,abrogated,2010-12-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/130.250,repealed,,Ausführungsbestimmungen zum Gesetz über die Niederlassung der Schweizer,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.12.2010 - 2010-025)
+130.500,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/130.500,repealed,,,number not in the portal's index
+150.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/150.100,in_force,,Gesetz über die politischen Rechte im Kanton Graubünden (GPR),
+150.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/150.200,in_force,,Verordnung über die politischen Rechte im Kanton Graubünden (VPR),
+150.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/150.300,in_force,,Verordnung über die Nationalratswahlen,
+150.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/150.400,in_force,,Gesetz über die Wahl des Grossen Rates (Grossratswahlgesetz; GRWG),
+150.410,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/150.410,in_force,,Verordnung über die Wahl des Grossen Rates (Grossratswahlverordnung; GRWV),
+170.010,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.010,repealed,,,number not in the portal's index
+170.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.050,in_force,,Gesetz über die Staatshaftung (SHG),
+170.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.100,in_force,,Gesetz über den Grossen Rat (Grossratsgesetz; GRG),
+170.140,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.140,in_force,,Geschäftsordnung des Grossen Rates (GGO),
+170.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.300,in_force,,Regierungs- und Verwaltungsorganisationsgesetz (RVOG),
+170.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.310,in_force,,Regierungs- und Verwaltungsorganisationsverordnung (RVOV),
+170.320,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.320,repealed,,,number not in the portal's index
+170.325,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.325,repealed,,,number not in the portal's index
+170.340,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.340,in_force,,Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen,
+170.360,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.360,in_force,,Gebührenverordnung für die Standeskanzlei,
+170.375,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.375,in_force,,Verordnung betreffend Auslagenersatz und Geschenkannahme,
+170.380,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.380,in_force,,Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der Regierung (GGVR),
+170.385,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.385,repealed,,,number not in the portal's index
+170.390,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.390,repealed,,,number not in the portal's index
+170.395,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.395,repealed,,,number not in the portal's index
+170.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.400,in_force,,"Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden (Personalgesetz, PG)",
+170.410,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.410,in_force,,Personalverordnung (PV),
+170.415,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.415,in_force,,Arbeitszeitverordnung (AzV),
+170.420,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.420,in_force,,Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden,
+170.430,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.430,in_force,,Reglement über die vorzeitige Pensionierung (VP-Reglement),
+170.440,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.440,in_force,,"Verordnung über die Krankentaggeld-Versicherung (KTV-Verordnung, KTV-VO)",
+170.450,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.450,in_force,,Gesetz über die Pensionskasse Graubünden (PKG),
+170.480,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.480,in_force,,Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe sowie der Psychiatrischen Dienste Graubünden,
+170.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.500,in_force,,Verordnung über die Informatik in der kantonalen Verwaltung (InfV),
+170.600,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.600,repealed,,,number not in the portal's index
+170.700,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.700,in_force,,Verordnung über die Deckung des Bürobedarfs in der kantonalen Verwaltung,
+170.800,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/170.800,in_force,,Verordnung über das Parkplatzmanagement der kantonalen Verwaltung (PMV),
+171.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/171.000,in_force,,Gesetz über das Öffentlichkeitsprinzip (Öffentlichkeitsgesetz),
+171.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/171.100,in_force,,Kantonales Datenschutzgesetz (KDSG),
+171.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/171.110,in_force,,"Verordnung zum Kantonalen Datenschutzgesetz (Kantonale Datenschutzverordnung, VKDSG)",
+171.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/171.120,in_force,,"Verordnung über die Bildüberwachung des öffentlichen und öffentlich zugänglichen Raums (Bildüberwachungsverordnung, VBÜ)",
+171.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/171.200,in_force,,"Gesetz über die Einwohnerregister und weitere Personen- und Objektregister (Einwohnerregistergesetz, ERG)",
+171.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/171.210,in_force,,"Verordnung zum Gesetz über die Einwohnerregister und weitere Personen- und Objektregister (Einwohnerregisterverordnung, ERV)",
+173.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.000,in_force,,Gerichtsorganisationsgesetz (GOG),
+173.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.010,in_force,,Verordnung über die Organisation und Geschäftsführung des Obergerichts (OGV),
+173.020,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.020,in_force,,Geschäftsordnung des Justizgerichts,
+173.050,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.050,repealed,,Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder des Kantons- und des Verwaltungsgerichts (GGVG),Ausser Kraft! (aufgehoben am 14.06.2022 per 01.01.2025 - 2023-008)
+173.100,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.100,repealed,,"Verordnung über die Organisation des Kantonsgerichts (Kantonsgerichtsverordnung, KGV)",Ausser Kraft! (aufgehoben am 04.06.2024 per 01.01.2025 - 2024-014)
+173.110,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.110,repealed,,,number not in the portal's index
+173.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.120,in_force,,Geschäftsordnung des Regionalgerichts Albula,
+173.125,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.125,in_force,,Geschäftsordnung des Regionalgerichts Bernina,
+173.130,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.130,in_force,,Geschäftsordnung des Regionalgerichts Engiadina Bassa/Val Müstair,
+173.135,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.135,in_force,,Geschäftsordnung des Regionalgerichts Imboden,
+173.140,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.140,in_force,,Geschäftsordnung des Regionalgerichts Landquart,
+173.145,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.145,in_force,,Geschäftsordnung des Regionalgerichts Moesa,
+173.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.150,in_force,,Geschäftsordnung des Regionalgerichts Maloja,
+173.155,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.155,in_force,,Geschäftsordnung des Regionalgerichts Plessur,
+173.160,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.160,in_force,,Geschäftsordnung des Regionalgerichts Prättigau/Davos,
+173.165,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.165,in_force,,Geschäftsordnung des Regionalgerichts Surselva,
+173.170,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.170,in_force,,Geschäftsordnung des Regionalgerichts Viamala,
+173.180,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.180,in_force,,Reglement über die Organisation der Stabsstelle der Regionalgerichte (ROStR),
+173.190,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.190,in_force,,"Verordnung über die Organisation und Geschäftsführung der Schlichtungsbehörden (Schlichtungsbehördenverordnung, SBV)",
+173.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.200,in_force,,Verordnung über die Justizaufsicht (JAV),
+173.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.210,in_force,,Verordnung über das Finanz- und Rechnungswesen im Justizbereich (FRJV),
+173.300,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.300,repealed,,Verordnung über die Organisation des Verwaltungsgerichtes (VGV),Ausser Kraft! (aufgehoben am 16.04.2024 per 01.01.2025 - 2024-011)
+173.310,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.310,repealed,,,number not in the portal's index
+173.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.400,in_force,,Verordnung über die elektronische Stimmabgabe und Wahl in den Leitungsorganen der Gerichte (ESWV),
+173.500,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.500,repealed,,"Verordnung über die Organisation, die Besoldung und das Rechnungswesen der Regionalgerichte (Regionalgerichtsverordnung, RGV)",Ausser Kraft! (aufgehoben am 04.06.2024 per 01.01.2025 - 2024-015)
+173.510,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.510,in_force,,"Verordnung über die Besoldung der nebenamtlichen Mitglieder richterlicher Behörden (Besoldungsverordnung, BSV)",
+173.520,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.520,in_force,,Verordnung über die Information der Öffentlichkeit durch die richterlichen Behörden (VIÖ),
+173.600,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/173.600,repealed,,"Verordnung über die Stellung, Besoldung und das Rechnungswesen der Schlichtungsbehörden (Schlichtungsbehördenverordnung, SBV)",Ausser Kraft! (aufgehoben am 04.06.2024 per 01.01.2025 - 2024-016)
+175.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/175.050,in_force,,Gemeindegesetz des Kantons Graubünden (GG),
+175.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/175.100,in_force,,Verordnung zur Finanzaufsicht über die Gemeinden (FiAV),
+175.500,abrogated,2017-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/175.500,repealed,,Offizielle Bezeichnung der bündnerischen Kreis- und Gemeindewappen,Ausser Kraft! (aufgehoben am 26.04.2016 per 01.01.2017 - --)
+177.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/177.100,in_force,,Gesetz über die digitale Verwaltung (DVG),
+177.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/177.110,in_force,,Verordnung zum Gesetz über die digitale Verwaltung (VDVG),
+180.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/180.100,in_force,,"Gesetz über die Gesetzessammlungen und das Amtsblatt (Publikationsgesetz, PuG)",
+180.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/180.200,in_force,,Verordnung betreffend die Verwendung von Rumantsch Grischun für die romanischen Abstimmungsunterlagen und das romanische Bündner Rechtsbuch,
+180.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/180.500,in_force,,Verordnung über das Amtsblatt des Kantons Graubünden,
+210.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/210.100,in_force,,Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EGzZGB),
+210.150,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/210.150,repealed,,Verordnung zur Umsetzung von Artikel 28b des Schweizerischen Zivilgesetzbuches,Ausser Kraft! (aufgehoben am 21.12.2010 per 01.01.2011 - 2010-056)
+210.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/210.200,in_force,,Einführungsgesetz zum Schweizerischen Obligationenrecht (EGzOR),
+210.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/210.300,in_force,,Notariatsgesetz (NotG),
+210.350,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/210.350,in_force,,Notariatsverordnung (NotV),
+210.370,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/210.370,in_force,,Verordnung über die Notariatsgebühren (NotGebV),
+213.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/213.500,in_force,,Zivilstandsverordnung des Kantons Graubünden (KZStV),
+215.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/215.010,in_force,,Verordnung zum Kindes- und Erwachsenenschutz (KESV),
+215.020,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/215.020,in_force,,Kantonale Adoptionsverordnung (KAdoV),
+215.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/215.050,in_force,,Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder,
+215.100,abrogated,2013-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/215.100,repealed,,Verordnung über die Geschäftsführung und Entschädigung der vormundschaftlichen Organe,Ausser Kraft! (aufgehoben am 11.12.2012 per 01.01.2013 - 2012-050)
+215.200,abrogated,2013-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/215.200,repealed,,Verordnung über die Ausrichtung von Kantonsbeiträgen an die Aufwendungen der Kreise für das Vormundschaftswesen und die Amtsvormundschaften,Ausser Kraft! (aufgehoben am 11.12.2012 per 01.01.2013 - 2012-050)
+217.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.100,in_force,,Verordnung über das Grundbuch im Kanton Graubünden (KGBV),
+217.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.200,in_force,,Verordnung über die Gebühren der Grundbuchämter,
+217.250,abrogated,2012-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.250,repealed,,Verordnung über die amtliche Vermessung im Kanton Graubünden,Ausser Kraft! (aufgehoben am 20.12.2011 per 01.01.2012 - 2011-052)
+217.260,abrogated,2012-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.260,repealed,,Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der Amtlichen Vermessung,Ausser Kraft! (aufgehoben am 20.12.2011 per 01.01.2012 - 2011-053)
+217.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.300,in_force,,Kantonales Geoinformationsgesetz (KGeoIG),
+217.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.310,in_force,,Kantonale Geoinformationsverordnung (KGeoIV),
+217.320,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.320,in_force,,Verordnung über die amtliche Vermessung in Graubünden (KVAV),
+217.330,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.330,in_force,,Gebührenverordnung zum kantonalen Geoinformationsgesetz (GKGeoIG),
+217.340,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.340,in_force,,Verordnung über den Leitungskataster (KVLK),
+217.400,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.400,repealed,,,number not in the portal's index
+217.550,abrogated,2015-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.550,repealed,,Verordnung betreffend Anlage und Führung von Verzeichnissen über Korporationsteilrechte,Ausser Kraft! (aufgehoben am 20.10.2014 per 01.01.2015 - 2014-022)
+217.600,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.600,in_force,,Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland (BewG),
+217.650,abrogated,2015-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/217.650,repealed,,Verordnung über den Fähigkeitsausweis der Grundbuchverwalter,Ausser Kraft! (aufgehoben am 20.10.2014 per 01.01.2015 - 2014-022)
+219.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.050,in_force,,Pflegekindergesetz,
+219.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.100,in_force,,Verordnung betreffend die Aufsicht über die Stiftungen,
+219.110,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.110,repealed,,,number not in the portal's index
+219.130,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.130,in_force,,"Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin (IVBSA)",
+219.140,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.140,in_force,,"Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin (IVBSA)",
+219.150,abrogated,2026-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.150,repealed,,Genehmigung der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 2005 durch den Kanton Graubünden (Beitritt zur Ostschweizer BVG- und Stiftungsaufsicht),Ausser Kraft! (aufgehoben am 22.10.2024 per 01.01.2026)
+219.160,abrogated,2026-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.160,repealed,2026-01-01,Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht,Ausser Kraft! (aufgehoben am 22.10.2024 per 01.01.2026)
+219.200,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.200,repealed,,,number not in the portal's index
+219.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.210,in_force,,Verordnung über die Zusammenarbeit und Koordination in der Jugendhilfe,
+219.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.300,in_force,,Verordnung über die Gebühren für Verrichtungen beim Erbgang,
+219.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.400,in_force,,Ausführungsbestimmungen zur eidgenössischen Verordnung vom 30. Oktober 1917 betreffend die Viehverpfändung,
+219.600,abrogated,2010-09-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.600,repealed,,Vollziehungsverordnung über das Handelsregister,Ausser Kraft! (aufgehoben am 10.08.2010 per 01.09.2010)
+219.800,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/219.800,repealed,,Vollziehungsverordnung zum Schweizerischen Obligationenrecht (Miete und Pacht von Wohn- und Geschäftsräumen),Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-055)
+220.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/220.000,in_force,,Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EGzSchKG),
+220.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/220.010,in_force,,Verordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (RVzEGzSchKG),
+220.100,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/220.100,repealed,,Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GVV zum SchKG),Ausser Kraft! (aufgehoben am 13.01.2015 per 01.01.2016 - 2015-004)
+220.150,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/220.150,repealed,,Ausführungsbestimmungen über die Haftpflichtversicherung für die Haftung des Kantons nach dem Bundesgesetz über Schuldbetreibung und Konkurs,Ausser Kraft! (aufgehoben am 01.12.2015 per 01.01.2016 - 2015-045)
+220.300,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/220.300,repealed,,Beitritt des Kantons Graubünden zum Konkordat vom 28. Oktober 1971 über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+220.310,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/220.310,repealed,2011-01-01,Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+310.000,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/310.000,repealed,,,number not in the portal's index
+310.050,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/310.050,repealed,,,number not in the portal's index
+310.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/310.100,in_force,,Anwaltsgesetz (AnwG),
+310.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/310.200,in_force,,Anwaltsverordnung (AnwV),
+310.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/310.210,in_force,,"Verordnung über die Anwaltsprüfung (Anwaltsprüfungsverordnung, AnwPV)",
+310.250,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/310.250,in_force,,"Verordnung über die Bemessung des Honorars der Rechtsanwältinnen und Rechtsanwälte (Honorarverordnung, HV)",
+320.000,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.000,repealed,,Zivilprozessordnung des Kantons Graubünden (ZPO),Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.030,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.030,repealed,,Beitritt des Kantons Graubünden zum Konkordat über die Vollstreckung von Zivilurteilen,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.035,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.035,repealed,2011-01-01,Konkordat über die Vollstreckung von Zivilurteilen,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.050,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.050,repealed,,Beitritt des Kantons Graubünden zum Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.060,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.060,repealed,2011-01-01,Konkordat über die Schiedsgerichtsbarkeit,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.065,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.065,repealed,,Beitritt des Kantons Graubünden zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.067,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.067,repealed,2011-01-01,Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.070,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.070,repealed,,Verordnung über die Verfahrenskosten und Entschädigung im Zivilverfahren,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-055)
+320.075,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.075,repealed,,Kostentarif im Zivilverfahren,Ausser Kraft! (aufgehoben am 21.12.2010 per 01.01.2011 - 2010-056)
+320.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.100,repealed,,Einführungsgesetz zur Schweizerischen Zivilprozessordnung (EGzZPO),
+320.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.110,in_force,,Verordnung zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung (RVzEGzZPO),
+320.200,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.200,repealed,,,number not in the portal's index
+320.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.210,in_force,,Verordnung über die Gerichtsgebühren in Zivilverfahren (VGZ),
+320.300,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.300,repealed,,,number not in the portal's index
+320.400,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.400,repealed,2011-01-01,Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-046)
+320.500,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/320.500,repealed,,,number not in the portal's index
+350.000,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.000,repealed,,Gesetz über die Strafrechtspflege (StPO),Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-045)
+350.030,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.030,repealed,,Beitritt des Kantons Graubünden zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-045)
+350.035,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.035,repealed,2011-01-01,Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-045)
+350.050,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.050,repealed,,Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft (OV),Ausser Kraft! (aufgehoben am 21.12.2010 per 01.01.2011 - 2010-054)
+350.070,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.070,repealed,,Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-053)
+350.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.100,repealed,,Einführungsgesetz zur Schweizerischen Strafprozessordnung (EGzStPO),
+350.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.110,in_force,,Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung (RVzEGzStPO),
+350.140,abrogated,2020-12-31,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.140,repealed,,Verordnung über die Leumundszeugnisse,Ausser Kraft! (aufgehoben am 27.10.2020 per 31.12.2020 - 2020-046)
+350.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.150,in_force,,Verordnung zur DNA-Profil-Gesetzgebung des Bundes,
+350.200,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.200,repealed,,Verordnung über die Kosten im Strafverfahren,Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-053)
+350.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.210,in_force,,Verordnung über die Gerichtsgebühren in Strafverfahren (VGS),
+350.230,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.230,repealed,,Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen,Ausser Kraft! (aufgehoben am 21.12.2010 per 01.01.2011 - 2010-054)
+350.250,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.250,repealed,,Verordnung über die schriftliche Mitteilung von Strafentscheiden,Ausser Kraft! (aufgehoben am 21.12.2010 per 01.01.2011 - 2010-054)
+350.320,abrogated,2026-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.320,repealed,,Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 (GVV zum Sprengstoffgesetz),Ausser Kraft! (aufgehoben am 20.10.2025 per 01.01.2026 - 2025-064)
+350.325,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.325,in_force,,"Vollziehungsverordnung zum eidgenössischen Sprengstoffrecht (Kantonale Sprengstoffverordnung, KSprstV)",
+350.330,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.330,repealed,,,number not in the portal's index
+350.340,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.340,repealed,,"Vollziehungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997 (GVV zum WG)",Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-053)
+350.345,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.345,in_force,,"Ausführungsbestimmungen zum Bundesgesetz über Waffen, Waffenzubehör und Munition (RABzWG)",
+350.395,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.395,in_force,,Beitritt des Kantons Graubünden zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004,
+350.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.400,in_force,,Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004,
+350.410,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.410,repealed,2007-01-01,,number not in the portal's index
+350.450,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.450,repealed,,,number not in the portal's index
+350.460,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.460,repealed,,,number not in the portal's index
+350.480,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.480,repealed,,,number not in the portal's index
+350.490,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.490,repealed,,Verordnung über das Verwaltungsstrafverfahren (VStV),Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-053)
+350.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.500,in_force,,"Gesetz über den Justizvollzug im Kanton Graubünden (Justizvollzugsgesetz, JVG)",
+350.510,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.510,in_force,,"Verordnung über den Justizvollzug im Kanton Graubünden (Justizvollzugsverordnung, JVV)",
+350.520,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/350.520,in_force,,Verordnung über die Vollzugseinrichtungen im Kanton Graubünden (VEV),
+370.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.100,in_force,,Gesetz über die Verwaltungsrechtspflege (VRG),
+370.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.110,in_force,,Verordnung über die Gebühren und Barauslagen in öffentlich-rechtlichen Verfahren vor dem Obergericht (VGÖ),
+370.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.120,in_force,,Verordnung über die Kosten in Verwaltungsverfahren (VKV),
+370.130,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.130,in_force,,Verordnung über den elektronischen Rechtsverkehr (VERV),
+370.140,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.140,in_force,,Verordnung über die Gebühren und Barauslagen in Verfahren vor dem Justizgericht,
+370.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.300,in_force,,Einführungsgesetz zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht (EGzSSV),
+370.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.310,in_force,,Verordnung über die Entlöhnung von Schlichtungsbehörde und Schiedsgericht nach EGzSSV (VESV),
+370.600,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/370.600,repealed,,,number not in the portal's index
+410.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/410.100,in_force,,Neuregelung der Aufsicht über die Klosterverwaltungen,
+420.150,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.150,repealed,,Verordnung über die Registrierung von Ausbildungsinstitutionen im Kanton Graubünden,Ausser Kraft! (aufgehoben am 26.11.2024 per 01.01.2025 - 2024-046)
+420.200,abrogated,2019-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.200,repealed,,Verordnung über die Wohnheime der kantonalen Schulen,Ausser Kraft! (aufgehoben am 02.07.2019 per 01.08.2019 - 2019-014)
+420.500,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.500,repealed,,Gesetz über die Kindergärten im Kanton Graubünden (Kindergartengesetz),Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-040)
+420.510,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.510,repealed,,Verordnung betreffend Aufnahme von vierjährigen Kindern in den Kindergarten,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+420.520,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.520,repealed,,Wählbarkeit von Kindergärtnerinnen,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+420.525,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.525,repealed,,Verordnung über die Kindergartenaufsicht im Kanton Graubünden,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+420.540,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.540,repealed,,Verordnung über die Förderung von Kindern mit Behinderungen in den Kindergärten des Kantons Graubünden,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+420.550,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.550,repealed,,Versicherungsleistungen für Kindergärtnerinnen und Kinder im Kindergarten,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+420.570,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.570,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993,
+420.575,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/420.575,in_force,,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,
+421.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.000,in_force,,"Gesetz für die Volksschulen des Kantons Graubünden (Volksschulgesetz, VSG)",
+421.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.010,in_force,,"Verordnung zum Volksschulgesetz (Volksschulverordnung, VSV)",
+421.015,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.015,repealed,,Verordnung für die Führung und Organisation der Volksschul-Oberstufe,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.020,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.020,repealed,,Verordnung zur Organisation von Kleinklassen,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.025,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.025,repealed,,Verordnung über Beitragsleistungen für Schulleitungen (Schulleitungsverordnung),Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.030,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.030,in_force,,Verordnung über weiter gehende Tagesstrukturen (Tagesstrukturverordnung),
+421.040,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.040,in_force,,Verordnung über das Aufnahmeverfahren betreffend Talentklassen (AVOT),
+421.050,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.050,repealed,,Verordnung über den Schulpsychologischen Dienst im Kanton Graubünden,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-037)
+421.070,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.070,repealed,,"Verordnung über die Wählbarkeit von Lehrpersonen für Kleinklassen, Realschulen und Sekundarschulen sowie von Fachlehrpersonen",Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.080,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.080,repealed,,Verordnung über die Besoldung der Volksschullehrpersonen und Kindergartenlehrpersonen im Kanton Graubünden (LBV),Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-038)
+421.090,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.090,repealed,,Ausführungsbestimmungen über die Bewilligung und Subventionierung von Fortbildungsurlauben der Volksschullehrer,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.150,in_force,,Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination,
+421.160,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.160,in_force,,Konkordat über die Schulkoordination,
+421.180,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.180,repealed,,Verordnung über die Promotion an den Volksschulen des Kantons Graubünden (Promotionsverordnung),Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.200,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.200,repealed,,Verordnung über das Übertrittsverfahren in die Volksschul-Oberstufe (Übertrittsverordnung),Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.210,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.210,repealed,,Verordnung über die Talschaftssekundarschulen mit möglicher gymnasialer Vorbildung,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-039)
+421.300,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.300,repealed,,Verordnung über die Subventionierung von Schul- und Schulsportanlagen (Schulbauverordnung) (Schulbauverordnung),Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.310,abrogated,2010-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.310,repealed,,Verordnung über den Verzicht auf Beiträge an Schul- und Schulsportanlagen im Volksschulbereich,Ausser Kraft! (aufgehoben am 04.12.2007 per 01.01.2010)
+421.350,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.350,repealed,,Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.400,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.400,repealed,,Verordnung über die Schulaufsicht im Kanton Graubünden,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.600,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.600,repealed,,Verordnung über die Versicherungsleistungen für die Schülerinnen und Schüler und für die Lehrpersonen,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+421.800,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.800,in_force,,Verordnung über den schulärztlichen Dienst,
+421.850,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.850,in_force,,Verordnung über die Schulzahnpflege,
+421.900,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/421.900,repealed,,Verordnung über die sprachliche Förderung fremdsprachiger Kinder in den Kindergärten und Volksschulen des Kantons Graubünden,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+425.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.000,in_force,,"Gesetz über die Mittelschulen im Kanton Graubünden (Mittelschulgesetz, MSG)",
+425.040,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.040,in_force,,Verordnung über die Aufsichtskommission im Mittelschulwesen,
+425.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.050,in_force,,Verordnung über das Gymnasium (GymV),
+425.060,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.060,in_force,,Verordnung über das Aufnahmeverfahren an den Mittelschulen (AufnahmeV),
+425.080,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.080,in_force,,Verordnung über Beitragszahlungen und Gebühren im Mittelschulwesen des Kantons Graubünden (MSBGV),
+425.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.100,in_force,,"Verordnung über die Organisation der Mittelschulen mit kantonaler Trägerschaft (Mittelschulorganisationsverordnung, MSOV)",
+425.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.110,in_force,,Schulordnung der Bündner Kantonsschule als kantonale Mittelschule am Standort Chur (Schulordnung BKS),
+425.120,abrogated,2015-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.120,repealed,,Verordnung über das Schulgeld und die Gebühren für die Schüler der Bündner Kantonsschule,Ausser Kraft! (aufgehoben am 30.06.2015 per 01.08.2015 - 2015-026)
+425.130,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.130,in_force,,Verordnung über die Handelsmittelschule (HMSV),
+425.135,abrogated,2019-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.135,repealed,,Führung einer Diplommittelschule an der Bündner Kantonsschule,Ausser Kraft! (aufgehoben am 23.10.2018 per 01.08.2019 - --)
+425.140,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.140,in_force,,Verordnung über die Fachmittelschule (FMSV),
+425.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.150,in_force,,Verordnung über die Informatikmittelschule (IMSV),
+425.170,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.170,repealed,,Verordnung über die Wohnheime im Mittelschulwesen (VWM),
+425.180,abrogated,2007-12-31,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.180,repealed,2007-12-31,Vereinbarung zwischen dem Kanton St. Gallen und dem Kanton Graubünden über die Ausbildung der Abschlussklassenlehrer,Ausser Kraft! (aufgehoben am 31.12.2007 per 31.12.2007)
+425.185,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.185,in_force,,Anerkennung der Fähigkeitsprüfungen für Sekundarlehrer und Fachlehrer auf Sekundarschulstufe an der Universität Zürich,
+425.400,abrogated,2022-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.400,repealed,,Romanischkurse für die Nichtromanen an der Bündner Kantonsschule,Ausser Kraft! (aufgehoben am 22.02.2022 per 01.08.2022 - 2022-011)
+425.450,abrogated,2022-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.450,repealed,,Reglement für die Kadettenmusik der Kantonsschule,Ausser Kraft! (aufgehoben am 22.02.2022 per 01.08.2022 - 2022-011)
+425.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.500,in_force,,Benützungs- und Gebührenverordnung für die Mittelschulen mit kantonaler Trägerschaft (BGV kantonale Mittelschulen),
+425.550,abrogated,2022-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.550,repealed,,Verordnung über die Lehrmittelsammlungen und die Schulbibliotheken an der Bündner Kantonsschule,Ausser Kraft! (aufgehoben am 22.02.2022 per 01.08.2022 - 2022-011)
+425.560,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/425.560,repealed,,,number not in the portal's index
+427.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.000,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich vom 20. Juni 2013,
+427.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.010,in_force,,Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat),
+427.100,abrogated,2022-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.100,repealed,,Beitritt des Kantons Graubünden zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997,Ausser Kraft! (aufgehoben am 15.06.2020 per 01.01.2022 - 2021-027)
+427.110,abrogated,2022-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.110,repealed,2022-01-01,Interkantonale Universitätsvereinbarung,Ausser Kraft! (aufgehoben am 15.06.2020 per 01.01.2022 - 2021-027)
+427.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.200,in_force,,Gesetz über Hochschulen und Forschung (GHF),
+427.205,abrogated,2014-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.205,repealed,,Verordnung zum Gesetz über die Pädagogische Hochschule,Ausser Kraft! (aufgehoben am 08.07.2014 per 01.08.2014 - 2014-013)
+427.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.210,in_force,,Verordnung über Hochschulen mit kantonaler Trägerschaft (VH),
+427.220,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.220,repealed,,Verordnung über Hochschulen ohne kantonale Trägerschaft und über Forschung (VHF),
+427.230,abrogated,2014-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.230,repealed,,Verordnung über den Fachhochschulrat der Pädagogischen Fachhochschule,Ausser Kraft! (aufgehoben am 08.07.2014 per 01.08.2014 - 2014-013)
+427.240,abrogated,2014-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.240,repealed,,Verordnung über Ausbildungen und Prüfungen an der Pädagogischen Hochschule (AusbildungsVO),Ausser Kraft! (aufgehoben am 08.07.2014 per 01.08.2014 - 2014-013)
+427.290,abrogated,2014-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.290,repealed,,Verordnung über den Vorkurs für die Zulassung zum Studium an der Pädagogischen Hochschule (VorkursVO),Ausser Kraft! (aufgehoben am 08.07.2014 per 01.08.2014 - 2014-013)
+427.500,abrogated,2014-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.500,repealed,,Gesetz über die Hochschule für Technik und Wirtschaft (HTWG),Ausser Kraft! (aufgehoben am 08.07.2014 per 01.08.2014 - 2014-011)
+427.510,abrogated,2014-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.510,repealed,,Verordnung zum Gesetz über die Hochschule für Technik und Wirtschaft,Ausser Kraft! (aufgehoben am 08.07.2014 per 01.08.2014 - 2014-013)
+427.520,abrogated,2014-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.520,repealed,,"Verordnung über Studium, Forschung und Dienstleistungen an der Hochschule für Technik und Wirtschaft (StudienVO HTW) (StudienVo HTW)",Ausser Kraft! (aufgehoben am 08.07.2014 per 01.08.2014 - 2014-013)
+427.700,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.700,repealed,,Verordnung über die staatliche Anerkennung der Hochschulausweise sowie die Ausrichtung von Beiträgen an die Theologische Hochschule Chur,Ausser Kraft! (aufgehoben am 11.06.2024 per 01.01.2025 - 2024-042)
+427.710,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/427.710,repealed,,Vollziehungsverordnung über die staatliche Anerkennung der Ausweise der Theologischen Hochschule Chur,Ausser Kraft! (aufgehoben am 26.11.2024 per 01.01.2025 - 2024-045)
+430.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.000,in_force,,Gesetz über die Berufsbildung und weiterführende Bildungsangebote (BwBG),
+430.010,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.010,repealed,,,number not in the portal's index
+430.015,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.015,repealed,,,number not in the portal's index
+430.020,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.020,repealed,,,number not in the portal's index
+430.025,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.025,repealed,,,number not in the portal's index
+430.030,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.030,repealed,,,number not in the portal's index
+430.040,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.040,repealed,,,number not in the portal's index
+430.050,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.050,repealed,,,number not in the portal's index
+430.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.100,in_force,,Verordnung über die Berufsbildung und weiterführende Bildungsangebote (BwBGV),
+430.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.150,repealed,,"Verordnung über die Subventionierung von Bauten in der Berufsbildung, in weiterführenden Bildungsangeboten und an Hochschulen (Bauverordnung BwBG)",
+430.180,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.180,in_force,,Gebührenverordnung für das Amt für Berufsbildung (GebVAFB),
+430.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.200,in_force,,Verordnung über die Brückenangebote,
+430.250,abrogated,2021-12-31,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.250,repealed,,Verordnung über die berufliche Grundbildung der Hotel- und Gastrofachfrau und des Hotel- und Gastrofachmannes,Ausser Kraft! (aufgehoben am 30.11.2021 per 31.12.2021 - 2021-039)
+430.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.300,in_force,,Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote (Defizitverordnung),
+430.350,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.350,in_force,,Verordnung über Beiträge an Leistungserbringende ohne Defizitfinanzierung in der Berufsbildung und weiterführenden Bildungsangeboten (Beitragsverordnung),
+430.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.400,in_force,,Kantonale Berufsmaturitätsverordnung (KBMV),
+430.450,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.450,repealed,,,number not in the portal's index
+430.470,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.470,repealed,,,number not in the portal's index
+430.475,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.475,repealed,,,number not in the portal's index
+430.500,abrogated,2020-09-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.500,repealed,,Beteiligung des Kantons Graubünden am Neu-Technikum Buchs,Ausser Kraft! (aufgehoben am 23.10.2018 per 01.09.2020)
+430.510,abrogated,2020-09-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.510,repealed,2020-09-01,Vereinbarung über die Hochschule für Technik Buchs,Ausser Kraft! (aufgehoben am 23.10.2018 per 01.09.2020)
+430.520,abrogated,2020-09-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.520,repealed,,Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs,Ausser Kraft! (aufgehoben am 23.10.2018 per 01.09.2020)
+430.530,abrogated,2020-09-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.530,repealed,,Beitritt des Kantons Graubünden zur Vereinbarung betreffend den Bau des Grundlagentraktes des Neu-Technikums Buchs,Ausser Kraft! (aufgehoben am 23.10.2018 per 01.09.2020)
+430.540,abrogated,2020-09-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.540,repealed,2020-09-01,Vereinbarung über den Bau des Grundlagentraktes des Neu-Technikums Buchs,Ausser Kraft! (aufgehoben am 23.10.2018 per 01.09.2020)
+430.600,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/430.600,repealed,1993-01-01,,number not in the portal's index
+432.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/432.000,in_force,,Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen (AGSG),
+432.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/432.010,in_force,,Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen (VOzAGSG),
+433.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/433.100,in_force,,Gesetz über die Unterstützung der Fortbildung Jugendlicher und Erwachsener im Kanton Graubünden (Fortbildungsgesetz),
+433.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/433.150,in_force,,Vollziehungsverordnung zum Fortbildungsgesetz,
+433.170,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/433.170,in_force,,Rahmenlehrplan zum Fortbildungsgesetz,
+440.000,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/440.000,repealed,,Gesetz über die Förderung von Kindern und Jugendlichen mit Behinderungen (Behindertengesetz),Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-040)
+440.010,abrogated,2012-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/440.010,repealed,,Verordnung über die Förderung der Integration von erwachsenen Menschen mit Behinderungen,Ausser Kraft! (aufgehoben am 07.02.2012 per 01.01.2012 - 2012-006)
+440.020,abrogated,2013-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/440.020,repealed,,Verordnung über die Sonderschulung,Ausser Kraft! (aufgehoben am 25.09.2012 per 01.08.2013 - 2012-031)
+440.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/440.100,in_force,,"Gesetz zur sozialen und beruflichen Integration von Menschen mit Behinderung (Behindertenintegrationsgesetz, BIG)",
+440.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/440.110,in_force,,"Verordnung zur sozialen und beruflichen Integration von Menschen mit Behinderung (Behindertenintegrationsverordnung, BIV)",
+450.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.100,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen,
+450.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.110,in_force,,Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen,
+450.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.200,in_force,,"Gesetz über Ausbildungsbeiträge (Stipendiengesetz, StipG)",
+450.210,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.210,repealed,,,number not in the portal's index
+450.250,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.250,in_force,,"Verordnung zum Gesetz über Ausbildungsbeiträge (Stipendienverordnung, StipVO)",
+450.300,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.300,repealed,,,number not in the portal's index
+450.350,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.350,repealed,,,number not in the portal's index
+450.360,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/450.360,repealed,,,number not in the portal's index
+470.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/470.000,in_force,,Gesetz über die Förderung von Sport und Bewegung (Sportförderungsgesetz),
+470.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/470.010,in_force,,Verordnung über die Förderung von Sport und Bewegung (Sportförderungsverordnung),
+470.100,abrogated,2015-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/470.100,repealed,,Verordnung über die Förderung von Turnen und Sport,Ausser Kraft! (aufgehoben am 11.06.2014 per 01.08.2015 - 2015-025)
+470.150,abrogated,2015-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/470.150,repealed,,Ausführungsverordnung über die Förderung von Turnen und Sport,Ausser Kraft! (aufgehoben am 07.07.2015 per 01.08.2015 - 2015-031)
+470.300,abrogated,2015-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/470.300,repealed,,Verordnung über Beiträge an kantonale Sportorganisationen für «Jugend + Sport»,Ausser Kraft! (aufgehoben am 07.07.2015 per 01.08.2015 - 2015-031)
+490.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/490.000,in_force,,Gesetz über die Aktenführung und Archivierung (GAA),
+490.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/490.010,in_force,,Verordnung zum Gesetz über die Aktenführung und Archivierung (VAA),
+490.100,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/490.100,repealed,,Verordnung für das Staatsarchiv Graubünden,Ausser Kraft! (aufgehoben am 22.12.2015 per 01.01.2016 - 2015-054)
+490.150,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/490.150,repealed,,"Verordnung über die Gemeinde-, Kreis- und Bezirksarchive",Ausser Kraft! (aufgehoben am 22.12.2015 per 01.01.2016 - 2015-054)
+490.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/490.200,in_force,,Verordnung über die Kantonsbibliothek Graubünden,
+490.250,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/490.250,in_force,,Benutzungsordnung der Kantonsbibliothek Graubünden,
+491.350,abrogated,2017-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/491.350,repealed,,Phototarif für das Rätische Museum,Ausser Kraft! (aufgehoben am 05.12.2016 per 01.01.2017 - 2016-029)
+492.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/492.100,in_force,,Sprachengesetz des Kantons Graubünden (SpG),
+492.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/492.110,in_force,,Sprachenverordnung des Kantons Graubünden (SpV),
+494.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/494.300,in_force,,"Gesetz über die Förderung der Kultur (Kulturförderungsgesetz, KFG)",
+494.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/494.310,in_force,,"Verordnung zum Gesetz über die Förderung der Kultur (Kulturförderungsverordnung, KFV)",
+494.500,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/494.500,repealed,,,number not in the portal's index
+494.600,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/494.600,repealed,,,number not in the portal's index
+496.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/496.000,in_force,,"Gesetz über den Natur- und Heimatschutz im Kanton Graubünden (Kantonales Natur- und Heimatschutzgesetz, KNHG)",
+496.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/496.100,in_force,,Kantonale Natur- und Heimatschutzverordnung (KNHV),
+496.110,abrogated,2011-05-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/496.110,repealed,,Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz,Ausser Kraft! (aufgehoben am 18.04.2011 per 01.05.2011 - 2011-018)
+496.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/496.150,in_force,,Verordnung über den Schutz der Oberengadiner Seelandschaft,
+496.200,abrogated,2011-05-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/496.200,repealed,,Reglement für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes,Ausser Kraft! (aufgehoben am 18.04.2011 per 01.05.2011 - 2011-018)
+497.100,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/497.100,repealed,,,number not in the portal's index
+497.200,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/497.200,repealed,,,number not in the portal's index
+498.100,abrogated,2011-05-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/498.100,repealed,,Gesetz über den Schutz von Pflanzen und Pilzen,Ausser Kraft! (aufgehoben am 19.10.2010 per 01.05.2011 - 2011-017)
+498.150,abrogated,2011-05-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/498.150,repealed,,"Verordnung über den Schutz der Pilze (Pilzschutzverordnung, PSV)",Ausser Kraft! (aufgehoben am 18.04.2011 per 01.05.2011 - 2011-018)
+498.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/498.200,in_force,,Verordnung über den Schutz des Schweizerischen Nationalparks (Nationalparkordnung),
+498.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/498.210,in_force,,Verordnung über die Erhebung von Ordnungsbussen bei Verstössen gegen die Nationalparkordnung (OBVN),
+498.250,abrogated,2011-05-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/498.250,repealed,,Reglement für die Hilfsaufseher im Dienste des Pflanzen- und Pilzschutzes,Ausser Kraft! (aufgehoben am 18.04.2011 per 01.05.2011 - 2011-018)
+500.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.000,in_force,,Gesetz zum Schutz der Gesundheit im Kanton Graubünden (Gesundheitsgesetz),
+500.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.010,in_force,,Verordnung zum Gesundheitsgesetz (VOzGesG),
+500.040,abrogated,2012-07-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.040,repealed,,Reglement für die Sanitätskommission,Ausser Kraft! (aufgehoben am 28.02.2012 per 01.07.2012 - 2012-009)
+500.050,abrogated,2012-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.050,repealed,,Reglement für die kantonale Psychiatriekommission,Ausser Kraft! (aufgehoben am 11.10.2011 per 01.01.2012 - 2011-040)
+500.060,abrogated,2007-07-02,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.060,repealed,,Reglement für die Drogenkommission,Ausser Kraft! (aufgehoben am 18.04.2000 per 02.07.2007)
+500.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.100,in_force,,Verordnung über die Gebühren im Gesundheitsbereich,
+500.200,abrogated,2018-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.200,repealed,,Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 und zu den dazu erlassenen eidgenössischen Verordnungen,Ausser Kraft! (aufgehoben am 02.09.2016 per 01.01.2018 - 2017-025)
+500.330,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.330,repealed,,,number not in the portal's index
+500.400,abrogated,2018-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.400,repealed,,Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten (Impfgesetz),Ausser Kraft! (aufgehoben am 02.09.2016 per 01.01.2018 - 2017-023)
+500.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.500,in_force,,"Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte (Einführungsgesetz zum Heilmittelgesetz, EGzHMG)",
+500.510,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.510,in_force,,"Verordnung zum Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte (Verordnung zum Einführungsgesetz zum Heilmittelgesetz, VOzEGzHMG)",
+500.700,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.700,in_force,,Erhöhung des Beitrages des Kantons Graubünden an die Stiftung Schweizerisches Forschungsinstitut für Hochgebirgsklima und Medizin in Davos,
+500.710,abrogated,1995-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.710,repealed,,Jährlicher Betriebsbeitrag für das Laboratorium für experimentelle Chirurgie in Davos,Ausser Kraft! (aufgehoben am 29.11.1994 per 01.01.1995)
+500.800,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.800,in_force,,Gesetz über die Suchthilfe im Kanton Graubünden (Suchthilfegesetz),
+500.810,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.810,repealed,,Ausführungsbestimmungen zum Suchthilfegesetz,Ausser Kraft! (aufgehoben am 30.06.2015 per 01.01.2016 - 2015-021)
+500.900,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.900,in_force,,Gesetz über die Psychiatrischen Dienste Graubünden,
+500.920,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/500.920,in_force,,Verordnung zum Gesetz über die Psychiatrischen Dienste Graubünden (VzPDGRG),
+502.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/502.100,in_force,,Verordnung über die Amtsärzte und Amtsärztinnen,
+502.120,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/502.120,repealed,,Verordnung über die Entschädigung der Bezirksärzte für die Ausübung amtlicher Funktionen,Ausser Kraft! (aufgehoben am 21.12.2010 per 01.01.2011 - 2010-067)
+504.100,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/504.100,repealed,,Heilmittelverordnung,Ausser Kraft! (aufgehoben am 21.12.2010 per 01.01.2011 - 2010-066)
+504.150,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/504.150,repealed,,,number not in the portal's index
+504.160,abrogated,2014-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/504.160,repealed,,Kantonaler Arzneimitteltarif,Ausser Kraft! (aufgehoben am 05.11.2013 per 01.01.2014 - 2013-032)
+504.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/504.300,in_force,,Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel,
+504.350,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/504.350,repealed,,,number not in the portal's index
+504.360,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/504.360,repealed,,,number not in the portal's index
+506.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.000,in_force,,"Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen (Krankenpflegegesetz, KPG)",
+506.060,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.060,in_force,,"Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen (Verordnung zum Krankenpflegegesetz, VOzKPG)",
+506.070,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.070,repealed,,,number not in the portal's index
+506.095,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.095,repealed,,,number not in the portal's index
+506.100,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.100,repealed,,,number not in the portal's index
+506.110,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.110,repealed,,,number not in the portal's index
+506.160,abrogated,2018-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.160,repealed,,Ausführungsbestimmungen zur Organisation des Rettungswesens,Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - 2017-051)
+506.700,abrogated,2012-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.700,repealed,,Verordnung über die Anstellungsbedingungen für die Chefärzte und Leitenden Ärzte der beitragsberechtigten Spitäler im Kanton Graubünden,Ausser Kraft! (aufgehoben am 03.05.2011 per 01.01.2012 - 2011-020)
+506.750,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.750,repealed,,,number not in the portal's index
+506.800,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.800,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über die hochspezialisierte Medizin (IVHSM),
+506.810,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/506.810,in_force,,Interkantonale Vereinbarung über die hochspezialisierte Medizin (IVHSM),
+507.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/507.100,in_force,,Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Lebensmittelverordnung),
+507.210,abrogated,2019-10-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/507.210,repealed,,Verordnung über die öffentlichen Bäder und Whirlpools,Ausser Kraft! (aufgehoben am 27.08.2019 per 01.10.2019 - 2019-019)
+507.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/507.310,in_force,,"Verordnung über die Gebühren in den Bereichen Lebensmittel, Chemikalien und ökologisches Gleichgewicht (GebVLC)",
+507.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/507.400,in_force,,Kantonale Fleischhygieneverordnung,
+507.410,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/507.410,in_force,,Entschädigungstarif für die Schlachttier- und Fleischuntersuchung,
+507.420,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/507.420,in_force,,Gebührentarif für die Schlachttier- und Fleischuntersuchung sowie für Betriebsbewilligungen von Schlachtanlagen und Zerlegebetrieben,
+507.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/507.500,in_force,,Vollziehungsverordnung zum Bundesgesetz über Tabakprodukte und elektronische Zigaretten (VVzTabPG),
+508.100,abrogated,2018-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/508.100,repealed,,Verordnung über das Bestattungswesen,Ausser Kraft! (aufgehoben am 20.06.2017 per 01.01.2018 - 2017-024)
+520.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/520.100,in_force,,Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz),
+520.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/520.200,in_force,,Verordnung über das Bettagsmandat und die Bettagskollekte,
+530.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/530.100,in_force,,Einführungsgesetz zum Arbeitsgesetz und zur Unfallverhütung nach Unfallversicherungsgesetz,
+530.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/530.150,in_force,,Verordnung zum Einführungsgesetz zum Arbeitsgesetz und zur Unfallverhütung nach Unfallversicherungsgesetz,
+530.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/530.200,in_force,,Ausführungsbestimmungen zum Heimarbeitsgesetz,
+530.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/530.300,in_force,,Verordnung zum Vollzug des Personenverkehrsabkommens,
+535.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/535.100,in_force,,Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
+535.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/535.200,in_force,,Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis,
+535.230,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/535.230,in_force,,Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis (NAV LW),
+535.250,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/535.250,in_force,,Normalarbeitsvertrag für das Alp- und Hirtschaftspersonal (NAV Alp),
+538.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/538.100,in_force,,Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten,
+538.200,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/538.200,repealed,,Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung von Frau und Mann (VVzGlG),Ausser Kraft! (aufgehoben am 16.06.2010 per 01.01.2011 - 2010-055)
+540.100,abrogated,2012-12-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/540.100,repealed,,"Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln, Dampfgefässen und Druckbehältern",Ausser Kraft! (aufgehoben am 20.11.2012 per 01.12.2012 - 2012-046)
+542.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/542.100,in_force,,Gesetz über die Krankenversicherung und die Prämienverbilligung (KPVG),
+542.115,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/542.115,repealed,,,number not in the portal's index
+542.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/542.120,in_force,,Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung (VOzKPVG),
+542.150,abrogated,2025-07-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/542.150,repealed,,Verordnung zur bundesrätlichen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung,Ausser Kraft! (aufgehoben am 14.10.2025 per 01.07.2025 - 2025-052)
+542.200,abrogated,2012-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/542.200,repealed,,Ausführungsbestimmungen zur Verordnung des Bundesrates über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung,Ausser Kraft! (aufgehoben am 20.12.2011 per 01.01.2012 - 2011-055)
+542.300,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/542.300,repealed,,,number not in the portal's index
+543.100,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/543.100,repealed,,,number not in the portal's index
+544.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/544.000,in_force,,Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EGzAHVG/IVG),
+544.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/544.010,in_force,,Vollziehungsverordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (VVzEGzAHVG/IVG),
+544.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/544.050,in_force,,Reglement über die Organisation der Sozialversicherungsanstalt des Kantons Graubünden,
+544.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/544.300,in_force,,"Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (Kantonales Gesetz über Ergänzungsleistungen)",
+544.310,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/544.310,repealed,,,number not in the portal's index
+544.320,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/544.320,in_force,,Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen (ABzKELG),
+545.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/545.100,in_force,,Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung (EGzAVG/AVIG),
+545.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/545.200,in_force,,Verordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit,
+545.260,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/545.260,repealed,,,number not in the portal's index
+545.265,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/545.265,in_force,,Geschäftsreglement der tripartiten Kommission,
+545.270,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/545.270,in_force,,Verordnung zum Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung (VOzEGzAVG/AVIG),
+545.280,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/545.280,in_force,,Reglement der Arbeitslosenkasse,
+545.290,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/545.290,in_force,,"Verordnung über den ""Bündner Arbeitslosenfonds""",
+546.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.100,in_force,,Gesetz über die öffentliche Sozialhilfe im Kanton Graubünden (Sozialhilfegesetz),
+546.210,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.210,repealed,,Ausführungsbestimmungen zum Gesetz über die öffentliche Sozialhilfe im Kanton Graubünden,Ausser Kraft! (aufgehoben am 30.06.2015 per 01.01.2016 - 2015-021)
+546.250,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.250,in_force,,"Gesetz über die Unterstützung Bedürftiger (Kantonales Unterstützungsgesetz, UG)",
+546.260,abrogated,2025-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.260,repealed,,Vollziehungsverordnung zum kantonalen Unterstützungsgesetz,Ausser Kraft! (aufgehoben am 21.10.2024 per 01.01.2025 - 2025-019)
+546.270,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.270,in_force,,Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz (ABzUG),
+546.300,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.300,repealed,,Gesetz über den Lastenausgleich für bestimmte Sozialleistungen,Ausser Kraft! (aufgehoben am 18.11.2014 per 01.01.2016 - 2014-031)
+546.320,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.320,repealed,,Ausführungsbestimmungen zum Gesetz über den Lastenausgleich für bestimmte Sozialleistungen,Ausser Kraft! (aufgehoben am 30.06.2015 per 01.01.2016 - 2015-021)
+546.380,abrogated,2014-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.380,repealed,,Verordnung für den Winkelriedfonds bündnerischer Wehrmänner,Ausser Kraft! (aufgehoben am 03.12.2013 per 01.01.2014 - 2014-001)
+546.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.500,in_force,,Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen,
+546.700,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.700,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE),
+546.710,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/546.710,in_force,,Interkantonale Vereinbarung für soziale Einrichtungen (IVSE),
+548.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/548.100,in_force,,Gesetz über die Familienzulagen (KFZG),
+548.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/548.120,in_force,,Ausführungsbestimmungen zum Gesetz über die Familienzulagen (ABzKFZG),
+548.130,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/548.130,in_force,,Interkantonale Vereinbarung vom 20. Februar 1989 über die Zuständigkeit der Familienausgleichskassen,
+548.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/548.200,in_force,,Gesetz über Mutterschaftsbeiträge,
+548.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/548.210,in_force,,Ausführungsbestimmungen zum Gesetz über Mutterschaftsbeiträge,
+548.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/548.300,in_force,,Gesetz über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden (KIBEG),
+548.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/548.310,in_force,,Verordnung über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden (KIBEV),
+549.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/549.100,in_force,,Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten (VVzOHG),
+610.100,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/610.100,repealed,,,number not in the portal's index
+613.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.000,in_force,,Polizeigesetz des Kantons Graubünden (PolG),
+613.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.100,in_force,,Polizeiverordnung (PolV),
+613.140,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.140,in_force,,"Verordnung über die Kosten für Amtshandlungen und Dienstleistungen der Kantonspolizei (Polizeikostenverordnung, PolKostV)",
+613.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.150,in_force,,Beitritt des Kantons Graubünden zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit,
+613.160,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.160,in_force,,Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit,
+613.170,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.170,in_force,,Beitritt des Kantons Graubünden zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
+613.180,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.180,in_force,,Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
+613.190,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/613.190,in_force,,Verordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (RVzBWIS),
+615.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/615.100,in_force,,Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige,
+618.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/618.100,in_force,,Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG),
+618.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/618.110,in_force,,Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung (RVzEGzAAG),
+618.120,abrogated,2023-02-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/618.120,repealed,,Verordnung über den Finanzbedarf bei Familiennachzügen von Personen aus Drittstaaten,Ausser Kraft! (aufgehoben am 31.01.2023 per 01.02.2023 - 2023-002)
+618.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/618.150,in_force,,Gebührentarif zur Ausländer- und Asylgesetzgebung,
+618.170,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/618.170,in_force,,Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen,
+618.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/618.200,repealed,,Reglement für die Integrationskommission,
+620.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/620.100,in_force,,Einführungsgesetz zum Bundesgesetz über die Wehrpflichtersatzabgabe (EGzWPEG),
+620.200,abrogated,2017-05-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/620.200,repealed,,Vollziehungsverordnung zum Bundesgesetz über den Militärpflichtersatz,Ausser Kraft! (aufgehoben am 07.12.2016 per 01.05.2017 - 2017-020)
+630.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/630.000,in_force,,"Gesetz über den Bevölkerungsschutz des Kantons Graubünden (Bevölkerungsschutzgesetz, BSG)",
+630.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/630.010,in_force,,Verordnung zum Bevölkerungsschutzgesetz (VOzBSG),
+630.100,abrogated,2016-01-02,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/630.100,repealed,,Gesetz über die Katastrophenhilfe (KHG),Ausser Kraft! (aufgehoben am 01.12.2015 per 02.01.2016 - -)
+630.120,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/630.120,repealed,,Ausführungsbestimmungen zum Gesetz über die Katastrophenhilfe,Ausser Kraft! (aufgehoben am 01.12.2015 per 01.01.2016 - 2015-038)
+630.150,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/630.150,repealed,,Gebührenverordnung für den Pflichtschutzraumbau im Zivilschutz,Ausser Kraft! (aufgehoben am 01.12.2015 per 01.01.2016 - 2015-041)
+630.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/630.200,in_force,,Kantonales Einführungsgesetz zur wirtschaftlichen Landesversorgung,
+640.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/640.100,in_force,,"Gesetz über den Zivilschutz des Kantons Graubünden (Zivilschutzgesetz, ZSG)",
+640.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/640.110,in_force,,Verordnung zum Zivilschutzgesetz (VOzZSG),
+710.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.100,in_force,,"Gesetz über den Finanzhaushalt des Kantons Graubünden (Finanzhaushaltsgesetz, FHG)",
+710.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.110,in_force,,Verordnung über den kantonalen Finanzhaushalt (FHV),
+710.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.150,in_force,,Reglement über die Tresorerie des Kantons Graubünden,
+710.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.200,repealed,,Finanzhaushaltsverordnung für die Gemeinden,
+710.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.300,repealed,,Gesetz über die Finanzaufsicht (GFA),
+710.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.400,in_force,,Verordnung zur Umsetzung der Public Corporate Governance für den Kanton Graubünden,
+710.500,abrogated,2015-08-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.500,repealed,,Verordnung über die Spezialfinanzierung Sport,Ausser Kraft! (aufgehoben am 07.07.2015 per 01.08.2015 - 2015-031)
+710.600,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/710.600,in_force,,"Reglement für die Ausrichtung von Beiträgen aus der Spezialfinanzierung Landeslotterie (Landeslotterie-Reglement, LLR)",
+720.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.000,in_force,,Steuergesetz für den Kanton Graubünden,
+720.010,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.010,repealed,,,number not in the portal's index
+720.015,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.015,in_force,,Ausführungsbestimmungen zur Steuergesetzgebung (ABzStG),
+720.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.100,in_force,,Beitritt des Kantons Graubünden zum Konkordat über den Ausschluss von Steuerabkommen,
+720.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.110,in_force,,Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,
+720.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.200,in_force,,Gesetz über die Gemeinde- und Kirchensteuern (GKStG),
+720.250,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.250,in_force,,"Gegenrechtsvereinbarungen mit den Kantonen Zürich, St. Gallen, Appenzell A.-Rh., Freiburg, Basel-Stadt, Zug, Waadt und Bern über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen und wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer",
+720.255,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.255,in_force,,"Gegenrechtsvereinbarung zwischen der Regierung des Fürstentums Liechtenstein und der Regierung des Kantons Graubünden über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von den Erbschafts- und Schenkungssteuern",
+720.260,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.260,in_force,,"Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer",
+720.265,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.265,in_force,,Gegenseitigkeitserklärung zwischen der Bundesrepublik Deutschland und dem Kanton Graubünden über die Befreiung von Zuwendungen zu gemeinnützigen und mildtätigen (wohltätigen) Zwecken von den Erbschafts- und Schenkungssteuern,
+720.270,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.270,in_force,,Gegenrechtsvereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Graubünden betreffend die Befreiung von der Erbschafts- und Schenkungssteuer,
+720.275,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.275,in_force,,Gegenrechtsvereinbarung zwischen dem Kanton Wallis und dem Kanton Graubünden betreffend die Befreiung von der Erbschafts- und Schenkungssteuer,
+720.280,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.280,in_force,,"Gegenrechtsvereinbarung zwischen der Regierung des Kantons Jura und der Regierung des Kantons Graubünden über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von den Erbschafts- und Schenkungssteuern",
+720.290,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.290,in_force,,Gegenrechtsvereinbarung betreffend die Befreiung von der Erbschafts- und Schenkungssteuer,
+720.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.300,in_force,,Gegenrechtsvereinbarung betreffend die Befreiung von der Erbschafts- und Schenkungssteuer,
+720.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.310,in_force,,Vereinbarung zwischen dem Regierungsrat des Kantons Aargau und der Regierung des Kantons Graubünden betreffend Befreiung von der Erbschafts- und Schenkungssteuer,
+720.350,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.350,repealed,,,number not in the portal's index
+720.360,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.360,repealed,,,number not in the portal's index
+720.370,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.370,repealed,,,number not in the portal's index
+720.400,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.400,repealed,,,number not in the portal's index
+720.430,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.430,repealed,,,number not in the portal's index
+720.550,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/720.550,repealed,,,number not in the portal's index
+730.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/730.100,in_force,,Beitritt des Kantons Graubünden zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 24. Juni 2005,
+730.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/730.110,in_force,,"Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV)",
+730.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/730.200,in_force,,"Gesetz über den Finanzausgleich im Kanton Graubünden (Finanzausgleichsgesetz, FAG)",
+730.210,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/730.210,repealed,,Vollziehungsverordnung zum Gesetz über den interkommunalen Finanzausgleich (VVzFAG),Ausser Kraft! (aufgehoben am 18.11.2014 per 01.01.2016 - 2014-029)
+730.220,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/730.220,in_force,,Verordnung über den Finanzausgleich (FAV),
+740.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.000,in_force,,Kantonales Jagdgesetz (KJG),
+740.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.010,in_force,,Kantonale Jagdverordnung (KJV),
+740.020,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.020,in_force,,Regierungsrätliche Jagdverordnung (RJV),
+740.025,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.025,in_force,,Verordnung über den Jagdbetrieb (Jagdbetriebsvorschriften; JBV),
+740.030,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.030,in_force,,Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen (OBVJ),
+740.040,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.040,in_force,,Verordnung über die Wildschadenverhütung und Wildschadenvergütung in der Landwirtschaft (VWL),
+740.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.050,in_force,,Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald (VWW),
+740.060,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.060,in_force,,Verordnung über die Jagdpatentgebühren (JPGV),
+740.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.100,in_force,,Kantonale Jagdprüfungsverordnung (KJPV),
+740.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.110,in_force,,Verordnung über die jagdliche Schiesspflicht (VJSP),
+740.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.200,in_force,,Verordnung über die Wildschutzgebiete (VWSG),
+740.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.300,in_force,,Kantonale Hegeverordnung (KHV),
+740.330,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.330,in_force,,Kantonale Steinwildverordnung (KStV),
+740.350,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.350,in_force,,Kantonale Jagdhundeverordnung (JHV),
+740.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.400,in_force,,Dienstverordnung für die kantonalen Jagd- und Fischereiaufsichtsorgane (DVO),
+740.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/740.500,in_force,,Reglement für die Jagdkommission (ReJK),
+760.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.100,in_force,,Kantonales Fischereigesetz (KFG),
+760.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.150,in_force,,Kantonale Fischereiverordnung (KFV),
+760.155,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.155,in_force,,"Verordnung über den Fischereibetrieb (Fischereibetriebsvorschriften, FBV)",
+760.160,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.160,in_force,,Verordnung über die Erhebung von Ordnungsbussen bei Fischereirechtsübertretungen (OBVF),
+760.180,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.180,in_force,,Verordnung über die Fischereipatentgebühren (PGbV),
+760.200,abrogated,2021-03-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.200,repealed,2021-03-01,Übereinkommen zwischen den Kantonen Graubünden und St. Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein,Ausser Kraft! (aufgehoben am 09.02.2021 per 01.03.2021 - 2021-010)
+760.210,abrogated,2021-03-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.210,repealed,2021-03-01,Vereinbarung zwischen den Kantonen Graubünden und St. Gallen betreffend die Ausübung des Laichfischfanges auf der Grenzstrecke im Rhein,Ausser Kraft! (aufgehoben am 09.02.2021 per 01.03.2021 - 2021-010)
+760.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/760.300,in_force,,Reglement für die Fischereikommission (ReFK),
+780.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/780.100,in_force,,Gesetz über das Salzregal des Kantons Graubünden,
+780.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/780.110,in_force,,Vollziehungsverordnung zum Gesetz über das Salzregal des Kantons Graubünden,
+780.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/780.200,in_force,,Interkantonale Vereinbarung über den Salzverkauf in der Schweiz,
+800.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/800.110,in_force,,Verordnung über die Immobilien (ImV),
+801.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/801.100,in_force,,Raumplanungsgesetz für den Kanton Graubünden (KRG),
+801.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/801.110,in_force,,Raumplanungsverordnung für den Kanton Graubünden (KRVO),
+801.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/801.150,in_force,,"Verordnung über die Umnutzung landwirtschaftlicher Wohnbauten und schützenswerter Bauten und Anlagen ausserhalb der Bauzonen (Umnutzungsverordnung, UVO)",
+801.500,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/801.500,repealed,,Richtlinien für die Gefahrenzonenplanung,Ausser Kraft! (aufgehoben am 15.12.2020 per 01.01.2021 - 2020-073)
+803.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.100,in_force,,Enteignungsgesetz des Kantons Graubünden,
+803.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.110,in_force,,Enteignungsverordnung des Kantons Graubünden (EntV),
+803.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.200,in_force,,Perimetergesetz des Kantons Graubünden,
+803.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.210,in_force,,Richtlinien für die von der Regierung gewählten Perimeterkommissionen,
+803.300,abrogated,2022-10-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.300,repealed,,Submissionsgesetz (SubG),Ausser Kraft! (aufgehoben am 07.12.2021 per 01.10.2022 - 2022-029)
+803.310,abrogated,2022-10-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.310,repealed,,Submissionsverordnung (SubV),Ausser Kraft! (aufgehoben am 05.07.2022 per 01.10.2022 - 2022-030)
+803.400,abrogated,2009-06-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.400,repealed,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994,Ausser Kraft! (aufgehoben am 01.06.2009 per 01.06.2009)
+803.410,abrogated,2009-06-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.410,repealed,2009-06-01,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB),Ausser Kraft! (aufgehoben am 01.06.2009 per 01.06.2009)
+803.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.500,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001,
+803.510,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.510,in_force,,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB),
+803.600,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.600,in_force,,Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (EGzIVöB),
+803.610,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.610,in_force,,Verordnung zum Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (RVzEGzIVöB),
+803.700,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.700,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019,
+803.710,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/803.710,in_force,,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB),
+807.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/807.100,in_force,,Strassengesetz des Kantons Graubünden (StrG),
+807.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/807.110,in_force,,Strassenverordnung des Kantons Graubünden (StrV),
+807.700,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/807.700,in_force,,"Gesetz über den Wasserbau im Kanton Graubünden (Wasserbaugesetz, KWBG)",
+807.710,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/807.710,repealed,,,number not in the portal's index
+807.800,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/807.800,repealed,,,number not in the portal's index
+810.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/810.100,in_force,,Wasserrechtsgesetz des Kantons Graubünden (BWRG),
+810.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/810.110,in_force,,Verordnung zum Wasserrechtsgesetz des Kantons Graubünden (BWRV),
+810.115,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/810.115,in_force,,Verordnung über die Wasser- und Pumpwerksteuer (VWPSt),
+810.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/810.120,in_force,,Versicherungsreglement (VReg),
+810.130,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/810.130,in_force,,Verordnung über die kantonale Stauanlagenaufsicht (KStAV),
+810.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/810.200,in_force,,Vollziehungsverordnung zum Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte,
+812.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/812.100,in_force,,Stromversorgungsgesetz des Kantons Graubünden (StromVG GR),
+815.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.100,in_force,,"Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonales Gewässerschutzgesetz, KGSchG)",
+815.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.200,in_force,,"Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonale Gewässerschutzverordnung, KGSchV)",
+815.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.210,in_force,,Ausführungsbestimmungen zur Kantonalen Gewässerschutzverordnung (ABzKGSchV),
+815.230,abrogated,2016-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.230,repealed,,Verordnung über die Ausrichtung von kantonalen Beiträgen an Abwasser- und Abfallanlagen (Beitragsverordnung),Ausser Kraft! (aufgehoben am 30.06.2015 per 01.01.2016 - 2015-021)
+815.350,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.350,in_force,,Gebührenverordnung für den Umweltschutz,
+815.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.500,in_force,,Verordnung über den Schadendienst (Schadendienstverordnung),
+815.700,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.700,in_force,,"Interkantonale Vereinbarung über den Anschluss der Gemeinden Fläsch, Jenins und Maienfeld an die Abwasserreinigungsanlage Bad Ragaz",
+815.710,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/815.710,in_force,,Interkantonale Vereinbarung zwischen den Kantonen Tessin und Graubünden über den Anschluss des Unteren Misox an die Abwasserreinigungsanlage des Consorzio depurazione acque di Bellinzona e dintorni,
+820.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.100,in_force,,"Einführungsgesetz zum Bundesgesetz über den Umweltschutz (Kantonales Umweltschutzgesetz, KUSG)",
+820.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.110,in_force,,Kantonale Umweltschutzverordnung (KUSV),
+820.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.150,in_force,,Kantonale Verordnung über die Umweltverträglichkeitsprüfung (KVUVP),
+820.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.200,in_force,,Energiegesetz des Kantons Graubünden (BEG),
+820.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.210,in_force,,Energieverordnung des Kantons Graubünden (BEV),
+820.215,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.215,repealed,,Ausführungsbestimmungen über die energetischen Anforderungen an Bauten und haustechnische Anlagen (ABA),Ausser Kraft! (aufgehoben am 23.12.2010 per 01.01.2011)
+820.220,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.220,repealed,,Ausführungsbestimmungen über die energetischen Anforderungen an kantonseigene und vom Kanton subventionierte Bauten und haustechnische Anlagen (ABAK),Ausser Kraft! (aufgehoben am 23.12.2010 per 01.01.2011)
+820.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.400,in_force,,"Gesetz über die Förderung und Finanzierung von Massnahmen zu Klimaschutz und Innovation in Graubünden (Bündner Klima- und Innovationsgesetz, BKIG)",
+820.410,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/820.410,in_force,,"Verordnung über die Förderung und Finanzierung von Massnahmen zu Klimaschutz und Innovation in Graubünden (Bündner Klima- und Innovationsverordnung, BKIV)",
+830.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/830.100,in_force,,"Gesetz über die Gebäudeversicherung im Kanton Graubünden (Gebäudeversicherungsgesetz, GebVG)",
+830.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/830.110,in_force,,"Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden (Verordnung zum Gebäudeversicherungsgesetz, VOzGebVG)",
+830.120,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/830.120,repealed,,Ausführungsbestimmungen zum Gesetz über die Gebäudeversicherung im Kanton Graubünden,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-029)
+830.200,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/830.200,repealed,,Verordnung über die Finanzierung der Gebäudeversicherung im Kanton Graubünden,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-029)
+830.300,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/830.300,repealed,,Geschäftsreglement für die Verwaltungskommission der Gebäudeversicherungsanstalt des Kantons Graubünden,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-029)
+830.400,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/830.400,repealed,,Verordnung über die Abgrenzung zwischen Gebäude- und Fahrhabeversicherung,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-029)
+830.500,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/830.500,repealed,,Verordnung über die Schadenschätzung,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-029)
+835.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/835.100,in_force,,Gesetz über die Vergütung nicht versicherbarer Elementarschäden (GVE),
+835.110,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/835.110,repealed,,Vollziehungsverordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden (VVE),Ausser Kraft! (aufgehoben am 15.06.2010 per 01.01.2011)
+835.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/835.120,in_force,,Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden (VVE),
+838.100,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/838.100,repealed,,Feuerpolizeiverordnung (FPV),Ausser Kraft! (aufgehoben am 15.06.2010 per 01.01.2011 - 2010-041)
+838.150,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/838.150,repealed,,Ausführungsbestimmungen zur Feuerpolizeiverordnung,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-028)
+838.200,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/838.200,repealed,,Gebührenverordnung für die Feuerpolizei,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-028)
+838.350,abrogated,2011-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/838.350,repealed,,Kaminfegertarif,Ausser Kraft! (aufgehoben am 26.10.2010 per 01.01.2011 - 2010-028)
+840.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/840.100,in_force,,Gesetz über den vorbeugenden Brandschutz und die Feuerwehr im Kanton Graubünden (Brandschutzgesetz),
+840.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/840.110,in_force,,Verordnung zum Brandschutzgesetz,
+850.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/850.100,in_force,,Gesetz über die amtlichen Immobilienbewertungen (IBG),
+850.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/850.110,in_force,,Verordnung über die amtlichen Immobilienbewertungen (VAIB),
+850.120,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/850.120,repealed,,,number not in the portal's index
+850.200,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/850.200,repealed,,,number not in the portal's index
+870.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/870.100,in_force,,Einführungsgesetz zum Bundesgesetz über den Strassenverkehr (EGzSVG),
+870.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/870.110,in_force,,Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr (RVzEGzSVG),
+870.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/870.120,in_force,,Verordnung über die Verkehrssteuern für Motorfahrzeuge und Anhänger,
+870.130,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/870.130,in_force,,"Verordnung über die Gebühren im Strassenverkehr (Strassenverkehrsgebührenverordnung, StrGebV)",
+870.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/870.300,in_force,,Regelung der Benützung von Motorschlitten,
+872.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/872.100,in_force,,Gesetz über den öffentlichen Verkehr im Kanton Graubünden (GöV),
+872.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/872.150,in_force,,Verordnung über den öffentlichen Verkehr im Kanton Graubünden (VöV),
+873.350,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/873.350,in_force,,Gesetz über den Beitritt des Kantons Graubünden zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte,
+873.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/873.400,in_force,,Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte,
+873.450,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/873.450,in_force,,"Verordnung über die nicht eidgenössisch konzessionierten Luftseilbahnen, Skilifte und Schrägaufzüge",
+873.500,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/873.500,repealed,,,number not in the portal's index
+873.550,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/873.550,repealed,,,number not in the portal's index
+875.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/875.100,in_force,,Kantonale Luftfahrtverordnung (KLFV),
+877.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/877.100,in_force,,Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt (EGzumBSG),
+877.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/877.110,in_force,,Ausführungsbestimmungen zum Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt (RABzEGzumBSG),
+877.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/877.120,in_force,,"Verordnung über die Gebühren für die Binnenschifffahrt (Binnenschifffahrtsgebührenverordnung, BSGebV)",
+910.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/910.000,in_force,,Gesetz über die Erhaltung und Förderung der Landwirtschaft (Landwirtschaftsgesetz),
+910.050,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/910.050,in_force,,Landwirtschaftsverordnung,
+910.100,abrogated,2011-08-18,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/910.100,repealed,,Gesetz über den Beitritt des Kantons Graubünden zum Konkordat für die Errichtung und den Betrieb eines landwirtschaftlichen Technikums,Ausser Kraft! (aufgehoben am 18.04.2011 per 18.08.2011 - 2011-056)
+910.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/910.150,in_force,,Verordnung über den Gewässerschutz in der Landwirtschaft (KGSchVL),
+910.175,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/910.175,in_force,,Reglement über die Erhebung von Gebühren für Beratungen des Plantahofs,
+910.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/910.400,in_force,,Ausführungsbestimmungen für die Landwirtschaftliche Kreditgenossenschaft Graubünden (ABzLKG),
+910.810,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/910.810,in_force,,Vorpachtrecht für Alpen und Nutzungsrecht für ausserkantonale Bewerber,
+912.010,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/912.010,in_force,,Viehwirtschaftsverordnung,
+912.070,abrogated,2001-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/912.070,repealed,,Ausführungsbestimmungen über den Selbsthilfefonds zur Förderung des Rindviehabsatzes,Ausser Kraft! (aufgehoben am 03.04.2001 per 01.01.2001)
+912.550,abrogated,2016-03-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/912.550,repealed,2016-03-01,Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat),Ausser Kraft! (aufgehoben am 10.12.2015 per 01.03.2016)
+914.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/914.000,in_force,,Veterinärgesetz (VetG),
+914.050,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/914.050,repealed,,,number not in the portal's index
+914.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/914.100,in_force,,Veterinärverordnung (VetV),
+914.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/914.200,in_force,,Sömmerungsverordnung (SömV),
+914.350,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/914.350,in_force,,Entschädigungstarif für Aufgaben im Bereich der Tiergesundheit,
+914.460,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/914.460,repealed,,,number not in the portal's index
+915.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/915.100,in_force,,Meliorationsgesetz des Kantons Graubünden,
+915.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/915.110,in_force,,Vollziehungsverordnung zum Meliorationsgesetz des Kantons Graubünden,
+915.120,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/915.120,in_force,,Ausführungsbestimmungen zum Meliorationsgesetz des Kantons Graubünden (ABzMelG),
+917.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/917.200,in_force,,Reglement über die kantonale Alpkäseprämierung,
+917.270,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/917.270,repealed,,,number not in the portal's index
+917.271,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/917.271,repealed,2006-04-25,,number not in the portal's index
+917.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/917.400,in_force,,Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein (Kantonale Weinverordnung),
+919.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/919.100,in_force,,Reglement der Kommission für Bildung und Beratung des Plantahofs,
+919.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/919.200,in_force,,Schulordnung für den Plantahof,
+919.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/919.300,in_force,,Reglement über die Kosten für Unterkunft und Verpflegung sowie über die Kursgebühren am Plantahof,
+920.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.100,in_force,,Kantonales Waldgesetz (KWaG),
+920.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.110,in_force,,Kantonale Waldverordnung (KWaV),
+920.120,abrogated,2013-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.120,repealed,,Ausführungsbestimmungen zum kantonalen Waldgesetz (RABzKWaG),Ausser Kraft! (aufgehoben am 03.12.2012 per 01.01.2013 - 2012-049)
+920.130,abrogated,2013-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.130,repealed,,Ausführungsbestimmungen betreffend Waldfeststellung,Ausser Kraft! (aufgehoben am 03.12.2012 per 01.01.2013 - 2012-049)
+920.140,abrogated,2013-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.140,repealed,,Ausführungsbestimmungen betreffend Dienstverhältnis der Revierförster,Ausser Kraft! (aufgehoben am 03.12.2012 per 01.01.2013 - 2012-049)
+920.150,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.150,in_force,,Verordnung zum Integralen Risikomanagement bei Naturgefahren (IRMV),
+920.600,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.600,in_force,,Verordnung über die forstliche Planung (VfP),
+920.750,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.750,in_force,,Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM),
+920.760,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.760,in_force,,Öffentliche Urkunde über die Errichtung der Stiftung Interkantonale Försterschule Maienfeld,
+920.770,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.770,repealed,,,number not in the portal's index
+920.800,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/920.800,in_force,,Richtlinien für die Durchführung von organisierten Veranstaltungen im Wald,
+932.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/932.100,in_force,,"Gesetz über die Förderung der wirtschaftlichen Entwicklung in Graubünden (GWE, Wirtschaftsentwicklungsgesetz)",
+932.160,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/932.160,in_force,,"Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden (VWE, Wirtschaftsentwicklungsverordnung)",
+932.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/932.200,in_force,,"Kantonales Gesetz über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie im Jahr 2022 (Kantonales COVID-19-Härtefallgesetz 2022, KHFG 22)",
+932.210,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/932.210,in_force,,"Verordnung zum kantonalen Gesetz über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie im Jahr 2022 (Kantonale COVID-19-Härtefallverordnung 2022, KHFV 22)",
+932.300,abrogated,2022-12-31,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/932.300,repealed,,"Kantonales Gesetz über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der COVID-19-Epidemie (Kantonales COVID-19-Gesetz Publikumsanlässe, KGPA)",Ausser Kraft! (aufgehoben am 20.04.2022 per 31.12.2022 - 2022-018)
+932.310,abrogated,2022-12-31,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/932.310,repealed,,"Verordnung zum kantonalen Gesetz über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der COVID-19-Epidemie (Kantonale COVID-19-Verordnung Publikumsanlässe, KVPA)",Ausser Kraft! (aufgehoben am 26.04.2022 per 31.12.2022 - 2022-019)
+933.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/933.100,in_force,,Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit (VVzKKG),
+935.300,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.300,in_force,,Vollziehungsverordnung zum Bundesgesetz über das Messwesen,
+935.310,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.310,in_force,,Gebührentarif für das Messwesen (Tarifordnung),
+935.400,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.400,in_force,,Filmverordnung,
+935.450,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.450,repealed,,Gesetz über das Lotteriewesen,Ausser Kraft! (aufgehoben am 27.08.2020 per 01.01.2021 - 2020-062)
+935.455,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.455,repealed,,Verordnung über das Lotteriewesen,Ausser Kraft! (aufgehoben am 15.12.2020 per 01.01.2021 - 2020-063)
+935.460,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.460,repealed,,"Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über die Aufsicht, die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten",Ausser Kraft! (aufgehoben am 27.08.2020 per 01.01.2021)
+935.470,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.470,repealed,2021-01-01,Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten,Ausser Kraft! (aufgehoben am 27.08.2020 per 01.01.2021)
+935.480,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.480,repealed,2021-01-01,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien,Ausser Kraft! (aufgehoben am 27.08.2020 per 01.01.2021)
+935.500,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.500,in_force,,Geldspielgesetz des Kantons Graubünden (KGS),
+935.510,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.510,in_force,,Verordnung zum Geldspielgesetz des Kantons Graubünden (Geldspielverordnung; VKGS),
+935.600,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.600,repealed,,Gesetz über die Spielautomaten und Spielbetriebe,Ausser Kraft! (aufgehoben am 27.08.2020 per 01.01.2021 - 2020-062)
+935.610,abrogated,2021-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.610,repealed,,Ausführungsbestimmungen zum Gesetz über die Spielautomaten und Spielbetriebe,Ausser Kraft! (aufgehoben am 15.12.2020 per 01.01.2021 - 2020-063)
+935.700,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.700,in_force,,Beitritt des Kantons Graubünden zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019,
+935.710,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.710,in_force,,Gesamtschweizerisches Geldspielkonkordat (GSK),
+935.800,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.800,in_force,,Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen,
+935.810,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/935.810,in_force,,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020),
+938.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/938.200,in_force,,Gesetz über die Graubündner Kantonalbank,
+938.210,not_on_portal,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/938.210,repealed,,,number not in the portal's index
+938.220,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/938.220,in_force,,Grossratsbeschluss betreffend Festlegung der maximalen Höhe des Dotationskapitals der Graubündner Kantonalbank,
+945.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/945.100,in_force,,Gastwirtschaftsgesetz für den Kanton Graubünden (GWG),
+945.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/945.110,in_force,,Ausführungsbestimmungen zum Gastwirtschaftsgesetz,
+947.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/947.100,in_force,,Gesetz über das Berg- und Schneesportwesen,
+947.200,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/947.200,in_force,,Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen,
+950.000,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/950.000,in_force,,Zuständige kantonale Stelle für die Preisüberwachung,
+950.250,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/950.250,in_force,,Gesetz über die Förderung von Wohnraum (GFW),
+950.260,abrogated,2026-01-01,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/950.260,repealed,,Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet,Ausser Kraft! (aufgehoben am 12.06.2025 per 01.01.2026 - 2025-075)
+950.270,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/950.270,in_force,,Verordnung über die Förderung von Wohnraum (VFW),
+960.100,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/960.100,in_force,,Gesetz zur Förderung der digitalen Transformation in Graubünden (GDT),
+960.110,in_force,,lexwork,https://www.gr-lex.gr.ch/app/de/texts_of_law/960.110,in_force,,Verordnung zur Förderung der digitalen Transformation in Graubünden (VDT),

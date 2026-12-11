@@ -1,0 +1,610 @@
+number,official_status,abrogation_date,source,page,rendering_flag,rendering_repealed_date,title,note
+101,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/101,in_force,,Verfassung des Kantons Thurgau (KV),
+110,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/110,in_force,,Übereinkunft zwischen dem Grossherzogtum Baden und dem Kanton Thurgau betreffend die Grenzberichtigung bei Konstanz,
+111,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/111,in_force,,"Beschluss der Regierungs-Kommission betreffend die Bestimmung von Farbe, Wappen und Siegel des Kantons",
+112.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/112.11,in_force,,Verordnung des Regierungsrates über die Hoheitszeichen (HZV),
+131.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/131.1,in_force,,Gesetz über die Gemeinden (GemG),
+131.2,abrogated,2018-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/131.2,repealed,,Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden,Ausser Kraft! (aufgehoben am 23.04.2013 per 01.01.2018 - 17/2013)
+131.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/131.21,in_force,,Verordnung über das Rechnungswesen der Gemeinden,
+131.4,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/131.4,repealed,,Verordnung des Regierungsrates über die Gemeindearchive,Ausser Kraft! (aufgehoben am 19.01.2021 per 01.01.2021 - 3/2021)
+132,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/132,in_force,,Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzgemeinde zürcherisch und thurgauisch Wilen,
+141.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/141.1,in_force,,Gesetz über das Kantons- und Gemeindebürgerrecht (KBüG),
+141.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/141.11,in_force,,Verordnung des Regierungsrates zum Gesetz über das Kantons- und Gemeindebürgerrecht (KBüV),
+142.15,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/142.15,in_force,,Gesetz über das Einwohnerregister sowie kantonale Register (ErG),
+142.151,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/142.151,in_force,,Einwohnerregisterverordnung (ErV),
+142.16,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/142.16,repealed,,,number not in the portal's index
+142.21,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/142.21,repealed,,,number not in the portal's index
+142.211,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/142.211,in_force,,"Verordnung des Regierungsrates zum Ausländer- und Integrationsgesetz, zum Freizügigkeitsabkommen und zum Asylgesetz",
+142.611,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/142.611,in_force,,Weisung des Departementes für Justiz und Sicherheit betreffend Kleiner Grenzverkehr mit Deutschland,
+142.621,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/142.621,in_force,,Weisung des Departementes für Justiz und Sicherheit betreffend Kleiner Grenzverkehr mit Österreich,
+143.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/143.2,in_force,,Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige,
+161.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/161.1,in_force,,Gesetz über das Stimm- und Wahlrecht (StWG),
+161.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/161.11,in_force,,Verordnung über das Stimm- und Wahlrecht (StWV),
+162,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/162,in_force,,Gesetz über die Ausübung des Petitionsrechtes,
+170.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.1,in_force,,Gesetz über die Verwaltungsrechtspflege (VRG),
+170.15,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.15,in_force,,"Verordnung des Regierungsrates betreffend die elektronische Übermittlung im Rahmen von Verwaltungs-, Zivil-, Straf- sowie Schuldbetreibungs- und Konkursverfahren (Übermittlungsverordnung, VeÜ)",
+170.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.21,in_force,,Verordnung des Regierungsrates über das Vernehmlassungsverfahren (TG VlV),
+170.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.3,in_force,,Gesetz über die Verantwortlichkeit (Verantwortlichkeitsgesetz),
+170.5,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.5,in_force,,Gesetz über die öffentlichen Bekanntmachungen,
+170.51,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.51,in_force,,Verordnung des Regierungsrates über Abgabe und Bezug des Thurgauer Rechtsbuches und des Amtsblattes des Kantons Thurgau,
+170.6,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.6,in_force,,"Gesetz über das Öffentlichkeitsprinzip (Öffentlichkeitsgesetz, ÖffG)",
+170.7,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.7,in_force,,Gesetz über den Datenschutz (TG DSG),
+170.71,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.71,in_force,,"Verordnung des Regierungsrates über den Datenschutz (Datenschutzverordnung, TG DSV)",
+170.72,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.72,in_force,,Open Government Data Verordnung (OGDV),
+170.8,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/170.8,in_force,,Gesetz über die öffentliche Statistik (StatG),
+171.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/171.1,in_force,,Geschäftsordnung des Grossen Rats des Kantons Thurgau (GOGR),
+171.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/171.11,in_force,,Beschluss des Grossen Rats über die Entschädigung seiner Mitglieder und der Fraktionen,
+171.111,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/171.111,in_force,,Richtlinien zur Umsetzung von § 29 Abs. 2 der Kantonsverfassung über die Unvereinbarkeit,
+171.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/171.12,in_force,,Reglement des Grossen Rates über das Begnadigungsverfahren,
+172.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/172.1,in_force,,Geschäftsreglement des Regierungsrates (GRR),
+172.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/172.2,in_force,,Vereinbarung über die Konferenz der Kantonsregierungen,
+172.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/172.31,in_force,,Informatikverordnung (ITV),
+172.33,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/172.33,in_force,,Reglement des Regierungsrates für das Personalamt,
+172.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/172.41,in_force,,Richtlinien für die Kommunikation der Kantonalen Verwaltung Thurgau (RLK),
+172.811,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/172.811,repealed,,,number not in the portal's index
+173.11,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.11,repealed,,,number not in the portal's index
+173.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.12,in_force,,Verordnung über die personelle Organisation der Bezirksgerichte,
+173.121,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.121,repealed,,,number not in the portal's index
+173.131,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.131,repealed,,,number not in the portal's index
+173.142,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.142,repealed,,,number not in the portal's index
+173.151,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.151,repealed,,,number not in the portal's index
+173.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.21,in_force,,Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang (VVOG),
+173.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/173.31,in_force,,Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang der Rekurskommission,
+176.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/176.1,in_force,,Anwaltsgesetz (AnwG),
+176.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/176.11,in_force,,Anwaltsverordnung (AnwV),
+176.2,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/176.2,repealed,,,number not in the portal's index
+176.3,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/176.3,repealed,,,number not in the portal's index
+176.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/176.31,in_force,,Anwaltstarif in Zivil- und Strafsachen (AnwT),
+176.6,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/176.6,repealed,,,number not in the portal's index
+176.61,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/176.61,in_force,,"Verordnung des Verwaltungsgerichtes über den Anwaltstarif für Streitigkeiten vor dem Verwaltungsgericht, dem Versicherungsgericht, der Enteignungskommission und den Rekurskommissionen",
+177.112,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.112,in_force,,Rechtsstellungsverordnung (RSV),
+177.113,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.113,repealed,,,number not in the portal's index
+177.22,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.22,in_force,,Verordnung des Grossen Rates über die Besoldung des Staatspersonals (Besoldungsverordnung; BesVO),
+177.223,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.223,in_force,,Verordnung des Regierungsrates zur Besoldungsverordnung (RRV BesVO),
+177.250,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.250,in_force,,Verordnung des Grossen Rates über die Besoldung der Lehrpersonen (LBV),
+177.252,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.252,repealed,,,number not in the portal's index
+177.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.41,in_force,,Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrpersonen (Pensionskassenverordnung; PKVO),
+177.42,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/177.42,in_force,,Pensionskassenreglement (PKR),
+186.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/186.1,in_force,,Gesetz über kirchliche Paritätsverhältnisse und Verträge,
+186.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/186.11,in_force,,Verordnung des Regierungsrates zum Gesetz über kirchliche Paritätsverhältnisse und Verträge,
+187.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.11,in_force,,Verfassung der Evangelischen Landeskirche des Kantons Thurgau,
+187.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.12,in_force,,Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau,
+187.121,abrogated,2014-12-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.121,repealed,,Verordnung der Evangelischen Synode des Kantons Thurgau zur Kirchenordnung vom 20. Februar 1978,Ausser Kraft! (aufgehoben am 22.10.2014 per 01.12.2014 - 44/2014)
+187.122,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.122,in_force,,"Verordnung der Evangelischen Synode des Kantons Thurgau «Kirche, Kind und Jugend»",
+187.124,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.124,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über Visitationen,
+187.13,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.13,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche (Rechtspflegeverordnung),
+187.131,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.131,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Organisation der Aufsichtskommission der Kirchgemeinde,
+187.132,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.132,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Aufgaben und die Tätigkeit der Ombudsstelle,
+187.14,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.14,in_force,,Geschäftsreglement der Evangelischen Synode des Kantons Thurgau,
+187.141,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.141,in_force,,Geschäftsreglement des Evangelischen Kirchenrates des Kantons Thurgau,
+187.143,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.143,in_force,,Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau (Entschädigungsverordnung),
+187.144,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.144,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Abgeltung von kirchlichen Diensten zwischen Kirchgemeinden,
+187.15,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.15,repealed,,,number not in the portal's index
+187.151,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.151,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Einteilung der Dekanatskreise und die Organisation der Kapitel,
+187.153,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.153,in_force,,Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht,
+187.16,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.16,repealed,,,number not in the portal's index
+187.17,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.17,repealed,,,number not in the portal's index
+187.171,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.171,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden (Finanzausgleichsverordnung),
+187.172,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.172,in_force,,Verordnung des Kirchenrates zur Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden,
+187.181,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.181,in_force,,"Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus",
+187.182,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.182,in_force,,Reglement des Evangelischen Kirchenrates über den Fonds für Mütter in Not,
+187.183,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.183,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Unterstützung von Institutionen,
+187.19,abrogated,2020-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.19,repealed,,Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen,Ausser Kraft! (aufgehoben am 04.10.2017 per 01.01.2020 - 42/2017)
+187.191,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.191,in_force,,Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen,
+187.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.21,in_force,,Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst,
+187.22,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.22,in_force,,Besoldungsverordnung der Evangelischen Synode des Kantons Thurgau,
+187.221,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.221,in_force,,Anstellungsrichtlinien der Evangelischen Synode des Kantons Thurgau für katechetisch und sozial-diakonisch Tätige der Kirchgemeinden,
+187.222,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.222,in_force,,Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Weiterbildung und Studienurlaube,
+187.225,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.225,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Pfarramtsstellvertretung,
+187.23,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.23,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau zur Rechtsstellung der ordinierten Amtspersonen,
+187.231,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.231,in_force,,"Verordnung der Evangelischen Synode des Kantons Thurgau über Ökumene, Mission, Diakonie und Entwicklungszusammenarbeit",
+187.24,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.24,in_force,,Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zur Gottesdienstleitung durch Laien,
+187.25,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.25,in_force,,Verordnung über die Amtsübergabe bei Pfarrwechseln,
+187.261,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.261,in_force,,Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Aktenführung und Archivierung,
+187.27,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.27,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche,
+187.271,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.271,repealed,,,number not in the portal's index
+187.28,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.28,in_force,,Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Bestätigungswahl der ordinierten Amtsträger und Amtsträgerinnen,
+187.29,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.29,in_force,,Verordnung der Evangelischen Synode des Kantons Thurgau über die Ausrichtung von kirchlichen Ausbildungsbeiträgen (Stipendienreglement),
+187.51,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.51,in_force,,"Übereinkunft betreffend die kirchliche Besorgung der in Grenzgebieten des Kantons St. Gallen wohnenden Evangelischen, welche für ihre kirchlichen Angelegenheiten einer benachbarten Pfarrgemeinde des Kantons Thurgau zugeteilt werden",
+187.511,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.511,in_force,,Übereinkunft zwischen dem evangelischen Kirchenrat des Kantons St. Gallen und dem evangelischen Kirchenrat des Kantons Thurgau betreffend Aufhebung der bisherigen kirchlichen Zuteilung der Evangelischen in den politischen Gemeinden Wil und Bronschhofen zu der Gemeinde Sirnach und Einverleibung der evangelischen Einwohner der thurgauischen Ortschaft Rickenbach in die neu zu gründende Kirchgemeinde Wil,
+187.512,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.512,in_force,,Nachtrag zur Übereinkunft vom 11./14. Juni 1889 betreffend Zuteilung der evangelischen Einwohner zu Rickenbach und Wilen an die evangelische Kirchgemeinde Wil,
+187.520,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.520,in_force,,"Übereinkunft zwischen den Ständen Zürich und Thurgau betreffend definitive Regulierung der kirchlichen Verhältnisse der Höfe Renggerschwil, Scheurli und Emmerwies",
+187.521,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.521,in_force,,Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzortschaften zürcherisch und thurgauisch Wilen,
+187.522,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.522,in_force,,Vertrag zwischen dem Evangelischen Kirchenrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Bereinigung der Grenzen zwischen der Evangelischen Kirchgemeinde Aadorf-Aawangen und der Evangelisch-reformierten Kirchgemeinde Elgg,
+187.523,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.523,in_force,,"Vertrag zwischen dem Regierungsrat des Kantons Zürich und dem evangelischen Kirchenrat des Kantons Thurgau über die Kirchenverhältnisse der Höfe Reggtal, Meiersboden und Horn",
+187.524,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.524,in_force,,Vertrag zwischen dem Evangelischen Kirchenrat des Kantons Thurgau und dem Regierungsrat des Kantons Zürich über die Änderung der Grenzverhältnisse zwischen der Evangelischen Kirchgemeinde Dussnang und der Evangelisch-reformierten Kirchgemeinde Sitzberg,
+187.525,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.525,in_force,,Übereinkunft «Diakonie Schweiz»,
+187.53,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.53,in_force,,Vertrag zwischen den Kantonen Schaffhausen und Thurgau betreffend die evangelisch-reformierte Kirchgemeinde Burg bei Stein am Rhein,
+187.531,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/187.531,in_force,,Ausführungsvertrag zwischen den evangelischen Kirchenräten von Schaffhausen und Thurgau betreffend die evangelische Kirchgemeinde Burg bei Stein am Rhein,
+188.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.11,in_force,,"Übereinkunft zwischen dem Heiligen Stuhl und den Regierungen der Kantone Luzern, Bern, Solothurn und Zug betreffend die Wiederherstellung und neue Umschreibung des Bistums Basel",
+188.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.12,in_force,,Übereinkunft zwischen dem Heiligen Stuhl und der Regierung des Kantons Thurgau betreffend den Beitritt des hohen Standes Thurgau zum Bistum Basel,
+188.13,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.13,in_force,,"Übereinkunft zwischen den Ständen Luzern, Bern, Solothurn und Zug betreffend die Organisation des Bistums Basel",
+188.131,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.131,in_force,,Zusatzvereinbarung zwischen dem Schweizerischen Bundesrat und dem Heiligen Stuhl über die Organisation des Bistums Basel,
+188.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.21,in_force,,Verfassung der Katholischen Landeskirche des Kantons Thurgau (LKV),
+188.211,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.211,in_force,,"Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen (Besoldungsverordnung)",
+188.212,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.212,in_force,,Verordnung der Katholischen Synode betreffend Kloster Fischingen,
+188.213,abrogated,2024-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.213,repealed,,Verordnung der Katholischen Synode betreffend Schlichtungsstelle für Personalfragen (Personalombudsstelle),Ausser Kraft! (aufgehoben am 24.11.2023 per 01.01.2024 - 50/2013)
+188.215,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.215,in_force,,Verordnung der Katholischen Synode über die Gemeindeseelsorge und die caritative Diakonie,
+188.216,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.216,in_force,,Verordnung der Katholischen Synode des Kantons Thurgau über die Anderssprachigenseelsorge,
+188.217,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.217,in_force,,Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds,
+188.22,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.22,in_force,,Gesetz der Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau (LKG),
+188.23,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.23,in_force,,Gesetz der Katholischen Synode über die katholischen Kirchgemeinden des Kantons Thurgau (KGG),
+188.24,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.24,in_force,,Geschäftsordnung der Katholischen Synode des Kantons Thurgau (GOKS),
+188.241,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.241,in_force,,Geschäftsreglement des Katholischen Kirchenrats des Kantons Thurgau (GRKK),
+188.25,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.25,in_force,,Finanzausgleichsgesetz der Katholischen Landeskirche Thurgau (FAGKL),
+188.251,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.251,in_force,,Verordnung des Katholischen Kirchenrats über das Rechnungswesen (RWV),
+188.252,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.252,repealed,,Ausführungsverordnung des Katholischen Kirchenrats zum Finanzausgleichsgesetz der Katholischen Landeskirche Thurgau (AVFA),
+188.26,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.26,in_force,,Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL),
+188.261,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.261,repealed,,,number not in the portal's index
+188.27,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.27,in_force,,Stipendienreglement der Katholischen Landeskirche,
+188.271,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.271,in_force,,Weisung des Katholischen Kirchenrates betreffend Verwendung der katholischen Armenfonds,
+188.272,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.272,in_force,,Verordnung des Katholischen Kirchenrates des Kantons Thurgau betreffend die Stiftungsaufsicht,
+188.28,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.28,in_force,,Verordnung der Katholischen Synode über den Religionsunterricht an der Volksschule,
+188.29,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.29,repealed,,,number not in the portal's index
+188.291,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.291,in_force,,Archivverordnung des Katholischen Kirchenrats (AV),
+188.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.31,in_force,,"Übereinkunft zwischen dem katholischen Administrationsrat des Kantons St. Gallen und dem katholischen Kirchenrat des Kantons Thurgau betreffend die Kollaturverhältnisse in Hagenwil, Sitterdorf und Rickenbach",
+188.32,abrogated,2015-08-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.32,repealed,2015-08-01,Übereinkunft zwischen den Regierungen der Kantone St. Gallen und Thurgau betreffend die Grenz- und Steuerverhältnisse der thurgauischen Kirchgemeinde Rickenbach,Ausser Kraft! (aufgehoben am 30.06.2015 per 01.08.2015 - .27/2015)
+188.33,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.33,in_force,,Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Raach wohnhaften Katholiken,
+188.34,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/188.34,in_force,,Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Ruggisberg wohnhaften Katholiken,
+210.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/210.1,in_force,,Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB),
+211.111,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.111,in_force,,Verordnung des Regierungsrates über das Zivilstandswesen,
+211.15,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.15,repealed,,,number not in the portal's index
+211.24,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.24,in_force,,Kindes- und Erwachsenenschutzverordnung (KESV),
+211.241,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.241,repealed,,,number not in the portal's index
+211.242,abrogated,2014-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.242,repealed,,Verordnung des Regierungsrates betreffend Regelung der Übergangsmodalitäten im Bereich des Vormundschafts- sowie des Pflegekinderwesens von den bisherigen auf die neu zuständigen Behörden (Übergangsverordnung),Ausser Kraft! (aufgehoben am 03.12.2013 per 01.01.2014 - 49/2013)
+211.34,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.34,in_force,,Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung),
+211.412,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.412,in_force,,Verordnung des Regierungsrates zum Bundesgesetz über das bäuerliche Bodenrecht,
+211.415,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.415,in_force,,Gesetz über den Erwerb von Grundstücken durch Personen im Ausland (TG BewG),
+211.423,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.423,in_force,,Verordnung des Regierungsrates betreffend die Organisation der Verschreibungsämter und Aufsichtsbehörden über die Viehverpfändung,
+211.431,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.431,in_force,,Verordnung über das Grundbuch- und Notariatswesen (GNV),
+211.435,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.435,in_force,,"Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über Grundstücke, die in den beiden Kantonen liegen",
+211.436,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.436,in_force,,"Übereinkommen zwischen den Regierungen der Kantone St. Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",
+211.439,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.439,in_force,,Verordnung über die Grundbuch- und Notariatsprüfung (VGNP),
+211.441,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.441,in_force,,Gesetz über Geoinformation (TG GeoIG),
+211.442,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.442,in_force,,Geoinformationsverordnung (TG GeoIV),
+211.443,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.443,in_force,,Vermessungsverordnung (VV),
+211.444,abrogated,2018-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.444,repealed,,Verordnung des Regierungsrates über die Gebühren für Geodaten,Ausser Kraft! (aufgehoben am 12.12.2017 per 01.01.2018 - ABl. 50/2017)
+211.445,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/211.445,in_force,,Geoinformationsweisung,
+218.5,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/218.5,in_force,,"Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn",
+221.214,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.214,in_force,,Verordnung des Regierungsrates zur Bundesgesetzgebung über den Konsumkredit,
+221.223,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.223,repealed,,,number not in the portal's index
+221.226,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.226,in_force,,Verordnung des Regierungsrates zum Bundesgesetz über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985,
+221.251,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.251,in_force,,Verordnung des Regierungsrates zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlich-erklärung von Gesamtarbeitsverträgen,
+221.252,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.252,in_force,,Verordnung des Regierungsrates über den Normalarbeitsvertrag für hauswirtschaftliche Arbeitsverhältnisse im Kanton Thurgau,
+221.253,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.253,in_force,,Verordnung des Regierungsrates über den Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Thurgau,
+221.254,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.254,in_force,,Verordnung des Regierungsrates über den Normalarbeitsvertrag für Angestellte im Haushaltsdienst mit 24-Stunden-Betreuung (NAV-24h),
+221.42,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/221.42,in_force,,Verordnung des Regierungsrates über das Handelsregister,
+271,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/271,repealed,,,number not in the portal's index
+271.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/271.1,in_force,,Gesetz über die Zivil- und Strafrechtspflege (ZSRG),
+271.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/271.11,in_force,,Zivil- und Strafrechtspflegeverordnung (ZSRV),
+271.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/271.31,in_force,,Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte (Informationsverordnung),
+273.2,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/273.2,repealed,,,number not in the portal's index
+274,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/274,repealed,,,number not in the portal's index
+276,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/276,repealed,,,number not in the portal's index
+277.11,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/277.11,repealed,,,number not in the portal's index
+279,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/279,repealed,,,number not in the portal's index
+281.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/281.12,repealed,,Verordnung über die Organisation des Amtes für Betreibungs- und Konkurswesen (VOABK),
+281.14,abrogated,2016-06-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/281.14,repealed,,Verordnung des Regierungsrates über die Prüfung und den Fähigkeitsausweis zur Führung eines Betreibungsamtes,Ausser Kraft! (aufgehoben am 12.01.2016 per 01.06.2016 - 2/2016)
+281.22,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/281.22,repealed,,,number not in the portal's index
+281.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/281.31,in_force,,Übereinkunft zwischen der Schweizerischen Eidgenossenschaft und der Krone Württemberg betreffend die Konkursverhältnisse und die gleiche Behandlung der beiderseitigen Staatsangehörigen in Konkursfällen,
+281.32,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/281.32,in_force,,"Übereinkunft zwischen den schweizerischen Kantonen Zürich, Bern, Luzern, Unterwalden (ob und nid dem Wald), Freiburg, Solothurn, Basel (Stadt- und Landteil), Schaffhausen, St. Gallen, Graubünden, Aargau, Thurgau, Tessin, Waadt, Wallis, Neuenburg, Genf sowie Appenzell AR und dem Königreich Bayern über gleichmässige Behandlung der gegenseitigen Staatsangehörigen in Konkursfällen",
+311.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/311.1,in_force,,Einführungsgesetz zum Schweizerischen Strafrecht (EG StGB),
+311.4,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/311.4,in_force,,Interkantonale Vereinbarung (beziehungsweise Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat),
+311.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/311.41,in_force,,Verordnung des Regierungsrates betreffend den Vollzug der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat),
+311.61,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/311.61,in_force,,Verordnung des Regierungsrates über die Organisation der Staatsanwaltschaft (OVSTA),
+312.1,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/312.1,repealed,,,number not in the portal's index
+313.0,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/313.0,repealed,,,number not in the portal's index
+313.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/313.11,in_force,,Verordnung betreffend die Zuständigkeiten der kantonalen Behörden gemäss Bundesgesetz über das Verwaltungsstrafrecht (VStrR),
+331.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/331.11,in_force,,Verordnung des Regierungsrates über das Strafregister,
+340.3,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/340.3,repealed,,,number not in the portal's index
+340.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/340.31,in_force,,Justizvollzugsverordnung (JVV),
+340.32,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/340.32,repealed,,,number not in the portal's index
+340.33,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/340.33,repealed,,,number not in the portal's index
+340.34,abrogated,2014-12-31,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/340.34,repealed,,Verfügung des Departementes für Justiz und Sicherheit über die gemeinnützige Arbeit,Ausser Kraft! (aufgehoben am 31.12.2014 per 31.12.2014 - -)
+340.51,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/340.51,repealed,,,number not in the portal's index
+341.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/341.1,in_force,,Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen,
+342.3,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/342.3,repealed,2007-01-01,,number not in the portal's index
+342.31,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/342.31,repealed,2007-01-01,,number not in the portal's index
+352,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/352,repealed,,,number not in the portal's index
+410.1,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/410.1,repealed,,,number not in the portal's index
+410.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/410.31,in_force,,Verordnung des Regierungsrates über die Vereinigung von Schulgemeinden und Politischen Gemeinden,
+410.4,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/410.4,repealed,,,number not in the portal's index
+411.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.11,in_force,,Gesetz über die Volksschule (VG),
+411.111,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.111,in_force,,Volksschulverordnung (VSV),
+411.114,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.114,in_force,,Verordnung über die Rechtsstellung der Lehrpersonen an den Volksschulen (RSV VS),
+411.115,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.115,in_force,,Reglement über die Beurteilung in der Volksschule (Beurteilungsreglement),
+411.116,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.116,in_force,,Verordnung des Regierungsrates über die Rechtsstellung der sonderpädagogischen Fachpersonen an der Volksschule,
+411.411,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.411,in_force,,"Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote (SonderschulV)",
+411.42,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.42,repealed,2010-01-01,,number not in the portal's index
+411.61,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.61,in_force,,Gesetz über Beitragsleistungen an die Schulgemeinden (Beitragsgesetz),
+411.611,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.611,in_force,,Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden (Beitragsverordnung),
+411.661,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.661,in_force,,Musikschulverordnung (MSV),
+411.71,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.71,in_force,,Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St. Gallen zum Kanton Thurgau,
+411.72,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.72,in_force,,Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe,
+411.73,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.73,repealed,2007-08-20,,number not in the portal's index
+411.74,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.74,in_force,,Rahmenvertrag zwischen dem Kanton Thurgau und dem Kanton Zürich über den kantonsübergreifenden Schulbesuch,
+411.75,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/411.75,repealed,2006-07-14,Konkordat über die Schulkoordination,
+412.11,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.11,repealed,,,number not in the portal's index
+412.211,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.211,in_force,,Verordnung über die Organisation des Berufsbildungswesens (BbO),
+412.212,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.212,in_force,,Verordnung über die berufliche Grundbildung (BbG),
+412.213,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.213,in_force,,Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung (BbW),
+412.214,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.214,in_force,,"Verordnung über die Brückenangebote, die niederschwelligen Ausbildungsangebote und die kantonalen Integrationskurse (BbB)",
+412.215,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.215,in_force,,Verordnung über die Berufsmaturität an den Berufsfachschulen (BbM),
+412.221,abrogated,2015-07-31,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.221,repealed,,Verordnung des Regierungsrates über die Berufsmaturität kaufmännischer Richtung am Bildungszentrum für Wirtschaft in Weinfelden,Ausser Kraft! (aufgehoben am 27.04.2015 per 31.07.2015 - 18/2015)
+412.222,abrogated,2015-08-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.222,repealed,,Verordnung des Regierungsrates über die Berufsmaturität gesundheitlicher und sozialer Richtung,Ausser Kraft! (aufgehoben am 27.04.2015 per 01.08.2015 - 18/2015)
+412.223,abrogated,2015-08-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.223,repealed,,Verordnung des Regierungsrates über die Berufsmaturität technischer Richtung,Ausser Kraft! (aufgehoben am 27.04.2015 per 01.08.2015 - 18/2015)
+412.225,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.225,in_force,,Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF oder zum diplomierten Betriebswirtschafter HF (Reglement HF Betriebswirtschaft),
+412.226,abrogated,2014-04-26,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.226,repealed,,Reglement des Departements für Erziehung und Kultur über Ausbildungsunterstützungen am Thurgauer Bildungszentrum für Gesundheitsberufe,Ausser Kraft! (aufgehoben am 15.04.2014 per 26.04.2014 - 17/2014)
+412.227,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.227,in_force,,Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF,
+412.228,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.228,in_force,,Reglement des Departements für Erziehung und Kultur über die Bildungsgänge der höheren Fachschule am Bildungszentrum für Technik (Reglement HF Technik),
+412.241,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.241,repealed,,,number not in the portal's index
+412.611,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.611,repealed,,,number not in the portal's index
+412.612,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.612,in_force,,Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen),
+412.613,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.613,in_force,,"Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)",
+412.615,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.615,in_force,,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,
+412.618,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.618,in_force,,Interkantonale Fachhochschulvereinbarung ab 2005 (FHV),
+412.619,abrogated,2017-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.619,repealed,2017-01-01,Interkantonale Fachschulvereinbarung (FSV),Ausser Kraft! (aufgehoben am 28.10.2016 per 01.01.2017 - -)
+412.620,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.620,in_force,,Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV),
+412.631,abrogated,2024-04-30,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.631,repealed,2024-04-30,Vereinbarung über die Fachhochschule Ostschweiz,Ausser Kraft! (aufgehoben am 18.06.2024 per 30.04.2024 - 25/2024)
+412.632,abrogated,2020-09-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.632,repealed,2020-09-01,Vereinbarung über die Interkantonale Fachhochschule St. Gallen,Ausser Kraft! (aufgehoben am 15.02.2019 per 01.09.2020 - 19/2020)
+412.633,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.633,in_force,,Vereinbarung über die Ost – Ostschweizer Fachhochschule,
+412.634,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.634,repealed,2007-01-01,,number not in the portal's index
+412.636,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.636,in_force,,Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich,
+412.637,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.637,in_force,,Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM),
+412.638,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/412.638,repealed,,,number not in the portal's index
+413.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.11,in_force,,Gesetz über die Berufsbildung und die Mittelschulen (Sekundarstufe II) (GBM),
+413.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.12,in_force,,Beschluss des Grossen Rates betreffend Standorte der Berufsfach- und Mittelschulen,
+413.13,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.13,in_force,,Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil,
+413.141,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.141,in_force,,Verordnung über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen (RSV BM),
+413.142,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.142,in_force,,Verordnung über die Organisation der Mittelschulen,
+413.223,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.223,in_force,,Verordnung über die Aufnahme in die Maturitäts- und Fachmittelschulen,
+413.224,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.224,in_force,,Verordnung über die Ausbildung an der Pädagogischen Maturitätsschule Kreuzlingen,
+413.226,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.226,in_force,,Verordnung über die Maturitätsabteilung an den thurgauischen Kantonsschulen (MKV),
+413.228,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.228,in_force,,Verordnung über die Informatikmittelschule der Kantonsschule Frauenfeld (IMS-Verordnung),
+413.241,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.241,repealed,,Verordnung des Regierungsrates über die Ausbildung an der Handelsmittelschule der Kantonsschule Frauenfeld,Ausser Kraft! (aufgehoben am 29.03.2022 per 01.04.2022 - 13/2022)
+413.252,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.252,repealed,,,number not in the portal's index
+413.253,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.253,in_force,,Verordnung über die Ausbildung an den Fachmittelschulen der thurgauischen Kantonsschulen (RRV FMS),
+413.28,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.28,in_force,,Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene,
+413.282,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.282,in_force,,Reglement über die Maturitätsprüfungen an der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene,
+413.284,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.284,repealed,,Personalreglement der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene,
+413.315,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.315,repealed,,,number not in the portal's index
+413.35,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/413.35,repealed,2011-08-23,,number not in the portal's index
+414.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.1,in_force,,"Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV)",
+414.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.2,in_force,,Gesetz über die tertiäre Bildung (Tertiärbildungsgesetz),
+414.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.21,in_force,,Reglement über die Studiengänge Primarstufe Schuljahre 1 bis 5 und Primarstufe Schuljahre 3 bis 8 der Pädagogischen Hochschule Thurgau,
+414.22,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.22,in_force,,Reglement über den Masterstudiengang Frühe Kindheit der Pädagogischen Hochschule Thurgau und der Universität Konstanz,
+414.23,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.23,repealed,,,number not in the portal's index
+414.24,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.24,in_force,,Gebührenreglement der Pädagogischen Hochschule Thurgau,
+414.243,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.243,in_force,,Disziplinarordnung der Pädagogischen Hochschule Thurgau,
+414.25,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.25,in_force,,Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau,
+414.26,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.26,in_force,,Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau,
+414.27,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.27,in_force,,Personalreglement der Pädagogischen Hochschule Thurgau,
+414.28,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.28,in_force,,Geschäftsreglement der Pädagogischen Hochschule Thurgau,
+414.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.3,in_force,,Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat),
+414.4,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/414.4,repealed,2008-01-01,,number not in the portal's index
+415.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/415.1,in_force,,Gesetz über die Förderung von Sport und Bewegung (Sportförderungsgesetz),
+415.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/415.11,in_force,,Sportförderungs- und Sportfondsverordnung (SSV),
+416.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/416.1,in_force,,"Gesetz über Ausbildungsbeiträge (Stipendiengesetz, StipG)",
+416.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/416.11,in_force,,Stipendienverordnung (StipV),
+416.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/416.12,in_force,,Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen,
+416.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/416.21,in_force,,Verordnung des Regierungsrates betreffend die Übernahme von Schulgeldern (Schulgeldverordnung),
+416.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/416.31,in_force,,Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte,
+416.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/416.41,in_force,,"Interkantonale Vereinbarung für schulische Angebote in Spitälern (Interkantonale Spitalschulvereinbarung, ISV)",
+432.10,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/432.10,in_force,,Gesetz über Aktenführung und Archivierung (ArchivG),
+432.101,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/432.101,in_force,,Gebührenreglement Staatsarchiv,
+432.111,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/432.111,repealed,,Reglement des Regierungsrates über das Staatsarchiv,Ausser Kraft! (aufgehoben am 19.01.2021 per 01.01.2021 - 3/2021)
+432.211,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/432.211,in_force,,Verordnung des Regierungsrates über die Bibliotheken,
+432.311,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/432.311,in_force,,Verordnung über die kantonalen Museen (Museumsverordnung),
+442.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/442.1,in_force,,Gesetz über die Kulturförderung und die Kulturpflege (KulturG),
+442.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/442.11,in_force,,Verordnung des Regierungsrates zum Gesetz über die Kulturförderung und die Kulturpflege (KulturV),
+442.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/442.2,in_force,,Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung,
+450.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/450.1,in_force,,Gesetz zum Schutz und zur Pflege der Natur und der Heimat (TG NHG),
+450.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/450.11,in_force,,Verordnung zum Schutz und zur Pflege der Natur und der Heimat (TG NHV),
+450.41,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/450.41,repealed,,"Verordnung des Regierungsrates zur Bundesgesetzgebung über den Tierschutz (Tierschutzverordnung, TG TSchV)",Ausser Kraft! (aufgehoben am 22.03.2022 per 01.04.2022 - 12/2022)
+450.65,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/450.65,in_force,,"Regierungsratsbeschluss betreffend Errichtung eines naturwissenschaftlichen Reservates in der Petribucht, Paradies-Schlatt",
+511.11,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/511.11,repealed,,,number not in the portal's index
+511.54,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/511.54,in_force,,Verordnung des Regierungsrates über die Zuständigkeit für Disziplinarstrafen und den Vollzug von Urteilen im Bereich des Militärstrafgesetzes,
+512,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/512,repealed,,,number not in the portal's index
+512.5,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/512.5,repealed,,,number not in the portal's index
+512.51,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/512.51,in_force,,Regierungsratsbeschluss betreffend den Vollzug der Verordnung des Bundesrates über die Arbeitsleistung infolge Militärdienstverweigerung,
+514.5,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/514.5,repealed,,,number not in the portal's index
+514.52,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/514.52,in_force,,Verordnung des Regierungsrates über den Vollzug der eidgenössischen Waffengesetzgebung,
+520.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/520.1,in_force,,Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz (EG BZG),
+520.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/520.11,in_force,,Verordnung des Regierungsrates zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz,
+530.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/530.1,in_force,,Gesetz über die Bewältigung von ausserordentlichen Lagen,
+530.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/530.11,in_force,,Verordnung des Regierungsrates zum Gesetz über die Bewältigung von ausserordentlichen Lagen,
+541.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/541.1,in_force,,Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
+541.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/541.11,in_force,,Verordnung des Regierungsrates über den Vollzug des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen und des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit,
+541.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/541.2,in_force,,Verwaltungsvereinbarung zwischen dem Kanton Thurgau und der Schweizerischen Eidgenossenschaft über die Zusammenarbeit zwischen der Kantonspolizei Thurgau und dem Grenzwachtkorps beziehungsweise der Eidgenössischen Zollverwaltung,
+551.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/551.1,in_force,,Polizeigesetz (PolG),
+551.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/551.11,in_force,,Polizeiverordnung (PolV),
+551.21,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/551.21,repealed,,,number not in the portal's index
+551.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/551.41,in_force,,"Verordnung über die Beförderungen der Polizistinnen und Polizisten (Beförderungsverordnung, BefV)",
+551.6,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/551.6,in_force,,Verordnung des Regierungsrates über die Datenbearbeitung durch die Kantonspolizei,
+552.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.1,in_force,,Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit,
+552.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.11,in_force,,Beschluss des Grossen Rates betreffend den Beitritt des Kantons Thurgau zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit,
+552.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.12,in_force,,Verordnung des Regierungsrates zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit vom 21. Januar 1976,
+552.14,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.14,in_force,,Vereinbarung über die Errichtung und den Betrieb einer Ostschweizer Polizeischule in Amriswil,
+552.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.2,in_force,,Übereinkunft betreffend die Polizeitransporte,
+552.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.3,in_force,,Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N 1 und der N 7,
+552.5,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.5,in_force,,Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL),
+552.6,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.6,in_force,,Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz (VHIS),
+553.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/553.1,in_force,,Verordnung des Regierungsrates über die privaten polizeiähnlichen Tätigkeiten,
+554.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.11,in_force,,Gesetz über die Ladenöffnungszeiten (LöG),
+554.121,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.121,in_force,,Verordnung des Regierungsrates über den Vollzug der eidgenössischen Reisendengewerbegesetzgebung,
+554.14,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.14,repealed,,Gesetz über den Betrieb von Spiel- und Geldspielautomaten und die Spielbetriebe (Spielbetriebsgesetz),Ausser Kraft! (aufgehoben am 26.08.2020 per 01.01.2021 - 36/2020)
+554.141,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.141,repealed,,Verordnung des Regierungsrates über den Vollzug der eidgenössischen Spielbankengesetzgebung und zum Gesetz über den Betrieb von Spiel- und Geldspielautomaten und die Spielbetriebe (Spielbetriebsverordnung),Ausser Kraft! (aufgehoben am 08.12.2020 per 01.01.2021 - 50/2020)
+554.15,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.15,in_force,,"Vereinbarung zwischen den Kantonen Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Schaffhausen, St. Gallen und Thurgau sowie der Eidgenössischen Spielbankenkommission über die Zusammenarbeit bei der Verfolgung von Widerhandlungen gegen die eidgenössische Spielbankengesetzgebung",
+554.51,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.51,in_force,,Gastgewerbe- und Alkoholhandelsgesetz (GastG),
+554.511,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.511,in_force,,Gastgewerbe- und Alkoholhandelsverordnung (GastV),
+554.513,abrogated,2024-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/554.513,repealed,,Verordnung des Regierungsrates betreffend Prüfung für das Führen eines Gastgewerbebetriebes (Wirteprüfungsverordnung),Ausser Kraft! (aufgehoben am 28.11.2023 per 01.01.2024 - 48/2023)
+611.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/611.1,in_force,,Finanzhaushaltsgesetz (FHG),
+611.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/611.11,in_force,,Finanzhaushaltsverordnung (FHV),
+611.14,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/611.14,in_force,,"Verordnung des Regierungsrates über den Vollzug des Bundesbeschlusses über die Sperrung und die Freigabe von Krediten im Voranschlag der Schweizerischen Eidgenossenschaft (Kreditsperrungsbeschluss, KSB)",
+611.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/611.21,in_force,,Verordnung über die Überprüfung der Lohngleichheitsanalyse,
+613.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/613.1,in_force,,Gesetz über den Finanzausgleich der Politischen Gemeinden (FAG),
+613.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/613.11,in_force,,Finanzausgleichsverordnung (FAV),
+613.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/613.3,in_force,,Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV),
+631.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/631.1,in_force,,Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden (VGV),
+631.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/631.11,in_force,,Verordnung des Regierungsrates über die Gebühren der kantonalen Verwaltungsbehörden (RRV VGV),
+631.12,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/631.12,repealed,,,number not in the portal's index
+632.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/632.1,in_force,,Gesetz über die Gebühren und Gemengsteuern der Grundbuchämter und Notariate (GGG),
+638.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/638.1,in_force,,Verordnung des Grossen Rates über die Gebühren der Strafverfolgungs- und Gerichtsbehörden (VGG),
+640.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/640.1,in_force,,Steuergesetz (StG),
+640.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/640.11,in_force,,Steuerverordnung (StV),
+640.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/640.12,in_force,,Grundstückschätzungsverordnung (SchäV),
+640.13,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/640.13,in_force,,Verordnung über den Ausgleich der kalten Progression (VAKP),
+640.14,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/640.14,in_force,,Verordnung über die Entschädigung der Gemeindesteuerämter (EV),
+640.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/640.21,in_force,,Berufskostenverordnung,
+640.22,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/640.22,in_force,,Verordnung über die Anrechnung ausländischer Quellensteuern,
+641.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/641.2,in_force,,Hundegesetz (HundeG),
+641.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/641.21,in_force,,Hundeverordnung (HundeV),
+641.8,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/641.8,in_force,,Gesetz über die Erbschafts- und Schenkungssteuer (ESchG),
+641.81,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/641.81,in_force,,Erbschafts- und Schenkungssteuerverordnung (ESchV),
+642.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/642.11,in_force,,Verordnung des Regierungsrates zum Bundesgesetz über die direkte Bundessteuer (DBG),
+642.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/642.2,in_force,,Verordnung des Regierungsrates zum Bundesgesetz über die Verrechnungssteuer (VStG),
+661,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/661,repealed,,,number not in the portal's index
+661.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/661.11,in_force,,Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe,
+671.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/671.1,in_force,,Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,
+672.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.1,in_force,,Gegenrechtserklärung mit Deutschland betreffend Steuerbefreiung für Vermächtnisse und Schenkungen,
+672.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.2,in_force,,Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die steuerliche Behandlung von Zuwendungen zu ausschliesslich uneigennützigen Zwecken,
+672.501,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.501,in_force,,Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer,
+672.503,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.503,in_force,,Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Luzern betreffend Befreiung von der Erbschaftssteuer,
+672.509,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.509,in_force,,Gegenrechtserklärung zwischen den Regierungsräten der Kantone Thurgau und Zug betreffend Befreiung von der Erbschaftssteuer,
+672.514,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.514,in_force,,Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Regierungsrat des Kantons Thurgau betreffend Befreiung von der Erbschafts- oder Schenkungssteuer auf Zuwendungen für gemeinnützige Zwecke,
+672.515,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.515,in_force,,"Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Thurgau und dem Regierungsrat des Kantons Appenzell A. Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige oder religiöse Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern",
+672.516,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.516,repealed,2008-09-27,,number not in the portal's index
+672.518,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.518,in_force,,"Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer",
+672.522,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.522,in_force,,Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Vaud en matière d'exonération de l'impôt sur les successions et donations,
+672.523,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.523,in_force,,Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Wallis betreffend die Befreiung von der Erbschafts- und Schenkungssteuer,
+672.524,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.524,in_force,,Convention de réciprocité entre le Conseil d'Etat du canton de Thurgovie et le Conseil d'Etat du canton de Neuchâtel en matière d'exonération de l'impôt sur les successions et sur les donations,
+672.525,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.525,in_force,,Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Thurgau und Solothurn betreffend Befreiung von der Erbschafts- und Schenkungssteuer,
+672.526,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.526,in_force,,Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Uri und Thurgau betreffend die Befreiung von der Erbschafts- und Schenkungssteuer,
+672.528,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/672.528,in_force,,"Gegenrechtserklärungen mit den Kantonen Bern, Freiburg, Glarus, Basel-Stadt, St. Gallen, Aargau und Jura",
+690,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/690,in_force,,Gesetz über das Salzregal,
+691,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/691,in_force,,Interkantonale Vereinbarung über den Salzverkauf in der Schweiz,
+700,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700,in_force,,Planungs- und Baugesetz (PBG),
+700.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700.1,in_force,,Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (PBV),
+700.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700.11,in_force,,Weisung des Regierungsrates über die Abwicklung von Baugesuchs- und Planungsgeschäften in der kantonalen Verwaltung (BOA-Weisung),
+700.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700.2,in_force,,Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (IVHB),
+700.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700.3,in_force,,Kleinsiedlungsverordnung (KSV),
+700.4,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700.4,in_force,,Gesetz über Vereinbarungen zur Milderung finanzieller Härtefälle von raumplanerischen Massnahmen in Kleinsiedlungen (GVKS),
+700.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700.41,in_force,,Verordnung zum Gesetz über Vereinbarungen zur Milderung finanzieller Härtefälle von raumplanerischen Massnahmen in Kleinsiedlungen (GVKSV),
+708.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.1,in_force,,"Gesetz über den Feuerschutz (Feuerschutzgesetz, FSG)",
+708.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.11,in_force,,"Verordnung des Regierungsrates zum Gesetz über den Feuerschutz (Feuerschutzverordnung, FSV)",
+708.111,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.111,repealed,,,number not in the portal's index
+708.112,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.112,repealed,,Regierungsratsbeschluss betreffend die Verbindlicherklärung von Reglementen des Schweizerischen Feuerwehrverbandes,Ausser Kraft! (aufgehoben am 24.11.2020 per 01.01.2021 - 48/2020)
+708.12,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.12,repealed,,Verordnung des Regierungsrates über Betriebsfeuerwehren,Ausser Kraft! (aufgehoben am 24.11.2020 per 01.01.2021 - 48/2020)
+708.13,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.13,repealed,,Verordnung des Regierungsrates über die Beiträge an den Brandschutz und die Feuerwehren,Ausser Kraft! (aufgehoben am 24.11.2020 per 01.01.2021 - 48/2020)
+708.14,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.14,in_force,,Staatsvertrag zwischen dem Kanton Zürich und dem Kanton Thurgau über den Zweckverband Feuerwehr Weinland,
+708.15,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.15,repealed,,Verordnung des Regierungsrates über den Maximaltarif für Kaminfegerarbeiten,Ausser Kraft! (aufgehoben am 24.11.2020 per 01.01.2021 - 48/2020)
+708.21,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.21,repealed,,Regierungsratsbeschluss betreffend die Füllung von Kinder- und anderen Kleinballonen,Ausser Kraft! (aufgehoben am 24.11.2020 per 01.01.2021 - 48/2020)
+708.5,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/708.5,repealed,,Beschluss des Regierungsrates betreffend Beiträge der Feuerversicherungsgesellschaften für Mobiliar an die Auslagen für Feuerpolizei und Löschwesen,Ausser Kraft! (aufgehoben am 24.11.2020 per 01.01.2021 - 48/2020)
+710,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/710,in_force,,Gesetz über die Enteignung (TG EntG),
+720.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.1,in_force,,Gesetz über das öffentliche Beschaffungswesen (GöB),
+720.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.11,in_force,,Verordnung über das öffentliche Beschaffungswesen (VöB),
+720.111,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.111,in_force,,Weisung zum öffentlichen Beschaffungswesen (WöB),
+720.2,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.2,repealed,,Gesetz über das öffentliche Beschaffungswesen,Ausser Kraft! (aufgehoben am 15.09.2021 per 01.04.2022 - 37/2021)
+720.21,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.21,repealed,,Verordnung des Regierungsrates zum Gesetz über das öffentliche Beschaffungswesen,Ausser Kraft! (aufgehoben am 22.02.2022 per 01.04.2022 - 8/2022)
+720.211,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.211,repealed,,Weisung des Regierungsrates betreffend Zuständigkeiten und Ablauforganisation für das öffentliche Beschaffungswesen der Zentralverwaltung und der unselbständigen kantonalen Anstalten,Ausser Kraft! (aufgehoben am 22.02.2022 per 01.04.2022 - 8/2022)
+720.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.3,in_force,,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB),
+720.4,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.4,in_force,,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB 2001),
+720.61,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/720.61,in_force,,Gegenrechtserklärungen betreffend öffentliches Beschaffungswesen,
+721.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.1,in_force,,Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG),
+721.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.11,in_force,,Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNV),
+721.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.21,in_force,,Übereinkunft betreffend die Korrektion der Goldach bei Horn,
+721.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.3,in_force,,Gesetz über die öffentliche Zugänglichkeit der Ufer,
+721.61,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.61,in_force,,Vertrag zwischen den Regierungen der Kantone Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd,
+721.62,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.62,in_force,,Vertrag zwischen den Regierungen der Kantone St. Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben,
+721.8,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.8,in_force,,Wassernutzungsgesetz (WNG),
+721.81,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/721.81,in_force,,Verordnung des Regierungsrates zum Wassernutzungsgesetz (WNV),
+723.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/723.1,in_force,,Gesetz über die Nutzung des Untergrundes (UNG),
+723.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/723.11,in_force,,Verordnung des Regierungsrates zum Gesetz über die Nutzung des Untergrundes (UNV),
+725.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.1,in_force,,Gesetz über Strassen und Wege (StrWG),
+725.10,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.10,in_force,,Verordnung zum Gesetz über Strassen und Wege (StrWV),
+725.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.11,in_force,,Verordnung des Regierungsrates zur Einführung des Bundesgesetzes über die Nationalstrassen,
+725.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.12,in_force,,Verordnung des Regierungsrates über die Gebühren für den gesteigerten Gemeingebrauch von Kantonsstrassen und -wegen (GGV),
+725.16,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.16,in_force,,Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte,
+725.171,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.171,repealed,,,number not in the portal's index
+725.172,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.172,repealed,,,number not in the portal's index
+725.173,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/725.173,repealed,,,number not in the portal's index
+731,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/731,repealed,,,number not in the portal's index
+731.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/731.1,in_force,,Gesetz über die Energienutzung (ENG),
+731.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/731.11,in_force,,Energienutzungsverordnung (ENV),
+731.3,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/731.3,repealed,,,number not in the portal's index
+734.0,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/734.0,repealed,,,number not in the portal's index
+734.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/734.1,in_force,,Einführungsgesetz zum Bundesgesetz über die Stromversorgung,
+741.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/741.1,in_force,,Gesetz über die Strassenverkehrsabgaben (SVAG),
+741.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/741.11,in_force,,Strassenverkehrsabgabenverordnung (SVAV),
+741.12,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/741.12,repealed,,,number not in the portal's index
+741.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/741.2,in_force,,Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen,
+742.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/742.1,in_force,,Gesetz über die Förderung des öffentlichen Verkehrs (FöVG),
+742.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/742.11,in_force,,Verordnung des Regierungsrates zum Gesetz über die Förderung des öffentlichen Verkehrs (FöVV),
+746.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/746.1,in_force,,Verordnung zur eidgenössischen Rohrleitungsgesetzgebung (RLV),
+747.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/747.1,in_force,,Regierungsratsbeschluss betreffend Zuständigkeitsordnung zur Verordnung der Internationalen Schiffahrtskommission über die Schiffahrt auf dem Bodensee vom 13. Januar 1976,
+747.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/747.11,in_force,,Verordnung des Regierungsrates über die Gebühren der Schiffahrtskontrolle,
+747.13,abrogated,2024-06-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/747.13,repealed,,Verordnung des Regierungsrates über die Ordnungsbussen im Schiffsverkehr,Ausser Kraft! (aufgehoben am 28.05.2024 per 01.06.2024 - 22/2024)
+747.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/747.2,in_force,,Gesetz über die Wasserfahrzeugsteuer,
+747.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/747.21,in_force,,Verordnung des Regierungsrates zum Gesetz über die Wasserfahrzeugsteuer,
+748.0,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/748.0,repealed,,,number not in the portal's index
+748.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/748.11,in_force,,Verordnung des Regierungsrates zur Luftfahrtgesetzgebung des Bundes,
+810.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/810.1,in_force,,Gesundheitsgesetz (GG),
+810.16,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/810.16,in_force,,Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz (EKOS),
+810.7,abrogated,2015-08-31,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/810.7,repealed,,Gesetz zum Schutz vor bleibenden Veränderungen des menschlichen Erbgutes,Ausser Kraft! (aufgehoben am 03.12.2014 per 31.08.2015 - 50/2014)
+811.121,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.121,in_force,,Gesundheitsberufeverordnung (GesBV),
+811.191,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.191,repealed,,,number not in the portal's index
+811.192,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.192,repealed,2008-01-01,,number not in the portal's index
+811.193,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.193,repealed,2008-01-01,,number not in the portal's index
+811.231,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.231,repealed,,,number not in the portal's index
+811.232,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.232,repealed,,,number not in the portal's index
+811.233,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.233,repealed,,,number not in the portal's index
+811.234,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.234,repealed,,,number not in the portal's index
+811.235,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.235,repealed,,,number not in the portal's index
+811.236,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.236,repealed,,,number not in the portal's index
+811.237,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.237,repealed,,,number not in the portal's index
+811.24,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.24,repealed,2007-08-01,,number not in the portal's index
+811.26,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.26,repealed,,,number not in the portal's index
+811.27,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.27,repealed,2009-01-01,,number not in the portal's index
+811.28,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.28,repealed,,,number not in the portal's index
+811.31,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.31,repealed,,,number not in the portal's index
+811.314,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.314,in_force,,Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen,
+811.32,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/811.32,in_force,,Interkantonale Vereinbarung über die hochspezialisierte Medizin (IVHSM),
+812.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/812.2,in_force,,Heilmittelverordnung (HMV),
+812.4,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/812.4,in_force,,Gesetz über Plakatwerbung und Jugendschutz für Tabak und Alkohol (GTA),
+812.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/812.41,in_force,,Verordnung über Plakatwerbung und Jugendschutz für Tabak und Alkohol (VTA),
+812.51,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/812.51,in_force,,Verordnung des Regierungsrates zum Vollzug der eidgenössischen Gesetzgebung zum Schutz vor Passivrauchen,
+812.7,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/812.7,in_force,,Gesetz über den Solidaritätsbeitrag für Betroffene von Medikamententests (GSBM),
+814.011,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.011,in_force,,Verordnung zur Umweltverträglichkeitsprüfung,
+814.03,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.03,in_force,,Verordnung zur Umweltschutzgesetzgebung (USGV),
+814.04,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.04,in_force,,Gesetz über die Abfallbewirtschaftung (Abfallgesetz),
+814.041,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.041,in_force,,Verordnung zum Gesetz über die Abfallbewirtschaftung (Abfallverordnung),
+814.042,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.042,in_force,,Regierungsratsbeschluss betreffend Festlegung eines Einzugsgebietes nach Art. 18 TVA und § 10 AbfallG für die Kehrichtverbrennungsanlage Weinfelden,
+814.20,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.20,in_force,,Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (EG GSchG),
+814.211,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.211,in_force,,Verordnung zum Bundesgesetz und zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (RRV EG GSchG),
+814.311,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.311,in_force,,Regierungsratsbeschluss über Beiträge an gemeinsam benützte Abwässerkanäle von Gemeinden,
+814.321,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.321,in_force,,Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Aachtal,
+814.322,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.322,in_force,,Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Oberes Murgtal,
+814.323,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.323,in_force,,Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage,
+814.324,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.324,in_force,,Interkantonale Vereinbarung über den Abwasserverband Thurau,
+814.325,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.325,in_force,,Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren,
+814.331,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.331,in_force,,Vertrag zwischen den Regierungen der Kantone Schaffhausen und Thurgau über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage,
+814.341,abrogated,2023-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.341,repealed,2023-04-01,"Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Munizipalgemeinde Frauenfeld, die Ortsgemeinde Kefikon sowie die politischen Gemeinden Bertschikon, Ellikon an der Thur, Dinhard, Rickenbach und Wiesendangen",Ausser Kraft! (aufgehoben am 10.01.2023 per 01.04.2023 - 2/2023)
+814.342,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.342,in_force,,Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Oberneunforn sowie die politischen Gemeinden Ossingen und Truttikon,
+814.343,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.343,in_force,,Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Niederneunforn sowie die politische Gemeinde Altikon,
+814.344,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.344,in_force,,"Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Abwasserreinigungsanlage durch die Politischen Gemeinden Aadorf, Eschlikon, Bichselsee-Balterswil sowie der Gemeinde Hagenbuch",
+814.36,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.36,in_force,,Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW,
+814.37,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.37,in_force,,Vereinbarung über den Zweckverband Abfallverwertung Bazenheid,
+814.811,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.811,in_force,,Verordnung des Regierungsrates zur Chemikaliengesetzgebung des Bundes (RRV ChemG),
+814.82,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/814.82,in_force,,Vereinbarung über die gemeinsame Koordination Vollzug Chemikalienrecht Ostschweiz und Fürstentum Liechtenstein,
+817.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/817.21,in_force,,Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände,
+817.31,abrogated,2018-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/817.31,repealed,,Verordnung des Regierungsrates über die öffentlichen Bäder und Duschanlagen,Ausser Kraft! (aufgehoben am 20.03.2018 per 01.04.2018 - 12/2018)
+817.51,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/817.51,repealed,,Verordnung über das Schlachten und die Fleischkontrolle (TG VSFK),Ausser Kraft! (aufgehoben am 22.03.2022 per 01.04.2022 - 12/2022)
+818.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/818.12,in_force,,Verordnung des Regierungsrates über den Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen,
+819.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/819.1,in_force,,Gesetz über das Veterinärwesen (VetG),
+819.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/819.11,in_force,,Verordnung über das Veterinärwesen (VetV),
+821.421,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/821.421,in_force,,Verordnung des Regierungsrates betreffend Bestellung einer kantonalen Einigungsstelle,
+822.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/822.11,in_force,,"Verordnung des Regierungsrates zur Bundesgesetzgebung über die Arbeit in Industrie, Gewerbe und Handel",
+822.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/822.31,in_force,,Verordnung des Regierungsrates zum Bundesgesetz über die Heimarbeit (Heimarbeitsgesetz),
+822.9,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/822.9,in_force,,Ruhetagsgesetz (RTG),
+823.20,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/823.20,in_force,,Verordnung des Regierungsrates zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie zur Bundesgesetzgebung gegen die Schwarzarbeit,
+823.21,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/823.21,repealed,,,number not in the portal's index
+831.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.1,in_force,,Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHVG/IVG),
+831.10,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.10,in_force,,Verordnung des Regierungsrates zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung,
+831.14,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.14,in_force,,Verordnung des Regierungsrates über die Verwaltungskostenbeiträge an die AHV/IV/EO/FL (VKBV),
+831.19,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.19,in_force,,Regierungsratsbeschluss betreffend die Leistung von Teilzahlungen an die Beiträge der Gemeinden für die AHV/IV und EL,
+831.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.2,in_force,,Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHVG/IVG),
+831.21,abrogated,2014-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.21,repealed,,Verordnung des Regierungsrates über die kantonale IV­-Stelle,Ausser Kraft! (aufgehoben am 03.12.2013 per 01.01.2014 - 49/2013)
+831.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.3,in_force,,"Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
+831.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.31,in_force,,"Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (TG ELV)",
+831.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.41,in_force,,"Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin (IVBSA)",
+831.411,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.411,in_force,,Gebührenreglement (GebR),
+831.412,abrogated,2026-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/831.412,repealed,2026-01-01,Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht (AVS),Ausser Kraft! (aufgehoben am 28.07.2026 per 01.01.2026 - 31/2026)
+832.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.1,in_force,,Krankenversicherungsgesetz (TG KVG),
+832.10,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.10,in_force,,Krankenversicherungsverordnung (TG KVV),
+832.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.12,in_force,,Verordnung über die Einschränkung der Zulassung von Leistungserbringern und Leistungserbringerinnen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (VEZL),
+832.20,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.20,in_force,,Verordnung des Regierungsrates zum Bundesgesetz vom 20. März 1981 über die Unfallversicherung,
+832.40,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.40,in_force,,Ostschweizer Spitalvereinbarung,
+832.50,abrogated,2020-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.50,repealed,2020-01-01,Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung (befristet vom 1. Januar 2019 bis 31. Dezember 2019),Ausser Kraft! (aufgehoben am 26.04.2018 per 01.01.2020 - 34/2018)
+832.51,abrogated,2023-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.51,repealed,2023-01-01,Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung (befristet vom 1. Januar 2022 bis 31. Dezember 2022),Ausser Kraft! (aufgehoben am 14.09.2021 per 01.01.2023 - 37/2021)
+832.60,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/832.60,in_force,,"Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen (Weiterbildungsfinanzierungsvereinbarung, WFV)",
+836.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/836.1,in_force,,"Gesetz über die Familienzulagen (Familienzulagengesetz, TG FamZG)",
+836.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/836.11,in_force,,Familienzulagenverordnung (TG FamZV),
+836.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/836.21,in_force,,Reglement der Familienausgleichskasse des Kantons Thurgau,
+836.3,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/836.3,in_force,,Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung,
+836.4,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/836.4,in_force,,Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten (AliG),
+836.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/836.41,in_force,,Alimentenhilfeverordnung (AliV),
+837.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/837.1,in_force,,Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung (MASG),
+837.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/837.11,in_force,,Verordnung über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung (MASV),
+837.15,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/837.15,in_force,,Richtlinien für die Gewährung von Finanzierungshilfen im Sinne von § 15 des Gesetzes über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung,
+837.31,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/837.31,in_force,,Reglement des Regierungsrates über die Arbeitslosenkasse des Kantons Thurgau (Kassenreglement),
+842.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/842.1,in_force,,Gesetz über Massnahmen zur Förderung des Wohnungsbaues,
+842.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/842.11,in_force,,Verordnung des Regierungsrates zur Gesetzgebung über Massnahmen zur Förderung des Wohnungsbaues,
+842.15,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/842.15,in_force,,Verordnung des Regierungsrates zum Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten,
+850.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/850.1,in_force,,Sozialhilfegesetz (SHG),
+850.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/850.11,in_force,,Sozialhilfeverordnung (SHV),
+850.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/850.2,in_force,,Gesetz über die Finanzierung von Leistungen für erwachsene Menschen mit Behinderung (FLEMBG),
+850.6,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/850.6,in_force,,Interkantonale Vereinbarung für soziale Einrichtungen (IVSE),
+850.61,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/850.61,in_force,,Verordnung des Regierungsrates zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE-Verordnung),
+850.71,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/850.71,in_force,,Heimaufsichtsverordnung (HAV),
+850.8,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/850.8,in_force,,Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim),
+861.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/861.1,in_force,,Gesetz über die familienergänzende Kinderbetreuung,
+908.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/908.1,in_force,,Vereinbarung über ein gemeinsames gesamtwirtschaftliches Entwicklungskonzept für die Region Zürcher Berggebiet,
+910.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/910.1,in_force,,Landwirtschaftsgesetz,
+910.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/910.11,in_force,,Landwirtschaftsverordnung (LwV),
+913.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/913.1,in_force,,Gesetz über Flur und Garten,
+913.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/913.2,in_force,,"Gesetz über Bodenverbesserungen und landwirtschaftliche Hochbauten (Meliorationsgesetz, MelG)",
+913.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/913.21,in_force,,"Verordnung des Regierungsrates zum Gesetz über Bodenverbesserungen und landwirtschaftliche Hochbauten (Meliorationsverordnung, MelV)",
+916.40,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/916.40,repealed,,Gesetz über die Bekämpfung von Tierseuchen (Tierseuchengesetz),Ausser Kraft! (aufgehoben am 04.10.2021 per 01.04.2022 - 40/2021)
+916.401,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/916.401,repealed,,Verordnung des Regierungsrates über die Bekämpfung von Tierseuchen (Tierseuchenverordnung),Ausser Kraft! (aufgehoben am 22.03.2022 per 01.04.2022 - 12/2022)
+916.411,abrogated,2022-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/916.411,repealed,,Verordnung des Regierungsrates über die Entschädigung der Tierärzte für Verrichtungen zur Bekämpfung anzeigepflichtiger Tierkrankheiten,Ausser Kraft! (aufgehoben am 22.03.2022 per 01.04.2022 - 12/2022)
+916.423,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/916.423,repealed,,,number not in the portal's index
+916.48,abrogated,2019-04-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/916.48,repealed,,Gesetz über die Ausübung des Viehhandels,Ausser Kraft! (aufgehoben am 26.03.2019 per 01.04.2019 - 13/2019)
+916.49,abrogated,2016-02-29,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/916.49,repealed,2016-03-01,Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat),Ausser Kraft! (aufgehoben am 16.12.2014 per 29.02.2016 - unbekannt)
+921.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/921.1,in_force,,Waldgesetz (WaldG),
+921.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/921.11,in_force,,Waldverordnung (WaldV),
+921.12,abrogated,2013-11-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/921.12,repealed,,Reglement des Departementes für Bau und Umwelt über die rechtliche Stellung und die Aufgaben der Revierförsterinnen oder Revierförster (Försterinnen- und Försterreglement),Ausser Kraft! (aufgehoben am 31.05.1996 per 01.11.2013 - ABl. 24/1996; ABl. 25/1996)
+921.13,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/921.13,in_force,,Revierförsterverordnung,
+921.131,abrogated,2022-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/921.131,repealed,,Reglement des Departementes für Bau und Umwelt über die Aus- und Fortbildung von Waldarbeitern und Waldarbeiterinnen,Ausser Kraft! (aufgehoben am 03.02.2022 per 01.01.2022 - 7/2022)
+921.141,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/921.141,in_force,,Forstliche Planungsvorschriften des Departementes für Bau und Umwelt,
+922.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/922.1,in_force,,Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JG),
+922.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/922.11,in_force,,Verordnung des Regierungsrates zum Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JGRV),
+922.12,abrogated,2018-03-31,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/922.12,repealed,,Verordnung des Regierungsrates über die Beitragsleistungen der Gemeinden an die Kosten von Wildschadenverhütungsmassnahmen,Ausser Kraft! (aufgehoben am 29.05.2018 per 31.03.2018 - 26/2018)
+922.13,abrogated,2018-03-31,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/922.13,repealed,,Verordnung des Regierungsrates über die Jägerprüfung,Ausser Kraft! (aufgehoben am 29.05.2018 per 31.03.2018 - 26/2018)
+922.131,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/922.131,in_force,,Verfügung des Departementes für Justiz und Sicherheit betreffend Anerkennung gleichwertiger Jägerprüfungen anderer Kantone und des Auslandes,
+922.14,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/922.14,in_force,,Vereinbarung zwischen den Kantonen Zürich und Thurgau über die Ausübung der Jagd im Grenzbereich,
+922.15,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/922.15,in_force,,Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich,
+923.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.1,in_force,,Fischereigesetz (FiG),
+923.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.11,in_force,,Fischereiverordnung (FiV),
+923.111,abrogated,2023-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.111,repealed,,Regierungsratsbeschlüsse betreffend die Freiangelei,Ausser Kraft! (aufgehoben am 13.12.2022 per 01.01.2023 - 50/2022)
+923.121,abrogated,2023-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.121,repealed,,Reglement des Departementes für Justiz und Sicherheit für die Fischereiaufseher des Kantons Thurgau,Ausser Kraft! (aufgehoben am 20.12.2022 per 01.01.2023 - 51/2022)
+923.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.2,in_force,,Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über die Fischerei in den Grenzgewässern,
+923.31,abrogated,2023-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.31,repealed,,Verordnung des Regierungsrates über die Fischerei im Bodensee-Obersee,Ausser Kraft! (aufgehoben am 13.12.2022 per 01.01.2023 - 50/2022)
+923.41,abrogated,2023-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.41,repealed,,Verordnung des Regierungsrates zur Unterseefischereiordnung,Ausser Kraft! (aufgehoben am 13.12.2022 per 01.01.2023 - 50/2022)
+923.421,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.421,in_force,,Reglement des Departementes für Justiz und Sicherheit über die Verpachtung der Gemeindefischereirechte,
+923.711,abrogated,2023-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/923.711,repealed,,Verfügung des Departementes für Justiz und Sicherheit betreffend Anerkennung gleichwertiger Sportfischerprüfungen der Schweiz und des Auslandes,Ausser Kraft! (aufgehoben am 13.12.2022 per 01.01.2023 - 50/2022)
+931.1,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/931.1,repealed,,,number not in the portal's index
+935.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.1,in_force,,Gesetz über den Lotterie- und Sportfonds (LSG),
+935.2,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.2,in_force,,Kleinspielgesetz (KSG),
+935.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.21,in_force,,Kleinspielverordnung (KSpV),
+935.5,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.5,in_force,,Gesamtschweizerisches Geldspielkonkordat (GSK),
+935.51,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.51,repealed,,Lotteriegesetz,Ausser Kraft! (aufgehoben am 26.08.2020 per 01.01.2021 - 36/2020)
+935.521,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.521,repealed,,,number not in the portal's index
+935.523,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.523,in_force,,Lotteriefondsverordnung (LFV),
+935.53,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.53,repealed,2021-01-01,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien,Ausser Kraft! (aufgehoben am 20.05.2019 per 01.01.2021 - 44/2020)
+935.54,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.54,repealed,2021-01-01,Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten,Ausser Kraft! (aufgehoben am 20.05.2019 per 01.01.2021 - 28/2020)
+935.55,abrogated,2021-01-01,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.55,repealed,2021-01-01,Zusatzvereinbarung zur interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. Januar 2005 (IVLW),Ausser Kraft! (aufgehoben am 20.05.2019 per 01.01.2021 - 28/2020)
+935.56,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/935.56,in_force,,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020),
+941.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/941.21,in_force,,Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über das Messwesen,
+941.41,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/941.41,in_force,,Verordnung des Regierungsrates zur eidgenössischen Sprengstoffgesetzgebung,
+942.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/942.21,in_force,,Verordnung des Regierungsrates betreffend die Anschrift der Detailpreise,
+946.5,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/946.5,in_force,,Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH),
+951.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/951.1,in_force,,Gesetz über die Thurgauer Kantonalbank (TKB-G),
+951.11,not_on_portal,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/951.11,repealed,,,number not in the portal's index
+954.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/954.1,in_force,,Gesetz über das Elektrizitätswerk des Kantons Thurgau (EKT-G),
+954.4,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/954.4,in_force,,"Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz, Appenzell A. Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke A.G.",
+956.1,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/956.1,in_force,,"Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebG)",
+956.11,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/956.11,in_force,,Reglement des Grossen Rates über die Organisation der Gebäudeversicherung des Kantons Thurgau,
+956.12,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/956.12,in_force,,Reglement des Verwaltungsrates über die Versicherungsbedingungen der Gebäudeversicherung,
+956.121,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/956.121,in_force,,Geschäftsreglement der Gebäudeversicherung des Kantons Thurgau,
+956.13,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/956.13,in_force,,Schätzungsverordnung des Verwaltungsrates der Gebäudeversicherung,
+956.21,in_force,,lexwork,https://www.rechtsbuch.tg.ch/app/de/texts_of_law/956.21,in_force,,Reglement des Verwaltungsrates der Gebäudeversicherung über die Abgrenzung von Gebäude und Fahrhabe,
