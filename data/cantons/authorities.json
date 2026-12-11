@@ -1,0 +1,42 @@
+{
+ "note": "Hand-maintained. One entry per canton in scope: the body that publishes the canton's systematic collection, only as far as verified on the canton's official portal (the provision quoted is the evidence). No contact details, no names of officials. Per-act responsible directorates: not available in the primary source data; not recorded.",
+ "verified_on": "2026-12-11",
+ "cantons": {
+  "BE": {
+   "collection": {"de": "Bernische Systematische Gesetzessammlung (BSG)", "fr": "Recueil systématique des lois bernoises (RSB)"},
+   "office": null,
+   "office_verified": false,
+   "title_en": "Canton of Bern – systematic collection (BSG)",
+   "evidence": "Publikationsgesetz (PuG, BSG 103.1) Art. 20 describes the BSG and Art. 23b lets anyone consult it at the Staatskanzlei; neither the PuG nor the Publikationsverordnung (BSG 103.11) states which body publishes the BSG, so no office is named.",
+   "evidence_urls": ["https://www.belex.sites.be.ch/app/de/texts_of_law/103.1", "https://www.belex.sites.be.ch/app/de/texts_of_law/103.11"],
+   "portal": "https://www.belex.sites.be.ch/app/de"
+  },
+  "FR": {
+   "collection": {"de": "Systematische Gesetzessammlung des Kantons Freiburg (SGF)", "fr": "Recueil systématique de la législation fribourgeoise (RSF)"},
+   "office": {"de": "Staatskanzlei des Kantons Freiburg", "fr": "Chancellerie d'Etat du canton de Fribourg"},
+   "office_verified": true,
+   "title_en": "Canton of Fribourg – State Chancellery (systematic collection SGF/RSF)",
+   "evidence": "Reglement über die Veröffentlichung der Erlasse (SGF 124.11) Art. 1: 'Die Staatskanzlei wird mit der Veröffentlichung der Erlasse beauftragt. Sie betreibt die Datenbank der freiburgischen Gesetzgebung (BDLF)'.",
+   "evidence_urls": ["https://bdlf.fr.ch/app/de/texts_of_law/124.11"],
+   "portal": "https://bdlf.fr.ch/app/de"
+  },
+  "VS": {
+   "collection": {"de": "Systematische Gesetzessammlung des Kantons Wallis (SGS)", "fr": "Recueil systématique des lois valaisannes (RS)"},
+   "office": {"de": "Staatskanzlei des Kantons Wallis", "fr": "Chancellerie d'Etat du canton du Valais"},
+   "office_verified": true,
+   "title_en": "Canton of Valais – State Chancellery (systematic collection SGS)",
+   "evidence": "Reglement über die Online-Veröffentlichung der Sammlungen des Kantonsrechts (SGS 170.510) Art. 1: 'Das vorliegende Reglement regelt die Online-Veröffentlichung durch die Staatskanzlei: a) der Amtlichen Gesetzessammlung ...; b) der Systematischen Gesetzessammlung des Kantons Wallis (SGS)'.",
+   "evidence_urls": ["https://lex.vs.ch/app/de/texts_of_law/170.510"],
+   "portal": "https://lex.vs.ch/app/de"
+  },
+  "GR": {
+   "collection": {"de": "Bündner Rechtsbuch (BR)", "it": "Codice retico (CR)"},
+   "office": {"de": "Standeskanzlei Graubünden", "it": "Cancelleria dello Stato dei Grigioni"},
+   "office_verified": true,
+   "title_en": "Canton of Graubünden – Standeskanzlei (systematic collection BR)",
+   "evidence": "Gesetz über die Gesetzessammlungen und das Amtsblatt (BR 180.100) Art. 1 names the BR as the systematic collection; Art. 12: 'Die Standeskanzlei berichtigt im BR nicht sinnverändernde Fehler formlos' (it maintains the BR).",
+   "evidence_urls": ["https://www.gr-lex.gr.ch/app/de/texts_of_law/180.100"],
+   "portal": "https://www.gr-lex.gr.ch/app/de"
+  }
+ }
+}
