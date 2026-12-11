@@ -1,0 +1,24 @@
+{
+ "acts_emitted": 2449,
+ "acts_not_compared": 1822,
+ "acts_quarantined": 0,
+ "command": "python3 -I tools/generate_cantons.py --all",
+ "findings_by_canton_group": {
+  "BE": {
+   "candidate": 2,
+   "ctx_transitional_final": 1,
+   "dup_conflict": 15
+  },
+  "FR": {
+   "act_pdf": 234
+  },
+  "GR": {
+   "act_pdf": 26
+  }
+ },
+ "generator": "tools/generate_cantons.py v1",
+ "parent_not_node_anomalies": {},
+ "plan_acts_selected": 4271,
+ "range_or_positional_reasons": {},
+ "source": "benjamin-arfa/swiss-law"
+}

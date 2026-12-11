@@ -1,0 +1,1823 @@
+actid,canton,number,class,reason,langs_present,versions
+be/101.2,BE,101.2,not_in_force,not in force,de+fr,2020-08-20
+be/101.3,BE,101.3,not_in_force,not in force,de+fr,2020-04-22
+be/101.4,BE,101.4,not_in_force,not in force,de+fr,2020-04-01
+be/101.5,BE,101.5,not_in_force,not in force,de+fr,2020-05-21
+be/101.6,BE,101.6,not_in_force,not in force,de+fr,2020-04-23
+be/101.7,BE,101.7,not_in_force,not in force,de+fr,2020-06-10
+be/102.111.20,BE,102.111.20,not_in_force,not in force,de+fr,2017-08-01
+be/103.21,BE,103.21,not_in_force,not in force,de+fr,1993-01-18
+be/105.232,BE,105.232,not_in_force,not in force,de+fr,1995-03-12
+be/105.33,BE,105.33,not_in_force,not in force,de+fr,1994-01-01
+be/109.1,BE,109.1,missing_language,missing language file: fr,de,2023-03-01
+be/109.111,BE,109.111,missing_language,missing language file: fr,de,2023-03-01
+be/122.162,BE,122.162,not_in_force,not in force,de+fr,2020-11-01
+be/122.202,BE,122.202,not_in_force,not in force,de+fr,2016-08-01
+be/122.21,BE,122.21,not_in_force,not in force,de+fr,2005-12-16
+be/122.22,BE,122.22,not_in_force,not in force,de+fr,1931-03-26
+be/122.23,BE,122.23,not_in_force,not in force,de+fr,de=2005-06-17; fr=1993-06-06
+be/123.21,BE,123.21,not_in_force,not in force,de+fr,2001-06-22
+be/141.11,BE,141.11,not_in_force,not in force,de+fr,1980-05-05
+be/151.211.1,BE,151.211.1,not_in_force,not in force,de+fr,1988-11-08
+be/152.040.2,BE,152.040.2,not_in_force,not in force,de+fr,2011-04-01
+be/152.041.2,BE,152.041.2,not_in_force,not in force,de+fr,1986-02-19
+be/152.042,BE,152.042,not_in_force,not in force,de+fr,2021-03-01
+be/152.043,BE,152.043,not_in_force,not in force,de+fr,2023-09-01
+be/152.073,BE,152.073,not_in_force,not in force,de+fr,de=2002-12-13; fr=1993-06-06
+be/152.081,BE,152.081,not_in_force,not in force,de+fr,2021-08-01
+be/152.191,BE,152.191,not_in_force,not in force (repealed 2012-07-01),de+fr,1972-01-21
+be/152.191.1,BE,152.191.1,not_in_force,not in force (repealed 2012-07-01),de+fr,1972-01-21
+be/152.192,BE,152.192,not_in_force,not in force (repealed 2005-06-09),de+fr,1993-12-09
+be/152.211.1,BE,152.211.1,not_in_force,not in force,de+fr,2016-06-01
+be/152.221.121.1,BE,152.221.121.1,not_in_force,not in force,de+fr,2021-08-01
+be/152.221.121.3,BE,152.221.121.3,not_in_force,not in force,de+fr,1995-06-20
+be/152.221.121.5,BE,152.221.121.5,not_in_force,not in force,de+fr,2021-03-01
+be/152.221.121.6,BE,152.221.121.6,not_in_force,not in force,de+fr,1995-06-20
+be/152.315,BE,152.315,not_in_force,not in force,de+fr,2018-08-01
+be/152.321.1,BE,152.321.1,not_in_force,not in force,de+fr,1939-09-03
+be/152.321.3,BE,152.321.3,not_in_force,not in force,de+fr,1995-03-16
+be/152.371.311,BE,152.371.311,not_in_force,not in force,de+fr,1899-05-18
+be/153.011.3,BE,153.011.3,not_in_force,not in force,de+fr,2011-01-01
+be/153.411.101,BE,153.411.101,html,skipped: empty_tree_de,de+fr,2015-12-01
+be/153.411.102,BE,153.411.102,not_in_force,not in force,de+fr,
+be/153.411.103,BE,153.411.103,not_in_force,not in force,de+fr,de=; fr=1995-12-12
+be/153.411.104,BE,153.411.104,not_in_force,not in force,de+fr,
+be/153.411.107,BE,153.411.107,not_in_force,not in force,de+fr,
+be/153.411.108,BE,153.411.108,not_in_force,not in force,de+fr,
+be/153.411.109,BE,153.411.109,not_in_force,not in force,de+fr,
+be/153.411.110,BE,153.411.110,not_in_force,not in force,de+fr,
+be/154.216,BE,154.216,not_in_force,not in force,de+fr,1994-01-01
+be/155.211,BE,155.211,not_in_force,not in force,de+fr,2005-06-17
+be/155.261,BE,155.261,not_in_force,not in force,de+fr,1987-11-10
+be/161.11,BE,161.11,not_in_force,not in force,de+fr,2020-11-01
+be/161.1_1995,BE,161.1_1995,not_in_force,not in force,de+fr,
+be/161.211,BE,161.211,not_in_force,not in force,de+fr,1995-03-14
+be/162.15,BE,162.15,not_in_force,not in force,de+fr,2013-01-01
+be/162.21,BE,162.21,not_in_force,not in force,de+fr,1909-01-31
+be/162.321,BE,162.321,not_in_force,not in force,de+fr,1995-03-14
+be/162.612,BE,162.612,not_in_force,not in force,de+fr,1989-05-23
+be/162.71,BE,162.71,not_in_force,not in force,de+fr,1995-03-14
+be/162.81,BE,162.81,not_in_force,not in force,de+fr,1995-03-14
+be/163.31,BE,163.31,not_in_force,not in force,de+fr,1995-03-16
+be/165.111,BE,165.111,not_in_force,not in force,de+fr,1995-03-14
+be/165.201,BE,165.201,not_in_force,not in force,de+fr,1995-03-14
+be/165.202,BE,165.202,not_in_force,not in force,de+fr,1995-03-14
+be/165.205,BE,165.205,not_in_force,not in force,de+fr,1995-03-14
+be/165.206,BE,165.206,not_in_force,not in force,de+fr,1995-03-14
+be/165.208,BE,165.208,not_in_force,not in force,de+fr,1995-03-14
+be/165.210,BE,165.210,not_in_force,not in force,de+fr,1995-03-14
+be/165.215,BE,165.215,not_in_force,not in force,de+fr,1995-03-14
+be/165.216,BE,165.216,not_in_force,not in force,de+fr,1995-03-14
+be/165.301,BE,165.301,not_in_force,not in force,de+fr,1995-03-15
+be/168.511,BE,168.511,not_in_force,not in force,de+fr,2000-06-23
+be/168.81,BE,168.81,not_in_force,not in force,de+fr,1984-02-06
+be/170.514.2,BE,170.514.2,not_in_force,not in force,de+fr,1852-12-06
+be/170.551,BE,170.551,not_in_force,not in force,de+fr,1924-10-19
+be/172.121,BE,172.121,not_in_force,not in force,de+fr,2024-01-01
+be/212.141.1,BE,212.141.1,not_in_force,not in force,de+fr,2004-12-17
+be/212.223.2,BE,212.223.2,not_in_force,not in force,de+fr,1982-06-25
+be/213.223,BE,213.223,not_in_force,not in force,de+fr,2017-01-01
+be/213.23,BE,213.23,not_in_force,not in force,de+fr,
+be/213.231.1,BE,213.231.1,not_in_force,not in force,de+fr,2015-01-01
+be/213.232.1,BE,213.232.1,not_in_force,not in force,de+fr,1995-06-20
+be/215.124.15,BE,215.124.15,not_in_force,not in force,de+fr,1991-10-04
+be/215.124.291,BE,215.124.291,not_in_force,not in force,de+fr,de=1940-12-12; fr=
+be/215.322.1,BE,215.322.1,not_in_force,not in force,de+fr,1911-05-28
+be/215.322.11,BE,215.322.11,not_in_force,not in force,de+fr,1911-05-28
+be/220.111,BE,220.111,not_in_force,not in force,de+fr,2005-12-16
+be/221.211,BE,221.211,not_in_force,not in force (repealed 2007-01-01),de+fr,1957-10-08
+be/222.131.1,BE,222.131.1,not_in_force,not in force,de+fr,1995-03-14
+be/222.137.1,BE,222.137.1,not_in_force,not in force,de+fr,1972-05-17
+be/222.161.11,BE,222.161.11,not_in_force,not in force,de+fr,1999-11-10
+be/225.47,BE,225.47,not_in_force,not in force,de+fr,1859-11-03
+be/232.211,BE,232.211,not_in_force,not in force,de+fr,1931-06-05
+be/271.1_2010,BE,271.1_2010,not_in_force,not in force,de+fr,
+be/272.1,BE,272.1,not_in_force,not in force,de+fr,2015-01-01
+be/278.1,BE,278.1,not_in_force,not in force,de+fr,1995-03-14
+be/279.1,BE,279.1,not_in_force,not in force,de+fr,1893-06-04
+be/279.2,BE,279.2,not_in_force,not in force (repealed 2011-01-01),de+fr,1969-03-27
+be/279.3,BE,279.3,not_in_force,not in force (repealed 2011-01-01),de+fr,de=1975-04-15; fr=1989-11-22
+be/282.111,BE,282.111,not_in_force,not in force,de+fr,1995-03-16
+be/289.1,BE,289.1,not_in_force,not in force (repealed 2011-01-01),de+fr,1893-06-04
+be/311.111,BE,311.111,not_in_force,not in force,de+fr,2003-03-21
+be/311.112,BE,311.112,not_in_force,not in force,de+fr,2002-12-13
+be/321.1,BE,321.1,not_in_force,not in force,de+fr,
+be/321.120,BE,321.120,not_in_force,not in force,de+fr,2003-06-20
+be/321.130,BE,321.130,not_in_force,not in force,de+fr,2003-06-20
+be/322.11,BE,322.11,not_in_force,not in force,de+fr,1995-03-14
+be/322.111,BE,322.111,not_in_force,not in force,de+fr,1995-03-14
+be/328.1,BE,328.1,not_in_force,not in force,de+fr,1995-03-14
+be/328.2,BE,328.2,not_in_force,not in force,de+fr,1995-03-14
+be/341.12,BE,341.12,not_in_force,not in force,de+fr,2026-09-01
+be/342.221,BE,342.221,not_in_force,not in force,de+fr,1993-01-21
+be/351.1,BE,351.1,not_in_force,not in force,de+fr,
+be/359.20,BE,359.20,not_in_force,not in force (repealed 2013-06-01),de+fr,1893-06-04
+be/410.131,BE,410.131,not_in_force,not in force,de+fr,1945-05-06
+be/410.141,BE,410.141,not_in_force,not in force,de+fr,1995-01-01
+be/410.211,BE,410.211,not_in_force,not in force,de+fr,2018-01-01
+be/410.221.1,BE,410.221.1,not_in_force,not in force,de+fr,1982-02-09
+be/410.41,BE,410.41,not_in_force,not in force,de+fr,1877-04-13
+be/411.21,BE,411.21,not_in_force,not in force,de+fr,2020-01-01
+be/411.211,BE,411.211,not_in_force,not in force,de+fr,2013-01-01
+be/411.31,BE,411.31,not_in_force,not in force,de+fr,2020-01-01
+be/411.324.12,BE,411.324.12,not_in_force,not in force,de+fr,1994-01-01
+be/411.41,BE,411.41,not_in_force,not in force,de+fr,2020-01-01
+be/412.211,BE,412.211,not_in_force,not in force,de+fr,1959-02-18
+be/414.122,BE,414.122,not_in_force,not in force,de+fr,2015-08-01
+be/414.132,BE,414.132,not_in_force,not in force,de+fr,2012-01-01
+be/414.142,BE,414.142,not_in_force,not in force,de+fr,2015-08-01
+be/414.312,BE,414.312,not_in_force,not in force,de+fr,2015-08-01
+be/414.525,BE,414.525,not_in_force,not in force,de+fr,2003-01-01
+be/414.533,BE,414.533,not_in_force,not in force,de+fr,1907-10-09
+be/414.535,BE,414.535,not_in_force,not in force,de+fr,1936-11-16
+be/414.61,BE,414.61,not_in_force,not in force,de+fr,1862-12-26
+be/415.11,BE,415.11,not_in_force,not in force,de+fr,2008-06-01
+be/415.2,BE,415.2,not_in_force,not in force,de+fr,1994-01-01
+be/421.21,BE,421.21,not_in_force,not in force,de+fr,1995-06-20
+be/421.211,BE,421.211,not_in_force,not in force,de+fr,
+be/421.224,BE,421.224,not_in_force,not in force,de+fr,1992-03-19
+be/421.226.1,BE,421.226.1,not_in_force,not in force,de+fr,de=1939-10-31; fr=
+be/423.411,BE,423.411,not_in_force,not in force,de+fr,1975-02-11
+be/423.411.2,BE,423.411.2,not_in_force,not in force,de+fr,2022-03-01
+be/423.411.3,BE,423.411.3,not_in_force,not in force,de+fr,2021-07-01
+be/423.411.4,BE,423.411.4,not_in_force,not in force,de+fr,2022-03-01
+be/423.411.41,BE,423.411.41,not_in_force,not in force,de+fr,2022-03-01
+be/423.412,BE,423.412,not_in_force,not in force,de+fr,1975-02-11
+be/423.413,BE,423.413,not_in_force,not in force,de+fr,1975-02-11
+be/423.414,BE,423.414,not_in_force,not in force,de+fr,1975-02-11
+be/423.415,BE,423.415,not_in_force,not in force,de+fr,1975-02-11
+be/423.416,BE,423.416,not_in_force,not in force,de+fr,1975-02-11
+be/426.131.11,BE,426.131.11,not_in_force,not in force,de+fr,1911-05-28
+be/426.131.12,BE,426.131.12,not_in_force,not in force,de+fr,1911-05-28
+be/426.131.13,BE,426.131.13,not_in_force,not in force,de+fr,1911-05-28
+be/426.131.14,BE,426.131.14,not_in_force,not in force,de+fr,1911-05-28
+be/426.511,BE,426.511,not_in_force,not in force,de+fr,2006-10-06
+be/430.102.11,BE,430.102.11,not_in_force,not in force,de+fr,1951-12-02
+be/430.102.111,BE,430.102.111,not_in_force,not in force,de+fr,1979-11-05
+be/430.126,BE,430.126,not_in_force,not in force,de+fr,1951-12-02
+be/430.141.1,BE,430.141.1,not_in_force,not in force,de+fr,1992-03-19
+be/430.171.1,BE,430.171.1,not_in_force,not in force,de+fr,1983-11-23
+be/430.210.141.1,BE,430.210.141.1,html,skipped: empty_tree_de,de+fr,2015-11-01
+be/430.250.1,BE,430.250.1,not_in_force,not in force,de+fr,1993-01-20
+be/430.251.3,BE,430.251.3,not_in_force,not in force,de+fr,2012-05-01
+be/430.255.1,BE,430.255.1,not_in_force,not in force,de+fr,1993-01-20
+be/430.261,BE,430.261,not_in_force,not in force,de+fr,1982-06-25
+be/430.261.1,BE,430.261.1,not_in_force,not in force,de+fr,2004-12-14
+be/430.261.11,BE,430.261.11,html,skipped: empty_tree_de,de+fr,2015-12-01
+be/430.261.12,BE,430.261.12,not_in_force,not in force,de+fr,
+be/430.261.13,BE,430.261.13,not_in_force,not in force,de+fr,
+be/430.261.14,BE,430.261.14,not_in_force,not in force,de+fr,
+be/430.261.15,BE,430.261.15,not_in_force,not in force,de+fr,
+be/431.13,BE,431.13,not_in_force,not in force,de+fr,1992-03-19
+be/431.511,BE,431.511,html,skipped: empty_tree_de,de+fr,2007-07-01
+be/432.11,BE,432.11,not_in_force,not in force,de+fr,
+be/432.111,BE,432.111,not_in_force,not in force,de+fr,1983-11-23
+be/432.213.111,BE,432.213.111,not_in_force,not in force,de+fr,2020-05-20
+be/432.271,BE,432.271,not_in_force,not in force,de+fr,1992-03-19
+be/432.281,BE,432.281,not_in_force,not in force,de+fr,2021-08-01
+be/432.281.3,BE,432.281.3,not_in_force,not in force,de+fr,2013-08-01
+be/433.11,BE,433.11,not_in_force,not in force,de+fr,
+be/433.111,BE,433.111,not_in_force,not in force,de+fr,1995-09-12
+be/433.111.1,BE,433.111.1,not_in_force,not in force,de+fr,1992-03-19
+be/433.111.3,BE,433.111.3,not_in_force,not in force,de+fr,1995-09-12
+be/433.121.11,BE,433.121.11,not_in_force,not in force,de+fr,2020-05-07
+be/433.121.4,BE,433.121.4,not_in_force,not in force,de+fr,2021-08-01
+be/433.121.5,BE,433.121.5,not_in_force,not in force,de+fr,2018-08-01
+be/433.51,BE,433.51,not_in_force,not in force,de+fr,
+be/433.511.1,BE,433.511.1,not_in_force,not in force,de+fr,1986-02-17
+be/433.515,BE,433.515,not_in_force,not in force,de+fr,1986-02-17
+be/433.521,BE,433.521,not_in_force,not in force,de+fr,1986-02-17
+be/435.111.3,BE,435.111.3,not_in_force,not in force,de+fr,2021-11-01
+be/436.111,BE,436.111,not_in_force,not in force,de+fr,1996-09-05
+be/436.111.2,BE,436.111.2,html,skipped: empty_tree_de,de+fr,2011-08-01
+be/436.111.5,BE,436.111.5,html,skipped: empty_tree_de,de+fr,2019-01-01
+be/436.220.1,BE,436.220.1,not_in_force,not in force,de+fr,
+be/436.230.1,BE,436.230.1,not_in_force,not in force,de+fr,
+be/436.230.2,BE,436.230.2,not_in_force,not in force,de+fr,de=2001-08-23; fr=
+be/436.261.1,BE,436.261.1,not_in_force,not in force,de+fr,de=; fr=1999-09-01
+be/436.271.1,BE,436.271.1,not_in_force,not in force,de+fr,1996-09-05
+be/436.291.1,BE,436.291.1,not_in_force,not in force,de+fr,1999-09-14
+be/436.291.2,BE,436.291.2,not_in_force,not in force,de+fr,de=2001-07-23; fr=
+be/436.311.1,BE,436.311.1,not_in_force,not in force,de+fr,
+be/436.45,BE,436.45,not_in_force,not in force,de+fr,1991-12-10
+be/436.451,BE,436.451,not_in_force,not in force,de+fr,1996-09-05
+be/436.452,BE,436.452,not_in_force,not in force,de+fr,1996-09-05
+be/436.453,BE,436.453,not_in_force,not in force,de+fr,1996-09-05
+be/436.454,BE,436.454,not_in_force,not in force,de+fr,1996-09-05
+be/436.47,BE,436.47,not_in_force,not in force,de+fr,1996-09-05
+be/436.48,BE,436.48,not_in_force,not in force,de+fr,1954-02-07
+be/436.500,BE,436.500,not_in_force,not in force,de+fr,1996-09-05
+be/436.501,BE,436.501,not_in_force,not in force,de+fr,1996-09-05
+be/436.51,BE,436.51,not_in_force,not in force,de+fr,1991-12-10
+be/436.52,BE,436.52,not_in_force,not in force,de+fr,1991-12-10
+be/436.530,BE,436.530,not_in_force,not in force,de+fr,1996-09-05
+be/436.711,BE,436.711,not_in_force,not in force,de+fr,1954-02-07
+be/436.722,BE,436.722,not_in_force,not in force,de+fr,1954-02-07
+be/436.73,BE,436.73,not_in_force,not in force,de+fr,1954-02-07
+be/436.811.1,BE,436.811.1,html,skipped: empty_tree_de,de+fr,2015-11-01
+be/436.812.1,BE,436.812.1,html,skipped: empty_tree_de,de+fr,2015-11-01
+be/436.911.0,BE,436.911.0,html,skipped: empty_tree_de,de+fr,2015-11-01
+be/436.911.1,BE,436.911.1,not_in_force,not in force,de+fr,de=2005-04-26; fr=
+be/436.911.10,BE,436.911.10,not_in_force,not in force,de+fr,
+be/436.911.11,BE,436.911.11,not_in_force,not in force,de+fr,
+be/436.911.12,BE,436.911.12,not_in_force,not in force,de+fr,
+be/436.911.13,BE,436.911.13,not_in_force,not in force,de+fr,
+be/436.911.14,BE,436.911.14,not_in_force,not in force,de+fr,
+be/436.911.15,BE,436.911.15,not_in_force,not in force,de+fr,
+be/436.911.16,BE,436.911.16,not_in_force,not in force,de+fr,
+be/436.911.17,BE,436.911.17,not_in_force,not in force,de+fr,de=2011-05-27; fr=
+be/436.911.18,BE,436.911.18,not_in_force,not in force,de+fr,
+be/436.911.19,BE,436.911.19,not_in_force,not in force,de+fr,
+be/436.911.2,BE,436.911.2,not_in_force,not in force,de+fr,
+be/436.911.20,BE,436.911.20,not_in_force,not in force,de+fr,
+be/436.911.21,BE,436.911.21,not_in_force,not in force,de+fr,
+be/436.911.3,BE,436.911.3,not_in_force,not in force,de+fr,
+be/436.911.4,BE,436.911.4,not_in_force,not in force,de+fr,
+be/436.911.5,BE,436.911.5,not_in_force,not in force,de+fr,
+be/436.911.6,BE,436.911.6,not_in_force,not in force,de+fr,
+be/436.911.61,BE,436.911.61,not_in_force,not in force,de+fr,
+be/436.911.7,BE,436.911.7,not_in_force,not in force,de+fr,de=2005-04-26; fr=
+be/436.911.8,BE,436.911.8,not_in_force,not in force,de+fr,
+be/436.911.9,BE,436.911.9,not_in_force,not in force,de+fr,
+be/437.121,BE,437.121,not_in_force,not in force,de+fr,2021-04-01
+be/437.41,BE,437.41,not_in_force,not in force,de+fr,1985-02-11
+be/437.55,BE,437.55,not_in_force,not in force,de+fr,2021-01-01
+be/437.63,BE,437.63,not_in_force,not in force,de+fr,2014-03-01
+be/437.71,BE,437.71,not_in_force,not in force,de+fr,2021-04-01
+be/438.511,BE,438.511,not_in_force,not in force,de+fr,1562-03-31
+be/438.512,BE,438.512,not_in_force,not in force,de+fr,1960-10-01
+be/438.513,BE,438.513,not_in_force,not in force,de+fr,de=2002-03-26; fr=1929-03-21
+be/438.514,BE,438.514,not_in_force,not in force,de+fr,1942-07-28
+be/439.12,BE,439.12,missing_language,missing language file: fr,de,1996-01-01
+be/439.12-1,BE,439.12-1,missing_language,missing language file: fr,de,2002-01-01
+be/439.121-1,BE,439.121-1,missing_language,missing language file: fr,de,2022-08-01
+be/439.13,BE,439.13,missing_language,missing language file: fr,de,1988-11-22
+be/439.13-1,BE,439.13-1,missing_language,missing language file: fr,de,1988-11-22
+be/439.14,BE,439.14,missing_language,missing language file: fr,de,2020-11-01
+be/439.14-1,BE,439.14-1,missing_language,missing language file: fr,de,2025-08-01
+be/439.15,BE,439.15,missing_language,missing language file: fr,de,2020-11-01
+be/439.15-1,BE,439.15-1,missing_language,missing language file: fr,de,2025-08-01
+be/439.16,BE,439.16,missing_language,missing language file: fr,de,2007-08-01
+be/439.16-1,BE,439.16-1,missing_language,missing language file: fr,de,2025-08-01
+be/439.17,BE,439.17,missing_language,missing language file: fr,de,2014-01-01
+be/439.17-1,BE,439.17-1,missing_language,missing language file: fr,de,2015-08-01
+be/439.175,BE,439.175,missing_language,missing language file: fr,de,2020-11-01
+be/439.175-1,BE,439.175-1,missing_language,missing language file: fr,de,2014-10-01
+be/439.179,BE,439.179,missing_language,missing language file: fr,de,2020-11-01
+be/439.179-1,BE,439.179-1,missing_language,missing language file: fr,de,2012-08-01
+be/439.18,BE,439.18,missing_language,missing language file: fr,de,2015-05-20
+be/439.18-1,BE,439.18-1,missing_language,missing language file: fr,de,2020-02-01
+be/439.181.1,BE,439.181.1,missing_language,missing language file: fr,de,2015-11-01
+be/439.182.5,BE,439.182.5,missing_language,missing language file: fr,de,2012-11-22
+be/439.182.6,BE,439.182.6,missing_language,missing language file: fr,de,2018-05-25
+be/439.182.61,BE,439.182.61,missing_language,missing language file: fr,de,2013-05-01
+be/439.182.7,BE,439.182.7,missing_language,missing language file: fr,de,2014-04-10
+be/439.182.8,BE,439.182.8,missing_language,missing language file: fr,de,2021-11-01
+be/439.182.8-1,BE,439.182.8-1,missing_language,missing language file: fr,de,2011-08-01
+be/439.20,BE,439.20,missing_language,missing language file: fr,de,2020-01-01
+be/439.20-1,BE,439.20-1,missing_language,missing language file: fr,de,2022-01-01
+be/439.21,BE,439.21,missing_language,missing language file: fr,de,2005-09-01
+be/439.21-1,BE,439.21-1,missing_language,missing language file: fr,de,2005-09-01
+be/439.25,BE,439.25,missing_language,missing language file: fr,de,2001-01-01
+be/439.25-1,BE,439.25-1,missing_language,missing language file: fr,de,2001-01-01
+be/439.26,BE,439.26,missing_language,missing language file: fr,de,2001-01-01
+be/439.26-1,BE,439.26-1,missing_language,missing language file: fr,de,2001-01-01
+be/439.27,BE,439.27,missing_language,missing language file: fr,de,2015-01-01
+be/439.27-1,BE,439.27-1,missing_language,missing language file: fr,de,2015-01-01
+be/439.28,BE,439.28,missing_language,missing language file: fr,de,2021-08-01
+be/439.28-1,BE,439.28-1,missing_language,missing language file: fr,de,2021-08-01
+be/439.31,BE,439.31,missing_language,missing language file: fr,de,2001-11-21
+be/439.31-1,BE,439.31-1,missing_language,missing language file: fr,de,2001-11-21
+be/439.32,BE,439.32,missing_language,missing language file: fr,de,2014-08-01
+be/439.32-1,BE,439.32-1,missing_language,missing language file: fr,de,2014-08-01
+be/439.32-2,BE,439.32-2,missing_language,missing language file: fr,de,2014-08-01
+be/439.321,BE,439.321,missing_language,missing language file: fr,de,2003-10-01
+be/439.322,BE,439.322,missing_language,missing language file: fr,de,2015-11-01
+be/439.33,BE,439.33,missing_language,missing language file: fr,de,2003-04-01
+be/439.33-1,BE,439.33-1,missing_language,missing language file: fr,de,2003-04-01
+be/439.34,BE,439.34,missing_language,missing language file: fr,de,2026-03-01
+be/439.34-1,BE,439.34-1,missing_language,missing language file: fr,de,2023-08-01
+be/439.35,BE,439.35,missing_language,missing language file: fr,de,2020-05-01
+be/439.35-1,BE,439.35-1,missing_language,missing language file: fr,de,2020-05-01
+be/439.36,BE,439.36,missing_language,missing language file: fr,de,2020-07-01
+be/439.36-1,BE,439.36-1,missing_language,missing language file: fr,de,2006-09-01
+be/439.38,BE,439.38,missing_language,missing language file: fr,de,2013-08-01
+be/439.38-1,BE,439.38-1,missing_language,missing language file: fr,de,2022-08-01
+be/439.41,BE,439.41,not_in_force,not in force (repealed 2012-01-01),de+fr,1964-06-30
+be/439.51,BE,439.51,missing_language,missing language file: fr,de,2026-01-01
+be/439.51-1,BE,439.51-1,missing_language,missing language file: fr,de,2026-01-01
+be/439.52,BE,439.52,missing_language,missing language file: fr,de,2007-03-01
+be/439.52-1,BE,439.52-1,missing_language,missing language file: fr,de,2007-03-01
+be/439.53,BE,439.53,missing_language,missing language file: fr,de,2006-08-01
+be/439.53-1,BE,439.53-1,missing_language,missing language file: fr,de,2014-08-01
+be/439.54,BE,439.54,missing_language,missing language file: fr,de,2025-03-01
+be/439.54-1,BE,439.54-1,missing_language,missing language file: fr,de,2026-01-01
+be/439.62,BE,439.62,not_in_force,not in force,de+fr,2010-08-01
+be/439.62-1,BE,439.62-1,not_in_force,not in force (repealed 2019-01-01),de+fr,2010-08-01
+be/439.72,BE,439.72,not_in_force,not in force,de+fr,2009-01-01
+be/439.72-1,BE,439.72-1,not_in_force,not in force (repealed 2026-01-01),de+fr,2009-01-01
+be/521.11,BE,521.11,not_in_force,not in force,de+fr,2025-02-01
+be/521.111,BE,521.111,not_in_force,not in force,de+fr,2021-01-01
+be/521.12,BE,521.12,not_in_force,not in force,de+fr,2021-01-01
+be/551.210,BE,551.210,not_in_force,not in force,de+fr,1997-03-21
+be/551.332,BE,551.332,not_in_force,not in force,de+fr,2011-01-01
+be/551.333,BE,551.333,not_in_force,not in force,de+fr,2000-10-06
+be/552.1,BE,552.1,not_in_force,not in force,de+fr,2014-01-01
+be/552.211,BE,552.211,not_in_force,not in force,de+fr,2006-02-01
+be/556.1,BE,556.1,not_in_force,not in force,de+fr,1874-01-18
+be/556.2,BE,556.2,not_in_force,not in force,de+fr,1876-11-25
+be/620.0,BE,620.0,missing_language,missing language file: fr,de,2023-12-01
+be/620.03,BE,620.03,missing_language,missing language file: fr,de,2020-11-01
+be/621.1,BE,621.1,missing_language,missing language file: fr,de,2023-01-01
+be/621.11,BE,621.11,missing_language,missing language file: fr,de,2023-01-01
+be/621.15,BE,621.15,missing_language,missing language file: fr,de,2005-01-01
+be/621.2,BE,621.2,missing_language,missing language file: fr,de,2010-04-01
+be/621.3,BE,621.3,missing_language,missing language file: fr,de,2023-01-01
+be/621.4,BE,621.4,missing_language,missing language file: fr,de,2010-01-01
+be/621.5,BE,621.5,missing_language,missing language file: fr,de,2023-03-01
+be/631.1,BE,631.1,missing_language,missing language file: fr,de,2025-01-01
+be/631.111,BE,631.111,missing_language,missing language file: fr,de,2025-01-01
+be/661.312.58,BE,661.312.58,not_in_force,not in force,de+fr,2001-01-01
+be/661.738.1,BE,661.738.1,not_in_force,not in force,de+fr,1971-05-18
+be/665.1,BE,665.1,not_in_force,not in force,de+fr,de=1868-12-04; fr=
+be/665.11,BE,665.11,not_in_force,not in force,de+fr,1903-10-25
+be/669.511,BE,669.511,not_in_force,not in force,de+fr,
+be/669.513,BE,669.513,not_in_force,not in force,de+fr,
+be/669.514,BE,669.514,not_in_force,not in force,de+fr,
+be/669.517,BE,669.517,not_in_force,not in force,de+fr,
+be/669.518,BE,669.518,not_in_force,not in force,de+fr,
+be/669.519,BE,669.519,not_in_force,not in force,de+fr,
+be/669.520.1,BE,669.520.1,not_in_force,not in force,de+fr,
+be/669.521,BE,669.521,not_in_force,not in force,de+fr,
+be/669.522.1,BE,669.522.1,not_in_force,not in force,de+fr,
+be/669.522.2,BE,669.522.2,not_in_force,not in force,de+fr,
+be/669.523,BE,669.523,not_in_force,not in force,de+fr,
+be/669.524.1,BE,669.524.1,not_in_force,not in force,de+fr,
+be/669.524.2,BE,669.524.2,not_in_force,not in force,de+fr,
+be/669.525,BE,669.525,not_in_force,not in force,de+fr,
+be/669.526,BE,669.526,not_in_force,not in force,de+fr,
+be/669.527,BE,669.527,not_in_force,not in force,de+fr,
+be/669.528,BE,669.528,not_in_force,not in force,de+fr,
+be/669.529,BE,669.529,not_in_force,not in force,de+fr,
+be/669.531,BE,669.531,not_in_force,not in force,de+fr,
+be/669.532,BE,669.532,not_in_force,not in force,de+fr,
+be/669.533,BE,669.533,not_in_force,not in force,de+fr,
+be/669.534,BE,669.534,not_in_force,not in force,de+fr,
+be/669.535,BE,669.535,not_in_force,not in force,de+fr,
+be/701.51,BE,701.51,not_in_force,not in force,de+fr,1970-06-07
+be/701.52,BE,701.52,not_in_force,not in force,de+fr,1994-01-01
+be/705.111,BE,705.111,not_in_force,not in force,de+fr,1985-10-04
+be/721.119,BE,721.119,not_in_force,not in force,de+fr,1985-06-09
+be/722.51,BE,722.51,not_in_force,not in force,de+fr,1985-06-09
+be/725.110,BE,725.110,not_in_force,not in force,de+fr,1995-06-20
+be/725.211,BE,725.211,not_in_force,not in force,de+fr,1985-06-09
+be/731.23,BE,731.23,not_in_force,not in force,de+fr,
+be/732.120.1,BE,732.120.1,not_in_force,not in force,de+fr,1987-11-10
+be/732.123.31,BE,732.123.31,not_in_force,not in force,de+fr,1964-02-02
+be/732.123.42,BE,732.123.42,not_in_force,not in force,de+fr,1964-02-02
+be/732.181,BE,732.181,not_in_force,not in force,de+fr,2023-01-01
+be/741.21,BE,741.21,not_in_force,not in force,de+fr,1981-05-14
+be/741.61,BE,741.61,not_in_force,not in force,de+fr,1981-05-14
+be/742.2,BE,742.2,not_in_force,not in force,de+fr,2007-03-23
+be/742.31,BE,742.31,not_in_force,not in force,de+fr,1902-06-24
+be/751.22,BE,751.22,not_in_force,not in force,de+fr,
+be/761.121,BE,761.121,not_in_force,not in force,de+fr,1973-03-04
+be/761.151,BE,761.151,not_in_force,not in force,de+fr,1964-02-02
+be/761.151.1,BE,761.151.1,not_in_force,not in force (repealed 2009-09-30),de+fr,1976-10-27
+be/767.4,BE,767.4,not_in_force,not in force,de+fr,1923-09-28
+be/811.01,BE,811.01,missing_language,missing language file: fr,de,2024-08-01
+be/811.011,BE,811.011,missing_language,missing language file: fr,de,2023-01-01
+be/811.05,BE,811.05,missing_language,missing language file: fr,de,2021-08-01
+be/811.08,BE,811.08,missing_language,missing language file: fr,de,2009-01-01
+be/811.08-1,BE,811.08-1,missing_language,missing language file: fr,de,2009-01-01
+be/811.123,BE,811.123,not_in_force,not in force,de+fr,2010-04-01
+be/811.922,BE,811.922,not_in_force,not in force,de+fr,2003-05-01
+be/812.111,BE,812.111,not_in_force,not in force,de+fr,1973-12-02
+be/812.11_1973,BE,812.11_1973,not_in_force,not in force,de+fr,
+be/812.221,BE,812.221,not_in_force,not in force,de+fr,1973-12-02
+be/812.51,BE,812.51,missing_language,missing language file: fr,de,2014-01-01
+be/812.561.1,BE,812.561.1,not_in_force,not in force,de+fr,1993-01-01
+be/812.562,BE,812.562,not_in_force,not in force,de+fr,2011-01-01
+be/813.11,BE,813.11,not_in_force,not in force,de+fr,1971-06-03
+be/813.111,BE,813.111,not_in_force,not in force,de+fr,1972-11-06
+be/813.133,BE,813.133,not_in_force,not in force,de+fr,2021-08-01
+be/815.123,BE,815.123,not_in_force,not in force,de+fr,2022-04-01
+be/815.124,BE,815.124,not_in_force,not in force,de+fr,2020-10-24
+be/815.171,BE,815.171,not_in_force,not in force,de+fr,2011-11-01
+be/817.0,BE,817.0,not_in_force,not in force,de+fr,2016-01-01
+be/817.015,BE,817.015,not_in_force,not in force,de+fr,1992-11-04
+be/821.21,BE,821.21,not_in_force,not in force,de+fr,1993-01-01
+be/821.3,BE,821.3,not_in_force,not in force,de+fr,1991-01-24
+be/823.215.1,BE,823.215.1,not_in_force,not in force,de+fr,2021-04-01
+be/825.111,BE,825.111,not_in_force,not in force,de+fr,1983-10-07
+be/832.01,BE,832.01,not_in_force,not in force,de+fr,2010-01-01
+be/832.721,BE,832.721,not_in_force,not in force,de+fr,1961-03-05
+be/833.211,BE,833.211,not_in_force,not in force,de+fr,1978-02-07
+be/836.13,BE,836.13,not_in_force,not in force,de+fr,2011-01-01
+be/836.131.1,BE,836.131.1,not_in_force,not in force,de+fr,2003-05-01
+be/841.151,BE,841.151,not_in_force,not in force,de+fr,1950-03-31
+be/841.211,BE,841.211,not_in_force,not in force,de+fr,de=2006-10-06; fr=1993-06-06
+be/841.213,BE,841.213,not_in_force,not in force,de+fr,1959-10-30
+be/841.312,BE,841.312,not_in_force,not in force,de+fr,2021-01-01
+be/842.111.2,BE,842.111.2,not_in_force,not in force,de+fr,2014-01-01
+be/853.1,BE,853.1,not_in_force,not in force,de+fr,
+be/853.11,BE,853.11,not_in_force,not in force,de+fr,1975-09-09
+be/854.12,BE,854.12,not_in_force,not in force,de+fr,1974-10-04
+be/854.15,BE,854.15,not_in_force,not in force,de+fr,
+be/854.151,BE,854.151,not_in_force,not in force,de+fr,2011-01-01
+be/860.113,BE,860.113,not_in_force,not in force,de+fr,2021-03-01
+be/860.113.1,BE,860.113.1,not_in_force,not in force,de+fr,2019-04-01
+be/860.611.1,BE,860.611.1,not_in_force,not in force,de+fr,2019-01-01
+be/862.51,BE,862.51,not_in_force,not in force,de+fr,2021-08-01
+be/862.61,BE,862.61,not_in_force,not in force,de+fr,2021-08-01
+be/866.1,BE,866.1,not_in_force,not in force,de+fr,2013-01-01
+be/866.12,BE,866.12,not_in_force,not in force,de+fr,2015-01-01
+be/866.13,BE,866.13,not_in_force,not in force,de+fr,2005-12-16
+be/871.56,BE,871.56,not_in_force,not in force,de+fr,2009-07-01
+be/873.111.1,BE,873.111.1,not_in_force,not in force,de+fr,1971-06-06
+be/901.111,BE,901.111,not_in_force,not in force,de+fr,2018-07-01
+be/901.311,BE,901.311,not_in_force,not in force,de+fr,1997-03-12
+be/910.115,BE,910.115,not_in_force,not in force,de+fr,1982-04-28
+be/916.141.112,BE,916.141.112,not_in_force,not in force,de+fr,
+be/916.141.114,BE,916.141.114,not_in_force,not in force,de+fr,
+be/916.451.12,BE,916.451.12,not_in_force,not in force (repealed 2008-03-01),de+fr,de=1980-09-24; fr=1972-11-22
+be/916.52,BE,916.52,not_in_force,not in force,de+fr,1966-07-01
+be/916.71,BE,916.71,not_in_force,not in force,de+fr,1993-01-01
+be/916.71-1,BE,916.71-1,not_in_force,not in force (repealed 2016-03-01),de+fr,1967-05-29
+be/916.761,BE,916.761,not_in_force,not in force,de+fr,1998-06-01
+be/916.813,BE,916.813,not_in_force,not in force,de+fr,1978-03-09
+be/930.12,BE,930.12,not_in_force,not in force,de+fr,2023-12-01
+be/931.11,BE,931.11,not_in_force,not in force,de+fr,1993-01-01
+be/935.221,BE,935.221,not_in_force,not in force,de+fr,1992-11-04
+be/935.521,BE,935.521,not_in_force,not in force,de+fr,2021-04-01
+be/935.551,BE,935.551,not_in_force,not in force,de+fr,2019-01-01
+be/935.911.1,BE,935.911.1,not_in_force,not in force,de+fr,2021-04-01
+be/935.976.2,BE,935.976.2,not_in_force,not in force,de+fr,2023-04-01
+be/942.1,BE,942.1,not_in_force,not in force,de+fr,1961-04-11
+be/943.511,BE,943.511,not_in_force,not in force (repealed 2008-03-01),de+fr,1969-03-27
+be/945.5,BE,945.5,not_in_force,not in force,de+fr,2005-03-23
+be/945.51-1,BE,945.51-1,not_in_force,not in force (repealed 2019-01-01),de+fr,2005-03-23
+be/952.1,BE,952.1,not_in_force,not in force,de,1934-11-08
+fr/111.12,FR,111.12,not_in_force,not in force,de+fr,1980-09-09
+fr/111.14,FR,111.14,not_in_force,not in force,de+fr,2000-04-11
+fr/111.21,FR,111.21,not_in_force,not in force,de+fr,1981-11-02
+fr/111.61,FR,111.61,not_in_force,not in force,de+fr,2001-04-24
+fr/111.62,FR,111.62,not_in_force,not in force,de+fr,2004-08-17
+fr/114.1.16,FR,114.1.16,not_in_force,not in force,de+fr,2009-05-19
+fr/114.1.41,FR,114.1.41,not_in_force,not in force,de+fr,1981-09-29
+fr/114.21.22,FR,114.21.22,not_in_force,not in force,de+fr,2022-02-01
+fr/114.22.12,FR,114.22.12,not_in_force,not in force,de+fr,2003-11-25
+fr/114.23.4,FR,114.23.4,not_in_force,not in force,de+fr,
+fr/114.23.8,FR,114.23.8,not_in_force,not in force,de+fr,
+fr/115.3,FR,115.3,not_in_force,not in force,de+fr,2011-01-01
+fr/115.4,FR,115.4,not_in_force,not in force,de+fr,2004-09-15
+fr/115.65,FR,115.65,not_in_force,not in force,de+fr,2021-05-11
+fr/115.8,FR,115.8,not_in_force,not in force,de+fr,2005-03-16
+fr/121.2,FR,121.2,not_in_force,not in force,de+fr,2022-01-01
+fr/122.0.14,FR,122.0.14,not_in_force,not in force,de+fr,2026-11-01
+fr/122.0.52,FR,122.0.52,not_in_force,not in force,de+fr,2005-05-03
+fr/122.0.62,FR,122.0.62,not_in_force,not in force,de+fr,
+fr/122.21.61,FR,122.21.61,not_in_force,not in force,de+fr,2022-01-01
+fr/122.24.3,FR,122.24.3,not_in_force,not in force,de+fr,2003-11-06
+fr/122.28.61,FR,122.28.61,not_in_force,not in force,de+fr,2006-09-04
+fr/122.3.2,FR,122.3.2,not_in_force,not in force,de+fr,
+fr/122.4.1,FR,122.4.1,not_in_force,not in force,de+fr,de=; fr=1873-02-11
+fr/122.70.22,FR,122.70.22,not_in_force,not in force,de+fr,2003-01-01
+fr/122.70.31,FR,122.70.31,not_in_force,not in force,de+fr,2020-11-01
+fr/122.70.81,FR,122.70.81,not_in_force,not in force,de+fr,2010-06-29
+fr/122.70.82,FR,122.70.82,not_in_force,not in force,de+fr,1995-05-23
+fr/122.70.9,FR,122.70.9,not_in_force,not in force,de+fr,
+fr/122.72.14,FR,122.72.14,not_in_force,not in force,de+fr,1990-04-03
+fr/122.72.32,FR,122.72.32,not_in_force,not in force,de+fr,2016-12-05
+fr/122.72.52,FR,122.72.52,not_in_force,not in force,de+fr,1997-07-08
+fr/122.72.821,FR,122.72.821,not_in_force,not in force,de+fr,2017-07-01
+fr/122.73.10,FR,122.73.10,not_in_force,not in force,de+fr,2005-03-22
+fr/122.73.12,FR,122.73.12,not_in_force,not in force,de+fr,2004-11-09
+fr/122.73.13,FR,122.73.13,not_in_force,not in force,de+fr,1994-02-07
+fr/122.73.14,FR,122.73.14,not_in_force,not in force,de+fr,1994-04-12
+fr/122.73.15,FR,122.73.15,not_in_force,not in force,de+fr,2022-07-01
+fr/122.73.16,FR,122.73.16,not_in_force,not in force,de+fr,1997-01-09
+fr/122.73.22,FR,122.73.22,not_in_force,not in force,de+fr,1993-11-30
+fr/122.73.23,FR,122.73.23,not_in_force,not in force,de+fr,1994-02-22
+fr/122.73.24,FR,122.73.24,not_in_force,not in force,de+fr,1993-12-14
+fr/122.73.25,FR,122.73.25,not_in_force,not in force,de+fr,1994-04-12
+fr/122.73.33,FR,122.73.33,not_in_force,not in force,de+fr,2005-03-22
+fr/122.8.42,FR,122.8.42,not_in_force,not in force,de+fr,1984-12-28
+fr/122.8.43,FR,122.8.43,not_in_force,not in force,de+fr,
+fr/122.90.1,FR,122.90.1,not_in_force,not in force,de+fr,2000-02-08
+fr/122.91.21,FR,122.91.21,not_in_force,not in force,de+fr,2019-11-15
+fr/122.92.12,FR,122.92.12,not_in_force,not in force,de+fr,2019-07-01
+fr/123.1,FR,123.1,not_in_force,not in force,de+fr,
+fr/123.2,FR,123.2,not_in_force,not in force,de+fr,
+fr/124.16,FR,124.16,not_in_force,not in force,de+fr,2016-01-01
+fr/124.22,FR,124.22,not_in_force,not in force,de+fr,1974-04-30
+fr/126.9,FR,126.9,not_in_force,not in force,de+fr,
+fr/130.61,FR,130.61,not_in_force,not in force,de+fr,1977-12-05
+fr/130.68,FR,130.68,not_in_force,not in force,de+fr,
+fr/131.0.1,FR,131.0.1,not_in_force,not in force,de+fr,1949-11-22
+fr/131.0.12,FR,131.0.12,not_in_force,not in force,de+fr,1967-12-29
+fr/131.0.16,FR,131.0.16,not_in_force,not in force,de+fr,1977-12-05
+fr/131.0.2,FR,131.0.2,not_in_force,not in force,de+fr,2007-05-11
+fr/131.0.421,FR,131.0.421,not_in_force,not in force,de+fr,2000-09-25
+fr/131.0.5,FR,131.0.5,not_in_force,not in force,de+fr,1873-05-21
+fr/131.1.1,FR,131.1.1,not_in_force,not in force,de+fr,2007-11-14
+fr/131.1.11,FR,131.1.11,not_in_force,not in force,de+fr,2007-12-20
+fr/131.1.3,FR,131.1.3,not_in_force,not in force,de+fr,
+fr/131.3,FR,131.3,not_in_force,not in force,de+fr,
+fr/131.3.11,FR,131.3.11,not_in_force,not in force,de+fr,1999-02-05
+fr/131.5.0,FR,131.5.0,not_in_force,not in force,de+fr,
+fr/131.5.2,FR,131.5.2,not_in_force,not in force,de+fr,1848-05-09
+fr/131.5.21,FR,131.5.21,not_in_force,not in force,de+fr,de=1848-05-09; fr=1848-06-13
+fr/131.5.22,FR,131.5.22,not_in_force,not in force,de+fr,2003-05-05
+fr/131.5.23,FR,131.5.23,not_in_force,not in force,de+fr,2004-07-06
+fr/131.5.24,FR,131.5.24,not_in_force,not in force,de+fr,2005-10-10
+fr/131.5.25,FR,131.5.25,not_in_force,not in force,de+fr,2005-10-10
+fr/131.5.31,FR,131.5.31,not_in_force,not in force,de+fr,2003-12-16
+fr/132.1,FR,132.1,not_in_force,not in force,de+fr,1972-11-22
+fr/132.12,FR,132.12,not_in_force,not in force,de+fr,
+fr/132.2,FR,132.2,not_in_force,not in force,de+fr,1989-05-18
+fr/132.5,FR,132.5,not_in_force,not in force,de+fr,
+fr/132.6,FR,132.6,not_in_force,not in force,de+fr,1973-11-27
+fr/132.62,FR,132.62,not_in_force,not in force,de+fr,2003-12-16
+fr/135.11,FR,135.11,not_in_force,not in force,de+fr,1966-09-06
+fr/135.61,FR,135.61,not_in_force,not in force,de+fr,1969-12-12
+fr/136.1,FR,136.1,not_in_force,not in force,de+fr,1999-10-04
+fr/136.12,FR,136.12,not_in_force,not in force,de+fr,2000-06-14
+fr/136.18,FR,136.18,not_in_force,not in force,de+fr,
+fr/137.21,FR,137.21,not_in_force,not in force,de+fr,1988-06-28
+fr/137.25,FR,137.25,not_in_force,not in force,de+fr,1974-06-04
+fr/137.27,FR,137.27,not_in_force,not in force,de+fr,
+fr/140.3,FR,140.3,not_in_force,not in force,de+fr,2002-12-12
+fr/140.61,FR,140.61,not_in_force,not in force,de+fr,2021-01-01
+fr/140.8,FR,140.8,not_in_force,not in force,de+fr,
+fr/141.0.0,FR,141.0.0,not_in_force,not in force,de+fr,
+fr/141.1.11,FR,141.1.11,not_in_force,not in force,de+fr,1866-09-07
+fr/141.1.12,FR,141.1.12,not_in_force,not in force,de+fr,1867-03-08
+fr/141.1.13,FR,141.1.13,not_in_force,not in force,de+fr,1868-05-20
+fr/141.1.14,FR,141.1.14,not_in_force,not in force,de+fr,1967-09-22
+fr/141.1.15,FR,141.1.15,not_in_force,not in force,de+fr,1969-02-06
+fr/141.1.16,FR,141.1.16,not_in_force,not in force,de+fr,1969-11-25
+fr/141.1.17,FR,141.1.17,not_in_force,not in force,de+fr,1969-11-25
+fr/141.1.18,FR,141.1.18,not_in_force,not in force,de+fr,1970-11-20
+fr/141.1.19,FR,141.1.19,not_in_force,not in force,de+fr,1972-05-04
+fr/141.1.2,FR,141.1.2,not_in_force,not in force,de+fr,1866-09-07
+fr/141.1.20,FR,141.1.20,not_in_force,not in force,de+fr,1972-11-15
+fr/141.1.21,FR,141.1.21,not_in_force,not in force,de+fr,1974-02-07
+fr/141.1.22,FR,141.1.22,not_in_force,not in force,de+fr,1974-11-15
+fr/141.1.23,FR,141.1.23,not_in_force,not in force,de+fr,1975-11-14
+fr/141.1.24,FR,141.1.24,not_in_force,not in force,de+fr,1976-11-02
+fr/141.1.25,FR,141.1.25,not_in_force,not in force,de+fr,1976-11-02
+fr/141.1.26,FR,141.1.26,not_in_force,not in force,de+fr,1977-05-10
+fr/141.1.27,FR,141.1.27,not_in_force,not in force,de+fr,1977-11-17
+fr/141.1.28,FR,141.1.28,not_in_force,not in force,de+fr,1977-11-17
+fr/141.1.29,FR,141.1.29,not_in_force,not in force,de+fr,1978-02-09
+fr/141.1.30,FR,141.1.30,not_in_force,not in force,de+fr,1980-05-14
+fr/141.1.31,FR,141.1.31,not_in_force,not in force,de+fr,1980-09-18
+fr/141.1.32,FR,141.1.32,not_in_force,not in force,de+fr,1980-11-20
+fr/141.1.33,FR,141.1.33,not_in_force,not in force,de+fr,1981-11-10
+fr/141.1.34,FR,141.1.34,not_in_force,not in force,de+fr,1982-11-11
+fr/141.1.35,FR,141.1.35,not_in_force,not in force,de+fr,1988-11-23
+fr/141.1.36,FR,141.1.36,not_in_force,not in force,de+fr,1990-11-14
+fr/141.1.37,FR,141.1.37,not_in_force,not in force,de+fr,1990-11-14
+fr/141.1.38,FR,141.1.38,not_in_force,not in force,de+fr,1991-02-06
+fr/141.1.39,FR,141.1.39,not_in_force,not in force,de+fr,1992-05-21
+fr/141.1.40,FR,141.1.40,not_in_force,not in force,de+fr,1993-05-06
+fr/141.1.41,FR,141.1.41,not_in_force,not in force,de+fr,1994-05-27
+fr/141.1.42,FR,141.1.42,not_in_force,not in force,de+fr,1995-11-14
+fr/141.1.43,FR,141.1.43,not_in_force,not in force,de+fr,1996-09-24
+fr/141.1.44,FR,141.1.44,not_in_force,not in force,de+fr,1997-05-20
+fr/141.1.45,FR,141.1.45,not_in_force,not in force,de+fr,1999-02-02
+fr/141.1.46,FR,141.1.46,not_in_force,not in force,de+fr,2000-02-11
+fr/141.1.47,FR,141.1.47,not_in_force,not in force,de+fr,2000-02-11
+fr/141.1.48,FR,141.1.48,not_in_force,not in force,de+fr,2000-02-11
+fr/141.1.49,FR,141.1.49,not_in_force,not in force,de+fr,2000-03-22
+fr/141.1.50,FR,141.1.50,not_in_force,not in force,de+fr,2000-10-17
+fr/141.1.51,FR,141.1.51,not_in_force,not in force,de+fr,2000-11-16
+fr/141.1.52,FR,141.1.52,not_in_force,not in force,de+fr,2000-11-16
+fr/141.1.53,FR,141.1.53,not_in_force,not in force,de+fr,2000-11-16
+fr/141.1.54,FR,141.1.54,not_in_force,not in force,de+fr,2000-12-14
+fr/141.1.55,FR,141.1.55,not_in_force,not in force,de+fr,2000-12-14
+fr/141.1.56,FR,141.1.56,not_in_force,not in force,de+fr,2000-12-14
+fr/141.1.57,FR,141.1.57,not_in_force,not in force,de+fr,2001-09-18
+fr/141.1.58,FR,141.1.58,not_in_force,not in force,de+fr,2002-09-17
+fr/141.1.59,FR,141.1.59,not_in_force,not in force,de+fr,2002-09-17
+fr/141.1.60,FR,141.1.60,not_in_force,not in force,de+fr,2002-09-17
+fr/141.1.61,FR,141.1.61,not_in_force,not in force,de+fr,2002-09-17
+fr/141.1.62,FR,141.1.62,not_in_force,not in force,de+fr,2002-11-14
+fr/141.1.63,FR,141.1.63,not_in_force,not in force,de+fr,2002-11-14
+fr/141.1.64,FR,141.1.64,not_in_force,not in force,de+fr,2003-09-12
+fr/141.1.65,FR,141.1.65,not_in_force,not in force,de+fr,2003-09-12
+fr/141.1.66,FR,141.1.66,not_in_force,not in force,de+fr,2003-09-12
+fr/141.1.67,FR,141.1.67,not_in_force,not in force,de+fr,2003-10-08
+fr/141.1.68,FR,141.1.68,not_in_force,not in force,de+fr,2003-11-06
+fr/141.1.69,FR,141.1.69,not_in_force,not in force,de+fr,2003-11-06
+fr/141.1.70,FR,141.1.70,not_in_force,not in force,de+fr,2003-11-06
+fr/141.1.71,FR,141.1.71,not_in_force,not in force,de+fr,2003-11-06
+fr/141.1.72,FR,141.1.72,not_in_force,not in force,de+fr,2003-12-02
+fr/141.1.73,FR,141.1.73,not_in_force,not in force,de+fr,2003-12-02
+fr/141.1.74,FR,141.1.74,not_in_force,not in force,de+fr,2003-12-02
+fr/141.1.75,FR,141.1.75,not_in_force,not in force,de+fr,2004-06-15
+fr/141.1.76,FR,141.1.76,not_in_force,not in force,de+fr,2004-10-13
+fr/141.1.77,FR,141.1.77,not_in_force,not in force,de+fr,2004-11-18
+fr/141.1.78,FR,141.1.78,not_in_force,not in force,de+fr,2004-11-18
+fr/141.1.79,FR,141.1.79,not_in_force,not in force,de+fr,2004-11-18
+fr/141.1.80,FR,141.1.80,not_in_force,not in force,de+fr,2004-11-18
+fr/141.1.81,FR,141.1.81,not_in_force,not in force,de+fr,2004-12-16
+fr/141.1.82,FR,141.1.82,not_in_force,not in force,de+fr,2004-12-16
+fr/141.1.83,FR,141.1.83,not_in_force,not in force,de+fr,2005-03-16
+fr/141.1.84,FR,141.1.84,not_in_force,not in force,de+fr,2005-03-16
+fr/141.1.85,FR,141.1.85,not_in_force,not in force,de+fr,2005-06-21
+fr/141.1.86,FR,141.1.86,not_in_force,not in force,de+fr,2005-06-21
+fr/141.1.87,FR,141.1.87,not_in_force,not in force,de+fr,2010-11-12
+fr/141.2.11,FR,141.2.11,not_in_force,not in force,de+fr,1922-11-21
+fr/141.3.11,FR,141.3.11,not_in_force,not in force,de+fr,1977-05-24
+fr/141.3.12,FR,141.3.12,not_in_force,not in force,de+fr,1977-05-24
+fr/141.3.13,FR,141.3.13,not_in_force,not in force,de+fr,1973-12-26
+fr/142.12,FR,142.12,not_in_force,not in force,de+fr,2010-10-04
+fr/150.5,FR,150.5,not_in_force,not in force,de+fr,
+fr/150.7,FR,150.7,not_in_force,not in force,de+fr,
+fr/151.0,FR,151.0,not_in_force,not in force,de+fr,
+fr/151.1,FR,151.1,not_in_force,not in force,de+fr,1990-04-24
+fr/151.11,FR,151.11,not_in_force,not in force,de+fr,1992-02-26
+fr/151.3,FR,151.3,not_in_force,not in force,de+fr,
+fr/17.4,FR,17.4,not_in_force,not in force,de+fr,2016-08-30
+fr/17.41,FR,17.41,not_in_force,not in force,de+fr,2016-11-02
+fr/17.42,FR,17.42,not_in_force,not in force,de+fr,2016-11-02
+fr/17.45,FR,17.45,not_in_force,not in force,de+fr,2016-11-02
+fr/17.52,FR,17.52,not_in_force,not in force,de+fr,
+fr/17.55,FR,17.55,not_in_force,not in force,de+fr,2011-01-24
+fr/17.57,FR,17.57,not_in_force,not in force,de+fr,2010-12-14
+fr/184.15,FR,184.15,not_in_force,not in force,de+fr,2018-12-01
+fr/190.54,FR,190.54,not_in_force,not in force,de+fr,
+fr/190.7,FR,190.7,not_in_force,not in force,de+fr,
+fr/191.3.0,FR,191.3.0,not_in_force,not in force,de+fr,
+fr/210.16,FR,210.16,not_in_force,not in force,de+fr,1964-03-24
+fr/211.2.5,FR,211.2.5,not_in_force,not in force,de+fr,2006-06-26
+fr/211.5.17,FR,211.5.17,not_in_force,not in force,de+fr,
+fr/212.0.22,FR,212.0.22,not_in_force,not in force,de+fr,2013-01-01
+fr/212.2.28,FR,212.2.28,not_in_force,not in force,de+fr,
+fr/212.5.5,FR,212.5.5,not_in_force,not in force,de+fr,1998-11-26
+fr/212.5.52,FR,212.5.52,not_in_force,not in force,de+fr,2000-06-14
+fr/214.12.14,FR,214.12.14,not_in_force,not in force,de+fr,
+fr/214.2.2,FR,214.2.2,not_in_force,not in force,de+fr,2008-10-08
+fr/214.2.4,FR,214.2.4,not_in_force,not in force,de+fr,
+fr/214.2.5,FR,214.2.5,not_in_force,not in force,de+fr,
+fr/214.3.27,FR,214.3.27,not_in_force,not in force,de+fr,1917-07-04
+fr/214.3.41,FR,214.3.41,not_in_force,not in force,de+fr,1918-01-15
+fr/214.6.1,FR,214.6.1,not_in_force,not in force,de+fr,2023-01-01
+fr/214.6.11,FR,214.6.11,not_in_force,not in force,de+fr,2022-01-01
+fr/214.6.16,FR,214.6.16,not_in_force,not in force,de+fr,2016-01-01
+fr/214.6.17,FR,214.6.17,not_in_force,not in force,de+fr,2004-03-15
+fr/214.6.56,FR,214.6.56,not_in_force,not in force,de+fr,2013-01-01
+fr/220.1,FR,220.1,not_in_force,not in force,de+fr,
+fr/220.2,FR,220.2,not_in_force,not in force,de+fr,1942-05-13
+fr/222.4.1,FR,222.4.1,not_in_force,not in force,de+fr,
+fr/222.5.21,FR,222.5.21,not_in_force,not in force,de+fr,1996-07-09
+fr/222.5.81,FR,222.5.81,not_in_force,not in force,de+fr,1957-10-29
+fr/232.2,FR,232.2,not_in_force,not in force,de+fr,
+fr/261.110,FR,261.110,pdf,skipped: empty_tree_de,de+fr,
+fr/261.12,FR,261.12,not_in_force,not in force,de+fr,
+fr/27.0,FR,27.0,not_in_force,not in force,de+fr,
+fr/270.1,FR,270.1,not_in_force,not in force,de+fr,1953-04-28
+fr/270.3,FR,270.3,not_in_force,not in force,de+fr,1965-02-11
+fr/270.51,FR,270.51,not_in_force,not in force,de+fr,
+fr/270.52,FR,270.52,not_in_force,not in force,de+fr,
+fr/270.53,FR,270.53,not_in_force,not in force,de+fr,
+fr/270.55,FR,270.55,not_in_force,not in force,de+fr,
+fr/274.1,FR,274.1,not_in_force,not in force (repealed 2011-01-01),de+fr,1974-11-09
+fr/276.1,FR,276.1,not_in_force,not in force (repealed 2011-01-01),de+fr,1977-03-10
+fr/279.1,FR,279.1,not_in_force,not in force (repealed 2011-01-01),de+fr,1969-03-27
+fr/279.2,FR,279.2,not_in_force,not in force,de+fr,1971-05-19
+fr/28.17,FR,28.17,not_in_force,not in force,de+fr,1972-04-25
+fr/28.2,FR,28.2,not_in_force,not in force (repealed 2011-01-01),de+fr,1971-10-28
+fr/28.3,FR,28.3,not_in_force,not in force,de+fr,1893-02-25
+fr/28.41,FR,28.41,not_in_force,not in force,de+fr,1935-04-26
+fr/28.83,FR,28.83,pdf,skipped: empty_tree_de,de+fr,
+fr/28.84,FR,28.84,version_mismatch,versions differ: de=; fr=1837-02-04,de+fr,de=; fr=1837-02-04
+fr/31.14,FR,31.14,not_in_force,not in force,de+fr,
+fr/31.6,FR,31.6,not_in_force,not in force,de+fr,1967-12-07
+fr/31.61,FR,31.61,not_in_force,not in force,de+fr,1968-01-09
+fr/32.0,FR,32.0,not_in_force,not in force,de+fr,
+fr/32.1,FR,32.1,not_in_force,not in force,de+fr,1996-11-14
+fr/32.12,FR,32.12,not_in_force,not in force,de+fr,2001-05-17
+fr/32.15,FR,32.15,not_in_force,not in force,de+fr,1998-11-23
+fr/32.16,FR,32.16,not_in_force,not in force,de+fr,1998-11-16
+fr/32.17,FR,32.17,not_in_force,not in force,de+fr,2009-01-27
+fr/32.18,FR,32.18,not_in_force,not in force,de+fr,
+fr/32.2,FR,32.2,not_in_force,not in force,de+fr,1997-09-18
+fr/32.4,FR,32.4,not_in_force,not in force,de+fr,1992-10-08
+fr/32.5,FR,32.5,not_in_force,not in force,de+fr,
+fr/32.71,FR,32.71,not_in_force,not in force,de+fr,2004-12-21
+fr/32.8,FR,32.8,not_in_force,not in force,de+fr,
+fr/33.11,FR,33.11,not_in_force,not in force,de+fr,2025-09-01
+fr/340.12,FR,340.12,not_in_force,not in force,de+fr,2006-12-12
+fr/340.21,FR,340.21,not_in_force,not in force,de+fr,2006-12-12
+fr/340.22,FR,340.22,not_in_force,not in force,de+fr,1986-07-11
+fr/340.23,FR,340.23,not_in_force,not in force,de+fr,2006-12-12
+fr/340.32,FR,340.32,not_in_force,not in force,de+fr,2006-12-12
+fr/340.42,FR,340.42,not_in_force,not in force,de+fr,2008-10-06
+fr/340.43,FR,340.43,not_in_force,not in force,de+fr,1986-11-18
+fr/340.61,FR,340.61,not_in_force,not in force,de+fr,1972-07-11
+fr/341.1.1,FR,341.1.1,not_in_force,not in force,de+fr,1996-10-02
+fr/341.1.12,FR,341.1.12,not_in_force,not in force,de+fr,1998-12-09
+fr/341.1.121,FR,341.1.121,not_in_force,not in force,de+fr,1999-12-02
+fr/341.1.16,FR,341.1.16,not_in_force,not in force,de+fr,2014-02-25
+fr/341.1.19,FR,341.1.19,not_in_force,not in force,de+fr,2000-11-28
+fr/341.2,FR,341.2,not_in_force,not in force,de+fr,
+fr/341.2.11,FR,341.2.11,not_in_force,not in force,de+fr,2006-12-12
+fr/341.2.16,FR,341.2.16,not_in_force,not in force,de+fr,2009-01-27
+fr/341.2.21,FR,341.2.21,not_in_force,not in force,de+fr,1993-07-06
+fr/342.1,FR,342.1,version_mismatch,versions differ: de=2001-03-09; fr=,de+fr,de=2001-03-09; fr=
+fr/342.10,FR,342.10,pdf,skipped: empty_tree_de,de+fr,
+fr/342.101,FR,342.101,not_in_force,not in force (repealed 2016-01-01),de+fr,2010-10-29
+fr/342.11,FR,342.11,not_in_force,not in force (repealed 2016-01-01),de+fr,2008-09-25
+fr/342.12,FR,342.12,not_in_force,not in force (repealed 2016-01-01),de+fr,2008-09-25
+fr/342.13,FR,342.13,not_in_force,not in force (repealed 2016-01-01),de+fr,2008-09-25
+fr/342.14,FR,342.14,not_in_force,not in force (repealed 2016-01-01),de+fr,2008-09-25
+fr/342.15,FR,342.15,not_in_force,not in force (repealed 2016-01-01),de+fr,2013-10-31
+fr/342.16,FR,342.16,not_in_force,not in force (repealed 2016-01-01),de+fr,2008-09-25
+fr/342.17,FR,342.17,not_in_force,not in force (repealed 2016-01-01),de+fr,2012-03-22
+fr/342.18,FR,342.18,not_in_force,not in force (repealed 2016-01-01),de+fr,2008-09-25
+fr/342.19,FR,342.19,not_in_force,not in force (repealed 2016-01-01),de+fr,2008-09-25
+fr/342.2,FR,342.2,pdf,skipped: empty_tree_de,de+fr,
+fr/342.32,FR,342.32,not_in_force,not in force (repealed 2016-01-01),de+fr,2013-10-31
+fr/342.33,FR,342.33,not_in_force,not in force (repealed 2016-01-01),de+fr,2013-10-31
+fr/342.34,FR,342.34,not_in_force,not in force (repealed 2016-01-01),de+fr,2013-10-31
+fr/35.0,FR,35.0,not_in_force,not in force,de+fr,
+fr/35.1,FR,35.1,not_in_force,not in force (repealed 2011-01-01),de+fr,1992-11-05
+fr/35.2,FR,35.2,not_in_force,not in force,de+fr,1983-11-10
+fr/35.5,FR,35.5,not_in_force,not in force,de+fr,
+fr/410.20,FR,410.20,pdf,skipped: empty_tree_de,de+fr,
+fr/410.40,FR,410.40,pdf,skipped: empty_tree_de,de+fr,
+fr/410.41,FR,410.41,not_in_force,not in force,de+fr,1995-01-16
+fr/410.5,FR,410.5,version_mismatch,versions differ: de=; fr=1999-04-18,de+fr,de=; fr=1999-04-18
+fr/410.6,FR,410.6,not_in_force,not in force,de+fr,2013-06-01
+fr/410.7,FR,410.7,not_in_force,not in force,de+fr,2001-09-18
+fr/410.76,FR,410.76,not_in_force,not in force,de+fr,2004-07-06
+fr/411.0.32,FR,411.0.32,not_in_force,not in force,de+fr,1999-02-01
+fr/411.0.4,FR,411.0.4,not_in_force,not in force,de+fr,2007-09-12
+fr/411.0.5,FR,411.0.5,not_in_force,not in force,de+fr,2005-12-13
+fr/411.0.6,FR,411.0.6,not_in_force,not in force,de+fr,2008-09-05
+fr/411.0.61,FR,411.0.61,not_in_force,not in force,de+fr,2009-05-26
+fr/411.0.81,FR,411.0.81,not_in_force,not in force,de+fr,
+fr/411.21.52,FR,411.21.52,not_in_force,not in force,de+fr,1973-01-09
+fr/411.21.53,FR,411.21.53,not_in_force,not in force,de+fr,1979-10-01
+fr/411.31.52,FR,411.31.52,not_in_force,not in force,de+fr,1986-02-17
+fr/411.4.11,FR,411.4.11,not_in_force,not in force,de+fr,1973-06-18
+fr/411.4.13,FR,411.4.13,not_in_force,not in force,de+fr,1998-07-07
+fr/411.4.2,FR,411.4.2,not_in_force,not in force,de+fr,
+fr/411.5.8,FR,411.5.8,not_in_force,not in force,de+fr,
+fr/412.0.71,FR,412.0.71,not_in_force,not in force,de+fr,
+fr/412.1.13,FR,412.1.13,not_in_force,not in force,de+fr,1987-07-10
+fr/412.1.74,FR,412.1.74,not_in_force,not in force,de+fr,
+fr/412.1.80,FR,412.1.80,pdf,skipped: empty_tree_de,de+fr,
+fr/412.1.81,FR,412.1.81,not_in_force,not in force,de+fr,2004-12-02
+fr/412.1.82,FR,412.1.82,not_in_force,not in force,de+fr,2005-03-22
+fr/412.1.83,FR,412.1.83,not_in_force,not in force,de+fr,2005-03-22
+fr/412.1.84,FR,412.1.84,not_in_force,not in force,de+fr,2005-06-16
+fr/412.2.1,FR,412.2.1,not_in_force,not in force,de+fr,1999-10-04
+fr/412.2.12,FR,412.2.12,not_in_force,not in force,de+fr,2012-04-23
+fr/412.2.13,FR,412.2.13,not_in_force,not in force,de+fr,2015-01-20
+fr/412.2.14,FR,412.2.14,not_in_force,not in force,de+fr,2015-01-20
+fr/412.2.15,FR,412.2.15,not_in_force,not in force,de+fr,2005-05-24
+fr/412.2.16,FR,412.2.16,not_in_force,not in force,de+fr,2012-04-23
+fr/412.2.41,FR,412.2.41,not_in_force,not in force,de+fr,2005-12-06
+fr/412.3.12,FR,412.3.12,not_in_force,not in force,de+fr,2006-08-22
+fr/412.3.27,FR,412.3.27,not_in_force,not in force,de+fr,1990-05-14
+fr/412.3.31,FR,412.3.31,not_in_force,not in force,de+fr,2003-01-01
+fr/412.4.22,FR,412.4.22,not_in_force,not in force,de+fr,2022-02-01
+fr/412.4.23,FR,412.4.23,not_in_force,not in force,de+fr,1989-01-17
+fr/413.1.14,FR,413.1.14,not_in_force,not in force,de+fr,
+fr/413.4.11,FR,413.4.11,not_in_force,not in force,de+fr,1994-02-07
+fr/414.11,FR,414.11,not_in_force,not in force,de+fr,1997-11-10
+fr/414.23,FR,414.23,not_in_force,not in force,de+fr,1971-03-12
+fr/414.5,FR,414.5,not_in_force,not in force,de+fr,1951-02-14
+fr/415.0.62,FR,415.0.62,not_in_force,not in force,de+fr,2022-02-01
+fr/415.4.21,FR,415.4.21,not_in_force,not in force,de+fr,2005-12-20
+fr/415.4.22,FR,415.4.22,not_in_force,not in force,de+fr,2006-06-27
+fr/415.4.24,FR,415.4.24,not_in_force,not in force,de+fr,1972-03-21
+fr/415.4.31,FR,415.4.31,not_in_force,not in force,de+fr,2003-07-01
+fr/415.4.52,FR,415.4.52,not_in_force,not in force,de+fr,2010-01-01
+fr/415.4.62,FR,415.4.62,not_in_force,not in force,de+fr,1974-09-30
+fr/417.12,FR,417.12,not_in_force,not in force,de+fr,1982-06-07
+fr/417.16,FR,417.16,not_in_force,not in force,de+fr,1986-01-07
+fr/418.1,FR,418.1,not_in_force,not in force,de+fr,
+fr/418.2,FR,418.2,not_in_force,not in force,de+fr,
+fr/419.0,FR,419.0,not_in_force,not in force,de+fr,
+fr/420.13,FR,420.13,not_in_force,not in force,de+fr,1996-12-10
+fr/420.14,FR,420.14,not_in_force,not in force,de+fr,
+fr/420.15,FR,420.15,not_in_force,not in force,de+fr,2004-03-15
+fr/420.16,FR,420.16,not_in_force,not in force,de+fr,2016-09-01
+fr/420.17,FR,420.17,not_in_force,not in force,de+fr,1988-08-23
+fr/420.18,FR,420.18,not_in_force,not in force,de+fr,2011-05-24
+fr/420.4,FR,420.4,not_in_force,not in force,de+fr,
+fr/420.5,FR,420.5,not_in_force,not in force,de+fr,
+fr/420.6,FR,420.6,not_in_force,not in force,de+fr,
+fr/420.71,FR,420.71,not_in_force,not in force,de+fr,
+fr/420.8,FR,420.8,not_in_force,not in force,de+fr,2006-06-22
+fr/420.9,FR,420.9,not_in_force,not in force,de+fr,2012-03-22
+fr/423.21,FR,423.21,not_in_force,not in force,de+fr,2010-07-05
+fr/423.31,FR,423.31,not_in_force,not in force,de+fr,2004-07-06
+fr/424.0,FR,424.0,not_in_force,not in force,de+fr,
+fr/425.1,FR,425.1,not_in_force,not in force,de+fr,2013-06-20
+fr/426.1,FR,426.1,not_in_force,not in force,de+fr,
+fr/426.12,FR,426.12,not_in_force,not in force,de+fr,2004-01-27
+fr/426.16,FR,426.16,not_in_force,not in force,de+fr,2010-09-21
+fr/426.32,FR,426.32,not_in_force,not in force,de+fr,1991-12-23
+fr/426.36,FR,426.36,not_in_force,not in force,de+fr,2012-05-15
+fr/427.11,FR,427.11,not_in_force,not in force,de+fr,1995-07-14
+fr/427.12,FR,427.12,not_in_force,not in force,de+fr,1998-06-30
+fr/428.1,FR,428.1,not_in_force,not in force,de+fr,2003-06-12
+fr/428.2,FR,428.2,not_in_force,not in force,de+fr,2011-05-26
+fr/428.21,FR,428.21,not_in_force,not in force,de+fr,2014-05-15
+fr/428.3,FR,428.3,not_in_force,not in force,de+fr,2002-09-27
+fr/428.4,FR,428.4,not_in_force,not in force,de+fr,2001-10-02
+fr/428.42,FR,428.42,not_in_force,not in force,de+fr,2003-12-16
+fr/428.43,FR,428.43,not_in_force,not in force,de+fr,
+fr/428.44,FR,428.44,not_in_force,not in force,de+fr,
+fr/428.5,FR,428.5,not_in_force,not in force (repealed 2013-01-01),de+fr,2001-05-31
+fr/428.62,FR,428.62,not_in_force,not in force,de+fr,2006-09-19
+fr/428.8,FR,428.8,not_in_force,not in force (repealed 2013-01-01),de+fr,2001-07-06
+fr/428.82,FR,428.82,not_in_force,not in force,de+fr,2011-10-03
+fr/428.83,FR,428.83,not_in_force,not in force,de+fr,2006-09-19
+fr/428.84,FR,428.84,not_in_force,not in force,de+fr,
+fr/428.9,FR,428.9,not_in_force,not in force,de+fr,2005-09-09
+fr/428.92,FR,428.92,not_in_force,not in force,de+fr,2011-11-08
+fr/428.93,FR,428.93,not_in_force,not in force,de+fr,2007-03-12
+fr/429.0,FR,429.0,not_in_force,not in force,de+fr,
+fr/430.1,FR,430.1,not_in_force,not in force,de+fr,1997-11-19
+fr/430.141,FR,430.141,not_in_force,not in force,de+fr,2001-04-27
+fr/430.16,FR,430.16,not_in_force,not in force,de+fr,2010-01-12
+fr/430.18,FR,430.18,not_in_force,not in force,de+fr,1899-12-01
+fr/430.26,FR,430.26,not_in_force,not in force,de+fr,1997-02-24
+fr/430.32,FR,430.32,not_in_force,not in force,de+fr,1985-07-08
+fr/431.0.10,FR,431.0.10,pdf,skipped: empty_tree_de,de+fr,
+fr/431.0.11,FR,431.0.11,not_in_force,not in force,de+fr,1997-11-19
+fr/431.0.141,FR,431.0.141,not_in_force,not in force,de+fr,2001-04-27
+fr/431.0.15,FR,431.0.15,not_in_force,not in force,de+fr,2016-09-28
+fr/431.1.111,FR,431.1.111,not_in_force,not in force,de+fr,2006-04-03
+fr/431.131,FR,431.131,not_in_force,not in force,de+fr,2006-04-03
+fr/432.12.10,FR,432.12.10,pdf,skipped: empty_tree_de,de+fr,
+fr/432.12.116,FR,432.12.116,not_in_force,not in force,de+fr,de=2015-05-01; fr=2016-05-01
+fr/432.12.121,FR,432.12.121,not_in_force,not in force,de+fr,2015-09-15
+fr/432.12.5,FR,432.12.5,not_in_force,not in force,de+fr,2001-10-02
+fr/432.12.51,FR,432.12.51,not_in_force,not in force,de+fr,2004-01-27
+fr/432.12.52,FR,432.12.52,not_in_force,not in force,de+fr,2010-09-21
+fr/432.12.53,FR,432.12.53,not_in_force,not in force,de+fr,1995-07-14
+fr/432.12.54,FR,432.12.54,not_in_force,not in force,de+fr,2003-01-01
+fr/432.12.55,FR,432.12.55,not_in_force,not in force,de+fr,2009-01-01
+fr/432.12.56,FR,432.12.56,not_in_force,not in force,de+fr,2011-10-03
+fr/432.12.57,FR,432.12.57,not_in_force,not in force,de+fr,2022-02-01
+fr/432.12.58,FR,432.12.58,not_in_force,not in force,de+fr,2011-11-08
+fr/432.12.59,FR,432.12.59,not_in_force,not in force,de+fr,2009-01-01
+fr/433.1,FR,433.1,not_in_force,not in force,de+fr,2016-01-01
+fr/433.11,FR,433.11,not_in_force,not in force,de+fr,2023-10-31
+fr/433.12,FR,433.12,not_in_force,not in force,de+fr,2020-01-01
+fr/433.13,FR,433.13,not_in_force,not in force,de+fr,2016-01-01
+fr/433.14,FR,433.14,not_in_force,not in force,de+fr,2020-06-29
+fr/433.15,FR,433.15,not_in_force,not in force,de+fr,2020-01-01
+fr/433.16,FR,433.16,not_in_force,not in force,de+fr,2012-06-01
+fr/433.21,FR,433.21,not_in_force,not in force,de+fr,2023-08-01
+fr/433.41,FR,433.41,not_in_force,not in force,de+fr,2005-07-01
+fr/433.61,FR,433.61,not_in_force,not in force,de+fr,2022-02-01
+fr/435.1,FR,435.1,not_in_force,not in force (repealed 2015-01-01),de+fr,1999-12-09
+fr/435.2,FR,435.2,not_in_force,not in force (repealed 2004-07-01),de+fr,1994-02-12
+fr/435.21,FR,435.21,not_in_force,not in force (repealed 2004-07-01),de+fr,1998-02-12
+fr/435.6,FR,435.6,not_in_force,not in force,de+fr,1997-02-20
+fr/460.12,FR,460.12,not_in_force,not in force,de+fr,1995-02-06
+fr/460.13,FR,460.13,not_in_force,not in force,de+fr,2003-07-01
+fr/460.21,FR,460.21,not_in_force,not in force,de+fr,2003-05-27
+fr/461.11,FR,461.11,not_in_force,not in force,de+fr,1974-09-10
+fr/462.11,FR,462.11,not_in_force,not in force,de+fr,1984-12-28
+fr/463.11,FR,463.11,not_in_force,not in force,de+fr,2016-01-01
+fr/464.4,FR,464.4,not_in_force,not in force,de+fr,
+fr/480.21,FR,480.21,not_in_force,not in force,de+fr,2022-02-01
+fr/480.46,FR,480.46,not_in_force,not in force,de+fr,2022-02-01
+fr/481.0.14,FR,481.0.14,not_in_force,not in force,de+fr,2022-02-01
+fr/481.1.11,FR,481.1.11,not_in_force,not in force,de+fr,2017-07-01
+fr/481.1.14,FR,481.1.14,not_in_force,not in force,de+fr,
+fr/481.1.16,FR,481.1.16,not_in_force,not in force,de+fr,1996-09-01
+fr/481.2.11,FR,481.2.11,not_in_force,not in force,de+fr,2022-02-01
+fr/481.4.11,FR,481.4.11,not_in_force,not in force,de+fr,2022-02-01
+fr/481.4.15,FR,481.4.15,not_in_force,not in force,de+fr,1994-03-29
+fr/481.4.22,FR,481.4.22,not_in_force,not in force,de+fr,
+fr/481.5.11,FR,481.5.11,not_in_force,not in force,de+fr,2022-02-01
+fr/481.6.11,FR,481.6.11,not_in_force,not in force,de+fr,2022-02-01
+fr/482.2,FR,482.2,not_in_force,not in force,de+fr,
+fr/482.9,FR,482.9,not_in_force,not in force,de+fr,
+fr/50.31,FR,50.31,not_in_force,not in force,de+fr,1988-10-31
+fr/50.38,FR,50.38,not_in_force,not in force,de+fr,
+fr/511.22,FR,511.22,not_in_force,not in force,de+fr,1961-04-11
+fr/511.23,FR,511.23,not_in_force,not in force,de+fr,1966-03-01
+fr/511.24,FR,511.24,not_in_force,not in force,de+fr,1980-11-10
+fr/511.25,FR,511.25,not_in_force,not in force,de+fr,2001-03-13
+fr/511.26,FR,511.26,not_in_force,not in force,de+fr,2001-12-18
+fr/511.27,FR,511.27,not_in_force,not in force,de+fr,2002-11-11
+fr/511.28,FR,511.28,not_in_force,not in force,de+fr,2003-01-14
+fr/511.29,FR,511.29,not_in_force,not in force,de+fr,2004-11-09
+fr/511.30,FR,511.30,not_in_force,not in force,de+fr,2004-12-21
+fr/511.31,FR,511.31,not_in_force,not in force,de+fr,2005-01-18
+fr/511.32,FR,511.32,not_in_force,not in force,de+fr,2005-12-20
+fr/511.62,FR,511.62,not_in_force,not in force,de+fr,1986-12-16
+fr/513.1,FR,513.1,not_in_force,not in force,de+fr,1983-09-21
+fr/52.16,FR,52.16,not_in_force,not in force,de+fr,2010-12-14
+fr/52.22,FR,52.22,not_in_force,not in force,de+fr,2022-12-01
+fr/52.23,FR,52.23,not_in_force,not in force,de+fr,2022-12-01
+fr/52.24,FR,52.24,not_in_force,not in force,de+fr,2022-12-01
+fr/550.13,FR,550.13,not_in_force,not in force,de+fr,2006-12-19
+fr/550.14,FR,550.14,not_in_force,not in force,de+fr,1920-09-04
+fr/550.7,FR,550.7,not_in_force,not in force,de+fr,de=1852-03-16; fr=1885-02-28
+fr/551.33,FR,551.33,not_in_force,not in force,de+fr,1983-12-20
+fr/551.38,FR,551.38,not_in_force,not in force,de+fr,2003-02-04
+fr/551.42,FR,551.42,not_in_force,not in force,de+fr,2008-03-31
+fr/551.62,FR,551.62,not_in_force,not in force,de+fr,2022-02-01
+fr/559.5,FR,559.5,pdf,skipped: empty_tree_de,de+fr,
+fr/559.60,FR,559.60,pdf,skipped: empty_tree_de,de+fr,
+fr/559.8,FR,559.8,not_in_force,not in force (repealed 2019-01-01),de+fr,2009-04-02
+fr/610.18,FR,610.18,not_in_force,not in force,de+fr,2026-01-01
+fr/613.12,FR,613.12,not_in_force,not in force,de+fr,2008-01-08
+fr/631.11,FR,631.11,not_in_force,not in force,de+fr,2023-01-01
+fr/631.39,FR,631.39,not_in_force,not in force,de+fr,1996-12-17
+fr/631.8,FR,631.8,not_in_force,not in force,de+fr,
+fr/632.62,FR,632.62,not_in_force,not in force,de+fr,
+fr/633.0,FR,633.0,not_in_force,not in force,de+fr,
+fr/635.1.112,FR,635.1.112,not_in_force,not in force,de+fr,1996-12-23
+fr/635.1.12,FR,635.1.12,not_in_force,not in force,de+fr,
+fr/635.2.10,FR,635.2.10,not_in_force,not in force,de+fr,1934-05-04
+fr/635.2.106,FR,635.2.106,not_in_force,not in force,de+fr,2003-06-24
+fr/635.2.12,FR,635.2.12,not_in_force,not in force,de+fr,1990-12-18
+fr/635.2.6,FR,635.2.6,version_mismatch,versions differ: de=1930-12-01; fr=,de+fr,de=1930-12-01; fr=
+fr/635.2.61,FR,635.2.61,not_in_force,not in force,de+fr,
+fr/635.2.62,FR,635.2.62,not_in_force,not in force,de+fr,de=1930-12-01; fr=
+fr/635.2.63,FR,635.2.63,not_in_force,not in force,de+fr,
+fr/635.2.64,FR,635.2.64,not_in_force,not in force,de+fr,
+fr/635.2.65,FR,635.2.65,not_in_force,not in force (repealed 2011-07-01),de+fr,
+fr/635.2.66,FR,635.2.66,not_in_force,not in force,de+fr,de=1955-12-30; fr=
+fr/635.2.67,FR,635.2.67,not_in_force,not in force,de+fr,
+fr/635.2.68,FR,635.2.68,not_in_force,not in force,de+fr,
+fr/635.2.69,FR,635.2.69,not_in_force,not in force,de+fr,
+fr/635.2.70,FR,635.2.70,not_in_force,not in force,de+fr,
+fr/635.2.71,FR,635.2.71,not_in_force,not in force,de+fr,
+fr/635.2.72,FR,635.2.72,not_in_force,not in force,de+fr,
+fr/635.3.1,FR,635.3.1,not_in_force,not in force,de+fr,1957-05-23
+fr/635.3.11,FR,635.3.11,not_in_force,not in force,de+fr,1978-09-05
+fr/635.4.11,FR,635.4.11,not_in_force,not in force,de+fr,2013-01-01
+fr/635.4.12,FR,635.4.12,not_in_force,not in force,de+fr,2021-01-01
+fr/635.5.1,FR,635.5.1,not_in_force,not in force,de+fr,1982-11-11
+fr/635.5.11,FR,635.5.11,not_in_force,not in force,de+fr,1982-12-21
+fr/69.0,FR,69.0,not_in_force,not in force,de+fr,
+fr/710.32,FR,710.32,pdf,skipped: empty_tree_de,de+fr,2019-09-17
+fr/710.33,FR,710.33,not_in_force,not in force,de+fr,1979-06-22
+fr/710.34,FR,710.34,not_in_force,not in force,de+fr,1979-06-22
+fr/710.35,FR,710.35,not_in_force,not in force,de+fr,1979-06-22
+fr/710.36,FR,710.36,not_in_force,not in force,de+fr,1979-06-22
+fr/710.37,FR,710.37,not_in_force,not in force,de+fr,1979-06-22
+fr/710.38,FR,710.38,not_in_force,not in force,de+fr,1979-06-22
+fr/717.0,FR,717.0,not_in_force,not in force,de+fr,
+fr/721.0.12,FR,721.0.12,not_in_force,not in force,de+fr,1968-07-02
+fr/721.0.2,FR,721.0.2,not_in_force,not in force,de+fr,
+fr/721.1.32,FR,721.1.32,not_in_force,not in force,de+fr,
+fr/721.1.411,FR,721.1.411,not_in_force,not in force,de+fr,1982-05-28
+fr/721.1.412,FR,721.1.412,not_in_force,not in force,de+fr,1982-05-28
+fr/721.1.51,FR,721.1.51,not_in_force,not in force,de+fr,1998-06-09
+fr/721.2.512,FR,721.2.512,not_in_force,not in force,de+fr,1987-07-10
+fr/721.2.82,FR,721.2.82,not_in_force,not in force (repealed 2014-07-01),de+fr,2002-06-16
+fr/721.2.92,FR,721.2.92,not_in_force,not in force,de+fr,1995-04-19
+fr/721.2.93,FR,721.2.93,not_in_force,not in force,de+fr,2002-01-07
+fr/721.2.94,FR,721.2.94,not_in_force,not in force,de+fr,2002-05-14
+fr/721.2.95,FR,721.2.95,not_in_force,not in force,de+fr,2002-12-09
+fr/721.2.96,FR,721.2.96,not_in_force,not in force,de+fr,2003-10-21
+fr/721.2.97,FR,721.2.97,not_in_force,not in force,de+fr,2003-11-25
+fr/721.2.98,FR,721.2.98,not_in_force,not in force,de+fr,2003-12-16
+fr/721.2.99,FR,721.2.99,not_in_force,not in force,de+fr,2008-02-11
+fr/721.3.11,FR,721.3.11,not_in_force,not in force,de+fr,2010-03-02
+fr/721.3.12,FR,721.3.12,not_in_force,not in force,de+fr,2019-04-01
+fr/731.0.1,FR,731.0.1,not_in_force,not in force,de+fr,1964-11-12
+fr/731.0.11,FR,731.0.11,not_in_force,not in force,de+fr,1965-12-28
+fr/731.0.21,FR,731.0.21,not_in_force,not in force,de+fr,1967-12-29
+fr/731.0.22,FR,731.0.22,not_in_force,not in force,de+fr,1967-12-29
+fr/731.1.261,FR,731.1.261,not_in_force,not in force,de+fr,2006-10-27
+fr/731.1.41,FR,731.1.41,not_in_force,not in force,de+fr,2005-06-28
+fr/731.1.46,FR,731.1.46,not_in_force,not in force,de+fr,1996-12-10
+fr/731.3.21,FR,731.3.21,not_in_force,not in force,de+fr,2011-07-01
+fr/731.3.26,FR,731.3.26,not_in_force,not in force,de+fr,2015-01-01
+fr/731.3.72,FR,731.3.72,not_in_force,not in force,de+fr,2011-07-01
+fr/732.1.10,FR,732.1.10,pdf,skipped: empty_tree_de,de+fr,
+fr/732.1.13,FR,732.1.13,not_in_force,not in force,de+fr,1966-11-29
+fr/732.1.21,FR,732.1.21,not_in_force,not in force,de+fr,2017-12-05
+fr/732.1.22,FR,732.1.22,not_in_force,not in force,de+fr,1971-10-19
+fr/732.1.25,FR,732.1.25,not_in_force,not in force,de+fr,2017-12-05
+fr/741.1,FR,741.1,not_in_force,not in force,de+fr,2016-01-01
+fr/741.11,FR,741.11,not_in_force,not in force,de+fr,2022-02-01
+fr/741.56,FR,741.56,not_in_force,not in force,de+fr,
+fr/741.8,FR,741.8,not_in_force,not in force,de+fr,2019-04-01
+fr/741.83,FR,741.83,not_in_force,not in force,de+fr,2022-02-01
+fr/741.9,FR,741.9,version_mismatch,versions differ: de=; fr=1999-04-18,de+fr,de=; fr=1999-04-18
+fr/743.0.12,FR,743.0.12,not_in_force,not in force,de+fr,1981-04-07
+fr/743.0.13,FR,743.0.13,not_in_force,not in force,de+fr,1994-02-22
+fr/743.0.14,FR,743.0.14,not_in_force,not in force,de+fr,1976-11-04
+fr/743.8.0,FR,743.8.0,not_in_force,not in force,de+fr,
+fr/744.0,FR,744.0,not_in_force,not in force,de+fr,
+fr/752.21,FR,752.21,not_in_force,not in force,de+fr,1957-03-29
+fr/758.0,FR,758.0,not_in_force,not in force,de+fr,
+fr/775.1.1,FR,775.1.1,not_in_force,not in force,de+fr,
+fr/780.22,FR,780.22,not_in_force,not in force,de+fr,2022-02-01
+fr/781.12,FR,781.12,not_in_force,not in force,de+fr,2016-01-01
+fr/781.14,FR,781.14,not_in_force,not in force,de+fr,
+fr/781.21,FR,781.21,not_in_force,not in force,de+fr,2003-01-01
+fr/781.4,FR,781.4,not_in_force,not in force,de+fr,
+fr/783.5,FR,783.5,not_in_force,not in force,de+fr,
+fr/784.20,FR,784.20,pdf,skipped: empty_tree_de,de+fr,
+fr/784.22,FR,784.22,not_in_force,not in force,de+fr,2022-02-01
+fr/785.22,FR,785.22,not_in_force,not in force,de+fr,
+fr/785.4,FR,785.4,not_in_force,not in force,de+fr,
+fr/789.0,FR,789.0,not_in_force,not in force,de+fr,
+fr/810.42,FR,810.42,not_in_force,not in force,de+fr,1973-04-03
+fr/810.43,FR,810.43,not_in_force,not in force,de+fr,1981-06-30
+fr/810.44,FR,810.44,not_in_force,not in force,de+fr,1987-12-15
+fr/810.45,FR,810.45,not_in_force,not in force,de+fr,
+fr/810.46,FR,810.46,not_in_force,not in force,de+fr,2015-01-01
+fr/811.2,FR,811.2,not_in_force,not in force,de+fr,2003-06-26
+fr/812.12,FR,812.12,not_in_force,not in force,de+fr,1982-11-02
+fr/812.18,FR,812.18,not_in_force,not in force,de+fr,2000-11-28
+fr/812.19,FR,812.19,not_in_force,not in force,de+fr,1998-01-20
+fr/812.71,FR,812.71,not_in_force,not in force,de+fr,
+fr/813.31,FR,813.31,not_in_force,not in force,de+fr,
+fr/818.11,FR,818.11,not_in_force,not in force,de+fr,1973-06-04
+fr/820.68,FR,820.68,not_in_force,not in force,de+fr,2012-12-03
+fr/821.0.121,FR,821.0.121,not_in_force,not in force,de+fr,1999-11-16
+fr/821.0.142,FR,821.0.142,not_in_force,not in force,de+fr,2004-04-26
+fr/821.0.21,FR,821.0.21,not_in_force,not in force,de+fr,2007-11-01
+fr/821.0.22,FR,821.0.22,not_in_force,not in force,de+fr,2013-09-01
+fr/821.0.222,FR,821.0.222,not_in_force,not in force,de+fr,2008-07-01
+fr/821.0.4,FR,821.0.4,not_in_force,not in force,de+fr,2008-12-04
+fr/821.0.82,FR,821.0.82,not_in_force,not in force,de+fr,2006-09-01
+fr/821.10.4,FR,821.10.4,pdf,skipped: empty_tree_de,de+fr,
+fr/821.10.6,FR,821.10.6,not_in_force,not in force,de+fr,
+fr/821.12.4,FR,821.12.4,not_in_force,not in force,de+fr,1994-06-21
+fr/821.12.40,FR,821.12.40,not_in_force,not in force,de+fr,2022-02-01
+fr/821.12.41,FR,821.12.41,not_in_force,not in force,de+fr,2005-05-24
+fr/821.12.46,FR,821.12.46,not_in_force,not in force,de+fr,1994-11-01
+fr/821.12.47,FR,821.12.47,not_in_force,not in force,de+fr,1994-11-01
+fr/821.12.52,FR,821.12.52,not_in_force,not in force,de+fr,2022-02-01
+fr/821.12.53,FR,821.12.53,not_in_force,not in force,de+fr,2008-07-01
+fr/821.20.1,FR,821.20.1,not_in_force,not in force,de+fr,1971-06-03
+fr/821.20.22,FR,821.20.22,not_in_force,not in force,de+fr,2010-03-09
+fr/821.22.32,FR,821.22.32,not_in_force,not in force,de+fr,
+fr/821.40.12,FR,821.40.12,not_in_force,not in force,de+fr,2020-11-06
+fr/821.40.13,FR,821.40.13,not_in_force,not in force,de+fr,2020-11-24
+fr/821.40.15,FR,821.40.15,not_in_force,not in force,de+fr,2020-11-17
+fr/821.40.21,FR,821.40.21,not_in_force,not in force,de+fr,2020-03-16
+fr/821.40.22,FR,821.40.22,not_in_force,not in force,de+fr,2021-04-19
+fr/821.40.31,FR,821.40.31,not_in_force,not in force,de+fr,2022-01-01
+fr/821.40.32,FR,821.40.32,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.33,FR,821.40.33,not_in_force,not in force,de+fr,2021-09-13
+fr/821.40.34,FR,821.40.34,not_in_force,not in force,de+fr,2020-05-25
+fr/821.40.35,FR,821.40.35,not_in_force,not in force,de+fr,2024-01-01
+fr/821.40.41,FR,821.40.41,not_in_force,not in force,de+fr,2020-03-20
+fr/821.40.42,FR,821.40.42,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.51,FR,821.40.51,not_in_force,not in force,de+fr,2020-03-21
+fr/821.40.52,FR,821.40.52,not_in_force,not in force,de+fr,2020-09-11
+fr/821.40.53,FR,821.40.53,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.54,FR,821.40.54,not_in_force,not in force,de+fr,2023-01-01
+fr/821.40.55,FR,821.40.55,not_in_force,not in force,de+fr,2022-01-01
+fr/821.40.56,FR,821.40.56,not_in_force,not in force,de+fr,2021-05-01
+fr/821.40.61,FR,821.40.61,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.62,FR,821.40.62,not_in_force,not in force,de+fr,2020-09-11
+fr/821.40.63,FR,821.40.63,not_in_force,not in force,de+fr,2022-05-03
+fr/821.40.64,FR,821.40.64,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.65,FR,821.40.65,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.66,FR,821.40.66,not_in_force,not in force,de+fr,2022-01-01
+fr/821.40.67,FR,821.40.67,not_in_force,not in force,de+fr,2020-06-03
+fr/821.40.68,FR,821.40.68,not_in_force,not in force,de+fr,2020-11-06
+fr/821.40.69,FR,821.40.69,not_in_force,not in force,de+fr,2022-05-16
+fr/821.40.71,FR,821.40.71,not_in_force,not in force,de+fr,2020-05-11
+fr/821.40.72,FR,821.40.72,not_in_force,not in force,de+fr,2020-12-14
+fr/821.40.73,FR,821.40.73,not_in_force,not in force,de+fr,2022-02-22
+fr/821.40.74,FR,821.40.74,not_in_force,not in force,de+fr,2021-12-14
+fr/821.40.75,FR,821.40.75,not_in_force,not in force,de+fr,2020-12-01
+fr/821.40.81,FR,821.40.81,not_in_force,not in force,de+fr,2020-04-06
+fr/821.40.82,FR,821.40.82,not_in_force,not in force,de+fr,2020-01-01
+fr/821.40.91,FR,821.40.91,not_in_force,not in force,de+fr,2021-01-13
+fr/821.40.92,FR,821.40.92,not_in_force,not in force,de+fr,2020-11-16
+fr/821.40.93,FR,821.40.93,not_in_force,not in force,de+fr,2020-12-01
+fr/821.40.94,FR,821.40.94,not_in_force,not in force,de+fr,2021-02-12
+fr/821.40.95,FR,821.40.95,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.96,FR,821.40.96,not_in_force,not in force,de+fr,2022-02-01
+fr/821.40.97,FR,821.40.97,not_in_force,not in force,de+fr,2022-05-16
+fr/821.40.98,FR,821.40.98,not_in_force,not in force,de+fr,2022-02-01
+fr/821.41.24,FR,821.41.24,not_in_force,not in force,de+fr,2014-09-01
+fr/821.44.2,FR,821.44.2,not_in_force,not in force,de+fr,1969-02-11
+fr/822.0.11,FR,822.0.11,not_in_force,not in force,de+fr,1985-01-15
+fr/822.0.13,FR,822.0.13,not_in_force,not in force,de+fr,2006-06-27
+fr/822.0.17,FR,822.0.17,not_in_force,not in force,de+fr,2007-02-06
+fr/822.0.22,FR,822.0.22,not_in_force,not in force,de+fr,2004-12-13
+fr/822.0.35,FR,822.0.35,not_in_force,not in force,de+fr,2014-01-01
+fr/822.0.36,FR,822.0.36,not_in_force,not in force,de+fr,2018-03-19
+fr/822.0.42,FR,822.0.42,not_in_force,not in force,de+fr,2007-01-01
+fr/822.0.5,FR,822.0.5,not_in_force,not in force,de+fr,
+fr/822.0.62,FR,822.0.62,not_in_force,not in force,de+fr,
+fr/822.0.9,FR,822.0.9,not_in_force,not in force,de+fr,
+fr/822.1.1,FR,822.1.1,not_in_force,not in force,de+fr,1999-03-02
+fr/822.1.16,FR,822.1.16,not_in_force,not in force,de+fr,1998-02-16
+fr/822.1.33,FR,822.1.33,not_in_force,not in force,de+fr,1995-05-23
+fr/822.1.34,FR,822.1.34,not_in_force,not in force,de+fr,2003-01-01
+fr/822.1.82,FR,822.1.82,not_in_force,not in force,de+fr,
+fr/822.2.10,FR,822.2.10,pdf,skipped: empty_tree_de,de+fr,
+fr/822.2.11,FR,822.2.11,not_in_force,not in force,de+fr,1965-12-03
+fr/822.2.16,FR,822.2.16,not_in_force,not in force,de+fr,2013-01-01
+fr/822.2.22,FR,822.2.22,not_in_force,not in force,de+fr,1999-05-26
+fr/823.1,FR,823.1,not_in_force,not in force,de+fr,2005-09-08
+fr/823.11,FR,823.11,not_in_force,not in force,de+fr,2006-01-10
+fr/823.2,FR,823.2,pdf,skipped: empty_tree_de,de+fr,
+fr/823.42,FR,823.42,not_in_force,not in force,de+fr,2022-02-01
+fr/831.0.4,FR,831.0.4,not_in_force,not in force,de+fr,
+fr/831.2.8,FR,831.2.8,not_in_force,not in force,de+fr,
+fr/834.0.40,FR,834.0.40,pdf,skipped: empty_tree_de,de+fr,
+fr/834.1.41,FR,834.1.41,not_in_force,not in force,de+fr,1990-05-01
+fr/834.1.5,FR,834.1.5,not_in_force,not in force (repealed 2006-01-01),de+fr,1984-02-02
+fr/834.1.6,FR,834.1.6,not_in_force,not in force (repealed 2006-01-01),de+fr,
+fr/834.1.7,FR,834.1.7,not_in_force,not in force (repealed 2006-01-01),de+fr,
+fr/834.2.1,FR,834.2.1,not_in_force,not in force,de+fr,2000-03-23
+fr/834.2.11,FR,834.2.11,not_in_force,not in force,de+fr,2001-12-04
+fr/835.511,FR,835.511,not_in_force,not in force,de+fr,
+fr/836.16,FR,836.16,not_in_force,not in force,de+fr,
+fr/836.52,FR,836.52,not_in_force,not in force,de+fr,1954-12-28
+fr/837.1,FR,837.1,not_in_force,not in force,de+fr,
+fr/841.1.14,FR,841.1.14,not_in_force,not in force,de+fr,1980-10-20
+fr/841.1.15,FR,841.1.15,not_in_force,not in force,de+fr,1988-12-06
+fr/841.1.16,FR,841.1.16,not_in_force,not in force,de+fr,1986-12-23
+fr/841.1.62,FR,841.1.62,not_in_force,not in force,de+fr,1982-12-13
+fr/841.2.1,FR,841.2.1,not_in_force,not in force,de+fr,
+fr/841.2.62,FR,841.2.62,not_in_force,not in force,de+fr,
+fr/841.3.12,FR,841.3.12,not_in_force,not in force,de+fr,2006-12-05
+fr/841.3.22,FR,841.3.22,not_in_force,not in force,de+fr,2004-10-26
+fr/841.3.62,FR,841.3.62,not_in_force,not in force,de+fr,
+fr/841.4.17,FR,841.4.17,not_in_force,not in force,de+fr,1992-12-22
+fr/841.4.3,FR,841.4.3,not_in_force,not in force,de+fr,
+fr/842.1.11,FR,842.1.11,not_in_force,not in force,de+fr,1997-02-17
+fr/842.1.112,FR,842.1.112,not_in_force,not in force,de+fr,2006-07-05
+fr/842.1.12,FR,842.1.12,not_in_force,not in force,de+fr,1983-11-04
+fr/842.1.121,FR,842.1.121,not_in_force,not in force,de+fr,1985-10-18
+fr/842.1.14,FR,842.1.14,not_in_force,not in force,de+fr,1993-04-27
+fr/842.1.16,FR,842.1.16,not_in_force,not in force,de+fr,2022-01-01
+fr/842.1.17,FR,842.1.17,not_in_force,not in force,de+fr,de=2009-06-24; fr=2010-01-19
+fr/842.1.19,FR,842.1.19,not_in_force,not in force,de+fr,2022-07-01
+fr/842.1.22,FR,842.1.22,not_in_force,not in force,de+fr,2012-04-23
+fr/842.1.33,FR,842.1.33,not_in_force,not in force,de+fr,1995-09-25
+fr/842.1.58,FR,842.1.58,not_in_force,not in force,de+fr,
+fr/842.1.61,FR,842.1.61,not_in_force,not in force,de+fr,1999-06-29
+fr/842.1.82,FR,842.1.82,not_in_force,not in force,de+fr,2003-08-19
+fr/842.2.46,FR,842.2.46,not_in_force,not in force,de+fr,2005-01-11
+fr/842.3.11,FR,842.3.11,not_in_force,not in force,de+fr,1990-12-18
+fr/842.80,FR,842.80,not_in_force,not in force,de+fr,
+fr/845.1,FR,845.1,not_in_force,not in force,de+fr,
+fr/861.0,FR,861.0,not_in_force,not in force,de+fr,
+fr/863.0,FR,863.0,not_in_force,not in force,de+fr,
+fr/864.1.1,FR,864.1.1,not_in_force,not in force,de+fr,1966-02-08
+fr/864.3.11,FR,864.3.11,not_in_force,not in force,de+fr,1983-03-22
+fr/864.7.21,FR,864.7.21,not_in_force,not in force,de+fr,1926-11-16
+fr/864.7.22,FR,864.7.22,not_in_force,not in force,de+fr,1938-10-28
+fr/865.1,FR,865.1,not_in_force,not in force,de+fr,1859-11-24
+fr/865.10,FR,865.10,not_in_force,not in force,de+fr,de=; fr=1868-02-15
+fr/865.11,FR,865.11,not_in_force,not in force,de+fr,de=; fr=1880-10-22
+fr/866.0.22,FR,866.0.22,not_in_force,not in force,de+fr,2007-12-18
+fr/866.0.31,FR,866.0.31,not_in_force,not in force,de+fr,2004-06-02
+fr/866.1.12,FR,866.1.12,not_in_force,not in force,de+fr,2022-06-03
+fr/866.1.14,FR,866.1.14,not_in_force,not in force,de+fr,1993-11-12
+fr/866.1.4,FR,866.1.4,not_in_force,not in force,de+fr,1998-02-10
+fr/866.1.41,FR,866.1.41,not_in_force,not in force,de+fr,1998-06-23
+fr/900.3,FR,900.3,not_in_force,not in force,de+fr,2003-01-01
+fr/900.4,FR,900.4,not_in_force,not in force,de+fr,1977-05-11
+fr/900.41,FR,900.41,not_in_force,not in force,de+fr,1964-07-17
+fr/900.6,FR,900.6,not_in_force,not in force,de+fr,2009-06-18
+fr/900.61,FR,900.61,not_in_force,not in force,de+fr,2009-07-07
+fr/900.62,FR,900.62,not_in_force,not in force,de+fr,2009-08-18
+fr/900.63,FR,900.63,not_in_force,not in force,de+fr,2009-08-18
+fr/900.64,FR,900.64,not_in_force,not in force,de+fr,2009-08-18
+fr/900.65,FR,900.65,not_in_force,not in force,de+fr,2010-04-01
+fr/900.66,FR,900.66,not_in_force,not in force,de+fr,2011-01-01
+fr/900.67,FR,900.67,not_in_force,not in force,de+fr,2011-11-08
+fr/901.1,FR,901.1,not_in_force,not in force,de+fr,1998-11-27
+fr/901.11,FR,901.11,not_in_force,not in force,de+fr,2000-10-31
+fr/903.1,FR,903.1,not_in_force,not in force,de+fr,2022-01-01
+fr/910.21,FR,910.21,not_in_force,not in force,de+fr,1994-05-03
+fr/910.28,FR,910.28,not_in_force,not in force,de+fr,
+fr/910.3,FR,910.3,not_in_force,not in force,de+fr,1996-02-07
+fr/910.31,FR,910.31,not_in_force,not in force,de+fr,2004-09-28
+fr/910.4,FR,910.4,not_in_force,not in force,de+fr,1994-05-27
+fr/910.44,FR,910.44,not_in_force,not in force,de+fr,1998-07-07
+fr/910.5,FR,910.5,not_in_force,not in force,de+fr,1997-11-21
+fr/911.0.14,FR,911.0.14,not_in_force,not in force,de+fr,1997-10-07
+fr/911.10.14,FR,911.10.14,not_in_force,not in force,de+fr,1976-03-23
+fr/911.10.21,FR,911.10.21,not_in_force,not in force,de+fr,1996-12-20
+fr/911.10.32,FR,911.10.32,not_in_force,not in force,de+fr,2001-05-07
+fr/911.11.41,FR,911.11.41,not_in_force,not in force,de+fr,2002-07-02
+fr/911.11.71,FR,911.11.71,not_in_force,not in force,de+fr,2002-07-02
+fr/911.13.12,FR,911.13.12,not_in_force,not in force,de+fr,1979-12-03
+fr/911.2.1,FR,911.2.1,not_in_force,not in force (repealed 2011-07-01),de+fr,1964-06-30
+fr/911.2.2,FR,911.2.2,not_in_force,not in force (repealed 2006-12-01),de+fr,1974-03-14
+fr/911.2.31,FR,911.2.31,not_in_force,not in force,de+fr,1987-11-20
+fr/912.0.5,FR,912.0.5,not_in_force,not in force,de+fr,
+fr/912.4.11,FR,912.4.11,not_in_force,not in force,de+fr,1993-09-20
+fr/912.4.12,FR,912.4.12,not_in_force,not in force,de+fr,1997-09-15
+fr/912.4.21,FR,912.4.21,not_in_force,not in force,de+fr,2004-09-01
+fr/912.5.1,FR,912.5.1,not_in_force,not in force,de+fr,1986-09-24
+fr/912.5.15,FR,912.5.15,not_in_force,not in force,de+fr,2001-06-12
+fr/912.5.41,FR,912.5.41,not_in_force,not in force,de+fr,1988-03-01
+fr/913.0.1,FR,913.0.1,not_in_force,not in force,de+fr,1961-05-16
+fr/913.0.16,FR,913.0.16,not_in_force,not in force,de+fr,1994-11-29
+fr/913.1.22,FR,913.1.22,not_in_force,not in force,de+fr,1985-02-26
+fr/913.1.8,FR,913.1.8,not_in_force,not in force,de+fr,1921-03-16
+fr/913.5.21,FR,913.5.21,not_in_force,not in force,de+fr,2006-12-05
+fr/913.5.5,FR,913.5.5,not_in_force,not in force,de+fr,1992-11-17
+fr/913.5.52,FR,913.5.52,not_in_force,not in force,de+fr,2006-10-30
+fr/913.9.0,FR,913.9.0,not_in_force,not in force,de+fr,
+fr/914.10.31,FR,914.10.31,not_in_force,not in force,de+fr,1998-12-01
+fr/914.10.41,FR,914.10.41,not_in_force,not in force,de+fr,2015-03-03
+fr/914.10.511,FR,914.10.511,not_in_force,not in force,de+fr,1993-12-27
+fr/914.11.13,FR,914.11.13,not_in_force,not in force,de+fr,1954-02-09
+fr/914.11.141,FR,914.11.141,not_in_force,not in force,de+fr,2007-10-17
+fr/914.13.141,FR,914.13.141,not_in_force,not in force,de+fr,2007-10-17
+fr/914.14.26,FR,914.14.26,not_in_force,not in force,de+fr,1998-03-10
+fr/914.14.31,FR,914.14.31,not_in_force,not in force,de+fr,1962-05-22
+fr/914.20.36,FR,914.20.36,not_in_force,not in force,de+fr,2003-02-04
+fr/914.24.16,FR,914.24.16,not_in_force,not in force,de+fr,
+fr/914.3.1,FR,914.3.1,not_in_force,not in force (repealed 2015-01-01),de+fr,1943-09-13
+fr/914.3.21,FR,914.3.21,not_in_force,not in force,de+fr,1938-10-24
+fr/915.1,FR,915.1,not_in_force,not in force,de+fr,1962-11-27
+fr/915.16,FR,915.16,not_in_force,not in force,de+fr,1963-12-31
+fr/915.5,FR,915.5,not_in_force,not in force,de+fr,1935-07-30
+fr/916.0,FR,916.0,not_in_force,not in force,de+fr,
+fr/917.116,FR,917.116,not_in_force,not in force,de+fr,1993-05-14
+fr/921.72,FR,921.72,not_in_force,not in force,de+fr,
+fr/922.113,FR,922.113,not_in_force,not in force,de+fr,2007-04-05
+fr/922.13,FR,922.13,not_in_force,not in force,de+fr,2025-04-01
+fr/922.14,FR,922.14,not_in_force,not in force,de+fr,2026-06-01
+fr/922.142,FR,922.142,not_in_force,not in force,de+fr,2004-05-10
+fr/922.17,FR,922.17,not_in_force,not in force,de+fr,2003-05-20
+fr/922.171,FR,922.171,not_in_force,not in force,de+fr,2011-07-05
+fr/922.181,FR,922.181,not_in_force,not in force,de+fr,1998-07-01
+fr/922.5,FR,922.5,pdf,skipped: empty_tree_de,de+fr,
+fr/923.13,FR,923.13,not_in_force,not in force,de+fr,2025-01-01
+fr/923.21,FR,923.21,not_in_force,not in force,de+fr,
+fr/923.4,FR,923.4,pdf,skipped: empty_tree_de,de+fr,
+fr/923.52,FR,923.52,not_in_force,not in force (repealed 2016-01-01),de+fr,2012-08-30
+fr/923.62,FR,923.62,not_in_force,not in force (repealed 2016-01-01),de+fr,2012-08-08
+fr/930.8,FR,930.8,not_in_force,not in force,de+fr,
+fr/932.0,FR,932.0,not_in_force,not in force,de+fr,
+fr/940.5,FR,940.5,not_in_force,not in force,de+fr,
+fr/940.80,FR,940.80,pdf,skipped: empty_tree_de,de+fr,
+fr/942.3,FR,942.3,not_in_force,not in force,de+fr,
+fr/942.4,FR,942.4,not_in_force,not in force,de+fr,
+fr/944.2,FR,944.2,not_in_force,not in force,de+fr,1989-11-22
+fr/946.1,FR,946.1,not_in_force,not in force,de+fr,2013-01-01
+fr/946.11,FR,946.11,not_in_force,not in force,de+fr,2007-01-01
+fr/946.2,FR,946.2,not_in_force,not in force,de+fr,2002-01-01
+fr/947.3.1,FR,947.3.1,not_in_force,not in force (repealed 2012-10-05),de+fr,2010-10-29
+fr/947.3.11,FR,947.3.11,not_in_force,not in force,de+fr,2011-12-13
+fr/951.21,FR,951.21,not_in_force,not in force,de+fr,2006-10-02
+fr/951.31,FR,951.31,not_in_force,not in force,de+fr,
+fr/952.171,FR,952.171,pdf,skipped: empty_tree_de,de+fr,1991-09-24
+fr/952.5,FR,952.5,not_in_force,not in force,de+fr,
+fr/953.1,FR,953.1,not_in_force,not in force,de+fr,1977-11-15
+fr/953.11,FR,953.11,not_in_force,not in force,de+fr,1978-11-27
+fr/958.15,FR,958.15,not_in_force,not in force,de+fr,2012-01-01
+fr/958.60,FR,958.60,pdf,skipped: empty_tree_de,de+fr,
+fr/960.61,FR,960.61,not_in_force,not in force,de+fr,
+gr/130.200,GR,130.200,not_in_force,not in force,de+it,de=1983-11-21; it=
+gr/130.250,GR,130.250,not_in_force,not in force,de+it,
+gr/130.500,GR,130.500,not_in_force,not in force,de+it,1980-12-22
+gr/170.010,GR,170.010,not_in_force,not in force,de+it,de=1967-10-09; it=
+gr/170.320,GR,170.320,not_in_force,not in force,de+it,
+gr/170.325,GR,170.325,not_in_force,not in force,de+it,
+gr/170.385,GR,170.385,not_in_force,not in force,de+it,
+gr/170.390,GR,170.390,not_in_force,not in force,de+it,de=1953-11-25; it=1962-01-01
+gr/170.395,GR,170.395,not_in_force,not in force,de+it,de=1961-11-22; it=
+gr/170.600,GR,170.600,not_in_force,not in force,de+it,1972-02-26
+gr/173.050,GR,173.050,not_in_force,not in force,de+it,2021-07-01
+gr/173.100,GR,173.100,not_in_force,not in force,de+it,2017-01-01
+gr/173.110,GR,173.110,not_in_force,not in force,de+it,
+gr/173.300,GR,173.300,not_in_force,not in force,de+it,2021-01-01
+gr/173.310,GR,173.310,not_in_force,not in force,de+it,de=1997-12-23; it=1977-03-28
+gr/173.500,GR,173.500,not_in_force,not in force,de+it,2017-01-01
+gr/173.600,GR,173.600,not_in_force,not in force,de+it,2021-01-01
+gr/175.500,GR,175.500,not_in_force,not in force,de+it,1952-11-07
+gr/210.150,GR,210.150,not_in_force,not in force,de+it,2005-06-21
+gr/215.100,GR,215.100,not_in_force,not in force,de+it,de=2005-02-01; it=
+gr/215.200,GR,215.200,not_in_force,not in force,de+it,de=1980-09-22; it=
+gr/217.250,GR,217.250,not_in_force,not in force,de+it,1992-11-18
+gr/217.260,GR,217.260,not_in_force,not in force,de+it,1994-05-26
+gr/217.400,GR,217.400,not_in_force,not in force,de+it,1913-07-15
+gr/217.550,GR,217.550,not_in_force,not in force,de+it,
+gr/217.650,GR,217.650,not_in_force,not in force,de+it,de=1996-03-12; it=
+gr/219.110,GR,219.110,not_in_force,not in force,de+it,1982-06-25
+gr/219.130,GR,219.130,pdf,skipped: empty_tree_de,de+it,2024-10-22
+gr/219.150,GR,219.150,not_in_force,not in force,de+it,2005-09-26
+gr/219.160,GR,219.160,not_in_force,not in force (repealed 2026-01-01),de+it,2005-09-26
+gr/219.200,GR,219.200,not_in_force,not in force,de+it,1977-10-19
+gr/219.600,GR,219.600,not_in_force,not in force,de+it,de=1992-11-02; it=
+gr/219.800,GR,219.800,not_in_force,not in force,de+it,1989-12-15
+gr/220.100,GR,220.100,not_in_force,not in force,de+it,2011-01-01
+gr/220.150,GR,220.150,not_in_force,not in force,de+it,2011-01-01
+gr/220.300,GR,220.300,not_in_force,not in force,de+it,1971-10-28
+gr/220.310,GR,220.310,not_in_force,not in force (repealed 2011-01-01),de+it,de=1889-04-11; it=
+gr/310.000,GR,310.000,not_in_force,not in force,de+it,
+gr/310.050,GR,310.050,not_in_force,not in force,de+it,
+gr/320.000,GR,320.000,not_in_force,not in force,de+it,de=1984-11-26; it=
+gr/320.030,GR,320.030,not_in_force,not in force,de+it,1977-03-10
+gr/320.035,GR,320.035,not_in_force,not in force (repealed 2011-01-01),de+it,
+gr/320.050,GR,320.050,not_in_force,not in force,de+it,1969-03-27
+gr/320.060,GR,320.060,not_in_force,not in force (repealed 2011-01-01),de+it,
+gr/320.065,GR,320.065,not_in_force,not in force,de+it,de=1974-04-26; it=1978-05-28
+gr/320.067,GR,320.067,not_in_force,not in force (repealed 2011-01-01),de+it,
+gr/320.070,GR,320.070,not_in_force,not in force,de+it,de=1984-11-26; it=
+gr/320.075,GR,320.075,not_in_force,not in force,de+it,1985-05-29
+gr/320.100,GR,320.100,not_in_force,not in force,de+it,2026-01-01
+gr/320.200,GR,320.200,not_in_force,not in force,de+it,1962-12-20
+gr/320.300,GR,320.300,not_in_force,not in force,de+it,de=1966-07-01; it=
+gr/320.400,GR,320.400,not_in_force,not in force (repealed 2011-01-01),de+it,1901-12-10
+gr/320.500,GR,320.500,not_in_force,not in force,de+it,1983-03-18
+gr/350.000,GR,350.000,not_in_force,not in force,de+it,1956-04-25
+gr/350.030,GR,350.030,not_in_force,not in force,de+it,1992-11-05
+gr/350.035,GR,350.035,not_in_force,not in force (repealed 2011-01-01),de+it,
+gr/350.050,GR,350.050,not_in_force,not in force,de+it,de=1998-10-27; it=
+gr/350.070,GR,350.070,not_in_force,not in force,de+it,de=1974-07-08; it=
+gr/350.100,GR,350.100,not_in_force,not in force,de+it,2026-01-01
+gr/350.140,GR,350.140,not_in_force,not in force,de+it,2011-01-01
+gr/350.200,GR,350.200,not_in_force,not in force,de+it,1974-04-07
+gr/350.230,GR,350.230,not_in_force,not in force,de+it,1974-11-20
+gr/350.250,GR,350.250,not_in_force,not in force,de+it,
+gr/350.320,GR,350.320,not_in_force,not in force,de+it,2011-01-01
+gr/350.330,GR,350.330,not_in_force,not in force,de+it,de=1958-06-08; it=
+gr/350.340,GR,350.340,not_in_force,not in force,de+it,1997-06-20
+gr/350.395,GR,350.395,pdf,skipped: empty_tree_de,de+it,2004-10-29
+gr/350.410,GR,350.410,not_in_force,not in force (repealed 2007-01-01),de+it,1976-06-18
+gr/350.450,GR,350.450,not_in_force,not in force,de+it,
+gr/350.460,GR,350.460,not_in_force,not in force,de+it,
+gr/350.480,GR,350.480,not_in_force,not in force,de+it,de=1961-10-09; it=
+gr/350.490,GR,350.490,not_in_force,not in force,de+it,de=1975-03-17; it=
+gr/370.600,GR,370.600,not_in_force,not in force,de+it,de=1980-08-25; it=
+gr/420.150,GR,420.150,not_in_force,not in force,de+it,2003-01-01
+gr/420.200,GR,420.200,not_in_force,not in force,de+it,2013-01-01
+gr/420.500,GR,420.500,not_in_force,not in force,de+it,de=1991-09-10; it=
+gr/420.510,GR,420.510,not_in_force,not in force,de+it,de=2000-03-07; it=
+gr/420.520,GR,420.520,not_in_force,not in force,de+it,
+gr/420.525,GR,420.525,not_in_force,not in force,de+it,de=; it=1997-01-13
+gr/420.540,GR,420.540,not_in_force,not in force,de+it,2004-06-29
+gr/420.550,GR,420.550,not_in_force,not in force,de+it,de=1992-07-10; it=
+gr/420.570,GR,420.570,pdf,skipped: empty_tree_de,de+it,1993-02-18
+gr/421.015,GR,421.015,not_in_force,not in force,de+it,de=1987-09-28; it=
+gr/421.020,GR,421.020,not_in_force,not in force,de+it,de=2004-09-21; it=
+gr/421.025,GR,421.025,not_in_force,not in force,de+it,
+gr/421.050,GR,421.050,not_in_force,not in force,de+it,de=1993-02-09; it=
+gr/421.070,GR,421.070,not_in_force,not in force,de+it,de=; it=1988-12-19
+gr/421.080,GR,421.080,not_in_force,not in force,de+it,de=2004-10-21; it=
+gr/421.090,GR,421.090,not_in_force,not in force,de+it,
+gr/421.150,GR,421.150,version_mismatch,versions differ: de=; it=1972-10-02,de+it,de=; it=1972-10-02
+gr/421.180,GR,421.180,not_in_force,not in force,de+it,
+gr/421.200,GR,421.200,not_in_force,not in force,de+it,de=2001-10-08; it=
+gr/421.210,GR,421.210,not_in_force,not in force,de+it,de=2000-01-24; it=
+gr/421.300,GR,421.300,not_in_force,not in force,de+it,
+gr/421.310,GR,421.310,not_in_force,not in force,de+it,
+gr/421.350,GR,421.350,not_in_force,not in force,de+it,de=2001-05-15; it=
+gr/421.400,GR,421.400,not_in_force,not in force,de+it,de=1990-01-08; it=1990-01-09
+gr/421.600,GR,421.600,not_in_force,not in force,de+it,de=2001-05-15; it=
+gr/421.900,GR,421.900,not_in_force,not in force,de+it,de=2001-04-24; it=
+gr/425.120,GR,425.120,not_in_force,not in force,de+it,2004-08-01
+gr/425.135,GR,425.135,not_in_force,not in force,de+it,1997-08-01
+gr/425.170,GR,425.170,not_in_force,not in force,de+it,2019-08-01
+gr/425.180,GR,425.180,not_in_force,not in force (repealed 2007-12-31),de+it,
+gr/425.400,GR,425.400,not_in_force,not in force,de+it,1947-09-01
+gr/425.450,GR,425.450,not_in_force,not in force,de+it,2005-09-01
+gr/425.550,GR,425.550,not_in_force,not in force,de+it,2012-12-01
+gr/425.560,GR,425.560,not_in_force,not in force,de+it,de=1908-01-03; it=
+gr/427.000,GR,427.000,pdf,skipped: empty_tree_de,de+it,2013-06-20
+gr/427.100,GR,427.100,not_in_force,not in force,de+it,1997-02-20
+gr/427.110,GR,427.110,not_in_force,not in force (repealed 2022-01-01),de+it,1997-02-20
+gr/427.205,GR,427.205,not_in_force,not in force,de+it,de=2004-12-08; it=2009-12-22
+gr/427.220,GR,427.220,not_in_force,not in force,de+it,2025-01-01
+gr/427.230,GR,427.230,not_in_force,not in force,de+it,1998-09-27
+gr/427.240,GR,427.240,not_in_force,not in force,de+it,de=2004-12-08; it=
+gr/427.290,GR,427.290,not_in_force,not in force,de+it,2008-09-02
+gr/427.500,GR,427.500,not_in_force,not in force,de+it,de=2004-12-08; it=2004-09-21
+gr/427.510,GR,427.510,not_in_force,not in force,de+it,de=2004-12-08; it=2012-09-25
+gr/427.520,GR,427.520,not_in_force,not in force,de+it,de=2004-12-08; it=
+gr/427.700,GR,427.700,not_in_force,not in force,de+it,2003-01-01
+gr/427.710,GR,427.710,not_in_force,not in force,de+it,2009-01-01
+gr/430.010,GR,430.010,not_in_force,not in force,de+it,
+gr/430.015,GR,430.015,not_in_force,not in force,de+it,1995-03-12
+gr/430.020,GR,430.020,not_in_force,not in force,de+it,1986-11-03
+gr/430.025,GR,430.025,not_in_force,not in force,de+it,
+gr/430.030,GR,430.030,not_in_force,not in force,de+it,
+gr/430.040,GR,430.040,not_in_force,not in force,de+it,1989-08-14
+gr/430.050,GR,430.050,not_in_force,not in force,de+it,
+gr/430.150,GR,430.150,not_in_force,not in force,de+it,2016-01-01
+gr/430.250,GR,430.250,not_in_force,not in force,de+it,2008-08-01
+gr/430.450,GR,430.450,not_in_force,not in force,de+it,
+gr/430.470,GR,430.470,not_in_force,not in force,de+it,1995-12-19
+gr/430.475,GR,430.475,not_in_force,not in force,de+it,1995-12-19
+gr/430.500,GR,430.500,not_in_force,not in force,de+it,1967-06-01
+gr/430.510,GR,430.510,not_in_force,not in force (repealed 2020-09-01),de+it,1968-06-20
+gr/430.520,GR,430.520,not_in_force,not in force,de+it,1968-06-20
+gr/430.530,GR,430.530,not_in_force,not in force,de+it,de=1979-05-30; it=1979-09-09
+gr/430.540,GR,430.540,not_in_force,not in force (repealed 2020-09-01),de+it,1968-06-20
+gr/430.600,GR,430.600,not_in_force,not in force (repealed 1993-01-01),de+it,1985-09-24
+gr/440.000,GR,440.000,not_in_force,not in force,de+it,de=2011-09-02; it=
+gr/440.010,GR,440.010,not_in_force,not in force,de+it,
+gr/440.020,GR,440.020,not_in_force,not in force,de+it,
+gr/450.100,GR,450.100,pdf,skipped: empty_tree_de,de+it,2009-06-18
+gr/450.210,GR,450.210,not_in_force,not in force,de+it,
+gr/450.300,GR,450.300,not_in_force,not in force,de+it,
+gr/450.350,GR,450.350,not_in_force,not in force,de+it,
+gr/450.360,GR,450.360,not_in_force,not in force,de+it,
+gr/470.100,GR,470.100,not_in_force,not in force,de+it,1972-03-17
+gr/470.150,GR,470.150,not_in_force,not in force,de+it,de=; it=1974-11-21
+gr/470.300,GR,470.300,not_in_force,not in force,de+it,1974-12-16
+gr/490.100,GR,490.100,not_in_force,not in force,de+it,2004-07-01
+gr/490.150,GR,490.150,not_in_force,not in force,de+it,2004-07-01
+gr/491.350,GR,491.350,not_in_force,not in force,de+it,1988-04-01
+gr/494.500,GR,494.500,not_in_force,not in force,de+it,1969-05-24
+gr/494.600,GR,494.600,not_in_force,not in force,de+it,
+gr/496.110,GR,496.110,not_in_force,not in force,de+it,
+gr/496.200,GR,496.200,not_in_force,not in force,de+it,1965-10-24
+gr/497.100,GR,497.100,not_in_force,not in force,de+it,1978-03-09
+gr/497.200,GR,497.200,not_in_force,not in force,de+it,1982-09-30
+gr/498.100,GR,498.100,not_in_force,not in force,de+it,de=1974-06-10; it=
+gr/498.150,GR,498.150,not_in_force,not in force,de+it,de=1975-06-08; it=
+gr/498.250,GR,498.250,not_in_force,not in force,de+it,
+gr/500.040,GR,500.040,not_in_force,not in force,de+it,
+gr/500.050,GR,500.050,not_in_force,not in force,de+it,
+gr/500.060,GR,500.060,not_in_force,not in force,de+it,
+gr/500.200,GR,500.200,not_in_force,not in force,de+it,2016-01-01
+gr/500.330,GR,500.330,not_in_force,not in force,de+it,1984-12-02
+gr/500.400,GR,500.400,not_in_force,not in force,de+it,2016-01-01
+gr/500.710,GR,500.710,not_in_force,not in force,de+it,1961-11-27
+gr/500.810,GR,500.810,not_in_force,not in force,de+it,2007-01-01
+gr/502.120,GR,502.120,not_in_force,not in force,de+it,de=2003-12-08; it=
+gr/504.100,GR,504.100,not_in_force,not in force,de+it,1984-12-02
+gr/504.150,GR,504.150,not_in_force,not in force,de+it,de=1964-07-22; it=1971-06-07
+gr/504.160,GR,504.160,not_in_force,not in force,de+it,de=1994-03-18; it=
+gr/504.350,GR,504.350,not_in_force,not in force,de+it,1969-03-21
+gr/504.360,GR,504.360,not_in_force,not in force,de+it,
+gr/506.070,GR,506.070,not_in_force,not in force,de+it,
+gr/506.095,GR,506.095,not_in_force,not in force,de+it,
+gr/506.100,GR,506.100,not_in_force,not in force,de+it,1979-12-02
+gr/506.110,GR,506.110,not_in_force,not in force,de+it,
+gr/506.160,GR,506.160,not_in_force,not in force,de+it,2007-01-01
+gr/506.700,GR,506.700,not_in_force,not in force,de+it,de=1995-04-11; it=
+gr/506.750,GR,506.750,not_in_force,not in force,de+it,
+gr/506.800,GR,506.800,pdf,skipped: empty_tree_de,de+it,2008-03-14
+gr/507.210,GR,507.210,not_in_force,not in force,de+it,1998-12-01
+gr/508.100,GR,508.100,not_in_force,not in force,de+it,2016-01-01
+gr/538.200,GR,538.200,not_in_force,not in force,de+it,de=1996-03-05; it=
+gr/540.100,GR,540.100,not_in_force,not in force,de+it,de=1925-04-09; it=1964-03-13
+gr/542.115,GR,542.115,not_in_force,not in force,de+it,2002-08-20
+gr/542.150,GR,542.150,not_in_force,not in force,de+it,2022-01-01
+gr/542.200,GR,542.200,not_in_force,not in force,de+it,2002-07-03
+gr/542.300,GR,542.300,not_in_force,not in force,de+it,
+gr/543.100,GR,543.100,not_in_force,not in force,de+it,2004-10-20
+gr/544.310,GR,544.310,not_in_force,not in force,de+it,
+gr/545.260,GR,545.260,not_in_force,not in force,de+it,1983-12-04
+gr/546.210,GR,546.210,not_in_force,not in force,de+it,1998-12-01
+gr/546.260,GR,546.260,not_in_force,not in force,de+it,2009-01-01
+gr/546.300,GR,546.300,not_in_force,not in force,de+it,2013-01-01
+gr/546.320,GR,546.320,not_in_force,not in force,de+it,2009-01-01
+gr/546.380,GR,546.380,not_in_force,not in force,de+it,de=1927-10-18; it=
+gr/546.700,GR,546.700,pdf,skipped: empty_tree_de,de+it,2002-12-13
+gr/610.100,GR,610.100,not_in_force,not in force,de+it,1946-11-26
+gr/613.150,GR,613.150,version_mismatch,versions differ: de=1977-02-21; it=1977-10-30,de+it,de=1977-02-21; it=1977-10-30
+gr/613.170,GR,613.170,pdf,skipped: empty_tree_de,de+it,2008-08-29
+gr/618.120,GR,618.120,not_in_force,not in force,de+it,2009-08-01
+gr/618.200,GR,618.200,not_in_force,not in force,de+it,2011-02-01
+gr/620.200,GR,620.200,not_in_force,not in force,de+it,2011-01-01
+gr/630.100,GR,630.100,not_in_force,not in force,de+it,2016-01-01
+gr/630.120,GR,630.120,not_in_force,not in force,de+it,2009-01-01
+gr/630.150,GR,630.150,not_in_force,not in force,de+it,1995-01-01
+gr/710.200,GR,710.200,not_in_force,not in force,de+it,2024-01-01
+gr/710.300,GR,710.300,not_in_force,not in force,de+it,2026-01-01
+gr/710.500,GR,710.500,not_in_force,not in force,de+it,2012-12-01
+gr/720.010,GR,720.010,not_in_force,not in force,de+it,
+gr/720.100,GR,720.100,pdf,skipped: empty_tree_de,de+it,1959-10-04
+gr/720.250,GR,720.250,pdf,skipped: empty_tree_de,de+it,
+gr/720.255,GR,720.255,pdf,skipped: empty_tree_de,de+it,
+gr/720.260,GR,720.260,pdf,skipped: empty_tree_de,de+it,
+gr/720.265,GR,720.265,version_mismatch,versions differ: de=1975-08-11; it=,de+it,de=1975-08-11; it=
+gr/720.270,GR,720.270,pdf,skipped: empty_tree_de,de+it,1976-07-05
+gr/720.275,GR,720.275,pdf,skipped: empty_tree_de,de+it,1978-08-21
+gr/720.280,GR,720.280,pdf,skipped: empty_tree_de,de+it,
+gr/720.350,GR,720.350,not_in_force,not in force,de+it,
+gr/720.360,GR,720.360,not_in_force,not in force,de+it,
+gr/720.370,GR,720.370,not_in_force,not in force,de+it,1993-03-03
+gr/720.400,GR,720.400,not_in_force,not in force,de+it,de=1958-03-17; it=
+gr/720.430,GR,720.430,not_in_force,not in force,de+it,1965-10-13
+gr/720.550,GR,720.550,not_in_force,not in force,de+it,1990-12-14
+gr/730.100,GR,730.100,pdf,skipped: empty_tree_de,de+it,2005-06-24
+gr/730.210,GR,730.210,not_in_force,not in force,de+it,2011-07-01
+gr/760.200,GR,760.200,not_in_force,not in force (repealed 2021-03-01),de+it,de=; it=1936-10-09
+gr/760.210,GR,760.210,not_in_force,not in force (repealed 2021-03-01),de+it,
+gr/801.500,GR,801.500,not_in_force,not in force,de+it,2007-01-01
+gr/803.300,GR,803.300,not_in_force,not in force,de+it,2014-01-01
+gr/803.310,GR,803.310,not_in_force,not in force,de+it,2004-07-01
+gr/803.400,GR,803.400,not_in_force,not in force,de+it,1994-11-25
+gr/803.410,GR,803.410,not_in_force,not in force (repealed 2009-06-01),de+it,1994-11-25
+gr/803.500,GR,803.500,pdf,skipped: empty_tree_de,de+it,2001-03-15
+gr/803.700,GR,803.700,pdf,skipped: empty_tree_de,de+it,2019-11-15
+gr/807.710,GR,807.710,not_in_force,not in force,de+it,1877-06-22
+gr/807.800,GR,807.800,not_in_force,not in force,de+it,1913-12-23
+gr/815.230,GR,815.230,not_in_force,not in force,de+it,2007-01-01
+gr/820.215,GR,820.215,not_in_force,not in force,de+it,1992-10-01
+gr/820.220,GR,820.220,not_in_force,not in force,de+it,1993-03-07
+gr/830.120,GR,830.120,not_in_force,not in force,de+it,1970-04-12
+gr/830.200,GR,830.200,not_in_force,not in force,de+it,de=1982-11-03; it=
+gr/830.300,GR,830.300,not_in_force,not in force,de+it,de=2000-03-28; it=
+gr/830.400,GR,830.400,not_in_force,not in force,de+it,de=2003-12-16; it=
+gr/830.500,GR,830.500,not_in_force,not in force,de+it,de=1998-10-27; it=
+gr/835.110,GR,835.110,not_in_force,not in force,de+it,de=1983-11-14; it=
+gr/838.100,GR,838.100,not_in_force,not in force,de+it,2000-03-28
+gr/838.150,GR,838.150,not_in_force,not in force,de+it,1970-03-30
+gr/838.200,GR,838.200,not_in_force,not in force,de+it,
+gr/838.350,GR,838.350,not_in_force,not in force,de+it,1970-09-30
+gr/850.120,GR,850.120,not_in_force,not in force,de+it,
+gr/850.200,GR,850.200,not_in_force,not in force,de+it,
+gr/873.350,GR,873.350,version_mismatch,versions differ: de=1953-04-17; it=,de+it,de=1953-04-17; it=
+gr/873.500,GR,873.500,not_in_force,not in force,de+it,de=1972-03-22; it=
+gr/873.550,GR,873.550,not_in_force,not in force,de+it,de=; it=1975-09-15
+gr/910.100,GR,910.100,not_in_force,not in force,de+it,de=1963-10-08; it=
+gr/912.070,GR,912.070,not_in_force,not in force,de+it,
+gr/912.550,GR,912.550,not_in_force,not in force (repealed 2016-03-01),de+it,1943-09-13
+gr/914.050,GR,914.050,not_in_force,not in force,de+it,de=1966-07-01; it=1967-12-14
+gr/914.460,GR,914.460,not_in_force,not in force,de+it,de=1994-09-25; it=1993-02-03
+gr/917.270,GR,917.270,not_in_force,not in force,de+it,de=1975-09-22; it=1976-03-21
+gr/917.271,GR,917.271,not_in_force,not in force (repealed 2006-04-25),de+it,
+gr/920.120,GR,920.120,not_in_force,not in force,de+it,de=2000-09-12; it=
+gr/920.130,GR,920.130,not_in_force,not in force,de+it,de=1998-10-27; it=
+gr/920.140,GR,920.140,not_in_force,not in force,de+it,de=1998-10-27; it=
+gr/920.750,GR,920.750,version_mismatch,versions differ: de=1992-05-29; it=,de+it,de=1992-05-29; it=
+gr/920.760,GR,920.760,version_mismatch,versions differ: de=1972-10-11; it=,de+it,de=1972-10-11; it=
+gr/920.770,GR,920.770,not_in_force,not in force,de+it,de=1971-07-08; it=
+gr/932.300,GR,932.300,not_in_force,not in force,de+it,2022-05-01
+gr/932.310,GR,932.310,not_in_force,not in force,de+it,2022-05-01
+gr/935.450,GR,935.450,not_in_force,not in force,de+it,2016-01-01
+gr/935.455,GR,935.455,not_in_force,not in force,de+it,2012-11-01
+gr/935.460,GR,935.460,not_in_force,not in force,de+it,2006-04-24
+gr/935.470,GR,935.470,not_in_force,not in force (repealed 2021-01-01),de+it,de=1923-06-08; it=1937-05-26
+gr/935.480,GR,935.480,not_in_force,not in force (repealed 2021-01-01),de+it,1937-05-26
+gr/935.600,GR,935.600,not_in_force,not in force,de+it,2007-01-01
+gr/935.610,GR,935.610,not_in_force,not in force,de+it,2012-11-01
+gr/935.700,GR,935.700,pdf,skipped: empty_tree_de,de+it,2019-05-20
+gr/935.800,GR,935.800,pdf,skipped: empty_tree_de,de+it,2020-08-27
+gr/938.210,GR,938.210,not_in_force,not in force,de+it,
+gr/950.260,GR,950.260,not_in_force,not in force,de+it,2016-01-01
+vs/101.100,VS,101.100,not_in_force,not in force,de+fr,2020-11-06
+vs/111.011,VS,111.011,not_in_force,not in force,de+fr,2011-09-15
+vs/111.012,VS,111.012,not_in_force,not in force,de+fr,2014-03-12
+vs/142.10,VS,142.10,not_in_force,not in force,de+fr,1967-02-01
+vs/142.102,VS,142.102,not_in_force,not in force,de+fr,2005-01-12
+vs/142.250,VS,142.250,not_in_force,not in force,de+fr,2010-12-16
+vs/142.310,VS,142.310,not_in_force,not in force,de+fr,2000-05-10
+vs/142.4,VS,142.4,not_in_force,not in force,de+fr,1996-11-15
+vs/143.100,VS,143.100,not_in_force,not in force,de+fr,1996-03-06
+vs/160.101,VS,160.101,not_in_force,not in force,de+fr,2016-03-09
+vs/170.200,VS,170.200,not_in_force,not in force,de+fr,2013-06-12
+vs/172.210,VS,172.210,not_in_force,not in force,de+fr,1984-07-11
+vs/172.214,VS,172.214,not_in_force,not in force,de+fr,1997-12-17
+vs/172.240,VS,172.240,not_in_force,not in force,de+fr,2013-01-01
+vs/172.415,VS,172.415,not_in_force,not in force,de+fr,1990-01-01
+vs/172.5,VS,172.5,not_in_force,not in force,de+fr,2014-01-01
+vs/172.500,VS,172.500,not_in_force,not in force,de+fr,2010-01-20
+vs/172.510,VS,172.510,not_in_force,not in force,de+fr,2010-01-01
+vs/172.520,VS,172.520,not_in_force,not in force,de+fr,2013-12-31
+vs/173.10,VS,173.10,not_in_force,not in force,de+fr,1996-05-01
+vs/175.5,VS,175.5,not_in_force,not in force,de+fr,1864-09-01
+vs/176.2,VS,176.2,not_in_force,not in force,de+fr,2009-03-01
+vs/176.200,VS,176.200,not_in_force,not in force,de+fr,2017-07-07
+vs/178.102,VS,178.102,not_in_force,not in force,de+fr,2005-11-09
+vs/211.113,VS,211.113,not_in_force,not in force,de+fr,1984-03-28
+vs/211.601,VS,211.601,not_in_force,not in force,de+fr,1995-10-11
+vs/211.603,VS,211.603,not_in_force,not in force,de+fr,1912-09-17
+vs/211.604,VS,211.604,not_in_force,not in force,de+fr,1989-05-31
+vs/211.605,VS,211.605,not_in_force,not in force,de+fr,2006-07-01
+vs/211.606,VS,211.606,not_in_force,not in force,de+fr,1937-05-25
+vs/211.607,VS,211.607,not_in_force,not in force,de+fr,1923-07-05
+vs/211.612,VS,211.612,not_in_force,not in force,de+fr,2025-10-01
+vs/211.620,VS,211.620,not_in_force,not in force,de+fr,1998-03-24
+vs/211.621,VS,211.621,not_in_force,not in force,de+fr,1998-03-24
+vs/211.622,VS,211.622,not_in_force,not in force,de+fr,1998-03-24
+vs/211.623,VS,211.623,not_in_force,not in force,de+fr,1998-03-24
+vs/211.624,VS,211.624,not_in_force,not in force,de+fr,1998-03-24
+vs/235.1,VS,235.1,not_in_force,not in force,de+fr,1984-06-28
+vs/235.101,VS,235.101,not_in_force,not in force,de+fr,1986-02-26
+vs/274.1,VS,274.1,not_in_force,not in force (repealed 2011-01-01),de+fr,1976-11-08
+vs/276.1,VS,276.1,not_in_force,not in force (repealed 2011-01-01),de+fr,de=1977-03-10; fr=1978-11-15
+vs/276.2,VS,276.2,not_in_force,not in force,de+fr,1991-11-15
+vs/279.1,VS,279.1,not_in_force,not in force (repealed 2011-01-01),de+fr,1971-06-23
+vs/281.101,VS,281.101,not_in_force,not in force,de+fr,1996-11-15
+vs/281.9,VS,281.9,not_in_force,not in force (repealed 2025-01-01),de+fr,1973-05-23
+vs/311.100,VS,311.100,not_in_force,not in force,de+fr,1992-12-22
+vs/312.501,VS,312.501,not_in_force,not in force,de+fr,1995-04-12
+vs/331.100,VS,331.100,not_in_force,not in force,de+fr,1999-12-15
+vs/340.200,VS,340.200,not_in_force,not in force,de+fr,1993-12-10
+vs/340.201,VS,340.201,not_in_force,not in force (repealed 2007-01-01),de+fr,2003-10-27
+vs/340.202,VS,340.202,not_in_force,not in force (repealed 2007-01-01),de+fr,1989-04-24
+vs/340.205,VS,340.205,not_in_force,not in force (repealed 2008-12-26),de+fr,2003-10-27
+vs/340.210,VS,340.210,not_in_force,not in force,de+fr,1997-03-26
+vs/340.211,VS,340.211,not_in_force,not in force,de+fr,1997-04-09
+vs/340.212,VS,340.212,not_in_force,not in force,de+fr,1992-10-14
+vs/340.213,VS,340.213,not_in_force,not in force,de+fr,1999-08-18
+vs/351.71,VS,351.71,not_in_force,not in force (repealed 2011-01-01),de+fr,1993-11-11
+vs/400.108,VS,400.108,not_in_force,not in force,de+fr,2025-01-01
+vs/400.110,VS,400.110,not_in_force,not in force,de+fr,2024-08-01
+vs/405.101,VS,405.101,not_in_force,not in force,de+fr,2001-04-11
+vs/405.200,VS,405.200,not_in_force,not in force,de+fr,1963-06-20
+vs/405.301,VS,405.301,not_in_force,not in force,de+fr,1983-09-30
+vs/410.10,VS,410.10,not_in_force,not in force,de+fr,1973-04-18
+vs/411.108,VS,411.108,not_in_force,not in force,de+fr,1985-02-08
+vs/411.250,VS,411.250,not_in_force,not in force,de+fr,2012-12-19
+vs/411.301,VS,411.301,not_in_force,not in force,de+fr,1993-06-16
+vs/412.107,VS,412.107,not_in_force,not in force,de+fr,2017-04-01
+vs/412.112,VS,412.112,not_in_force,not in force,de+fr,2004-07-01
+vs/412.113,VS,412.113,not_in_force,not in force,de+fr,1997-03-01
+vs/413.107,VS,413.107,not_in_force,not in force,de+fr,2018-09-01
+vs/414.3,VS,414.3,not_in_force,not in force (repealed 2022-01-01),de+fr,2011-12-01
+vs/414.30,VS,414.30,not_in_force,not in force (repealed 2019-01-01),de+fr,2002-10-21
+vs/414.300,VS,414.300,not_in_force,not in force,de+fr,2025-08-01
+vs/414.310,VS,414.310,not_in_force,not in force,de+fr,2013-09-01
+vs/414.320,VS,414.320,not_in_force,not in force,de+fr,2017-07-01
+vs/414.72,VS,414.72,not_in_force,not in force (repealed 2013-01-01),de+fr,1998-05-13
+vs/414.73,VS,414.73,not_in_force,not in force,de+fr,1999-09-22
+vs/414.734,VS,414.734,not_in_force,not in force,de+fr,2011-09-19
+vs/414.735,VS,414.735,not_in_force,not in force,de+fr,2000-04-05
+vs/415.1,VS,415.1,not_in_force,not in force,de+fr,2025-01-01
+vs/415.100,VS,415.100,not_in_force,not in force,de+fr,2018-01-01
+vs/417.02,VS,417.02,not_in_force,not in force,de+fr,2000-06-26
+vs/417.020,VS,417.020,not_in_force,not in force,de+fr,2002-10-23
+vs/417.101,VS,417.101,not_in_force,not in force,de+fr,2006-09-20
+vs/417.104,VS,417.104,not_in_force,not in force,de+fr,2003-05-28
+vs/417.11,VS,417.11,not_in_force,not in force,de+fr,1988-03-25
+vs/417.110,VS,417.110,not_in_force,not in force,de+fr,2003-11-26
+vs/417.115,VS,417.115,not_in_force,not in force,de+fr,1988-12-14
+vs/417.120,VS,417.120,not_in_force,not in force,de+fr,1999-06-30
+vs/417.22,VS,417.22,not_in_force,not in force,de+fr,1989-01-25
+vs/417.23,VS,417.23,not_in_force,not in force,de+fr,1982-11-10
+vs/417.230,VS,417.230,not_in_force,not in force,de+fr,2004-07-07
+vs/417.235,VS,417.235,not_in_force,not in force,de+fr,1992-11-18
+vs/417.400,VS,417.400,not_in_force,not in force,de+fr,2011-01-01
+vs/417.401,VS,417.401,not_in_force,not in force,de+fr,2002-10-25
+vs/417.405,VS,417.405,not_in_force,not in force,de+fr,2007-01-01
+vs/419.102,VS,419.102,not_in_force,not in force,de+fr,2017-01-01
+vs/419.103,VS,419.103,not_in_force,not in force,de+fr,2011-09-01
+vs/419.108,VS,419.108,not_in_force,not in force,de+fr,2016-05-21
+vs/419.110,VS,419.110,not_in_force,not in force,de+fr,2011-04-20
+vs/419.2,VS,419.2,not_in_force,not in force (repealed 2013-01-01),de+fr,2001-09-12
+vs/419.20,VS,419.20,not_in_force,not in force,de+fr,2002-03-22
+vs/419.200,VS,419.200,not_in_force,not in force,de+fr,2022-12-30
+vs/419.201,VS,419.201,not_in_force,not in force,de+fr,2002-10-16
+vs/419.205,VS,419.205,not_in_force,not in force,de+fr,2007-02-07
+vs/419.4,VS,419.4,not_in_force,not in force (repealed 2013-01-01),de+fr,2003-02-06
+vs/420.100,VS,420.100,not_in_force,not in force,de+fr,2002-04-26
+vs/420.102,VS,420.102,not_in_force,not in force,de+fr,2002-06-28
+vs/440.101,VS,440.101,not_in_force,not in force,de+fr,1996-11-15
+vs/440.103,VS,440.103,not_in_force,not in force,de+fr,
+vs/440.106,VS,440.106,not_in_force,not in force,de+fr,1982-12-03
+vs/440.108,VS,440.108,not_in_force,not in force,de+fr,1991-01-01
+vs/440.2,VS,440.2,not_in_force,not in force,de+fr,1891-06-01
+vs/443.4,VS,443.4,not_in_force,not in force,de+fr,1963-05-17
+vs/504.100,VS,504.100,not_in_force,not in force,de+fr,1999-12-07
+vs/520.103,VS,520.103,not_in_force,not in force,de+fr,1984-01-18
+vs/550.102,VS,550.102,not_in_force,not in force,de+fr,2021-10-01
+vs/550.104,VS,550.104,not_in_force,not in force,de+fr,1997-04-16
+vs/550.113,VS,550.113,not_in_force,not in force,de+fr,2011-07-01
+vs/550.4,VS,550.4,not_in_force,not in force (repealed 2019-01-01),de+fr,2011-05-01
+vs/550.5,VS,550.5,not_in_force,not in force,de+fr,2015-04-01
+vs/611.20,VS,611.20,not_in_force,not in force,de+fr,2005-09-14
+vs/612.100,VS,612.100,not_in_force,not in force,de+fr,2014-12-16
+vs/612.500,VS,612.500,not_in_force,not in force,de+fr,2014-10-03
+vs/613.10,VS,613.10,not_in_force,not in force,de+fr,2003-09-04
+vs/616.200,VS,616.200,not_in_force,not in force,de+fr,2008-04-09
+vs/620.3,VS,620.3,not_in_force,not in force (repealed 2003-01-01),de+fr,1961-01-01
+vs/642.101,VS,642.101,not_in_force,not in force,de+fr,2000-03-31
+vs/642.102,VS,642.102,not_in_force,not in force,de+fr,2011-01-01
+vs/642.110,VS,642.110,not_in_force,not in force,de+fr,1997-01-01
+vs/643.100,VS,643.100,not_in_force,not in force,de+fr,1954-04-21
+vs/701.101,VS,701.101,not_in_force,not in force,de+fr,2012-01-01
+vs/701.106,VS,701.106,not_in_force,not in force,de+fr,1993-12-31
+vs/701.110,VS,701.110,not_in_force,not in force,de+fr,2006-03-08
+vs/702.101,VS,702.101,not_in_force,not in force,de+fr,2016-01-01
+vs/705.101,VS,705.101,not_in_force,not in force,de+fr,2018-01-01
+vs/710.2,VS,710.2,not_in_force,not in force,de+fr,1900-11-26
+vs/721.80,VS,721.80,not_in_force,not in force,de+fr,2012-09-13
+vs/725.102,VS,725.102,not_in_force,not in force,de+fr,1958-12-19
+vs/725.104,VS,725.104,not_in_force,not in force,de+fr,1965-09-03
+vs/725.105,VS,725.105,not_in_force,not in force,de+fr,2010-10-15
+vs/725.107,VS,725.107,not_in_force,not in force,de+fr,1996-01-01
+vs/725.108,VS,725.108,not_in_force,not in force,de+fr,2015-01-01
+vs/730.101,VS,730.101,not_in_force,not in force,de+fr,2010-01-01
+vs/730.200,VS,730.200,not_in_force,not in force,de+fr,2023-02-17
+vs/743.0,VS,743.0,not_in_force,not in force,de+fr,
+vs/743.010,VS,743.010,not_in_force,not in force,de+fr,2018-05-17
+vs/747.1,VS,747.1,not_in_force,not in force,de+fr,1924-11-19
+vs/800.001,VS,800.001,not_in_force,not in force,de+fr,2019-08-01
+vs/800.103,VS,800.103,not_in_force,not in force,de+fr,2017-01-01
+vs/800.11,VS,800.11,not_in_force,not in force,de+fr,2006-12-20
+vs/800.12,VS,800.12,not_in_force,not in force,de+fr,2006-10-12
+vs/800.17,VS,800.17,not_in_force,not in force,de+fr,2003-11-21
+vs/800.18,VS,800.18,not_in_force,not in force,de+fr,2007-05-30
+vs/800.19,VS,800.19,not_in_force,not in force,de+fr,2011-12-15
+vs/801.10,VS,801.10,not_in_force,not in force,de+fr,1997-03-26
+vs/805.100,VS,805.100,not_in_force,not in force,de+fr,2018-01-01
+vs/805.101,VS,805.101,not_in_force,not in force,de+fr,2010-12-07
+vs/805.102,VS,805.102,not_in_force,not in force,de+fr,2010-12-07
+vs/810.11,VS,810.11,not_in_force,not in force,de+fr,2003-11-12
+vs/811.10,VS,811.10,not_in_force,not in force,de+fr,1996-11-20
+vs/811.11,VS,811.11,not_in_force,not in force,de+fr,1996-11-20
+vs/811.12,VS,811.12,not_in_force,not in force,de+fr,1968-01-09
+vs/811.70,VS,811.70,not_in_force,not in force,de+fr,1967-03-30
+vs/812.10,VS,812.10,not_in_force,not in force,de+fr,2015-10-01
+vs/812.20,VS,812.20,not_in_force,not in force,de+fr,1996-11-20
+vs/814.2,VS,814.2,not_in_force,not in force,de+fr,1978-11-16
+vs/814.202,VS,814.202,not_in_force,not in force,de+fr,1972-02-03
+vs/814.203,VS,814.203,not_in_force,not in force,de+fr,1964-04-02
+vs/814.204,VS,814.204,not_in_force,not in force,de+fr,1976-09-15
+vs/817.104,VS,817.104,not_in_force,not in force,de+fr,1978-03-02
+vs/818.15,VS,818.15,not_in_force,not in force,de+fr,1950-11-18
+vs/818.150,VS,818.150,not_in_force,not in force,de+fr,1951-03-15
+vs/818.300,VS,818.300,not_in_force,not in force,de+fr,2018-01-01
+vs/818.301,VS,818.301,not_in_force,not in force,de+fr,1969-03-12
+vs/818.500,VS,818.500,not_in_force,not in force,de+fr,2020-10-01
+vs/818.502,VS,818.502,not_in_force,not in force,de+fr,2021-06-26
+vs/822.101,VS,822.101,not_in_force,not in force,de+fr,1973-07-25
+vs/822.102,VS,822.102,not_in_force,not in force,de+fr,1968-12-31
+vs/822.15,VS,822.15,not_in_force,not in force,de+fr,2003-03-06
+vs/822.151,VS,822.151,not_in_force,not in force,de+fr,2004-04-07
+vs/822.3,VS,822.3,not_in_force,not in force,de+fr,1985-11-15
+vs/823.150,VS,823.150,not_in_force,not in force,de+fr,2010-11-03
+vs/823.210,VS,823.210,not_in_force,not in force,de+fr,1982-04-21
+vs/823.33,VS,823.33,not_in_force,not in force,de+fr,1989-01-01
+vs/823.330,VS,823.330,not_in_force,not in force,de+fr,1989-11-29
+vs/831.1,VS,831.1,missing_language,missing language file: fr,de,2011-01-01
+vs/831.103,VS,831.103,missing_language,missing language file: fr,de,2001-01-01
+vs/831.2,VS,831.2,missing_language,missing language file: fr,de,2011-01-01
+vs/831.3,VS,831.3,missing_language,missing language file: fr,de,2021-01-01
+vs/831.300,VS,831.300,missing_language,missing language file: fr,de,2022-01-01
+vs/831.305,VS,831.305,missing_language,missing language file: fr,de,2021-01-01
+vs/831.4,VS,831.4,missing_language,missing language file: fr,de,2012-01-01
+vs/832.001,VS,832.001,missing_language,missing language file: fr,de,2025-05-01
+vs/832.1,VS,832.1,missing_language,missing language file: fr,de,2020-01-01
+vs/832.100,VS,832.100,missing_language,missing language file: fr,de,2011-01-01
+vs/832.101,VS,832.101,missing_language,missing language file: fr,de,2001-01-01
+vs/832.102,VS,832.102,missing_language,missing language file: fr,de,1999-01-01
+vs/832.105,VS,832.105,missing_language,missing language file: fr,de,2023-01-01
+vs/832.106,VS,832.106,missing_language,missing language file: fr,de,1994-03-02
+vs/832.110,VS,832.110,missing_language,missing language file: fr,de,2017-01-01
+vs/832.310,VS,832.310,missing_language,missing language file: fr,de,1936-08-25
+vs/836.2,VS,836.2,not_in_force,not in force,de+fr,1949-05-20
+vs/836.200,VS,836.200,not_in_force,not in force,de+fr,1949-11-08
+vs/836.201,VS,836.201,not_in_force,not in force,de+fr,1992-09-16
+vs/836.202,VS,836.202,not_in_force,not in force,de+fr,2001-10-31
+vs/836.300,VS,836.300,not_in_force,not in force,de+fr,2008-09-26
+vs/837.102,VS,837.102,not_in_force,not in force,de+fr,1996-05-22
+vs/837.103,VS,837.103,not_in_force,not in force,de+fr,1997-11-19
+vs/837.105,VS,837.105,not_in_force,not in force,de+fr,1997-04-09
+vs/837.106,VS,837.106,not_in_force,not in force,de+fr,2000-09-13
+vs/837.107,VS,837.107,not_in_force,not in force,de+fr,2017-01-01
+vs/850.11,VS,850.11,not_in_force,not in force,de+fr,2000-03-15
+vs/850.601,VS,850.601,not_in_force,not in force,de+fr,1994-01-01
+vs/850.910,VS,850.910,not_in_force,not in force,de+fr,2018-11-23
+vs/900.100,VS,900.100,not_in_force,not in force,de+fr,1998-09-02
+vs/901.101,VS,901.101,not_in_force,not in force,de+fr,2015-06-10
+vs/913.100,VS,913.100,not_in_force,not in force,de+fr,1996-10-02
+vs/913.106,VS,913.106,not_in_force,not in force,de+fr,1978-05-03
+vs/913.107,VS,913.107,not_in_force,not in force,de+fr,1997-03-05
+vs/915.100,VS,915.100,not_in_force,not in force,de+fr,1983-05-18
+vs/915.101,VS,915.101,not_in_force,not in force,de+fr,1994-12-07
+vs/915.102,VS,915.102,not_in_force,not in force,de+fr,1983-05-18
+vs/916.100,VS,916.100,not_in_force,not in force,de+fr,1996-10-02
+vs/916.110,VS,916.110,not_in_force,not in force,de+fr,1939-03-17
+vs/916.130,VS,916.130,not_in_force,not in force,de+fr,2005-12-07
+vs/916.140,VS,916.140,not_in_force,not in force,de+fr,1980-10-03
+vs/916.373,VS,916.373,not_in_force,not in force,de+fr,1969-01-08
+vs/916.400,VS,916.400,not_in_force,not in force,de+fr,2017-01-01
+vs/916.401,VS,916.401,not_in_force,not in force,de+fr,1983-11-09
+vs/916.402,VS,916.402,not_in_force,not in force,de+fr,1989-03-15
+vs/916.406,VS,916.406,not_in_force,not in force,de+fr,2015-04-27
+vs/916.407,VS,916.407,not_in_force,not in force,de+fr,1987-05-12
+vs/916.471,VS,916.471,not_in_force,not in force,de+fr,2003-03-18
+vs/916.6,VS,916.6,not_in_force,not in force,de+fr,1995-11-13
+vs/917.100,VS,917.100,not_in_force,not in force,de+fr,1955-12-02
+vs/921.101,VS,921.101,not_in_force,not in force,de+fr,1999-04-28
+vs/921.105,VS,921.105,not_in_force,not in force,de+fr,1973-10-03
+vs/921.106,VS,921.106,not_in_force,not in force,de+fr,1943-11-26
+vs/923.901,VS,923.901,not_in_force,not in force,de+fr,de=; fr=1980-11-20
+vs/930.101,VS,930.101,not_in_force,not in force,de+fr,1991-07-03
+vs/930.102,VS,930.102,not_in_force,not in force,de+fr,1998-12-16
+vs/930.104,VS,930.104,not_in_force,not in force,de+fr,1981-11-25
+vs/930.106,VS,930.106,not_in_force,not in force,de+fr,1950-12-23
+vs/935.104,VS,935.104,not_in_force,not in force,de+fr,1997-08-27
+vs/935.105,VS,935.105,not_in_force,not in force,de+fr,1996-06-26
+vs/935.5,VS,935.5,not_in_force,not in force,de+fr,2001-07-01
+vs/935.500,VS,935.500,not_in_force,not in force,de+fr,1990-08-22
+vs/935.501,VS,935.501,not_in_force,not in force,de+fr,1937-10-01
+vs/935.51,VS,935.51,not_in_force,not in force (repealed 2021-01-01),de+fr,2006-07-01
+vs/935.52,VS,935.52,not_in_force,not in force,de+fr,2001-04-01
+vs/935.702,VS,935.702,not_in_force,not in force,de+fr,1992-06-10

@@ -9,8 +9,8 @@ contain words like "extern"). Fails on any of:
     native code run by the compiler instead of the kernel);
   - implemented_by, extern, unsafe, opaque, partial (escape hatches that skip checking);
   - `set_option` other than maxRecDepth / maxHeartbeats, and skipKernelTC (kernel bypass);
-  - in ChLaw/C/*.lean and ChLaw/Index.lean: any `theorem`, `lemma` or `example` that is not one line
-    ending `:= by decide +kernel`. `lemma` and `example` are not allowed there at all.
+  - in ChLaw/C/*.lean, ChLaw/Cantons/C/*.lean and ChLaw/Index.lean: any `theorem`, `lemma` or `example` that
+    is not one line ending `:= by decide +kernel`. `lemma` and `example` are not allowed there at all.
 Also scans lakefile.toml for skipKernelTC. `noncomputable` (ChLaw/Basic.lean) is allowed.
 """
 import argparse, os, re, sys
@@ -64,6 +64,12 @@ def code_only(src):
     return "".join(out)
 
 
+def is_check_module(rel):
+    """Generated check modules: the federal ChLaw/C/*.lean, the cantonal ChLaw/Cantons/C/*.lean, ChLaw/Index.lean."""
+    rel = rel.replace(os.sep, "/")
+    return rel.startswith(("ChLaw/C/", "ChLaw/Cantons/C/")) or rel == "ChLaw/Index.lean"
+
+
 def lean_files(root):
     files = [os.path.join(root, "ChLaw.lean")]
     for d, _, names in os.walk(os.path.join(root, "ChLaw")):
@@ -79,7 +85,7 @@ def main():
     files = lean_files(root)
     if not files:
         sys.exit(f"no Lean files under {root}")
-    bad, theorems = [], 0
+    bad, theorems, cantonal = [], 0, 0
     for p in files:
         rel = os.path.relpath(p, root)
         raw = open(p, encoding="utf-8").read()
@@ -92,7 +98,7 @@ def main():
             if m.group(1) not in ALLOWED_OPTIONS:
                 ln = code.count("\n", 0, m.start()) + 1
                 bad.append(f"{rel}:{ln}: `set_option {m.group(1)}` is not allowed")
-        if os.sep + "C" + os.sep in p or p.endswith(os.sep + "Index.lean"):
+        if is_check_module(rel):
             for ln, line in enumerate(code.split("\n"), 1):
                 if DECL_IN_C.match(line):
                     kw = DECL_IN_C.match(line).group(1)
@@ -100,6 +106,7 @@ def main():
                         bad.append(f"{rel}:{ln}: `{kw}` is not allowed in generated check modules")
                     else:
                         theorems += 1
+                        cantonal += rel.replace(os.sep, "/").startswith("ChLaw/Cantons/C/")
                         if not line.rstrip().endswith(ONE_LINE_THEOREM):
                             bad.append(f"{rel}:{ln}: theorem not one line ending `{ONE_LINE_THEOREM}`")
     lake = os.path.join(root, "lakefile.toml")
@@ -111,7 +118,8 @@ def main():
         print("\n".join(bad[:50]))
         print(f"{len(bad)} problem(s)")
         sys.exit(1)
-    print(f"ok: {len(files)} Lean files, {theorems:,} theorems in check modules, all proved `by decide +kernel`; "
+    extra = f" ({cantonal:,} of them in ChLaw/Cantons/C)" if cantonal else ""
+    print(f"ok: {len(files)} Lean files, {theorems:,} theorems in check modules{extra}, all proved `by decide +kernel`; "
           "no sorry/admit/native_decide/axiom/implemented_by/extern/unsafe/opaque/partial")
 
 

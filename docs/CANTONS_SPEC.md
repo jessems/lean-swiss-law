@@ -82,19 +82,27 @@ headline = body, html, designation keys, kernel-checked AND `corroborated`; `con
 (`class` = missing | repealed_live; `ctx` as text; `act_class` = html | pdf; `group` = the kept-apart
 group or `candidate` before corroboration). One row per kernel-checked entry, sorted by actid, src, dst, class, eid.
 
-### 4.2 Second reader (`tools/parse_md_arfa.py`, `tools/corroborate_cantons.py`)
-Output `.cache/cantons/arfa/<ct>/<slug>/<lang>.json`: `{"actid","lang","version_date","source","sha256",
-"keys": {eid: {"kind", "live": true|false|null}}, "anomalies": [...]}` with eids in the SAME key scheme as the
-primary parser (`art_<n>`, `art_<n>/para_<m>`, `.../let_<x>` where reliable). `live` null = not determinable.
-`results/cantons/corroboration.csv` adds to each findings row: `arfa_status` = corroborated | contradicted |
-not_comparable, `arfa_reason` (act_missing | lang_missing | version_differs | arfa_newer | arfa_older |
-key_absent_both | live_unknown | ok). Rules: compare only when the act and both languages exist in the second
-source and its `version_date` equals the primary `version` in both languages. `missing` (src has key, dst lacks):
-corroborated iff arfa src has the key and arfa dst lacks it; contradicted iff arfa dst has the key; else
-not_comparable. `repealed_live` (stub in src, live in dst): corroborated iff arfa has the key in both with
-live false in src and true in dst; contradicted iff both present with determinable live and not (false, true);
-else not_comparable. Version drift per act and canton: `results/cantons/version_drift.csv`.
-
+### 4.2 Second reader (`tools/parse_md_canton.py`, `tools/corroborate_cantons.py`)
+Input: the second reader's parsed JSON `.cache/cantons/parsed/<ct>/<slug>/<lang>.json` (section 2: `version`, nodes with
+`eid`, `live`, `rule`; the same key scheme as the primary parser). `live` is null = not determinable for a node with
+live false and `rule` `blank` or `blank_note` (weak evidence). Acts are mapped by canton + number (both plans carry them).
+`results/cantons/corroboration.csv` adds to each findings row `second_status` = corroborated | contradicted |
+not_comparable and `second_reason` (act_missing | lang_missing | version_differs | arfa_newer | arfa_older |
+key_absent_both | key_absent_one | live_unknown | ok). The columns were called `arfa_status` / `arfa_reason` in the
+older text of this section; after the swap of the sources the second reader is swisslaw-git, so they are named
+`second_status` / `second_reason`. In the reason values `arfa_newer` / `arfa_older` "arfa" is the primary: the primary's
+`version_date` is newer / older than the second reader's `version` (the primary is the fresher snapshot);
+`version_differs` is a difference whose direction is not determinable (a version is null, or one language is newer and the
+other older). `key_absent_one` (new value): `repealed_live` finding whose eid is in one language of the second reader only.
+Rules: compare only when the act and both languages exist in the second reader and its `version` equals the primary
+`version_date` in both languages. `missing` (src has key, dst lacks): corroborated iff the second reader has the key in
+src and lacks it in dst; contradicted iff it has the key in dst; else not_comparable. `repealed_live` (stub in src,
+live in dst): corroborated iff the second reader has the key in both with live false in src and true in dst;
+contradicted iff both present with determinable live and not (false, true); else not_comparable. Version drift per act
+and canton: `results/cantons/version_drift.csv` (+ `version_drift_summary.json`: per canton the acts in both sources by
+relation equal | primary_newer | second_newer | mixed | unknown, and the acts present in one source only).
+Romansh (second reader only, never Lean): `tools/romansh_report.py` -> `results/cantons/romansh_single_rendering.csv`,
+`romansh_summary.json`, "single rendering (swisslaw-git), unverified candidates".
 
 ## 5. Parser rules
 Authoritative description of `tools/parse_md_canton.py` (plan: `tools/canton_plan.py`). Every rule below is a
