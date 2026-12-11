@@ -288,7 +288,18 @@ export async function renderCantonsView(root, ctx) {
       <section class="section-block">${romanshCard}</section>
     </div>`;
 
-  renderCantonMap(root.querySelector("#cantons-page-map"), mapData, cs, t, lang, { showOverviewLink: false });
+  // The interactive map (same component as the landing page), opened on the numbering view,
+  // which covers every canton that can be checked, not only the four multilingual ones.
+  const mapEl = root.querySelector("#cantons-page-map");
+  try {
+    const [mod, langMap] = await Promise.all([import("./exploremap.js"), ctx.loadLanguageMap()]);
+    const consistency = await mod.loadConsistency();
+    if (document.body.contains(mapEl)) {
+      mod.renderExploreMap(mapEl, { cantonMap: mapData, langMap, cantonSummary: cs, consistency, t, lang, initialMode: "numbering" });
+    }
+  } catch {
+    renderCantonMap(mapEl, mapData, cs, t, lang, { showOverviewLink: false });
+  }
 }
 
 // ---------------------------------------------------------------------------

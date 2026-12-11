@@ -23,6 +23,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Stamp asset versions (cache busting)
+        # GitHub Pages serves files with max-age=600 and the site loads plain ES modules, so a
+        # browser could mix old and new files for ten minutes after a deploy. Every module import,
+        # the stylesheet, the entry script and the JSON requests get ?v=<commit>.
+        run: |
+          V="${GITHUB_SHA::12}"
+          sed -i -E "s#(src=\"\./assets/[A-Za-z0-9_]+\.js)\"#\1?v=$V\"#; s#(href=\"\./assets/[A-Za-z0-9_]+\.css)\"#\1?v=$V\"#" site/index.html site/404.html
+          sed -i -E "s#(from \"\./[A-Za-z0-9_]+\.js)\"#\1?v=$V\"#g; s#(import\(\"\./[A-Za-z0-9_]+\.js)\"\)#\1?v=$V\")#g" site/assets/*.js
+          sed -i -E "s#^const ASSET_VERSION = \"dev\";#const ASSET_VERSION = \"$V\";#" site/assets/*.js
+          grep -c "?v=$V" site/index.html site/assets/*.js
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact

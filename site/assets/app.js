@@ -28,9 +28,14 @@ const STORAGE_THEME = "lsl_ui_theme";
 
 const cache = new Map();
 
+// Replaced by the commit id when the site is deployed (.github/workflows/pages.yml), so a new
+// deploy never mixes with files a browser still holds from the previous one.
+const ASSET_VERSION = "dev";
+
 async function fetchJson(relPath) {
   if (cache.has(relPath)) return cache.get(relPath);
-  const p = fetch(relPath).then((res) => {
+  const url = ASSET_VERSION === "dev" ? relPath : `${relPath}${relPath.includes("?") ? "&" : "?"}v=${ASSET_VERSION}`;
+  const p = fetch(url).then((res) => {
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${relPath}`);
     return res.json();
   });

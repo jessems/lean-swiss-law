@@ -299,6 +299,9 @@ function renderHeroDiagram(fig, exList, t, lang, navigate) {
   }
 }
 
+// Replaced by the commit id at deploy time (see app.js)
+const ASSET_VERSION = "dev";
+
 export async function renderHomeView(root, ctx) {
   const { summary, examples, t, lang, navigate, loadCorpusMap, loadLanguageMap, loadCantonMap, loadCantonSummary } = ctx;
   const f = summary.funnel;
@@ -548,7 +551,7 @@ export async function renderHomeView(root, ctx) {
       try {
         const [mod, cantonMap, cantonSummary, langMap, consistency] = await Promise.all([
           import("./exploremap.js"), loadCantonMap(), loadCantonSummary(), loadLanguageMap(),
-          fetch("./data/cantons/consistency.json").then((r) => (r.ok ? r.json() : null)).catch(() => null),
+          fetch(ASSET_VERSION === "dev" ? "./data/cantons/consistency.json" : `./data/cantons/consistency.json?v=${ASSET_VERSION}`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
         ]);
         if (document.body.contains(xmapEl)) {
           mod.renderExploreMap(xmapEl, { cantonMap, langMap, cantonSummary, consistency, t, lang });

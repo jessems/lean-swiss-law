@@ -23,7 +23,16 @@ const CHECKED = ["BE", "FR", "VS", "GR"];
 const NOT_IN_SECOND_READER = ["SZ", "TI"];
 const SVGNS = "http://www.w3.org/2000/svg";
 
-export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, consistency, t, lang }) {
+// Replaced by the commit id at deploy time (see app.js)
+const ASSET_VERSION = "dev";
+
+/** site/data/cantons/consistency.json (numbering view), or null if absent. */
+export function loadConsistency() {
+  const url = ASSET_VERSION === "dev" ? "./data/cantons/consistency.json" : `./data/cantons/consistency.json?v=${ASSET_VERSION}`;
+  return fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+}
+
+export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, consistency, t, lang, initialMode = "coverage" }) {
   const W = cantonMap.width;
   const H = cantonMap.height;
   const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -266,7 +275,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
         <h3>${escHtml(t("xmap_num_intro_title"))}</h3>
         <p class="muted">${escHtml(t("xmap_num_intro"))}</p>
         <dl class="xmap-stats">
-          ${stat(t("xmap_num_stat_cantons"), `${checked.length} / 26`)}
+          ${stat(t("xmap_num_stat_cantons"), `${Object.values(cons).filter((c) => c.status === "checked").length} / 26`)}
           ${stat(t("xmap_num_stat_acts"), fmtNum(checked.reduce((a, c) => a + c.acts_checked, 0), lang))}
           ${stat(t("xmap_num_stat_gap_acts"), fmtNum(checked.reduce((a, c) => a + c.acts_with_article_gap, 0), lang), true)}
         </dl>
@@ -489,6 +498,5 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
   });
 
   applyView(view);
-  setMode("coverage");
-  renderPanel();
+  setMode(consistency || initialMode !== "numbering" ? initialMode : "coverage");
 }
