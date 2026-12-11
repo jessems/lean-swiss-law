@@ -120,10 +120,10 @@ Every number in this section is filled in by `tools/render_cantons.py` from [`re
 
 | Canton | Languages compared | Acts in the primary | Not in force | Acts compared (structured / PDF-derived) | Compared provisions | Kernel-checked differences, all classes | Candidates (body, structured, designation keys) | Corroborated by the second reader | Headline | Headline per 1,000 provisions |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bern (BE) | de–fr | 1,088 | 368 | 629 / 0 | 76,098 | 18 | 2 | 0 | 0 | 0.00 |
-| Fribourg (FR) | de–fr | 1,598 | 799 | 707 / 64 | 71,599 | 234 | 0 | 0 | 0 | 0.00 |
-| Valais (VS) | de–fr | 916 | 236 | 664 / 0 | 76,887 | 0 | 0 | 0 | 0 | 0.00 |
-| Graubünden (GR) | de–it | 669 | 258 | 361 / 24 | 37,543 | 26 | 0 | 0 | 0 | 0.00 |
+| Bern (BE) | de–fr | 1,088 | 368 | 629 / 0 | 76,225 | 18 | 2 | 0 | 0 | 0.00 |
+| Fribourg (FR) | de–fr | 1,598 | 799 | 707 / 64 | 71,603 | 234 | 0 | 0 | 0 | 0.00 |
+| Valais (VS) | de–fr | 916 | 236 | 664 / 0 | 76,889 | 0 | 0 | 0 | 0 | 0.00 |
+| Graubünden (GR) | de–it | 669 | 258 | 361 / 24 | 38,298 | 26 | 0 | 0 | 0 | 0.00 |
 
 - **What was compared.** Per act, the kernel proves the exact list of differences between the language versions (`crossL` in [`ChLaw/Cantons/Basic.lean`](ChLaw/Cantons/Basic.lean), specified for all inputs in [`ChLaw/Cantons/Correct.lean`](ChLaw/Cantons/Correct.lean), which also proves that on de, fr, it it is the federal comparison). In all, 2,449 acts were checked, the build is green, and 278 differences were listed in all classes together.
 - **Headline.** The headline counts a difference only if all of these hold: it is in the body; it comes from an act whose text came from the canton's structured data in every language; its keys come from designations; it is not in an act with conflicting duplicate identifiers; and the second rendering, [jonashertner/swisslaw-git](https://github.com/jonashertner/swisslaw-git) (snapshot of 2026-10-27), shows the same difference when it holds the same version of the act. The headline is **0** in all four cantons.
@@ -141,7 +141,11 @@ Every number in this section is filled in by `tools/render_cantons.py` from [`re
 
 ### Precision (AI council)
 
-Council precision has not been measured.
+| Class | In class | Judged | Real | Artefact | Legitimate | Cannot tell | Split | Precision | 95 % interval | Published as |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Bern, structured acts (all findings, all kept apart) | 18 | 18 | 1 | 17 | 0 | 0 | 0 | 5.6 % | 1.0–25.8 % | kept apart (no class member in the headline) |
+| Fribourg, PDF-derived acts (kept apart) | 234 | 30 | 21 | 8 | 0 | 1 | 0 | 70.0 % | 52.1–83.3 % | kept apart (PDF-derived, never headline) |
+| Graubünden, PDF-derived acts (kept apart) | 26 | 26 | 13 | 8 | 0 | 5 | 0 | 50.0 % | 32.1–67.9 % | kept apart (PDF-derived, never headline) |
 
 Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted blind on Markdown excerpts in each language; the majority counts. "Real" means the two Markdown renderings differ as reported. That is a fact about the renderings: it says nothing about the official text, which only the portal check above speaks to. A class is published as findings only at 90 % or more. None of the cantonal classes is published as findings; they are unverified candidates or kept apart.
 

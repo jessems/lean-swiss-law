@@ -153,7 +153,37 @@ def agreement_table(src):
     return "\n".join(rows)
 
 
-PARTIALS = {"canton_table": canton_table, "council_table": council_table, "drift_table": drift_table,
+def groups_table(src):
+    labels = {"candidate": "candidate (body, structured, designation keys)", "act_pdf": "PDF-derived act",
+              "dup_conflict": "act with conflicting duplicate identifiers", "ctx_transitional_final": "transitional/final provisions",
+              "ctx_amending": "amending provisions", "ctx_annex": "annex", "ctx_preamble": "preamble",
+              "range_or_positional": "ranges / positional identifiers"}
+    rows = ["| Canton | Group | missing | repealed_live |", "|---|---|---:|---:|"]
+    for c in CANTONS:
+        k = src["counts"]["cantons"][c]
+        bg = k["findings"]["by_class_group"]
+        groups = sorted(set(bg.get("missing", {})) | set(bg.get("repealed_live", {})))
+        st = k.get("corroboration", {}).get("status_all") or {}
+        if not groups:
+            rows.append(f"| {NAMES[c]} | (none) | 0 | 0 |")
+        for gname in groups:
+            rows.append(f"| {NAMES[c]} | {labels.get(gname, gname)} | {bg.get('missing', {}).get(gname, 0):,} | {bg.get('repealed_live', {}).get(gname, 0):,} |")
+    return "\n".join(rows)
+
+
+def second_table(src):
+    import csv
+    from collections import Counter
+    c = Counter()
+    for r in csv.DictReader(open(R / "corroboration.csv")):
+        c[(r["canton"], r["second_status"])] += 1
+    rows = ["| Canton | Corroborated | Contradicted (renderings disagree) | Not comparable |", "|---|---:|---:|---:|"]
+    for k in CANTONS:
+        rows.append(f"| {NAMES[k]} | {c[(k, 'corroborated')]} | {c[(k, 'contradicted')]} | {c[(k, 'not_comparable')]} |")
+    return "\n".join(rows)
+
+
+PARTIALS = {"second_table": second_table, "groups_table": groups_table, "canton_table": canton_table, "council_table": council_table, "drift_table": drift_table,
             "portal_table": portal_table, "agreement_table": agreement_table}
 
 

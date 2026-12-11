@@ -37,7 +37,13 @@ Built and checked:
 
 {{> canton_table}}
 
-Kept apart (never headline), per canton: see `results/counts_cantons.json` → `findings.by_class_group`. Second reader on all findings: see `corroboration.status`.
+All kernel-checked differences by group (everything except `candidate` is kept apart; a candidate enters the headline only when the second reader corroborates it):
+
+{{> groups_table}}
+
+The second reader on all {{derived.findings_total}} differences (reasons per row in `results/cantons/corroboration.csv`; for the PDF-derived acts of Fribourg and Graubünden the versions mostly differ between the two renderings, or the act is missing there):
+
+{{> second_table}}
 
 ### Official portals
 
@@ -48,6 +54,8 @@ The portal confirmation rate of the headline cannot be computed: the headline is
 ### Council precision
 
 {{> council_table}}
+
+"Real" means the two Markdown renderings differ as reported. On the PDF-derived classes the seats split: Gemini 4 Carbon and Grok 4.7 Fast voted "real" where a paragraph number is missing from one PDF-derived text, while Claude Sonnet 5.5 voted "artefact" because the provision itself is present in both languages. The orchestrator read items 30, 31, 45 and 60 and agrees with "artefact" (the paragraph is present without its number). These classes are kept apart whatever the vote. Grok's votes match Carbon's on 71 of 74 items, but its reasons are worded independently.
 
 ### Version drift
 
