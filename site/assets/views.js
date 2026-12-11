@@ -1,11 +1,15 @@
 // All dashboard page renderers and reusable 3-column provision comparison component.
 
 import {
+  authorityAbbr,
+  authorityName,
   buildHash,
   compareSr,
   escHtml,
   filterHeadlineFindings,
   filterKeptApartRows,
+  foldText,
+  searchAuthorities,
   sortRows,
   toCsv,
 } from "./state.js";
@@ -563,18 +567,24 @@ export async function renderBrowseView(root, ctx, params) {
 // 3. Findings Explorer View (#/findings)
 // ---------------------------------------------------------------------------
 export async function renderFindingsView(root, ctx, params) {
-  const { summary, t, lang, navigate, loadHeadlineFindings, loadKeptApartChapter } = ctx;
+  const { summary, t, lang, navigate, loadHeadlineFindings, loadKeptApartChapter, loadAuthoritiesIndex } = ctx;
   const scope = params.scope === "kept_apart" ? "kept_apart" : "headline";
   const cls = params.class || "";
   const pair = params.pair || "";
   const odd = params.odd || "";
   const sr1 = params.sr1 || (scope === "kept_apart" ? "1" : "");
   const ctxFilter = params.ctx || "";
+  const auth = params.auth || "";
   const q = params.q || "";
   const sortKey = params.sort || "sr";
   const sortDir = params.dir === "desc" ? "desc" : "asc";
   const page = Math.max(1, parseInt(params.page || "1", 10) || 1);
   const pageSize = 50;
+
+  let authIndex = { institutions: [] };
+  try {
+    authIndex = await loadAuthoritiesIndex();
+  } catch {}
 
   function updateFilters(patch) {
     const merged = {
@@ -584,6 +594,7 @@ export async function renderFindingsView(root, ctx, params) {
       odd,
       sr1,
       ctx: ctxFilter,
+      auth,
       q,
       sort: sortKey === "sr" ? "" : sortKey,
       dir: sortDir === "asc" ? "" : sortDir,
@@ -598,6 +609,21 @@ export async function renderFindingsView(root, ctx, params) {
   const chapterOpts = summary.chapters
     .map((c) => `<option value="${c.sr1}" ${sr1 === c.sr1 ? "selected" : ""}>SR ${c.sr1} · ${escHtml(srChapterName(c.sr1, lang))}</option>`)
     .join("");
+
+  const sortedInsts = (authIndex.institutions || []).slice().sort((a, b) => {
+    const na = authorityName(a, lang).toLowerCase();
+    const nb = authorityName(b, lang).toLowerCase();
+    return na < nb ? -1 : na > nb ? 1 : 0;
+  });
+  const authOpts = [
+    `<option value="">${escHtml(t("flt_all"))}</option>`,
+    `<option value="none" ${auth === "none" ? "selected" : ""}>${escHtml(t("auth_none_name"))}</option>`,
+    ...sortedInsts.map((inst) => {
+      const abbr = authorityAbbr(inst, lang);
+      const label = `${authorityName(inst, lang)}${abbr ? ` (${abbr})` : ""}`;
+      return `<option value="${escHtml(inst.id)}" ${auth === inst.id ? "selected" : ""}>${escHtml(label)}</option>`;
+    }),
+  ].join("");
 
   const ctxOpts =
     scope === "headline"
@@ -658,6 +684,10 @@ export async function renderFindingsView(root, ctx, params) {
             ${chapterOpts}
           </select>
         </div>
+        <div class="filter-field" style="max-width:17rem">
+          <label for="f-auth">${escHtml(t("flt_authority"))}</label>
+          <select id="f-auth">${authOpts}</select>
+        </div>
         <div class="filter-field">
           <label for="f-ctx">${escHtml(t("flt_ctx"))}</label>
           <select id="f-ctx">${ctxOpts}</select>
@@ -683,7 +713,7 @@ export async function renderFindingsView(root, ctx, params) {
   root.querySelectorAll(".tab-btn").forEach((b) => {
     b.addEventListener("click", () => {
       const nextScope = b.dataset.scope;
-      navigate(buildHash("/findings", nextScope === "kept_apart" ? { scope: "kept_apart", sr1: "1" } : {}));
+      navigate(buildHash("/findings", nextScope === "kept_apart" ? { scope: "kept_apart", sr1: "1", auth } : { auth }));
     });
   });
 
@@ -692,6 +722,7 @@ export async function renderFindingsView(root, ctx, params) {
   const oddEl = root.querySelector("#f-odd");
   if (oddEl) oddEl.addEventListener("change", (e) => updateFilters({ odd: e.target.value }));
   root.querySelector("#f-sr1").addEventListener("change", (e) => updateFilters({ sr1: e.target.value }));
+  root.querySelector("#f-auth").addEventListener("change", (e) => updateFilters({ auth: e.target.value }));
   root.querySelector("#f-ctx").addEventListener("change", (e) => updateFilters({ ctx: e.target.value }));
   let qTimer = null;
   root.querySelector("#f-q").addEventListener("input", (e) => {
@@ -712,7 +743,7 @@ export async function renderFindingsView(root, ctx, params) {
   if (scope === "headline") {
     const data = await loadHeadlineFindings();
     if (!document.body.contains(mount)) return;
-    let filtered = filterHeadlineFindings(data.rows, { cls, pair, odd, sr1, ctx: ctxFilter, q });
+    let filtered = filterHeadlineFindings(data.rows, { cls, pair, odd, sr1, ctx: ctxFilter, auth, q });
     const sortCols = { sr: [2, true, false], cls: [4, false, false], pair: [5, false, false], odd: [7, false, false], eid: [9, false, false], kind: [10, false, false] };
     const [ci, isSr, isNum] = sortCols[sortKey] || sortCols.sr;
     filtered = sortRows(filtered, ci, sortDir, isSr, isNum);
@@ -726,7 +757,7 @@ export async function renderFindingsView(root, ctx, params) {
 
     function sHref(k) {
       const nd = sortKey === k && sortDir === "asc" ? "desc" : "asc";
-      return buildHash("/findings", { class: cls, pair, odd, sr1, ctx: ctxFilter, q, sort: k, dir: nd });
+      return buildHash("/findings", { class: cls, pair, odd, sr1, ctx: ctxFilter, auth, q, sort: k, dir: nd });
     }
     function sArr(k) {
       return sortKey === k ? (sortDir === "asc" ? " ▲" : " ▼") : "";
@@ -781,8 +812,8 @@ export async function renderFindingsView(root, ctx, params) {
     mount.querySelector("#pg-next").addEventListener("click", () => updateFilters({ page: String(curPage + 1) }));
 
     csvBtn.onclick = () => {
-      const hdr = ["finding_id", "actid", "sr", "class", "src", "dst", "odd_lang", "odd_role", "eid", "kind", "des", "ctx", "fedlex_link"];
-      const out = filtered.map((r) => [r[0], r[1], r[2], r[4], r[5], r[6], r[7], r[8], r[9], r[10], r[11], r[12], r[13]]);
+      const hdr = ["finding_id", "actid", "sr", "class", "src", "dst", "odd_lang", "odd_role", "eid", "kind", "des", "ctx", "fedlex_link", "authority_ids"];
+      const out = filtered.map((r) => [r[0], r[1], r[2], r[4], r[5], r[6], r[7], r[8], r[9], r[10], r[11], r[12], r[13], (r[14] || []).join(";")]);
       triggerCsvDownload(`lean-swiss-law-findings-headline-${total}.csv`, hdr, out);
     };
   } else {
@@ -790,7 +821,7 @@ export async function renderFindingsView(root, ctx, params) {
     const ch = sr1 || "1";
     const data = await loadKeptApartChapter(ch);
     if (!document.body.contains(mount)) return;
-    let filtered = filterKeptApartRows(data.rows, { cls, pair, reason: ctxFilter, q });
+    let filtered = filterKeptApartRows(data.rows, { cls, pair, reason: ctxFilter, auth, q });
     const sortCols = { sr: [1, true, false], cls: [2, false, false], pair: [3, false, false], eid: [5, false, false], reason: [9, false, false] };
     const [ci, isSr, isNum] = sortCols[sortKey] || sortCols.sr;
     filtered = sortRows(filtered, ci, sortDir, isSr, isNum);
@@ -847,8 +878,9 @@ export async function renderFindingsView(root, ctx, params) {
     mount.querySelector("#pg-next").addEventListener("click", () => updateFilters({ page: String(curPage + 1) }));
 
     csvBtn.onclick = () => {
-      const hdr = ["actid", "sr", "class", "src", "dst", "eid", "kind", "des", "ctx", "reason", "fedlex_link"];
-      triggerCsvDownload(`lean-swiss-law-kept-apart-sr${ch}-${total}.csv`, hdr, filtered);
+      const hdr = ["actid", "sr", "class", "src", "dst", "eid", "kind", "des", "ctx", "reason", "fedlex_link", "authority_ids"];
+      const out = filtered.map((r) => [r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10], (r[11] || []).join(";")]);
+      triggerCsvDownload(`lean-swiss-law-kept-apart-sr${ch}-${total}.csv`, hdr, out);
     };
   }
 }
@@ -1007,6 +1039,22 @@ export async function renderActView(root, ctx, actid) {
               <a href="${escHtml(act.fedlex_act_urls.de)}" target="_blank" rel="noopener noreferrer">DE ↗</a>
               <a href="${escHtml(act.fedlex_act_urls.fr)}" target="_blank" rel="noopener noreferrer">FR ↗</a>
               <a href="${escHtml(act.fedlex_act_urls.it)}" target="_blank" rel="noopener noreferrer">IT ↗</a>
+            </div>
+          </div>
+          <div class="meta-box" style="grid-column:1 / -1">
+            <div class="meta-k">${escHtml(t("act_responsible_office"))}</div>
+            <div style="font-size:0.9rem;margin-top:0.2rem;display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center">
+              ${
+                act.authorities && act.authorities.length
+                  ? act.authorities
+                      .map((a) => {
+                        const nm = authorityName(a, lang);
+                        const ab = authorityAbbr(a, lang);
+                        return `<a href="#/authority/${encodeURIComponent(a.id)}"><strong>${escHtml(nm)}</strong>${ab ? ` (${escHtml(ab)})` : ""}</a>${a.deprecated ? ` <span class="badge badge-muted">${escHtml(t("auth_former_badge"))}</span>` : ""}`;
+                      })
+                      .join(" · ")
+                  : `<a href="#/authority/none" class="muted">${escHtml(t("act_no_office_recorded"))}</a>`
+              }
             </div>
           </div>
           <div class="meta-box" style="grid-column:1 / -1">
@@ -1445,4 +1493,1120 @@ export function renderDownloadsView(root, ctx) {
         ${renderTable(heurFiles)}
       </section>
     </div>`;
+}
+
+// ---------------------------------------------------------------------------
+// 8. Authorities Index View (#/authorities)
+// ---------------------------------------------------------------------------
+const UI_LANGS = ["de", "fr", "it", "en"];
+
+function formatLangList(codes, uiLang) {
+  return (codes || [])
+    .map((c) => (LANG_NAMES[c] && LANG_NAMES[c][uiLang]) || c.toUpperCase())
+    .join(", ");
+}
+
+function getCanonicalAuthorityUrl(authId, langCode) {
+  const base = window.location.href.split("#")[0];
+  const hash = langCode
+    ? `#/authority/${encodeURIComponent(authId)}?lang=${encodeURIComponent(langCode)}`
+    : `#/authority/${encodeURIComponent(authId)}`;
+  return base + hash;
+}
+
+function renderOfficialNotice(summary, config, t) {
+  const reportHtml = config && config.contact_url
+    ? ` ${escHtml(t("auth_notice_report_prefix"))} <a href="${escHtml(config.contact_url)}" target="_blank" rel="noopener noreferrer">${escHtml(t("auth_notice_report_link"))} ↗</a>.`
+    : "";
+  return `
+    <section class="panel auth-notice" aria-label="${escHtml(t("auth_notice_title"))}">
+      <h2 class="auth-notice-title">${escHtml(t("auth_notice_title"))}</h2>
+      <p class="auth-notice-body">${escHtml(t("auth_notice_body", { snapshot: summary.snapshot }))}${reportHtml}</p>
+    </section>`;
+}
+
+function renderReportingStatus(reports, authId, t) {
+  const entries = (reports && Array.isArray(reports[authId]) && reports[authId]) || [];
+  if (!entries.length) {
+    return `<div class="auth-report-status"><span class="meta-k">${escHtml(t("auth_reporting_label"))}:</span> <span class="muted">${escHtml(t("auth_reporting_none"))}</span></div>`;
+  }
+  const items = entries
+    .map((e) => `<li><span class="mono">${escHtml(e.date)}</span> — ${escHtml(e.note)}</li>`)
+    .join("");
+  return `<div class="auth-report-status"><span class="meta-k">${escHtml(t("auth_reporting_label"))}:</span><ul class="auth-report-list">${items}</ul></div>`;
+}
+
+function renderFindingRowHtml(act, f, t, lang) {
+  const isRep = f.cls === "repealed_live";
+  const badgeCls = isRep ? "badge-repealed" : "badge-missing";
+  const statusText = isRep
+    ? t("auth_status_repealed", {
+        stub: formatLangList(f.stub_langs, lang),
+        live: formatLangList(f.live_langs, lang),
+      })
+    : t("auth_status_missing", {
+        present: formatLangList(f.present_langs, lang),
+        absent: formatLangList(f.absent_langs, lang),
+      });
+
+  const fedlexLinks = LANGS.map(
+    (l) =>
+      `<a href="${escHtml(f.fedlex_links[l])}" target="_blank" rel="noopener noreferrer">${l.toUpperCase()} ↗</a>`
+  ).join(" · ");
+
+  return `
+    <div class="auth-finding-row">
+      <div class="auth-finding-head">
+        <div class="auth-finding-id">
+          <span class="badge ${badgeCls}">${escHtml(f.cls)}</span>
+          <strong class="mono">${escHtml(f.eid)}</strong>
+          ${f.des ? `<span class="muted">(${escHtml(f.des)})</span>` : ""}
+          <span class="faint">${escHtml(f.kind)}</span>
+        </div>
+        <div class="auth-finding-links">
+          <a href="#/finding/${encodeURIComponent(f.fid)}">${escHtml(t("auth_permalink"))}</a>
+          <span class="faint">·</span>
+          <span>Fedlex: ${fedlexLinks} <span class="faint">(${escHtml(t("anchor_best_effort"))})</span></span>
+        </div>
+      </div>
+      <div class="auth-finding-status">${escHtml(statusText)}</div>
+      <details class="auth-excerpt-details" data-actid="${escHtml(act.actid)}" data-fid="${escHtml(f.fid)}">
+        <summary>${escHtml(t("auth_show_excerpt"))}</summary>
+        <div class="auth-excerpt-mount"><p class="muted" style="margin:0.5rem 0 0">${escHtml(t("auth_loading_excerpt"))}</p></div>
+      </details>
+    </div>`;
+}
+
+function wireLazyExcerpts(container, ctx) {
+  const { loadAct, t, lang } = ctx;
+  const actCache = new Map();
+
+  async function hydrateDetails(det) {
+    if (det.dataset.loaded === "1") return;
+    const actid = det.dataset.actid;
+    const fid = det.dataset.fid;
+    const mount = det.querySelector(".auth-excerpt-mount");
+    if (!actid || !fid || !mount) return;
+    det.dataset.loaded = "loading";
+    try {
+      let actData = actCache.get(actid);
+      if (!actData) {
+        actData = await loadAct(actid);
+        actCache.set(actid, actData);
+      }
+      const fullFinding = (actData.headline || []).find((x) => x.fid === fid);
+      if (!document.body.contains(mount)) return;
+      if (fullFinding) {
+        mount.innerHTML = renderTriColumnComparison(fullFinding, t, lang);
+      } else {
+        mount.innerHTML = `<p class="muted">${escHtml(t("not_found_body"))}</p>`;
+      }
+      det.dataset.loaded = "1";
+    } catch (err) {
+      det.dataset.loaded = "";
+      if (document.body.contains(mount)) {
+        mount.innerHTML = `<p class="muted">${escHtml(err.message)}</p>`;
+      }
+    }
+  }
+
+  container.querySelectorAll(".auth-excerpt-details").forEach((det) => {
+    det.addEventListener("toggle", () => {
+      if (det.open) hydrateDetails(det);
+    });
+  });
+
+  return hydrateDetails;
+}
+
+export async function renderAuthoritiesView(root, ctx, params) {
+  const { summary, t, lang, navigate, loadAuthoritiesIndex } = ctx;
+  root.innerHTML = `<div class="container"><p class="muted">${escHtml(t("loading"))}</p></div>`;
+
+  let data;
+  try {
+    data = await loadAuthoritiesIndex();
+  } catch (err) {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p></div>`;
+    return;
+  }
+
+  const filterMode = params.only || "all";
+  const sortCol = params.sort || "hl_unique";
+  const sortDir = params.dir || (sortCol === "name" ? "asc" : "desc");
+  const initialQ = params.q || "";
+
+  const c = data.counts;
+  const allRows = [
+    ...(data.institutions || []),
+    {
+      ...data.unassigned,
+      id: "none",
+      is_unassigned: true,
+    },
+  ];
+
+  root.innerHTML = `
+    <div class="container">
+      <h1>${escHtml(t("auth_index_title"))}</h1>
+      <p class="muted">${escHtml(t("auth_index_sub"))}</p>
+      <p class="faint" style="font-size:0.84rem;margin-top:-0.35rem">${escHtml(
+        t("auth_coverage_line", {
+          with_inst: fmtNum(c.acts_with_institution, lang),
+          inst_count: fmtNum(c.institutions_with_acts, lang),
+          without_inst: fmtNum(c.acts_without_institution, lang),
+          total: fmtNum(c.acts_checked, lang),
+          query_date: data.query_date,
+        })
+      )}</p>
+
+      <section class="panel auth-chanc-banner">
+        <div>
+          <h2 style="margin:0 0 0.25rem;font-size:1.05rem">${escHtml(t("auth_chanc_banner_title"))}</h2>
+          <p class="muted" style="margin:0;font-size:0.88rem">${escHtml(
+            t("auth_chanc_banner_sub", {
+              provs: fmtNum(c.hl_unique, lang),
+              acts: fmtNum(c.acts_with_headline, lang),
+            })
+          )}</p>
+        </div>
+        <a class="btn btn-primary" href="#/authority/federal-chancellery-publication">${escHtml(t("auth_chanc_banner_cta"))}</a>
+      </section>
+
+      <div class="filters-bar">
+        <div class="filter-field" style="flex:1;min-width:14rem">
+          <label for="auth-q">${escHtml(t("auth_col_office"))}</label>
+          <input id="auth-q" type="search" value="${escHtml(initialQ)}" placeholder="${escHtml(t("auth_search_placeholder"))}">
+        </div>
+        <div class="filter-field">
+          <label for="auth-only">${escHtml(t("flt_class"))}</label>
+          <select id="auth-only">
+            <option value="all" ${filterMode === "all" ? "selected" : ""}>${escHtml(t("auth_filter_all"))}</option>
+            <option value="headline" ${filterMode === "headline" ? "selected" : ""}>${escHtml(t("auth_filter_hl"))}</option>
+            <option value="deprecated" ${filterMode === "deprecated" ? "selected" : ""}>${escHtml(t("auth_filter_dep"))}</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-sm btn-primary" id="auth-csv">${escHtml(t("download_csv"))}</button>
+      </div>
+
+      <p class="faint" id="auth-shown" style="font-size:0.82rem;margin-top:0.25rem"></p>
+      <div id="auth-table-mount"></div>
+    </div>`;
+
+  const qInput = root.querySelector("#auth-q");
+  const onlySel = root.querySelector("#auth-only");
+  const shownEl = root.querySelector("#auth-shown");
+  const mount = root.querySelector("#auth-table-mount");
+  const csvBtn = root.querySelector("#auth-csv");
+
+  let curSort = sortCol;
+  let curDir = sortDir;
+  let curFilter = filterMode;
+  let curQ = initialQ;
+  let lastFiltered = [];
+
+  function rowDisplayName(row) {
+    return row.is_unassigned ? t("auth_none_name") : authorityName(row, lang);
+  }
+
+  function renderTable() {
+    const qFold = foldText(curQ);
+    let rows = allRows.slice();
+    if (curFilter === "headline") {
+      rows = rows.filter((r) => r.hl_unique > 0);
+    } else if (curFilter === "deprecated") {
+      rows = rows.filter((r) => !r.is_unassigned && (r.deprecated || r.end_date));
+    }
+
+    if (qFold) {
+      const tokens = qFold.split(/\s+/).filter(Boolean);
+      rows = rows.filter((r) => {
+        if (r.is_unassigned) {
+          const hay = foldText(`${t("auth_none_name")} none unassigned`);
+          return tokens.every((tok) => hay.includes(tok));
+        }
+        const hay = foldText(
+          [
+            r.id,
+            ...Object.values(r.labels || {}),
+            ...Object.values(r.alt_labels || {}),
+            ...(r.broader || []).flatMap((b) => [
+              ...Object.values(b.labels || {}),
+              ...Object.values(b.alt_labels || {}),
+            ]),
+          ].join(" ")
+        );
+        return tokens.every((tok) => hay.includes(tok));
+      });
+    }
+
+    const mult = curDir === "desc" ? -1 : 1;
+    rows.sort((a, b) => {
+      let d = 0;
+      if (curSort === "name") {
+        const na = foldText(rowDisplayName(a));
+        const nb = foldText(rowDisplayName(b));
+        d = na < nb ? -1 : na > nb ? 1 : 0;
+      } else if (curSort === "acts_checked") {
+        d = a.acts_checked - b.acts_checked;
+      } else if (curSort === "acts_with_headline") {
+        d = a.acts_with_headline - b.acts_with_headline;
+      } else if (curSort === "hl_unique") {
+        d = a.hl_unique - b.hl_unique;
+      } else if (curSort === "hl_missing_unique") {
+        d = a.hl_missing_unique - b.hl_missing_unique;
+      } else if (curSort === "hl_repealed_unique") {
+        d = a.hl_repealed_unique - b.hl_repealed_unique;
+      }
+      if (d !== 0) return d * mult;
+      return (
+        b.hl_unique - a.hl_unique ||
+        b.acts_with_headline - a.acts_with_headline ||
+        b.acts_checked - a.acts_checked ||
+        (a.id < b.id ? -1 : 1)
+      );
+    });
+
+    lastFiltered = rows;
+    shownEl.textContent = t("showing_rows", {
+      shown: fmtNum(rows.length, lang),
+      total: fmtNum(allRows.length, lang),
+    });
+
+    function thBtn(col, label, isNum) {
+      const arr = curSort === col ? (curDir === "asc" ? " ▲" : " ▼") : "";
+      return `<th class="${isNum ? "num" : ""}"><button type="button" class="th-sort-btn" data-sort="${col}">${escHtml(label)}${arr}</button></th>`;
+    }
+
+    const tbody = rows
+      .map((r) => {
+        const nm = rowDisplayName(r);
+        const abbr = r.is_unassigned ? "" : authorityAbbr(r, lang);
+        const parentAbbr =
+          !r.is_unassigned && r.broader && r.broader.length
+            ? authorityAbbr(r.broader[0], lang)
+            : "";
+        const isFormer = !r.is_unassigned && (r.deprecated || r.end_date);
+        const rowCls = r.is_unassigned ? "auth-row-unassigned" : "";
+        return `<tr class="${rowCls}">
+          <td>
+            <a href="#/authority/${encodeURIComponent(r.id)}" style="font-weight:600;color:var(--ink);text-decoration:none">${escHtml(nm)}</a>
+            ${abbr ? ` <span class="mono faint" style="font-size:0.8rem">(${escHtml(abbr)})</span>` : ""}
+            ${parentAbbr ? ` <span class="faint" style="font-size:0.78rem">· ${escHtml(parentAbbr)}</span>` : ""}
+            ${isFormer ? ` <span class="badge badge-muted">${escHtml(t("auth_former_badge"))}</span>` : ""}
+          </td>
+          <td class="num">${escHtml(fmtNum(r.acts_checked, lang))}</td>
+          <td class="num">${r.acts_with_headline ? `<strong>${escHtml(fmtNum(r.acts_with_headline, lang))}</strong>` : "0"}</td>
+          <td class="num">${r.hl_unique ? `<strong style="color:var(--cb-vermilion)">${escHtml(fmtNum(r.hl_unique, lang))}</strong>` : "0"}</td>
+          <td class="num">${r.hl_missing_unique ? escHtml(fmtNum(r.hl_missing_unique, lang)) : "0"}</td>
+          <td class="num">${r.hl_repealed_unique ? `<strong style="color:var(--diff-stub-border)">${escHtml(fmtNum(r.hl_repealed_unique, lang))}</strong>` : "0"}</td>
+        </tr>`;
+      })
+      .join("");
+
+    mount.innerHTML = `
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              ${thBtn("name", t("auth_col_office"), false)}
+              ${thBtn("acts_checked", t("auth_col_acts"), true)}
+              ${thBtn("acts_with_headline", t("auth_col_acts_hl"), true)}
+              ${thBtn("hl_unique", t("auth_col_provs"), true)}
+              ${thBtn("hl_missing_unique", t("auth_col_missing"), true)}
+              ${thBtn("hl_repealed_unique", t("auth_col_repealed"), true)}
+            </tr>
+          </thead>
+          <tbody>${tbody || `<tr><td colspan="6" class="muted">${escHtml(t("search_empty"))}</td></tr>`}</tbody>
+        </table>
+      </div>`;
+
+    mount.querySelectorAll(".th-sort-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const col = btn.dataset.sort;
+        if (curSort === col) {
+          curDir = curDir === "asc" ? "desc" : "asc";
+        } else {
+          curSort = col;
+          curDir = col === "name" ? "asc" : "desc";
+        }
+        renderTable();
+      });
+    });
+  }
+
+  qInput.addEventListener("input", () => {
+    curQ = qInput.value;
+    renderTable();
+  });
+  onlySel.addEventListener("change", () => {
+    curFilter = onlySel.value;
+    renderTable();
+  });
+
+  csvBtn.addEventListener("click", () => {
+    const hdr = [
+      "authority_id",
+      "name_de",
+      "name_fr",
+      "name_it",
+      "name_en",
+      "abbr_de",
+      "deprecated",
+      "end_date",
+      "acts_checked",
+      "acts_with_headline",
+      "provisions_affected",
+      "missing_provisions",
+      "repealed_live_provisions",
+      "headline_pairs",
+      "kept_apart_pairs",
+      "vocabulary_uri",
+    ];
+    const out = lastFiltered.map((r) => [
+      r.id,
+      r.is_unassigned ? t("auth_none_name") : (r.labels && r.labels.de) || "",
+      r.is_unassigned ? "" : (r.labels && r.labels.fr) || "",
+      r.is_unassigned ? "" : (r.labels && r.labels.it) || "",
+      r.is_unassigned ? "" : (r.labels && r.labels.en) || "",
+      r.is_unassigned ? "" : (r.alt_labels && r.alt_labels.de) || "",
+      r.deprecated ? 1 : 0,
+      r.end_date || "",
+      r.acts_checked,
+      r.acts_with_headline,
+      r.hl_unique,
+      r.hl_missing_unique,
+      r.hl_repealed_unique,
+      r.hl_pairs,
+      r.kept_apart,
+      r.uri || "",
+    ]);
+    triggerCsvDownload(`lean-swiss-law-authorities-${summary.snapshot}.csv`, hdr, out);
+  });
+
+  renderTable();
+}
+
+// ---------------------------------------------------------------------------
+// 9. Authority Detail View (#/authority/<id>, #/authority/none, #/authority/federal-chancellery-publication)
+// ---------------------------------------------------------------------------
+async function renderChancelleryOverview(root, ctx, data, reports) {
+  const { summary, config, t, lang } = ctx;
+  const c = data.counts;
+  const tbPrec = getTierBPrecision(summary);
+  const titleLang = lang === "fr" || lang === "it" ? lang : "de";
+  const pageUrl = getCanonicalAuthorityUrl("federal-chancellery-publication", lang);
+  const publgUrl = `https://www.fedlex.admin.ch/eli/cc/2004/745/${titleLang}`;
+
+  const summaryText = t("auth_summary_tpl", {
+    name: t("auth_chanc_title"),
+    snapshot: summary.snapshot,
+    acts_checked: fmtNum(c.acts_checked, lang),
+    acts_hl: fmtNum(c.acts_with_headline, lang),
+    provs: fmtNum(c.hl_unique, lang),
+    missing: fmtNum(c.hl_missing_unique, lang),
+    repealed: fmtNum(c.hl_repealed_unique, lang),
+    url: pageUrl,
+  });
+
+  const langCopyBtns = UI_LANGS.map(
+    (l) =>
+      `<button type="button" class="btn btn-sm auth-copy-lang-btn" data-copy-lang="${l}">${l.toUpperCase()}</button>`
+  ).join("");
+
+  const groupsHtml = (data.groups || [])
+    .map((g) => {
+      const gName = g.is_unassigned ? t("auth_none_name") : authorityName(g, lang);
+      const gAbbr = g.is_unassigned ? "" : authorityAbbr(g, lang);
+      const searchTokens = foldText(
+        [
+          g.id,
+          gName,
+          ...Object.values(g.labels || {}),
+          ...Object.values(g.alt_labels || {}),
+          ...(g.acts || []).map((a) => `${a.sr} ${a.titles.de} ${a.titles.fr} ${a.titles.it}`),
+        ].join(" ")
+      );
+
+      const actsHtml = (g.acts || [])
+        .map((a) => {
+          const actTitle = a.titles[titleLang] || a.titles.de;
+          const actShort = a.shorts[titleLang] || a.shorts.de || "";
+          const fRows = (a.findings || []).map((f) => renderFindingRowHtml(a, f, t, lang)).join("");
+          return `
+            <article class="auth-act-card">
+              <div class="auth-act-head">
+                <div>
+                  <span class="mono" style="font-weight:700"><a href="#/act/${encodeURIComponent(a.actid)}">SR ${escHtml(a.sr)}</a></span>
+                  ${actShort ? ` <strong>(${escHtml(actShort)})</strong>` : ""}
+                  <span class="badge badge-kernel" style="margin-left:0.4rem">${escHtml(t("auth_prov_count", { n: a.hl_unique }))}</span>
+                  <div class="auth-act-title">${escHtml(actTitle)}</div>
+                </div>
+                <div class="auth-act-meta">
+                  <span class="mono faint">${escHtml(t("act_consolidation"))}: ${escHtml(a.consolidation_date)}</span>
+                  <span class="auth-fedlex-row">
+                    Fedlex:
+                    <a href="${escHtml(a.fedlex_act_urls.de)}" target="_blank" rel="noopener noreferrer">DE ↗</a> ·
+                    <a href="${escHtml(a.fedlex_act_urls.fr)}" target="_blank" rel="noopener noreferrer">FR ↗</a> ·
+                    <a href="${escHtml(a.fedlex_act_urls.it)}" target="_blank" rel="noopener noreferrer">IT ↗</a>
+                  </span>
+                </div>
+              </div>
+              <div class="auth-finding-list">${fRows}</div>
+            </article>`;
+        })
+        .join("");
+
+      return `
+        <section class="auth-group-block" data-search="${escHtml(searchTokens)}">
+          <div class="auth-group-head">
+            <div>
+              <h3 style="margin:0">
+                <a href="#/authority/${encodeURIComponent(g.id)}">${escHtml(gName)}</a>
+                ${gAbbr ? ` <span class="mono faint" style="font-size:0.86rem">(${escHtml(gAbbr)})</span>` : ""}
+                ${g.deprecated ? ` <span class="badge badge-muted">${escHtml(t("auth_former_badge"))}</span>` : ""}
+              </h3>
+            </div>
+            <div class="muted" style="font-size:0.84rem">
+              ${escHtml(fmtNum(g.acts_with_headline, lang))} / ${escHtml(fmtNum(g.acts_checked, lang))} acts ·
+              <strong>${escHtml(fmtNum(g.hl_unique, lang))}</strong> ${escHtml(t("auth_col_provs").toLowerCase())}
+            </div>
+          </div>
+          ${actsHtml}
+        </section>`;
+    })
+    .join("");
+
+  const kaReasons = Object.entries(c.kept_apart_by_reason || {})
+    .map(([k, v]) => `<span class="badge badge-muted">${escHtml(k)}: ${escHtml(fmtNum(v, lang))}</span>`)
+    .join(" ");
+
+  root.innerHTML = `
+    <div class="container">
+      <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
+        <a href="#/authorities">${escHtml(t("auth_back_index"))}</a>
+        <span>/</span>
+        <span>${escHtml(t("auth_chanc_title"))}</span>
+      </nav>
+
+      <header class="panel auth-header">
+        <p class="eyebrow">SR 170.512 · Fedlex</p>
+        <h1>${escHtml(t("auth_chanc_title"))}</h1>
+        <p class="muted" style="margin:0.25rem 0 0.75rem">${escHtml(t("auth_chanc_sub"))}</p>
+        <div class="callout" style="margin-bottom:0.85rem">
+          ${escHtml(t("auth_chanc_legal"))}
+          <a href="${escHtml(publgUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(t("auth_chanc_legal_link"))} ↗</a>
+        </div>
+        ${renderReportingStatus(reports, "federal-chancellery-publication", t)}
+        <div class="auth-tools no-print">
+          <div class="auth-copy-group">
+            <span class="faint" style="font-size:0.8rem">${escHtml(t("auth_copy_lang_links"))}:</span>
+            ${langCopyBtns}
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+            <button type="button" class="btn btn-sm" id="auth-copy-summary">${escHtml(t("auth_copy_summary"))}</button>
+            <button type="button" class="btn btn-sm btn-primary" id="auth-csv">${escHtml(t("download_csv"))}</button>
+            <button type="button" class="btn btn-sm" id="auth-print">${escHtml(t("auth_print_report"))}</button>
+          </div>
+        </div>
+      </header>
+
+      ${renderOfficialNotice(summary, config, t)}
+
+      <section class="kpi-grid auth-kpi-grid">
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_acts"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(c.acts_checked, lang))}</div>
+          <div class="kpi-sub">${escHtml(fmtNum(c.institutions_with_acts, lang))} offices + ${escHtml(fmtNum(c.acts_without_institution, lang))} unassigned</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_acts_hl"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(c.acts_with_headline, lang))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_provs"))}</div>
+          <div class="kpi-val" style="color:var(--cb-vermilion)">${escHtml(fmtNum(c.hl_unique, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("auth_kpi_pairs_sub", { pairs: fmtNum(c.hl_pairs, lang) }))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_missing"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(c.hl_missing_unique, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("auth_kpi_pairs_sub", { pairs: fmtNum(c.hl_missing_pairs, lang) }))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_repealed"))}</div>
+          <div class="kpi-val" style="color:var(--diff-stub-border)">${escHtml(fmtNum(c.hl_repealed_unique, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("auth_kpi_pairs_sub", { pairs: fmtNum(c.hl_repealed_pairs, lang) }))}</div>
+        </div>
+      </section>
+
+      <div class="toolbar no-print">
+        <input id="chanc-filter" type="search" placeholder="${escHtml(t("auth_chanc_filter_placeholder"))}" style="min-width:16rem;max-width:26rem;flex:1">
+        <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+          <a class="btn btn-sm" href="#/findings">${escHtml(t("findings_title"))}</a>
+        </div>
+      </div>
+
+      <section class="section-block" id="chanc-groups-mount">
+        ${groupsHtml}
+      </section>
+
+      <section class="section-block">
+        <details class="panel-details">
+          <summary>${escHtml(t("auth_ka_heading", { n: fmtNum(c.kept_apart, lang), acts: fmtNum(c.acts_checked, lang) }))}</summary>
+          <p class="muted" style="font-size:0.88rem">${escHtml(t("auth_ka_explain"))}</p>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-bottom:0.6rem">${kaReasons}</div>
+          <p style="margin:0;font-size:0.88rem"><a href="#/findings?scope=kept_apart&sr1=1">${escHtml(t("findings_title"))} →</a></p>
+        </details>
+      </section>
+
+      <section class="section-block">
+        <details class="panel-details">
+          <summary>${escHtml(t("auth_tierb_heading"))}</summary>
+          <p class="muted" style="font-size:0.88rem;margin:0">${escHtml(
+            t("auth_tierb_summary", {
+              figs: fmtNum(c.tierb_figures, lang),
+              refs: fmtNum(c.tierb_refs_flagged, lang),
+              acts: fmtNum(c.acts_checked, lang),
+              ...tbPrec,
+            })
+          )} <a href="#/downloads">${escHtml(t("nav_downloads"))}</a></p>
+        </details>
+      </section>
+
+      <footer class="print-report-footer">
+        ${escHtml(
+          t("auth_print_footer", {
+            snapshot: summary.snapshot,
+            query_date: data.query_date,
+            commit: summary.git.commit,
+            url: pageUrl,
+          })
+        )}
+      </footer>
+    </div>`;
+
+  wireLazyExcerpts(root, ctx);
+
+  root.querySelectorAll(".auth-copy-lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const l = btn.dataset.copyLang;
+      copyText(getCanonicalAuthorityUrl("federal-chancellery-publication", l), btn, t("copied"));
+    });
+  });
+
+  const copySumBtn = root.querySelector("#auth-copy-summary");
+  copySumBtn.dataset.copyPayload = summaryText;
+  copySumBtn.addEventListener("click", () => copyText(summaryText, copySumBtn, t("copied")));
+  root.querySelector("#auth-print").addEventListener("click", () => window.print());
+
+  root.querySelector("#auth-csv").addEventListener("click", () => {
+    const hdr = [
+      "authority_id",
+      "authority_name",
+      "sr",
+      "actid",
+      "title",
+      "consolidation_date",
+      "eid",
+      "kind",
+      "des",
+      "class",
+      "present_langs",
+      "absent_langs",
+      "stub_langs",
+      "live_langs",
+      "pairs",
+      "finding_id",
+      "fedlex_de",
+      "fedlex_fr",
+      "fedlex_it",
+    ];
+    const rows = [];
+    for (const g of data.groups || []) {
+      const gName = g.is_unassigned ? t("auth_none_name") : authorityName(g, lang);
+      for (const a of g.acts || []) {
+        const title = a.titles[titleLang] || a.titles.de;
+        for (const f of a.findings || []) {
+          rows.push([
+            g.id,
+            gName,
+            a.sr,
+            a.actid,
+            title,
+            a.consolidation_date,
+            f.eid,
+            f.kind,
+            f.des,
+            f.cls,
+            (f.present_langs || []).join(";"),
+            (f.absent_langs || []).join(";"),
+            (f.stub_langs || []).join(";"),
+            (f.live_langs || []).join(";"),
+            (f.pairs || []).map((p) => `${p[0]}->${p[1]}`).join(";"),
+            f.fid,
+            f.fedlex_links.de || "",
+            f.fedlex_links.fr || "",
+            f.fedlex_links.it || "",
+          ]);
+        }
+      }
+    }
+    triggerCsvDownload(`lean-swiss-law-all-headline-by-office-${summary.snapshot}.csv`, hdr, rows);
+  });
+
+  const filterInput = root.querySelector("#chanc-filter");
+  if (filterInput) {
+    filterInput.addEventListener("input", () => {
+      const tokens = foldText(filterInput.value).split(/\s+/).filter(Boolean);
+      root.querySelectorAll(".auth-group-block").forEach((sec) => {
+        const hay = sec.dataset.search || "";
+        sec.hidden = tokens.length > 0 && !tokens.every((tok) => hay.includes(tok));
+      });
+    });
+  }
+}
+
+export async function renderAuthorityView(root, ctx, authId, _params) {
+  const { summary, config, t, lang, loadAuthority, loadReports } = ctx;
+  root.innerHTML = `<div class="container"><p class="muted">${escHtml(t("loading"))}</p></div>`;
+
+  let data;
+  let reports = {};
+  try {
+    [data, reports] = await Promise.all([loadAuthority(authId), loadReports()]);
+  } catch {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    return;
+  }
+
+  if (data.is_chancellery_overview) {
+    await renderChancelleryOverview(root, ctx, data, reports);
+    return;
+  }
+
+  const inst = data.institution;
+  const c = data.counts;
+  const tbPrec = getTierBPrecision(summary);
+  const titleLang = lang === "fr" || lang === "it" ? lang : "de";
+  const displayName = data.is_unassigned ? t("auth_none_name") : authorityName(inst, lang);
+  const displayAbbr = data.is_unassigned ? "" : authorityAbbr(inst, lang);
+  const pageUrl = getCanonicalAuthorityUrl(data.id, lang);
+
+  // Other language names (shown small under main title)
+  const otherLangItems = [];
+  if (inst && inst.labels) {
+    for (const l of ["de", "fr", "it", "en", "rm"]) {
+      const lbl = inst.labels[l];
+      if (!lbl) continue;
+      if (l === lang && lbl === displayName) continue;
+      const ab = (inst.alt_labels && inst.alt_labels[l]) || "";
+      otherLangItems.push(
+        `<span class="auth-other-lang"><strong class="mono">${l.toUpperCase()}:</strong> <span lang="${l}">${escHtml(lbl)}</span>${ab ? ` (${escHtml(ab)})` : ""}</span>`
+      );
+    }
+  }
+
+  const isFormer =
+    inst && (inst.deprecated || Boolean(inst.end_date) || (inst.history_notes && inst.history_notes.length > 0));
+
+  // Extra vocabulary metadata (only what exists in Fedlex)
+  const metaRows = [];
+  if (inst) {
+    if (inst.uri) {
+      metaRows.push(
+        `<div><span class="meta-k">${escHtml(t("auth_vocab_link"))}:</span> <a href="${escHtml(inst.uri)}" target="_blank" rel="noopener noreferrer" class="mono">${escHtml(inst.uri)} ↗</a></div>`
+      );
+    }
+    if (inst.broader && inst.broader.length) {
+      const bStr = inst.broader
+        .map((b) => {
+          const bName = authorityName(b, lang);
+          const bAbbr = authorityAbbr(b, lang);
+          const txt = `${bName}${bAbbr ? ` (${bAbbr})` : ""}`;
+          return b.has_page
+            ? `<a href="#/authority/${encodeURIComponent(b.id)}">${escHtml(txt)}</a>`
+            : `<a href="${escHtml(b.uri)}" target="_blank" rel="noopener noreferrer">${escHtml(txt)} ↗</a>`;
+        })
+        .join(", ");
+      metaRows.push(`<div><span class="meta-k">${escHtml(t("auth_parent_label"))}:</span> ${bStr}</div>`);
+    }
+    if (inst.start_date || inst.end_date) {
+      const parts = [];
+      if (inst.start_date) parts.push(t("auth_valid_from", { date: inst.start_date }));
+      if (inst.end_date) parts.push(t("auth_valid_until", { date: inst.end_date }));
+      metaRows.push(`<div><span class="meta-k">${escHtml(t("auth_validity_label"))}:</span> <span class="mono">${escHtml(parts.join(" · "))}</span></div>`);
+    }
+    if (inst.replaces && inst.replaces.length) {
+      const rStr = inst.replaces
+        .map((r) => {
+          const rName = authorityName(r, lang);
+          return r.has_page
+            ? `<a href="#/authority/${encodeURIComponent(r.id)}">${escHtml(rName)}</a>`
+            : `<a href="${escHtml(r.uri)}" target="_blank" rel="noopener noreferrer">${escHtml(rName)} ↗</a>`;
+        })
+        .join(", ");
+      metaRows.push(`<div><span class="meta-k">${escHtml(t("auth_replaces_label"))}:</span> ${rStr}</div>`);
+    }
+    if (inst.replaced_by && inst.replaced_by.length) {
+      const rStr = inst.replaced_by
+        .map((r) => {
+          const rName = authorityName(r, lang);
+          return r.has_page
+            ? `<a href="#/authority/${encodeURIComponent(r.id)}">${escHtml(rName)}</a>`
+            : `<a href="${escHtml(r.uri)}" target="_blank" rel="noopener noreferrer">${escHtml(rName)} ↗</a>`;
+        })
+        .join(", ");
+      metaRows.push(`<div><span class="meta-k">${escHtml(t("auth_replaced_by_label"))}:</span> ${rStr}</div>`);
+    }
+    if (inst.history_notes && inst.history_notes.length) {
+      metaRows.push(
+        `<div><span class="meta-k">${escHtml(t("auth_history_label"))}:</span> <span class="muted">${escHtml(inst.history_notes.join(" · "))}</span></div>`
+      );
+    }
+  }
+
+  const summaryText = t("auth_summary_tpl", {
+    name: displayName + (displayAbbr ? ` (${displayAbbr})` : ""),
+    snapshot: summary.snapshot,
+    acts_checked: fmtNum(c.acts_checked, lang),
+    acts_hl: fmtNum(c.acts_with_headline, lang),
+    provs: fmtNum(c.hl_unique, lang),
+    missing: fmtNum(c.hl_missing_unique, lang),
+    repealed: fmtNum(c.hl_repealed_unique, lang),
+    url: pageUrl,
+  });
+
+  const langCopyBtns = UI_LANGS.map(
+    (l) =>
+      `<button type="button" class="btn btn-sm auth-copy-lang-btn" data-copy-lang="${l}">${l.toUpperCase()}</button>`
+  ).join("");
+
+  // Findings grouped by act (most affected first)
+  const actsWithHtml = (data.acts_with_findings || [])
+    .map((a) => {
+      const actTitle = a.titles[titleLang] || a.titles.de;
+      const actShort = a.shorts[titleLang] || a.shorts.de || "";
+      const otherAuthHtml =
+        a.other_authorities && a.other_authorities.length
+          ? `<div class="faint" style="font-size:0.8rem;margin-top:0.2rem">${escHtml(t("auth_other_offices"))}: ${a.other_authorities
+              .map((oa) => `<a href="#/authority/${encodeURIComponent(oa.id)}">${escHtml(authorityName(oa, lang))}</a>`)
+              .join(", ")}</div>`
+          : "";
+      const fRows = (a.findings || []).map((f) => renderFindingRowHtml(a, f, t, lang)).join("");
+
+      return `
+        <article class="auth-act-card">
+          <div class="auth-act-head">
+            <div>
+              <span class="mono" style="font-weight:700"><a href="#/act/${encodeURIComponent(a.actid)}">SR ${escHtml(a.sr)}</a></span>
+              ${actShort ? ` <strong>(${escHtml(actShort)})</strong>` : ""}
+              <span class="badge badge-kernel" style="margin-left:0.4rem">${escHtml(t("auth_prov_count", { n: a.hl_unique }))}</span>
+              <div class="auth-act-title">${escHtml(actTitle)}</div>
+              ${otherAuthHtml}
+            </div>
+            <div class="auth-act-meta">
+              <span class="mono faint">${escHtml(t("act_consolidation"))}: ${escHtml(a.consolidation_date)}</span>
+              <span class="auth-fedlex-row">
+                Fedlex:
+                <a href="${escHtml(a.fedlex_act_urls.de)}" target="_blank" rel="noopener noreferrer">DE ↗</a> ·
+                <a href="${escHtml(a.fedlex_act_urls.fr)}" target="_blank" rel="noopener noreferrer">FR ↗</a> ·
+                <a href="${escHtml(a.fedlex_act_urls.it)}" target="_blank" rel="noopener noreferrer">IT ↗</a>
+              </span>
+            </div>
+          </div>
+          <div class="auth-finding-list">${fRows}</div>
+        </article>`;
+    })
+    .join("");
+
+  // Acts without findings (compact list at the end)
+  const cleanActs = data.acts_without_findings || [];
+  const cleanActsRows = cleanActs
+    .map((a) => {
+      const actTitle = a.titles[titleLang] || a.titles.de;
+      const actShort = a.shorts[titleLang] || a.shorts.de || "";
+      return `<tr>
+        <td class="mono"><a href="#/act/${encodeURIComponent(a.actid)}">${escHtml(a.sr)}</a></td>
+        <td><strong>${escHtml(actShort)}</strong></td>
+        <td><a href="#/act/${encodeURIComponent(a.actid)}" style="color:var(--ink);text-decoration:none">${escHtml(actTitle)}</a>${a.dup_conflict ? ` <span class="badge badge-muted">dup_conflict</span>` : ""}</td>
+        <td class="mono">${escHtml(a.consolidation_date)}</td>
+        <td class="mono" style="white-space:nowrap">
+          <a href="${escHtml(a.fedlex_act_urls.de)}" target="_blank" rel="noopener noreferrer">DE</a> ·
+          <a href="${escHtml(a.fedlex_act_urls.fr)}" target="_blank" rel="noopener noreferrer">FR</a> ·
+          <a href="${escHtml(a.fedlex_act_urls.it)}" target="_blank" rel="noopener noreferrer">IT</a>
+        </td>
+      </tr>`;
+    })
+    .join("");
+
+  // Kept-apart collapsed section
+  const kaActs = data.kept_apart_acts || [];
+  const kaReasonPills = Object.entries(c.kept_apart_by_reason || {})
+    .map(([k, v]) => `<span class="badge badge-muted">${escHtml(k)}: ${escHtml(fmtNum(v, lang))}</span>`)
+    .join(" ");
+  const kaActsRows = kaActs
+    .map((a) => {
+      const actTitle = a.titles[titleLang] || a.titles.de;
+      const reasons = Object.entries(a.by_reason || {})
+        .map(([k, v]) => `${k}: ${v}`)
+        .join(", ");
+      return `<tr>
+        <td class="mono"><a href="#/act/${encodeURIComponent(a.actid)}">${escHtml(a.sr)}</a></td>
+        <td><a href="#/act/${encodeURIComponent(a.actid)}" style="color:var(--ink);text-decoration:none">${escHtml(actTitle)}</a></td>
+        <td class="num">${escHtml(fmtNum(a.total, lang))}</td>
+        <td class="mono" style="font-size:0.78rem">${escHtml(reasons)}</td>
+      </tr>`;
+    })
+    .join("");
+
+  // Tier B collapsed notice (links to act pages, never raw Tier B rows)
+  const tbActs = data.tierb_acts || [];
+  const tbActLinks = tbActs
+    .map((a) => {
+      const actShort = a.shorts[titleLang] || a.shorts.de || "";
+      return `<a class="pill" href="#/act/${encodeURIComponent(a.actid)}">SR ${escHtml(a.sr)}${actShort ? ` (${escHtml(actShort)})` : ""} · ${a.tierb_figures}/${a.tierb_refs_flagged}</a>`;
+    })
+    .join("");
+
+  root.innerHTML = `
+    <div class="container">
+      <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
+        <a href="#/authorities">${escHtml(t("auth_back_index"))}</a>
+        <span>/</span>
+        <span>${escHtml(displayName)}</span>
+      </nav>
+
+      <header class="panel auth-header">
+        <div class="auth-title-row">
+          <div>
+            <h1>${escHtml(displayName)}${displayAbbr ? ` <span class="mono faint auth-abbr-title">(${escHtml(displayAbbr)})</span>` : ""}</h1>
+            ${data.is_unassigned ? `<p class="muted" style="margin:0.2rem 0 0">${escHtml(t("auth_none_sub"))}</p>` : ""}
+            ${otherLangItems.length ? `<div class="auth-other-langs">${otherLangItems.join(" ")}</div>` : ""}
+          </div>
+          ${isFormer ? `<span class="badge badge-muted">${escHtml(t("auth_former_badge"))}</span>` : ""}
+        </div>
+
+        ${isFormer ? `<div class="callout" style="margin:0.75rem 0">${escHtml(t("auth_former_note"))}</div>` : ""}
+
+        ${metaRows.length ? `<div class="auth-vocab-meta">${metaRows.join("")}</div>` : ""}
+
+        ${renderReportingStatus(reports, data.id, t)}
+
+        <div class="auth-tools no-print">
+          <div class="auth-copy-group">
+            <span class="faint" style="font-size:0.8rem">${escHtml(t("auth_copy_lang_links"))}:</span>
+            ${langCopyBtns}
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+            <button type="button" class="btn btn-sm" id="auth-copy-summary">${escHtml(t("auth_copy_summary"))}</button>
+            <button type="button" class="btn btn-sm btn-primary" id="auth-csv">${escHtml(t("download_csv"))}</button>
+            <button type="button" class="btn btn-sm" id="auth-print">${escHtml(t("auth_print_report"))}</button>
+          </div>
+        </div>
+      </header>
+
+      ${renderOfficialNotice(summary, config, t)}
+
+      <section class="kpi-grid auth-kpi-grid">
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_acts"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(c.acts_checked, lang))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_acts_hl"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(c.acts_with_headline, lang))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_provs"))}</div>
+          <div class="kpi-val" style="color:${c.hl_unique ? "var(--cb-vermilion)" : "var(--ink)"}">${escHtml(fmtNum(c.hl_unique, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("auth_kpi_pairs_sub", { pairs: fmtNum(c.hl_pairs, lang) }))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_missing"))}</div>
+          <div class="kpi-val">${escHtml(fmtNum(c.hl_missing_unique, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("auth_kpi_pairs_sub", { pairs: fmtNum(c.hl_missing_pairs, lang) }))}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">${escHtml(t("auth_kpi_repealed"))}</div>
+          <div class="kpi-val" style="color:${c.hl_repealed_unique ? "var(--diff-stub-border)" : "var(--ink)"}">${escHtml(fmtNum(c.hl_repealed_unique, lang))}</div>
+          <div class="kpi-sub">${escHtml(t("auth_kpi_pairs_sub", { pairs: fmtNum(c.hl_repealed_pairs, lang) }))}</div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="panel-header" style="margin-bottom:0.75rem">
+          <h2 style="margin:0">${escHtml(t("auth_findings_heading"))} <span class="badge badge-kernel">${escHtml(fmtNum(c.hl_unique, lang))}</span></h2>
+          ${
+            c.hl_unique > 0
+              ? `<div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
+                   <button type="button" class="btn btn-sm" id="auth-expand-all">${escHtml(t("auth_expand_all"))}</button>
+                   <button type="button" class="btn btn-sm" id="auth-collapse-all">${escHtml(t("auth_collapse_all"))}</button>
+                   <a class="btn btn-sm" href="${buildHash("/findings", { auth: data.id })}">${escHtml(t("findings_title"))}</a>
+                 </div>`
+              : ""
+          }
+        </div>
+        ${
+          actsWithHtml ||
+          `<div class="panel"><p class="muted" style="margin:0">${escHtml(t("auth_findings_empty"))}</p></div>`
+        }
+      </section>
+
+      <section class="section-block">
+        <div class="panel">
+          <h2 style="margin-top:0">${escHtml(t("auth_clean_acts_heading", { n: fmtNum(cleanActs.length, lang) }))}</h2>
+          ${
+            cleanActs.length
+              ? `<div class="table-wrap">
+                   <table class="data-table auth-compact-table">
+                     <thead>
+                       <tr>
+                         <th>${escHtml(t("col_sr"))}</th>
+                         <th>${escHtml(t("col_abbr"))}</th>
+                         <th>${escHtml(t("col_title"))}</th>
+                         <th>${escHtml(t("col_cons"))}</th>
+                         <th>Fedlex</th>
+                       </tr>
+                     </thead>
+                     <tbody>${cleanActsRows}</tbody>
+                   </table>
+                 </div>`
+              : `<p class="muted" style="margin:0">${escHtml(t("auth_clean_acts_empty"))}</p>`
+          }
+        </div>
+      </section>
+
+      <section class="section-block">
+        <details class="panel-details">
+          <summary>${escHtml(t("auth_ka_heading", { n: fmtNum(c.kept_apart, lang), acts: fmtNum(kaActs.length, lang) }))}</summary>
+          <p class="muted" style="font-size:0.88rem">${escHtml(t("auth_ka_explain"))}</p>
+          ${
+            kaActs.length
+              ? `<div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-bottom:0.75rem">${kaReasonPills}</div>
+                 <div class="table-wrap">
+                   <table class="data-table">
+                     <thead><tr><th>${escHtml(t("col_sr"))}</th><th>${escHtml(t("col_title"))}</th><th class="num">${escHtml(t("col_ka"))}</th><th>Breakdown</th></tr></thead>
+                     <tbody>${kaActsRows}</tbody>
+                   </table>
+                 </div>`
+              : `<p class="muted" style="margin:0">${escHtml(t("auth_ka_empty"))}</p>`
+          }
+        </details>
+      </section>
+
+      <section class="section-block">
+        <details class="panel-details">
+          <summary>${escHtml(t("auth_tierb_heading"))}</summary>
+          ${
+            tbActs.length
+              ? `<p class="muted" style="font-size:0.88rem">${escHtml(
+                  t("auth_tierb_summary", {
+                    figs: fmtNum(c.tierb_figures, lang),
+                    refs: fmtNum(c.tierb_refs_flagged, lang),
+                    acts: fmtNum(tbActs.length, lang),
+                    ...tbPrec,
+                  })
+                )}</p>
+                <div class="pill-row">${tbActLinks}</div>`
+              : `<p class="muted" style="margin:0">${escHtml(t("auth_tierb_none"))}</p>`
+          }
+        </details>
+      </section>
+
+      <footer class="print-report-footer">
+        ${escHtml(
+          t("auth_print_footer", {
+            snapshot: summary.snapshot,
+            query_date: data.query_date,
+            commit: summary.git.commit,
+            url: pageUrl,
+          })
+        )}
+      </footer>
+    </div>`;
+
+  const hydrateDetails = wireLazyExcerpts(root, ctx);
+
+  root.querySelectorAll(".auth-copy-lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const l = btn.dataset.copyLang;
+      copyText(getCanonicalAuthorityUrl(data.id, l), btn, t("copied"));
+    });
+  });
+
+  const copySumBtn = root.querySelector("#auth-copy-summary");
+  copySumBtn.dataset.copyPayload = summaryText;
+  copySumBtn.addEventListener("click", () => copyText(summaryText, copySumBtn, t("copied")));
+  root.querySelector("#auth-print").addEventListener("click", () => window.print());
+
+  const expBtn = root.querySelector("#auth-expand-all");
+  if (expBtn) {
+    expBtn.addEventListener("click", () => {
+      root.querySelectorAll(".auth-excerpt-details").forEach((det) => {
+        det.open = true;
+        hydrateDetails(det);
+      });
+    });
+  }
+  const colBtn = root.querySelector("#auth-collapse-all");
+  if (colBtn) {
+    colBtn.addEventListener("click", () => {
+      root.querySelectorAll(".auth-excerpt-details").forEach((det) => {
+        det.open = false;
+      });
+    });
+  }
+
+  root.querySelector("#auth-csv").addEventListener("click", () => {
+    const hdr = [
+      "authority_id",
+      "authority_name",
+      "sr",
+      "actid",
+      "title",
+      "consolidation_date",
+      "eid",
+      "kind",
+      "des",
+      "class",
+      "present_langs",
+      "absent_langs",
+      "stub_langs",
+      "live_langs",
+      "pairs",
+      "finding_id",
+      "fedlex_de",
+      "fedlex_fr",
+      "fedlex_it",
+    ];
+    const rows = [];
+    for (const a of data.acts_with_findings || []) {
+      const title = a.titles[titleLang] || a.titles.de;
+      for (const f of a.findings || []) {
+        rows.push([
+          data.id,
+          displayName,
+          a.sr,
+          a.actid,
+          title,
+          a.consolidation_date,
+          f.eid,
+          f.kind,
+          f.des,
+          f.cls,
+          (f.present_langs || []).join(";"),
+          (f.absent_langs || []).join(";"),
+          (f.stub_langs || []).join(";"),
+          (f.live_langs || []).join(";"),
+          (f.pairs || []).map((p) => `${p[0]}->${p[1]}`).join(";"),
+          f.fid,
+          f.fedlex_links.de || "",
+          f.fedlex_links.fr || "",
+          f.fedlex_links.it || "",
+        ]);
+      }
+    }
+    triggerCsvDownload(`lean-swiss-law-authority-${data.id}-${summary.snapshot}.csv`, hdr, rows);
+  });
 }

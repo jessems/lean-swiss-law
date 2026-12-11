@@ -1,9 +1,19 @@
 // Dashboard bootstrap, shard cache, keyboard-first search, i18n/theme persistence, and hash router.
 
 import { DICT, createTranslator } from "./i18n.js";
-import { escHtml, parseHash, searchActs } from "./state.js";
+import {
+  authorityAbbr,
+  authorityName,
+  buildHash,
+  escHtml,
+  parseHash,
+  searchActs,
+  searchAuthorities,
+} from "./state.js";
 import {
   renderActView,
+  renderAuthoritiesView,
+  renderAuthorityView,
   renderBrowseView,
   renderDownloadsView,
   renderFindingView,
@@ -32,7 +42,20 @@ async function fetchJson(relPath) {
   }
 }
 
+function getUrlLang() {
+  const parsed = parseHash(window.location.hash);
+  const fromHash = (parsed.params.lang || "").toLowerCase();
+  if (fromHash && DICT[fromHash]) return fromHash;
+  try {
+    const fromQuery = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
+    if (fromQuery && DICT[fromQuery]) return fromQuery;
+  } catch {}
+  return "";
+}
+
 function getInitialLang() {
+  const fromUrl = getUrlLang();
+  if (fromUrl) return fromUrl;
   try {
     const saved = localStorage.getItem(STORAGE_LANG);
     if (saved && DICT[saved]) return saved;
@@ -117,7 +140,7 @@ function navigate(hash) {
 }
 
 // ---------------------------------------------------------------------------
-// Keyboard-first instant search combobox
+// Keyboard-first instant search combobox (offices in all languages + acts)
 // ---------------------------------------------------------------------------
 function setupSearch() {
   const input = document.getElementById("global-search");
@@ -125,16 +148,21 @@ function setupSearch() {
   if (!input || !dropdown) return;
 
   let searchRows = null;
+  let authRows = null;
   let loadingPromise = null;
   let currentMatches = [];
   let activeIndex = -1;
 
   async function ensureIndex() {
-    if (searchRows) return searchRows;
+    if (searchRows && authRows) return { searchRows, authRows };
     if (!loadingPromise) {
-      loadingPromise = fetchJson("./data/search_index.json").then((d) => {
-        searchRows = d.rows;
-        return searchRows;
+      loadingPromise = Promise.all([
+        fetchJson("./data/search_index.json"),
+        fetchJson("./data/authorities/index.json").catch(() => ({ institutions: [] })),
+      ]).then(([actData, authData]) => {
+        searchRows = actData.rows || [];
+        authRows = authData.institutions || [];
+        return { searchRows, authRows };
       });
     }
     return loadingPromise;
@@ -146,51 +174,87 @@ function setupSearch() {
     activeIndex = -1;
   }
 
-  function renderResults(matches) {
+  function renderResults(authMatches, actMatches) {
     const t = createTranslator(uiLang);
-    currentMatches = matches;
-    activeIndex = matches.length ? 0 : -1;
+    const items = [];
+    for (const inst of authMatches) {
+      items.push({ kind: "authority", hash: `#/authority/${encodeURIComponent(inst.id)}`, item: inst });
+    }
+    for (const r of actMatches) {
+      items.push({ kind: "act", hash: `#/act/${encodeURIComponent(r[0])}`, item: r });
+    }
+    currentMatches = items;
+    activeIndex = items.length ? 0 : -1;
 
     if (!input.value.trim()) {
       closeDropdown();
       return;
     }
 
-    if (!matches.length) {
+    if (!items.length) {
       dropdown.innerHTML = `<div class="search-empty">${escHtml(t("search_empty"))}</div>`;
       dropdown.hidden = false;
       input.setAttribute("aria-expanded", "true");
       return;
     }
 
-    const titleIdx = uiLang === "fr" ? 7 : uiLang === "it" ? 8 : 6;
-    dropdown.innerHTML = matches
-      .map((r, i) => {
+    const parts = [];
+    let idx = 0;
+
+    if (authMatches.length) {
+      parts.push(`<div class="search-group-head">${escHtml(t("search_group_authorities"))}</div>`);
+      for (const inst of authMatches) {
+        const i = idx++;
+        const name = authorityName(inst, uiLang);
+        const abbr = authorityAbbr(inst, uiLang);
+        const allAbbrs = [...new Set(Object.values(inst.alt_labels || {}).filter(Boolean))];
+        const abbrHint = allAbbrs.length ? allAbbrs.slice(0, 3).join(" / ") : abbr;
+        const meta = inst.hl_unique > 0
+          ? `${inst.hl_unique} prov. · ${inst.acts_checked} acts`
+          : `${inst.acts_checked} acts`;
+        parts.push(`<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="#/authority/${encodeURIComponent(inst.id)}" data-idx="${i}">
+          <div class="search-item-top">
+            <span><span class="badge badge-muted">${escHtml(t("search_office_tag"))}</span>${abbrHint ? ` <span class="search-abbr">${escHtml(abbrHint)}</span>` : ""}</span>
+            <span class="search-meta">${escHtml(meta)}</span>
+          </div>
+          <div class="search-title">${escHtml(name)}</div>
+        </a>`);
+      }
+    }
+
+    if (actMatches.length) {
+      if (authMatches.length) {
+        parts.push(`<div class="search-group-head">${escHtml(t("search_group_acts"))}</div>`);
+      }
+      const titleIdx = uiLang === "fr" ? 7 : uiLang === "it" ? 8 : 6;
+      for (const r of actMatches) {
+        const i = idx++;
         const abbrs = [r[3], r[4], r[5]].filter(Boolean);
         const uniqAbbrs = [...new Set(abbrs)].join(" / ");
         const hl = r[10] + r[11];
-        return `<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="#/act/${encodeURIComponent(r[0])}" data-idx="${i}">
+        parts.push(`<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="#/act/${encodeURIComponent(r[0])}" data-idx="${i}">
           <div class="search-item-top">
             <span><span class="search-sr">SR ${escHtml(r[1])}</span>${uniqAbbrs ? ` · <span class="search-abbr">${escHtml(uniqAbbrs)}</span>` : ""}</span>
             <span class="search-meta">${hl > 0 ? `${hl} headline` : `${r[9]} nodes`}</span>
           </div>
           <div class="search-title">${escHtml(r[titleIdx] || r[6])}</div>
-        </a>`;
-      })
-      .join("");
+        </a>`);
+      }
+    }
 
+    dropdown.innerHTML = parts.join("");
     dropdown.hidden = false;
     input.setAttribute("aria-expanded", "true");
 
     dropdown.querySelectorAll(".search-item").forEach((el) => {
       el.addEventListener("mousedown", (e) => {
         e.preventDefault();
-        const idx = Number(el.dataset.idx);
-        const r = currentMatches[idx];
-        if (r) {
+        const i = Number(el.dataset.idx);
+        const m = currentMatches[i];
+        if (m) {
           closeDropdown();
           input.blur();
-          navigate(`#/act/${encodeURIComponent(r[0])}`);
+          navigate(m.hash);
         }
       });
     });
@@ -204,9 +268,15 @@ function setupSearch() {
     });
   }
 
+  function runSearch(q) {
+    const authMatches = searchAuthorities(authRows, q, 6);
+    const actMatches = searchActs(searchRows, q, 12);
+    renderResults(authMatches, actMatches);
+  }
+
   input.addEventListener("focus", () => {
     ensureIndex().then(() => {
-      if (input.value.trim()) renderResults(searchActs(searchRows, input.value, 15));
+      if (input.value.trim()) runSearch(input.value);
     });
   });
 
@@ -216,8 +286,8 @@ function setupSearch() {
       closeDropdown();
       return;
     }
-    const rows = await ensureIndex();
-    renderResults(searchActs(rows, q, 15));
+    await ensureIndex();
+    runSearch(q);
   });
 
   input.addEventListener("keydown", (e) => {
@@ -241,7 +311,7 @@ function setupSearch() {
       if (target) {
         closeDropdown();
         input.blur();
-        navigate(`#/act/${encodeURIComponent(target[0])}`);
+        navigate(target.hash);
       }
     }
   });
@@ -270,11 +340,20 @@ async function routeNow() {
   if (!main || !summary) return;
 
   const parsed = parseHash(window.location.hash);
+
+  // Respect explicit ?lang=de|fr|it|en in URL (e.g. emailed authority links)
+  const urlLang = (parsed.params.lang || "").toLowerCase();
+  if (urlLang && DICT[urlLang] && urlLang !== uiLang) {
+    uiLang = urlLang;
+    applyLangChrome();
+  }
+
   const t = createTranslator(uiLang);
 
   // Update active nav link
+  const navRoute = parsed.route === "authority" ? "authorities" : parsed.route;
   document.querySelectorAll("#main-nav a").forEach((a) => {
-    const active = a.dataset.route === parsed.route;
+    const active = a.dataset.route === navRoute;
     if (active) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
@@ -292,6 +371,9 @@ async function routeNow() {
     loadHeadlineFindings: () => fetchJson("./data/findings_headline.json"),
     loadKeptApartChapter: (ch) => fetchJson(`./data/kept_apart/sr_${encodeURIComponent(ch)}.json`),
     loadAct: (actid) => fetchJson(`./data/acts/${encodeURIComponent(actid)}.json`),
+    loadAuthoritiesIndex: () => fetchJson("./data/authorities/index.json"),
+    loadAuthority: (id) => fetchJson(`./data/authorities/${encodeURIComponent(id)}.json`),
+    loadReports: () => fetchJson("./data/reports.json").catch(() => ({})),
   };
 
   // Hide any lingering corpus map tooltip on route change
@@ -302,6 +384,10 @@ async function routeNow() {
     await renderHomeView(main, ctx);
   } else if (parsed.route === "browse") {
     await renderBrowseView(main, ctx, parsed.params);
+  } else if (parsed.route === "authorities") {
+    await renderAuthoritiesView(main, ctx, parsed.params);
+  } else if (parsed.route === "authority") {
+    await renderAuthorityView(main, ctx, parsed.id, parsed.params);
   } else if (parsed.route === "findings") {
     await renderFindingsView(main, ctx, parsed.params);
   } else if (parsed.route === "act") {
@@ -341,6 +427,15 @@ async function init() {
         try {
           localStorage.setItem(STORAGE_LANG, uiLang);
         } catch {}
+        // If current hash explicitly carries ?lang=..., update it so it doesn't revert
+        const parsed = parseHash(window.location.hash);
+        if (parsed.params.lang) {
+          const pathPart = (window.location.hash || "#/").replace(/^#/, "").split("?")[0] || "/";
+          const nextHash = buildHash(pathPart, { ...parsed.params, lang: uiLang });
+          try {
+            history.replaceState(null, "", nextHash);
+          } catch {}
+        }
         applyLangChrome();
         routeNow();
       }
