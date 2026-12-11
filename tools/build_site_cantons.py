@@ -360,6 +360,7 @@ def extract_canton_excerpts(act_row: dict, finding_groups: list, langs: tuple) -
                 "second_status": fg["second_status"],
                 "second_reason": fg["second_reason"],
                 "pairs": fg["pairs"],
+                "portal_status": fg.get("portal_status", "not_checked"),
                 "portal_urls": {l: act_row.get(f"url_{l}", "") for l in langs},
                 "excerpts": excerpts,
             }
@@ -579,6 +580,13 @@ def main() -> None:
     romansh = read_json(CANTONS_RES / "romansh_summary.json") if (CANTONS_RES / "romansh_summary.json").exists() else {}
     pilot_portal = summarize_pilot_portal(CANTONS_RES / "pilot_portal_agreement.json")
     portal_conf = load_optional_portal_confirmation()
+    # per-finding portal status (tools/portal_confirmation.py): confirmed | not_confirmed | not_found |
+    # pdf_only; findings without an entry are `not_checked`
+    _pc_path = CANTONS_RES / "portal_confirmation.json"
+    portal_item = {}
+    if _pc_path.exists():
+        for it in read_json(_pc_path).get("items", []):
+            portal_item[(it["actid"], it["src"], it["dst"], it["class"], it["eid"])] = it["portal"]
     council_prec = load_optional_council_precision(counts)
 
     # Cross-check Lean theorem totals
@@ -742,6 +750,7 @@ def main() -> None:
                     "second_reason": why,
                     "url_src": r["url_src"],
                     "url_dst": r["url_dst"],
+                    "portal_status": portal_item.get((r["actid"], r["src"], r["dst"], r["class"], r["eid"]), "not_checked"),
                 }
             )
 
@@ -875,6 +884,10 @@ def main() -> None:
                             "pairs": [],
                         }
                     grouped[gk]["pairs"].append([fr["src"], fr["dst"]])
+                    ps = portal_item.get((fr["actid"], fr["src"], fr["dst"], fr["class"], fr["eid"]), "not_checked")
+                    rank = ["confirmed", "not_confirmed", "not_found", "pdf_only", "not_checked"]
+                    prev = grouped[gk].get("portal_status", "not_checked")
+                    grouped[gk]["portal_status"] = min(prev, ps, key=rank.index)
                     if is_hl:
                         grouped[gk]["is_headline"] = True
 
@@ -1040,6 +1053,42 @@ def main() -> None:
             "items": council_prec["items"],
         },
     }
+    # Cantonal authority pages: one per canton, for the body that publishes the systematic collection
+    # (data/cantons/authorities.json, verified on the official portals). Headline findings grouped by
+    # act with their portal status; findings confirmed on the portal but kept apart are listed separately.
+    auth_src = read_json(ROOT / "data" / "cantons" / "authorities.json")
+    all_rows = []
+    for ct in CANTONS:
+        all_rows += read_json(OUT_DIR / f"acts_{ct.lower()}.json")["findings"]
+    auth_out = {"verified_on": auth_src.get("verified_on"), "note": auth_src.get("note"), "cantons": {}}
+    for ct in CANTONS:
+        a = auth_src["cantons"][ct]
+        rows = [r for r in all_rows if r["actid"].split("/")[0].upper() == ct]
+        head = [r for r in rows if r["is_headline"]]
+        kept_confirmed = [r for r in rows if not r["is_headline"] and r.get("portal_status") == "confirmed"]
+        def by_act(rs):
+            acts = {}
+            for r in rs:
+                acts.setdefault(r["actid"], {"actid": r["actid"], "number": r["number"], "slug": r["slug"], "provisions": {}})
+                pv = acts[r["actid"]]["provisions"].setdefault((r["cls"], r["eid"]), {
+                    "fid": r["fid"], "cls": r["cls"], "eid": r["eid"], "des": r["des"], "kind": r["kind"],
+                    "ctx": r["ctx"], "group": r["group"], "pairs": [], "portal_status": r.get("portal_status"),
+                    "second_status": r["second_status"], "url_src": r["url_src"], "url_dst": r["url_dst"]})
+                pv["pairs"].append([r["src"], r["dst"]])
+            out = []
+            for k in sorted(acts, key=lambda x: num_sort_key(acts[x]["number"], x)):
+                v = acts[k]
+                v["provisions"] = [v["provisions"][q] for q in sorted(v["provisions"])]
+                out.append(v)
+            return out
+        auth_out["cantons"][ct] = {
+            "id": f"canton-{ct.lower()}", "canton": ct, "authority": a, "portal": PORTALS[ct],
+            "headline_provisions": len({(r["actid"], r["cls"], r["eid"]) for r in head}),
+            "headline_rows": len(head), "headline_by_act": by_act(head),
+            "kept_apart_confirmed_by_act": by_act(kept_confirmed),
+        }
+    write_json(OUT_DIR / "authorities.json", auth_out)
+
     write_json(OUT_DIR / "summary.json", summary)
 
     print(
