@@ -9,7 +9,7 @@ Branch `cantons`, local commits only (nothing pushed). Numbers in tables and in 
 
 - **Primary** (Lean data, kernel-checked theorems): [benjamin-arfa/swiss-law](https://github.com/benjamin-arfa/swiss-law), MIT, commit `c5f9137565b8520591492145a1c83c5fd6f1982b` of 2026-12-07, shallow clone of 2026-12-11. Files `ch/<canton>/<lang>/<number>.md`. Origin per file from the front matter: `LexWork` and `LexFind+LexWork` = the canton's structured data; `LexFind` = text read from a PDF (page-break artefacts, no bold article lines). The extra files compared with swisslaw-git are acts not in force (`is_active: false`); where the flag is absent the act is taken to be in force (the data does not say more). Romansh is not in this source.
 - **Second reader** (corroboration only, Python): [jonashertner/swisslaw-git](https://github.com/jonashertner/swisslaw-git), CC0 1.0, commit `0a064cfad1954d929c88bc08009d1b77ce0ae0d7` (versions up to 2026-10-27). Texts of acts are not protected by copyright (Art. 5 URG).
-- **Official portals** (spot checks, GET only, 1 request/s, robots.txt read first; **142** of the 200 allowed requests used): belex.sites.be.ch, bdlf.fr.ch, lex.vs.ch, gr-lex.gr.ch. Each portal's JSON record of an act (`/api/<lang>/texts_of_law/<number>`) contains the official structured text (`xhtml_tol`), which `tools/portal_check.py` reads into the same keys as the parsers.
+- **Official portals** (spot checks, GET only, 1 request/s, robots.txt read first; **154** of the 200 allowed requests used): belex.sites.be.ch, bdlf.fr.ch, lex.vs.ch, gr-lex.gr.ch. Each portal's JSON record of an act (`/api/<lang>/texts_of_law/<number>`) contains the official structured text (`xhtml_tol`), which `tools/portal_check.py` reads into the same keys as the parsers.
 - **Canton boundaries**: BFS ThemaKart Set 2026 (cantons 2026-01-01, generalised), Swiss OGD OPEN-BY; simplified to 42 KB (`site/data/canton_map.json`).
 - **Owner decisions during the run**: the two sources were swapped at 02:04 (benjamin-arfa/swiss-law became primary, swisslaw-git the second reader); a second-reader corroboration rule was added to the publication rule; cantonal authority pages were requested for the dashboard after the merge of `origin/main`.
 
@@ -17,7 +17,7 @@ Branch `cantons`, local commits only (nothing pushed). Numbers in tables and in 
 
 Built and checked:
 - **Kernel**: `crossL` (`ChLaw/Cantons/Basic.lean`) compares any list of language trees pairwise, reusing the federal `merge`; `ChLaw/Cantons/Correct.lean` proves for all inputs that it returns exactly the plain specification (`crossL_spec`, `crossL_eq_some`, `crossL_two`, `crossL_three`) and that on de, fr, it it equals the federal `cross` (`cross_eq_crossL`); `ChLaw/Cantons/Test.lean` proves and refutes fixtures. Axioms used: `propext`, `Classical.choice`, `Quot.sound` only. Federal theorems untouched.
-- **Data and theorems**: **2,449** acts as Lean data, one theorem each (`crossL [...] [...] = some [...] := by decide +kernel`), build green, **0** quarantined (BE), the same for the others (see table).
+- **Data and theorems**: **2,449** acts as Lean data, one theorem each (`crossL [...] [...] = some [...] := by decide +kernel`), build green, nothing quarantined (see Quarantine).
 - **Guards**: `check_federal_unchanged` (federal results byte-identical to the baseline; federal Lean and tools identical to `40bc63f`), `check_lean_source`, `check_keys_cantons`, `check_counts_cantons`, mutation test (flip a `live`, drop a node: the check fails), generator determinism (two runs byte-identical).
 - **Parsers**: primary `tools/parse_md_arfa.py`, second reader `tools/parse_md_canton.py` (de/fr/it/rm), golden tests for at least three acts per canton each; rules in `docs/CANTONS_SPEC.md` sections 5 and 6.
 - **Second reader**: corroboration per finding, version drift, reverse view, Romansh single-rendering report.
@@ -38,6 +38,8 @@ Built and checked:
 
 2. **Rung 2** (60 acts per canton, fixed seed): primary against second reader, both structured and same version (table above). Three parser gaps were fixed (CORRECTIONS.md, cantonal layer).
 3. **All acts**: 2,449 acts compared, build green.
+
+Order, stated plainly: the generator was first run on all acts (to have the build and the guards) before the rung-2 sample was measured; the rung-2 measurement and the parser fixes it led to came after, and the full corpus was regenerated and rebuilt with the fixed parser (findings unchanged, CORRECTIONS.md). The pilot gate was passed before any full-corpus number was used.
 
 ## Per canton
 
@@ -128,4 +130,6 @@ See `results/cantons/generator_stats.json` and the build logs (`logs/build-canto
 - Annex documents and old amendment tables are not read by the primary parser; unnumbered paragraphs and headings are not nodes.
 - In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force.
 - No per-directorate data: the primary source has no responsible directorate per act.
+- No portal-confirmation sample of the headline: the headline is empty in all four cantons. Instead every structured-act finding was checked on the portal, plus a random recall sample of acts per canton.
+- Scope was not cut: all four cantons, the Romansh side report and the EN/DE/FR/IT UI strings were done.
 - No human (lawyer or linguist) review; no outreach to the cantons or to the maintainers of the two renderings.
