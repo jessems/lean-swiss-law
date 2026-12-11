@@ -1,6 +1,8 @@
 <!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. -->
 # lean-swiss-law
 
+[![verify](https://github.com/jessems/lean-swiss-law/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/jessems/lean-swiss-law/actions/workflows/verify.yml)
+
 Swiss federal legislation in force, as Lean data: the structure of each federal act in its German, French and Italian versions, and the footnote links between acts. The proof checker then checks the exact list of structural differences between the three language versions of each act, and the status of each footnote link to another act.
 
 **Dashboard:** <https://jessems.github.io/lean-swiss-law/>
@@ -98,6 +100,12 @@ The results describe the law as published on Fedlex at the snapshot date, **2026
 6. **Render.** `tools/render_readme.py` fills this page from `results/counts.json`.
 
 The check modules and the index together contain **7,003** theorems: 1,761 compare the language versions of an act, 5,241 state the link statuses of an act, and the index is checked once. Core Lean only: no Mathlib, no `native_decide`, no axioms of our own; the theorems use at most Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+
+## Continuous verification
+
+Every push and pull request is kernel-checked from a clean checkout on a GitHub-hosted runner by [`.github/workflows/verify.yml`](.github/workflows/verify.yml) (the badge at the top shows the result for `main`). The workflow installs the Lean toolchain pinned in `lean-toolchain` (core Lean only), runs `lake build` for each layer (federal, cantonal, cantonal numbering consistency) so that the kernel re-checks every generated theorem, runs the guards that need no network and no source cache (`check_lean_source.py`, `check_keys.py`, `check_keys_cantons.py`, `check_counts.py`, `check_counts_cantons.py`, `check_consistency.py`, `check_federal_unchanged.py`, and the unit tests that need no cache), and runs the mutation tests (a wrong fact planted in a copy of a data module must make the build fail). The summary of each run lists, per layer, the modules, the theorems, the result, the build time and the peak memory. When a layer's Lean sources are byte-identical to sources already checked green (for example a commit that only changes the dashboard), the run says so instead of rebuilding; a failed check is never reused as a pass.
+
+**What the green check means:** every claim stated in the Lean files (each exact list of differences, link statuses and numbering jumps) was accepted by the Lean kernel; no proof uses `sorry`, `native_decide` or an axiom of our own; and the published counts and CSV files agree with the claims. **What it does not mean:** it proves the lists against the generated data, not that the parser read the Fedlex XML (or the cantonal sources) correctly. The parser, the generator and the source data are not checked by the kernel, and nothing is fetched from Fedlex in CI; the parser's golden tests need the XML cache and are run locally. It is not a judgement on the law.
 
 ## Reproduce
 

@@ -205,11 +205,15 @@ jobs:
 
       - name: Federal mutation test
         if: steps.marker.outputs.cache-hit != 'true'
-        run: sh tools/mutation_test.sh
+        run: |
+          sh tools/mutation_test.sh
+          echo "kernel error on the mutated module:"; grep -m1 -A4 "error" .cache/mutation/mutated.log
 
       - name: Cantonal mutation test
         if: steps.marker.outputs.cache-hit != 'true'
-        run: sh tools/mutation_test_cantons.sh
+        run: |
+          sh tools/mutation_test_cantons.sh
+          for k in live drop; do echo "kernel error ($k):"; grep -m1 -A4 "error" .cache/mutation_cantons/mutated_$k.log; done
 
       - name: Save the marker (green runs only)
         if: success() && steps.marker.outputs.cache-hit != 'true'
