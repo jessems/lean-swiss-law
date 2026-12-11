@@ -1,6 +1,10 @@
 name = "lean-swiss-law"
 version = "0.1.0"
-defaultTargets = ["ChLaw"]
+defaultTargets = ["ChLaw", "ChLawCantons"]
 
 [[lean_lib]]
 name = "ChLaw"
+
+[[lean_lib]]
+name = "ChLawCantons"
+roots = ["ChLaw.Cantons.All"]
