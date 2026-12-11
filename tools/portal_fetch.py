@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache" / "portal"
 LOG = CACHE / "reqlog.txt"
 UA = "lean-swiss-law research client (max 1 req/s)"
-MAX_REQUESTS = 200
+MAX_REQUESTS = 320  # 200 for the cantonal run; +120 for the consistency precision sample (owner OK, 2026-12-11)
 HOSTS = {"BE": "https://www.belex.sites.be.ch", "FR": "https://bdlf.fr.ch",
          "VS": "https://lex.vs.ch", "GR": "https://www.gr-lex.gr.ch",
          # LexWork portals of single-language cantons (consistency pilot)
