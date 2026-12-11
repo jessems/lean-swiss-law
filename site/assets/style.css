@@ -49,6 +49,18 @@
   --map-lake-stroke: #a8bfd0;
   --map-stroke: #ffffff;
 
+  /* Cantonal map sequential scale (0 is a visible light tint, colour-blind-safe) */
+  --canton-rate-0: #cde6f2;
+  --canton-rate-1: #7ec0e2;
+  --canton-rate-2: #2c88b8;
+  --canton-rate-3: #d98a1c;
+  --canton-rate-4: #b84200;
+  --canton-hatch-bg: #eef0ed;
+  --canton-hatch-line: #b9c0c7;
+  --canton-stroke: #ffffff;
+  --canton-pill-bg: rgba(255, 255, 255, 0.92);
+  --canton-pill-border: #8b95a1;
+
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
   --radius: 4px;
@@ -101,6 +113,17 @@
   --map-lake: #15202b;
   --map-lake-stroke: #3a5064;
   --map-stroke: #181c22;
+
+  --canton-rate-0: #1e4b66;
+  --canton-rate-1: #2a6e96;
+  --canton-rate-2: #3b93c4;
+  --canton-rate-3: #d48c20;
+  --canton-rate-4: #e06528;
+  --canton-hatch-bg: #20262e;
+  --canton-hatch-line: #495463;
+  --canton-stroke: #181c22;
+  --canton-pill-bg: rgba(24, 28, 34, 0.92);
+  --canton-pill-border: #647182;
 
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.55);
@@ -1198,6 +1221,281 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
   margin-bottom: 0.75rem;
 }
 
+/* Search layer tag (federal SR vs cantonal code) */
+.search-layer-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.05rem 0.35rem;
+  border-radius: 3px;
+  background: var(--cb-blue-soft);
+  color: var(--cb-blue);
+  border: 1px solid var(--border);
+  margin-right: 0.35rem;
+  vertical-align: middle;
+}
+
+/* Cantonal layer landing divider */
+.canton-landing-section {
+  border-top: 2px solid var(--border-strong);
+  padding-top: 1.4rem;
+  margin-top: 2rem;
+}
+.canton-landing-head {
+  margin-bottom: 0.85rem;
+}
+.canton-landing-head h2 {
+  margin: 0.1rem 0 0.35rem;
+}
+.canton-landing-head p {
+  margin: 0;
+  max-width: 56rem;
+}
+
+/* Cantonal choropleth map */
+.canton-map-svg-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  margin: 0.35rem auto 0.65rem;
+}
+.canton-map-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.canton-shape {
+  stroke: var(--canton-stroke);
+  stroke-width: 1.05;
+  stroke-linejoin: round;
+  transition: opacity 0.14s ease, stroke-width 0.14s ease;
+}
+.canton-shape-single {
+  cursor: help;
+}
+.canton-shape-single:hover,
+.canton-shape-single:focus-visible {
+  stroke: var(--ink);
+  stroke-width: 1.8;
+  outline: none;
+}
+.canton-map-link {
+  text-decoration: none;
+  cursor: pointer;
+}
+.canton-map-link:focus-visible {
+  outline: none;
+}
+.canton-map-link:hover .canton-shape-multi,
+.canton-map-link:focus-visible .canton-shape-multi {
+  stroke: var(--ink);
+  stroke-width: 2.2;
+  filter: brightness(0.95);
+}
+.canton-map-link:focus-visible .canton-label-pill {
+  stroke: var(--focus);
+  stroke-width: 2;
+}
+.canton-label-pill {
+  fill: var(--canton-pill-bg);
+  stroke: var(--canton-pill-border);
+  stroke-width: 0.9;
+}
+.canton-label-code {
+  font-family: var(--font-sans);
+  font-size: 8.8px;
+  font-weight: 700;
+  fill: var(--ink);
+}
+.canton-label-val {
+  font-family: var(--font-mono);
+  font-size: 8.6px;
+  font-weight: 700;
+  fill: var(--ink);
+}
+.canton-label-note {
+  font-family: var(--font-mono);
+  font-size: 7.4px;
+  font-weight: 600;
+  fill: var(--ink-muted);
+}
+.canton-tooltip {
+  position: absolute;
+  z-index: 30;
+  pointer-events: none;
+  min-width: 185px;
+  max-width: min(290px, calc(100% - 16px));
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 0.5rem 0.7rem;
+  box-shadow: var(--shadow-lg);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+.canton-tip-line {
+  margin-top: 0.16rem;
+}
+.canton-tip-note {
+  margin-top: 0.25rem;
+  color: var(--cb-amber);
+  font-weight: 600;
+}
+.canton-tip-hint {
+  margin-top: 0.25rem;
+  color: var(--ink-faint);
+  font-size: 0.72rem;
+}
+.canton-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.78rem;
+}
+.canton-legend-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+}
+.canton-legend-title {
+  font-weight: 700;
+  color: var(--ink);
+}
+.canton-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--ink-muted);
+}
+.legend-swatch-hatch {
+  background-color: var(--canton-hatch-bg);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--canton-hatch-line),
+    var(--canton-hatch-line) 1.5px,
+    transparent 1.5px,
+    transparent 5px
+  );
+  border: 1px solid var(--border-strong);
+}
+.canton-map-summary {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  margin: 0.6rem 0 0;
+  line-height: 1.45;
+}
+.canton-map-attribution {
+  margin-top: 0.75rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+/* Cantonal overview cards & detail grids */
+.canton-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.canton-overview-card {
+  margin-bottom: 0;
+}
+.canton-card-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 0.85rem;
+  font-size: 0.84rem;
+}
+.canton-card-stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  padding: 0.4rem 0.55rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.canton-card-stats .faint {
+  font-size: 0.72rem;
+}
+.canton-verify-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.canton-kv-list {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  font-size: 0.84rem;
+}
+.canton-kv-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.2rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.canton-kv-list li:last-child {
+  border-bottom: 0;
+}
+.canton-reason-list {
+  margin: 0.45rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.77rem;
+  color: var(--ink-muted);
+}
+.canton-stat-val {
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin-top: 0.35rem;
+}
+#canton-acts-q,
+#canton-acts-cls {
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 0.36rem 0.55rem;
+  color: var(--ink);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* 2-column side-by-side comparison for cantonal acts & findings */
+.bi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 0.9rem 0;
+}
+.tri-parent-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.5rem 0.65rem;
+  margin-bottom: 0.55rem;
+  font-size: 0.84rem;
+}
+.tri-parent-box .tri-container-title {
+  margin-bottom: 0.2rem;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -1219,9 +1517,12 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
 /* Responsive */
 @media (max-width: 960px) {
   .tri-grid { grid-template-columns: 1fr; }
+  .bi-grid { grid-template-columns: 1fr; }
   .charts-grid { grid-template-columns: 1fr; }
   .explain-grid { grid-template-columns: 1fr; }
   .explain-why-layout { grid-template-columns: 1fr; }
+  .canton-cards-grid { grid-template-columns: 1fr; }
+  .canton-verify-grid { grid-template-columns: 1fr; }
   .footer-meta { text-align: left; }
   .footer-links { justify-content: flex-start; }
 }
@@ -1233,6 +1534,8 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
   h1 { font-size: 1.4rem; }
   .kpi-val { font-size: 1.45rem; }
   .panel { padding: 0.95rem; }
+  .canton-card-stats { grid-template-columns: 1fr; }
+  #canton-acts-q { min-width: 0 !important; width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1266,6 +1569,7 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
   .container { max-width: none; padding: 0; }
   .panel { border: 1px solid #888; box-shadow: none; break-inside: avoid; margin-bottom: 0.75rem; padding: 0.75rem; }
   .tri-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 0.5rem; }
+  .bi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 0.5rem; }
   .tri-col { break-inside: avoid; }
   a { color: #000; text-decoration: none; }
   a[href^="https://www.fedlex.admin.ch"]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #333; word-break: break-all; }

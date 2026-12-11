@@ -38,6 +38,21 @@ export function parseHash(hashStr) {
   if (segs[0] === "findings") return { route: "findings", id: "", params };
   if (segs[0] === "act" && segs[1]) return { route: "act", id: decodeURIComponent(segs[1]), params };
   if (segs[0] === "finding" && segs[1]) return { route: "finding", id: decodeURIComponent(segs[1]), params };
+  if (segs[0] === "cantons") return { route: "cantons", id: "", params };
+  if (segs[0] === "canton" && segs[1]) {
+    return { route: "canton", id: decodeURIComponent(segs[1]).toUpperCase(), params };
+  }
+  if (segs[0] === "cact" && segs[1] && segs[2]) {
+    const ct = decodeURIComponent(segs[1]).toUpperCase();
+    const num = decodeURIComponent(segs.slice(2).join("/"));
+    return { route: "cact", canton: ct, number: num, id: `${ct.toLowerCase()}/${num}`, params };
+  }
+  if (segs[0] === "cfinding" && segs[1] && segs[2] && segs[3]) {
+    const ct = decodeURIComponent(segs[1]).toUpperCase();
+    const num = decodeURIComponent(segs[2]);
+    const fid = decodeURIComponent(segs[3]);
+    return { route: "cfinding", canton: ct, number: num, id: fid, params };
+  }
   if (segs[0] === "method") return { route: "method", id: "", params };
   if (segs[0] === "downloads") return { route: "downloads", id: "", params };
   return { route: "home", id: "", params };
@@ -64,6 +79,44 @@ export function compareSr(a, b) {
   return 0;
 }
 
+export function scoreFederalAct(r, q, tokens) {
+  const sr = r[1];
+  const srLow = sr.toLowerCase();
+  const sDe = foldText(r[3]);
+  const sFr = foldText(r[4]);
+  const sIt = foldText(r[5]);
+  const tDe = foldText(r[6]);
+  const tFr = foldText(r[7]);
+  const tIt = foldText(r[8]);
+
+  let score = 0;
+  if (srLow === q || `sr ${srLow}` === q) {
+    score = 1000;
+  } else if (sDe === q || sFr === q || sIt === q) {
+    score = 900;
+  } else if (srLow.startsWith(q) || `sr ${srLow}`.startsWith(q)) {
+    score = 800 - Math.min(80, Math.abs(srLow.length - q.length));
+  } else if (
+    (sDe && sDe.startsWith(q)) ||
+    (sFr && sFr.startsWith(q)) ||
+    (sIt && sIt.startsWith(q))
+  ) {
+    score = 720;
+  } else {
+    const hay = `sr ${srLow} ${sDe} ${sFr} ${sIt} ${tDe} ${tFr} ${tIt}`;
+    for (const tok of tokens) {
+      if (!hay.includes(tok)) return 0;
+    }
+    if (tDe.includes(q) || tFr.includes(q) || tIt.includes(q)) {
+      score = 500;
+    } else {
+      score = 300;
+    }
+  }
+  score += Math.min(20, r[10] + r[11] > 0 ? 15 : 0);
+  return score;
+}
+
 // Search index rows: [actid, sr, sr1, s_de, s_fr, s_it, t_de, t_fr, t_it, nodes, hl_m, hl_r, ka, dup]
 export function searchActs(indexRows, query, limit = 15) {
   const q = foldText(query);
@@ -73,47 +126,8 @@ export function searchActs(indexRows, query, limit = 15) {
 
   for (let i = 0; i < indexRows.length; i++) {
     const r = indexRows[i];
-    const sr = r[1];
-    const srLow = sr.toLowerCase();
-    const sDe = foldText(r[3]);
-    const sFr = foldText(r[4]);
-    const sIt = foldText(r[5]);
-    const tDe = foldText(r[6]);
-    const tFr = foldText(r[7]);
-    const tIt = foldText(r[8]);
-
-    let score = 0;
-    if (srLow === q) {
-      score = 1000;
-    } else if (sDe === q || sFr === q || sIt === q) {
-      score = 900;
-    } else if (srLow.startsWith(q)) {
-      score = 800 - (srLow.length - q.length);
-    } else if (
-      (sDe && sDe.startsWith(q)) ||
-      (sFr && sFr.startsWith(q)) ||
-      (sIt && sIt.startsWith(q))
-    ) {
-      score = 720;
-    } else {
-      const hay = `${srLow} ${sDe} ${sFr} ${sIt} ${tDe} ${tFr} ${tIt}`;
-      let ok = true;
-      for (const tok of tokens) {
-        if (!hay.includes(tok)) {
-          ok = false;
-          break;
-        }
-      }
-      if (!ok) continue;
-      if (tDe.includes(q) || tFr.includes(q) || tIt.includes(q)) {
-        score = 500;
-      } else {
-        score = 300;
-      }
-    }
-    // Mild boost for acts with headline findings or larger provision count as tie-breaker
-    score += Math.min(20, (r[10] + r[11]) > 0 ? 15 : 0);
-    scored.push({ score, row: r });
+    const score = scoreFederalAct(r, q, tokens);
+    if (score > 0) scored.push({ score, row: r });
   }
 
   scored.sort((a, b) => {
@@ -121,6 +135,86 @@ export function searchActs(indexRows, query, limit = 15) {
     return compareSr(a.row[1], b.row[1]);
   });
   return scored.slice(0, limit).map((x) => x.row);
+}
+
+// Cantonal search index rows: [actid, canton, number, slug, cls, t_de, t_fr, t_it, nodes_max, hl, f_total]
+export function scoreCantonAct(r, q, tokens) {
+  const ct = r[1].toLowerCase();
+  const num = r[2].toLowerCase();
+  const ctNumSpace = `${ct} ${num}`;
+  const ctNumSlash = `${ct}/${num}`;
+  const tDe = foldText(r[5]);
+  const tFr = foldText(r[6]);
+  const tIt = foldText(r[7]);
+
+  let score = 0;
+  if (ctNumSpace === q || ctNumSlash === q) {
+    score = 1010;
+  } else if (ctNumSpace.startsWith(q) || ctNumSlash.startsWith(q)) {
+    score = 860 - Math.min(60, Math.abs(ctNumSpace.length - q.length));
+  } else if (num === q) {
+    score = 780;
+  } else if (num.startsWith(q)) {
+    score = 710 - Math.min(60, Math.abs(num.length - q.length));
+  } else {
+    const hay = `${ct} ${num} ${ctNumSlash} ${tDe} ${tFr} ${tIt}`;
+    for (const tok of tokens) {
+      if (!hay.includes(tok)) return 0;
+    }
+    if (tokens.length >= 2 && tokens[0] === ct && (tDe.includes(tokens.slice(1).join(" ")) || tFr.includes(tokens.slice(1).join(" ")) || tIt.includes(tokens.slice(1).join(" ")))) {
+      score = 620;
+    } else if (tDe.includes(q) || tFr.includes(q) || tIt.includes(q)) {
+      score = 490;
+    } else {
+      score = 310;
+    }
+  }
+  score += r[9] > 0 ? 15 : r[10] > 0 ? 8 : 0;
+  return score;
+}
+
+export function searchCantonActs(cantonRows, query, limit = 15) {
+  const q = foldText(query);
+  if (!q || !cantonRows || !cantonRows.length) return [];
+  const tokens = q.split(/\s+/).filter(Boolean);
+  const scored = [];
+  for (let i = 0; i < cantonRows.length; i++) {
+    const r = cantonRows[i];
+    const score = scoreCantonAct(r, q, tokens);
+    if (score > 0) scored.push({ score, row: r });
+  }
+  scored.sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    if (a.row[1] !== b.row[1]) return a.row[1] < b.row[1] ? -1 : 1;
+    return compareSr(a.row[2], b.row[2]);
+  });
+  return scored.slice(0, limit).map((x) => x.row);
+}
+
+export function searchAllActs(fedRows, cantonRows, query, limit = 15) {
+  const q = foldText(query);
+  if (!q) return [];
+  const tokens = q.split(/\s+/).filter(Boolean);
+  const scored = [];
+  if (fedRows) {
+    for (let i = 0; i < fedRows.length; i++) {
+      const r = fedRows[i];
+      const score = scoreFederalAct(r, q, tokens);
+      if (score > 0) scored.push({ kind: "federal", score, row: r, key: r[1] });
+    }
+  }
+  if (cantonRows) {
+    for (let i = 0; i < cantonRows.length; i++) {
+      const r = cantonRows[i];
+      const score = scoreCantonAct(r, q, tokens);
+      if (score > 0) scored.push({ kind: "canton", score, row: r, key: `${r[1]} ${r[2]}` });
+    }
+  }
+  scored.sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    return compareSr(a.key, b.key);
+  });
+  return scored.slice(0, limit);
 }
 
 // Headline findings rows: [fid, actid, sr, sr1, cls, src, dst, odd, odd_role, eid, kind, des, ctx, link]

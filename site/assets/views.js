@@ -11,6 +11,7 @@ import {
 } from "./state.js";
 import { LANG_NAMES, fmtBytes, fmtNum, srChapterName } from "./i18n.js";
 import {
+  renderCantonMap,
   renderChapterBarChart,
   renderContextChart,
   renderCorpusMap,
@@ -169,7 +170,7 @@ export function renderTriColumnComparison(finding, t, uiLang) {
 // 1. Landing View (#/)
 // ---------------------------------------------------------------------------
 export async function renderHomeView(root, ctx) {
-  const { summary, examples, t, lang, navigate, loadCorpusMap, loadLanguageMap } = ctx;
+  const { summary, examples, t, lang, navigate, loadCorpusMap, loadLanguageMap, loadCantonMap, loadCantonSummary } = ctx;
   const f = summary.funnel;
   const hl = summary.headline;
   const ka = summary.kept_apart;
@@ -270,6 +271,17 @@ export async function renderHomeView(root, ctx) {
             <h3>${escHtml(t("explain_not_title"))}</h3>
             <p class="muted">${escHtml(t("explain_not_body"))}</p>
           </article>
+        </div>
+      </section>
+
+      <section class="section-block canton-landing-section" id="landing-canton-section" aria-labelledby="canton-landing-heading">
+        <div class="canton-landing-head">
+          <p class="eyebrow">${escHtml(t("canton_section_eyebrow"))}</p>
+          <h2 id="canton-landing-heading">${escHtml(t("canton_section_title"))}</h2>
+          <p class="muted" style="max-width:52rem">${escHtml(t("canton_section_sub"))}</p>
+        </div>
+        <div class="chart-card" id="chart-canton-map">
+          <p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_loading"))}</p>
         </div>
       </section>
     </div>`;
@@ -382,6 +394,48 @@ export async function renderHomeView(root, ctx) {
       }, { once: true });
     } else {
       triggerLangMap();
+    }
+  }
+
+  // Lazy-load canton_map.json + cantons/summary.json when scrolled near the cantonal map section
+  const cantonMapEl = root.querySelector("#chart-canton-map");
+  if (cantonMapEl && loadCantonMap && loadCantonSummary) {
+    let cantonMapStarted = false;
+    const triggerCantonMap = async () => {
+      if (cantonMapStarted) return;
+      cantonMapStarted = true;
+      try {
+        const [cMapData, cSumData] = await Promise.all([loadCantonMap(), loadCantonSummary()]);
+        if (document.body.contains(cantonMapEl)) {
+          renderCantonMap(cantonMapEl, cMapData, cSumData, t, lang, { showOverviewLink: true });
+        }
+      } catch {
+        if (document.body.contains(cantonMapEl)) {
+          cantonMapEl.innerHTML = `<p class="muted" style="margin:0;font-size:0.86rem">${escHtml(t("canton_map_error"))}</p>`;
+        }
+      }
+    };
+    if ("IntersectionObserver" in window) {
+      const obsC = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            obsC.disconnect();
+            triggerCantonMap();
+          }
+        },
+        { rootMargin: "250px 0px" }
+      );
+      obsC.observe(cantonMapEl);
+      window.addEventListener(
+        "beforeprint",
+        () => {
+          obsC.disconnect();
+          triggerCantonMap();
+        },
+        { once: true }
+      );
+    } else {
+      triggerCantonMap();
     }
   }
 
@@ -1358,13 +1412,15 @@ export function renderMethodView(root, ctx) {
         <h2>${escHtml(t("method_caveats"))}</h2>
         <ul style="padding-left:1.2rem;margin:0;font-size:0.9rem">
           <li><strong>Snapshot only:</strong> reflects Fedlex consolidations applicable on ${escHtml(summary.snapshot)} with XML in all three languages. No historical versions.</li>
-          <li><strong>Scope:</strong> federal acts in SR 1–9 only. International treaties (SR 0.*) and cantonal law are out of scope.</li>
+          <li><strong>Federal scope:</strong> federal acts in SR 1–9 only (international treaties SR 0.* excluded). The four multilingual cantons are documented separately in the Cantonal layer section below and never share a total or chart with federal figures.</li>
           <li><strong>Kept-apart differences:</strong> non-body contexts (preamble, transitional/final, amending, annex), Fedlex-generated identifiers (<code>bull_uN</code>, <code>lbl_tab</code>, label-text eIds), and the ${fmtNum(summary.kept_apart.dup_conflict.acts, lang)} acts with conflicting duplicate eIds are never included in headline counts; their precision has not been measured.</li>
           <li><strong>Tier B unverified candidates:</strong> number-word normalisation for figures and the council resolution policy for plain-text references are not yet implemented; both classes have low measured precision and are never mixed into headline totals.</li>
           <li><strong>No human legal review:</strong> neither the full findings list nor the worked examples have been reviewed by a lawyer or Federal Chancellery linguist.</li>
           <li><strong>Best-effort anchors:</strong> Fedlex act URLs are exact; <code>#…</code> provision anchors are best effort.</li>
         </ul>
       </section>
+
+      <div id="method-canton-mount"></div>
 
       <section class="panel">
         <h2>${escHtml(t("method_corrections"))}</h2>
@@ -1391,6 +1447,18 @@ export function renderMethodView(root, ctx) {
   root.querySelector("#copy-cite-btn").addEventListener("click", (e) => {
     copyText(citeSentence, e.currentTarget, t("copied"));
   });
+
+  // Lazily populate the separate Cantonal layer section on #/method
+  const cantonMount = root.querySelector("#method-canton-mount");
+  if (cantonMount && ctx.loadCantonSummary) {
+    Promise.all([import("./cantons.js"), ctx.loadCantonSummary()])
+      .then(([mod, cs]) => {
+        if (document.body.contains(cantonMount)) {
+          mod.renderMethodCantonSection(cantonMount, cs, t, lang);
+        }
+      })
+      .catch(() => {});
+  }
 }
 
 // ---------------------------------------------------------------------------

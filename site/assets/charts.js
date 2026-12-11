@@ -2,7 +2,7 @@
 // Every visual has an accessible text alternative and a "Show as table" toggle.
 
 import { escHtml, squarify } from "./state.js";
-import { fmtNum, srChapterName } from "./i18n.js";
+import { cantonName, fmtNum, srChapterName } from "./i18n.js";
 
 function cssVar(name, fallback) {
   if (typeof document === "undefined") return fallback;
@@ -989,4 +989,280 @@ export function renderLanguageRegionsMap(mount, mapData, t, lang) {
     t
   );
 }
+
+// ---------------------------------------------------------------------------
+// 8. Swiss Cantons Map (hand-written SVG from BFS ThemaKart 2026 canton_map.json)
+// ---------------------------------------------------------------------------
+let cantonMapSeq = 0;
+
+function fmtRate(rate, lang) {
+  const val = Number(rate ?? 0);
+  const loc = lang === "de" ? "de-CH" : lang === "fr" ? "fr-CH" : lang === "it" ? "it-CH" : "en-US";
+  return new Intl.NumberFormat(loc, { minimumFractionDigits: 1, maximumFractionDigits: 2 }).format(val);
+}
+
+function cantonRateColorVar(rate) {
+  const r = Number(rate ?? 0);
+  if (r <= 0) return "var(--canton-rate-0)";
+  if (r < 0.5) return "var(--canton-rate-1)";
+  if (r < 2.0) return "var(--canton-rate-2)";
+  if (r < 5.0) return "var(--canton-rate-3)";
+  return "var(--canton-rate-4)";
+}
+
+export function renderCantonMap(mount, mapData, cantonSummary, t, lang, opts = {}) {
+  const seq = ++cantonMapSeq;
+  const hatchId = `canton-hatch-${seq}`;
+  const W = mapData.width || 600;
+  const H = mapData.height || 390;
+  const cantonsGeo = mapData.cantons || [];
+  const multiMap = cantonSummary.cantons || {};
+  const multiOrder = cantonSummary.canton_order || ["BE", "FR", "VS", "GR"];
+  const multiSet = new Set(multiOrder);
+  const primaryOnlySingle = new Set(["SZ", "TI"]);
+  const showOverviewLink = Boolean(opts.showOverviewLink);
+
+  const singleCantons = cantonsGeo.filter((c) => !multiSet.has(c.id));
+
+  // Build SVG shapes: 22 single-official-language cantons first, then 4 multilingual cantons on top
+  const singlePaths = singleCantons
+    .map((c) => {
+      const cname = cantonName(c.id, lang) || c.name;
+      const extra = primaryOnlySingle.has(c.id) ? ` ${t("canton_map_sz_ti_note")}` : "";
+      const aria = `${cname} (${c.id}): ${t("canton_map_one_lang")}.${extra}`;
+      return `<path class="canton-shape canton-shape-single" data-ct="${escHtml(c.id)}" d="${escHtml(c.d)}" fill="url(#${hatchId})" tabindex="0" role="img" aria-label="${escHtml(aria)}"><title>${escHtml(aria)}</title></path>`;
+    })
+    .join("");
+
+  const multiShapes = cantonsGeo
+    .filter((c) => multiSet.has(c.id))
+    .map((c) => {
+      const info = multiMap[c.id];
+      const cname = cantonName(c.id, lang) || c.name;
+      const rate = info?.corroboration?.headline?.per_1000_compared_provisions ?? 0;
+      const rateStr = fmtRate(rate, lang);
+      const fill = cantonRateColorVar(rate);
+      const langsStr = (info?.languages || []).map((l) => l.toUpperCase()).join("/");
+      const grExtra = c.id === "GR" ? ` — ${t("canton_map_gr_note")}` : "";
+      const aria = `${cname} (${c.id}): ${langsStr}, ${fmtNum(info?.acts?.compared || 0, lang)} ${t("canton_map_col_acts").toLowerCase()}, ${rateStr} / 1,000${grExtra}. ${t("canton_map_click_hint")}`;
+      const href = `#/canton/${encodeURIComponent(c.id.toLowerCase())}`;
+      const lx = Number(c.lx);
+      const ly = Number(c.ly);
+      const pillH = c.id === "GR" ? 31 : 23;
+      const pillW = c.id === "GR" ? 42 : 38;
+      return `<a href="${href}" class="canton-map-link" data-ct="${escHtml(c.id)}" tabindex="0" aria-label="${escHtml(aria)}">
+        <path class="canton-shape canton-shape-multi" d="${escHtml(c.d)}" fill="${fill}" />
+        <g class="canton-label-group" pointer-events="none">
+          <rect class="canton-label-pill" x="${(lx - pillW / 2).toFixed(1)}" y="${(ly - pillH / 2).toFixed(1)}" width="${pillW}" height="${pillH}" rx="4" />
+          <text class="canton-label-code" x="${lx.toFixed(1)}" y="${(ly - (c.id === "GR" ? 4 : 1)).toFixed(1)}" text-anchor="middle">${escHtml(c.id)}</text>
+          <text class="canton-label-val" x="${lx.toFixed(1)}" y="${(ly + (c.id === "GR" ? 5.5 : 8.5)).toFixed(1)}" text-anchor="middle">${escHtml(rateStr)}</text>
+          ${c.id === "GR" ? `<text class="canton-label-note" x="${lx.toFixed(1)}" y="${(ly + 13).toFixed(1)}" text-anchor="middle">de/it</text>` : ""}
+        </g>
+        <title>${escHtml(aria)}</title>
+      </a>`;
+    })
+    .join("");
+
+  const summaryVars = {};
+  for (const ct of ["BE", "FR", "VS", "GR"]) {
+    const k = ct.toLowerCase();
+    const info = multiMap[ct];
+    summaryVars[`${k}_acts`] = fmtNum(info?.acts?.compared || 0, lang);
+    summaryVars[`${k}_rate`] = fmtRate(info?.corroboration?.headline?.per_1000_compared_provisions ?? 0, lang);
+  }
+  const summaryText = t("canton_map_summary", summaryVars);
+
+  const srcGeo = mapData.source || {};
+  const srcCanton = cantonSummary.sources || {};
+  const geodataLine = t("canton_map_geodata", {
+    dataset: srcGeo.dataset || "BFS ThemaKart Set 2026",
+    publisher: srcGeo.publisher || "BFS/OFS",
+    year: srcGeo.year || 2026,
+    licence: srcGeo.licence || "Swiss OGD OPEN-BY",
+  });
+  const renderingLine = t("canton_map_rendering", {
+    primary_repo: srcCanton.primary?.repo || "benjamin-arfa/swiss-law",
+    primary_licence: srcCanton.primary?.licence || "MIT",
+    snapshot: srcCanton.snapshot_date || "",
+    second_repo: srcCanton.second_reader?.repo || "jonashertner/swisslaw-git",
+    second_licence: srcCanton.second_reader?.licence || "CC0",
+  });
+
+  // Table fallback rows
+  const tableRows = multiOrder
+    .map((ct) => {
+      const info = multiMap[ct];
+      if (!info) return "";
+      const cname = cantonName(ct, lang);
+      const rate = info.corroboration?.headline?.per_1000_compared_provisions ?? 0;
+      const langsStr = (info.languages || []).map((l) => l.toUpperCase()).join(" / ");
+      const note = ct === "GR" ? t("canton_map_gr_note") : `${info.portal?.name || ""} (${info.portal?.host || ""})`;
+      return `<tr>
+        <td><a href="#/canton/${encodeURIComponent(ct.toLowerCase())}"><strong>${escHtml(ct)}</strong> · ${escHtml(cname)}</a></td>
+        <td class="mono">${escHtml(langsStr)}</td>
+        <td class="num">${escHtml(fmtNum(info.acts.compared, lang))}</td>
+        <td class="num">${escHtml(fmtNum(info.provisions.compared, lang))}</td>
+        <td class="num"><strong>${escHtml(fmtNum(info.corroboration.headline.total, lang))}</strong></td>
+        <td class="num mono">${escHtml(fmtRate(rate, lang))}</td>
+        <td>${escHtml(note)}</td>
+      </tr>`;
+    })
+    .join("");
+
+  const singleCodes = singleCantons.map((c) => c.id).sort().join(", ");
+  const singleRow = `<tr class="muted">
+    <td><strong>${escHtml(t("canton_map_other_22"))}</strong><div class="faint mono" style="font-size:0.74rem">${escHtml(singleCodes)}</div></td>
+    <td>—</td>
+    <td class="num">—</td>
+    <td class="num">—</td>
+    <td class="num">—</td>
+    <td class="num">—</td>
+    <td>${escHtml(t("canton_map_one_lang_note"))}</td>
+  </tr>`;
+
+  mount.innerHTML = `
+    <div class="chart-head">
+      <div>
+        <h3 class="chart-title">${escHtml(t("canton_map_title"))}</h3>
+        <p class="chart-sub">${escHtml(t("canton_map_sub"))}</p>
+      </div>
+      <div class="chart-actions">
+        ${showOverviewLink ? `<a class="btn btn-sm btn-primary" href="#/cantons">${escHtml(t("canton_map_open_page"))}</a>` : ""}
+        <button type="button" class="btn btn-sm js-toggle" aria-pressed="false">${escHtml(t("show_as_table"))}</button>
+      </div>
+    </div>
+    <div class="js-chart">
+      <div class="canton-map-svg-wrap">
+        <svg class="canton-map-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escHtml(summaryText)}">
+          <desc>${escHtml(summaryText)}</desc>
+          <defs>
+            <pattern id="${hatchId}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="6" height="6" fill="var(--canton-hatch-bg)" />
+              <line x1="0" y1="0" x2="0" y2="6" stroke="var(--canton-hatch-line)" stroke-width="1.6" />
+            </pattern>
+          </defs>
+          <g class="canton-layer-single">${singlePaths}</g>
+          <g class="canton-layer-multi">${multiShapes}</g>
+        </svg>
+        <div class="canton-tooltip" role="tooltip" hidden></div>
+      </div>
+
+      <div class="canton-map-legend" aria-label="Map legend">
+        <div class="canton-legend-group">
+          <span class="canton-legend-title">${escHtml(t("canton_map_scale_label"))}</span>
+          <span class="canton-legend-item"><span class="legend-swatch" style="background:var(--canton-rate-0)"></span>${escHtml(t("canton_map_zero_label"))}</span>
+          <span class="canton-legend-item"><span class="legend-swatch" style="background:var(--canton-rate-1)"></span>&gt;0–0.5</span>
+          <span class="canton-legend-item"><span class="legend-swatch" style="background:var(--canton-rate-2)"></span>0.5–2</span>
+          <span class="canton-legend-item"><span class="legend-swatch" style="background:var(--canton-rate-3)"></span>2–5</span>
+          <span class="canton-legend-item"><span class="legend-swatch" style="background:var(--canton-rate-4)"></span>&ge;5</span>
+        </div>
+        <div class="canton-legend-group">
+          <span class="canton-legend-item"><span class="legend-swatch legend-swatch-hatch"></span>${escHtml(t("canton_map_one_lang_note"))}</span>
+        </div>
+      </div>
+      <p class="canton-map-summary">${escHtml(summaryText)}</p>
+    </div>
+
+    <div class="table-wrap js-table" hidden>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>${escHtml(t("canton_map_col_canton"))}</th>
+            <th>${escHtml(t("canton_map_col_langs"))}</th>
+            <th class="num">${escHtml(t("canton_map_col_acts"))}</th>
+            <th class="num">${escHtml(t("canton_map_col_provs"))}</th>
+            <th class="num">${escHtml(t("canton_map_col_hl"))}</th>
+            <th class="num">${escHtml(t("canton_map_col_rate"))}</th>
+            <th>${escHtml(t("canton_map_col_note"))}</th>
+          </tr>
+        </thead>
+        <tbody>${tableRows}${singleRow}</tbody>
+      </table>
+    </div>
+
+    <div class="canton-map-attribution">
+      <div>${escHtml(geodataLine)}</div>
+      <div>${escHtml(renderingLine)}</div>
+    </div>`;
+
+  // Wire hover + keyboard focus tooltips
+  const wrapEl = mount.querySelector(".canton-map-svg-wrap");
+  const tooltipEl = mount.querySelector(".canton-tooltip");
+
+  function buildTooltipHtml(ct) {
+    const cname = cantonName(ct, lang);
+    if (multiSet.has(ct) && multiMap[ct]) {
+      const info = multiMap[ct];
+      const rate = info.corroboration?.headline?.per_1000_compared_provisions ?? 0;
+      const langsStr = (info.languages || []).map((l) => l.toUpperCase()).join(" / ");
+      return `<strong>${escHtml(ct)} · ${escHtml(cname)}</strong>
+        <div class="canton-tip-line">${escHtml(t("canton_map_col_langs"))}: <span class="mono">${escHtml(langsStr)}</span></div>
+        <div class="canton-tip-line">${escHtml(t("canton_map_col_acts"))}: <strong>${escHtml(fmtNum(info.acts.compared, lang))}</strong> · ${escHtml(t("canton_map_col_provs"))}: <strong>${escHtml(fmtNum(info.provisions.compared, lang))}</strong></div>
+        <div class="canton-tip-line">${escHtml(t("canton_map_col_hl"))}: <strong>${escHtml(fmtNum(info.corroboration.headline.total, lang))}</strong> (${escHtml(fmtRate(rate, lang))} / 1,000)</div>
+        ${ct === "GR" ? `<div class="canton-tip-note">${escHtml(t("canton_map_gr_note"))}</div>` : ""}
+        <div class="canton-tip-hint">${escHtml(t("canton_map_click_hint"))}</div>`;
+    }
+    const szTiExtra = primaryOnlySingle.has(ct)
+      ? `<div class="canton-tip-note">${escHtml(t("canton_map_sz_ti_note"))}</div>`
+      : "";
+    return `<strong>${escHtml(ct)} · ${escHtml(cname)}</strong>
+      <div class="canton-tip-line">${escHtml(t("canton_map_one_lang"))}</div>
+      ${szTiExtra}`;
+  }
+
+  function positionTooltip(targetEl, clientX, clientY) {
+    if (!wrapEl || !tooltipEl) return;
+    const wrapRect = wrapEl.getBoundingClientRect();
+    let x;
+    let y;
+    if (typeof clientX === "number" && typeof clientY === "number") {
+      x = clientX - wrapRect.left + 12;
+      y = clientY - wrapRect.top + 12;
+    } else {
+      const elRect = targetEl.getBoundingClientRect();
+      x = elRect.left - wrapRect.left + elRect.width / 2;
+      y = elRect.top - wrapRect.top + elRect.height / 2 + 12;
+    }
+    tooltipEl.hidden = false;
+    const tw = tooltipEl.offsetWidth || 220;
+    const th = tooltipEl.offsetHeight || 80;
+    const maxX = Math.max(8, wrapRect.width - tw - 8);
+    const maxY = Math.max(8, wrapRect.height - th - 8);
+    tooltipEl.style.left = `${Math.max(8, Math.min(x, maxX))}px`;
+    tooltipEl.style.top = `${Math.max(8, Math.min(y, maxY))}px`;
+  }
+
+  function hideTooltip() {
+    if (tooltipEl) tooltipEl.hidden = true;
+  }
+
+  mount.querySelectorAll(".canton-map-link, .canton-shape-single").forEach((el) => {
+    const ct = el.dataset.ct;
+    el.addEventListener("mouseenter", (e) => {
+      tooltipEl.innerHTML = buildTooltipHtml(ct);
+      positionTooltip(el, e.clientX, e.clientY);
+    });
+    el.addEventListener("mousemove", (e) => {
+      if (!tooltipEl.hidden) positionTooltip(el, e.clientX, e.clientY);
+    });
+    el.addEventListener("mouseleave", hideTooltip);
+    el.addEventListener("focus", () => {
+      tooltipEl.innerHTML = buildTooltipHtml(ct);
+      positionTooltip(el);
+    });
+    el.addEventListener("blur", hideTooltip);
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") hideTooltip();
+    });
+  });
+
+  bindTableToggle(
+    mount,
+    mount.querySelector(".js-chart"),
+    mount.querySelector(".js-table"),
+    mount.querySelector(".js-toggle"),
+    t
+  );
+}
+
 

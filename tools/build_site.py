@@ -194,6 +194,8 @@ def parse_corrections_md() -> list[dict]:
         return rows
     for line in path.read_text(encoding="utf-8").splitlines():
         s = line.strip()
+        if s.startswith("## Cantonal layer"):
+            break  # cantonal corrections belong to the cantonal layer, never to the federal page
         if not s.startswith("|") or not s.endswith("|"):
             continue
         cells = [c.strip() for c in s.strip("|").split("|")]
@@ -1398,6 +1400,12 @@ def main() -> None:
         f"({len(unique_fids)} unique provisions across {len(hl_by_act)} acts), "
         f"{sum(disjoint_ka_counts.values())} kept-apart rows, "
         f"git {ginfo['commit']} ({ginfo['commit_date']})."
+    )
+
+    # Build cantonal dashboard data into site/data/cantons/ (federal output above untouched)
+    subprocess.run(
+        [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_cantons.py")],
+        check=True,
     )
 
 

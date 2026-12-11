@@ -1,7 +1,7 @@
 // Dashboard bootstrap, shard cache, keyboard-first search, i18n/theme persistence, and hash router.
 
 import { DICT, createTranslator } from "./i18n.js";
-import { escHtml, parseHash, searchActs } from "./state.js";
+import { escHtml, parseHash, searchAllActs } from "./state.js";
 import {
   renderActView,
   renderBrowseView,
@@ -16,6 +16,14 @@ const STORAGE_LANG = "lsl_ui_lang";
 const STORAGE_THEME = "lsl_ui_theme";
 
 const cache = new Map();
+let cantonsModPromise = null;
+
+function loadCantonsModule() {
+  if (!cantonsModPromise) {
+    cantonsModPromise = import("./cantons.js");
+  }
+  return cantonsModPromise;
+}
 
 async function fetchJson(relPath) {
   if (cache.has(relPath)) return cache.get(relPath);
@@ -117,24 +125,31 @@ function navigate(hash) {
 }
 
 // ---------------------------------------------------------------------------
-// Keyboard-first instant search combobox
+// Keyboard-first instant search combobox (federal + cantonal acts, lazy-loaded)
 // ---------------------------------------------------------------------------
 function setupSearch() {
   const input = document.getElementById("global-search");
   const dropdown = document.getElementById("search-results");
   if (!input || !dropdown) return;
 
-  let searchRows = null;
+  let fedRows = null;
+  let cantonRows = null;
   let loadingPromise = null;
   let currentMatches = [];
   let activeIndex = -1;
 
   async function ensureIndex() {
-    if (searchRows) return searchRows;
+    if (fedRows !== null) return { fedRows, cantonRows };
     if (!loadingPromise) {
-      loadingPromise = fetchJson("./data/search_index.json").then((d) => {
-        searchRows = d.rows;
-        return searchRows;
+      loadingPromise = Promise.all([
+        fetchJson("./data/search_index.json").then((d) => d.rows || []),
+        fetchJson("./data/cantons/search_index.json")
+          .then((d) => d.rows || [])
+          .catch(() => []),
+      ]).then(([fed, cant]) => {
+        fedRows = fed;
+        cantonRows = cant;
+        return { fedRows, cantonRows };
       });
     }
     return loadingPromise;
@@ -144,6 +159,13 @@ function setupSearch() {
     dropdown.hidden = true;
     input.setAttribute("aria-expanded", "false");
     activeIndex = -1;
+  }
+
+  function matchHref(m) {
+    if (m.kind === "canton") {
+      return `#/cact/${encodeURIComponent(m.row[1].toLowerCase())}/${encodeURIComponent(m.row[2])}`;
+    }
+    return `#/act/${encodeURIComponent(m.row[0])}`;
   }
 
   function renderResults(matches) {
@@ -163,15 +185,40 @@ function setupSearch() {
       return;
     }
 
-    const titleIdx = uiLang === "fr" ? 7 : uiLang === "it" ? 8 : 6;
     dropdown.innerHTML = matches
-      .map((r, i) => {
+      .map((m, i) => {
+        const href = matchHref(m);
+        if (m.kind === "canton") {
+          const r = m.row; // [actid, canton, number, slug, cls, t_de, t_fr, t_it, nodes_max, hl, f_total]
+          const title =
+            (uiLang === "fr" && r[6]) ||
+            (uiLang === "it" && r[7]) ||
+            r[5] ||
+            r[6] ||
+            r[7] ||
+            `${r[1]} ${r[2]}`;
+          const meta =
+            r[9] > 0
+              ? `${r[9]} headline`
+              : r[10] > 0
+              ? `${r[10]} kept apart`
+              : `${r[8]} nodes`;
+          return `<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="${href}" data-idx="${i}">
+            <div class="search-item-top">
+              <span><span class="badge badge-kernel search-layer-tag">${escHtml(r[1])}</span><span class="search-sr">${escHtml(r[2])}</span>${r[4] === "pdf" ? ` <span class="badge badge-heuristic search-layer-tag">pdf</span>` : ""}</span>
+              <span class="search-meta">${escHtml(meta)}</span>
+            </div>
+            <div class="search-title">${escHtml(title)}</div>
+          </a>`;
+        }
+        const r = m.row;
+        const titleIdx = uiLang === "fr" ? 7 : uiLang === "it" ? 8 : 6;
         const abbrs = [r[3], r[4], r[5]].filter(Boolean);
         const uniqAbbrs = [...new Set(abbrs)].join(" / ");
         const hl = r[10] + r[11];
-        return `<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="#/act/${encodeURIComponent(r[0])}" data-idx="${i}">
+        return `<a class="search-item" role="option" id="sr-opt-${i}" aria-selected="${i === activeIndex}" href="${href}" data-idx="${i}">
           <div class="search-item-top">
-            <span><span class="search-sr">SR ${escHtml(r[1])}</span>${uniqAbbrs ? ` · <span class="search-abbr">${escHtml(uniqAbbrs)}</span>` : ""}</span>
+            <span><span class="badge badge-muted search-layer-tag">SR</span> <span class="search-sr">SR ${escHtml(r[1])}</span>${uniqAbbrs ? ` · <span class="search-abbr">${escHtml(uniqAbbrs)}</span>` : ""}</span>
             <span class="search-meta">${hl > 0 ? `${hl} headline` : `${r[9]} nodes`}</span>
           </div>
           <div class="search-title">${escHtml(r[titleIdx] || r[6])}</div>
@@ -186,11 +233,11 @@ function setupSearch() {
       el.addEventListener("mousedown", (e) => {
         e.preventDefault();
         const idx = Number(el.dataset.idx);
-        const r = currentMatches[idx];
-        if (r) {
+        const m = currentMatches[idx];
+        if (m) {
           closeDropdown();
           input.blur();
-          navigate(`#/act/${encodeURIComponent(r[0])}`);
+          navigate(matchHref(m));
         }
       });
     });
@@ -205,8 +252,8 @@ function setupSearch() {
   }
 
   input.addEventListener("focus", () => {
-    ensureIndex().then(() => {
-      if (input.value.trim()) renderResults(searchActs(searchRows, input.value, 15));
+    ensureIndex().then(({ fedRows: f, cantonRows: c }) => {
+      if (input.value.trim()) renderResults(searchAllActs(f, c, input.value, 15));
     });
   });
 
@@ -216,8 +263,8 @@ function setupSearch() {
       closeDropdown();
       return;
     }
-    const rows = await ensureIndex();
-    renderResults(searchActs(rows, q, 15));
+    const { fedRows: f, cantonRows: c } = await ensureIndex();
+    renderResults(searchAllActs(f, c, q, 15));
   });
 
   input.addEventListener("keydown", (e) => {
@@ -241,7 +288,7 @@ function setupSearch() {
       if (target) {
         closeDropdown();
         input.blur();
-        navigate(`#/act/${encodeURIComponent(target[0])}`);
+        navigate(matchHref(target));
       }
     }
   });
@@ -253,7 +300,7 @@ function setupSearch() {
   // Global "/" shortcut to focus search
   document.addEventListener("keydown", (e) => {
     if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
-    const tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
+    const tag = ((document.activeElement && document.activeElement.tagName) || "").toLowerCase();
     if (tag === "input" || tag === "textarea" || tag === "select") return;
     e.preventDefault();
     input.focus();
@@ -273,8 +320,12 @@ async function routeNow() {
   const t = createTranslator(uiLang);
 
   // Update active nav link
+  const navRoute =
+    parsed.route === "canton" || parsed.route === "cact" || parsed.route === "cfinding"
+      ? "cantons"
+      : parsed.route;
   document.querySelectorAll("#main-nav a").forEach((a) => {
-    const active = a.dataset.route === parsed.route;
+    const active = a.dataset.route === navRoute;
     if (active) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
@@ -288,6 +339,11 @@ async function routeNow() {
     navigate,
     loadCorpusMap: () => fetchJson("./data/corpus_map.json"),
     loadLanguageMap: () => fetchJson("./data/language_map.json"),
+    loadCantonMap: () => fetchJson("./data/canton_map.json"),
+    loadCantonSummary: () => fetchJson("./data/cantons/summary.json"),
+    loadCantonActs: (ct) => fetchJson(`./data/cantons/acts_${encodeURIComponent(ct)}.json`),
+    loadCantonActFindings: (ct, slug) =>
+      fetchJson(`./data/cantons/findings/${encodeURIComponent(ct)}/${encodeURIComponent(slug)}.json`),
     loadChapter: (ch) => fetchJson(`./data/chapters/sr_${encodeURIComponent(ch)}.json`),
     loadHeadlineFindings: () => fetchJson("./data/findings_headline.json"),
     loadKeptApartChapter: (ch) => fetchJson(`./data/kept_apart/sr_${encodeURIComponent(ch)}.json`),
@@ -308,6 +364,18 @@ async function routeNow() {
     await renderActView(main, ctx, parsed.id);
   } else if (parsed.route === "finding") {
     await renderFindingView(main, ctx, parsed.id);
+  } else if (parsed.route === "cantons") {
+    const mod = await loadCantonsModule();
+    await mod.renderCantonsView(main, ctx);
+  } else if (parsed.route === "canton") {
+    const mod = await loadCantonsModule();
+    await mod.renderCantonDetailView(main, ctx, parsed.id);
+  } else if (parsed.route === "cact") {
+    const mod = await loadCantonsModule();
+    await mod.renderCantonActView(main, ctx, parsed.canton, parsed.number);
+  } else if (parsed.route === "cfinding") {
+    const mod = await loadCantonsModule();
+    await mod.renderCantonFindingView(main, ctx, parsed.canton, parsed.number, parsed.id);
   } else if (parsed.route === "method") {
     renderMethodView(main, ctx);
   } else if (parsed.route === "downloads") {

@@ -54,22 +54,49 @@
      - Federal Act on the Compilations of Federal Legislation and the Federal Gazette (Publications Act, PublG, SR 170.512, `https://www.fedlex.admin.ch/eli/cc/2004/745/en`): Art. 14 para. 1 (simultaneous publication in German, French, and Italian, with all three versions of enactments equally binding) and Art. 14 para. 5 (publication in Romansh governed by Art. 11 Languages Act).
      - Federal Act on the National Languages and Understanding between the Linguistic Communities (Languages Act, SpG, SR 441.1, `https://www.fedlex.admin.ch/eli/cc/2009/821/en`): Art. 11 (texts of particular importance designated by the Federal Chancellery, plus federal vote and election documentation, are also published in Romansh).
 
+8. **Cantonal layer & Swiss cantons map (`tools/build_site_cantons.py`, `site/data/cantons/`, `site/data/canton_map.json`, `site/assets/cantons.js`)**
+   - **Separation from federal law:** Federal and cantonal figures never share a total, a KPI, or a chart. On the landing page, the cantonal choropleth sits in its own clearly demarcated section at the bottom and lazy-loads (`site/data/canton_map.json` + `site/data/cantons/summary.json`) via `IntersectionObserver` so the initial landing page load budget is untouched. The full cantonal UI lives in a dynamically imported ES module (`site/assets/cantons.js`) loaded only when visiting `#/cantons`, `#/canton/<ct>`, `#/cact/<ct>/<number>`, `#/cfinding/<ct>/<number>/<fid>`, or `#/method`.
+   - **Deterministic build & cross-checking (`tools/build_site_cantons.py`):** Python 3 standard library only (`python3 -I tools/build_site_cantons.py`, also invoked at the end of `tools/build_site.py`). Reads `results/counts_cantons.json`, `results/cantons/{acts.csv,not_compared.csv,findings.csv.gz,corroboration.csv,version_drift_summary.json,romansh_summary.json,pilot_portal_agreement.json}`, optional `results/cantons/portal_confirmation.json` and `council/cantons/precision.json`, `SNAPSHOT_CANTONS`, and `.cache/cantons/primary/<ct>/<number>/<lang>.json`. Recounts every per-canton metric from the CSVs and aborts non-zero on any mismatch against `results/counts_cantons.json`. Writes `site/data/cantons/summary.json`, `acts_<ct>.json`, `search_index.json`, and per-act `findings/<ct>/<slug>.json` (only for acts with at least one finding; 33 acts currently).
+   - **Two layers of truth & source attribution:**
+     - Primary rendering: `benjamin-arfa/swiss-law` (MIT licence; commit and snapshot date read from `SNAPSHOT_CANTONS`). Every cantonal finding is described as a difference between the language versions *as rendered* in this snapshot.
+     - Second reader (corroboration): `jonashertner/swisslaw-git` (CC0; texts of official acts are not protected by copyright, Art. 5 URG). Headline cantonal findings require a kernel-checked finding in group `candidate` AND `second_status == corroborated`.
+     - Official cantonal portals: BE (`belex.sites.be.ch`), FR (`bdlf.fr.ch`), VS (`lex.vs.ch`), GR (`gr-lex.gr.ch`). Only findings confirmed directly on the canton's official portal may be called differences in the official publication.
+   - **Canton map design & geodata source (`site/data/canton_map.json`):**
+     - Hand-written SVG built from `site/data/canton_map.json` (`tools/build_canton_map.py`), with zero external libraries.
+     - Colours the four multilingual cantons (`BE`: de/fr, `FR`: de/fr, `VS`: de/fr, `GR`: de/it) by headline corroborated findings per 1,000 compared provisions on a sequential colour scale whose `0.0` stop is a visible light tint, with each canton's code and rate printed in a pill label (`GR` also notes `de/it`, with tooltip/callout stating that Romansh is not in the primary source).
+     - The 22 cantons with one official language (including `SZ` and `TI`, which are present in the primary source but single-language and not in the second reader) use a neutral diagonal hatch pattern labelled *"one official language: nothing to compare"* so the map never suggests hatched cantons are fault-free.
+     - Includes colour + hatch legend, `<desc>` and accessible text summary sentence, *"Show as table"* toggle, keyboard-reachable tooltips (`focus`/`blur`/`Escape`), and click-through to `#/canton/<ct>`.
+     - **Geodata source:**
+       - Dataset: *Kartengeometrien ThemaKart - Set 2026, cantons 2026-01-01 (generalised)* (BFS asset ID `36390072`).
+       - Publisher: Swiss Federal Statistical Office (BFS/OFS).
+       - Reference year: `2026`.
+       - Source URL: `https://www.bfs.admin.ch/asset/de/36390072`.
+       - Licence: Swiss OGD `OPEN-BY` (*open use, must provide the source*).
+   - **Side-by-side cantonal views & search:**
+     - Global search lazily loads `site/data/cantons/search_index.json` alongside the federal index on first search focus/input, matching canton code + number (e.g. `BE 101.1`, `GR 110.100`) and titles in every language.
+     - `#/cact/<ct>/<number>` and `#/cfinding/<ct>/<number>/<fid>` display two side-by-side language columns (`DE | FR` for BE/FR/VS, `DE | IT` for GR), showing the provision together with its parent article, an explicit *"Not present in this language version"* box when absent, and per-language links to the official cantonal portal.
+
 ## Known Gaps
 
 - **Kept-apart Explorer pagination by chapter:** Kept-apart structural differences (44,733 rows) are sharded by SR chapter (`site/data/kept_apart/sr_<1..9>.json`) to keep browser memory low, so filtering kept-apart rows works one SR chapter at a time rather than across all 9 chapters simultaneously.
-- **No XML excerpts for kept-apart or Tier B rows:** By design (and size budget), kept-apart and Tier B rows render as compact tables without extracted XML context.
-- **Act page table caps:** On acts with very large kept-apart or Tier B tables, the in-page table shows the first 500 kept-apart (or 300 Tier B) rows; the CSV download button on the act page exports all rows without truncation.
+- **No XML excerpts for federal kept-apart or Tier B rows:** By design (and size budget), federal kept-apart and Tier B rows render as compact tables without extracted XML context. (Cantonal findings across all 33 acts with findings do include extracted two-column side-by-side excerpts from `.cache/cantons/primary/`.)
+- **Act page table caps:** On federal acts with very large kept-apart or Tier B tables, the in-page table shows the first 500 kept-apart (or 300 Tier B) rows; on canton pages, the collapsed kept-apart findings table shows up to 300 rows; the CSV download buttons export all rows without truncation.
+- **Cantonal portal confirmation & council precision:** When `results/cantons/portal_confirmation.json` and `council/cantons/precision.json` are present, `tools/build_site_cantons.py` incorporates their per-canton confirmation rates, recall samples, and AI-council precision intervals into `site/data/cantons/summary.json`; if either file is absent in a future snapshot, canton pages fall back gracefully to *"Not measured yet"*.
+- **Romansh in Graubünden:** Romansh (`rm`) is not in the primary source (`benjamin-arfa/swiss-law`), so GR is compared on `de`/`it` only. The separate Romansh report (`results/cantons/romansh_summary.json`) is Python-only unverified candidates from a single rendering and cannot be corroborated.
 - **SR 2-digit sub-chapter labels:** Top-level SR chapters 1–9 have full localized names in EN/DE/FR/IT; 2-digit sub-levels are shown by SR prefix (`SR 31x`, `SR 22x`, etc.) rather than full localized sub-chapter titles.
 - **Method page prose localization:** All headings, summaries, citation box, KPIs, charts, and navigation are localized in EN/DE/FR/IT; the detailed technical bullet lists on `#/method` (what was checked / proved / not proved / caveats) and `CORRECTIONS.md` table entries remain in English to stay faithful to the source documents.
-- **No human legal review:** None of the headline findings or worked examples have been reviewed by a lawyer or Federal Chancellery linguist.
+- **No human legal review:** None of the headline findings or worked examples (federal or cantonal) have been reviewed by a lawyer or chancellery linguist.
 
 ## How to Run Locally
 
 From the repository root:
 
 ```sh
-# Optional: rebuild site/data/ from results/, data/, and .cache/
+# Optional: rebuild federal + cantonal site/data/ from results/, data/, and .cache/
 python3 -I tools/build_site.py
+
+# Optional: rebuild only cantonal site/data/cantons/
+python3 -I tools/build_site_cantons.py
 
 # Optional: rebuild site/data/language_map.json from .cache/map/ (add --fetch to download BFS sources)
 python3 -I tools/build_map.py
