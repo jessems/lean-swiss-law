@@ -12,7 +12,7 @@ OUT=$1; shift
 mkdir -p "$OUT"
 cd "$(dirname "$0")/.." || exit 1
 ALL="check_lean_source check_keys check_counts check_keys_cantons check_counts_cantons check_consistency
-check_federal_unchanged unit_tests"
+check_federal_unchanged check_fedcons unit_tests"
 [ $# -gt 0 ] && ALL="$*"
 fail=0
 json="{"

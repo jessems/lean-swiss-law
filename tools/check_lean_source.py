@@ -9,7 +9,8 @@ contain words like "extern"). Fails on any of:
     native code run by the compiler instead of the kernel);
   - implemented_by, extern, unsafe, opaque, partial (escape hatches that skip checking);
   - `set_option` other than maxRecDepth / maxHeartbeats, and skipKernelTC (kernel bypass);
-  - in ChLaw/C/*.lean, ChLaw/Cantons/C/*.lean, ChLaw/Consistency/C/*.lean and ChLaw/Index.lean: any `theorem`, `lemma` or `example` that
+  - in ChLaw/C/*.lean, ChLaw/Cantons/C/*.lean, ChLaw/Consistency/C/*.lean, ChLaw/FedConsistency/C/*.lean and
+    ChLaw/Index.lean: any `theorem`, `lemma` or `example` that
     is not one line ending `:= by decide +kernel`. `lemma` and `example` are not allowed there at all.
 Also scans lakefile.toml for skipKernelTC. `noncomputable` (ChLaw/Basic.lean) is allowed.
 """
@@ -67,7 +68,8 @@ def code_only(src):
 def is_check_module(rel):
     """Generated check modules: the federal ChLaw/C/*.lean, the cantonal ChLaw/Cantons/C/*.lean, ChLaw/Index.lean."""
     rel = rel.replace(os.sep, "/")
-    return rel.startswith(("ChLaw/C/", "ChLaw/Cantons/C/", "ChLaw/Consistency/C/")) or rel == "ChLaw/Index.lean"
+    return rel.startswith(("ChLaw/C/", "ChLaw/Cantons/C/", "ChLaw/Consistency/C/", "ChLaw/FedConsistency/C/")) \
+        or rel == "ChLaw/Index.lean"
 
 
 def lean_files(root):
@@ -85,7 +87,7 @@ def main():
     files = lean_files(root)
     if not files:
         sys.exit(f"no Lean files under {root}")
-    bad, theorems, cantonal = [], 0, 0
+    bad, theorems, cantonal, fedcons = [], 0, 0, 0
     for p in files:
         rel = os.path.relpath(p, root)
         raw = open(p, encoding="utf-8").read()
@@ -107,6 +109,7 @@ def main():
                     else:
                         theorems += 1
                         cantonal += rel.replace(os.sep, "/").startswith("ChLaw/Cantons/C/")
+                        fedcons += rel.replace(os.sep, "/").startswith("ChLaw/FedConsistency/C/")
                         if not line.rstrip().endswith(ONE_LINE_THEOREM):
                             bad.append(f"{rel}:{ln}: theorem not one line ending `{ONE_LINE_THEOREM}`")
     lake = os.path.join(root, "lakefile.toml")
@@ -118,7 +121,8 @@ def main():
         print("\n".join(bad[:50]))
         print(f"{len(bad)} problem(s)")
         sys.exit(1)
-    extra = f" ({cantonal:,} of them in ChLaw/Cantons/C)" if cantonal else ""
+    extra = f" ({cantonal:,} of them in ChLaw/Cantons/C" if cantonal else ""
+    extra += (f", {fedcons:,} in ChLaw/FedConsistency/C" if fedcons else "") + (")" if cantonal else "")
     print(f"ok: {len(files)} Lean files, {theorems:,} theorems in check modules{extra}, all proved `by decide +kernel`; "
           "no sorry/admit/native_decide/axiom/implemented_by/extern/unsafe/opaque/partial")
 

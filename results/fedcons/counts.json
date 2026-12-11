@@ -1,0 +1,789 @@
+{
+ "acts": 1761,
+ "class_doc": {
+  "article_gap": "article numbers skip (Art. 11 → Art. 14)",
+  "article_order": "article order breaks (a number not above the one before)",
+  "article_start": "an article sequence does not start at 1",
+  "article_suffix_gap": "inserted-article suffixes skip (Art. 28a → 28c, 5bis → 5quater)",
+  "article_suffix_order": "inserted-article suffixes out of order",
+  "article_suffix_start": "inserted-article suffixes do not start at a / bis",
+  "dup_article": "the same article designation twice in one numbering context",
+  "dup_eid": "the same eId on two elements in the same context",
+  "dup_eid_generated": "the same generated eId (lbl_tab, *_uN) twice",
+  "dup_eid_restart": "the same eId in two contexts where numbering restarts (body and final provisions, annexes)",
+  "dup_label": "the same list label twice in one list",
+  "dup_paragraph": "the same paragraph number twice in one article",
+  "label_gap": "list letters or numbers skip (a, b, d)",
+  "label_order": "list letters or numbers out of order",
+  "label_start": "a list does not start at a / 1",
+  "label_suffix_gap": "list suffixes skip (abis → aquater)",
+  "label_suffix_order": "list suffixes out of order",
+  "label_suffix_start": "list suffixes do not start at bis",
+  "paragraph_gap": "paragraph numbers skip (1, 2, 4)",
+  "paragraph_order": "paragraph order breaks",
+  "paragraph_start": "paragraph numbers do not start at 1",
+  "paragraph_suffix_gap": "paragraph suffixes skip (1bis → 1quater)",
+  "paragraph_suffix_order": "paragraph suffixes out of order",
+  "paragraph_suffix_start": "paragraph suffixes do not start at bis / a"
+ },
+ "classes": {
+  "article_gap": {
+   "body": 16,
+   "body_by_lang": {
+    "de": 5,
+    "fr": 5,
+    "it": 6
+   },
+   "by_ctx": {
+    "annex": 9,
+    "body": 16,
+    "transitional_final": 1
+   },
+   "by_lang": {
+    "de": 8,
+    "fr": 8,
+    "it": 10
+   },
+   "cross": {
+    "all_three": 15,
+    "one": 1,
+    "one_with_missing": 1,
+    "two": 0
+   },
+   "total": 26
+  },
+  "article_order": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {},
+   "by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 0
+  },
+  "article_start": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {
+    "annex": 30,
+    "transitional_final": 17
+   },
+   "by_lang": {
+    "de": 17,
+    "fr": 15,
+    "it": 15
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 47
+  },
+  "article_suffix_gap": {
+   "body": 2,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 1,
+    "it": 1
+   },
+   "by_ctx": {
+    "body": 2
+   },
+   "by_lang": {
+    "de": 0,
+    "fr": 1,
+    "it": 1
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 2,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 2
+  },
+  "article_suffix_order": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {},
+   "by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 0
+  },
+  "article_suffix_start": {
+   "body": 9,
+   "body_by_lang": {
+    "de": 3,
+    "fr": 3,
+    "it": 3
+   },
+   "by_ctx": {
+    "body": 9
+   },
+   "by_lang": {
+    "de": 3,
+    "fr": 3,
+    "it": 3
+   },
+   "cross": {
+    "all_three": 9,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 9
+  },
+  "dup_article": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {},
+   "by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 0
+  },
+  "dup_eid": {
+   "body": 307,
+   "body_by_lang": {
+    "de": 81,
+    "fr": 93,
+    "it": 133
+   },
+   "by_ctx": {
+    "annex": 2,
+    "body": 307,
+    "transitional_final": 1
+   },
+   "by_lang": {
+    "de": 81,
+    "fr": 94,
+    "it": 135
+   },
+   "cross": {
+    "all_three": 186,
+    "one": 107,
+    "one_with_missing": 0,
+    "two": 14
+   },
+   "total": 310
+  },
+  "dup_eid_generated": {
+   "body": 9421,
+   "body_by_lang": {
+    "de": 373,
+    "fr": 652,
+    "it": 8396
+   },
+   "by_ctx": {
+    "annex": 1210,
+    "body": 9421,
+    "transitional_final": 1505
+   },
+   "by_lang": {
+    "de": 555,
+    "fr": 857,
+    "it": 10724
+   },
+   "cross": {
+    "all_three": 517,
+    "one": 7949,
+    "one_with_missing": 0,
+    "two": 955
+   },
+   "total": 12136
+  },
+  "dup_eid_restart": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {
+    "transitional_final": 48
+   },
+   "by_lang": {
+    "de": 13,
+    "fr": 13,
+    "it": 22
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 48
+  },
+  "dup_label": {
+   "body": 7,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 1,
+    "it": 6
+   },
+   "by_ctx": {
+    "annex": 2,
+    "body": 7
+   },
+   "by_lang": {
+    "de": 0,
+    "fr": 2,
+    "it": 7
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 7,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 9
+  },
+  "dup_paragraph": {
+   "body": 188,
+   "body_by_lang": {
+    "de": 61,
+    "fr": 60,
+    "it": 67
+   },
+   "by_ctx": {
+    "body": 188,
+    "transitional_final": 1
+   },
+   "by_lang": {
+    "de": 61,
+    "fr": 60,
+    "it": 68
+   },
+   "cross": {
+    "all_three": 174,
+    "one": 14,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 189
+  },
+  "label_gap": {
+   "body": 9,
+   "body_by_lang": {
+    "de": 2,
+    "fr": 1,
+    "it": 6
+   },
+   "by_ctx": {
+    "annex": 111,
+    "body": 9
+   },
+   "by_lang": {
+    "de": 39,
+    "fr": 38,
+    "it": 43
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 5,
+    "one_with_missing": 5,
+    "two": 4
+   },
+   "total": 120
+  },
+  "label_order": {
+   "body": 2,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 1,
+    "it": 1
+   },
+   "by_ctx": {
+    "annex": 70,
+    "body": 2
+   },
+   "by_lang": {
+    "de": 23,
+    "fr": 25,
+    "it": 24
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 2,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 72
+  },
+  "label_start": {
+   "body": 23,
+   "body_by_lang": {
+    "de": 8,
+    "fr": 9,
+    "it": 6
+   },
+   "by_ctx": {
+    "annex": 605,
+    "body": 23,
+    "transitional_final": 6
+   },
+   "by_lang": {
+    "de": 209,
+    "fr": 214,
+    "it": 211
+   },
+   "cross": {
+    "all_three": 15,
+    "one": 2,
+    "one_with_missing": 1,
+    "two": 6
+   },
+   "total": 634
+  },
+  "label_suffix_gap": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {},
+   "by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 0
+  },
+  "label_suffix_order": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {},
+   "by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 0
+  },
+  "label_suffix_start": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {
+    "annex": 3
+   },
+   "by_lang": {
+    "de": 1,
+    "fr": 1,
+    "it": 1
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 3
+  },
+  "paragraph_gap": {
+   "body": 28,
+   "body_by_lang": {
+    "de": 8,
+    "fr": 6,
+    "it": 14
+   },
+   "by_ctx": {
+    "body": 28,
+    "transitional_final": 3
+   },
+   "by_lang": {
+    "de": 9,
+    "fr": 7,
+    "it": 15
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 26,
+    "one_with_missing": 25,
+    "two": 2
+   },
+   "total": 31
+  },
+  "paragraph_order": {
+   "body": 57,
+   "body_by_lang": {
+    "de": 18,
+    "fr": 19,
+    "it": 20
+   },
+   "by_ctx": {
+    "body": 57
+   },
+   "by_lang": {
+    "de": 18,
+    "fr": 19,
+    "it": 20
+   },
+   "cross": {
+    "all_three": 48,
+    "one": 5,
+    "one_with_missing": 0,
+    "two": 4
+   },
+   "total": 57
+  },
+  "paragraph_start": {
+   "body": 7,
+   "body_by_lang": {
+    "de": 1,
+    "fr": 4,
+    "it": 2
+   },
+   "by_ctx": {
+    "annex": 6,
+    "body": 7,
+    "transitional_final": 7
+   },
+   "by_lang": {
+    "de": 5,
+    "fr": 8,
+    "it": 7
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 5,
+    "one_with_missing": 5,
+    "two": 2
+   },
+   "total": 20
+  },
+  "paragraph_suffix_gap": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {},
+   "by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 0
+  },
+  "paragraph_suffix_order": {
+   "body": 0,
+   "body_by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {},
+   "by_lang": {
+    "de": 0,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 0,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 0
+  },
+  "paragraph_suffix_start": {
+   "body": 1,
+   "body_by_lang": {
+    "de": 1,
+    "fr": 0,
+    "it": 0
+   },
+   "by_ctx": {
+    "body": 1
+   },
+   "by_lang": {
+    "de": 1,
+    "fr": 0,
+    "it": 0
+   },
+   "cross": {
+    "all_three": 0,
+    "one": 1,
+    "one_with_missing": 0,
+    "two": 0
+   },
+   "total": 1
+  }
+ },
+ "council_models": {
+  "carbon": "gemini-4-carbon",
+  "grok": "grok-4.7-build-fast",
+  "sonnet": "claude-sonnet-5-5"
+ },
+ "examples": [
+  {
+   "act": "SR 172.021 (VwVG)",
+   "class": "article_suffix_gap",
+   "detail": "The German num reads \"Art. 71a–71d\" and the Italian \"Art. 71a a 71d\" (a range); the French reads \"Art. 71a et 71d\" (a list of two), so the French designations go from 71a to 71d. Only in French.",
+   "lang": "fr",
+   "status": "verified",
+   "where": "Art. 71a–71d (repealed stub, eId art_71_a_71_d)"
+  },
+  {
+   "act": "SR 131.211 (Constitution of the canton of Zurich)",
+   "class": "article_gap",
+   "detail": "In all three XML files the text \"Art. 29\" sits inside the last paragraph of Art. 28 instead of opening an article element; the paragraphs of Art. 29 follow as art_28/para_1 and art_28/para_2, so the article numbers jump from 28 to 30, the paragraphs of Art. 28 restart (3 → 1) and the eIds art_28/para_1 and para_2 occur twice.",
+   "lang": "de",
+   "status": "verified",
+   "where": "Art. 28 → Art. 30"
+  },
+  {
+   "act": "SR 211.231 (PartG)",
+   "class": "article_gap",
+   "detail": "German and French have a repealed stub article \"Art. 5–8\" (eId art_5_8); in the Italian XML \"Art. 5 a 8\" is plain text inside section 2, not an article, so the Italian article numbers jump from 4 to 9. Already listed in the class missing (art_5_8 absent in Italian), which the finding refers to.",
+   "lang": "it",
+   "status": "verified",
+   "where": "Art. 4 → Art. 9 (chapter 2, section 2)"
+  }
+ ],
+ "findings_total": 13714,
+ "kept_apart": {
+  "article_scope_unreadable": 9,
+  "articles_checked": 204807,
+  "articles_unreadable_scope": 950,
+  "list_not_checkable": 13460,
+  "lists_checked": 92014,
+  "paragraph_group_unreadable": 11,
+  "paragraph_groups_checked": 134759,
+  "paragraph_groups_partly_unnumbered": 80
+ },
+ "languages": [
+  "de",
+  "fr",
+  "it"
+ ],
+ "precision": {
+  "article_gap": {
+   "judged": 16,
+   "population": 16,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 16
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 80.6
+  },
+  "article_suffix_gap": {
+   "judged": 2,
+   "population": 2,
+   "precision": 50.0,
+   "published_as": "unverified candidates",
+   "votes": {
+    "cannot": 1,
+    "real": 1
+   },
+   "wilson_high": 90.5,
+   "wilson_low": 9.5
+  },
+  "article_suffix_start": {
+   "judged": 9,
+   "population": 9,
+   "precision": 66.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "real": 6,
+    "split": 3
+   },
+   "wilson_high": 87.9,
+   "wilson_low": 35.4
+  },
+  "dup_eid": {
+   "judged": 60,
+   "population": 307,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 60
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 94.0
+  },
+  "dup_label": {
+   "judged": 7,
+   "population": 7,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 7
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 64.6
+  },
+  "dup_paragraph": {
+   "judged": 60,
+   "population": 188,
+   "precision": 11.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "legit": 53,
+    "real": 7
+   },
+   "wilson_high": 22.2,
+   "wilson_low": 5.8
+  },
+  "label_gap": {
+   "judged": 9,
+   "population": 9,
+   "precision": 55.6,
+   "published_as": "unverified candidates",
+   "votes": {
+    "legit": 4,
+    "real": 5
+   },
+   "wilson_high": 81.1,
+   "wilson_low": 26.7
+  },
+  "label_order": {
+   "judged": 2,
+   "population": 2,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 2
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 34.2
+  },
+  "label_start": {
+   "judged": 23,
+   "population": 23,
+   "precision": 8.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "legit": 15,
+    "real": 2,
+    "split": 6
+   },
+   "wilson_high": 26.8,
+   "wilson_low": 2.4
+  },
+  "paragraph_gap": {
+   "judged": 28,
+   "population": 28,
+   "precision": 96.4,
+   "published_as": "findings",
+   "votes": {
+    "artefact": 1,
+    "real": 27
+   },
+   "wilson_high": 99.4,
+   "wilson_low": 82.3
+  },
+  "paragraph_order": {
+   "judged": 57,
+   "population": 57,
+   "precision": 14.0,
+   "published_as": "unverified candidates",
+   "votes": {
+    "cannot": 1,
+    "legit": 48,
+    "real": 8
+   },
+   "wilson_high": 25.3,
+   "wilson_low": 7.3
+  },
+  "paragraph_start": {
+   "judged": 7,
+   "population": 7,
+   "precision": 85.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "artefact": 1,
+    "real": 6
+   },
+   "wilson_high": 97.4,
+   "wilson_low": 48.7
+  },
+  "paragraph_suffix_start": {
+   "judged": 1,
+   "population": 1,
+   "precision": 0.0,
+   "published_as": "unverified candidates",
+   "votes": {
+    "artefact": 1
+   },
+   "wilson_high": 79.3,
+   "wilson_low": 0.0
+  }
+ },
+ "snapshot": "2026-12-10",
+ "theorems": 5283
+}

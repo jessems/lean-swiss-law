@@ -1,6 +1,6 @@
 # Continuous verification: every push and pull request is kernel-checked from a clean checkout.
 #
-# build      one job per Lake target (layer): installs the toolchain pinned in lean-toolchain (elan,
+# build      one job per Lake target (layer: federal, cantons, consistency, fedcons): installs the toolchain pinned in lean-toolchain (elan,
 #            core Lean only) and runs `lake build <target>`, measuring time and memory.
 # guards     the Python guards that need no network and no source cache (tools/ci_guards.sh).
 # mutation   the mutation tests: a wrong fact planted in a copy of a data module must fail the build.
@@ -46,6 +46,8 @@ jobs:
             target: ChLawCantons
           - layer: consistency
             target: ChLawConsistency
+          - layer: fedcons
+            target: ChLawFedConsistency
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -214,6 +216,10 @@ jobs:
         run: |
           sh tools/mutation_test_cantons.sh
           for k in live drop; do echo "kernel error ($k):"; grep -m1 -A4 "error" .cache/mutation_cantons/mutated_$k.log; done
+
+      - name: Federal numbering mutation test
+        if: steps.marker.outputs.cache-hit != 'true'
+        run: sh tools/mutation_test_fedcons.sh
 
       - name: Save the marker (green runs only)
         if: success() && steps.marker.outputs.cache-hit != 'true'
