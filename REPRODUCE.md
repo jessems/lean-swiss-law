@@ -1,0 +1,166 @@
+# Reproduce from scratch
+
+Everything about the law comes from the Fedlex open data: the list of acts, their consolidations and the Akoma Ntoso XML of each language version. Nothing about the law is typed by hand. Only the conversion and checking code is.
+
+What you need:
+
+- macOS or Linux, with `elan` (the Lean version manager). Lean is pinned in [`lean-toolchain`](lean-toolchain), currently `leanprover/lean4:v4.36.0`. No Mathlib.
+- Python 3, standard library only. Every script is run as `python3 -I tools/<script>.py`. Nothing is installed with pip.
+- Network access for the two download steps only. All other steps run offline.
+- Disk: at least 20 GB free. `tools/run-all.sh` and `tools/build.sh` stop below that. After a full run on the development machine the working tree used about 2 GB: `.cache/` 723 MB, `.lake/` 1.0 GB, `ChLaw/` 243 MB, `results/` 15 MB.
+- Memory: the full build peaked at 2.11 GB resident per Lean process with `LEAN_NUM_THREADS=3` (the variable bounds how many jobs Lake runs at once). The peak of the whole build was not measured.
+
+The snapshot date is the single line in [`SNAPSHOT`](SNAPSHOT). It selects which consolidation of each act is in force. Change it only together with a new full run.
+
+## 1. Toolchain
+
+```sh
+curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+sh /tmp/elan-init.sh -y --default-toolchain none --no-modify-path
+export PATH="$HOME/.elan/bin:$PATH"
+elan toolchain install "$(cat lean-toolchain)"
+```
+
+## 2. Check the kernel and the guards without any download
+
+The kernel and its fixtures need no data:
+
+```sh
+lake build ChLaw.Basic ChLaw.Test                  # the kernel and the fixtures in Test.lean
+python3 -I tools/check_lean_source.py              # no sorry, native_decide, axioms, escape hatches
+```
+
+`ChLaw/Test.lean` proves the expected results on small fixtures and refutes wrong claims. A failing fixture means the kernel is broken. The fixture build was not timed on its own; it is part of every full build (section 6).
+
+## 3. Download
+
+```sh
+python3 -I tools/fetch.py index     # SPARQL: consolidations, in chunks of 40 acts -> .cache/index/, data/plan.json
+python3 -I tools/fetch.py files     # the XML of each planned act and language -> .cache/xml/
+```
+
+`python3 -I tools/fetch.py all` (the default) runs both in that order. `fetch.py` has no option to select acts; it downloads the whole plan, with the three pilot acts first.
+
+Measured on the build day: the index is 45 SPARQL chunks; the files step fetched 5,352 XML files with no errors, from about 20:47 to about 21:40 CET, roughly 55 minutes at the rate limit of 2 requests per second.
+
+Both commands are resumable: run the same command again and it skips what is already cached. Downloads are written to a temporary file and renamed, so an interrupted download is never mistaken for a complete one.
+
+Rate limit and identity: `tools/fetch.py` sends at most two requests per second (at least 0.5 seconds between requests). It backs off on HTTP 429 and 5xx responses, honours a `Retry-After` header, and gives up on a URL after six tries, logging it to `.cache/logs/fetch_errors.log`. It sends only HTTP GET requests, and only to `fedlex.data.admin.ch`. The User-Agent is `lean-swiss-law research client (max 2 req/s)`. It carries no contact address.
+
+Or `sh tools/run-all.sh`, which runs these and every later step in order (section 7 says what it leaves out).
+
+## 4. Parse and generate
+
+```sh
+python3 -I tools/parse_akn.py --all        # XML -> .cache/parsed/<actid>/<lang>.json, 4 processes by default
+python3 -I tools/generate.py --all         # -> ChLaw/D, ChLaw/C, ChLaw/Index.lean, ChLaw.lean, results/
+```
+
+Measured: parsing all acts takes about 15 seconds with the default 4 processes; `generate.py --all` takes about 1 minute.
+
+To work on the three pilot acts only (SR 101, 172.021 and 220), pass `--sr 101 --sr 172.021 --sr 220` to `parse_akn.py`, or use `python3 -I tools/generate.py --pilot` for generation. `--help` lists the other options.
+
+Generation is deterministic. The generated files (`ChLaw/C/`, `ChLaw/D/`, `ChLaw/Index.lean`, `ChLaw.lean`, `results/`) are committed, so after a full run `git status` should show no change to them. Two runs from the same cache must give byte-identical output (SPEC section 6, item 3). To check it yourself, copy `ChLaw/` and `results/` aside after one run, run `generate.py --all` again, and compare the two trees with `diff -r`.
+
+## 5. Tier B: heuristics (not proved)
+
+Tier B is Python pattern matching on the text: figures compared across languages, and plain-text citations. It is never part of the Lean claims. `tools/run-all.sh` runs them after the parse step and before `generate.py --all`, because the generator reads their summaries into `results/counts.json`; to run them by hand:
+
+```sh
+python3 -I tools/tierb_figures.py --all                  # results/tierb_figures.csv.gz, results/tierb_figures_summary.json
+python3 -I tools/tierb_refs.py --all --lang de           # results/tierb_refs_de.csv.gz, results/tierb_refs_summary.json
+python3 -I tools/tierb_refs.py --all --lang fr           # results/tierb_refs_fr.csv.gz (summary merged)
+python3 -I tools/tierb_refs.py --all --lang it           # results/tierb_refs_it.csv.gz (summary merged)
+```
+
+Measured: the figures step takes about 40 seconds and each reference language about 12 seconds.
+
+## 6. Build and check
+
+```sh
+sh tools/build.sh                                  # lake build of every generated module, with the quarantine loop
+python3 -I tools/check_lean_source.py              # the forbidden-token and one-line-theorem rules
+python3 -I tools/check_keys.py                     # every key is the encoding of its eId
+python3 -I tools/check_counts.py                   # counts.json agrees with the proved claims and the CSVs
+python3 -I tools/render_readme.py                  # README.md from tools/README.template.md and counts.json
+sh tools/mutation_test.sh                          # one flipped fact must make the build fail
+```
+
+`lake build` passes only if every `decide +kernel` theorem holds, that is, if every stated list of differences is exactly right. A failing claim is a bug in the generator, not something to edit by hand.
+
+`tools/build.sh` sets `LEAN_NUM_THREADS` to 3 unless you set it yourself. Lake 5 has no `-j` flag. Each round writes `logs/build-<timestamp>-r<n>.log` and prints the elapsed time and the peak memory. If a generated act fails to build, the act is added to `results/quarantine.json`, the generator is rerun without it, and the build is repeated, at most `MAX_ROUNDS` (default 5) times. On the full corpus no act was quarantined.
+
+Measured on the development machine (`logs/`):
+
+| Step | Time | Note |
+|---|---|---|
+| Full build from scratch | 574 s (about 9.6 min) | `LEAN_NUM_THREADS=3`, peak 2.11 GB per Lean process |
+| Incremental rebuilds | 9 s to 311 s | the range over the rebuilds logged in `logs/` |
+
+`tools/mutation_test.sh` copies the build into `.cache/mutation/`, builds one act, flips one `live` field from true to false in a copy of its data module, and requires that build to fail. Its log is in `.cache/mutation/`. It is not part of `run-all.sh`.
+
+## 7. What `tools/run-all.sh` runs, and what it does not
+
+`tools/run-all.sh` runs, in order: `fetch.py index`, `fetch.py files`, `parse_akn.py --all`, `tierb_figures.py --all`, `tierb_refs.py --all --lang de|fr|it`, `generate.py --all`, `build.sh` (after a disk check), `check_lean_source.py`, `check_keys.py`, `check_counts.py`, and `render_readme.py`. Each step logs to `logs/<step>.log`, and the script stops at the first failure.
+
+It does not run:
+
+- the Tier B scripts (section 5). Without them, `generate.py` reads the Tier B summaries already in `results/`, so the Tier B figures are the committed ones and not re-measured from the cache;
+- `tools/mutation_test.sh` (section 6);
+- the council steps. The council precision samples (`council/precision/tierA_*_sample.json`, `tierb_*_sample.json`) were judged by three language models voting blind, in batches under `council/precision/batches/`, with the prompts in `council/precision/prompt*.md`. Those votes need model calls and cannot be run by a script here. The votes are kept in `council/precision/votes/`.
+
+To re-tally the council votes without running the models again:
+
+```sh
+python3 -I tools/council_tally.py                  # writes council/precision/precision.json
+python3 -I tools/generate.py --all                 # copies the precision entries into results/counts.json
+python3 -I tools/check_counts.py
+python3 -I tools/render_readme.py
+```
+
+The claims in `ChLaw/` do not depend on the precision figures, so this needs no rebuild. Splits between council seats are settled by the orchestrator in `council/precision/adjudication.json`; the tally reads that file.
+
+## Cache and output layout
+
+| Path | Contents | In git |
+|---|---|---|
+| `SNAPSHOT` | the snapshot date | yes |
+| `data/plan.json` | the planned acts, the chosen consolidation of each, and the skipped acts with their reasons | yes |
+| `data/manifest.json` | per generated act: its consolidation, the SHA-256 of its XML in each language, its module and node counts (written by `generate.py`) | yes |
+| `.cache/index/` | SPARQL results: `abstracts.csv` (abstracts with an SR number), `abstracts_nosr.csv` (4,728 abstracts without an SR number, used to resolve footnote links to them), `consolidations.csv`, `all_consolidations.csv` | no |
+| `.cache/xml/filestore/fedlex.data.admin.ch/` | the downloaded XML, one file per consolidation and language | no |
+| `.cache/manifest.jsonl` | one line per download: URL, local path, SHA-256, bytes | no |
+| `.cache/logs/fetch_errors.log` | failed requests | no |
+| `.cache/parsed/` | parser output, one JSON file per act and language, `summary.json`, and `errors.jsonl` if any file failed | no |
+| `.cache/mutation/` | the copy used by the mutation test | no |
+| `ChLaw/D/`, `ChLaw/C/`, `ChLaw/Index.lean`, `ChLaw.lean` | generated Lean data and claims (`ChLaw/Basic.lean` and `ChLaw/Test.lean` are hand-written) | yes |
+| `results/` | generated CSV and JSON results, `counts.json`, Tier B outputs, `quarantine.json` | yes |
+| `council/precision/` | the council samples, prompts, votes, `precision.json` and the adjudication | yes |
+| `logs/` | the log of each step and each build round | no |
+| `README.md` | rendered from the template and `results/counts.json` | yes |
+
+## Limits of the process
+
+- The query asks for the version in force on the snapshot date, so a later run with the same `SNAPSHOT` should select the same consolidations. This has not been tested yet.
+- The XML cache lives only on the machine that downloaded it. No shared copy is set up.
+- The Tier B reference tool implements the rules it had when it was measured. The council resolution policy in [`council/precision/policy_decision.md`](council/precision/policy_decision.md) is recorded but not yet implemented, so re-running the Tier B reference step gives the same figures as the council was measured on, not the policy's.
+- `tools/fetch.py` has no option to select acts (section 3). Selecting acts is only possible at the parse and generate steps.
+
+## Dashboard
+
+The static dashboard under `site/` is generated from `results/`, `data/`, and `.cache/` using only the Python 3 standard library:
+
+```sh
+python3 -I tools/build_site.py
+```
+
+The builder cross-checks every computed count against `results/counts.json` (exiting non-zero on any mismatch), extracts three-language XML excerpts for headline findings, copies the result files into `site/data/downloads/`, and writes deterministic, sorted JSON shards under `site/data/`. Two consecutive runs on the same commit produce byte-identical output.
+
+To open the dashboard locally (no network requests required):
+
+```sh
+python3 -m http.server --directory site 8000
+```
+
+Then open `http://127.0.0.1:8000/` in a browser. All paths are relative and routing is hash-based, so the site also works when hosted under a sub-path (such as GitHub Pages `/<repo>/`).
+

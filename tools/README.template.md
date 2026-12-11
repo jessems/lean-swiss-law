@@ -1,0 +1,107 @@
+# lean-swiss-law
+
+Swiss federal legislation in force, as Lean data: the structure of each federal act in its German, French and Italian versions, and the footnote links between acts. The proof checker then checks the exact list of structural differences between the three language versions of each act, and the status of each footnote link to another act.
+
+**Dashboard:** <https://jessems.github.io/lean-swiss-law/>
+
+> [!IMPORTANT]
+> **This is a checker beside the law. It is not an official publication of Swiss federal law, and not a Lean version of it.** It is a research project built from the open data of [Fedlex](https://www.fedlex.admin.ch), and it can contain errors. It is not legal advice. Precision of the findings was judged by AI language models, not by lawyers. The results describe the law as published at the snapshot of **{{snapshot}}**. For the texts themselves, use Fedlex.
+
+Every number on this page is filled in by `tools/render_readme.py` from [`results/counts.json`](results/counts.json). None is typed by hand. A difference between language versions is a fact about the published texts. It is not a judgement on the legislator.
+
+## In brief
+
+- **{{acts.corpus}}** federal acts in force with an SR number from 1 to 9 (treaties excluded), at the snapshot of **{{snapshot}}**. **{{acts.checked}}** of them were checked by the kernel; the others are listed under [Acts not in the corpus](#acts-not-in-the-corpus).
+- Structural differences between the German, French and Italian versions of the same act, in the body of the acts (the headline; see [Precision](#precision) for how far each class has been checked):
+  - **{{headline.missing.body}}** structural elements (article, paragraph, letter, chapter, ...) whose eId is present in one language version and absent from another (class `missing`, counted per ordered language pair).
+  - **{{headline.repealed_live.body}}** elements that are an empty stub in one language version (typically a repealed provision: a number and a footnote, no text) and have text in another (class `repealed_live`, per ordered pair).
+- Kept apart, never in the headline:
+  - differences in preambles, transitional and final provisions, amending provisions and annexes (all contexts together, body included, come to **{{classes.missing.total}}** `missing` and **{{classes.repealed_live.total}}** `repealed_live`);
+  - **{{generated_id.missing_body}}** body differences on identifiers that the markup generates rather than takes from a designation (counters like `bull_u3`, the placeholder `lbl_tab`, labels made from translated words like `lbl_5mois`) and on their neighbours;
+  - **{{dup_conflict.missing_body}}** body differences in the **{{dup_conflict.acts}}** acts where one language version uses the same eId twice for different elements.
+- Footnote links to other federal acts (reported as counts, not as errors): **{{links.0}}** to a target not in the Fedlex index, **{{links.1}}** to an act no longer in force, **{{links.2}}** to an act in force but outside the corpus (a treaty, an act without an SR number yet, or an act without XML in all three languages), and **{{links.3}}** to an act in the corpus.
+
+## What is Lean, and why use it here?
+
+[Lean](https://lean-lang.org) is a programming language and proof assistant: definitions and claims written in it are checked by a small trusted program, the kernel. Here each claim states an exact list of differences in the generated data, and the kernel accepts the claim only if it recomputes exactly that list: nothing missing, nothing extra.
+
+### What is proved
+
+For each act, for the latest consolidation applicable on the snapshot date that has XML in all three languages (`results/acts.csv` says whether that is the version in force):
+
+1. For each ordered pair of the three language versions (de to fr, fr to de, de to it, it to de, fr to it, it to fr), the exact list of structural nodes (articles, paragraphs, chapters and so on) that are present in the first and absent from the second, and the exact list of nodes that are an empty stub in the first and have text in the second. Each entry carries its context: body, preamble, transitional or final provisions, amending provisions, or annex.
+2. For each tagged footnote link in the act that cites another federal act: the exact list of links whose target is not in the index, not in force, or in force but outside the corpus, and the number of links whose target is in the corpus.
+
+The Lean kernel recomputes each list from the data and compares it with the list stated in the theorem. A list with one entry too many or too few, or with a wrong context label, makes the build fail.
+
+What the computed lists mean is itself proved, once, for all inputs, in [`ChLaw/Correct.lean`](ChLaw/Correct.lean): `cross_spec` shows that whenever `cross` returns a list, the three trees are search trees, the languages and the act agree, and the list is exactly the plain specification (for each ordered pair: the nodes of the first whose key does not occur in the second, and the stubs of the first whose key occurs in the second as a node with text, in key order). `linkReport_eq_spec` and the `linkStatus_*_iff` lemmas do the same for the link statuses against the index. So each generated theorem, together with these lemmas, gives the exact list by key, not just the output of a program.
+
+### What is not proved
+
+- **Meaning.** A structural difference says nothing about intent, legal effect, or whether the difference matters.
+- **The data.** The kernel proves claims about the data it is given. That data comes from Fedlex, and its correctness is not checked here. The parser decides which XML elements become nodes, when a node counts as an empty stub, and in which context it sits; the generator decides which differences are kept apart (generated identifiers, duplicate eIds). The parser rules are tested by golden tests on three pilot acts ([`tests/test_parse.py`](tests/test_parse.py)); the council sample below measures how often a reported difference reflects the published markup. Neither the parser nor the generator is proved by the kernel.
+- **Parent links.** Each node records its parent; the generator checks every parent link, the kernel checks them only on the test fixtures (checking them at corpus scale cost ten times the rest of the proof).
+- **Keys.** The kernel compares keys, not strings. That every key is the encoding of its eId is checked by a script, [`tools/check_keys.py`](tools/check_keys.py), on every generated module. The kernel does not check it.
+- **Heuristics (Tier B).** Anything that is a pattern match rather than markup, such as figures compared across languages or plain-text references, is kept in separate files. It is not part of the proved results and is not in any headline number.
+- **Precision.** Precision was judged by a council of three language models voting blind on a fixed random sample, not by lawyers.
+
+## Precision
+
+{{> precision_table}}
+
+Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted blind on each sampled item, seeing the eId, the sibling eIds in each language and an excerpt of the XML in each language; the majority vote counts. "Genuine" means the published markup really differs as reported; it is not a judgement on the law. A sample is a fixed random draw (seed in `council/precision/`); when a class has at most 60 members, all of them are judged. The parser and class rules were changed after earlier council rounds on the same classes showed artefacts; those rounds, their samples and votes are kept in `council/precision/old_rule*/` and every changed number is in [CORRECTIONS.md](CORRECTIONS.md). The interval is a Wilson 95 % interval for the sample share. The columns are the council's verdicts: genuine difference, parser artefact, legitimate difference, and cannot tell. The method is in `council/precision/`. A class is published as faults only at or above the threshold set in [docs/SPEC.md](docs/SPEC.md), in the section on fault classes. Below it, the class is published as unverified candidates, with the measured figure.
+
+## Tier B: heuristic findings (not proved)
+
+These come from Python pattern matching on the text, not from the markup, and are not checked by Lean. They are never mixed into the numbers above. Their precision, where measured, is in the table above (classes starting with `tierb`); otherwise they are unverified candidates.
+
+- **Figures across languages** ([`results/tierb_figures.csv.gz`](results/tierb_figures.csv.gz)): of **{{tierb.figures.provisions_compared}}** provisions present in all three languages, **{{tierb.figures.with_differences}}** state different numbers, dates, amounts, percentages or article numbers in at least one language (**{{tierb.figures.body}}** in the body). The largest known source of noise is a number written as a word in one language and as digits in another.
+- **Plain-text references** ([`results/tierb_refs_de.csv.gz`](results/tierb_refs_de.csv.gz), and `_fr`, `_it`): in the German texts, **{{tierb.refs.de.refs}}** citations such as "Art. 41 Abs. 1 Bst. a" or "Artikel 292 des Strafgesetzbuches" were found; **{{tierb.refs.de.by_class.ok}}** resolve to an existing provision, **{{tierb.refs.de.by_class.target_missing}}** point to a provision the cited act does not have, **{{tierb.refs.de.by_class.target_repealed}}** to a repealed stub, **{{tierb.refs.de.by_class.target_act_not_in_corpus}}** to an act outside the corpus, and **{{tierb.refs.de.by_class.unresolved}}** are left unresolved because the cited act cannot be determined safely. A citation is attributed to the act it sits in only when the sentence names no other act.
+
+## Examples
+
+{{> findings}}
+
+## Acts not in the corpus
+
+**{{acts.skipped}}** acts were left out of the corpus or could not be checked. [`results/skipped.csv`](results/skipped.csv) gives the reason for each. An act is left out when no consolidation applicable on the snapshot date has XML in German, French and Italian, or when its XML contains no structural element with an eId at all (short acts without articles), so there is nothing to compare. International treaties (SR numbers beginning with a zero) are outside the corpus by design. **{{acts.quarantined}}** acts whose generated check module failed to build are listed in [`results/quarantine.json`](results/quarantine.json).
+
+## Snapshot
+
+The results describe the law as published on Fedlex at the snapshot date, **{{snapshot}}**, which is the single line in [`SNAPSHOT`](SNAPSHOT). The law changes; these results do not.
+
+## Files
+
+- [`results/faults_structure.csv.gz`](results/faults_structure.csv.gz): every structural difference, with its class, context and link to the provision on Fedlex.
+- [`results/links.csv.gz`](results/links.csv.gz): every tagged footnote link, with its status.
+- [`results/counts.json`](results/counts.json): all the numbers on this page.
+- [`results/acts.csv`](results/acts.csv), [`results/anomalies.csv`](results/anomalies.csv), [`results/skipped.csv`](results/skipped.csv), [`results/quarantine.json`](results/quarantine.json): the corpus, parser anomalies, skipped acts and quarantined acts.
+
+## How it works
+
+1. **Download.** `tools/fetch.py` asks the Fedlex SPARQL endpoint for the acts and their consolidations, then downloads the XML of each language version. The requests are rate-limited and cached.
+2. **Parse.** `tools/parse_akn.py` reads each XML file and writes its structure: which elements are nodes, their designations, their parents, whether they are empty stubs (typically repealed), and each footnote link.
+3. **Generate.** `tools/generate.py` writes one Lean data module per act (`ChLaw/D/`), one check module per act (`ChLaw/C/`), and the index of acts (`ChLaw/Index.lean`). Each check module states the claims.
+4. **Prove.** `tools/build.sh` runs `lake build`. The kernel recomputes every claim.
+5. **Guard.** `tools/check_lean_source.py` rejects escape hatches such as `sorry` and `native_decide`. `tools/check_keys.py` checks the keys. `tools/check_counts.py` checks that `counts.json` matches the claims. `tools/mutation_test.sh` checks that a changed fact makes the build fail.
+6. **Render.** `tools/render_readme.py` fills this page from `results/counts.json`.
+
+The check modules and the index together contain **{{lean.theorems}}** theorems: {{lean.cross_theorems}} compare the language versions of an act, {{lean.link_theorems}} state the link statuses of an act, and the index is checked once. Core Lean only: no Mathlib, no `native_decide`, no axioms of our own; the theorems use at most Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+
+## Reproduce
+
+See [`REPRODUCE.md`](REPRODUCE.md). The whole pipeline, from an empty cache to this page, is `tools/run-all.sh`.
+
+## Limits
+
+- One consolidation per act: the latest applicable on the snapshot date that has XML in all three languages (`results/acts.csv` marks the acts where that is not the version in force). No history.
+- Only tagged footnote links are checked. Citations in the running text are not checked by the kernel.
+- A link whose target is in the corpus shows that the target exists in the corpus, not that it is the act meant.
+- The three language versions are compared as published. The data does not say which version is authoritative.
+- Federal acts only. Cantonal law is not included.
+
+## Credits and licence
+
+- Modelled on lean-dutch-law, and with the method of [lean-us-law](https://github.com/lexifina/lean-us-law) and [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law), which apply the same approach to US and Canadian law. This repository is independent work from the Swiss official sources.
+- **Code:** MIT licence, see [`LICENSE`](LICENSE).
+- **Data:** Fedlex, the publication platform of the Swiss Federal Chancellery, at [fedlex.admin.ch](https://www.fedlex.admin.ch). The terms of use of the data are not restated here. Check them on Fedlex before reuse.

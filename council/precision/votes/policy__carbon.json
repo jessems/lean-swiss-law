@@ -1,0 +1,21 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "answers": [
+    {
+      "q": 1,
+      "choice": "B",
+      "why": "Substantive annexes belong to the host act, whereas text inside amending provisions is drafted from the amended act's perspective for consolidation into it."
+    },
+    {
+      "q": 2,
+      "choice": "A",
+      "why": "Undated citations in live law refer to the single matching act in force at the snapshot, avoiding massive recall loss after total revisions."
+    },
+    {
+      "q": 3,
+      "choice": "A",
+      "why": "SR 0.x treaties are in Fedlex and checkable when titles uniquely match, whereas EU acts and bare \"des Abkommens\" do not match and stay unchecked."
+    }
+  ]
+}

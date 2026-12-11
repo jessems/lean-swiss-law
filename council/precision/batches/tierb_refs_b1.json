@@ -1,0 +1,568 @@
+{
+ "batch": 1,
+ "class": "tierb_refs_de",
+ "items": [
+  {
+   "citation": "Artikel 111",
+   "citing_eid": "art_214/para_1",
+   "citing_text": "e Rückstellung des Bundes für die Alters-, Hinterlassenen- und Invalidenversicherung nach Artikel 111 AHVG ist in der eidgenössischen Staatsrechnung auszuweisen.",
+   "item": 1,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:AHVG",
+   "resolved_to_act": "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)",
+   "resolved_to_sr": "831.10",
+   "sr": "831.101",
+   "target_act_articles_with_same_number": [
+    "art_111"
+   ],
+   "target_article_in_target_act": " {art_111} Art. 111[FN: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021 (AHV 21), mit Wirkung seit] {art_112} Art. 112[FN: Aufgehoben durch Ziff. I des BG vom 19. Dez. 1963, mit Wirkung seit 1. Jan.] {part_2/chap_4} Vierter Abschnitt: … {art_113_153} Art. 113–153[FN: Aufgehoben durch Art. 46 Bst. a des BG vom 21. März 1969 über die Tabakbeste] {p",
+   "target_eid": "art_111",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 86, 89, 89bis und 93",
+   "citing_eid": "art_93/para/lbl_c",
+   "citing_text": "en Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung);",
+   "item": 2,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:Bundesverfassung);;missing_level=art",
+   "resolved_to_act": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999",
+   "resolved_to_sr": "101",
+   "sr": "131.214",
+   "target_act_articles_with_same_number": [
+    "art_89"
+   ],
+   "target_article_in_target_act": null,
+   "target_eid": "art_89_bis",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 323ter Absatz 1 Buchstabe b",
+   "citing_eid": "art_5/para_2",
+   "citing_text": "Werden Bestimmungen über Ausgleichskassen oder andere Einrichtungen im Sinne von Artikel 323ter Absatz 1 Buchstabe b des Obligationenrechts allgemeinverbindlich erklärt, so untersteht die Kasse oder E",
+   "item": 3,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:des Obligationenrechts;missing_level=art",
+   "resolved_to_act": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+   "resolved_to_sr": "220",
+   "sr": "221.215.311",
+   "target_act_articles_with_same_number": [
+    "art_323",
+    "art_323_a",
+    "art_323_b"
+   ],
+   "target_article_in_target_act": null,
+   "target_eid": "art_323_ter",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 64 und 64a Abs. 5",
+   "citing_eid": "art_51",
+   "citing_text": "(Art. 64 und 64a Abs. 5 BPV; Art. 34 VBPV)",
+   "item": 4,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:BPV;;missing_level=abs",
+   "resolved_to_act": "Bundespersonalverordnung vom 3. Juli 2001 (BPV)",
+   "resolved_to_sr": "172.220.111.3",
+   "sr": "172.220.111.343.3",
+   "target_act_articles_with_same_number": [
+    "art_64",
+    "art_64_a",
+    "art_64_a_bis",
+    "art_64_b"
+   ],
+   "target_article_in_target_act": " {art_64_a} Art. 64a[FN: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Juli 2021 (]Flexible Arbeitsformen (Art. 17a BPG) {art_64_a/para_1} 1 Soweit es betrieblich möglich ist, fördern die Vorgesetzten die flexiblen Arbeitsformen in Bezug auf die Arbeitszeit und den Arbeitsort. {art_64_a/para_2} 2 Die Vorgesetzten vereinbaren mit ",
+   "target_eid": "art_64_a/para_5",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikeln 6, 9, 12, 15, 19 und 22",
+   "citing_eid": "art_5/para_1",
+   "citing_text": "Die Ziele nach den Artikeln 6, 9, 12, 15, 19 und 22 dienen den Verwaltungseinheiten des Departements als Richtschnur bei der Erfüllung ihrer Aufgaben und bei der Wahrnehmung ihrer Zuständigkeiten, wie",
+   "item": 5,
+   "reported_class": "target_repealed",
+   "resolution_reason": "no_act_name_in_sentence",
+   "resolved_to_act": "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)",
+   "resolved_to_sr": "172.213.1",
+   "sr": "172.213.1",
+   "target_act_articles_with_same_number": [
+    "art_19_21"
+   ],
+   "target_article_in_target_act": " {art_19_21} Art. 19–21[FN: Aufgehoben durch Anhang Ziff. 3 der V vom 21. Nov. 2012 über das Eidgenössis] {chap_2/sec_9} 9. Abschnitt: … {art_22_24} Art. 22–24[FN: Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 20] {chap_3} 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung {chap_3/sec_1} 1. Abschnitt:[FN: ",
+   "target_eid": "art_19_21",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 3b",
+   "citing_eid": "art_59_a/para_2_bis",
+   "citing_text": "ung des Reisegeldes erfolgt erst, nachdem ein Beratungsgespräch in Administrativhaft nach Artikel 3b VVWAL stattgefunden hat.",
+   "item": 6,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:VVWAL;missing_level=art",
+   "resolved_to_act": "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)",
+   "resolved_to_sr": "142.281",
+   "sr": "142.312",
+   "target_act_articles_with_same_number": [
+    "art_3"
+   ],
+   "target_article_in_target_act": null,
+   "target_eid": "art_3_b",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 8bis Absatz 5",
+   "citing_eid": "art_10/para_1_bis",
+   "citing_text": "Sie treffen die Massnahmen nach Artikel 8bis Absatz 5 der Jagdverordnung vom 29. Februar 1988 gegen nicht einheimische Tiere.",
+   "item": 7,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:der Jagdverordnung;missing_level=art",
+   "resolved_to_act": "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)",
+   "resolved_to_sr": "922.01",
+   "sr": "922.31",
+   "target_act_articles_with_same_number": [
+    "art_8",
+    "art_8_a",
+    "art_8_b",
+    "art_8_c",
+    "art_8_d"
+   ],
+   "target_article_in_target_act": null,
+   "target_eid": "art_8_bis",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 32ater",
+   "citing_eid": "art_32_a_quinquies/para",
+   "citing_text": ", so haftet diese für die Gebühr nach Artikel 32abis beziehungsweise für den Beitrag nach Artikel 32ater solidarisch.",
+   "item": 8,
+   "reported_class": "target_repealed",
+   "resolution_reason": "no_act_name_in_sentence",
+   "resolved_to_act": "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)",
+   "resolved_to_sr": "814.01",
+   "sr": "814.01",
+   "target_act_articles_with_same_number": [
+    "art_32",
+    "art_32_a",
+    "art_32_a_bis",
+    "art_32_a_ter",
+    "art_32_a_quater",
+    "art_32_a_quinquies",
+    "art_32_a_sexies",
+    "art_32_a_septies",
+    "art_32_a_octies",
+    "art_32_b",
+    "art_32_b_bis",
+    "art_32_c"
+   ],
+   "target_article_in_target_act": " {art_32_a_ter} Art. 32ater [FN: Tritt zu einem späteren Zeitpunkt in Kraft (AS 2024 648; BBl 2023 13, 437).] {art_32_a_quater} Art. 32aquater [FN: Eingefügt durch Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Jan. 2025]Sicherstellung der Entrichtung der gesetzlichen Abgaben {art_32_a_quater/para} Der Bundesrat ergreift Massnahmen, namentlich ",
+   "target_eid": "art_32_a_ter",
+   "type": "reference"
+  },
+  {
+   "citation": "Absatz 4",
+   "citing_eid": "art_12_b/para_8",
+   "citing_text": "iejenigen Beiträge zurückzuerstatten, die 50 Prozent der entgangenen Ticketeinnahmen nach Absatz 4 übersteigen.",
+   "item": 9,
+   "reported_class": "target_repealed",
+   "resolution_reason": "relative_in_article",
+   "resolved_to_act": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)",
+   "resolved_to_sr": "818.102",
+   "sr": "818.102",
+   "target_act_articles_with_same_number": [
+    "art_12",
+    "art_12_a",
+    "art_12_b"
+   ],
+   "target_article_in_target_act": " {art_12_b} Art. 12b[FN: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport,]Massnahmen im Sportbereich: A-Fonds-perdu-Beiträge für Klubs des professionellen und semiprofessionellen Mannschaftssports {art_12_b/para_1_4} 1–4 … {art_12_b/para_5} 5 …[FN: Aufgehoben durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslos",
+   "target_eid": "art_12_b/para_1_4",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 16 Absatz 2bis Buchstaben a–d",
+   "citing_eid": "art_40_a/para_5/lbl_b",
+   "citing_text": "ffen, deren Rumpflänge 4 m nicht übersteigt und deren Eigenschaften den Anforderungen von Artikel 16 Absatz 2bis Buchstaben a–d entsprechen.",
+   "item": 10,
+   "reported_class": "target_missing",
+   "resolution_reason": "no_act_name_in_sentence;missing_level=abs;missing_level=abs",
+   "resolved_to_act": "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV)",
+   "resolved_to_sr": "747.201.1",
+   "sr": "747.201.1",
+   "target_act_articles_with_same_number": [
+    "art_16",
+    "art_160",
+    "art_161",
+    "art_162",
+    "art_163",
+    "art_164",
+    "art_165",
+    "art_166",
+    "art_166_a",
+    "art_166_b",
+    "art_166_c",
+    "art_166_d"
+   ],
+   "target_article_in_target_act": " {art_16} Art. 16Kennzeichnung[FN: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS] {art_16/para_1} 1 Schiffe, die auf oder über einer Wasserfläche stationiert oder auf einem öffentlichen Gewässer eingesetzt werden, sind mit den von der zuständigen Behörde zugeteilten Kennzeichen nach Anhang 1a zu versehen.[FN: Fassung ",
+   "target_eid": "art_16/para_2_bis..art_16/para_2_bis",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 160 Abs. 2, 160a, 161 Ziff. 1 Abs. 3 und Ziff. 2, 162 Abs. 3, 165 Ziff. 1 Abs. 3 und Ziff. 2",
+   "citing_eid": "art_5/para_1/lbl_1/lbl_c",
+   "citing_text": "wemmung oder eines Einsturzes, sofern der Täter dabei der Armee dienende Sachen zerstört (Art. 160 Abs. 2, 160a, 161 Ziff. 1 Abs. 3 und Ziff. 2, 162 Abs. 3, 165 Ziff. 1 Abs. 3 und Ziff. 2),",
+   "item": 11,
+   "reported_class": "target_missing",
+   "resolution_reason": "no_act_name_in_sentence;missing_level=abs",
+   "resolved_to_act": "Militärstrafgesetz vom 13. Juni 1927 (MStG)",
+   "resolved_to_sr": "321.0",
+   "sr": "321.0",
+   "target_act_articles_with_same_number": [
+    "art_161"
+   ],
+   "target_article_in_target_act": " {art_161} Art. 161 {art_161/para_1} 1.Wer vorsätzlich eine Explosion von Gas, Benzin, Petroleum oder ähnlichen Stoffen verursacht und dadurch wissentlich Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe b",
+   "target_eid": "art_161/para_3",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 13",
+   "citing_eid": "art_37/para",
+   "citing_text": "Die Anforderungen an die mitzubringende Fotografie richten sich nach der Fotomustertafel (Art. 13).",
+   "item": 12,
+   "reported_class": "target_repealed",
+   "resolution_reason": "no_act_name_in_sentence",
+   "resolved_to_act": "Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige",
+   "resolved_to_sr": "143.111",
+   "sr": "143.111",
+   "target_act_articles_with_same_number": [
+    "art_13"
+   ],
+   "target_article_in_target_act": " {art_13} Art. 13[FN: Aufgehoben durch Ziff. I der V des EJPD vom 25. Aug. 2026, mit Wirkung seit] {art_14} Art. 14Fingerabdrücke {art_14/para} Können von einer Hand keine Fingerabdrücke genommen werden, müssen zwei Fingerabdrücke der anderen Hand erfasst werden. {art_15} Art. 15Datum der Ausstellung und Gültigkeitsdauer {art_15/para_1} 1 Das Datum",
+   "target_eid": "art_13",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 59 Absatz 2bis",
+   "citing_eid": "art_64_a/para_1/lbl_a",
+   "citing_text": "ich die Erfüllung der Aufgaben nach Artikel 57 durch die IV-Stellen und der Aufgaben nach Artikel 59 Absatz 2bis durch die regionalen ärztlichen Dienste.",
+   "item": 13,
+   "reported_class": "target_repealed",
+   "resolution_reason": "no_act_name_in_sentence",
+   "resolved_to_act": "Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)",
+   "resolved_to_sr": "831.20",
+   "sr": "831.20",
+   "target_act_articles_with_same_number": [
+    "art_59",
+    "art_59_a",
+    "art_59_b"
+   ],
+   "target_article_in_target_act": " {art_59} Art. 59Organisation und Verfahren {art_59/para_1} 1 Die IV-Stellen haben sich so zu organisieren, dass sie ihre Aufgaben nach Artikel 57 unter Einhaltung der gesetzlichen Vorschriften und der Weisungen des Bundes fachgerecht und effizient durchführen können.[FN: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft sei",
+   "target_eid": "art_59/para_2_bis",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 12",
+   "citing_eid": "art_3_b/para_2/lbl_e",
+   "citing_text": "der Krankentaggeldversicherer nach Artikel 12 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG);",
+   "item": 14,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung",
+   "resolved_to_act": "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)",
+   "resolved_to_sr": "832.10",
+   "sr": "831.20",
+   "target_act_articles_with_same_number": [
+    "art_11_15"
+   ],
+   "target_article_in_target_act": " {art_11_15} Art. 11–15[FN: Aufgehoben durch Anhang Ziff. 2 des Krankenversicherungsaufsichtsgesetzes vo] {tit_2/chap_2/sec_1_a} 1a. Abschnitt:Risikoausgleich[FN: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2017] {art_16} Art. 16[FN: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2017]Grundsatz {a",
+   "target_eid": "art_11_15",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikeln 62 und 64b",
+   "citing_eid": "art_83/para_1/lbl_k",
+   "citing_text": "trifft die Entscheide nach Artikel 59c Absatz 3 und richtet die Beiträge nach den Artikeln 62 und 64b aus;",
+   "item": 15,
+   "reported_class": "target_repealed",
+   "resolution_reason": "no_act_name_in_sentence",
+   "resolved_to_act": "Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG)",
+   "resolved_to_sr": "837.0",
+   "sr": "837.0",
+   "target_act_articles_with_same_number": [
+    "art_61_62"
+   ],
+   "target_article_in_target_act": " {art_61_62} Art. 61 und 62[FN: Aufgehoben durch Ziff. I des BG vom 19. März 2010, mit Wirkung seit 1. April] {art_63_64} Art. 63–64[FN: Aufgehoben durch Ziff. I des BG vom 22. März 2002, mit Wirkung seit 1. Juli] {tit_3/chap_6/sec_3} 3. Abschnitt:[FN: Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003]Beschäftigungsmassna",
+   "target_eid": "art_61_62",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 87 Abs. 5",
+   "citing_eid": "art_18",
+   "citing_text": "(Art. 87 Abs. 5 AsylG)",
+   "item": 16,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:AsylG);missing_level=abs",
+   "resolved_to_act": "Asylgesetz vom 26. Juni 1998 (AsylG)",
+   "resolved_to_sr": "142.31",
+   "sr": "142.312",
+   "target_act_articles_with_same_number": [
+    "art_87"
+   ],
+   "target_article_in_target_act": " {art_87} Art. 87[FN: Siehe auch die UeB Änd. 16.12.2016 am Schluss dieses Textes.]Offenlegung der Vermögenswerte und Verfahren bei Ausreise {art_87/para_1} 1 Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung und Personen mit einem rechtskräftigen Wegweisungsentscheid müssen ihre Vermögenswerte, die nicht aus ihrem Erwerbseinkommen stam",
+   "target_eid": "art_87/para_5",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 17",
+   "citing_eid": "art_12/para_2",
+   "citing_text": "Die Weitergabe von Personendaten richtet sich nach Artikel 17 des Bundesgesetzes vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit und den entsprechenden Ausführungsbestimmungen.",
+   "item": 17,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:des Bundesgesetzes vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit",
+   "resolved_to_act": "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)",
+   "resolved_to_sr": "120",
+   "sr": "172.213.80",
+   "target_act_articles_with_same_number": [
+    "art_15_18"
+   ],
+   "target_article_in_target_act": " {art_15_18} Art. 15–18[FN: Aufgehoben durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept.] {sec_4} 4. Abschnitt: … {art_19_21} Art. 19–21[FN: Aufgehoben durch Anhang 1 Ziff. 1 des Informationssicherheitsgesetzes vom 18.] {sec_4_a} 4a. Abschnitt: Aufgaben zum Schutz von Personen und Gebäuden[FN: Ursprünglich: 5. Abschnitt.] {art_22}",
+   "target_eid": "art_15_18",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 9 Absatz 4",
+   "citing_eid": "art_46/para_2/lbl_c",
+   "citing_text": "die befristete Bewilligung von Radiopharmazeutika nach Artikel 9 Absatz 4 HMG.",
+   "item": 18,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:HMG.",
+   "resolved_to_act": "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)",
+   "resolved_to_sr": "812.21",
+   "sr": "814.501",
+   "target_act_articles_with_same_number": [
+    "art_9",
+    "art_9_a",
+    "art_9_b",
+    "art_90",
+    "art_90_a",
+    "art_90_b",
+    "art_90_c",
+    "art_91",
+    "art_92",
+    "art_93",
+    "art_94",
+    "art_95"
+   ],
+   "target_article_in_target_act": " {art_9} Art. 9Zulassung {art_9/para_1} 1 Verwendungsfertige Arzneimittel und Tierarzneimittel, die zur Herstellung von Fütterungsarzneimitteln bestimmt sind (Arzneimittelvormischungen), dürfen nur in Verkehr gebracht werden, wenn sie vom Institut zugelassen sind. Vorbehalten sind internationale Abkommen über die Anerkennung von Zulassungen. {art_9",
+   "target_eid": "art_9/para_4",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 11",
+   "citing_eid": "art_114_b/para/lbl_d",
+   "citing_text": "Artikel 11 des Bundesgerichtsgesetzes vom 17. Juni 2005;",
+   "item": 19,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:des Bundesgerichtsgesetzes",
+   "resolved_to_act": "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)",
+   "resolved_to_sr": "173.110",
+   "sr": "321.0",
+   "target_act_articles_with_same_number": [
+    "art_11",
+    "art_110",
+    "art_111",
+    "art_112",
+    "art_113",
+    "art_114",
+    "art_115",
+    "art_116",
+    "art_117",
+    "art_118",
+    "art_119",
+    "art_119_a"
+   ],
+   "target_article_in_target_act": " {art_11} Art. 11[FN: Aufgehoben durch Anhang Ziff. 3 des BG vom 17. Juni 2011 (Gesuche um Aufhebu] {art_12} Art. 12Wohnort {art_12/para} Die Richter und Richterinnen können ihren Wohnort in der Schweiz frei wählen; ordentliche Richter und Richterinnen müssen jedoch das Gericht in kurzer Zeit erreichen können. {chap_1/sec_3} 3. Abschnitt: Organisat",
+   "target_eid": "art_11",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 126",
+   "citing_eid": "art_49_d/para_3",
+   "citing_text": "Die Auskunftserteilung richtet sich nach Artikel 126 der VZV über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.",
+   "item": 20,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:der VZV",
+   "resolved_to_act": "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)",
+   "resolved_to_sr": "741.51",
+   "sr": "741.31",
+   "target_act_articles_with_same_number": [
+    "art_125_126"
+   ],
+   "target_article_in_target_act": " {art_125_126} Art. 125 und 126[FN: Aufgehoben durch Anhang 4 Ziff. II 8 der V vom 30. Nov. 2018 über das Inform] {lvl_3/lvl_32} 32Statistik {art_127} Art. 127Fahrzeugstatistik {art_127/para_1} 1 Die Statistik über die Fahrzeuge wird vom Bundesamt für Statistik[FN: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980] erstell",
+   "target_eid": "art_125_126",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikeln 214",
+   "citing_eid": "art_27/para_2",
+   "citing_text": "Stehen der Konkursmasse Anfechtungsansprüche nach den Artikeln 214 und 285ff. SchKG zu, so sind sie im Inventar vorzumerken, unter Beifügung einer ungefähren Schätzung für den Fall eines günstigen Erg",
+   "item": 21,
+   "reported_class": "target_missing",
+   "resolution_reason": "no_act_name_in_sentence;missing_level=art",
+   "resolved_to_act": "Verordnung vom 13. Juli 1911 über die Geschäftsführung der Konkursämter (KOV)",
+   "resolved_to_sr": "281.32",
+   "sr": "281.32",
+   "target_act_articles_with_same_number": [],
+   "target_article_in_target_act": null,
+   "target_eid": "art_214",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 151",
+   "citing_eid": "art_154/para_2",
+   "citing_text": ", einführt oder in Verkehr bringt und sich vorsätzlich oder fahrlässig den Pflichten nach Artikel 151 entzieht, kann zur Übernahme der Kosten herangezogen werden.",
+   "item": 22,
+   "reported_class": "target_repealed",
+   "resolution_reason": "no_act_name_in_sentence",
+   "resolved_to_act": "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)",
+   "resolved_to_sr": "910.1",
+   "sr": "910.1",
+   "target_act_articles_with_same_number": [
+    "art_151"
+   ],
+   "target_article_in_target_act": " {art_151} Art. 151[FN: Aufgehoben durch Ziff. I des BG vom 16. Juni 2023, mit Wirkung seit 1. Jan. 202] {tit_7/chap_3/sec_2} 2. Abschnitt: Pflanzengesundheit[FN: Fassung gemäss Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2025 (A] {art_152} Art. 152Einfuhr, Ausfuhr, Produktion und Inverkehrbringen {art_152/para_1} 1 {art_152/para_1/list",
+   "target_eid": "art_151",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 46 Abs. 3 Bst. a und c",
+   "citing_eid": "art_1/para/lbl_c",
+   "citing_text": "rufsfachschullehrerinnen und Berufsfachschullehrer für den allgemeinbildenden Unterricht (Art. 46 Abs. 3 Bst. a und c BBV);",
+   "item": 23,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:BBV);;missing_level=bst",
+   "resolved_to_act": "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)",
+   "resolved_to_sr": "412.101",
+   "sr": "412.106.12",
+   "target_act_articles_with_same_number": [
+    "art_46"
+   ],
+   "target_article_in_target_act": " {art_46} Art. 46[FN: Fassung gemäss Ziff. I der V vom 9. Sept. 2026, in Kraft seit 1. Nov. 2026]Lehrpersonen für die schulische Grundbildung und die Berufsmaturität (Art. 46 BBG) {art_46/para_1} 1 Lehrpersonen für die schulische Grundbildung und die Berufsmaturität müssen über eine Lehrbefähigung für die Sekundarstufe II verfügen. {art_46/para_2} ",
+   "target_eid": "art_46/para_3/lbl_c",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikeln 57–60",
+   "citing_eid": "art_56/para_1",
+   "citing_text": "Der Bund vergütet nur diejenigen Kosten, welche durch die in den Artikeln 57–60 vorgesehenen Handlungen und Leistungen entstehen. Ist kein Pauschalbetrag vorgesehen, so werden die tatsächlichen Kosten",
+   "item": 24,
+   "reported_class": "target_repealed",
+   "resolution_reason": "no_act_name_in_sentence",
+   "resolved_to_act": "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)",
+   "resolved_to_sr": "142.312",
+   "sr": "142.312",
+   "target_act_articles_with_same_number": [],
+   "target_article_in_target_act": null,
+   "target_eid": "art_57..art_60",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 27 Absatz 3",
+   "citing_eid": "art_10/para_1/lbl_b",
+   "citing_text": "die Erstellung des gesamtschweizerischen Grundstücksindexes nach Artikel 27 Absatz 3 GBV;",
+   "item": 25,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:GBV;",
+   "resolved_to_act": "Grundbuchverordnung vom 23. September 2011 (GBV)",
+   "resolved_to_sr": "211.432.1",
+   "sr": "211.432.11",
+   "target_act_articles_with_same_number": [
+    "art_27"
+   ],
+   "target_article_in_target_act": " {art_27} Art. 27Elektronischer Zugang[FN: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (A] {art_27/para_1} 1 Die Kantone können vorsehen, dass die nach Artikel 26 Absatz 1 Buchstabe a ohne Interessennachweis einsehbaren Daten des Hauptbuchs elektronisch öffentlich zugänglich gemacht werden.[FN: Fassung gemäss Ziff. I",
+   "target_eid": "art_27/para_3",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 160 Abs. 2, 160a, 161 Ziff. 1 Abs. 3 und Ziff. 2, 162 Abs. 3, 165 Ziff. 1 Abs. 3 und Ziff. 2",
+   "citing_eid": "art_5/para_1/lbl_1/lbl_c",
+   "citing_text": "wemmung oder eines Einsturzes, sofern der Täter dabei der Armee dienende Sachen zerstört (Art. 160 Abs. 2, 160a, 161 Ziff. 1 Abs. 3 und Ziff. 2, 162 Abs. 3, 165 Ziff. 1 Abs. 3 und Ziff. 2),",
+   "item": 26,
+   "reported_class": "target_missing",
+   "resolution_reason": "no_act_name_in_sentence;missing_level=abs",
+   "resolved_to_act": "Militärstrafgesetz vom 13. Juni 1927 (MStG)",
+   "resolved_to_sr": "321.0",
+   "sr": "321.0",
+   "target_act_articles_with_same_number": [
+    "art_161"
+   ],
+   "target_article_in_target_act": " {art_161} Art. 161 {art_161/para_1} 1.Wer vorsätzlich eine Explosion von Gas, Benzin, Petroleum oder ähnlichen Stoffen verursacht und dadurch wissentlich Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe b",
+   "target_eid": "art_161/para_3",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikeln 14, 15 und 18",
+   "citing_eid": "art_51/para_3",
+   "citing_text": "erkehr der Finanzdelegation mit der Eidgenössischen Finanzkontrolle richtet sich nach den Artikeln 14, 15 und 18 des Finanzkontrollgesetzes vom 28. Juni 1967.",
+   "item": 27,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:des Finanzkontrollgesetzes",
+   "resolved_to_act": "Bundesgesetz vom 28. Juni 1967 über die Eidgenössische Finanzkontrolle (Finanzkontrollgesetz, FKG)",
+   "resolved_to_sr": "614.0",
+   "sr": "171.10",
+   "target_act_articles_with_same_number": [
+    "art_18"
+   ],
+   "target_article_in_target_act": " {art_18} Art. 18[FN: Aufgehoben durch Ziff. I des BG vom 17. März 2017, mit Wirkung seit 1. Jan. 201] {lvl_VI} VI. Schlussbestimmungen {art_19} Art. 19Sonderregelungen {art_19/para_1} 1 {art_19/para_1/listintro} Der Finanzaufsicht durch die Eidgenössische Finanzkontrolle unterstehen nicht: {art_19/para_1/lbl_a} a. die Schweizerische Nationalbank; ",
+   "target_eid": "art_18",
+   "type": "reference"
+  },
+  {
+   "citation": "Art. 140f Abs. 1, 146 Abs. 2 und 147 Abs. 3",
+   "citing_eid": "art_46_a/para_4/lbl_h",
+   "citing_text": "von Fristen für das Gesuch um Erteilung eines ergänzenden Schutzzertifikats (Art. 140f Abs. 1, 146 Abs. 2 und 147 Abs. 3) oder um Verlängerung von dessen Dauer (Art. 140o Abs. 1) sowie um Erteilung ei",
+   "item": 28,
+   "reported_class": "target_missing",
+   "resolution_reason": "no_act_name_in_sentence;missing_level=art;only_in_transitional_or_annex",
+   "resolved_to_act": "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG)",
+   "resolved_to_sr": "232.14",
+   "sr": "232.14",
+   "target_act_articles_with_same_number": [],
+   "target_article_in_target_act": null,
+   "target_eid": "art_146",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikel 116bis",
+   "citing_eid": "art_5/para",
+   "citing_text": "Diese Verordnung tritt gleichzeitig mit Artikel 116bis der Bundesverfassung am 1. Juli 1994 in Kraft.",
+   "item": 29,
+   "reported_class": "target_missing",
+   "resolution_reason": "attached_name:der Bundesverfassung;missing_level=art",
+   "resolved_to_act": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999",
+   "resolved_to_sr": "101",
+   "sr": "116",
+   "target_act_articles_with_same_number": [
+    "art_116"
+   ],
+   "target_article_in_target_act": null,
+   "target_eid": "art_116_bis",
+   "type": "reference"
+  },
+  {
+   "citation": "Artikeln 29–32 und 54",
+   "citing_eid": "art_39_b/para_2",
+   "citing_text": "ür Verbindungen zu Nummern des Typs 0800, 00800, 084x, 090x sowie zu Kurznummern nach den Artikeln 29–32 und 54 AEFV keine Zuschläge verlangt werden.",
+   "item": 30,
+   "reported_class": "target_repealed",
+   "resolution_reason": "attached_name:AEFV",
+   "resolved_to_act": "Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV)",
+   "resolved_to_sr": "784.104",
+   "sr": "784.101.1",
+   "target_act_articles_with_same_number": [
+    "art_54",
+    "art_54_a"
+   ],
+   "target_article_in_target_act": " {art_54} Art. 54[FN: Aufgehoben durch Anhang Ziff. 2 der V vom 6. Mai 2026, mit Wirkung seit 1. J] {art_54_a} Art. 54a[FN: Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Aufgehoben d] {art_55_56} Art. 55 und 56[FN: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2] {art_56_a} Art. 56a[FN: Eingefügt durch",
+   "target_eid": "art_54",
+   "type": "reference"
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "batch": 2,
+ "class": "missing",
+ "items": [
+  {
+   "actid": "eli_cc_2020_1016",
+   "class": "missing",
+   "des": "7.",
+   "dst": "fr",
+   "eid": "art_2/para_1/lbl_7",
+   "excerpts": {
+    "de": "{art_2/para_1} 1 {art_2/para_1/listintro} Soweit das EBG oder diese Verordnung nichts anderes vorsehen, sind bei Arbeitgeberentscheiden zuständig: {art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} der Verwaltungsrat gegenüber der Geschäftsführerin oder dem Geschäftsführer sowie gegenüber weiteren Mitgliedern der Geschäftsleitung betreffend: {art_2/para_1/lbl_a/lbl_1} 1. die Begründung, die Änderung und die Auflösung des Arbeitsverhältnisses,",
+    "fr": "{art_2/para_1} 1 {art_2/para_1/listintro} À moins que la LCdF ou la présente ordonnance n’en dispose autrement, sont compétents pour les décisions de l’employeur: {art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} le conseil d’administration à l’égard du directeur et des autres membres de la direction concernant: {art_2/para_1/lbl_a/lbl_1} 1. la conclusion, la modification et la résiliation des rapports de travail, {art_2/para_1/lbl_a/lbl_2} ",
+    "it": "{art_2/para_1} 1 {art_2/para_1/listintro} Sempre che la Lferr e la presente ordinanza non dispongano altrimenti, per le decisioni del datore di lavoro sono competenti: {art_2/para_1/lbl_a} a. il consiglio di amministrazione nei confronti del direttore e nei confronti di altri membri della direzione per quanto concerne: {art_2/para_1/lbl_1} 1. la costituzione, la modifica e la risoluzione del rapporto di lavoro, {art_2/para_1/lbl_2} 2. le indennit"
+   },
+   "item": 31,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": "lbl_a lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_b lbl_c lbl_d"
+   },
+   "sr": "742.101.21",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1977_2027_2027_2027",
+   "class": "missing",
+   "des": "7 et 8",
+   "dst": "de",
+   "eid": "art_26/para_7_8",
+   "excerpts": {
+    "de": "{art_26} Art. 26Beschreibung {art_26/para_1} 1 Die Beschreibung beginnt mit dem Titel, der eine kurze und genaue technische Bezeichnung der Erfindung wiedergibt. Der Titel darf keine Fantasiebezeichnung enthalten. Der endgültige Titel wird von Amtes wegen festgelegt.[FN: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft] {art_26/para_2} 2 …[FN: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wi] {art_26/para_3} 3 In der Einleitung ist",
+    "fr": "{art_26} Art. 26Description {art_26/para_1} 1 La description commence par un titre qui consiste en une désignation technique claire et concise de l’invention. Le titre ne contient aucune dénomination fantaisiste. Le titre définitif est fixé d’office.[FN: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en] {art_26/para_2} 2 …[FN: Abrogé par le ch. I de l’O du 12 août 1986, avec effet a] {art_26/para_3} 3 L’introduction décrit l’invention en ",
+    "it": "{art_26} Art. 26Descrizione {art_26/para_1} 1 La descrizione comincia con un titolo che dia una designazione tecnica chiara e concisa dell’invenzione. Il titolo non deve contenere alcuna denominazione di fantasia. Il titolo definitivo è stabilito d’ufficio.[FN: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, i] {art_26/para_2} 2 …[FN: Abrogato dalla cifra I dell’O del 12 ago. 1986, con effe] {art_26/para_3} 3 L’introduzione descrive le car"
+   },
+   "item": 32,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3 para_4 para_5 para_6 para_7† para_8†",
+    "fr": "para_1 para_2† para_3 para_4 para_5 para_6 para_7_8†",
+    "it": "para_1 para_2† para_3 para_4 para_5 para_6 para_7_8†"
+   },
+   "sr": "232.141",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_2_03/para_2/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_2_03/para_2 not found in this language)",
+    "fr": "{art_2_03/para_2} 2. {art_2_03/para_2/listintro} Le candidat est réputé apte lorsqu’il: {art_2_03/para_2/lbl_a} a.[FN: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 déc. 2] est physiquement et psychiquement en mesure d’être conducteur d’un bateau. L’aptitude doit être attestée par un certificat médical délivré conformément aux annexes B1 et B2 par un médecin désigné par les Ports Rhénans Suisses. La présentation d’un certificat d’aptitude ",
+    "it": "(anchor art_2_03/para_2 not found in this language)"
+   },
+   "item": 33,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": ""
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "3.",
+   "dst": "de",
+   "eid": "art_3_02/para_3",
+   "excerpts": {
+    "de": "{art_3_02} § 3.02Antrag {art_3_02/para} {art_3_02/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] {art_3_02/para/lbl_1/listintro} Wer ein Hochrheinpatent erwerben oder erweitern will, hat einen Antrag auf Zulassung zur Prüfung und Erteilung des Hochrheinpatentes mit folgenden Angaben an die Schweizerischen Rheinhäfen zu richten: {art_3_02/para/lbl_1/lbl_a} a. Vor- und Familiennamen, Geburtstag, Geburtsort und Anschr",
+    "fr": "{art_3_02} Art. 3.02Demande {art_3_02/para_1} 1. {art_3_02/para_1/listintro} Le candidat à une patente du Rhin supérieur ou à une extension de la patente du Rhin supérieur doit adresser aux Ports Rhénans Suisses une demande d’admission à l’examen et de délivrance de la patente du Rhin supérieur comprenant les indications suivantes: {art_3_02/para_1/lbl_a} a. nom et prénom(s), date de naissance, lieu de naissance, adresse; {art_3_02/para_1/lbl_b} ",
+    "it": "{art_3_02} Art. 3.02Domanda {art_3_02/para} {art_3_02/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] {art_3_02/para/lbl_1/listintro} Chi intende ottenere o estendere una patente per il Reno superiore deve presentare ai Porti Renani Svizzeri una domanda di ammissione all’esame e per il rilascio della patente per il Reno superiore, contenente le seguenti indicazioni: {art_3_02/para/lbl_1/lbl_a} a. nome(i) e cognome(i"
+   },
+   "item": 34,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4 para_5",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "missing",
+   "des": "X.",
+   "dst": "fr",
+   "eid": "chap_8/lvl_VII/lvl_X",
+   "excerpts": {
+    "de": "{chap_8/lvl_VII} VII. Individuelle Schmelzbewilligung {chap_8/lvl_VII/lvl_1} 1. Bewilligung[FN: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft sei]",
+    "fr": "(anchor chap_8/lvl_VII not found in this language)",
+    "it": "{chap_8/lvl_VII} VII.[FN: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigo]Patente individuale di fonditore {chap_8/lvl_VII/lvl_1} 1. Patente"
+   },
+   "item": 35,
+   "kind": "level",
+   "siblings_under_parent": {
+    "de": "lvl_1 lvl_2",
+    "fr": "",
+    "it": "lvl_1 lvl_2 lvl_3 lvl_X lvl_4"
+   },
+   "sr": "941.311",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_27_751_749_771",
+   "class": "missing",
+   "des": "3",
+   "dst": "de",
+   "eid": "art_21/para_3",
+   "excerpts": {
+    "de": "{art_21} Art. 21[FN: Im französischen Text besteht dieser Artikel aus drei Ab] {art_21/para} Die Quittungen (Art. 16) sind entweder, für jede Liquidation gesondert, in zeitlicher Reihenfolge zu nummerieren, in einem mit der Bezeichnung des Konkurses überschriebenen Umschlag zu sammeln und nach Abschluss der Liquidation bei den übrigen Akten des Konkurses aufzubewahren, oder sie sind fortlaufend in der Reihenfolge der Eintragungen im Kassabuch zu ",
+    "fr": "{art_21} Art. 21[FN: Dans les textes allemand et italien, cet article est dis] {art_21/para_1} 1 Les quittances (voir art. 16) peuvent être classées séparément pour chaque faillite, par ordre de date, dans un dossier spécial portant le nom de la faillite et annexé au dossier après clôture de la faillite. {art_21/para_2} 2 Elles peuvent aussi, sans être classées séparément pour chaque faillite, être numérotées par ordre de date, en respectant l’or",
+    "it": "{art_21} Art. 21[FN: Nel testo francese la seconda frase (; oppure…) e il sec] {art_21/para} Per le quietanze (art. 16) l’ufficio potrà o classificare separatamente le quietanze riferentisi ad ogni fallimento, numerandole per ordine di data e riunendole poi in un involto che dovrà portare l’intestazione del fallimento ed essere annesso agli altri atti del fallimento, appena terminata la liquidazione; oppure numerare le quietanze progressivamente "
+   },
+   "item": 36,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3",
+    "it": "para"
+   },
+   "sr": "281.32",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "c.",
+   "dst": "fr",
+   "eid": "art_3_02/para/lbl_1/lbl_c",
+   "excerpts": {
+    "de": "{art_3_02/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] {art_3_02/para/lbl_1/listintro} Wer ein Hochrheinpatent erwerben oder erweitern will, hat einen Antrag auf Zulassung zur Prüfung und Erteilung des Hochrheinpatentes mit folgenden Angaben an die Schweizerischen Rheinhäfen zu richten: {art_3_02/para/lbl_1/lbl_a} a. Vor- und Familiennamen, Geburtstag, Geburtsort und Anschrift; {art_3_02/para/lbl_1/lbl_b} b. Pate",
+    "fr": "(anchor art_3_02/para/lbl_1 not found in this language)",
+    "it": "{art_3_02/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] {art_3_02/para/lbl_1/listintro} Chi intende ottenere o estendere una patente per il Reno superiore deve presentare ai Porti Renani Svizzeri una domanda di ammissione all’esame e per il rilascio della patente per il Reno superiore, contenente le seguenti indicazioni: {art_3_02/para/lbl_1/lbl_a} a. nome(i) e cognome(i), data e luogo di nascita, indirizzo; {art_"
+   },
+   "item": 37,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_40_62_63_63",
+   "class": "missing",
+   "des": "2",
+   "dst": "de",
+   "eid": "art_2/para_2",
+   "excerpts": {
+    "de": "{art_2} Art. 2 {art_2/para_1} 1 Die kantonalen Aufsichtsbehörden über das Grundbuch üben die Aufsicht über die Führung des Schiffsregisters aus. Die Oberaufsicht steht dem Bundesrate zu. {art_2/para_3} 3 Die Vorschriften über die Aufsicht im Grundbuchwesen finden entsprechende Anwendung. {lvl_I/lvl_a/lvl_C} C. Beschwerde",
+    "fr": "{art_2} Art. 2 {art_2/para_1} 1 Les autorités cantonales de surveillance du registre foncier surveillent la tenue du registre des bateaux (dénommé «registre» dans la présente loi). {art_2/para_2} 2 L’autorité supérieure de surveillance est le Conseil fédéral. {art_2/para_3} 3 Les dispositions relatives à la surveillance du registre foncier sont applicables par analogie. {lvl_I/lvl_a/lvl_C} C. Recours",
+    "it": "{art_2} Art. 2 {art_2/para_1} 1 Le autorità cantonali di vigilanza sul registro fondiario invigilano la tenuta del registro del naviglio (detto qui di seguito «registro»). {art_2/para_2} 2 L’autorità superiore di vigilanza è il Consiglio federale. {art_2/para_3} 3 Sono applicabili per analogia le disposizioni concernenti la vigilanza sul registro fondiario. {lvl_I/lvl_a/lvl_C} C. Ricorso"
+   },
+   "item": 38,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_3",
+    "fr": "para_1 para_2 para_3",
+    "it": "para_1 para_2 para_3"
+   },
+   "sr": "747.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "2.",
+   "dst": "it",
+   "eid": "art_1_04/para_2",
+   "excerpts": {
+    "de": "{art_1_04} § 1.04Patentarten {art_1_04/para} {art_1_04/para/lbl_1} 1. {art_1_04/para/lbl_1/listintro} Hochrheinpatente nach dieser Verordnung sind: {art_1_04/para/lbl_1/lbl_a} a. das Grosse Hochrheinpatent zum Führen aller Fahrzeuge; {art_1_04/para/lbl_1/lbl_b} b. das Kleine Hochrheinpatent zum Führen eines Fahrzeuges von weniger als 35 m Länge, wenn es sich nicht um ein Schlepp- oder Schubboot handelt oder wenn es keine gekuppelten Fahrzeuge for",
+    "fr": "{art_1_04} Art. 1.04Types de patente {art_1_04/para_1} 1. {art_1_04/para_1/listintro} Au sens du présent règlement on distingue les types de patentes du Rhin supérieur suivants: {art_1_04/para_1/lbl_a} a. la grande patente du Rhin supérieur pour la conduite de tous les bateaux; {art_1_04/para_1/lbl_b} b. la petite patente du Rhin supérieur pour la conduite des bateaux dont la longueur est inférieure à 35 m, à l’exception des remorqueurs, des pous",
+    "it": "{art_1_04} Art. 1.04Tipi di patente {art_1_04/para} {art_1_04/para/lbl_1} 1. {art_1_04/para/lbl_1/listintro} Sono patenti per il Reno superiore conformemente al presente regolamento: {art_1_04/para/lbl_1/lbl_a} a. la grande patente per il Reno superiore per condurre tutti i navigli; {art_1_04/para/lbl_1/lbl_b} b. la piccola patente per il Reno superiore per condurre un naviglio di lunghezza inferiore a 35 m, diverso dai navigli che effettuano ope"
+   },
+   "item": 39,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1972_931_941_1102",
+   "class": "missing",
+   "des": "12.",
+   "dst": "fr",
+   "eid": "art_1/para/lbl_12",
+   "excerpts": {
+    "de": "{art_1/para} {art_1/para/listintro} Das Gebiet der Eidgenossenschaft zerfällt in folgende Schätzungskreise: {art_1/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über di] Kreis: Kanton Genf und die folgenden Bezirke des Kantons Waadt: Nyon, Morges, Lausanne, Ouest lausannois; {art_1/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über di] Kreis: die folgenden Bezirke des Kantons Waadt: Jura-Nord vaudois, G",
+    "fr": "{art_1/para} {art_1/para/listintro} Le territoire de la Confédération comprend les arrondissements d’estimation suivants: {art_1/para/lbl_1_r} 1er arrondissement:[FN: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020] le canton de Genève et les districts suivants du canton de Vaud: Nyon, Morges, Lausanne, Ouest lausannois; {art_1/para/lbl_2_e} 2e arrondissement:[FN: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020] les districts suiv",
+    "it": "{art_1/para} {art_1/para/listintro} Il territorio della Confederazione è suddiviso nei seguenti circondari di stima: {art_1/para/lbl_1} 1° circondario:[FN: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che] il Cantone di Ginevra e i seguenti distretti del Cantone di Vaud: Nyon, Morges, Losanna, Ouest lausannois; {art_1/para/lbl_2} 2° circondario:[FN: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che] i seguenti distretti del Cantone"
+   },
+   "item": 40,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_11 lbl_12 lbl_13",
+    "fr": "lbl_1_r lbl_2_e lbl_3_e lbl_4_e lbl_5_e lbl_6_e lbl_7_e lbl_8_e lbl_9_e lbl_10_e lbl_11_e lbl_12_e lbl_13_e",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_11 lbl_12 lbl_13"
+   },
+   "sr": "711.11",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "b.",
+   "dst": "fr",
+   "eid": "art_2_03/para/lbl_2/lbl_b",
+   "excerpts": {
+    "de": "{art_2_03/para/lbl_2} 2. {art_2_03/para/lbl_2/listintro} Geeignet ist, wer: {art_2_03/para/lbl_2/lbl_a} a.[FN: Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. 2010, in] körperlich und geistig als Schiffsführer tauglich ist. Die Tauglichkeit ist durch ein ärztliches Zeugnis nach den Anlagen B1 und B2 nachzuweisen, das von einem von den Schweizerischen Rheinhäfen bestimmten Arzt ausgestellt sein muss. Als Nachweis gilt auch die Vorlage eines gül",
+    "fr": "(anchor art_2_03/para/lbl_2 not found in this language)",
+    "it": "{art_2_03/para/lbl_2} 2. {art_2_03/para/lbl_2/listintro} È idoneo chi: {art_2_03/para/lbl_2/lbl_a} a.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 23 dic. 201] è fisicamente e psichicamente in grado di condurre un naviglio. L’idoneità dev’essere attestata da un certificato medico come da allegati B1 e B2, rilasciato da un medico designato dai Porti Renani Svizzeri. è pure valida la presentazione d’un certificato d’idoneità conformemente al"
+   },
+   "item": 41,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "3.",
+   "dst": "de",
+   "eid": "art_2_05/para_3",
+   "excerpts": {
+    "de": "{art_2_05} § 2.05Nachweis von Fahrzeit und Strecke {art_2_05/para} {art_2_05/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I der V des UVEK vom 2. Nov. 2012, in] Die erforderlichen Streckenfahrten auf dem Rhein zwischen Basel (Mittlere Rheinbrücke – km 166,53) und Rheinfelden (Strassenbrücke – km 149,10) und die Fahrzeit sind anhand eines ordnungsgemäss ausgefüllten und geprüften Schifferdienstbuches nach dem Muster der Anlage A2 oder anhand eines ordn",
+    "fr": "{art_2_05} Art. 2.05Justification des temps de navigation et des secteurs parcourus {art_2_05/para_1} 1.Les voyages devant être effectués sur le Rhin entre Bâle (pont «Mittlere Rheinbrücke», p.k. 166.53) et Rheinfelden (pont-route, p.k. 149.10) et le temps de navigation doivent être justifiés au moyen d’un livret de service dûment rempli et contrôlé, selon le modèle de l’annexe A2 ou au moyen d’un livre de bord dûment rempli, selon le modèle de l",
+    "it": "{art_2_05} Art. 2.05Prova del tempo di navigazione e del tratto {art_2_05/para} {art_2_05/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 2 nov. 2012] Le percorrenze richieste sul Reno fra Basilea (ponte «Mittlere Rheinbrücke» – km 166.53) e Rheinfelden (ponte-strada – km 149.10) e il tempo di navigazione devono essere provati mediante il libretto di servizio debitamente compilato e verificato secondo il modulo dell’allegato A2"
+   },
+   "item": 42,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4 para_5",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2020_1016",
+   "class": "missing",
+   "des": "8.",
+   "dst": "fr",
+   "eid": "art_2/para_1/lbl_8",
+   "excerpts": {
+    "de": "{art_2/para_1} 1 {art_2/para_1/listintro} Soweit das EBG oder diese Verordnung nichts anderes vorsehen, sind bei Arbeitgeberentscheiden zuständig: {art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} der Verwaltungsrat gegenüber der Geschäftsführerin oder dem Geschäftsführer sowie gegenüber weiteren Mitgliedern der Geschäftsleitung betreffend: {art_2/para_1/lbl_a/lbl_1} 1. die Begründung, die Änderung und die Auflösung des Arbeitsverhältnisses,",
+    "fr": "{art_2/para_1} 1 {art_2/para_1/listintro} À moins que la LCdF ou la présente ordonnance n’en dispose autrement, sont compétents pour les décisions de l’employeur: {art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} le conseil d’administration à l’égard du directeur et des autres membres de la direction concernant: {art_2/para_1/lbl_a/lbl_1} 1. la conclusion, la modification et la résiliation des rapports de travail, {art_2/para_1/lbl_a/lbl_2} ",
+    "it": "{art_2/para_1} 1 {art_2/para_1/listintro} Sempre che la Lferr e la presente ordinanza non dispongano altrimenti, per le decisioni del datore di lavoro sono competenti: {art_2/para_1/lbl_a} a. il consiglio di amministrazione nei confronti del direttore e nei confronti di altri membri della direzione per quanto concerne: {art_2/para_1/lbl_1} 1. la costituzione, la modifica e la risoluzione del rapporto di lavoro, {art_2/para_1/lbl_2} 2. le indennit"
+   },
+   "item": 43,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": "lbl_a lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_b lbl_c lbl_d"
+   },
+   "sr": "742.101.21",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "missing",
+   "des": "7.",
+   "dst": "fr",
+   "eid": "art_145/para_7",
+   "excerpts": {
+    "de": "{art_145} Art. 145[FN: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraf] {art_145/para_1} 1.Wer jemanden bei einem andern eines unehrenhaften Verhaltens oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen, beschuldigt oder verdächtigt,wer eine solche Beschuldigung oder Verdächtigung weiter verbreitet,wird auf Antrag des Verletzten oder der zur Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Ge",
+    "fr": "{art_145} Art. 145[FN: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 202] {art_145/para_1} 1.Quiconque, en s’adressant à un tiers, accuse une personne ou jette sur elle le soupçon de tenir une conduite contraire à l’honneur, ou de tout autre fait propre à porter atteinte à sa considération,quiconque propage une telle accusation ou un tel soupçon,est, sur plainte du lésé ou de l’organe compétent pour rendre l’ordonnance de procéder à une en",
+    "it": "{art_145} Art. 145[FN: Nuovo testo giusta la cifra I della LF del 21 dic. 1950,] {art_145/para_1} 1.Chiunque, comunicando con un terzo, incolpa o rende sospetta una persona di condotta disonorevole o di altri fatti che possano nuocere alla reputazione di lei,chiunque divulga una tale incolpazione o un tale sospetto,è punito, a querela della parte lesa o dell’autorità competente a dare l’ordine di procedere all’istruzione preparatoria, con una pen"
+   },
+   "item": 44,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_5 para_6 para_7†",
+    "fr": "para_1 para_2 para_3 para_4 para_5 para_6",
+    "it": "para_1 para_2 para_3 para_4 para_5 para_6 para_7†"
+   },
+   "sr": "321.0",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "2.",
+   "dst": "it",
+   "eid": "art_2_01/para_2",
+   "excerpts": {
+    "de": "{art_2_01} § 2.01Grosses Hochrheinpatent {art_2_01/para} {art_2_01/para/lbl_1} 1. Wer das Grosse Hochrheinpatent erwerben will, muss mindestens 21 Jahre alt und geeignet sein sowie mindestens vier Jahre Fahrzeit als Mitglied einer Decksmannschaft nachweisen, davon an Bord eines Fahrzeuges mit Maschinenantrieb in der Binnenschifffahrt mindestens zwei Jahre als Matrose oder Matrosen-Motorwart oder mindestens ein Jahr als Bootsmann. {art_2_01/para/l",
+    "fr": "{art_2_01} Art. 2.01Grande patente du Rhin supérieur {art_2_01/para_1} 1.Le candidat à la grande patente du Rhin supérieur doit être âgé de 21 ans au moins, être réputé apte et justifier d’un temps de navigation de quatre ans en tant que membre d’un équipage de pont, dont au moins deux ans en navigation intérieure à bord d’un bateau motorisé comme matelot ou matelot garde-moteur ou au moins un an comme maître-matelot. Le candidat doit en outre êt",
+    "it": "{art_2_01} Art. 2.01Grande patente per il Reno superiore {art_2_01/para} {art_2_01/para/lbl_1} 1. Chi intende ottenere la grande patente per il Reno superiore deve avere almeno 21 anni ed essere idoneo. Deve inoltre provare di avere appartenuto a un equipaggio di coperta durante almeno quattro anni, di cui almeno due quale marinaio o marinaio motorista oppure almeno uno quale barcaiolo a bordo di un naviglio motorizzato nella navigazione interna."
+   },
+   "item": 45,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2019_273",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_11/para_1/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_11/para_1 not found in this language)",
+    "fr": "{art_11/para_1} 1 {art_11/para_1/listintro} Quiconque fabrique ou distribue des produits thérapeutiques visés par les dispositions sur l’intégrité et sur la transparence doit: {art_11/para_1/lbl_a} a. désigner une personne qui fournit tous les documents et les informations exigés par l’Office fédéral de la santé publique; {art_11/para_1/lbl_b} b. conserver, durant dix ans à compter de leur dernière utilisation, toutes les conventions conclues ave",
+    "it": "(anchor art_11/para_1 not found in this language)"
+   },
+   "item": 46,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": ""
+   },
+   "sr": "812.214.31",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2001_485",
+   "class": "missing",
+   "des": "a.",
+   "dst": "it",
+   "eid": "art_19/para_3/lbl_a",
+   "excerpts": {
+    "de": "{art_19/para_3} 3 {art_19/para_3/listintro} Der Zuschlag anstelle des Ferienanspruchs beträgt: {art_19/para_3/lbl_a} a. 10,64 Prozent bei fünf Wochen Ferien; {art_19/para_3/lbl_b} b. 13,04 Prozent bei sechs Wochen Ferien; {art_19/para_3/lbl_c} c. 15,56 Prozent bei sieben Wochen Ferien.[FN: Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, i] {chap_4/sec_3} 3. Abschnitt: Funktionsbewertung",
+    "fr": "{art_19/para_3} 3 {art_19/para_3/listintro} L’indemnité remplaçant les vacances s’élève à: {art_19/para_3/lbl_a} a. 10,64 % si l’employé a 5 semaines de vacances; {art_19/para_3/lbl_b} b. 13,04 % si l’employé a 6 semaines de vacances; {art_19/para_3/lbl_c} c. 15,56 % si l’employé a 7 semaines de vacances.[FN: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2] {chap_4/sec_3} Section 3Évaluation de la fonction",
+    "it": "{art_19/para_3} 3 {art_19/para_3/list_u1} {art_19/para_3/list_u1/listintro} Il supplemento sostitutivo del diritto alle vacanze ammonta a: {art_19/para_3/list_u1/lbl_a} a. 10,64 per cento per cinque settimane di vacanza; {art_19/para_3/list_u2} {art_19/para_3/list_u2/lbl_b} b. 13,04 per cento per sei settimane di vacanza; {art_19/para_3/list_u2/lbl_c} c. 15,56 per cento per sette settimane di vacanza.[FN: Nuovo testo giusta la cifra I dell’O del "
+   },
+   "item": 47,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": ""
+   },
+   "sr": "172.220.111.31",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2017_609",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "art_19/para/lbl_a",
+   "excerpts": {
+    "de": "{art_19/para} {art_19/para/listintro} Das Bundesamt für Gesundheit (BAG) betreibt die Datenbank Swiss Kidney Paired Donation System (SwissKiPaDoS) und stellt sie der Nationalen Zuteilungsstelle zur Erfüllung folgender Aufgaben zur Verfügung: {art_19/para/lbl_a} a. Bearbeiten der Daten inkompatibler und kompatibler Paare; {art_19/para/lbl_b} b. Ermittlung der kompatiblen Paare nach Artikel 7; {art_19/para/lbl_c} c. Ermittlung der besten Kombinatio",
+    "fr": "(anchor art_19/para not found in this language)",
+    "it": "{art_19/para} {art_19/para/listintro} L’Ufficio federale della sanità pubblica (UFSP) gestisce la banca dati Swiss Kidney Paired Donation System (SwissKiPaDoS) e la mette a disposizione del servizio nazionale di attribuzione per l’adempimento dei seguenti compiti: {art_19/para/lbl_a} a. il trattamento dei dati di coppie incompatibili e compatibili; {art_19/para/lbl_b} b. la determinazione delle coppie compatibili ai sensi dell’articolo 7; {art_19"
+   },
+   "item": 48,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d"
+   },
+   "sr": "810.212.3",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1997_62_62_62",
+   "class": "missing",
+   "des": "a.",
+   "dst": "it",
+   "eid": "art_14/para/lbl_a",
+   "excerpts": {
+    "de": "{art_14/para} {art_14/para/listintro} Die FINMA erteilt der ausländischen Bank eine Bewilligung zur Errichtung einer Vertretung, wenn: {art_14/para/lbl_a} a. die ausländische Bank einer angemessenen Aufsicht untersteht; {art_14/para/lbl_b} b. die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben; {art_14/para/lbl_c} c. das Gegenrecht im Sinne von Artikel 5 Absatz 2 der BankV[FN: SR 952.02. Heut",
+    "fr": "{art_14/para} {art_14/para/listintro} La FINMA autorise une banque étrangère à ouvrir une représentation lorsque: {art_14/para/lbl_a} a. la banque étrangère est soumise dans son pays à une surveillance appropriée; {art_14/para/lbl_b} b. les autorités étrangères de surveillance compétentes ne formulent aucune objection à l’ouverture d’une représentation; {art_14/para/lbl_c} c. la réciprocité au sens de l’article 5, 2e alinéa, de l’ordonnance du 17",
+    "it": "(anchor art_14/para not found in this language)"
+   },
+   "item": 49,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": ""
+   },
+   "sr": "952.111",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_2_05/para/lbl_2",
+   "excerpts": {
+    "de": "{art_2_05/para} {art_2_05/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I der V des UVEK vom 2. Nov. 2012, in] Die erforderlichen Streckenfahrten auf dem Rhein zwischen Basel (Mittlere Rheinbrücke – km 166,53) und Rheinfelden (Strassenbrücke – km 149,10) und die Fahrzeit sind anhand eines ordnungsgemäss ausgefüllten und geprüften Schifferdienstbuches nach dem Muster der Anlage A2 oder anhand eines ordnungsgemäss ausgefüllten Bordbuches nach dem Muster ",
+    "fr": "(anchor art_2_05/para not found in this language)",
+    "it": "{art_2_05/para} {art_2_05/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 2 nov. 2012] Le percorrenze richieste sul Reno fra Basilea (ponte «Mittlere Rheinbrücke» – km 166.53) e Rheinfelden (ponte-strada – km 149.10) e il tempo di navigazione devono essere provati mediante il libretto di servizio debitamente compilato e verificato secondo il modulo dell’allegato A2 o mediante un libro di bordo debitamente compilato secondo il m"
+   },
+   "item": 50,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5"
+   },
+   "sr": "747.224.221",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "2",
+   "dst": "it",
+   "eid": "art_70/para_2",
+   "excerpts": {
+    "de": "{art_70} Art. 70Liquidität (Art. 82 FinfraG) {art_70/para_1} 1 {art_70/para_1/listintro} Das Zahlungssystem muss über Liquidität gemäss Artikel 58 Absatz 1 verfügen, die ausreicht, um: {art_70/para_1/lbl_a} a. seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und {art_70/para_1/lbl_b} b. seine Die",
+    "fr": "{art_70} Art. 70Liquidités (art. 82 LIMF) {art_70/para_1} 1 {art_70/para_1/listintro} Le système de paiement dispose de liquidités suffisantes au sens de l’art. 58, al. 1, pour: {art_70/para_1/lbl_a} a. honorer ses obligations de paiement dans toutes les devises et dans des conditions de marché extrêmes mais plausibles, même en cas de défaillance du participant l’exposant au plus grand risque, et {art_70/para_1/lbl_b} b. exécuter ses services et ",
+    "it": "{art_70} Art. 70Liquidità (art. 82 LInFi) {art_70/para} {art_70/para/listintro} 1 Il sistema di pagamento deve disporre di liquidità di cui all’articolo 58 capoverso 1 sufficienti per: {art_70/para/lbl_a} a. far fronte alle proprie obbligazioni di pagamento in tutte le valute anche in caso di inadempienza del partecipante nei confronti del quale esso presenta l’esposizione maggiore, in condizioni di mercato estreme ma plausibili; e {art_70/para/l"
+   },
+   "item": 51,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para"
+   },
+   "sr": "958.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_70/para_1/lbl_b",
+   "excerpts": {
+    "de": "{art_70/para_1} 1 {art_70/para_1/listintro} Das Zahlungssystem muss über Liquidität gemäss Artikel 58 Absatz 1 verfügen, die ausreicht, um: {art_70/para_1/lbl_a} a. seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und {art_70/para_1/lbl_b} b. seine Dienstleistungen und Tätigkeiten ordnungsgemäss ",
+    "fr": "{art_70/para_1} 1 {art_70/para_1/listintro} Le système de paiement dispose de liquidités suffisantes au sens de l’art. 58, al. 1, pour: {art_70/para_1/lbl_a} a. honorer ses obligations de paiement dans toutes les devises et dans des conditions de marché extrêmes mais plausibles, même en cas de défaillance du participant l’exposant au plus grand risque, et {art_70/para_1/lbl_b} b. exécuter ses services et activités dans les règles. {art_70/para_2}",
+    "it": "(anchor art_70/para_1 not found in this language)"
+   },
+   "item": 52,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b",
+    "fr": "lbl_a lbl_b",
+    "it": ""
+   },
+   "sr": "958.11",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1998_5_5494_4818_4364_fga",
+   "class": "missing",
+   "des": "5",
+   "dst": "fr",
+   "eid": "art_66/para_5",
+   "excerpts": {
+    "de": "{art_66} Art. 66 {art_66/para_1} 1 Der Staatsrat wird in einem einzigen Wahlkreis nach dem Verhältniswahlverfahren gewählt. {art_66/para_2} 2 Die Verteilung der Sitze unter den Gruppierungen erfolgt nach dem Quotienten aus der Teilung der Zahl der gültigen Stimmen, welche die Gruppierungen erhalten haben, durch die um eins erhöhte Zahl der Sitze. {art_66/para_3} 3 Jeder Gruppierung werden so viele Sitze zugeteilt, als der Quotient in der Summe ih",
+    "fr": "{art_66} Art. 66 {art_66/para_1} 1 Le Conseil d’État est élu en une circonscription unique, selon le système proportionnel. {art_66/para_2} 2 La répartition des sièges entre les groupes se fait sur la base d’un quotient, qui s’obtient en divisant la somme des suffrages valables recueillis par chaque groupe par le nombre de sièges à pourvoir, augmenté d’un. {art_66/para_3} 3 Chaque groupe se voit attribuer un nombre de sièges égal au nombre de foi",
+    "it": "{art_66} Art. 66 {art_66/para_1} 1 Il Consiglio di Stato è eletto in un unico circondario con il sistema proporzionale. {art_66/para_2} 2 La ripartizione dei seggi fra i gruppi si effettua in base al quoziente risultante dalla divisione della somma dei voti validi ottenuti dai singoli gruppi per il numero dei seggi da assegnare aumentato di uno. {art_66/para_3} 3 Ad ogni gruppo sono assegnati tanti seggi quante volte il quoziente è contenuto nel "
+   },
+   "item": 53,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_5",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para_1 para_2 para_3 para_4 para_5"
+   },
+   "sr": "131.229",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "a.",
+   "dst": "it",
+   "eid": "art_2_01/para_3/lbl_a",
+   "excerpts": {
+    "de": "(anchor art_2_01/para_3 not found in this language)",
+    "fr": "{art_2_01/para_3} 3.Le temps de navigation doit avoir été effectué à bord de bateaux dont la conduite nécessite la grande ou la petite patente du Rhin supérieur ou la grande ou la petite patente du Rhin selon le règlement du 2 juin 2010 relatif au personnel de la navigation sur le Rhin.[FN: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 déc. 2] 180 jours de navigation effective en navigation intérieure comptent pour un an de temps de naviga",
+    "it": "(anchor art_2_01/para_3 not found in this language)"
+   },
+   "item": 54,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b",
+    "it": ""
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2008_832",
+   "class": "missing",
+   "des": "3",
+   "dst": "fr",
+   "eid": "art_25/para_3",
+   "excerpts": {
+    "de": "{art_25} Art. 25[FN: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft]Datenbekanntgabe {art_25/para_1} 1 Die MEBEKO, Ressort Ausbildung, leitet laufend alle Daten nach Artikel 24 Absatz 1 Buchstaben a–g zu den Personen, die die eidgenössische Prüfung bestanden haben, zuhanden des Medizinalberuferegisters an das Bundesamt für Gesundheit (BAG) weiter. {art_25/para_2} 2 Sie meldet auf Anfrage dem Bundesamt für Bevölkerungsschutz zuhanden des",
+    "fr": "{art_25} Art. 25[FN: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en]Communication des données {art_25/para} {art_25/para/lbl_tab} [tab]1 La section «formation universitaire» de la MEBEKO transmet au fur et à mesure à l’Office fédéral de la santé publique (OFSP) toutes les données visées à l’art. 24, al. 1, let. a à g, concernant les candidats ayant réussi l’examen fédéral pour le registre des professions médicales. {art_25/para/lbl_tab}",
+    "it": "{art_25} Art. 25[FN: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vi]Comunicazione dei dati {art_25/para_1} 1 La MEBEKO, sezione «Formazione», trasmette regolarmente all’Ufficio federale della sanità pubblica (UFSP) tutti i dati riguardanti i candidati che hanno superato l’esame federale conformemente all’articolo 24 capoverso 1 lettere a–g, affinché siano riportati nel registro delle professioni mediche. {art_25/para_2} 2 Su richiesta, "
+   },
+   "item": 55,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3",
+    "fr": "para",
+    "it": "para_1 para_2 para_3"
+   },
+   "sr": "811.113.3",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "missing",
+   "des": "b.",
+   "dst": "fr",
+   "eid": "art_4/para_2/lbl_b",
+   "excerpts": {
+    "de": "{art_4/para_2} 2 {art_4/para_2/listintro} Die theoretische Vorbildung auf dem Niveau der gymnasialen schweizerischen Maturität muss in den folgenden Fächern nachgewiesen werden: {art_4/para_2/lbl_a} a. erste Landessprache; {art_4/para_2/lbl_b} b. zweite Landessprache; {art_4/para_2/lbl_c} c. Geografie der Schweiz; {art_4/para_2/lbl_d} d. Geschichte und Staatskunde der Schweiz. {art_4/para_3} 3 Die Geometerkommission legt in Zusammenarbeit mit den",
+    "fr": "(anchor art_4/para_2 not found in this language)",
+    "it": "{art_4/para_2} 2 {art_4/para_2/listintro} Dev’essere comprovata la formazione teorica a livello di maturità liceale svizzera nelle discipline seguenti: {art_4/para_2/lbl_a} a. prima lingua nazionale; {art_4/para_2/lbl_b} b. seconda lingua nazionale; {art_4/para_2/lbl_c} c. geografia della Svizzera; {art_4/para_2/lbl_d} d. storia e civica della Svizzera. {art_4/para_3} 3 La Commissione dei geometri, in collaborazione con le scuole universitarie, s"
+   },
+   "item": 56,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d"
+   },
+   "sr": "211.432.261",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2020_1016",
+   "class": "missing",
+   "des": "7.",
+   "dst": "it",
+   "eid": "art_2/para_1/lbl_a/lbl_7",
+   "excerpts": {
+    "de": "{art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} der Verwaltungsrat gegenüber der Geschäftsführerin oder dem Geschäftsführer sowie gegenüber weiteren Mitgliedern der Geschäftsleitung betreffend: {art_2/para_1/lbl_a/lbl_1} 1. die Begründung, die Änderung und die Auflösung des Arbeitsverhältnisses, {art_2/para_1/lbl_a/lbl_2} 2. die Entschädigungen bei Auflösung des Arbeitsverhältnisses nach Artikel 14, {art_2/para_1/lbl_a/lbl_3} 3. die Verpfl",
+    "fr": "{art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} le conseil d’administration à l’égard du directeur et des autres membres de la direction concernant: {art_2/para_1/lbl_a/lbl_1} 1. la conclusion, la modification et la résiliation des rapports de travail, {art_2/para_1/lbl_a/lbl_2} 2. l’indemnité en cas de résiliation du contrat de travail au sens de l’art. 14, {art_2/para_1/lbl_a/lbl_3} 3. l’engagement à remettre les revenus provenant d’acti",
+    "it": "{art_2/para_1/lbl_a} a. il consiglio di amministrazione nei confronti del direttore e nei confronti di altri membri della direzione per quanto concerne: {art_2/para_1/lbl_1} 1. la costituzione, la modifica e la risoluzione del rapporto di lavoro, {art_2/para_1/lbl_2} 2. le indennità in caso di risoluzione del rapporto di lavoro di cui all’articolo 14, {art_2/para_1/lbl_3} 3. l’obbligo di versamento del reddito ricavato da attività a favore di ter"
+   },
+   "item": 57,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10",
+    "fr": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10",
+    "it": ""
+   },
+   "sr": "742.101.21",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_3_05/para/lbl_2",
+   "excerpts": {
+    "de": "{art_3_05/para} {art_3_05/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] Wer eine berufsbezogene Abschlussprüfung bestanden hat, kann von dem Teil der Prüfung befreit werden, der sich auf diejenigen Kenntnisse und Fertigkeiten bezieht, die Gegenstand einer von den Schweizerischen Rheinhäfen als gleichwertig anerkannten Prüfung waren. {art_3_05/para/lbl_2} 2. Wer ein Befähigungszeugnis im Sinne des § 1.03 Nummer 3 b",
+    "fr": "(anchor art_3_05/para not found in this language)",
+    "it": "{art_3_05/para} {art_3_05/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] Chi ha superato un esame finale professionale può essere dispensato dall’esame su conoscenze e capacità che sono state oggetto di un esame riconosciuto come equivalente dai Porti Renani Svizzeri. {art_3_05/para/lbl_2} 2. Il titolare di un certificato di capacità nautica ai sensi dell’articolo 1.03 numero 3 può, se intende ottenere la patente s"
+   },
+   "item": 58,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2007_251",
+   "class": "missing",
+   "des": "d.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_d",
+   "excerpts": {
+    "de": "{art_4/para} {art_4/para/listintro} Für den Grenzweidegang bedeuten: {art_4/para/lbl_a} a. Tiere: Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung; {art_4/para/lbl_b} b. inländische Tiere: Tiere mit ordentlichem Standplatz im Zollgebiet; {art_4/para/lbl_c} c. ausländische Tiere: Tiere mit ordentlichem Standplatz im Zollausland; {art_4/para/lbl_d} d. Grenzweidegang: Weideaufenthalt inländischer Tiere im Zollausland oder ausländische",
+    "fr": "(anchor art_4/para not found in this language)",
+    "it": "{art_4/para} {art_4/para/listintro} Nell’ambito del passaggio transfrontaliero di animali per il pascolo s’intendono per: {art_4/para/lbl_a} a. animali: animali delle specie equina, bovina, ovina, caprina e suina; {art_4/para/lbl_b} b. animali svizzeri: animali stazionati abitualmente in territorio doganale svizzero; {art_4/para/lbl_c} c. animali esteri: animali stazionati abitualmente in territorio doganale estero; {art_4/para/lbl_d} d. pascolo "
+   },
+   "item": 59,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e"
+   },
+   "sr": "631.011",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2004_2129_cc",
+   "class": "missing",
+   "des": "2",
+   "dst": "fr",
+   "eid": "art_2/para_2",
+   "excerpts": {
+    "de": "{art_2} Art. 2 {art_2/para_1} 1 Der Kanton umfasst das Gebiet, das ihm durch die Eidgenossenschaft gewährleistet ist. {art_2/para_2} 2 Die Hauptstadt ist Freiburg, auf Französisch Fribourg. {art_2/para_3} 3 Das Wappen ist: Von Schwarz und Weiss geteilt. {tit_I/lvl_u3} Staatsziele",
+    "fr": "{art_2} Art. 2 {art_2/para_1} 1 Le canton comprend le territoire qui lui est garanti par la Confédération. {art_2/para_ 2} 2 Sa capitale est la ville de Fribourg, Freiburg en allemand. {art_2/para_3} 3 Ses armoiries sont: «Coupé de sable et d’argent». {tit_I/lvl_u3} Buts de l’État",
+    "it": "{art_2} Art. 2 {art_2/para_1} 1 Il Cantone comprende il territorio che gli è garantito dalla Confederazione. {art_2/para_ 2} 2 La capitale è la città di Friburgo (Fribourg in francese e Freiburg in tedesco). {art_2/para_3} 3 Lo stemma è: «Troncato di nero e di argento». {tit_I/lvl_u3} Scopi dello Stato"
+   },
+   "item": 60,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3",
+    "fr": "para_1 para_ 2 para_3",
+    "it": "para_1 para_ 2 para_3"
+   },
+   "sr": "131.219",
+   "src": "de"
+  }
+ ]
+}

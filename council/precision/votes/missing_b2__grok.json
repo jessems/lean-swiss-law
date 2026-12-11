@@ -1,0 +1,157 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "missing_b2",
+ "votes": [
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "Italian paragraph 2 text is inside paragraph 1, with no para_2 element."
+  },
+  {
+   "item": 32,
+   "vote": "real",
+   "why": "French lbl_9_e and German lbl_9 differ by the ordinal suffix."
+  },
+  {
+   "item": 33,
+   "vote": "real",
+   "why": "German point 2 is French paragraph 2, so the eIds differ."
+  },
+  {
+   "item": 34,
+   "vote": "real",
+   "why": "French paragraph-1 letter b is under one unnumbered German paragraph."
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "German art_3335 and Italian art_33_35 are different eIds for one block."
+  },
+  {
+   "item": 36,
+   "vote": "real",
+   "why": "French paragraph 5 is a numbered point inside one Italian paragraph."
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "Italian point 1 is French paragraph 1, so the eIds differ."
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "German letter a is under French para_u1, a different eId."
+  },
+  {
+   "item": 39,
+   "vote": "real",
+   "why": "Italian level a is under lvl_VII; the French path uses lvl_VI."
+  },
+  {
+   "item": 40,
+   "vote": "real",
+   "why": "German paragraph 1 is the single unnumbered paragraph in French."
+  },
+  {
+   "item": 41,
+   "vote": "real",
+   "why": "Italian point 1 is French paragraph 1, so the eIds differ."
+  },
+  {
+   "item": 42,
+   "vote": "real",
+   "why": "Italian sub-item 4 sits under a French list_u path."
+  },
+  {
+   "item": 43,
+   "vote": "real",
+   "why": "Italian point 3 is French paragraph 3, so the eIds differ."
+  },
+  {
+   "item": 44,
+   "vote": "real",
+   "why": "French paragraph-1 letter d is nested under an Italian numbered point."
+  },
+  {
+   "item": 45,
+   "vote": "real",
+   "why": "Repealed letter f exists in French and is absent from Italian."
+  },
+  {
+   "item": 46,
+   "vote": "real",
+   "why": "French paragraph 2 is a numbered point inside one German paragraph."
+  },
+  {
+   "item": 47,
+   "vote": "real",
+   "why": "Italian has no paragraph 3; paragraph 2 survives only as tab text."
+  },
+  {
+   "item": 48,
+   "vote": "real",
+   "why": "French letter f is nested under an Italian numbered point."
+  },
+  {
+   "item": 49,
+   "vote": "real",
+   "why": "Italian sub-item 2 sits under a French list_u path."
+  },
+  {
+   "item": 50,
+   "vote": "real",
+   "why": "French states letters a and b as text, not as item elements."
+  },
+  {
+   "item": 51,
+   "vote": "real",
+   "why": "French point 2 is German paragraph 2, so the eIds differ."
+  },
+  {
+   "item": 52,
+   "vote": "real",
+   "why": "Italian nested letter c is French paragraph-3 letter c."
+  },
+  {
+   "item": 53,
+   "vote": "real",
+   "why": "German paragraph 2 is merged into the single French paragraph."
+  },
+  {
+   "item": 54,
+   "vote": "real",
+   "why": "The Italian unnumbered paragraph is French paragraphs 1 and 2."
+  },
+  {
+   "item": 55,
+   "vote": "real",
+   "why": "French item 15 has no Italian item with that eId."
+  },
+  {
+   "item": 56,
+   "vote": "real",
+   "why": "German letter a is under a French list inside paragraph 2."
+  },
+  {
+   "item": 57,
+   "vote": "real",
+   "why": "French paragraph 1 is folded into one unnumbered Italian paragraph."
+  },
+  {
+   "item": 58,
+   "vote": "real",
+   "why": "French paragraph 1 has no letter a item; Italian has lbl_a."
+  },
+  {
+   "item": 59,
+   "vote": "real",
+   "why": "French letter a is not itemised in the German paragraph."
+  },
+  {
+   "item": 60,
+   "vote": "real",
+   "why": "French paragraph-1 letter c is under the Italian unnumbered paragraph."
+  }
+ ]
+}

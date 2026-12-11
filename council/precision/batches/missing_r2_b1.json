@@ -1,0 +1,636 @@
+{
+ "batch": 1,
+ "class": "missing",
+ "items": [
+  {
+   "actid": "eli_cc_2008_521",
+   "class": "missing",
+   "des": "b.",
+   "dst": "fr",
+   "eid": "art_3/para_5/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_3/para_5 not found in this language)",
+    "fr": "(anchor art_3/para_5 not found in this language)",
+    "it": "{art_3/para_5} 5 {art_3/para_5/listintro} Devono comunicare al servizio d’amministrazione: {art_3/para_5/lbl_a} a. il rilascio di un’autorizzazione; {art_3/para_5/lbl_b} b. il numero d’identificazione delle persone incaricate contenuto nella banca dati sul latte; {art_3/para_5/lbl_c} c. la revoca di un’autorizzazione.[FN: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore]"
+   },
+   "item": 1,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "916.350.2",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1997_62_62_62",
+   "class": "missing",
+   "des": "1",
+   "dst": "de",
+   "eid": "art_14/para_1",
+   "excerpts": {
+    "de": "{art_14} Art. 14Bewilligungsvoraussetzungen {art_14/para} {art_14/para/listintro} Die FINMA erteilt der ausländischen Bank eine Bewilligung zur Errichtung einer Vertretung, wenn: {art_14/para/lbl_a} a. die ausländische Bank einer angemessenen Aufsicht untersteht; {art_14/para/lbl_b} b. die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben; {art_14/para/lbl_c} c. das Gegenrecht im Sinne von Arti",
+    "fr": "{art_14} Art. 14Conditions d’octroi de l’autorisation {art_14/para} {art_14/para/listintro} La FINMA autorise une banque étrangère à ouvrir une représentation lorsque: {art_14/para/lbl_a} a. la banque étrangère est soumise dans son pays à une surveillance appropriée; {art_14/para/lbl_b} b. les autorités étrangères de surveillance compétentes ne formulent aucune objection à l’ouverture d’une représentation; {art_14/para/lbl_c} c. la réciprocité au",
+    "it": "{art_14} Art. 14Condizioni d’autorizzazione {art_14/para_1} 1 {art_14/para_1/listintro} La FINMA concede alla banca estera un’autorizzazione per l’istituzione di una rappresentanza, se: {art_14/para_1/lbl_a} a. la banca estera è sottoposta ad un’adeguata vigilanza; {art_14/para_1/lbl_b} b. le competenti autorità estere di vigilanza non sollevano obiezioni quanto all’istituzione della rappresentanza; {art_14/para_1/lbl_c} c. la reciprocità di cui "
+   },
+   "item": 2,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para",
+    "it": "para_1"
+   },
+   "sr": "952.111",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1992_2538_2538_2538",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_16/para_1/lbl_b",
+   "excerpts": {
+    "de": "{art_16/para_1} 1 {art_16/para_1/listintro} Das BAFU erarbeitet die Grundlagen von gesamtschweizerischem Interesse für den Schutz vor Naturereignissen. Zu diesem Zweck: {art_16/para_1/lbl_a} a. führt es Erhebungen durch über die Belange des Schutzes vor Naturereignissen; {art_16/para_1/lbl_b} b. führt es ein Inventar über die vom Bund mitfinanzierten Massnahmen; {art_16/para_1/lbl_c} c. analysiert es Ereignisse; {art_16/para_1/lbl_d} d. erstellt ",
+    "fr": "{art_16/para_1} 1 {art_16/para_1/listintro} L’OFEV réalise les études de base qui présentent un intérêt national en matière de protection contre les catastrophes naturelles. À cet effet: {art_16/para_1/lbl_a} a. il effectue les relevés en rapport avec la protection contre les catastrophes naturelles; {art_16/para_1/lbl_b} b. il tient un inventaire des mesures qui sont soutenues financièrement par la Confédération; {art_16/para_1/lbl_c} c. il anal",
+    "it": "{art_16/para_1} 1 {art_16/para_1/listintro} L’UFAM elabora i dati di base di interesse nazionale per la protezione dalle catastrofi naturali. A tale scopo: {art_16/para_1/lbl_a} a. rileva i dati riguardanti la protezione dalle catastrofi naturali; {art_16/para_1/lbl_d} d. tiene un inventario delle misure cofinanziate dalla Confederazione; {art_16/para_1/lbl_c} c. analizza gli eventi; {art_16/para_1/lbl_d} d. allestisce panoramiche. {art_16/para_2"
+   },
+   "item": 3,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": "lbl_a lbl_d lbl_c"
+   },
+   "sr": "921.01",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "a.",
+   "dst": "it",
+   "eid": "art_1_04/para_1/lbl_a",
+   "excerpts": {
+    "de": "(anchor art_1_04/para_1 not found in this language)",
+    "fr": "{art_1_04/para_1} 1. {art_1_04/para_1/listintro} Au sens du présent règlement on distingue les types de patentes du Rhin supérieur suivants: {art_1_04/para_1/lbl_a} a. la grande patente du Rhin supérieur pour la conduite de tous les bateaux; {art_1_04/para_1/lbl_b} b. la petite patente du Rhin supérieur pour la conduite des bateaux dont la longueur est inférieure à 35 m, à l’exception des remorqueurs, des pousseurs et des bateaux propulsant une f",
+    "it": "(anchor art_1_04/para_1 not found in this language)"
+   },
+   "item": 4,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": ""
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "1.",
+   "dst": "it",
+   "eid": "art_2_01/para_1",
+   "excerpts": {
+    "de": "{art_2_01} § 2.01Grosses Hochrheinpatent {art_2_01/para} {art_2_01/para/lbl_1} 1. Wer das Grosse Hochrheinpatent erwerben will, muss mindestens 21 Jahre alt und geeignet sein sowie mindestens vier Jahre Fahrzeit als Mitglied einer Decksmannschaft nachweisen, davon an Bord eines Fahrzeuges mit Maschinenantrieb in der Binnenschifffahrt mindestens zwei Jahre als Matrose oder Matrosen-Motorwart oder mindestens ein Jahr als Bootsmann. {art_2_01/para/l",
+    "fr": "{art_2_01} Art. 2.01Grande patente du Rhin supérieur {art_2_01/para_1} 1.Le candidat à la grande patente du Rhin supérieur doit être âgé de 21 ans au moins, être réputé apte et justifier d’un temps de navigation de quatre ans en tant que membre d’un équipage de pont, dont au moins deux ans en navigation intérieure à bord d’un bateau motorisé comme matelot ou matelot garde-moteur ou au moins un an comme maître-matelot. Le candidat doit en outre êt",
+    "it": "{art_2_01} Art. 2.01Grande patente per il Reno superiore {art_2_01/para} {art_2_01/para/lbl_1} 1. Chi intende ottenere la grande patente per il Reno superiore deve avere almeno 21 anni ed essere idoneo. Deve inoltre provare di avere appartenuto a un equipaggio di coperta durante almeno quattro anni, di cui almeno due quale marinaio o marinaio motorista oppure almeno uno quale barcaiolo a bordo di un naviglio motorizzato nella navigazione interna."
+   },
+   "item": 5,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2019_273",
+   "class": "missing",
+   "des": "b.",
+   "dst": "de",
+   "eid": "art_11/para_1/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_11/para_1 not found in this language)",
+    "fr": "{art_11/para_1} 1 {art_11/para_1/listintro} Quiconque fabrique ou distribue des produits thérapeutiques visés par les dispositions sur l’intégrité et sur la transparence doit: {art_11/para_1/lbl_a} a. désigner une personne qui fournit tous les documents et les informations exigés par l’Office fédéral de la santé publique; {art_11/para_1/lbl_b} b. conserver, durant dix ans à compter de leur dernière utilisation, toutes les conventions conclues ave",
+    "it": "(anchor art_11/para_1 not found in this language)"
+   },
+   "item": 6,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": ""
+   },
+   "sr": "812.214.31",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "missing",
+   "des": "2",
+   "dst": "fr",
+   "eid": "art_5/para_2",
+   "excerpts": {
+    "de": "{art_5} Art. 5Reisende und Reisegepäck {art_5/para_1} 1 {art_5/para_1/listintro} Der Luftfrachtführer stellt den Reisenden Folgendes aus: {art_5/para_1/lbl_a} a. {art_5/para_1/lbl_a/listintro} einen Einzel- oder Sammelbeförderungsschein, der Folgendes enthält: {art_5/para_1/lbl_a/lbl_1} 1. die Angabe des Abgangs- und des Bestimmungsorts, {art_5/para_1/lbl_a/lbl_2} 2. falls Abgangs- und Bestimmungsort im Hoheitsgebiet der Schweiz liegen, jedoch ei",
+    "fr": "{art_5} Art. 5Passagers et bagages {art_5/para_1} 1 {art_5/para_1/listintro} Le transporteur délivre aux passagers: {art_5/para_1/lbl_a} a. {art_5/para_1/lbl_a/listintro} un titre de transport individuel ou collectif contenant: {art_5/para_1/lbl_a/lbl_1} 1. l’indication des points de départ et de destination, {art_5/para_1/lbl_a/lbl_2} 2. si les points de départ et de destination sont situés en Suisse et si une ou plusieurs escales sont prévues s",
+    "it": "{art_5} Art. 5Passeggeri e bagagli {art_5/para_1} 1 {art_5/para_1/listintro} Il vettore rilascia ai passeggeri: {art_5/para_1/lbl_a} a. {art_5/para_1/lbl_a/listintro} un titolo di trasporto individuale o collettivo contenente: {art_5/para_1/lbl_a/lbl_1} 1. l’indicazione dei punti di partenza e di destinazione; {art_5/para_1/lbl_a/lbl_2} 2. se i punti di partenza o di destinazione sono situati in Svizzera e se sono previsti uno o più scali sul ter"
+   },
+   "item": 7,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1",
+    "it": "para_1 para_2 para_3 para_4"
+   },
+   "sr": "748.411",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "2",
+   "dst": "it",
+   "eid": "art_97/para_2",
+   "excerpts": {
+    "de": "{art_97} Art. 97Streitbeilegung (Art. 108 Bst. c FinfraG) {art_97/para_1} 1 Gerichtsstand und anwendbares Recht bei allfälligen Streitigkeiten sind spätestens bei Abschluss eines OTC-Derivatgeschäfts zu vereinbaren. {art_97/para_2} 2 {art_97/para_2/listintro} In der Vereinbarung sind Verfahren festzulegen: {art_97/para_2/lbl_a} a. zur Feststellung, Aufzeichnung und Überwachung von Streitigkeiten im Zusammenhang mit der Anerkennung oder Bewertung ",
+    "fr": "{art_97} Art. 97Règlement des différends (art. 108, let. c, LIMF) {art_97/para_1} 1 Le for et le droit applicable en cas de litige doivent être convenus au plus tard lors de la conclusion d’une opération sur dérivés de gré à gré. {art_97/para_2} 2 {art_97/para_2/listintro} La convention doit faire état des procédures destinées à: {art_97/para_2/lbl_a} a. constater, enregistrer et surveiller les litiges liés à la reconnaissance ou à l’évaluation d",
+    "it": "{art_97} Art. 97Risoluzione di controversie (art. 108 lett. c LInFi) {art_97/para} 1 Il foro e il diritto applicabile in caso di eventuali controversie devono essere concordati al più tardi all’atto della conclusione di un’operazione in derivati OTC. {art_97/para/listintro} 2 Nell’accordo devono essere definite procedure per: {art_97/para/lbl_a} a. l’accertamento, la registrazione e la sorveglianza di controversie relative al riconoscimento o all"
+   },
+   "item": 8,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2",
+    "fr": "para_1 para_2",
+    "it": "para"
+   },
+   "sr": "958.11",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2006_150",
+   "class": "missing",
+   "des": "d.",
+   "dst": "it",
+   "eid": "art_13/para_1/lbl_d",
+   "excerpts": {
+    "de": "{art_13/para_1} 1 {art_13/para_1/listintro} Der militärische Schiffsführerausweis wird für folgende Kategorien ausgestellt: {art_13/para_1/lbl_a} a. Kategorie I: Schiffe mit Aussenbordmotoren; {art_13/para_1/lbl_b} b. Kategorie II: Schiffe bis 15 m Länge mit eingebauten Motoren; {art_13/para_1/lbl_c} c. Kategorie III: Schiffe über 15 m Länge mit eingebauten Motoren; {art_13/para_1/lbl_d} d. Kategorie IV: Geniefähren; {art_13/para_1/lbl_e} e. Kate",
+    "fr": "{art_13/para_1} 1 {art_13/para_1/listintro} Le permis de conduire militaire pour conducteurs de bateaux est délivré pour les catégories suivantes:[FN: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en] {art_13/para_1/lbl_a} a. Catégorie I: Bateaux avec moteur hors-bord; {art_13/para_1/lbl_b} b. Catégorie II: Bateaux d’une longueur ne dépassant pas 15 m dont le moteur est installé dans un compartiment pour machines; {art_13/para_1/lbl_c} ",
+    "it": "{art_13/para_1} 1 La licenza di condurre natanti militare è rilasciata per le seguenti categorie:a. categoria I:natanti con motori fuoribordo;b. categoria II:natanti fino a una lunghezza massima di 15 metri con motori entrobordo;c. categoria III:natanti di una lunghezza superiore a 15 metri con motori entrobordo;d. categoria IV:chiatte da traghetto del genio;e. categoria V:natanti di costruzione particolare.f.[FN: Abrogata dal n. I dell’O del 13 "
+   },
+   "item": 9,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f†",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f†",
+    "it": ""
+   },
+   "sr": "510.755",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1994_3050_3050_3050",
+   "class": "missing",
+   "des": "b.",
+   "dst": "de",
+   "eid": "art_27_b_bis/para_2/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_27_b_bis/para_2 not found in this language)",
+    "fr": "{art_27_b_bis/para_2} 2 {art_27_b_bis/para_2/listintro} Pour les constructions et les installations qui nécessitent une mise à jour de la mensuration officielle ou de la mensuration nationale, l’exploitant de l’aérodrome informe swisstopo dans un délai de 20 jours, en lui remettant les plans dont il a besoin: {art_27_b_bis/para_2/lbl_a} a. du début des travaux, et {art_27_b_bis/para_2/lbl_b} b. de l’achèvement des travaux. {art_27_b_bis/para_3} 3",
+    "it": "{art_27_b_bis/para_2} 2 {art_27_b_bis/para_2/listintro} Nel caso di costruzioni e impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale o della misurazione nazionale, l’esercente dell’aerodromo è tenuto a comunicare a swisstopo entro 20 giorni, allegando i piani richiesti da swisstopo: {art_27_b_bis/para_2/lbl_a} a. l’inizio dei lavori; e {art_27_b_bis/para_2/lbl_b} b. il completamento dei lavori. {art_27_b_bis/para_3} 3"
+   },
+   "item": 10,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b",
+    "it": "lbl_a lbl_b"
+   },
+   "sr": "748.131.1",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "missing",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "chap_8/lvl_III/lvl_2",
+   "excerpts": {
+    "de": "{chap_8/lvl_III} III. Ausübung der Schmelzbewilligung[FN: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in K] {chap_8/lvl_III/lvl_1} 1. Allgemeine Pflichten",
+    "fr": "{chap_8/lvl_III} IV. Comptabilité",
+    "it": "{chap_8/lvl_III} III. Esercizio della professione a cui autorizza la patente di fonditore {chap_8/lvl_III/lvl_1} 1. Obblighi generali[FN: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in]"
+   },
+   "item": 11,
+   "kind": "level",
+   "siblings_under_parent": {
+    "de": "lvl_1 lvl_2 lvl_3",
+    "fr": "",
+    "it": "lvl_1 lvl_2 lvl_3"
+   },
+   "sr": "941.311",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "1",
+   "dst": "it",
+   "eid": "art_95/para_1",
+   "excerpts": {
+    "de": "{art_95} Art. 95Bestätigung der Vertragsbedingungen (Art. 108 Bst. a FinfraG) {art_95/para_1} 1 Die Vertragsbedingungen müssen spätestens am übernächsten Geschäftstag nach dem Abschluss des OTC-Derivatgeschäfts gegenseitig bestätigt werden. {art_95/para_2} 2 Nach 16 Uhr abgeschlossene OTC-Derivatgeschäfte sind spätestens am dritten Geschäftstag nach Abschluss zu bestätigen. {art_95/para_3} 3 Für komplexe Transaktionen und für kleine Gegenparteien",
+    "fr": "{art_95} Art. 95Confirmation des termes du contrat (art. 108, let. a, LIMF) {art_95/para_1} 1 Les conditions contractuelles doivent être confirmées mutuellement au plus tard le deuxième jour ouvrable suivant la conclusion de l’opération sur dérivés de gré à gré. {art_95/para_2} 2 Les opérations sur dérivés de gré à gré conclues après 16 heures doivent être confirmées au plus tard le troisième jour ouvrable suivant la conclusion. {art_95/para_3} 3",
+    "it": "{art_95} Art. 95Conferma delle condizioni contrattuali (art. 108 lett. a LInFi) {art_95/para} 1 Le condizioni contrattuali devono essere confermate reciprocamente al più tardi il secondo giorno operativo successivo alla conclusione dell’operazione in derivati OTC.2 Le operazioni in derivati OTC concluse dopo le ore 16 devono essere confermate al più tardi il terzo giorno operativo successivo alla conclusione dell’operazione.3 Per le transazioni c"
+   },
+   "item": 12,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para"
+   },
+   "sr": "958.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "e.",
+   "dst": "fr",
+   "eid": "art_3_02/para/lbl_2/lbl_e",
+   "excerpts": {
+    "de": "{art_3_02/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2004, in] {art_3_02/para/lbl_2/listintro} Dem Antrag sind beizufügen: {art_3_02/para/lbl_2/lbl_a} a. ein Licht- oder Passbild aus neuerer Zeit; {art_3_02/para/lbl_2/lbl_b} b.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] ein ärztliches Zeugnis nach Anlage B2, das nicht älter als drei Monate sein darf. Bestehen dennoch Zweifel an der Tauglichkeit, kön",
+    "fr": "(anchor art_3_02/para/lbl_2 not found in this language)",
+    "it": "{art_3_02/para/lbl_2} 2.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 200] {art_3_02/para/lbl_2/listintro} La domanda dev’essere corredata: {art_3_02/para/lbl_2/lbl_a} a. di una recente fotografia passaporto; {art_3_02/para/lbl_2/lbl_b} b.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] di un certificato medico come da allegato B2 rilasciato da non oltre tre mesi. Se permangono dubbi sull’idoneità fisica o psichica,"
+   },
+   "item": 13,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e"
+   },
+   "sr": "747.224.221",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2007_101",
+   "class": "missing",
+   "des": "c.",
+   "dst": "de",
+   "eid": "art_12/para_1/lbl_c",
+   "excerpts": {
+    "de": "(anchor art_12/para_1 not found in this language)",
+    "fr": "(anchor art_12/para_1 not found in this language)",
+    "it": "{art_12/para_1} 1 {art_12/para_1/listintro} Alla consegna della tessera d’assicurato, l’assicuratore informa per scritto l’assicurato, in modo dettagliato e comprensibile, in merito ai suoi diritti e obblighi. Fornisce segnatamente informazioni in merito: {art_12/para_1/lbl_a} a. all’obbligo di utilizzare la carta al momento della fruizione di prestazioni; {art_12/para_1/lbl_b} b. ai diritti di cui all’articolo 9; {art_12/para_1/lbl_c} c. alle pe"
+   },
+   "item": 14,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d"
+   },
+   "sr": "832.105",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2014_755",
+   "class": "missing",
+   "des": "f.",
+   "dst": "it",
+   "eid": "art_34/para_4/lbl_f",
+   "excerpts": {
+    "de": "{art_34/para_4} 4 {art_34/para_4/listintro} Bei der Ausstellung des Heimtierausweises müssen sie sicherstellen, dass dieser die folgenden Angaben enthält: {art_34/para_4/lbl_a} a. Identifizierungscode, Lokalisation der Kennzeichnung, Datum der Anbringung oder des Auslesens der Kennzeichnung; {art_34/para_4/lbl_b} b. Name, Geburtsdatum, Art, Rasse, Geschlecht und Farbe des Tieres; {art_34/para_4/lbl_c} c. Name und Vorname, Kontaktinformationen und",
+    "fr": "{art_34/para_4} 4 {art_34/para_4/listintro} En délivrant un passeport pour animal de compagnie, ils doivent veiller à ce que celui-ci contienne les données suivantes: {art_34/para_4/lbl_a} a. le code d’identification ainsi que la localisation et la date d’implantation ou de lecture de l’identification; {art_34/para_4/lbl_b} b. le nom, la date de naissance, l’espèce, la race, le sexe et la couleur de l’animal; {art_34/para_4/lbl_c} c. le nom, le p",
+    "it": "(anchor art_34/para_4 not found in this language)"
+   },
+   "item": 15,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f",
+    "it": ""
+   },
+   "sr": "916.443.14",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "missing",
+   "des": "3.",
+   "dst": "fr",
+   "eid": "art_148/para_3",
+   "excerpts": {
+    "de": "{art_148} Art. 148 {art_148/para_1} 1.Wer jemanden in anderer Weise durch Wort, Schrift, Bild, Gebärde oder Tätlichkeiten in seiner Ehre angreift, wird auf Antrag des Verletzten oder der Stelle, die für die Erteilung des Befehls zur Anhebung der Voruntersuchung zuständig ist, mit Geldstrafe bis zu 90 Tagessätzen bestraft.[FN: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2021 über d] [FN: Die Berichtigung der RedK der BVers vom 21. Sept. 2023,]…[F",
+    "fr": "{art_148} Art. 148[FN: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 202] {art_148/para_1} 1.Quiconque, de toute autre manière, attaque autrui dans son honneur par la parole, l’écriture, l’image, le geste ou par des voies de fait, est, sur plainte du lésé ou de l’organe compétent pour rendre l’ordonnance de procéder à une enquête, puni d’une peine pécuniaire de 90 jours-amende au plus.[FN: Erratum de la CdR de l’Ass. féd. du 21 sept. 2023,",
+    "it": "{art_148} Art. 148[FN: Nuovo testo giusta la cifra I della LF del 13 giu. 1941,] {art_148/para_1} 1.Chiunque offende in altro modo con parole, scritti, immagini, gesti o vie di fatto l’onore di una persona è punito, a querela della parte lesa o dell’autorità competente a dare l’ordine di procedere all’istruzione preparatoria, con una pena pecuniaria sino a 90 aliquote giornaliere.[FN: Correzione della Commissione di redazione dell’AF del 21]…[FN:"
+   },
+   "item": 16,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3†",
+    "fr": "para_1 para_2",
+    "it": "para_1 para_2 para_3†"
+   },
+   "sr": "321.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "",
+   "dst": "fr",
+   "eid": "art_2_05/para",
+   "excerpts": {
+    "de": "{art_2_05} § 2.05Nachweis von Fahrzeit und Strecke {art_2_05/para} {art_2_05/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I der V des UVEK vom 2. Nov. 2012, in] Die erforderlichen Streckenfahrten auf dem Rhein zwischen Basel (Mittlere Rheinbrücke – km 166,53) und Rheinfelden (Strassenbrücke – km 149,10) und die Fahrzeit sind anhand eines ordnungsgemäss ausgefüllten und geprüften Schifferdienstbuches nach dem Muster der Anlage A2 oder anhand eines ordn",
+    "fr": "{art_2_05} Art. 2.05Justification des temps de navigation et des secteurs parcourus {art_2_05/para_1} 1.Les voyages devant être effectués sur le Rhin entre Bâle (pont «Mittlere Rheinbrücke», p.k. 166.53) et Rheinfelden (pont-route, p.k. 149.10) et le temps de navigation doivent être justifiés au moyen d’un livret de service dûment rempli et contrôlé, selon le modèle de l’annexe A2 ou au moyen d’un livre de bord dûment rempli, selon le modèle de l",
+    "it": "{art_2_05} Art. 2.05Prova del tempo di navigazione e del tratto {art_2_05/para} {art_2_05/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 2 nov. 2012] Le percorrenze richieste sul Reno fra Basilea (ponte «Mittlere Rheinbrücke» – km 166.53) e Rheinfelden (ponte-strada – km 149.10) e il tempo di navigazione devono essere provati mediante il libretto di servizio debitamente compilato e verificato secondo il modulo dell’allegato A2"
+   },
+   "item": 17,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4 para_5",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2008_521",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "art_3/para_5/lbl_a",
+   "excerpts": {
+    "de": "(anchor art_3/para_5 not found in this language)",
+    "fr": "(anchor art_3/para_5 not found in this language)",
+    "it": "{art_3/para_5} 5 {art_3/para_5/listintro} Devono comunicare al servizio d’amministrazione: {art_3/para_5/lbl_a} a. il rilascio di un’autorizzazione; {art_3/para_5/lbl_b} b. il numero d’identificazione delle persone incaricate contenuto nella banca dati sul latte; {art_3/para_5/lbl_c} c. la revoca di un’autorizzazione.[FN: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore]"
+   },
+   "item": 18,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "916.350.2",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "1.",
+   "dst": "fr",
+   "eid": "art_3_03/para/lbl_1",
+   "excerpts": {
+    "de": "{art_3_03/para} {art_3_03/para/lbl_1} 1. Zur Prüfung wird zugelassen, wer die Anforderungen nach den §§ 2.01, 2.02 oder 2.03, ausgenommen § 2.01 Nummer 2 Buchstabe c, § 2.02 Nummer 2 Buchstabe c oder § 2.03 Nummer 2 Buchstabe c sowie die Bedingungen nach § 3.02 erfüllt. Ergibt sich aus dem ärztlichen Zeugnis nur die eingeschränkte Tauglichkeit, ist die Zulassung zur Prüfung trotzdem möglich. In diesem Fall können die Schweizerischen Rheinhäfen da",
+    "fr": "(anchor art_3_03/para not found in this language)",
+    "it": "{art_3_03/para} {art_3_03/para/lbl_1} 1. È ammesso all’esame chiunque soddisfi i requisiti di cui agli articoli 2.01, 2.02 o 2.03, esclusi gli articoli 2.01 numero 2 lettera c, 2.02 numero 2 lettera c o 2.03 numero 2 lettera c, nonché adempia le condizioni di cui all’articolo 3.02. Anche se il certificato medico attesta solo un’idoneità limitata, è comunque possibile l’ammissione all’esame. In questo caso i Porti Renani Svizzeri possono vincolare"
+   },
+   "item": 19,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2",
+    "fr": "",
+    "it": "lbl_1 lbl_2"
+   },
+   "sr": "747.224.221",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2020_1016",
+   "class": "missing",
+   "des": "5.",
+   "dst": "it",
+   "eid": "art_2/para_1/lbl_a/lbl_5",
+   "excerpts": {
+    "de": "{art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} der Verwaltungsrat gegenüber der Geschäftsführerin oder dem Geschäftsführer sowie gegenüber weiteren Mitgliedern der Geschäftsleitung betreffend: {art_2/para_1/lbl_a/lbl_1} 1. die Begründung, die Änderung und die Auflösung des Arbeitsverhältnisses, {art_2/para_1/lbl_a/lbl_2} 2. die Entschädigungen bei Auflösung des Arbeitsverhältnisses nach Artikel 14, {art_2/para_1/lbl_a/lbl_3} 3. die Verpfl",
+    "fr": "{art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} le conseil d’administration à l’égard du directeur et des autres membres de la direction concernant: {art_2/para_1/lbl_a/lbl_1} 1. la conclusion, la modification et la résiliation des rapports de travail, {art_2/para_1/lbl_a/lbl_2} 2. l’indemnité en cas de résiliation du contrat de travail au sens de l’art. 14, {art_2/para_1/lbl_a/lbl_3} 3. l’engagement à remettre les revenus provenant d’acti",
+    "it": "{art_2/para_1/lbl_a} a. il consiglio di amministrazione nei confronti del direttore e nei confronti di altri membri della direzione per quanto concerne: {art_2/para_1/lbl_1} 1. la costituzione, la modifica e la risoluzione del rapporto di lavoro, {art_2/para_1/lbl_2} 2. le indennità in caso di risoluzione del rapporto di lavoro di cui all’articolo 14, {art_2/para_1/lbl_3} 3. l’obbligo di versamento del reddito ricavato da attività a favore di ter"
+   },
+   "item": 20,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10",
+    "fr": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10",
+    "it": ""
+   },
+   "sr": "742.101.21",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "missing",
+   "des": "b.",
+   "dst": "de",
+   "eid": "art_7/para_4/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_7/para_4 not found in this language)",
+    "fr": "{art_7/para_4} 4 {art_7/para_4/listintro} Le fournisseur de prestations doit remplir en outre les conditions suivantes: {art_7/para_4/lbl_a} a. être rattaché à une institution de droit public; {art_7/para_4/lbl_b} b.[FN: Nouvelle teneur selon le ch. I de l’O de l’OFAS du 20 oct.] être dirigé par un médecin spécialiste en psychiatrie et psychothérapie de l’enfance et de la jeunesse, un médecin spécialiste en pédiatrie avec formation approfondie en",
+    "it": "{art_7/para_4} 4 {art_7/para_4/listintro} Il fornitore di prestazioni deve inoltre adempiere le condizioni seguenti: {art_7/para_4/lbl_a} a. fare capo a un’istituzione di diritto pubblico; {art_7/para_4/lbl_b} b.[FN: Nuovo testo giusta il n. I dell’O dell’UFAS del 20 ott. 202] essere diretto da un medico specialista in psichiatria e psicoterapia dell’infanzia e dell’adolescenza oppure da un medico specialista in medicina dell’infanzia e dell’adol"
+   },
+   "item": 21,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f"
+   },
+   "sr": "831.201.74",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "1.",
+   "dst": "fr",
+   "eid": "art_1_04/para/lbl_1",
+   "excerpts": {
+    "de": "{art_1_04/para} {art_1_04/para/lbl_1} 1. {art_1_04/para/lbl_1/listintro} Hochrheinpatente nach dieser Verordnung sind: {art_1_04/para/lbl_1/lbl_a} a. das Grosse Hochrheinpatent zum Führen aller Fahrzeuge; {art_1_04/para/lbl_1/lbl_b} b. das Kleine Hochrheinpatent zum Führen eines Fahrzeuges von weniger als 35 m Länge, wenn es sich nicht um ein Schlepp- oder Schubboot handelt oder wenn es keine gekuppelten Fahrzeuge fortbewegt, oder zum Führen eine",
+    "fr": "(anchor art_1_04/para not found in this language)",
+    "it": "{art_1_04/para} {art_1_04/para/lbl_1} 1. {art_1_04/para/lbl_1/listintro} Sono patenti per il Reno superiore conformemente al presente regolamento: {art_1_04/para/lbl_1/lbl_a} a. la grande patente per il Reno superiore per condurre tutti i navigli; {art_1_04/para/lbl_1/lbl_b} b. la piccola patente per il Reno superiore per condurre un naviglio di lunghezza inferiore a 35 m, diverso dai navigli che effettuano operazioni di rimorchio o di spinta o c"
+   },
+   "item": 22,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2",
+    "fr": "",
+    "it": "lbl_1 lbl_2"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2019_585",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_4/para_2/lbl_b",
+   "excerpts": {
+    "de": "{art_4/para_2} 2 {art_4/para_2/listintro} In allen Handlungskompetenzbereichen ist der Aufbau sämtlicher Handlungskompetenzen für die Lernenden beider Schwerpunkte verbindlich. In den folgenden Handlungskompetenzbereichen wird der Aufbau der nachstehenden Handlungskompetenzen jedoch im Lehrbetrieb gemäss den im Bildungsplan festgelegten schwerpunktspezifischen Leistungszielen je nach Schwerpunkt differenziert: {art_4/para_2/lbl_a} a. im Handlungs",
+    "fr": "{art_4/para_2} 2 {art_4/para_2/listintro} Les personnes en formation des deux domaines spécifiques doivent obligatoirement acquérir l’ensemble des compétences opérationnelles dans tous les domaines de compétences opérationnelles. Dans les domaines de compétences opérationnelles suivants, l’acquisition en entreprise des compétences opérationnelles ci-après est toutefois différenciée selon les objectifs évaluateurs propres au domaine spécifique qui",
+    "it": "{art_4/para_2} 2 {art_4/para_2/listintro} Per entrambi gli orientamenti lo sviluppo delle competenze operative è vincolante in tutti i campi di competenze operative. Negli ambiti di competenze operative seguenti lo sviluppo nell’azienda di tirocinio delle competenze operative successive si basa sui rispettivi obiettivi di valutazione fissati nel piano di formazione e varia a seconda dell’orientamento: {art_4/para_2/lbl_a} a. nel campo di competen"
+   },
+   "item": 23,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b",
+    "fr": "lbl_a lbl_b",
+    "it": "lbl_a"
+   },
+   "sr": "412.101.220.60",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1997_62_62_62",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_14/para/lbl_b",
+   "excerpts": {
+    "de": "{art_14/para} {art_14/para/listintro} Die FINMA erteilt der ausländischen Bank eine Bewilligung zur Errichtung einer Vertretung, wenn: {art_14/para/lbl_a} a. die ausländische Bank einer angemessenen Aufsicht untersteht; {art_14/para/lbl_b} b. die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben; {art_14/para/lbl_c} c. das Gegenrecht im Sinne von Artikel 5 Absatz 2 der BankV[FN: SR 952.02. Heut",
+    "fr": "{art_14/para} {art_14/para/listintro} La FINMA autorise une banque étrangère à ouvrir une représentation lorsque: {art_14/para/lbl_a} a. la banque étrangère est soumise dans son pays à une surveillance appropriée; {art_14/para/lbl_b} b. les autorités étrangères de surveillance compétentes ne formulent aucune objection à l’ouverture d’une représentation; {art_14/para/lbl_c} c. la réciprocité au sens de l’article 5, 2e alinéa, de l’ordonnance du 17",
+    "it": "(anchor art_14/para not found in this language)"
+   },
+   "item": 24,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": ""
+   },
+   "sr": "952.111",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2011_220",
+   "class": "missing",
+   "des": "b.",
+   "dst": "fr",
+   "eid": "art_38/para_4/lbl_b",
+   "excerpts": {
+    "de": "{art_38/para_4} 4 {art_38/para_4/listintro} Wird ein Ursprungszeugnis Formular A oder eine Ursprungserklärung ersetzt, so gibt der Wiederausführer auf dem ursprünglichen Ursprungszeugnis Formular A oder der Ursprungserklärung Folgendes an: {art_38/para_4/lbl_a} a. die Angaben zur Ersatz-Ursprungserklärung; {art_38/para_4/lbl_b} b. Name und Adresse des Wiederausführers in der Schweiz; {art_38/para_4/lbl_c} c. Name und Adresse des Empfängers in der",
+    "fr": "(anchor art_38/para_4 not found in this language)",
+    "it": "{art_38/para_4} 4 {art_38/para_4/listintro} In caso di sostituzione di un certificato d’origine modulo A o di una dichiarazione d’origine, il riesportatore iscrive quanto segue nel certificato d’origine modulo A iniziale o nella dichiarazione d’origine: {art_38/para_4/lbl_a} a. i dati relativi alla dichiarazione d’origine sostitutiva; {art_38/para_4/lbl_b} b. il nome e l’indirizzo del riesportatore in Svizzera; {art_38/para_4/lbl_c} c. il nome e "
+   },
+   "item": 25,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "946.39",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "art_3_02/para/lbl_2/lbl_a",
+   "excerpts": {
+    "de": "{art_3_02/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2004, in] {art_3_02/para/lbl_2/listintro} Dem Antrag sind beizufügen: {art_3_02/para/lbl_2/lbl_a} a. ein Licht- oder Passbild aus neuerer Zeit; {art_3_02/para/lbl_2/lbl_b} b.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] ein ärztliches Zeugnis nach Anlage B2, das nicht älter als drei Monate sein darf. Bestehen dennoch Zweifel an der Tauglichkeit, kön",
+    "fr": "(anchor art_3_02/para/lbl_2 not found in this language)",
+    "it": "{art_3_02/para/lbl_2} 2.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 200] {art_3_02/para/lbl_2/listintro} La domanda dev’essere corredata: {art_3_02/para/lbl_2/lbl_a} a. di una recente fotografia passaporto; {art_3_02/para/lbl_2/lbl_b} b.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] di un certificato medico come da allegato B2 rilasciato da non oltre tre mesi. Se permangono dubbi sull’idoneità fisica o psichica,"
+   },
+   "item": 26,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1997_62_62_62",
+   "class": "missing",
+   "des": "c.",
+   "dst": "it",
+   "eid": "art_14/para/lbl_c",
+   "excerpts": {
+    "de": "{art_14/para} {art_14/para/listintro} Die FINMA erteilt der ausländischen Bank eine Bewilligung zur Errichtung einer Vertretung, wenn: {art_14/para/lbl_a} a. die ausländische Bank einer angemessenen Aufsicht untersteht; {art_14/para/lbl_b} b. die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben; {art_14/para/lbl_c} c. das Gegenrecht im Sinne von Artikel 5 Absatz 2 der BankV[FN: SR 952.02. Heut",
+    "fr": "{art_14/para} {art_14/para/listintro} La FINMA autorise une banque étrangère à ouvrir une représentation lorsque: {art_14/para/lbl_a} a. la banque étrangère est soumise dans son pays à une surveillance appropriée; {art_14/para/lbl_b} b. les autorités étrangères de surveillance compétentes ne formulent aucune objection à l’ouverture d’une représentation; {art_14/para/lbl_c} c. la réciprocité au sens de l’article 5, 2e alinéa, de l’ordonnance du 17",
+    "it": "(anchor art_14/para not found in this language)"
+   },
+   "item": 27,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": ""
+   },
+   "sr": "952.111",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "a.",
+   "dst": "it",
+   "eid": "art_99/para_1/lbl_a",
+   "excerpts": {
+    "de": "{art_99/para_1} 1 {art_99/para_1/listintro} Marktbedingungen, die keine Bewertung eines OTC-Derivatgeschäfts zu Marktpreisen zulassen, sind gegeben, wenn: {art_99/para_1/lbl_a} a. der Markt inaktiv ist; oder {art_99/para_1/lbl_b} b. die Bandbreite der plausiblen Zeitwertschätzungen signifikant ist und die Wahrscheinlichkeiten der verschiedenen Schätzungen nicht genügend bewertet werden können. {art_99/para_2} 2 {art_99/para_2/listintro} Ein Markt",
+    "fr": "{art_99/para_1} 1 {art_99/para_1/listintro} Les conditions de marché ne permettant pas d’évaluer une opération sur dérivés de gré à gré au prix du marché sont réunies lorsque: {art_99/para_1/lbl_a} a. le marché est inactif, ou que {art_99/para_1/lbl_b} b. la fourchette des estimations plausibles de juste valeur est significative et que la probabilité de réalisation des différentes estimations ne peut être suffisamment évaluée. {art_99/para_2} 2 {",
+    "it": "(anchor art_99/para_1 not found in this language)"
+   },
+   "item": 28,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b",
+    "fr": "lbl_a lbl_b",
+    "it": ""
+   },
+   "sr": "958.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "",
+   "dst": "fr",
+   "eid": "art_70/para",
+   "excerpts": {
+    "de": "{art_70} Art. 70Liquidität (Art. 82 FinfraG) {art_70/para_1} 1 {art_70/para_1/listintro} Das Zahlungssystem muss über Liquidität gemäss Artikel 58 Absatz 1 verfügen, die ausreicht, um: {art_70/para_1/lbl_a} a. seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und {art_70/para_1/lbl_b} b. seine Die",
+    "fr": "{art_70} Art. 70Liquidités (art. 82 LIMF) {art_70/para_1} 1 {art_70/para_1/listintro} Le système de paiement dispose de liquidités suffisantes au sens de l’art. 58, al. 1, pour: {art_70/para_1/lbl_a} a. honorer ses obligations de paiement dans toutes les devises et dans des conditions de marché extrêmes mais plausibles, même en cas de défaillance du participant l’exposant au plus grand risque, et {art_70/para_1/lbl_b} b. exécuter ses services et ",
+    "it": "{art_70} Art. 70Liquidità (art. 82 LInFi) {art_70/para} {art_70/para/listintro} 1 Il sistema di pagamento deve disporre di liquidità di cui all’articolo 58 capoverso 1 sufficienti per: {art_70/para/lbl_a} a. far fronte alle proprie obbligazioni di pagamento in tutte le valute anche in caso di inadempienza del partecipante nei confronti del quale esso presenta l’esposizione maggiore, in condizioni di mercato estreme ma plausibili; e {art_70/para/l"
+   },
+   "item": 29,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para"
+   },
+   "sr": "958.11",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "missing",
+   "des": "4.",
+   "dst": "it",
+   "eid": "chap_8/lvl_VI/lvl_4",
+   "excerpts": {
+    "de": "{chap_8/lvl_VI} VI. Schmelzerzeichen[FN: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft sei]",
+    "fr": "{chap_8/lvl_VI} VII. Autorisation individuelle de fondeur {chap_8/lvl_VI/lvl_1} 1. Autorisation[FN: Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vi]",
+    "it": "{chap_8/lvl_VI} VI.[FN: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigo]Marchio di fonditore"
+   },
+   "item": 30,
+   "kind": "level",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lvl_1 lvl_2 lvl_3 lvl_X lvl_4",
+    "it": ""
+   },
+   "sr": "941.311",
+   "src": "fr"
+  }
+ ]
+}

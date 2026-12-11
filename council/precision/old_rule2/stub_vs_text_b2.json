@@ -1,0 +1,636 @@
+{
+ "batch": 2,
+ "class": "repealed_live",
+ "items": [
+  {
+   "actid": "eli_cc_2006_303",
+   "class": "repealed_live",
+   "des": "c.",
+   "dst": "fr",
+   "eid": "art_10/para/lbl_c",
+   "excerpts": {
+    "de": "{art_10/para} {art_10/para/listintro} Daten des Asylbereichs kann das SEM folgenden Behörden durch ein Abrufverfahren zugänglich machen: {art_10/para/lbl_a} a. den kantonalen und kommunalen Ausländerbehörden, den kantonalen und kommunalen Polizeibehörden, Asyl- und Flüchtlingskoordinationsstellen und Arbeitsmarktbehörden: für ihre Aufgaben im Asylbereich sowie den kantonalen und kommunalen Polizeibehörden zur Personenidentifikation; {art_10/para/",
+    "fr": "{art_10/para} {art_10/para/listintro} Le SEM peut accorder aux autorités ci-après un accès direct par procédure d’appel aux données relevant du domaine de l’asile: {art_10/para/lbl_a} a. les autorités cantonales et communales chargées des questions relatives aux étrangers, les autorités cantonales et communales de police et les services de coordination asile et réfugiés ainsi que les autorités compétentes en matière d’emploi, pour qu’ils puissent",
+    "it": "{art_10/para} {art_10/para/listintro} La SEM può permettere alle autorità seguenti di accedere con procedura di richiamo ai dati del settore dell’asilo: {art_10/para/lbl_a} a. le autorità cantonali e comunali competenti in materia di stranieri, le autorità cantonali e comunali di polizia, gli uffici di coordinamento nel settore dell’asilo e dei rifugiati e le autorità cantonali e comunali preposte al mercato del lavoro per l’adempimento dei loro "
+   },
+   "item": 31,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f lbl_g lbl_h lbl_i lbl_j lbl_k lbl_l lbl_m lbl_n† lbl_o lbl_p lbl_q lbl_r lbl_s",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f lbl_g lbl_h lbl_i lbl_j lbl_k lbl_l lbl_m lbl_n† lbl_o lbl_p lbl_q lbl_r lbl_s",
+    "it": "lbl_a lbl_b lbl_c† lbl_d lbl_e lbl_f lbl_g lbl_h lbl_i lbl_j lbl_k lbl_l lbl_m lbl_n† lbl_o lbl_p lbl_q lbl_r lbl_s"
+   },
+   "sr": "142.513",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2008_112",
+   "class": "repealed_live",
+   "des": "Art. 3",
+   "dst": "fr",
+   "eid": "art_3",
+   "excerpts": {
+    "de": "{art_3} Art. 3 {art_3/para} Die nachstehenden Bundesgesetze werden wie folgt geändert:…[FN: Die Änderungen können unter AS 2008 447 konsultiert werden.]",
+    "fr": "{art_3} Art. 3 {art_3/para} Les lois fédérales mentionnées ci-après sont modifiées comme suit:…[FN: Les mod. peuvent être consultées au RO 2008 447.]",
+    "it": "{art_3} Art. 3 {art_3/para} ...[FN: Le mod. possono essere consultate alla RU 2008 447.]"
+   },
+   "item": 32,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 19 nodes; art_3 present)",
+    "fr": "(top level: 19 nodes; art_3 present)",
+    "it": "(top level: 19 nodes; art_3 present)"
+   },
+   "sr": "362",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2015_390",
+   "class": "repealed_live",
+   "des": "Art. 62",
+   "dst": "de",
+   "eid": "art_62",
+   "excerpts": {
+    "de": "{art_62} Art. 62Geld- und Wertübertragungen {art_62/para} Bei Geld- und Wertübertragungen von der Schweiz ins Ausland ist die Erklärung über die an den Vermögenswerten wirtschaftlich berechtigte Person auf jeden Fall einzuholen.",
+    "fr": "{art_62} Art. 62Transmission de fonds et de valeurs {art_62/para} Une déclaration concernant l’ayant droit économique des valeurs patrimoniales doit dans tous les cas être demandée en cas de transmission de fonds ou de valeurs de Suisse vers l’étranger.",
+    "it": "{art_62} Art. 62Trasferimento di denaro e di valori {art_62/para_IncasoditrasferimentodidenaroedivaloridallaSvizzeraall’estero,ladichiarazioneconcernentel’aventeeconomicamentedirittodeivaloripatrimonialièsemprerichiesta.} In caso di trasferimento di denaro e di valori dalla Svizzera all’estero, la dichiarazione concernente l’avente economicamente diritto dei valori patrimoniali è sempre richiesta."
+   },
+   "item": 33,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 548 nodes; art_62 present)",
+    "fr": "(top level: 548 nodes; art_62 present)",
+    "it": "(top level: 548 nodes; art_62 present)"
+   },
+   "sr": "955.033.0",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1959_1271_1321_1317",
+   "class": "repealed_live",
+   "des": "3.",
+   "dst": "de",
+   "eid": "art_60/para_3",
+   "excerpts": {
+    "de": "{art_60} Art. 60 {art_60/para_1} 1.Wer eine durch diese Verordnung vorgeschriebene Bewilligung nicht einholt, wer die zu einem Tagesausweis gehörenden Kontrollschilder oder die Ersatzfahrzeugbewilligung nicht rechtzeitig der Behörde zurückgibt,wird mit Busse[FN: Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in K] bestraft.[FN: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraf] {art_60/para_2} 2.Wer Beschränkungen, Auflagen oder Befri",
+    "fr": "{art_60} Art. 60 {art_60/para_1} 1.Celui qui ne se sera pas procuré une autorisation exigée par la présente ordonnance, celui qui n’aura pas restitué à temps à l’autorité les plaques de contrôle correspondant à un permis à court terme ou une autorisation d’utiliser un véhicule de remplacement,sera puni de l’amende[FN: Nouvelle expression selon le ch. I de l’O du 28 mars 200].[FN: Nouvelle teneur du par. selon le ch. I de l’O du 11 avr.] {art_60/p",
+    "it": "{art_60} Art. 60 {art_60/para_1} 1.Chi non si munisce di un permesso prescritto dalla presente ordinanza, chi non restituisce per tempo all’autorità le targhe relative a una licenza temporanea oppure il permesso per l’uso di un veicolo di riserva, è punito con la multa[FN: Nuova espressione giusta la cifra I dell’O del 28 mar. 2].[FN: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2001,] {art_60/para_2} 2.Chi non osserva le restrizioni, le con"
+   },
+   "item": 34,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_5 para_6",
+    "fr": "para_1 para_2 para_3† para_4 para_5 para_6",
+    "it": "para_1 para_2 para_3† para_4 para_5 para_6"
+   },
+   "sr": "741.31",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2017_725",
+   "class": "repealed_live",
+   "des": "",
+   "dst": "it",
+   "eid": "art_17/para",
+   "excerpts": {
+    "de": "{art_17} Art. 17Koordinationsbestimmung {art_17/para} …[FN: Text eingefügt hiervor.]",
+    "fr": "{art_17} Art. 17Coordination {art_17/para} À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[FN: RS 817.0], la disposition ci-après aura la teneur suivante:Art. 1, al. 1, let. a, ch. 12…[FN: Texte inséré.]",
+    "it": "{art_17} Art. 17Coordinamento {art_17/para} All’entrata in vigore della legge del 20 giugno 2014[FN: RS 817.0] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:Art. 1 cpv. 1 lett. a n. 12... [FN: Testo inserito qui avanti.]"
+   },
+   "item": 35,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para†",
+    "fr": "para",
+    "it": "para"
+   },
+   "sr": "314.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2",
+   "dst": "fr",
+   "eid": "art_306/para_2",
+   "excerpts": {
+    "de": "{art_306} Art. 306 {art_306/para_1} 1 Wer in einem Zivilrechtsverfahren als Partei nach erfolgter richterlicher Ermahnung zur Wahrheit und nach Hinweis auf die Straffolgen eine falsche Beweisaussage zur Sache macht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. {art_306/para_2} 2 …[FN: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über] {art_306/para_3} 3 Bezieht sich die falsche Äusserung auf Tatsachen, die für die ",
+    "fr": "{art_306} Art. 306[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_306/para_1} 1 Quiconque, étant partie dans un procès civil, donne sur les faits de la cause, après avoir été expressément invité par le juge à dire la vérité et rendu attentif aux suites pénales, une fausse déclaration constituant un moyen de preuve, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. {art_306/para_2} 2 Abro",
+    "it": "{art_306} Art. 306 {art_306/para_1} 1 Chiunque, dopo essere stato avvertito dal giudice dell’obbligo di dire la verità e delle conseguenze penali in cui può incorrere, fa, come parte in una causa civile, sui fatti della contestazione una falsa dichiarazione che costituisce un mezzo di prova, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. {art_306/para_2} 2.…[FN: Abrogato dalla cifra I n. 1 della LF del 17 dic. 2021 su]"
+   },
+   "item": 36,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3",
+    "fr": "para_1 para_2 para_3",
+    "it": "para_1 para_2† para_3"
+   },
+   "sr": "311.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2000_44",
+   "class": "repealed_live",
+   "des": "c.",
+   "dst": "de",
+   "eid": "art_7/para_2/lbl_c",
+   "excerpts": {
+    "de": "{art_7/para_2} 2 {art_7/para_2/listintro} Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele: {art_7/para_2/lbl_a} a. Gewährleistung eines hohen Sicherheitsstandards in der schweizerischen Zivilluftfahrt; {art_7/para_2/lbl_b} b. Sicherstellung eines attraktiven, bedarfsgerechten Angebotes der schweizerischen Luftfahrt durch die Stärkung der Wettbewerbsfähigkeit der schweizerischen Luftfahrtunternehmen im schweizerischen",
+    "fr": "{art_7/para_2} 2 {art_7/para_2/listintro} Conformément à son mandat politique, il poursuit notamment les objectifs suivants: {art_7/para_2/lbl_a} a. garantir un niveau de sécurité élevé dans l’aviation civile suisse; {art_7/para_2/lbl_b} b. garantir une offre attrayante et conforme aux besoins dans le domaine de l’aviation civile en renforçant la compétitivité des entreprises suisses de transport aérien aux niveaux national et international; {art",
+    "it": "{art_7/para_2} 2 {art_7/para_2/listintro} Conformemente al suo mandato politico, esso persegue in particolare i seguenti obiettivi: {art_7/para_2/lbl_a} a. garantire un livello di sicurezza elevato nell’aviazione civile svizzera; {art_7/para_2/lbl_b} b. garantire un’offerta attrattiva e conforme ai bisogni nel settore dell’aviazione civile rafforzando la competitività delle imprese svizzere di trasporto aereo a livello nazionale e internazionale;"
+   },
+   "item": 37,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": "lbl_a lbl_b lbl_c†"
+   },
+   "sr": "172.217.1",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2017_725",
+   "class": "repealed_live",
+   "des": "Art. 17",
+   "dst": "it",
+   "eid": "art_17",
+   "excerpts": {
+    "de": "{art_17} Art. 17Koordinationsbestimmung {art_17/para} …[FN: Text eingefügt hiervor.]",
+    "fr": "{art_17} Art. 17Coordination {art_17/para} À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[FN: RS 817.0], la disposition ci-après aura la teneur suivante:Art. 1, al. 1, let. a, ch. 12…[FN: Texte inséré.]",
+    "it": "{art_17} Art. 17Coordinamento {art_17/para} All’entrata in vigore della legge del 20 giugno 2014[FN: RS 817.0] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:Art. 1 cpv. 1 lett. a n. 12... [FN: Testo inserito qui avanti.]"
+   },
+   "item": 38,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 105 nodes; art_17 present)",
+    "fr": "(top level: 105 nodes; art_17 present)",
+    "it": "(top level: 105 nodes; art_17 present)"
+   },
+   "sr": "314.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2000_44",
+   "class": "repealed_live",
+   "des": "c.",
+   "dst": "fr",
+   "eid": "art_7/para_2/lbl_c",
+   "excerpts": {
+    "de": "{art_7/para_2} 2 {art_7/para_2/listintro} Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele: {art_7/para_2/lbl_a} a. Gewährleistung eines hohen Sicherheitsstandards in der schweizerischen Zivilluftfahrt; {art_7/para_2/lbl_b} b. Sicherstellung eines attraktiven, bedarfsgerechten Angebotes der schweizerischen Luftfahrt durch die Stärkung der Wettbewerbsfähigkeit der schweizerischen Luftfahrtunternehmen im schweizerischen",
+    "fr": "{art_7/para_2} 2 {art_7/para_2/listintro} Conformément à son mandat politique, il poursuit notamment les objectifs suivants: {art_7/para_2/lbl_a} a. garantir un niveau de sécurité élevé dans l’aviation civile suisse; {art_7/para_2/lbl_b} b. garantir une offre attrayante et conforme aux besoins dans le domaine de l’aviation civile en renforçant la compétitivité des entreprises suisses de transport aérien aux niveaux national et international; {art",
+    "it": "{art_7/para_2} 2 {art_7/para_2/listintro} Conformemente al suo mandato politico, esso persegue in particolare i seguenti obiettivi: {art_7/para_2/lbl_a} a. garantire un livello di sicurezza elevato nell’aviazione civile svizzera; {art_7/para_2/lbl_b} b. garantire un’offerta attrattiva e conforme ai bisogni nel settore dell’aviazione civile rafforzando la competitività delle imprese svizzere di trasporto aereo a livello nazionale e internazionale;"
+   },
+   "item": 39,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": "lbl_a lbl_b lbl_c†"
+   },
+   "sr": "172.217.1",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_251/para_2",
+   "excerpts": {
+    "de": "{art_251} Art. 251[FN: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraf] {art_251/para_1} 1.Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig be",
+    "fr": "{art_251} Art. 251[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_251/para_1} 1.Quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite,crée un titre faux, falsifie un titre, abuse de la signature ou de la marque à la main réelles d’autrui pour fabriquer un titre supposé, ou constate ou fait constater faussement, dans un tit",
+    "it": "{art_251} Art. 251[FN: Nuovo testo giusta la cifra I della LF del 17 giu. 1994,] {art_251/para_1} 1.Chiunque, al fine di nuocere al patrimonio o ad altri diritti di una persona o di procacciare a sé o ad altri un indebito profitto,forma un documento falso od altera un documento vero, oppure abusa dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un documento suppositizio, oppure attesta o fa attestare in un documento, c"
+   },
+   "item": 40,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2†",
+    "fr": "para_1 para_2",
+    "it": "para_1 para_2†"
+   },
+   "sr": "311.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2012_462",
+   "class": "repealed_live",
+   "des": "1bis",
+   "dst": "it",
+   "eid": "art_3/para_1_bis",
+   "excerpts": {
+    "de": "{art_3} Art. 3Sportarten[FN: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020,] {art_3/para_1} 1 J+S-Angebote können in den Sportarten nach Anhang 1 durchgeführt werden. {art_3/para_1_bis} 1bis …[FN: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015] {art_3/para_2} 2 Die Sportart Allround darf ausschliesslich für Kinder angeboten werden. {art_3/para_3} 3 Aktivitäten in Sportarten nach Artikel 6 Absatz 2 SpoFöV sind in einem J+S‑Angebo",
+    "fr": "{art_3} Art. 3Sports[FN: Nouvelle teneur selon le ch. I de l’O du DDPS du 8 avr.] {art_3/para_1} 1 Il est possible de réaliser des offres J+S dans les sports énumérés dans l’annexe 1. {art_3/para_1_bis} 1bis …[FN: Introduit par le ch. I de l’O du DDPS du 26 oct. 2015 (R] {art_3/para_2} 2 Le sport Allround ne peut être proposé qu’aux enfants. {art_3/para_3} 3 Toute activité dans l’un des sports visés à l’art. 6, al. 2, OESp est interdite dans les ",
+    "it": "{art_3} Art. 3Discipline sportive[FN: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr] {art_3/para_1} 1 Le offerte G+S possono essere svolte nelle discipline sportive elencate nell’allegato 1. {art_3/para_1_bis} 1bis L’allegato 1a stabilisce quali discipline sportive si suddividono in quali specialità.[FN: Introdotto dalla cifra I dell’O del DDPS del 26 ott. 201] {art_3/para_2} 2 La disciplina sportiva allround è riservata esclusivamente"
+   },
+   "item": 41,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_1_bis† para_2 para_3",
+    "fr": "para_1 para_1_bis† para_2 para_3",
+    "it": "para_1 para_1_bis para_2 para_3"
+   },
+   "sr": "415.011",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_25_524_573_523",
+   "class": "repealed_live",
+   "des": "2",
+   "dst": "fr",
+   "eid": "art_4/para_2",
+   "excerpts": {
+    "de": "{art_4} § 4 {art_4/para_1} 1 Die Abfertigung der Polizeitransporte seitens der Bahnverwaltungen erfolgt, ohne sofortige Taxzahlung, auf Grund von Ausweisen[FN: Ausdruck gemäss den Abschn. 2 (Polizeitransporte) und 4 (Be] unter nachheriger Rechnungsstellung an die kantonalen Polizeibehörden. {art_4/para_2} 2 …[FN: Gegenstandslos] {art_4/para_3} 3 …[FN: Gegenstandslos] {art_4/para_4} 4 Zur Ausstellung der Fahrgutscheine sind nur polizeiliche Amtsst",
+    "fr": "{art_4} § 4 {art_4/para_1} 1 L’expédition des transports de police est opérée par les administrations de chemins de fer sans paiement préalable de taxes, sur la base d’une légitimation[FN: Nouvelle dénomination selon les chap. 2 (Transports de poli]; le compte est présenté ensuite aux autorités cantonales de police. {art_4/para_2} 2 et 3 …[FN: Sans objet.] {art_4/para_4} 4 Les offices de police sont seuls compétents pour délivrer les bons de tran",
+    "it": "{art_4} § 4 {art_4/para_1} 1 La spedizione dei trasporti di polizia viene eseguita, senza previo pagamento di tasse e in base a una legittimazione[FN: Nuova denominazione giusta i cap. 2 (Trasporti di polizia)], dalle amministrazioni ferroviarie che ne presentano in seguito il conto alle autorità cantonali di polizia. {art_4/para_2} 2 e 3 …[FN: Privi d’oggetto.] {art_4/para_4} 4 Le autorità di polizia sono sole competenti a rilasciare buoni di tr"
+   },
+   "item": 42,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3† para_4",
+    "fr": "para_1 para_2 para_4",
+    "it": "para_1 para_2 para_4"
+   },
+   "sr": "354.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2015_853",
+   "class": "repealed_live",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_94/para_1/lbl_b",
+   "excerpts": {
+    "de": "{art_94/para_1} 1 {art_94/para_1/listintro} Dieses Kapitel gilt nicht für: {art_94/para_1/lbl_a} a. Bund, Kantone und Gemeinden; {art_94/para_1/lbl_b} b. die SNB; {art_94/para_1/lbl_c} c. die Bank für Internationalen Zahlungsausgleich. {art_94/para_2} 2 Der Bundesrat kann aus Gründen der Verhältnismässigkeit und unter Berücksichtigung anerkannter internationaler Standards weitere öffentliche Einrichtungen oder Finanzmarktteilnehmer vom Geltungsbe",
+    "fr": "{art_94/para_1} 1 {art_94/para_1/listintro} Le présent chapitre ne s’applique pas: {art_94/para_1/lbl_a} a. à la Confédération, aux cantons et aux communes; {art_94/para_1/lbl_b} b. à la BNS; {art_94/para_1/lbl_c} c. à la Banque des règlements internationaux. {art_94/para_2} 2 Le Conseil fédéral peut, pour des raisons de proportionnalité et compte tenu de normes internationales reconnues, exclure totalement ou partiellement d’autres organisations",
+    "it": "{art_94/para_1} 1 {art_94/para_1/listintro} Il presente capitolo non si applica: {art_94/para_1/lbl_a} a. alla Confederazione, ai Cantoni e ai Comuni; {art_94/para_1/lbl_b} b. alla BNS; {art_94/para_1/lbl_c} c. alla Banca dei regolamenti internazionali. {art_94/para_2} 2 Per motivi di proporzionalità e tenendo conto degli standard internazionali riconosciuti, il Consiglio federale può escludere integralmente o parzialmente dal campo di applicazio"
+   },
+   "item": 43,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "lbl_a lbl_b† lbl_c",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "958.1",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2016_352",
+   "class": "repealed_live",
+   "des": "c.",
+   "dst": "it",
+   "eid": "art_10/para_2/lbl_c",
+   "excerpts": {
+    "de": "{art_10/para_2} 2 {art_10/para_2/listintro} Die gesuchstellende natürliche Person oder die Mitglieder der Organe der gesuchstellenden juristischen Person dürfen in den zwei Jahren vor der Einreichung des Gesuchs nicht rechtskräftig verurteilt worden sein wegen Widerhandlungen gegen: {art_10/para_2/lbl_a} a. das GKG; {art_10/para_2/lbl_b} b. das Kriegsmaterialgesetz vom 13. Dezember 1996[FN: SR 514.51]; {art_10/para_2/lbl_c} c. das WG; {art_10/par",
+    "fr": "{art_10/para_2} 2 {art_10/para_2/listintro} La personne physique présentant la demande ou les membres des organes de la personne morale présentant la demande ne doivent pas avoir été condamnés par un jugement entré en force, au cours des deux années précédant le dépôt de la demande, pour infraction: {art_10/para_2/lbl_a} a. à la LCB; {art_10/para_2/lbl_b} b. à la loi fédérale du 13 décembre 1996 sur le matériel de guerre[FN: RS 514.51]; {art_10/p",
+    "it": "{art_10/para_2} 2 {art_10/para_2/listintro} La persona fisica che presenta la domanda o i membri degli organi della persona giuridica che presenta la domanda non devono essere stati condannati con sentenza passata in giudicato, nei due anni precedenti la presentazione della domanda, per infrazioni: {art_10/para_2/lbl_a} a. alla LBDI; {art_10/para_2/lbl_b} b. alla legge federale del 13 dicembre 1996[FN: RS 514.51] sul materiale bellico; {art_10/pa"
+   },
+   "item": 44,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_c_bis lbl_d lbl_e",
+    "fr": "lbl_a† lbl_b lbl_c† lbl_c_bis lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_c_bis lbl_d lbl_e"
+   },
+   "sr": "946.202.1",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1959_1271_1321_1317",
+   "class": "repealed_live",
+   "des": "3.",
+   "dst": "de",
+   "eid": "art_60/para_3",
+   "excerpts": {
+    "de": "{art_60} Art. 60 {art_60/para_1} 1.Wer eine durch diese Verordnung vorgeschriebene Bewilligung nicht einholt, wer die zu einem Tagesausweis gehörenden Kontrollschilder oder die Ersatzfahrzeugbewilligung nicht rechtzeitig der Behörde zurückgibt,wird mit Busse[FN: Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in K] bestraft.[FN: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraf] {art_60/para_2} 2.Wer Beschränkungen, Auflagen oder Befri",
+    "fr": "{art_60} Art. 60 {art_60/para_1} 1.Celui qui ne se sera pas procuré une autorisation exigée par la présente ordonnance, celui qui n’aura pas restitué à temps à l’autorité les plaques de contrôle correspondant à un permis à court terme ou une autorisation d’utiliser un véhicule de remplacement,sera puni de l’amende[FN: Nouvelle expression selon le ch. I de l’O du 28 mars 200].[FN: Nouvelle teneur du par. selon le ch. I de l’O du 11 avr.] {art_60/p",
+    "it": "{art_60} Art. 60 {art_60/para_1} 1.Chi non si munisce di un permesso prescritto dalla presente ordinanza, chi non restituisce per tempo all’autorità le targhe relative a una licenza temporanea oppure il permesso per l’uso di un veicolo di riserva, è punito con la multa[FN: Nuova espressione giusta la cifra I dell’O del 28 mar. 2].[FN: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2001,] {art_60/para_2} 2.Chi non osserva le restrizioni, le con"
+   },
+   "item": 45,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_5 para_6",
+    "fr": "para_1 para_2 para_3† para_4 para_5 para_6",
+    "it": "para_1 para_2 para_3† para_4 para_5 para_6"
+   },
+   "sr": "741.31",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2000_44",
+   "class": "repealed_live",
+   "des": "c.",
+   "dst": "it",
+   "eid": "art_7/para_3/lbl_c",
+   "excerpts": {
+    "de": "{art_7/para_3} 3 {art_7/para_3/listintro} Zur Verfolgung dieser Ziele nimmt das BAZL folgende Funktionen wahr: {art_7/para_3/lbl_a} a. Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der schweizerischen Zivilluftfahrt vor und setzt sie um. {art_7/para_3/lbl_b} b. Es bewilligt und beaufsichtigt Infrastrukturanlagen, Luftfahrtunternehmen, Luftfahrtpersonal und Luftfahrtmaterial der Zivilluftfahrt. {art_7/para_3/lbl_c} c.[FN: Au",
+    "fr": "{art_7/para_3} 3 {art_7/para_3/listintro} Dans ce cadre, l’OFAC exerce les fonctions suivantes: {art_7/para_3/lbl_a} a. préparer et appliquer les décisions en vue d’une politique cohérente dans le domaine de l’aviation civile suisse; {art_7/para_3/lbl_b} b. exercer la surveillance des infrastructures, du matériel et du personnel aéronautique ainsi que des transporteurs aériens et délivrer les autorisations en la matière; {art_7/para_3/lbl_c} c.[F",
+    "it": "{art_7/para_3} 3 {art_7/para_3/listintro} Per conseguire tali obiettivi, l’UFAC svolge le seguenti funzioni: {art_7/para_3/lbl_a} a. prepara e applica le decisioni per una politica coerente nel settore dell’aviazione civile svizzera; {art_7/para_3/lbl_b} b. esercita la sorveglianza sull’infrastruttura, il materiale, il personale aeronautico e le imprese di trasporto aereo e rilascia le relative autorizzazioni; {art_7/para_3/lbl_c} c. esercita la "
+   },
+   "item": 46,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c† lbl_d lbl_e",
+    "fr": "lbl_a lbl_b lbl_c† lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e"
+   },
+   "sr": "172.217.1",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2008_112",
+   "class": "repealed_live",
+   "des": "Art. 3",
+   "dst": "de",
+   "eid": "art_3",
+   "excerpts": {
+    "de": "{art_3} Art. 3 {art_3/para} Die nachstehenden Bundesgesetze werden wie folgt geändert:…[FN: Die Änderungen können unter AS 2008 447 konsultiert werden.]",
+    "fr": "{art_3} Art. 3 {art_3/para} Les lois fédérales mentionnées ci-après sont modifiées comme suit:…[FN: Les mod. peuvent être consultées au RO 2008 447.]",
+    "it": "{art_3} Art. 3 {art_3/para} ...[FN: Le mod. possono essere consultate alla RU 2008 447.]"
+   },
+   "item": 47,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 19 nodes; art_3 present)",
+    "fr": "(top level: 19 nodes; art_3 present)",
+    "it": "(top level: 19 nodes; art_3 present)"
+   },
+   "sr": "362",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1994_3050_3050_3050",
+   "class": "repealed_live",
+   "des": "2bis",
+   "dst": "fr",
+   "eid": "art_39_d/para_2_bis",
+   "excerpts": {
+    "de": "{art_39_d} Art. 39d[FN: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kra]Ausnahmen {art_39_d/para_1} 1 {art_39_d/para_1/listintro} Keiner Beschränkung unterliegen: {art_39_d/para_1/lbl_a} a. Notlandungen; {art_39_d/para_1/lbl_b} b. Starts und Landungen von Such- und Rettungsflügen, Ambulanzflügen, Polizeiflügen und von Flügen zur Katastrophenhilfe; {art_39_d/para_1/lbl_c} c. Starts und Landungen von schweizerischen Militärluftfahrzeugen; ",
+    "fr": "{art_39_d} Art. 39d[FN: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueu]Dérogations {art_39_d/para_1} 1 {art_39_d/para_1/listintro} Ne sont soumis à aucune restriction: {art_39_d/para_1/lbl_a} a. les atterrissages de détresse; {art_39_d/para_1/lbl_b} b. les décollages et les atterrissages liés à des vols de recherche et de sauvetage, des vols d’ambulance et de police, des vols de secours en cas de catastrophe; {art_39_d/para_1/lbl_c} c. ",
+    "it": "{art_39_d} Art. 39d[FN: Introdotto dalla cifra I dell’O del 13 feb. 2008, in vig]Eccezioni {art_39_d/para_1} 1 {art_39_d/para_1/listintro} Non sottostanno a limitazioni: {art_39_d/para_1/lbl_a} a. gli atterraggi d’emergenza; {art_39_d/para_1/lbl_b} b. i decolli o gli atterraggi per voli di ricerca e di salvataggio, voli delle aeroambulanze e degli aeromobili adibiti a compiti di polizia, voli per l’aiuto in caso di catastrofe; {art_39_d/para_1/lb"
+   },
+   "item": 48,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_2_bis† para_3 para_4",
+    "fr": "para_1 para_2 para_2_bis para_3 para_4",
+    "it": "para_1 para_2 para_2_bis† para_3 para_4"
+   },
+   "sr": "748.131.1",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_307/para_2",
+   "excerpts": {
+    "de": "{art_307} Art. 307 {art_307/para_1} 1 Wer in einem gerichtlichen Verfahren als Zeuge, Sachverständiger, Übersetzer oder Dolmetscher zur Sache falsch aussagt, einen falschen Befund oder ein falsches Gutachten abgibt oder falsch übersetzt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. {art_307/para_2} 2 …[FN: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über] {art_307/para_3} 3 Bezieht sich die falsche Äusserung auf T",
+    "fr": "{art_307} Art. 307[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_307/para_1} 1 Quiconque, étant témoin, expert, traducteur ou interprète en justice, fait une déposition fausse sur les faits de la cause, fournit un constat ou un rapport faux, ou fait une traduction fausse est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. {art_307/para_2} 2 Abrogé {art_307/para_3} 3 L’auteur est puni d’une",
+    "it": "{art_307} Art. 307 {art_307/para_1} 1 Chiunque come testimonio, perito, traduttore od interprete in un procedimento giudiziario, fa sui fatti della causa una falsa deposizione, una falsa constatazione o fornisce una falsa perizia o traduce falsamente, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. {art_307/para_2} 2.…[FN: Abrogato dalla cifra I n. 1 della LF del 17 dic. 2021 su] {art_307/para_3} 3 Se la falsità conc"
+   },
+   "item": 49,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3",
+    "fr": "para_1 para_2 para_3",
+    "it": "para_1 para_2† para_3"
+   },
+   "sr": "311.0",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_25_524_573_523",
+   "class": "repealed_live",
+   "des": "2",
+   "dst": "it",
+   "eid": "art_4/para_2",
+   "excerpts": {
+    "de": "{art_4} § 4 {art_4/para_1} 1 Die Abfertigung der Polizeitransporte seitens der Bahnverwaltungen erfolgt, ohne sofortige Taxzahlung, auf Grund von Ausweisen[FN: Ausdruck gemäss den Abschn. 2 (Polizeitransporte) und 4 (Be] unter nachheriger Rechnungsstellung an die kantonalen Polizeibehörden. {art_4/para_2} 2 …[FN: Gegenstandslos] {art_4/para_3} 3 …[FN: Gegenstandslos] {art_4/para_4} 4 Zur Ausstellung der Fahrgutscheine sind nur polizeiliche Amtsst",
+    "fr": "{art_4} § 4 {art_4/para_1} 1 L’expédition des transports de police est opérée par les administrations de chemins de fer sans paiement préalable de taxes, sur la base d’une légitimation[FN: Nouvelle dénomination selon les chap. 2 (Transports de poli]; le compte est présenté ensuite aux autorités cantonales de police. {art_4/para_2} 2 et 3 …[FN: Sans objet.] {art_4/para_4} 4 Les offices de police sont seuls compétents pour délivrer les bons de tran",
+    "it": "{art_4} § 4 {art_4/para_1} 1 La spedizione dei trasporti di polizia viene eseguita, senza previo pagamento di tasse e in base a una legittimazione[FN: Nuova denominazione giusta i cap. 2 (Trasporti di polizia)], dalle amministrazioni ferroviarie che ne presentano in seguito il conto alle autorità cantonali di polizia. {art_4/para_2} 2 e 3 …[FN: Privi d’oggetto.] {art_4/para_4} 4 Le autorità di polizia sono sole competenti a rilasciare buoni di tr"
+   },
+   "item": 50,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3† para_4",
+    "fr": "para_1 para_2 para_4",
+    "it": "para_1 para_2 para_4"
+   },
+   "sr": "354.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_318/para_2",
+   "excerpts": {
+    "de": "{art_318} Art. 318 {art_318/para_1} 1.Ärzte, Zahnärzte, Tierärzte und Hebammen, die vorsätzlich ein unwahres Zeugnis ausstellen, das zum Gebrauche bei einer Behörde oder zur Erlangung eines unberechtigten Vorteils bestimmt, oder das geeignet ist, wichtige und berechtigte Interessen Dritter zu verletzen, werden mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.Hat der Täter dafür eine Belohnung gefordert, angenommen oder sich verspre",
+    "fr": "{art_318} Art. 318[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_318/para_1} 1.Les médecins, les dentistes, les vétérinaires et les sages-femmes qui, intentionnellement, dressent un certificat contraire à la vérité, alors que ce certificat est destiné à être produit à l’autorité ou à procurer un avantage illicite, ou qu’il est de nature à léser les intérêts légitimes et importants de tierces personnes, sont punis d’une peine ",
+    "it": "{art_318} Art. 318 {art_318/para_1} 1.I medici, i dentisti, i veterinari e le levatrici che intenzionalmente rilasciano un certificato contrario alla verità, il quale sia destinato ad essere prodotto all’autorità od a conseguire un indebito profitto o sia atto a ledere importanti e legittimi interessi di terzi, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria.Se il colpevole aveva per tale atto domandato, accettato o s"
+   },
+   "item": 51,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2†",
+    "fr": "para_1 para_2",
+    "it": "para_1 para_2†"
+   },
+   "sr": "311.0",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2017_161",
+   "class": "repealed_live",
+   "des": "2bis",
+   "dst": "it",
+   "eid": "art_2/para_2_bis",
+   "excerpts": {
+    "de": "{art_2} Art. 2Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen {art_2/para_1} 1 {art_2/para_1/listintro} Lebensmitteln dürfen Vitamine, Mineralstoffe und sonstige Stoffe zugesetzt werden: {art_2/para_1/lbl_a} a. zur Erhaltung oder zur Verbesserung des Nährwerts; {art_2/para_1/lbl_b} b. aus Gründen der Volksgesundheit. {art_2/para_2} 2 {art_2/para_2/listintro} Zulässig ist der Zusatz von Vitaminen, Mineralstoffen und sonstige Stoffen: {a",
+    "fr": "{art_2} Art. 2Adjonction de vitamines, de sels minéraux et d’autres substances {art_2/para_1} 1 {art_2/para_1/listintro} Des vitamines, des sels minéraux et d’autres substances peuvent être ajoutés aux denrées alimentaires: {art_2/para_1/lbl_a} a. pour en maintenir ou en améliorer la valeur nutritionnelle; {art_2/para_1/lbl_b} b. pour des raisons tenant à la santé publique. {art_2/para_2} 2 {art_2/para_2/listintro} Est autorisée l’adjonction de v",
+    "it": "{art_2} Art. 2Aggiunta di vitamine, sali minerali e altre sostanze {art_2/para_1} 1 {art_2/para_1/listintro} L’aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari è consentita per i seguenti scopi: {art_2/para_1/lbl_a} a. conservare o migliorare il valore nutritivo; {art_2/para_1/lbl_b} b. tutelare la salute della popolazione. {art_2/para_2} 2 {art_2/para_2/listintro} È autorizzata l’aggiunta di vitamine, sali minerali e "
+   },
+   "item": 52,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_2_bis† para_3 para_4 para_5",
+    "fr": "para_1 para_2 para_2_bis para_3 para_4 para_5",
+    "it": "para_1 para_2 para_2_bis para_3 para_4 para_5"
+   },
+   "sr": "817.022.32",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2008_112",
+   "class": "repealed_live",
+   "des": "",
+   "dst": "fr",
+   "eid": "art_3/para",
+   "excerpts": {
+    "de": "{art_3} Art. 3 {art_3/para} Die nachstehenden Bundesgesetze werden wie folgt geändert:…[FN: Die Änderungen können unter AS 2008 447 konsultiert werden.]",
+    "fr": "{art_3} Art. 3 {art_3/para} Les lois fédérales mentionnées ci-après sont modifiées comme suit:…[FN: Les mod. peuvent être consultées au RO 2008 447.]",
+    "it": "{art_3} Art. 3 {art_3/para} ...[FN: Le mod. possono essere consultate alla RU 2008 447.]"
+   },
+   "item": 53,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para",
+    "it": "para†"
+   },
+   "sr": "362",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1992_2446_2446_2446",
+   "class": "repealed_live",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_30_a/para_2/lbl_b",
+   "excerpts": {
+    "de": "{art_30_a/para_2} 2 {art_30_a/para_2/listintro} Das VBS erlässt in Abstimmung mit den betroffenen Bundesstellen für das jeweilige Pilotprojekt in einer separaten Verordnung die Bestimmungen, die abweichen von: {art_30_a/para_2/lbl_a} a. dieser Verordnung; {art_30_a/para_2/lbl_b} b. der GeoIV[FN: SR 510.620]; {art_30_a/para_2/lbl_c} c. der Grundbuchverordnung vom 23. September 2011[FN: SR 211.432.1]; {art_30_a/para_2/lbl_d} d. der Verordnung vom 2",
+    "fr": "{art_30_a/para_2} 2 {art_30_a/para_2/listintro} Pour chaque projet pilote, le DDPS arrête dans une ordonnance séparée, en accord avec les services fédéraux concernés, les dispositions dérogeant: {art_30_a/para_2/lbl_a} a. à la présente ordonnance; {art_30_a/para_2/lbl_b} b. à la OGéo[FN: RS 510.620]; {art_30_a/para_2/lbl_c} c. à l’ordonnance du 23 septembre 2011 sur le registre foncier[FN: RS 211.432.1]; {art_30_a/para_2/lbl_d} d. à l’ordonnance ",
+    "it": "{art_30_a/para_2} 2 {art_30_a/para_2/listintro} Per ogni progetto pilota il DDPS emana in un’ordinanza separata, in accordo con gli uffici federali interessati, le disposizioni che derogano: {art_30_a/para_2/lbl_a} a. alla presente ordinanza; {art_30_a/para_2/lbl_b} b. all’OGI[FN: RS 510.620]; {art_30_a/para_2/lbl_c} c. all’ordinanza del 23 settembre 2011[FN: RS 211.432.1] sul registro fondiario; {art_30_a/para_2/lbl_d} d. all’ordinanza del 21 ma"
+   },
+   "item": 54,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "fr": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e"
+   },
+   "sr": "211.432.2",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_131/para_2",
+   "excerpts": {
+    "de": "{art_131} Art. 131[FN: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kra] {art_131/para_1} 1.Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. {art_131/para_2} 2.und 3. …[FN: Aufgehoben durch Ziff. I 2 des BG vom 17. Dez. 2021 über] {art_131/para_4} 4. {art_131/para_4/listintro} Der Dieb wird mi",
+    "fr": "{art_131} Art. 131[FN: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 202] {art_131/para_1} 1.Quiconque, pour se procurer ou procurer à un tiers un enrichissement illégitime, soustrait une chose mobilière appartenant à autrui dans le but de se l’approprier est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. {art_131/para_2} 2.et 3. Abrogés {art_131/para_4} 4. {art_131/para_4/listintro} Le vol est puni d’",
+    "it": "{art_131} Art. 131[FN: Nuovo testo giusta la cifra II della LF del 17 giu. 1994] {art_131/para_1} 1.Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. {art_131/para_2} 2.e 3. …[FN: Abrogati dalla cifra I n. 2 della LF del 17 dic. 2021 su] {art_131/para_4} 4. {art_131/para_4/listintro} Il colpevole è "
+   },
+   "item": 55,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_4 para_5",
+    "fr": "para_1 para_2 para_4 para_5",
+    "it": "para_1 para_2† para_4 para_5"
+   },
+   "sr": "321.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2001_523_fga",
+   "class": "repealed_live",
+   "des": "Art. 4",
+   "dst": "it",
+   "eid": "art_4",
+   "excerpts": {
+    "de": "{art_4} Art. 4 {art_4/para_AmtssprachedesKantonsistdasFranzösische.} Amtssprache des Kantons ist das Französische. {tit_1/lvl_u5} Aufgaben von Staat und Gemeinden",
+    "fr": "{art_4} Art. 4 {art_4/para_Lalangueofficielleducantonestlefrançais.} La langue officielle du canton est le français. {tit_1/lvl_u5} Tâches de l’État et des communes",
+    "it": "{art_4} Art. 4 {art_4/para} La lingua ufficiale del Cantone è il francese. {tit_1/lvl_u5} Compiti dello Stato e dei Comuni"
+   },
+   "item": 56,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 538 nodes; art_4 present)",
+    "fr": "(top level: 860 nodes; art_4 present)",
+    "it": "(top level: 600 nodes; art_4 present)"
+   },
+   "sr": "131.233",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1962_1364_1409_1420",
+   "class": "repealed_live",
+   "des": "4",
+   "dst": "de",
+   "eid": "art_24/para_4",
+   "excerpts": {
+    "de": "{art_24} Art. 24Verhalten bei Bahnübergängen und Schranken (Art. 28, 32 Abs. 1 SVG) {art_24/para_1} 1 …[FN: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wi] {art_24/para_2} 2 Beim Überqueren von Bahnübergängen ist jede Verzögerung zu vermeiden; Fahrzeuge mit Reifen oder Raupen aus Metall sowie Tierfuhrwerke und Reiter dürfen den Übergang nur im Schritttempo überqueren.[FN: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft] {art_24",
+    "fr": "{art_24} Art. 24Règles à observer aux passages à niveau et devant les barrières (art. 28 et 32, al. 1, LCR) {art_24/para_1} 1 …[FN: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet a] {art_24/para_2} 2 Celui qui franchit un passage à niveau doit éviter de s’attarder; toutefois, les véhicules munis de bandages ou de chenilles métalliques ainsi que les voitures à traction animale et les cavaliers ne traverseront qu’à l’allure du pas.[FN: Nouv",
+    "it": "{art_24} Art. 24Comportamento ai passaggi a livello e alle barriere (art. 28 e 32 cpv. 1 LCStr) {art_24/para_1} 1 …[FN: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effe] {art_24/para_2} 2 I passaggi a livello devono essere attraversati senza indugiare; i veicoli con ruote o cingoli metallici, i veicoli a trazione animale e i cavalieri devono, però, attraversarli a passo d’uomo.[FN: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, i]"
+   },
+   "item": 57,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1† para_2 para_3 para_4",
+    "fr": "para_1† para_2 para_3 para_4†",
+    "it": "para_1† para_2 para_3 para_4"
+   },
+   "sr": "741.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_139/para_2",
+   "excerpts": {
+    "de": "{art_139} Art. 139 {art_139/para_1} 1.Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. {art_139/para_2} 2.…[FN: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über] {art_139/para_3} 3. {art_139/para_3/listintro} Der Dieb wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft, wenn",
+    "fr": "{art_139} Art. 139[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_139/para_1} 1.Quiconque, pour se procurer ou procurer à un tiers un enrichissement illégitime, soustrait une chose mobilière appartenant à autrui dans le but de se l’approprier est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. {art_139/para_2} 2.Abrogé {art_139/para_3} 3. {art_139/para_3/listintro} Le vol est puni d’une pei",
+    "it": "{art_139} Art. 139 {art_139/para_1} 1.Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. {art_139/para_2} 2.… [FN: Abrogato dalla cifra I n. 1 della LF del 17 dic. 2021 su] {art_139/para_3} 3. {art_139/para_3/listintro} Il colpevole è punito con una pena detentiva da sei mesi a dieci anni se: {art_13"
+   },
+   "item": 58,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para_1 para_2† para_3 para_4"
+   },
+   "sr": "311.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_687",
+   "class": "repealed_live",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_25/para_2/lbl_b",
+   "excerpts": {
+    "de": "{art_25/para_2} 2 {art_25/para_2/listintro} Der Plangenehmigungsentscheid enthält insbesondere: {art_25/para_2/lbl_a} a. die Entscheide über die Begehren aus Anhörungen und Einsprachen; {art_25/para_2/lbl_b} b.[FN: Aufgehoben durch Ziff. I 1 der V vom 19. Aug. 2020 über] … {art_25/para_2/lbl_c} c. Bedingungen und Auflagen,insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerin",
+    "fr": "{art_25/para_2} 2 {art_25/para_2/listintro} La décision portant sur l’approbation des plans contient notamment: {art_25/para_2/lbl_a} a. les décisions concernant les consultations et les oppositions; {art_25/para_2/lbl_b} b.[FN: Abrogée par le ch. I 1 de l’O du 19 août 2020 portant ad] … {art_25/para_2/lbl_c} c. les conditions et les charges, relatives notamment à la conception technique, aux mesures visant à protéger la santé des travailleurs et",
+    "it": "{art_25/para_2} 2 {art_25/para_2/listintro} La decisione di approvazione dei piani contiene segnatamente: {art_25/para_2/lbl_a} a. le decisioni sulle richieste risultanti da consultazioni e opposizioni; {art_25/para_2/lbl_b} b. le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7–10 LEspr[FN: RS 711]; {art_25/para_2/"
+   },
+   "item": 59,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "fr": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d† lbl_e"
+   },
+   "sr": "142.316",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_183",
+   "class": "repealed_live",
+   "des": "Art. 32",
+   "dst": "de",
+   "eid": "art_32",
+   "excerpts": {
+    "de": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wir] {art_32/para_2} 2 und 3 …[FN: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wi]",
+    "fr": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au] {art_32/para_2_3} 2 et 3 …[FN: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet]",
+    "it": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effet] {art_32/para_2_3} 2 e 3 …[FN: Abrogati dalla cifra I dell’O del 18 ott. 2006, con effe]"
+   },
+   "item": 60,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 243 nodes; art_32 present)",
+    "fr": "(top level: 243 nodes; art_32 present)",
+    "it": "(top level: 243 nodes; art_32 present)"
+   },
+   "sr": "232.121",
+   "src": "fr"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "tierb_figures_b1",
+ "votes": [
+  {
+   "item": 1,
+   "vote": "artefact",
+   "why": "'Fr. 1.15' vs '1 fr. 15' vs '1.15 fr.': same amount, extractor split decimal."
+  },
+  {
+   "item": 2,
+   "vote": "artefact",
+   "why": "'fünf'/'5'/'cinque': same figure, word vs digit."
+  },
+  {
+   "item": 3,
+   "vote": "artefact",
+   "why": "'drei'/'3'/'tre' years: same figure, word vs digit."
+  },
+  {
+   "item": 4,
+   "vote": "artefact",
+   "why": "'2 Wochen' vs 'deux semaines' vs 'due settimane': word vs digit."
+  },
+  {
+   "item": 5,
+   "vote": "artefact",
+   "why": "'siebten'/'7e'/'settimo': ordinal word vs digit."
+  },
+  {
+   "item": 6,
+   "vote": "artefact",
+   "why": "18 Volumenprozent = 18 % = 18 per cento; same figure."
+  },
+  {
+   "item": 7,
+   "vote": "artefact",
+   "why": "'drei'/'3'/'tre' years: word vs digit."
+  },
+  {
+   "item": 8,
+   "vote": "artefact",
+   "why": "Contingent no. 14.2 in all languages; it extractor split decimal."
+  },
+  {
+   "item": 9,
+   "vote": "real",
+   "why": "DE/IT cite Artikel 3a; FR cites art. 2, al. 6: different cited article."
+  },
+  {
+   "item": 10,
+   "vote": "artefact",
+   "why": "Annex XIII ch. 1.1.1 to 1.1.3 in all languages; range extracted differently."
+  },
+  {
+   "item": 11,
+   "vote": "artefact",
+   "why": "9 and 11 hours (neun/neuf/nove, elf/onze/11) identical; word vs digit."
+  },
+  {
+   "item": 12,
+   "vote": "artefact",
+   "why": "'zehn Jahre'/'10 ans'/'dieci anni': same figure."
+  },
+  {
+   "item": 13,
+   "vote": "artefact",
+   "why": "'drei'/'3'/'tre' years: word vs digit."
+  },
+  {
+   "item": 14,
+   "vote": "artefact",
+   "why": "'einen Tag' vs '1 giorno': same figure; arts 7 and 8 in all."
+  },
+  {
+   "item": 15,
+   "vote": "artefact",
+   "why": "30 Jahre/trente ans/trent'anni: word vs digit."
+  },
+  {
+   "item": 16,
+   "vote": "legit",
+   "why": "DE '3–12 Monaten' vs FR/IT '4th to 12th month': same range phrased differently."
+  },
+  {
+   "item": 17,
+   "vote": "artefact",
+   "why": "4 Tage/4 jours/quattro giorni: word vs digit."
+  },
+  {
+   "item": 18,
+   "vote": "artefact",
+   "why": "1 Stunde/1 heure/un'ora: same figure."
+  },
+  {
+   "item": 19,
+   "vote": "artefact",
+   "why": "fünf/5/cinque Tage; 30 and 60 days identical."
+  },
+  {
+   "item": 20,
+   "vote": "artefact",
+   "why": "8 Aren/ares/are, 5 Tiere, 20 Prozent: all identical, word vs digit."
+  },
+  {
+   "item": 21,
+   "vote": "artefact",
+   "why": "'fünf'/'5'/'cinque' years: word vs digit."
+  },
+  {
+   "item": 22,
+   "vote": "artefact",
+   "why": "1 year and 10 years in all languages; it/fr word vs digit only."
+  },
+  {
+   "item": 23,
+   "vote": "real",
+   "why": "DE/IT date the Protocol 8 Dec 2005; FR names it without the date."
+  },
+  {
+   "item": 24,
+   "vote": "cannot",
+   "why": "FR has extra '2 cours' intro; DE/IT excerpt truncated, table flattened; undecidable."
+  },
+  {
+   "item": 25,
+   "vote": "artefact",
+   "why": "'fünf'/'5'/'cinque' years: word vs digit."
+  },
+  {
+   "item": 26,
+   "vote": "artefact",
+   "why": "30 days in all; FR omits the repeated '30-Tage-Horizont' label only."
+  },
+  {
+   "item": 27,
+   "vote": "artefact",
+   "why": "7 days and 3 weeks in all languages; word vs digit."
+  },
+  {
+   "item": 28,
+   "vote": "artefact",
+   "why": "'einer'/'1'/'un' representative: article vs digit."
+  },
+  {
+   "item": 29,
+   "vote": "artefact",
+   "why": "fünf/5/cinque years: word vs digit."
+  },
+  {
+   "item": 30,
+   "vote": "artefact",
+   "why": "Title 6, chapter 2 in all; ordinal/roman/word notation differs."
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "batch": 2,
+ "class": "missing",
+ "items": [
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "2",
+   "dst": "it",
+   "eid": "art_66/para_2",
+   "excerpts": {
+    "de": "{art_66} Art. 66Grundsätze der Abrechnung und Abwicklung (Art. 82 FinfraG) {art_66/para_1} 1 Das Zahlungssystem gewährleistet eine sachgerechte und rechtskonforme Abrechnung und Abwicklung von Zahlungsverpflichtungen. {art_66/para_2} 2 {art_66/para_2/listintro} Es legt den Zeitpunkt fest, ab dem: {art_66/para_2/lbl_a} a. eine Weisung für eine Zahlung nicht mehr abgeändert oder widerrufen werden kann; {art_66/para_2/lbl_b} b. eine Zahlung abgewick",
+    "fr": "{art_66} Art. 66Principes de la compensation et du règlement (art. 82 LIMF) {art_66/para_1} 1 Le système de paiement garantit la compensation et le règlement appropriés et conformes au droit des obligations de paiement. {art_66/para_2} 2 {art_66/para_2/listintro} Il fixe le moment à partir duquel: {art_66/para_2/lbl_a} a. un ordre de paiement ne peut plus être modifié ou révoqué; {art_66/para_2/lbl_b} b. un paiement est réglé. {art_66/para_3} 3 {",
+    "it": "{art_66} Art. 66Principi di compensazione e regolamento (art. 82 LInFi) {art_66/para_1} 1 Il sistema di pagamento garantisce una compensazione e un regolamento corretti e conformi alla legge delle obbligazioni di pagamento. {art_66/para_1/listintro} 2 Esso stabilisce il momento a partire dal quale: {art_66/para_1/lbl_a} a. un ordine di pagamento non può più essere modificato o revocato; {art_66/para_1/lbl_b} b. un pagamento è regolato. {art_66/pa"
+   },
+   "item": 31,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para_1 para_3 para_4"
+   },
+   "sr": "958.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1972_931_941_1102",
+   "class": "missing",
+   "des": "9e",
+   "dst": "de",
+   "eid": "art_1/para/lbl_9_e",
+   "excerpts": {
+    "de": "{art_1/para} {art_1/para/listintro} Das Gebiet der Eidgenossenschaft zerfällt in folgende Schätzungskreise: {art_1/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über di] Kreis: Kanton Genf und die folgenden Bezirke des Kantons Waadt: Nyon, Morges, Lausanne, Ouest lausannois; {art_1/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über di] Kreis: die folgenden Bezirke des Kantons Waadt: Jura-Nord vaudois, G",
+    "fr": "{art_1/para} {art_1/para/listintro} Le territoire de la Confédération comprend les arrondissements d’estimation suivants: {art_1/para/lbl_1_r} 1er arrondissement:[FN: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020] le canton de Genève et les districts suivants du canton de Vaud: Nyon, Morges, Lausanne, Ouest lausannois; {art_1/para/lbl_2_e} 2e arrondissement:[FN: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020] les districts suiv",
+    "it": "{art_1/para} {art_1/para/listintro} Il territorio della Confederazione è suddiviso nei seguenti circondari di stima: {art_1/para/lbl_1} 1° circondario:[FN: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che] il Cantone di Ginevra e i seguenti distretti del Cantone di Vaud: Nyon, Morges, Losanna, Ouest lausannois; {art_1/para/lbl_2} 2° circondario:[FN: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che] i seguenti distretti del Cantone"
+   },
+   "item": 32,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_11 lbl_12 lbl_13",
+    "fr": "lbl_1_r lbl_2_e lbl_3_e lbl_4_e lbl_5_e lbl_6_e lbl_7_e lbl_8_e lbl_9_e lbl_10_e lbl_11_e lbl_12_e lbl_13_e",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_11 lbl_12 lbl_13"
+   },
+   "sr": "711.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_4_04/para/lbl_2",
+   "excerpts": {
+    "de": "{art_4_04/para} {art_4_04/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] Sind dringende Gründe für die Annahme vorhanden, dass ein Hochrheinpatent entzogen (§ 4.03) oder sein Ruhen angeordnet (§ 4.02 Nr. 1 Bst. a) wird, so können die Schweizerischen Rheinhäfen die vorläufige Sicherstellung des Hochrheinpatentes anordnen. {art_4_04/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] Ein vo",
+    "fr": "(anchor art_4_04/para not found in this language)",
+    "it": "{art_4_04/para} {art_4_04/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] In caso di seria presunzione del ritiro (art. 4.03) d’una patente per il Reno superiore o della sospensione della sua validità (art. 4.02 n. 1 lett. a), i Porti Renani Svizzeri possono ordinare la confisca provvisoria della patente. {art_4_04/para/lbl_2} 2.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] Una patente per il Reno"
+   },
+   "item": 33,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4"
+   },
+   "sr": "747.224.221",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2007_281",
+   "class": "missing",
+   "des": "b.",
+   "dst": "de",
+   "eid": "art_34_b/para_1/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_34_b/para_1 not found in this language)",
+    "fr": "{art_34_b/para_1} 1 {art_34_b/para_1/listintro} SOAS contient les données: {art_34_b/para_1/lbl_a} a. visées à l’art. 27 qui concernent les donneurs; {art_34_b/para_1/lbl_b} b. visées à l’art. 7 qui concernent les personnes inscrites sur la liste d’attente; {art_34_b/para_1/lbl_c} c. générées pendant la procédure d’attribution par les services impliqués dans l’optique d’une décision d’attribution; {art_34_b/para_1/lbl_d} d. des personnes admises ",
+    "it": "(anchor art_34_b/para_1 not found in this language)"
+   },
+   "item": 34,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "it": ""
+   },
+   "sr": "810.212.4",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "missing",
+   "des": "Art. 33−35",
+   "dst": "it",
+   "eid": "art_3335",
+   "excerpts": {
+    "de": "{art_3335} Art. 33−35[FN: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirku] {chap_4} 4. Kapitel: Pachtzins[FN: Ursprünglich vor Art. 36.] {chap_4/sec_1} 1. Abschnitt: Grundsätze[FN: Ursprünglich vor Art. 36.]",
+    "fr": "(anchor art_3335 not found in this language)",
+    "it": "(anchor art_3335 not found in this language)"
+   },
+   "item": 35,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 260 nodes; art_3335 present)",
+    "fr": "(top level: 260 nodes; art_3335 absent)",
+    "it": "(top level: 260 nodes; art_3335 absent)"
+   },
+   "sr": "221.213.2",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "5.",
+   "dst": "it",
+   "eid": "art_3_05/para_5",
+   "excerpts": {
+    "de": "{art_3_05} § 3.05Befreiungen und Erleichterungen {art_3_05/para} {art_3_05/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] Wer eine berufsbezogene Abschlussprüfung bestanden hat, kann von dem Teil der Prüfung befreit werden, der sich auf diejenigen Kenntnisse und Fertigkeiten bezieht, die Gegenstand einer von den Schweizerischen Rheinhäfen als gleichwertig anerkannten Prüfung waren. {art_3_05/para/lbl_2} 2. Wer ein ",
+    "fr": "{art_3_05} Art. 3.05Dispenses et extensions {art_3_05/para_1} 1.Le candidat qui a réussi l’examen final d’une formation professionnelle peut être dispensé de la partie de l’examen portant sur les connaissances et aptitudes qui ont fait l’objet d’un examen reconnu comme équivalent par les Ports Rhénans Suisses.[FN: Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov] {art_3_05/para_2} 2.Le titulaire d’un certificat de conduite visé à l’art",
+    "it": "{art_3_05} Art. 3.05Dispense e agevolazioni {art_3_05/para} {art_3_05/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] Chi ha superato un esame finale professionale può essere dispensato dall’esame su conoscenze e capacità che sono state oggetto di un esame riconosciuto come equivalente dai Porti Renani Svizzeri. {art_3_05/para/lbl_2} 2. Il titolare di un certificato di capacità nautica ai sensi dell’articolo 1.03 nu"
+   },
+   "item": 36,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4 para_5",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "1.",
+   "dst": "fr",
+   "eid": "art_3_06/para/lbl_1",
+   "excerpts": {
+    "de": "{art_3_06/para} {art_3_06/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] Hat der Bewerber die Prüfung bestanden, erteilen ihm die Schweizerischen Rheinhäfen das entsprechende Hochrheinpatent nach dem Muster der Anlage A. {art_3_06/para/lbl_2} 2. Auflagen nach § 3.03 Nummer 1 oder Beschränkungen nach den §§ 1.03 Nummer 2 und 5.02 Nummer 3 sind einzutragen. {art_3_06/para/lbl_3} 3.[FN: Fassung gemäss Ziff. I 10 der V",
+    "fr": "(anchor art_3_06/para not found in this language)",
+    "it": "{art_3_06/para} {art_3_06/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] Se il candidato ha superato l’esame, i Porti Renani Svizzeri gli rilasciano la corrispondente patente per il Reno superiore secondo il modulo dell’allegato A. {art_3_06/para/lbl_2} 2. Le condizioni speciali dell’articolo 3.03 numero 1 o le limitazioni di cui agli articoli 1.03 numero 2 e 5.02 numero 3 devono essere riportate sulla patente. {ar"
+   },
+   "item": 37,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2007_534",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "art_11_b/para_1/lbl_a",
+   "excerpts": {
+    "de": "{art_11_b/para_1} 1 {art_11_b/para_1/listintro} Ein Revisionsunternehmen ist zur Prüfung nach den Finanzmarktgesetzen ausreichend organisiert (Art. 9a Abs. 1 Bst. b RAG), wenn es: {art_11_b/para_1/lbl_a} a. über mindestens zwei zugelassene leitende Prüferinnen oder leitende Prüfer für den Aufsichtsbereich nach Artikel 11a verfügt, für den die Zulassung erteilt wird; {art_11_b/para_1/lbl_b} b. spätestens drei Jahre nach Zulassungserteilung über mi",
+    "fr": "(anchor art_11_b/para_1 not found in this language)",
+    "it": "{art_11_b/para_1} 1 {art_11_b/para_1/listintro} Un’impresa di revisione è organizzata in modo sufficiente per eseguire verifiche conformemente alle leggi sui mercati finanziari (art. 9a cpv. 1 lett. b LSR) se: {art_11_b/para_1/lbl_a} a. dispone di almeno due auditor responsabili abilitati per l’ambito di vigilanza secondo l’articolo 11a per il quale è rilasciata l’abilitazione; {art_11_b/para_1/lbl_b} b. al più tardi tre anni dopo il rilascio del"
+   },
+   "item": 38,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "221.302.3",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "chap_8/lvl_VII/lvl_3/lvl_a",
+   "excerpts": {
+    "de": "(anchor chap_8/lvl_VII/lvl_3 not found in this language)",
+    "fr": "(anchor chap_8/lvl_VII/lvl_3 not found in this language)",
+    "it": "{chap_8/lvl_VII/lvl_3} 3. Rilascio, rinnovo, revoca e pubblicazione"
+   },
+   "item": 39,
+   "kind": "level",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "",
+    "it": "lvl_a lvl_b lvl_c"
+   },
+   "sr": "941.311",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1951_671_669_691",
+   "class": "missing",
+   "des": "1",
+   "dst": "fr",
+   "eid": "art_5/para_1",
+   "excerpts": {
+    "de": "{art_5} Art. 5[FN: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bunde] {art_5/para_1} 1 Alle Pläne und Berechnungen zur Erstellung der festen Anlagen und Das Plangenehmigungsverfahren für Bauten und Anlagen, die ganz oder überwiegend dem Betrieb einer Trolleybuslinie dienen (Trolleybusanlagen), sowie jenes für Bauten und Anlagen Dritter (Nebenanlagen) richten sich sinngemäss nach den Bestimmungen des Eisenbahngesetzes vom 20. Dezember 19",
+    "fr": "{art_5} Art. 5[FN: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 rel] {art_5/para} Les dispositions de la loi fédérale du 20 décembre 1957 sur les chemins de fer[FN: RS 742.101] et de l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires[FN: RS 742.142.1] s’appliquent par analogie à la procédure d’approbation des plans des constructions et installations servant exclusivement ou principale",
+    "it": "{art_5} Art. 5[FN: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relati] {art_5/para} Le disposizioni della legge federale del 20 dicembre 1957[FN: RS 742.101] sulle ferrovie e dell’ordinanza del 2 febbraio 2000[FN: RS 742.142.1] sulla procedura d’approvazione dei piani di impianti ferroviari si applicano per analogia alla procedura di approvazione dei piani per le costruzioni e gli impianti destinati esclusivamente o prevalentemente all’e"
+   },
+   "item": 40,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1",
+    "fr": "para",
+    "it": "para"
+   },
+   "sr": "744.211",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "1.",
+   "dst": "fr",
+   "eid": "art_4_02/para/lbl_1",
+   "excerpts": {
+    "de": "{art_4_02/para} {art_4_02/para/lbl_1} 1. {art_4_02/para/lbl_1/listintro} Die Gültigkeit des Hochrheinpatentes ruht: {art_4_02/para/lbl_1/lbl_a} a. auf Anordnung der Schweizerischen Rheinhäfen für die Dauer der Befristung. Sie können eine solche Anordnung befristet erlassen, wenn die Voraussetzungen für einen Entzug noch nicht vorliegen, aber Zweifel an der Eignung des Hochrheinpatentinhabers bestehen. Werden diese Zweifel vor Ablauf der Anordnung",
+    "fr": "(anchor art_4_02/para not found in this language)",
+    "it": "{art_4_02/para} {art_4_02/para/lbl_1} 1. {art_4_02/para/lbl_1/listintro} La validità della patente per il Reno superiore è sospesa: {art_4_02/para/lbl_1/lbl_a} a. su disposizione dei Porti Renani Svizzeri per la durata del termine di sospensione. Essi possono emanare una simile disposizione per un periodo limitato qualora non siano date le condizioni per un ritiro della patente, ma sussistano dubbi sull’idoneità del titolare di una patente per il"
+   },
+   "item": 41,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2",
+    "fr": "",
+    "it": "lbl_1 lbl_2"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2011_731",
+   "class": "missing",
+   "des": "4.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_b/lbl_4",
+   "excerpts": {
+    "de": "{art_4/para/lbl_b} b. {art_4/para/lbl_b/listintro} warten und reparieren von Antriebsbauteilen und Schaltkomponenten: {art_4/para/lbl_b/lbl_1} 1. Kettenantriebe und Kettenschaltungen prüfen und instand halten, {art_4/para/lbl_b/lbl_2} 2. Nabengetriebe prüfen und instand halten, {art_4/para/lbl_b/lbl_3} 3. Kupplungen prüfen und instand setzen, {art_4/para/lbl_b/lbl_4} 4. Getriebe prüfen und instand halten, {art_4/para/lbl_b/lbl_5} 5. Stufenlose An",
+    "fr": "(anchor art_4/para/lbl_b not found in this language)",
+    "it": "{art_4/para/lbl_b} b. {art_4/para/lbl_b/listintro} manutenzione e riparazione di componenti di azionamento e di cambio: {art_4/para/lbl_b/lbl_1} 1. esaminare e tenere in buono stato catene di trasmissione e cambi a catena, {art_4/para/lbl_b/lbl_2} 2. esaminare e tenere in buono stato cambi a mozzo, {art_4/para/lbl_b/lbl_3} 3. esaminare e riparare frizioni, {art_4/para/lbl_b/lbl_4} 4. esaminare e tenere in buono stato sistemi di cambio, {art_4/par"
+   },
+   "item": 42,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5"
+   },
+   "sr": "412.101.221.71",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "3.",
+   "dst": "fr",
+   "eid": "art_3_06/para/lbl_3",
+   "excerpts": {
+    "de": "{art_3_06/para} {art_3_06/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] Hat der Bewerber die Prüfung bestanden, erteilen ihm die Schweizerischen Rheinhäfen das entsprechende Hochrheinpatent nach dem Muster der Anlage A. {art_3_06/para/lbl_2} 2. Auflagen nach § 3.03 Nummer 1 oder Beschränkungen nach den §§ 1.03 Nummer 2 und 5.02 Nummer 3 sind einzutragen. {art_3_06/para/lbl_3} 3.[FN: Fassung gemäss Ziff. I 10 der V",
+    "fr": "(anchor art_3_06/para not found in this language)",
+    "it": "{art_3_06/para} {art_3_06/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] Se il candidato ha superato l’esame, i Porti Renani Svizzeri gli rilasciano la corrispondente patente per il Reno superiore secondo il modulo dell’allegato A. {art_3_06/para/lbl_2} 2. Le condizioni speciali dell’articolo 3.03 numero 1 o le limitazioni di cui agli articoli 1.03 numero 2 e 5.02 numero 3 devono essere riportate sulla patente. {ar"
+   },
+   "item": 43,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "d.",
+   "dst": "it",
+   "eid": "art_2_04/para_1/lbl_d",
+   "excerpts": {
+    "de": "(anchor art_2_04/para_1 not found in this language)",
+    "fr": "{art_2_04/para_1} 1. {art_2_04/para_1/listintro} Le candidat à la patente de l’administration pour le Rhin supérieur doit: {art_2_04/para_1/lbl_a} a. être âgé de 21 ans au moins; {art_2_04/para_1/lbl_b} b. appartenir à une autorité de police ou de douane, à une autre autorité ou à un service d’incendie suisse agréé; {art_2_04/para_1/lbl_c} c.[FN: Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov] être physiquement et psychiquement en me",
+    "it": "(anchor art_2_04/para_1 not found in this language)"
+   },
+   "item": 44,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f",
+    "it": ""
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2006_150",
+   "class": "missing",
+   "des": "f.",
+   "dst": "it",
+   "eid": "art_13/para_1/lbl_f",
+   "excerpts": {
+    "de": "{art_13/para_1} 1 {art_13/para_1/listintro} Der militärische Schiffsführerausweis wird für folgende Kategorien ausgestellt: {art_13/para_1/lbl_a} a. Kategorie I: Schiffe mit Aussenbordmotoren; {art_13/para_1/lbl_b} b. Kategorie II: Schiffe bis 15 m Länge mit eingebauten Motoren; {art_13/para_1/lbl_c} c. Kategorie III: Schiffe über 15 m Länge mit eingebauten Motoren; {art_13/para_1/lbl_d} d. Kategorie IV: Geniefähren; {art_13/para_1/lbl_e} e. Kate",
+    "fr": "{art_13/para_1} 1 {art_13/para_1/listintro} Le permis de conduire militaire pour conducteurs de bateaux est délivré pour les catégories suivantes:[FN: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en] {art_13/para_1/lbl_a} a. Catégorie I: Bateaux avec moteur hors-bord; {art_13/para_1/lbl_b} b. Catégorie II: Bateaux d’une longueur ne dépassant pas 15 m dont le moteur est installé dans un compartiment pour machines; {art_13/para_1/lbl_c} ",
+    "it": "{art_13/para_1} 1 La licenza di condurre natanti militare è rilasciata per le seguenti categorie:a. categoria I:natanti con motori fuoribordo;b. categoria II:natanti fino a una lunghezza massima di 15 metri con motori entrobordo;c. categoria III:natanti di una lunghezza superiore a 15 metri con motori entrobordo;d. categoria IV:chiatte da traghetto del genio;e. categoria V:natanti di costruzione particolare.f.[FN: Abrogata dal n. I dell’O del 13 "
+   },
+   "item": 45,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f†",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f†",
+    "it": ""
+   },
+   "sr": "510.755",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "2.",
+   "dst": "de",
+   "eid": "art_3_02/para_2",
+   "excerpts": {
+    "de": "{art_3_02} § 3.02Antrag {art_3_02/para} {art_3_02/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] {art_3_02/para/lbl_1/listintro} Wer ein Hochrheinpatent erwerben oder erweitern will, hat einen Antrag auf Zulassung zur Prüfung und Erteilung des Hochrheinpatentes mit folgenden Angaben an die Schweizerischen Rheinhäfen zu richten: {art_3_02/para/lbl_1/lbl_a} a. Vor- und Familiennamen, Geburtstag, Geburtsort und Anschr",
+    "fr": "{art_3_02} Art. 3.02Demande {art_3_02/para_1} 1. {art_3_02/para_1/listintro} Le candidat à une patente du Rhin supérieur ou à une extension de la patente du Rhin supérieur doit adresser aux Ports Rhénans Suisses une demande d’admission à l’examen et de délivrance de la patente du Rhin supérieur comprenant les indications suivantes: {art_3_02/para_1/lbl_a} a. nom et prénom(s), date de naissance, lieu de naissance, adresse; {art_3_02/para_1/lbl_b} ",
+    "it": "{art_3_02} Art. 3.02Domanda {art_3_02/para} {art_3_02/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] {art_3_02/para/lbl_1/listintro} Chi intende ottenere o estendere una patente per il Reno superiore deve presentare ai Porti Renani Svizzeri una domanda di ammissione all’esame e per il rilascio della patente per il Reno superiore, contenente le seguenti indicazioni: {art_3_02/para/lbl_1/lbl_a} a. nome(i) e cognome(i"
+   },
+   "item": 46,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4 para_5",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "missing",
+   "des": "3",
+   "dst": "it",
+   "eid": "art_1/para_3",
+   "excerpts": {
+    "de": "{art_1} Art. 1Geltungsbereich {art_1/para_1} 1 {art_1/para_1/listintro} Diese Verordnung gilt, soweit nicht das Übereinkommen von Montreal anwendbar ist, für jede Inlandbeförderung und internationale Beförderung von Reisenden, Reisegepäck oder Gütern, die durch Luftfahrzeuge ausgeführt wird: {art_1/para_1/lbl_a} a. gegen Entgelt; {art_1/para_1/lbl_b} b. unentgeltlich von einem Luftfahrtunternehmen mit einer Betriebsbewilligung. {art_1/para_2} 2 A",
+    "fr": "{art_1} Art. 1Champ d’application {art_1/para_1} 1 {art_1/para_1/listintro} Pour autant que la Convention de Montréal ne soit pas applicable, la présente ordonnance s’applique à tout transport interne ou international de personnes, de bagages ou de marchandises effectué par aéronef: {art_1/para_1/lbl_a} a. contre rémunération; {art_1/para_1/lbl_b} b. gratuitement par une entreprise de transport aérien titulaire d’une autorisation d’exploitation. ",
+    "it": "{art_1} Art. 1Campo d’applicazione {art_1/para_1} 1 {art_1/para_1/listintro} Sempre che non si applichi la Convenzione di Montreal, la presente ordinanza si applica ad ogni trasporto interno o internazionale di persone, bagagli o merci effettuato con aeromobile: {art_1/para_1/lbl_a} a. a titolo oneroso; {art_1/para_1/lbl_b} b. a titolo gratuito da un’impresa di trasporto aereo titolare di un’autorizzazione di esercizio. {art_1/para_1/lbl_tab} [ta"
+   },
+   "item": 47,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_3 para_4",
+    "it": "para_1 para_4"
+   },
+   "sr": "748.411",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "f.",
+   "dst": "it",
+   "eid": "art_2_04/para_1/lbl_f",
+   "excerpts": {
+    "de": "(anchor art_2_04/para_1 not found in this language)",
+    "fr": "{art_2_04/para_1} 1. {art_2_04/para_1/listintro} Le candidat à la patente de l’administration pour le Rhin supérieur doit: {art_2_04/para_1/lbl_a} a. être âgé de 21 ans au moins; {art_2_04/para_1/lbl_b} b. appartenir à une autorité de police ou de douane, à une autre autorité ou à un service d’incendie suisse agréé; {art_2_04/para_1/lbl_c} c.[FN: Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov] être physiquement et psychiquement en me",
+    "it": "(anchor art_2_04/para_1 not found in this language)"
+   },
+   "item": 48,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f",
+    "it": ""
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2011_731",
+   "class": "missing",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_f/lbl_2",
+   "excerpts": {
+    "de": "{art_4/para/lbl_f} f. {art_4/para/lbl_f/listintro} umsetzen und gestalten von Kundenwünschen, betriebsinternen Arbeitsabläufen und Massnahmen zum Umweltschutz: {art_4/para/lbl_f/lbl_1} 1. Kommunikationsmittel für den Kundenkontakt sowie für externe und interne Kommunikationsprozesse einsetzen, {art_4/para/lbl_f/lbl_2} 2. Wartungs- und Reparaturinformationen auf Deutsch und Englisch suchen, interpretieren und einsetzen, {art_4/para/lbl_f/lbl_3} 3.",
+    "fr": "(anchor art_4/para/lbl_f not found in this language)",
+    "it": "{art_4/para/lbl_f} f. {art_4/para/lbl_f/listintro} realizzazione dei desideri dei clienti, gestione dei processi aziendali e delle misure di protezione dell’ambiente: {art_4/para/lbl_f/lbl_1} 1. usare i mezzi di comunicazione per il contatto con i clienti nonché per i processi di comunicazione interni ed esterni, {art_4/para/lbl_f/lbl_2} 2. ricercare, interpretare e impiegare le informazioni per la manutenzione e la riparazione in tedesco e in in"
+   },
+   "item": 49,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6"
+   },
+   "sr": "412.101.221.71",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2005_105",
+   "class": "missing",
+   "des": "b.",
+   "dst": "fr",
+   "eid": "art_6/para_1/lbl_b",
+   "excerpts": {
+    "de": "{art_6/para_1} 1 {art_6/para_1/listintro} Das BAG prüft, ob: {art_6/para_1/lbl_a} a. die Unterlagen vollständig sind; {art_6/para_1/lbl_b} b. die Bewilligungsvoraussetzungen nach dem StFG erfüllt sind. {art_6/para_2} 2 Es kann von der Projektleitung zusätzliche Unterlagen verlangen.",
+    "fr": "{art_6/para_1} 1 L’OFSP vérifie:a. que le dossier fourni est complet;b. que les conditions d’autorisation fixées par la LRCS sont remplies. {art_6/para_2} 2 Il peut demander à la direction du projet de lui fournir des documents supplémentaires.",
+    "it": "{art_6/para_1} 1 {art_6/para_1/listintro} L’UFSP[FN: Nuova espressione giusta il n. I dell’O del 7 giu. 2024, in] esamina se: {art_6/para_1/lbl_a} a.la documentazione è completa; {art_6/para_1/lbl_b} b.le condizioni fissate dalla LCel per il rilascio dell’autorizzazione sono adempiute. {art_6/para_2} 2 L’UFSP può chiedere documenti supplementari alla direzione di progetto."
+   },
+   "item": 50,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b",
+    "fr": "",
+    "it": "lbl_a lbl_b"
+   },
+   "sr": "810.311",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1965_236_240_236",
+   "class": "missing",
+   "des": "2.",
+   "dst": "de",
+   "eid": "art_5/para/lbl_2",
+   "excerpts": {
+    "de": "(anchor art_5/para not found in this language)",
+    "fr": "{art_5/para} {art_5/para/lbl_1} 1. Un bâtiment qui a subi des transformations intéressant les cales ou les dispositifs de clôture doit être présenté pour un nouvel examen à une autorité douanière compétente, dans les conditions prévues à l’art. 2. Le résultat de cet examen fait l’objet d’une attestation complémentaire, insérée au certificat et délivrée dans les mêmes conditions. Cette attestation sera portée à la connaissance de l’autorité qui a ",
+    "it": "(anchor art_5/para not found in this language)"
+   },
+   "item": 51,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_1 lbl_2",
+    "it": ""
+   },
+   "sr": "631.253.4",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "c.",
+   "dst": "fr",
+   "eid": "art_1_03/para/lbl_3/lbl_c",
+   "excerpts": {
+    "de": "{art_1_03/para/lbl_3} 3. {art_1_03/para/lbl_3/listintro} Zur Führung von Fahrzeugen auf der Strecke zwischen dem unteren Vorhafen der Schleuse Birsfelden und der Strassenbrücke Rheinfelden genügt: {art_1_03/para/lbl_3/lbl_a} a. ein gültiges Befähigungszeugnis der Rheinuferstaaten oder Belgiens; {art_1_03/para/lbl_3/lbl_b} b. ein Schifferpatent nach den Artikeln 1 und 2 der Richtlinie 91/672/EWG des Rates vom 16. Dezember 1991[FN: ABl. Nr. L 373 v",
+    "fr": "(anchor art_1_03/para/lbl_3 not found in this language)",
+    "it": "{art_1_03/para/lbl_3} 3. {art_1_03/para/lbl_3/listintro} Per condurre un naviglio tra l’avamporto della conca di Birsfelden ed il ponte-strada di Rheinfelden è sufficiente: {art_1_03/para/lbl_3/lbl_a} a. un certificato valido di conduzione d’uno Stato rivierasco del Reno o del Belgio, {art_1_03/para/lbl_3/lbl_b} b. un certificato di conduzione secondo gli articoli 1 e 2 della direttiva 91/672/CEE del 16 dicembre 1991[FN: GU L 373 del 31.12.1991, "
+   },
+   "item": 52,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_27_317_321_377",
+   "class": "missing",
+   "des": "2",
+   "dst": "it",
+   "eid": "art_1033/para_2",
+   "excerpts": {
+    "de": "{art_1033} Art. 1033[FN: Im französischen und italienischen Text besteht dieser A] {art_1033/para_1} 1 Der Inhaber kann gegen die Indossanten, den Aussteller und die anderen Wechselverpflichteten bei Verfall des Wechsels Rückgriff nehmen, wenn der Wechsel nicht bezahlt worden ist. {art_1033/para_2} 2 {art_1033/para_2/listintro} Das gleiche Recht steht dem Inhaber schon vor Verfall zu: {art_1033/para_2/lbl_1} 1. wenn die Annahme ganz oder teilweis",
+    "fr": "{art_1033} Art. 1033[FN: Dans le texte allemand, cet article compte deux alinéas.] {art_1033/para} {art_1033/para/listintro} Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autres obligés: à l’échéance: si le paiement n’a pas eu lieu; même avant l’échéance: {art_1033/para/lbl_1} 1. s’il y a eu refus, total ou partiel, d’acceptation; {art_1033/para/lbl_2} 2. dans les cas de faillite du tiré, accepteur ou non, de cessati",
+    "it": "{art_1033} Art. 1033[FN: Nel testo tedesco, questo art. ha due capoversi. Il cont] {art_1033/para} {art_1033/para/listintro} Il portatore può esercitare il regresso contro i giranti, il traente e gli altri obbligati: alla scadenza, se il pagamento non ha avuto luogo; anche prima della scadenza: {art_1033/para/lbl_1} 1. se l’accettazione sia stata rifiutata in tutto o in parte; {art_1033/para/lbl_2} 2. in caso di fallimento del trattario, abbia o "
+   },
+   "item": 53,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2",
+    "fr": "para",
+    "it": "para"
+   },
+   "sr": "220",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "",
+   "dst": "fr",
+   "eid": "art_3_03/para",
+   "excerpts": {
+    "de": "{art_3_03} § 3.03[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007]Zulassung {art_3_03/para} {art_3_03/para/lbl_1} 1. Zur Prüfung wird zugelassen, wer die Anforderungen nach den §§ 2.01, 2.02 oder 2.03, ausgenommen § 2.01 Nummer 2 Buchstabe c, § 2.02 Nummer 2 Buchstabe c oder § 2.03 Nummer 2 Buchstabe c sowie die Bedingungen nach § 3.02 erfüllt. Ergibt sich aus dem ärztlichen Zeugnis nur die eingeschränkte Tauglichkeit, ist die Zula",
+    "fr": "{art_3_03} Art. 3.03[FN: Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov]Admission {art_3_03/para_1} 1.Le candidat est autorisé à passer l’examen s’il remplit les exigences visées aux art. 2.01, 2.02 ou 2.03, à l’exception des ch. 2, let. c, ainsi que les conditions visées à l’art. 3.02. Si le certificat médical conclut à une aptitude restreinte, le candidat est néanmoins autorisé à passer l’examen. Dans ce cas, les Ports Rhénans Suis",
+    "it": "{art_3_03} Art. 3.03[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.]Ammissione {art_3_03/para} {art_3_03/para/lbl_1} 1. È ammesso all’esame chiunque soddisfi i requisiti di cui agli articoli 2.01, 2.02 o 2.03, esclusi gli articoli 2.01 numero 2 lettera c, 2.02 numero 2 lettera c o 2.03 numero 2 lettera c, nonché adempia le condizioni di cui all’articolo 3.02. Anche se il certificato medico attesta solo un’idoneità limitata, è comu"
+   },
+   "item": 54,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "missing",
+   "des": "15.",
+   "dst": "it",
+   "eid": "art_4/para/lbl_d/lbl_15",
+   "excerpts": {
+    "de": "{art_4/para/lbl_d} d. {art_4/para/lbl_d/listintro} Ausführen von Jungwaldpflege- und Pflanzarbeiten: {art_4/para/lbl_d/lbl_13} 13. Baumarten erkennen und waldbauliche Ansprüche bei der Pflege berücksichtigen, {art_4/para/lbl_d/lbl_14} 14. Verjüngungsarbeiten ausführen, {art_4/para/lbl_d/lbl_15} 15. Massnahmen der Jungwaldpflege ausführen. {sec_3} 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz",
+    "fr": "{art_4/para/lbl_d} d. {art_4/para/lbl_d/listintro} exécuter des travaux de soins aux jeunes peuplements et des plantations: {art_4/para/lbl_d/lbl_13} 13. identifier les essences et tenir compte des exigences sylvicoles, {art_4/para/lbl_d/lbl_14} 14. réaliser des travaux de plantation, {art_4/para/lbl_d/lbl_15} 15. réaliser des soins aux jeunes peuplements. {sec_3} Section 3 Sécurité au travail, protection de la santé et protection de l’environnem",
+    "it": "{art_4/para/lbl_d} d. {art_4/para/lbl_d/listintro} esecuzione di lavori di cura del bosco giovane e di piantagione: {art_4/para/lbl_d/lbl_1} 1. conoscere le specie arboree e considerare le esigenze selvicolturali, {art_4/para/lbl_d/lbl_2} 2. eseguire lavori di rinnovazione, {art_4/para/lbl_d/lbl_3} 3. eseguire interventi di cura del bosco giovane. {sec_3} Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente"
+   },
+   "item": 55,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_13 lbl_14 lbl_15",
+    "fr": "lbl_13 lbl_14 lbl_15",
+    "it": "lbl_1 lbl_2 lbl_3"
+   },
+   "sr": "412.101.221.87",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "art_3_02/para/lbl_2/lbl_a",
+   "excerpts": {
+    "de": "{art_3_02/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I der V des UVEK vom 20. Jan. 2004, in] {art_3_02/para/lbl_2/listintro} Dem Antrag sind beizufügen: {art_3_02/para/lbl_2/lbl_a} a. ein Licht- oder Passbild aus neuerer Zeit; {art_3_02/para/lbl_2/lbl_b} b.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] ein ärztliches Zeugnis nach Anlage B2, das nicht älter als drei Monate sein darf. Bestehen dennoch Zweifel an der Tauglichkeit, kön",
+    "fr": "(anchor art_3_02/para/lbl_2 not found in this language)",
+    "it": "{art_3_02/para/lbl_2} 2.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 20 gen. 200] {art_3_02/para/lbl_2/listintro} La domanda dev’essere corredata: {art_3_02/para/lbl_2/lbl_a} a. di una recente fotografia passaporto; {art_3_02/para/lbl_2/lbl_b} b.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] di un certificato medico come da allegato B2 rilasciato da non oltre tre mesi. Se permangono dubbi sull’idoneità fisica o psichica,"
+   },
+   "item": 56,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e"
+   },
+   "sr": "747.224.221",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_27_751_749_771",
+   "class": "missing",
+   "des": "1",
+   "dst": "it",
+   "eid": "art_4/para_1",
+   "excerpts": {
+    "de": "{art_4} Art. 4[FN: Im italienischen Text besteht dieser Art. aus einem einz] {art_4/para_1} 1 Die in das Konkursverzeichnis in der Reihenfolge ihres Eingangs einzutragenden Geschäfte sind fortlaufend zu nummerieren. Jedes Jahr ist mit der Nummerierung neu zu beginnen und das Verzeichnis am Ende jedes Jahres abzuschliessen. Die unerledigten Fälle aus dem Vorjahr sind im Verzeichnis des neuen Jahres summarisch vorzumerken. {art_4/para_2} 2 Das Verz",
+    "fr": "{art_4} Art. 4[FN: Dans le texte italien, cet article est disposé en un ali] {art_4/para_1} 1 L’office des faillites doit inscrire et numéroter selon l’ordre de leur arrivée les faillites à liquider et les commissions rogatoires dans le tableau des faillites. La numérotation doit être commencée à nouveau au début de chaque année. Les faillites non entièrement liquidées à la fin de l’année doivent être mentionnées sommairement au commencement de l",
+    "it": "{art_4} Art. 4[FN: Nel testo tedesco e francese l’ultimo per. costituisce u] {art_4/para} Le iscrizioni nell’elenco dei fallimenti si fanno in ordine cronologico, secondo la data della notifica all’ufficio, e vengono numerate progressivamente. La numerazione progressiva dovrà essere cominciata ogni anno. Alla fine d’ogni anno l’elenco è chiuso. I fallimenti non liquidati dell’anno precedente saranno indicati succintamente nell’elenco dell’anno su"
+   },
+   "item": 57,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2",
+    "fr": "para_1 para_2",
+    "it": "para"
+   },
+   "sr": "281.32",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_237",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "art_35/para_1/lbl_a",
+   "excerpts": {
+    "de": "{art_35/para_1} 1 {art_35/para_1/listintro} Bestehen Verdachtsgründe, dass eine Person ein Verbrechen begangen hat, das in die Zuständigkeit des Gerichtshofs fällt, so hat die Person zusätzlich zu den Rechten nach Artikel 34: {art_35/para_1/lbl_a} a. das Recht, vor der Einvernahme darüber belehrt zu werden, dass sie eines Verbrechens verdächtigt wird, das in die Zuständigkeit des Gerichtshofs fällt; {art_35/para_1/lbl_b} b. das Recht zu schweigen",
+    "fr": "{art_35/para_1} 1 Lorsqu’il y a des motifs de croire qu’une personne a commis un crime relevant de la compétence de la Cour, cette personne a, en plus des droits prévus à l’art. 34:le droit d’être informée avant d’être interrogée qu’elle est soupçonnée d’avoir commis un crime relevant de la compétence de la Cour; {art_35/para_1/lbl_b} b. le droit de garder le silence, sans que cela soit pris en considération pour la détermination de sa culpabilit",
+    "it": "{art_35/para_1} 1 {art_35/para_1/listintro} Se sussistono sospetti fondati che una persona abbia commesso un crimine di competenza della Corte, tale persona ha, oltre a quelli sanciti nell’articolo 34, i diritti seguenti: {art_35/para_1/lbl_a} a. il diritto di essere informata, prima dell’interrogatorio, che è sospettata di aver commesso un crimine di competenza della Corte; {art_35/para_1/lbl_b} b. il diritto di tacere senza che il suo silenzio "
+   },
+   "item": 58,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_b lbl_c lbl_d",
+    "it": "lbl_a lbl_b lbl_c lbl_d"
+   },
+   "sr": "351.6",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1993_1834_1834_1834",
+   "class": "missing",
+   "des": "a.",
+   "dst": "de",
+   "eid": "art_18_d/para_1/lbl_a",
+   "excerpts": {
+    "de": "{art_18_d/para_1} 1 Die für den Vollzug der Hilfeleistung zuständigen Behörden sind berechtigt, die folgenden Personendaten und Daten juristischer Personen, die Personen betreffen, die am Verbringen von Halbleitererzeugnissen ins Zollgebiet oder aus dem Zollgebiet oder an der Hilfeleistung beteiligt sind, für die Zwecke nach den Artikeln 75–77hbis URG[FN: SR 231.1] zu bearbeiten, insbesondere im Zusammenhang mit der Bearbeitung von Anträgen auf H",
+    "fr": "{art_18_d/para_1} 1 {art_18_d/para_1/listintro} Les autorités chargées de l’exécution des interventions sont autorisées à traiter les données ci-après personnelles ou concernant les personnes morales des personnes concernées par l’introduction de produits semi-conducteurs sur le territoire douanier ou par leur acheminement hors de celui-ci, aux fins visées aux art. 75 à 77hbis LDA[FN: RS 231.1], en particulier en relation avec le traitement de de",
+    "it": "{art_18_d/para_1} 1 {art_18_d/para_1/listintro} Le autorità competenti per l’esecuzione dell’intervento sono autorizzate a trattare i seguenti dati, personali e concernenti persone giuridiche, delle persone coinvolte nell’introduzione nel territorio doganale o nell’asportazione dal territorio doganale di prodotti a semiconduttori o nell’intervento, per gli scopi di cui agli articoli 75–77hbis LDA[FN: RS 231.1], soprattutto in relazione al trattam"
+   },
+   "item": 59,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": "lbl_a lbl_b lbl_c lbl_d"
+   },
+   "sr": "231.21",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2007_281",
+   "class": "missing",
+   "des": "c.",
+   "dst": "it",
+   "eid": "art_34_b/para_1/lbl_c",
+   "excerpts": {
+    "de": "(anchor art_34_b/para_1 not found in this language)",
+    "fr": "{art_34_b/para_1} 1 {art_34_b/para_1/listintro} SOAS contient les données: {art_34_b/para_1/lbl_a} a. visées à l’art. 27 qui concernent les donneurs; {art_34_b/para_1/lbl_b} b. visées à l’art. 7 qui concernent les personnes inscrites sur la liste d’attente; {art_34_b/para_1/lbl_c} c. générées pendant la procédure d’attribution par les services impliqués dans l’optique d’une décision d’attribution; {art_34_b/para_1/lbl_d} d. des personnes admises ",
+    "it": "(anchor art_34_b/para_1 not found in this language)"
+   },
+   "item": 60,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "it": ""
+   },
+   "sr": "810.212.4",
+   "src": "fr"
+  }
+ ]
+}

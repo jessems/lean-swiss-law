@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "stub_vs_text_b2",
+ "votes": [
+  {
+   "item": 21,
+   "vote": "real",
+   "why": "it art_3 body is only '...'+footnote; fr has full sentence."
+  },
+  {
+   "item": 22,
+   "vote": "real",
+   "why": "it art_3/para is a † stub; fr para has text."
+  },
+  {
+   "item": 23,
+   "vote": "real",
+   "why": "it para_3 stub (†); de para_3 live; it also lacks para_4."
+  },
+  {
+   "item": 24,
+   "vote": "real",
+   "why": "it para_3 stub (†); fr para_3 live."
+  },
+  {
+   "item": 25,
+   "vote": "real",
+   "why": "fr para_4 stub; de para_4 live."
+  },
+  {
+   "item": 26,
+   "vote": "real",
+   "why": "it para_4 stub; de para_4 live."
+  },
+  {
+   "item": 27,
+   "vote": "real",
+   "why": "de para_1bis is '…' stub; it has full text."
+  },
+  {
+   "item": 28,
+   "vote": "real",
+   "why": "fr para_1bis is '…' stub; it has full text."
+  },
+  {
+   "item": 29,
+   "vote": "real",
+   "why": "de para_2bis stub; fr para_2bis live."
+  },
+  {
+   "item": 30,
+   "vote": "real",
+   "why": "de para_2bis stub; it para_2bis live."
+  },
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "de lbl_b repealed stub; it lbl_b has text."
+  },
+  {
+   "item": 32,
+   "vote": "real",
+   "why": "fr lbl_b repealed stub; it lbl_b has text."
+  },
+  {
+   "item": 33,
+   "vote": "real",
+   "why": "it lbl_d stub (†); de lbl_d live."
+  },
+  {
+   "item": 34,
+   "vote": "real",
+   "why": "it lbl_d stub (†); fr lbl_d live."
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "de art_17 body is only '…'+footnote; fr has text."
+  },
+  {
+   "item": 36,
+   "vote": "real",
+   "why": "de art_17/para stub (†); fr para has text."
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "de art_17 body is only '…'+footnote; it has text."
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "de art_17/para stub (†); it para has text."
+  },
+  {
+   "item": 39,
+   "vote": "legit",
+   "why": "de '…' vs fr 'Abrogés': same repealed paragraph, only marker wording differs."
+  },
+  {
+   "item": 40,
+   "vote": "legit",
+   "why": "it '…' vs fr 'Abrogés': same repealed paragraph, only marker wording differs."
+  }
+ ]
+}

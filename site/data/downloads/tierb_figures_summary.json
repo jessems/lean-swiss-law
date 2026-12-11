@@ -1,0 +1,92 @@
+{
+  "acts_errors": 0,
+  "acts_planned_selected": 1784,
+  "acts_processed": 1784,
+  "acts_skipped_incomplete": 0,
+  "by_class": {
+    "all_differ": 314,
+    "odd_one_out": 8358
+  },
+  "by_ctx": {
+    "amending": {
+      "provisions_compared": 1654,
+      "with_differences": 32
+    },
+    "annex": {
+      "provisions_compared": 26183,
+      "with_differences": 744
+    },
+    "body": {
+      "provisions_compared": 256016,
+      "with_differences": 7364
+    },
+    "preamble": {
+      "provisions_compared": 18,
+      "with_differences": 2
+    },
+    "transitional_final": {
+      "provisions_compared": 9514,
+      "with_differences": 530
+    },
+    "unknown": {
+      "provisions_compared": 0,
+      "with_differences": 0
+    }
+  },
+  "by_figure_type": {
+    "amount": {
+      "extracted_de": 3038,
+      "extracted_fr": 3048,
+      "extracted_it": 2947,
+      "provisions_with_difference": 264
+    },
+    "cross_ref": {
+      "extracted_de": 100776,
+      "extracted_fr": 99996,
+      "extracted_it": 100640,
+      "provisions_with_difference": 1170
+    },
+    "date": {
+      "extracted_de": 16940,
+      "extracted_fr": 16990,
+      "extracted_it": 16926,
+      "provisions_with_difference": 571
+    },
+    "number": {
+      "extracted_de": 58515,
+      "extracted_fr": 58876,
+      "extracted_it": 56865,
+      "provisions_with_difference": 7144
+    },
+    "percentage": {
+      "extracted_de": 6175,
+      "extracted_fr": 6638,
+      "extracted_it": 6489,
+      "provisions_with_difference": 667
+    }
+  },
+  "by_odd_lang": {
+    "de": 2120,
+    "fr": 3154,
+    "it": 3084
+  },
+  "differences_by_ctx": {
+    "amending": 32,
+    "annex": 744,
+    "body": 7364,
+    "preamble": 2,
+    "transitional_final": 530,
+    "unknown": 0
+  },
+  "differences_by_figure_type": {
+    "amount": 264,
+    "cross_ref": 1170,
+    "date": 571,
+    "number": 7144,
+    "percentage": 667
+  },
+  "elapsed_seconds": 25.892,
+  "provisions_compared": 293385,
+  "provisions_with_differences": 8672,
+  "provisions_with_figures": 85804
+}

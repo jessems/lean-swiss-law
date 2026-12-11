@@ -1,0 +1,320 @@
+{
+ "languages": {
+  "de": {
+   "acts": 1784,
+   "by_class": {
+    "ok": 57158,
+    "target_act_not_in_corpus": 679,
+    "target_missing": 175,
+    "target_repealed": 321,
+    "unresolved": 24858
+   },
+   "by_ctx": {
+    "amending": {
+     "ok": 15,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 0,
+     "target_repealed": 5,
+     "unresolved": 107
+    },
+    "annex": {
+     "ok": 2777,
+     "target_act_not_in_corpus": 289,
+     "target_missing": 5,
+     "target_repealed": 16,
+     "unresolved": 6815
+    },
+    "body": {
+     "ok": 52070,
+     "target_act_not_in_corpus": 385,
+     "target_missing": 121,
+     "target_repealed": 211,
+     "unresolved": 14600
+    },
+    "preamble": {
+     "ok": 6,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 0,
+     "target_repealed": 0,
+     "unresolved": 12
+    },
+    "transitional_final": {
+     "ok": 2290,
+     "target_act_not_in_corpus": 5,
+     "target_missing": 49,
+     "target_repealed": 89,
+     "unresolved": 3324
+    },
+    "unknown": {
+     "ok": 0,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 0,
+     "target_repealed": 0,
+     "unresolved": 0
+    }
+   },
+   "by_resolution": {
+    "host": 30771,
+    "named": 28944,
+    "unresolved": 23476
+   },
+   "errors": [],
+   "headline_eligible_body": {
+    "ok": 52070,
+    "target_act_not_in_corpus": 385,
+    "target_missing": 121,
+    "target_repealed": 211,
+    "unresolved": 14600
+   },
+   "lang": "de",
+   "load": {
+    "missing": 0,
+    "parsed_cache": 1784,
+    "parsed_in_memory": 0
+   },
+   "note": "Tier B heuristic; every row is an unverified candidate until the council measures precision. Never mixed into Tier A.",
+   "reasons": {
+    "host:attached_host_marker": 774,
+    "host:named_self": 109,
+    "host:no_act_name_in_sentence": 20891,
+    "host:relative_in_article": 8498,
+    "host:sentence_host_marker": 499,
+    "named:attached_name": 28944,
+    "unresolved:annex_or_table_or_paragraph_symbol_ref": 2274,
+    "unresolved:ctx_amending_without_marker": 39,
+    "unresolved:ctx_annex_without_marker": 4132,
+    "unresolved:dated_act_not_in_index": 1059,
+    "unresolved:external_act": 679,
+    "unresolved:foreign_marker_in_list_intro": 3541,
+    "unresolved:foreign_marker_in_sentence": 6883,
+    "unresolved:generic_other_act": 1301,
+    "unresolved:genitive_noun_after_citation": 678,
+    "unresolved:host_marker_type_mismatch": 9,
+    "unresolved:possessive_reference": 14,
+    "unresolved:relative_no_article_context": 206,
+    "unresolved:relative_with_foreign_marker": 69,
+    "unresolved:transitional_old_law_or_entry_into_force": 1777,
+    "unresolved:unknown_act_abbreviation": 753,
+    "unresolved:version_pinned_citation": 62
+   },
+   "refs": 83191,
+   "target_missing_by_level": {
+    "level=abs": 78,
+    "level=art": 88,
+    "level=bst": 10,
+    "level=ziff": 3
+   },
+   "tool": "tierb_refs 1"
+  },
+  "fr": {
+   "acts": 1784,
+   "by_class": {
+    "ok": 54071,
+    "target_act_not_in_corpus": 349,
+    "target_missing": 381,
+    "target_repealed": 265,
+    "unresolved": 27964
+   },
+   "by_ctx": {
+    "amending": {
+     "ok": 12,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 2,
+     "target_repealed": 2,
+     "unresolved": 102
+    },
+    "annex": {
+     "ok": 2381,
+     "target_act_not_in_corpus": 150,
+     "target_missing": 11,
+     "target_repealed": 9,
+     "unresolved": 7689
+    },
+    "body": {
+     "ok": 49275,
+     "target_act_not_in_corpus": 195,
+     "target_missing": 276,
+     "target_repealed": 166,
+     "unresolved": 16999
+    },
+    "preamble": {
+     "ok": 4,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 0,
+     "target_repealed": 0,
+     "unresolved": 14
+    },
+    "transitional_final": {
+     "ok": 2399,
+     "target_act_not_in_corpus": 4,
+     "target_missing": 92,
+     "target_repealed": 88,
+     "unresolved": 3160
+    },
+    "unknown": {
+     "ok": 0,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 0,
+     "target_repealed": 0,
+     "unresolved": 0
+    }
+   },
+   "by_resolution": {
+    "host": 32419,
+    "named": 24592,
+    "unresolved": 26019
+   },
+   "errors": [],
+   "headline_eligible_body": {
+    "ok": 49275,
+    "target_act_not_in_corpus": 195,
+    "target_missing": 276,
+    "target_repealed": 166,
+    "unresolved": 16999
+   },
+   "lang": "fr",
+   "load": {
+    "missing": 0,
+    "parsed_cache": 1784,
+    "parsed_in_memory": 0
+   },
+   "note": "Tier B heuristic; every row is an unverified candidate until the council measures precision. Never mixed into Tier A.",
+   "reasons": {
+    "host:attached_host_marker": 781,
+    "host:named_self": 112,
+    "host:no_act_name_in_sentence": 21539,
+    "host:relative_in_article": 9533,
+    "host:sentence_host_marker": 454,
+    "named:attached_name": 24592,
+    "unresolved:annex_or_table_or_paragraph_symbol_ref": 2160,
+    "unresolved:ctx_amending_without_marker": 39,
+    "unresolved:ctx_annex_without_marker": 4527,
+    "unresolved:dated_act_not_in_index": 1848,
+    "unresolved:external_act": 349,
+    "unresolved:foreign_marker_in_list_intro": 3551,
+    "unresolved:foreign_marker_in_sentence": 8350,
+    "unresolved:generic_other_act": 1760,
+    "unresolved:genitive_noun_after_citation": 54,
+    "unresolved:possessive_reference": 17,
+    "unresolved:relative_no_article_context": 344,
+    "unresolved:relative_with_foreign_marker": 681,
+    "unresolved:transitional_old_law_or_entry_into_force": 1662,
+    "unresolved:unknown_act_abbreviation": 661,
+    "unresolved:version_pinned_citation": 16
+   },
+   "refs": 83030,
+   "target_missing_by_level": {
+    "level=abs": 158,
+    "level=art": 200,
+    "level=bst": 25,
+    "level=ziff": 18
+   },
+   "tool": "tierb_refs 1"
+  },
+  "it": {
+   "acts": 1784,
+   "by_class": {
+    "ok": 54581,
+    "target_act_not_in_corpus": 496,
+    "target_missing": 379,
+    "target_repealed": 264,
+    "unresolved": 28624
+   },
+   "by_ctx": {
+    "amending": {
+     "ok": 11,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 1,
+     "target_repealed": 1,
+     "unresolved": 82
+    },
+    "annex": {
+     "ok": 2566,
+     "target_act_not_in_corpus": 186,
+     "target_missing": 11,
+     "target_repealed": 14,
+     "unresolved": 7931
+    },
+    "body": {
+     "ok": 49593,
+     "target_act_not_in_corpus": 306,
+     "target_missing": 289,
+     "target_repealed": 173,
+     "unresolved": 17275
+    },
+    "preamble": {
+     "ok": 3,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 0,
+     "target_repealed": 0,
+     "unresolved": 15
+    },
+    "transitional_final": {
+     "ok": 2408,
+     "target_act_not_in_corpus": 4,
+     "target_missing": 78,
+     "target_repealed": 76,
+     "unresolved": 3321
+    },
+    "unknown": {
+     "ok": 0,
+     "target_act_not_in_corpus": 0,
+     "target_missing": 0,
+     "target_repealed": 0,
+     "unresolved": 0
+    }
+   },
+   "by_resolution": {
+    "host": 31917,
+    "named": 25230,
+    "unresolved": 27197
+   },
+   "errors": [],
+   "headline_eligible_body": {
+    "ok": 49593,
+    "target_act_not_in_corpus": 306,
+    "target_missing": 289,
+    "target_repealed": 173,
+    "unresolved": 17275
+   },
+   "lang": "it",
+   "load": {
+    "missing": 0,
+    "parsed_cache": 1784,
+    "parsed_in_memory": 0
+   },
+   "note": "Tier B heuristic; every row is an unverified candidate until the council measures precision. Never mixed into Tier A.",
+   "reasons": {
+    "host:attached_host_marker": 627,
+    "host:named_self": 106,
+    "host:no_act_name_in_sentence": 21736,
+    "host:relative_in_article": 8988,
+    "host:sentence_host_marker": 460,
+    "named:attached_name": 25230,
+    "unresolved:annex_or_table_or_paragraph_symbol_ref": 1772,
+    "unresolved:ctx_amending_without_marker": 41,
+    "unresolved:ctx_annex_without_marker": 4663,
+    "unresolved:dated_act_not_in_index": 1838,
+    "unresolved:external_act": 496,
+    "unresolved:foreign_marker_in_list_intro": 3393,
+    "unresolved:foreign_marker_in_sentence": 9279,
+    "unresolved:generic_other_act": 2121,
+    "unresolved:genitive_noun_after_citation": 41,
+    "unresolved:possessive_reference": 7,
+    "unresolved:relative_no_article_context": 300,
+    "unresolved:relative_with_foreign_marker": 178,
+    "unresolved:transitional_old_law_or_entry_into_force": 1653,
+    "unresolved:unknown_act_abbreviation": 1368,
+    "unresolved:version_pinned_citation": 47
+   },
+   "refs": 84344,
+   "target_missing_by_level": {
+    "level=abs": 104,
+    "level=art": 237,
+    "level=bst": 15,
+    "level=ziff": 48
+   },
+   "tool": "tierb_refs 1"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "seat": "grok",
+  "model": "grok-4.7-build-fast",
+  "answers": [
+    {"q": 1, "choice": "B", "why": "In an annex, this act means the host. In inserted amending text, it means the act being amended."},
+    {"q": 2, "choice": "B", "why": "A shared short title stays unresolved unless a date or SR number selects one act."},
+    {"q": 3, "choice": "A", "why": "Check a treaty in class 0.x when its title matches. An unmatched EU act stays unresolved."}
+  ]
+}

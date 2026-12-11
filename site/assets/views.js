@@ -1,0 +1,1401 @@
+// All dashboard page renderers and reusable 3-column provision comparison component.
+
+import {
+  buildHash,
+  compareSr,
+  escHtml,
+  filterHeadlineFindings,
+  filterKeptApartRows,
+  sortRows,
+  toCsv,
+} from "./state.js";
+import { LANG_NAMES, fmtBytes, fmtNum, srChapterName } from "./i18n.js";
+import {
+  renderChapterBarChart,
+  renderContextChart,
+  renderCorpusMap,
+  renderFunnelChart,
+  renderLanguageMatrix,
+  renderPrecisionChart,
+} from "./charts.js";
+
+const LANGS = ["de", "fr", "it"];
+
+function triggerCsvDownload(filename, headers, rows) {
+  const csv = toCsv(headers, rows);
+  const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+async function copyText(text, btn, copiedLabel) {
+  const prev = btn.textContent;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    btn.textContent = copiedLabel;
+    setTimeout(() => {
+      btn.textContent = prev;
+    }, 1600);
+  } catch {
+    btn.textContent = prev;
+  }
+}
+
+function getTierBPrecision(summary) {
+  const fig = summary.precision.find((p) => p.class === "tierb_figures") || { pct: 0, ci95: [0, 0] };
+  const ref = summary.precision.find((p) => p.class === "tierb_refs_de") || { pct: 0, ci95: [0, 0] };
+  return {
+    fig_pct: fig.pct.toFixed(1),
+    fig_lo: fig.ci95[0].toFixed(1),
+    fig_hi: fig.ci95[1].toFixed(1),
+    ref_pct: ref.pct.toFixed(1),
+    ref_lo: ref.ci95[0].toFixed(1),
+    ref_hi: ref.ci95[1].toFixed(1),
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Reusable 3-column DE | FR | IT provision comparison
+// ---------------------------------------------------------------------------
+export function renderTriColumnComparison(finding, t, uiLang) {
+  const cls = finding.cls;
+  const cols = LANGS.map((l) => {
+    const ex = finding.excerpts[l];
+    const link = finding.fedlex_links[l];
+    const langLabel = LANG_NAMES[l][uiLang] || l.toUpperCase();
+
+    let statusBadge = "";
+    if (!ex.present) {
+      statusBadge = `<span class="badge badge-missing">${escHtml(t("status_absent"))}</span>`;
+    } else if (cls === "repealed_live") {
+      statusBadge = ex.live
+        ? `<span class="badge badge-live">${escHtml(t("status_live"))}</span>`
+        : `<span class="badge badge-repealed">${escHtml(t("status_stub"))}</span>`;
+    } else {
+      statusBadge = `<span class="badge badge-kernel">${escHtml(t("status_present"))}</span>`;
+    }
+
+    const containerTitle = [ex.container_num, ex.container_heading].filter(Boolean).join(" — ");
+    const absentBlock = `
+      <div class="prov-absent-box" role="status">
+        <span class="prov-absent-title">${escHtml(t("absent_placeholder_title"))}</span>
+        <span class="prov-absent-eid">${escHtml(t("absent_placeholder_sub", { eid: finding.eid }))}</span>
+      </div>`;
+
+    const renderedItems = [];
+    const items = ex.items || [];
+    const insIdx = !ex.present ? (ex.insert_idx ?? items.length) : -1;
+
+    for (let i = 0; i <= items.length; i++) {
+      if (!ex.present && i === insIdx) {
+        renderedItems.push(absentBlock);
+      }
+      if (i === items.length) break;
+      const it = items[i];
+      let itemClass = "prov-item";
+      if (it.is_target) {
+        if (cls === "repealed_live") {
+          itemClass += it.live ? " prov-target-live" : " prov-target-stub";
+        } else {
+          itemClass += " prov-target-missing";
+        }
+      } else if (!it.live) {
+        itemClass += " prov-stub-context";
+      }
+
+      const notesHtml = (it.repeal_notes || [])
+        .map(
+          (n) =>
+            `<div class="repeal-note"><strong>${escHtml(t("repeal_note_label"))}:</strong> ${escHtml(n)}</div>`
+        )
+        .join("");
+
+      renderedItems.push(`
+        <div class="${itemClass}" lang="${l}">
+          <div class="prov-item-head">
+            <span class="prov-num">${escHtml(it.num || it.eid)}${it.heading ? ` ${escHtml(it.heading)}` : ""}</span>
+            <span class="prov-eid">${escHtml(it.eid)}</span>
+          </div>
+          <div class="prov-text">${escHtml(it.text || (it.live ? "" : "…"))}</div>
+          ${notesHtml}
+        </div>`);
+    }
+
+    const omittedBefore = ex.omitted_before > 0 ? `<div class="tri-omitted">${escHtml(t("omitted_before", { n: ex.omitted_before }))}</div>` : "";
+    const omittedAfter = ex.omitted_after > 0 ? `<div class="tri-omitted">${escHtml(t("omitted_after", { n: ex.omitted_after }))}</div>` : "";
+
+    return `
+      <section class="tri-col" aria-label="${escHtml(langLabel)}">
+        <header class="tri-col-head">
+          <span class="tri-lang">${escHtml(langLabel)}</span>
+          ${statusBadge}
+        </header>
+        <div class="tri-col-body">
+          ${containerTitle ? `<div class="tri-container-title" lang="${l}">${escHtml(containerTitle)}</div>` : ""}
+          ${ex.container_intro ? `<div class="tri-intro" lang="${l}">${escHtml(ex.container_intro)}</div>` : ""}
+          ${omittedBefore}
+          ${renderedItems.join("")}
+          ${omittedAfter}
+        </div>
+        <footer class="tri-col-foot">
+          <a href="${escHtml(link)}" target="_blank" rel="noopener noreferrer">${escHtml(t("fedlex_open_lang"))} (${l.toUpperCase()}) ↗</a>
+          <span class="faint">${escHtml(t("anchor_best_effort"))}</span>
+        </footer>
+      </section>`;
+  });
+
+  return `<div class="tri-grid">${cols.join("")}</div>`;
+}
+
+// ---------------------------------------------------------------------------
+// 1. Landing View (#/)
+// ---------------------------------------------------------------------------
+export async function renderHomeView(root, ctx) {
+  const { summary, examples, t, lang, navigate, loadCorpusMap } = ctx;
+  const f = summary.funnel;
+  const hl = summary.headline;
+  const ka = summary.kept_apart;
+  const lean = summary.lean;
+
+  root.innerHTML = `
+    <div class="container">
+      <section class="hero" style="margin-bottom:1.5rem">
+        <p class="eyebrow">${escHtml(t("landing_eyebrow"))}</p>
+        <h1>${escHtml(t("landing_title"))}</h1>
+        <p class="lead">${escHtml(t("landing_intro"))}</p>
+      </section>
+
+      <section class="panel" id="worked-examples-panel" aria-labelledby="worked-heading">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow" style="margin-bottom:0.2rem">${escHtml(t("worked_eyebrow"))}</p>
+            <h2 id="worked-heading">${escHtml(t("worked_title"))}</h2>
+          </div>
+          <p class="muted" style="margin:0;font-size:0.84rem">${escHtml(t("worked_sub", { snapshot: summary.snapshot }))}</p>
+        </div>
+        <div class="stepper-bar">
+          <div class="stepper-tabs" role="tablist" id="example-tabs"></div>
+          <div class="stepper-nav">
+            <button type="button" class="btn btn-sm" id="ex-prev">${escHtml(t("prev"))}</button>
+            <button type="button" class="btn btn-sm" id="ex-next">${escHtml(t("next"))}</button>
+          </div>
+        </div>
+        <div id="example-stage"></div>
+      </section>
+
+      <section class="section-block" aria-labelledby="kpi-heading">
+        <h2 id="kpi-heading">${escHtml(t("kpi_section"))}</h2>
+        <div class="kpi-grid">
+          <div class="kpi-tile">
+            <div class="kpi-label">${escHtml(t("kpi_checked"))}</div>
+            <div class="kpi-val" data-metric="acts_checked">${escHtml(fmtNum(f.checked, lang))}</div>
+            <div class="kpi-sub">${escHtml(t("kpi_checked_sub", { corpus: fmtNum(f.acts_in_force, lang) }))}</div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-label">${escHtml(t("kpi_theorems"))}</div>
+            <div class="kpi-val" data-metric="theorems">${escHtml(fmtNum(lean.theorems, lang))}</div>
+            <div class="kpi-sub">${escHtml(t("kpi_theorems_sub", { nodes: fmtNum(lean.nodes_total, lang) }))}</div>
+          </div>
+          <div class="kpi-tile kpi-accent">
+            <div class="kpi-label">${escHtml(t("kpi_missing"))}</div>
+            <div class="kpi-val" data-metric="headline_missing">${escHtml(fmtNum(hl.missing, lang))}</div>
+            <div class="kpi-sub">${escHtml(t("kpi_missing_sub", { unique: fmtNum(hl.unique_missing, lang), acts: fmtNum(f.with_headline_finding, lang) }))}</div>
+          </div>
+          <div class="kpi-tile kpi-stub">
+            <div class="kpi-label">${escHtml(t("kpi_repealed"))}</div>
+            <div class="kpi-val" data-metric="headline_repealed_live">${escHtml(fmtNum(hl.repealed_live, lang))}</div>
+            <div class="kpi-sub">${escHtml(t("kpi_repealed_sub", { unique: fmtNum(hl.unique_repealed_live, lang) }))}</div>
+          </div>
+          <div class="kpi-tile kpi-muted">
+            <div class="kpi-label">${escHtml(t("kpi_kept_apart"))}</div>
+            <div class="kpi-val" data-metric="kept_apart">${escHtml(fmtNum(ka.total_kept_apart, lang))}</div>
+            <div class="kpi-sub">${escHtml(t("kpi_kept_apart_sub"))}</div>
+          </div>
+        </div>
+        <div class="chart-card" id="chart-funnel"></div>
+      </section>
+
+      <section class="section-block">
+        <div class="chart-card" id="chart-corpus-map">
+          <p class="muted">${escHtml(t("loading"))}</p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="charts-grid">
+          <div class="chart-card" id="chart-matrix"></div>
+          <div class="chart-card" id="chart-chapters"></div>
+          <div class="chart-card" id="chart-context"></div>
+          <div class="chart-card" id="chart-precision"></div>
+        </div>
+      </section>
+
+      <section class="section-block" aria-label="Explanations">
+        <div class="explain-grid">
+          <article class="explain-card">
+            <h3>${escHtml(t("explain_why_title"))}</h3>
+            <p class="muted">${escHtml(t("explain_why_body"))}</p>
+          </article>
+          <article class="explain-card">
+            <h3>${escHtml(t("explain_proof_title"))}</h3>
+            <p class="muted">${escHtml(t("explain_proof_body"))}</p>
+          </article>
+          <article class="explain-card">
+            <h3>${escHtml(t("explain_not_title"))}</h3>
+            <p class="muted">${escHtml(t("explain_not_body"))}</p>
+          </article>
+        </div>
+      </section>
+    </div>`;
+
+  // Worked examples stepper
+  const exList = examples.examples || [];
+  let exIdx = 0;
+  const tabsEl = root.querySelector("#example-tabs");
+  const stageEl = root.querySelector("#example-stage");
+  const prevBtn = root.querySelector("#ex-prev");
+  const nextBtn = root.querySelector("#ex-next");
+
+  function renderExample() {
+    if (!exList.length) return;
+    const ex = exList[exIdx];
+    tabsEl.innerHTML = exList
+      .map((item, i) => {
+        const short = item.shorts[lang] || item.shorts.de || `SR ${item.sr}`;
+        return `<button type="button" class="step-tab" role="tab" aria-selected="${i === exIdx}" data-idx="${i}">${i + 1}. ${escHtml(short)} ${escHtml(item.where.split(" ")[0])} ${escHtml(item.where.split(" ")[1] || "")}</button>`;
+      })
+      .join("");
+    tabsEl.querySelectorAll(".step-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        exIdx = Number(btn.dataset.idx);
+        renderExample();
+      });
+    });
+
+    const plainExpl = t(`ex_${ex.key}`);
+    const clsBadge =
+      ex.cls === "repealed_live"
+        ? `<span class="badge badge-repealed">${escHtml(t("cls_repealed_live"))}</span>`
+        : `<span class="badge badge-missing">${escHtml(t("cls_missing"))}</span>`;
+
+    stageEl.innerHTML = `
+      <div class="example-explainer">
+        <div>
+          ${clsBadge}
+          <span class="mono" style="margin:0 0.45rem">SR ${escHtml(ex.sr)} · ${escHtml(ex.eid)}</span>
+          <div class="example-explainer-text" style="margin-top:0.35rem">${escHtml(plainExpl)}</div>
+        </div>
+        <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+          <a class="btn btn-sm btn-primary" href="#/finding/${encodeURIComponent(ex.fid)}">${escHtml(t("open_finding"))}</a>
+          <a class="btn btn-sm" href="#/act/${encodeURIComponent(ex.actid)}">${escHtml(t("open_act"))}</a>
+        </div>
+      </div>
+      ${renderTriColumnComparison(ex, t, lang)}`;
+
+    prevBtn.disabled = exIdx === 0;
+    nextBtn.disabled = exIdx === exList.length - 1;
+  }
+
+  prevBtn.addEventListener("click", () => {
+    if (exIdx > 0) {
+      exIdx--;
+      renderExample();
+    }
+  });
+  nextBtn.addEventListener("click", () => {
+    if (exIdx < exList.length - 1) {
+      exIdx++;
+      renderExample();
+    }
+  });
+  renderExample();
+
+  // Render synchronous charts from summary.json
+  renderFunnelChart(root.querySelector("#chart-funnel"), summary, t, lang);
+  renderLanguageMatrix(root.querySelector("#chart-matrix"), summary, t, lang, (cls, pair) => {
+    navigate(buildHash("/findings", { class: cls, pair }));
+  });
+  renderChapterBarChart(root.querySelector("#chart-chapters"), summary, t, lang, (ch) => {
+    navigate(buildHash("/browse", { ch }));
+  });
+  renderContextChart(root.querySelector("#chart-context"), summary, t, lang);
+  renderPrecisionChart(root.querySelector("#chart-precision"), summary, t, lang);
+
+  // Load corpus_map.json lazily (excluded from 300 KB initial bundle)
+  const mapEl = root.querySelector("#chart-corpus-map");
+  try {
+    const mapData = await loadCorpusMap();
+    if (document.body.contains(mapEl)) {
+      renderCorpusMap(mapEl, mapData, summary, t, lang, (actid) => {
+        navigate(`#/act/${encodeURIComponent(actid)}`);
+      });
+    }
+  } catch {
+    if (document.body.contains(mapEl)) {
+      mapEl.innerHTML = `<p class="muted">Could not load corpus map data.</p>`;
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 2. Browse by SR Chapter View (#/browse)
+// ---------------------------------------------------------------------------
+export async function renderBrowseView(root, ctx, params) {
+  const { summary, t, lang, navigate, loadChapter } = ctx;
+  const activeCh = params.ch && /^[1-9]$/.test(params.ch) ? params.ch : "1";
+  const activeSub = params.sub || "";
+  const activeOnly = params.only || "all";
+  const sortCol = params.sort || "sr";
+  const sortDir = params.dir === "desc" ? "desc" : "asc";
+
+  const chapterCards = summary.chapters
+    .map((c) => {
+      const hl = c.headline_missing + c.headline_repealed_live;
+      return `<a class="chapter-card ${c.sr1 === activeCh ? "active" : ""}" href="${buildHash("/browse", { ch: c.sr1, only: activeOnly === "all" ? "" : activeOnly })}">
+        <span class="chapter-num">SR ${c.sr1}</span>
+        <span class="chapter-name">${escHtml(srChapterName(c.sr1, lang))}</span>
+        <span class="chapter-meta">${escHtml(fmtNum(c.acts, lang))} acts · <strong>${escHtml(fmtNum(hl, lang))}</strong> headline · ${escHtml(fmtNum(c.kept_apart, lang))} kept apart</span>
+      </a>`;
+    })
+    .join("");
+
+  const chSummary = summary.chapters.find((c) => c.sr1 === activeCh) || summary.chapters[0];
+  const subPills = [
+    `<a class="pill ${!activeSub ? "active" : ""}" href="${buildHash("/browse", { ch: activeCh, only: activeOnly === "all" ? "" : activeOnly })}">${escHtml(t("all_subchapters"))} (${chSummary.acts})</a>`,
+    ...chSummary.subchapters.map((sc) => {
+      const hl = sc.headline_missing + sc.headline_repealed_live;
+      return `<a class="pill ${activeSub === sc.prefix ? "active" : ""}" href="${buildHash("/browse", { ch: activeCh, sub: sc.prefix, only: activeOnly === "all" ? "" : activeOnly })}">SR ${sc.prefix}x (${sc.acts}${hl ? ` · ${hl}` : ""})</a>`;
+    }),
+  ].join("");
+
+  root.innerHTML = `
+    <div class="container">
+      <h1>${escHtml(t("browse_title"))}</h1>
+      <p class="muted">${escHtml(t("browse_sub"))}</p>
+      <div class="chapter-grid">${chapterCards}</div>
+      <div class="panel">
+        <div class="panel-header">
+          <h2>SR ${activeCh} · ${escHtml(srChapterName(activeCh, lang))}</h2>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+            <select id="browse-only" aria-label="Filter acts">
+              <option value="all" ${activeOnly === "all" ? "selected" : ""}>${escHtml(t("filter_all_acts"))}</option>
+              <option value="headline" ${activeOnly === "headline" ? "selected" : ""}>${escHtml(t("filter_with_hl"))}</option>
+              <option value="dup" ${activeOnly === "dup" ? "selected" : ""}>${escHtml(t("filter_dup_acts"))}</option>
+            </select>
+            <button type="button" class="btn btn-sm" id="browse-csv">${escHtml(t("download_csv"))}</button>
+          </div>
+        </div>
+        <div class="pill-row">${subPills}</div>
+        <div id="browse-table-mount"><p class="muted">${escHtml(t("loading"))}</p></div>
+      </div>
+    </div>`;
+
+  root.querySelector("#browse-only").addEventListener("change", (ev) => {
+    const v = ev.target.value;
+    navigate(buildHash("/browse", { ch: activeCh, sub: activeSub, only: v === "all" ? "" : v, sort: sortCol === "sr" ? "" : sortCol, dir: sortDir === "asc" ? "" : sortDir }));
+  });
+
+  const chData = await loadChapter(activeCh);
+  let acts = chData.acts.slice();
+  if (activeSub) acts = acts.filter((a) => a.sr2 === activeSub);
+  if (activeOnly === "headline") acts = acts.filter((a) => a.hl_m + a.hl_r > 0);
+  if (activeOnly === "dup") acts = acts.filter((a) => a.dup);
+
+  const mult = sortDir === "desc" ? -1 : 1;
+  acts.sort((a, b) => {
+    let c = 0;
+    if (sortCol === "sr") c = compareSr(a.sr, b.sr);
+    else if (sortCol === "nodes") c = a.nodes_max - b.nodes_max;
+    else if (sortCol === "hl_m") c = a.hl_m - b.hl_m;
+    else if (sortCol === "hl_r") c = a.hl_r - b.hl_r;
+    else if (sortCol === "ka") c = a.ka - b.ka;
+    else if (sortCol === "title") {
+      const ta = a.titles[lang] || a.titles.de;
+      const tb = b.titles[lang] || b.titles.de;
+      c = ta < tb ? -1 : ta > tb ? 1 : 0;
+    }
+    return c * mult || compareSr(a.sr, b.sr);
+  });
+
+  function sortLink(col) {
+    const nextDir = sortCol === col && sortDir === "asc" ? "desc" : "asc";
+    return buildHash("/browse", {
+      ch: activeCh,
+      sub: activeSub,
+      only: activeOnly === "all" ? "" : activeOnly,
+      sort: col,
+      dir: nextDir,
+    });
+  }
+  function arrow(col) {
+    if (sortCol !== col) return "";
+    return sortDir === "asc" ? " ▲" : " ▼";
+  }
+
+  const titleLang = lang === "fr" || lang === "it" ? lang : "de";
+  const rowsHtml = acts
+    .map((a) => {
+      const abbr = a.shorts[titleLang] || a.shorts.de || a.shorts.fr || "";
+      const title = a.titles[titleLang] || a.titles.de;
+      return `<tr>
+        <td class="mono"><a href="#/act/${encodeURIComponent(a.actid)}">${escHtml(a.sr)}</a></td>
+        <td><strong>${escHtml(abbr)}</strong></td>
+        <td><a href="#/act/${encodeURIComponent(a.actid)}" style="color:var(--ink);text-decoration:none">${escHtml(title)}</a>${a.dup ? ` <span class="badge badge-muted">dup_conflict</span>` : ""}</td>
+        <td class="num">${escHtml(fmtNum(a.nodes_max, lang))}</td>
+        <td class="num">${a.hl_m ? `<strong style="color:var(--cb-vermilion)">${escHtml(fmtNum(a.hl_m, lang))}</strong>` : "0"}</td>
+        <td class="num">${a.hl_r ? `<strong style="color:var(--diff-stub-border)">${escHtml(fmtNum(a.hl_r, lang))}</strong>` : "0"}</td>
+        <td class="num">${escHtml(fmtNum(a.ka, lang))}</td>
+        <td class="mono">${escHtml(a.cons_date)}</td>
+      </tr>`;
+    })
+    .join("");
+
+  const mount = root.querySelector("#browse-table-mount");
+  if (!document.body.contains(mount)) return;
+
+  mount.innerHTML = `
+    <p class="faint" style="font-size:0.82rem">${escHtml(t("showing_rows", { shown: fmtNum(acts.length, lang), total: fmtNum(chData.acts.length, lang) }))}</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th><a href="${sortLink("sr")}" style="color:inherit;text-decoration:none">${escHtml(t("col_sr"))}${arrow("sr")}</a></th>
+            <th>${escHtml(t("col_abbr"))}</th>
+            <th><a href="${sortLink("title")}" style="color:inherit;text-decoration:none">${escHtml(t("col_title"))}${arrow("title")}</a></th>
+            <th class="num"><a href="${sortLink("nodes")}" style="color:inherit;text-decoration:none">${escHtml(t("col_nodes"))}${arrow("nodes")}</a></th>
+            <th class="num"><a href="${sortLink("hl_m")}" style="color:inherit;text-decoration:none">${escHtml(t("col_hl_m"))}${arrow("hl_m")}</a></th>
+            <th class="num"><a href="${sortLink("hl_r")}" style="color:inherit;text-decoration:none">${escHtml(t("col_hl_r"))}${arrow("hl_r")}</a></th>
+            <th class="num"><a href="${sortLink("ka")}" style="color:inherit;text-decoration:none">${escHtml(t("col_ka"))}${arrow("ka")}</a></th>
+            <th>${escHtml(t("col_cons"))}</th>
+          </tr>
+        </thead>
+        <tbody>${rowsHtml}</tbody>
+      </table>
+    </div>`;
+
+  root.querySelector("#browse-csv").addEventListener("click", () => {
+    const hdr = ["sr", "actid", "short_de", "short_fr", "short_it", "title_de", "title_fr", "title_it", "nodes_max", "headline_missing", "headline_repealed_live", "kept_apart", "dup_conflict", "consolidation_date"];
+    const out = acts.map((a) => [
+      a.sr,
+      a.actid,
+      a.shorts.de,
+      a.shorts.fr,
+      a.shorts.it,
+      a.titles.de,
+      a.titles.fr,
+      a.titles.it,
+      a.nodes_max,
+      a.hl_m,
+      a.hl_r,
+      a.ka,
+      a.dup ? 1 : 0,
+      a.cons_date,
+    ]);
+    triggerCsvDownload(`lean-swiss-law-sr${activeCh}${activeSub ? "-" + activeSub : ""}.csv`, hdr, out);
+  });
+}
+
+// ---------------------------------------------------------------------------
+// 3. Findings Explorer View (#/findings)
+// ---------------------------------------------------------------------------
+export async function renderFindingsView(root, ctx, params) {
+  const { summary, t, lang, navigate, loadHeadlineFindings, loadKeptApartChapter } = ctx;
+  const scope = params.scope === "kept_apart" ? "kept_apart" : "headline";
+  const cls = params.class || "";
+  const pair = params.pair || "";
+  const odd = params.odd || "";
+  const sr1 = params.sr1 || (scope === "kept_apart" ? "1" : "");
+  const ctxFilter = params.ctx || "";
+  const q = params.q || "";
+  const sortKey = params.sort || "sr";
+  const sortDir = params.dir === "desc" ? "desc" : "asc";
+  const page = Math.max(1, parseInt(params.page || "1", 10) || 1);
+  const pageSize = 50;
+
+  function updateFilters(patch) {
+    const merged = {
+      scope: scope === "headline" ? "" : scope,
+      class: cls,
+      pair,
+      odd,
+      sr1,
+      ctx: ctxFilter,
+      q,
+      sort: sortKey === "sr" ? "" : sortKey,
+      dir: sortDir === "asc" ? "" : sortDir,
+      page: "",
+      ...patch,
+    };
+    if (merged.scope === "headline") merged.scope = "";
+    navigate(buildHash("/findings", merged));
+  }
+
+  const pairs = ["de-fr", "de-it", "fr-de", "fr-it", "it-de", "it-fr"];
+  const chapterOpts = summary.chapters
+    .map((c) => `<option value="${c.sr1}" ${sr1 === c.sr1 ? "selected" : ""}>SR ${c.sr1} · ${escHtml(srChapterName(c.sr1, lang))}</option>`)
+    .join("");
+
+  const ctxOpts =
+    scope === "headline"
+      ? `<option value="">body (${escHtml(t("flt_all"))})</option>`
+      : `<option value="">${escHtml(t("flt_all"))}</option>
+         <option value="generated_id" ${ctxFilter === "generated_id" ? "selected" : ""}>generated_id (body)</option>
+         <option value="dup_conflict" ${ctxFilter === "dup_conflict" ? "selected" : ""}>dup_conflict (body)</option>
+         <option value="non_body:annex" ${ctxFilter === "non_body:annex" ? "selected" : ""}>annex</option>
+         <option value="non_body:transitional_final" ${ctxFilter === "non_body:transitional_final" ? "selected" : ""}>transitional_final</option>
+         <option value="non_body:amending" ${ctxFilter === "non_body:amending" ? "selected" : ""}>amending</option>
+         <option value="non_body:preamble" ${ctxFilter === "non_body:preamble" ? "selected" : ""}>preamble</option>`;
+
+  root.innerHTML = `
+    <div class="container">
+      <h1>${escHtml(t("findings_title"))}</h1>
+      <p class="muted">${escHtml(t("findings_sub"))}</p>
+
+      <div class="tab-bar" role="tablist">
+        <button type="button" class="tab-btn" role="tab" aria-selected="${scope === "headline"}" data-scope="headline">${escHtml(t("tab_headline", { n: fmtNum(summary.headline.total_pairs, lang) }))}</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="${scope === "kept_apart"}" data-scope="kept_apart">${escHtml(t("tab_kept_apart", { n: fmtNum(summary.kept_apart.total_kept_apart, lang) }))}</button>
+      </div>
+
+      ${scope === "kept_apart" ? `<div class="callout">${escHtml(t("ka_notice"))}</div>` : ""}
+
+      <div class="filters-bar">
+        <div class="filter-field">
+          <label for="f-cls">${escHtml(t("flt_class"))}</label>
+          <select id="f-cls">
+            <option value="">${escHtml(t("flt_all"))}</option>
+            <option value="missing" ${cls === "missing" ? "selected" : ""}>missing</option>
+            <option value="repealed_live" ${cls === "repealed_live" ? "selected" : ""}>repealed_live</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="f-pair">${escHtml(t("flt_pair"))}</label>
+          <select id="f-pair">
+            <option value="">${escHtml(t("flt_all"))}</option>
+            ${pairs.map((p) => `<option value="${p}" ${pair === p ? "selected" : ""}>${p.toUpperCase().replace("-", " → ")}</option>`).join("")}
+          </select>
+        </div>
+        ${
+          scope === "headline"
+            ? `<div class="filter-field">
+                <label for="f-odd">${escHtml(t("flt_odd"))}</label>
+                <select id="f-odd">
+                  <option value="">${escHtml(t("flt_all"))}</option>
+                  <option value="de" ${odd === "de" ? "selected" : ""}>DE</option>
+                  <option value="fr" ${odd === "fr" ? "selected" : ""}>FR</option>
+                  <option value="it" ${odd === "it" ? "selected" : ""}>IT</option>
+                </select>
+              </div>`
+            : ""
+        }
+        <div class="filter-field">
+          <label for="f-sr1">${escHtml(t("flt_chapter"))}</label>
+          <select id="f-sr1">
+            ${scope === "headline" ? `<option value="">${escHtml(t("flt_all"))}</option>` : ""}
+            ${chapterOpts}
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="f-ctx">${escHtml(t("flt_ctx"))}</label>
+          <select id="f-ctx">${ctxOpts}</select>
+        </div>
+        <div class="filter-field" style="flex:1;min-width:11rem">
+          <label for="f-q">${escHtml(t("flt_search"))}</label>
+          <input id="f-q" type="search" value="${escHtml(q)}" placeholder="311.0, art_213…">
+        </div>
+        <button type="button" class="btn btn-sm" id="f-reset">${escHtml(t("flt_reset"))}</button>
+      </div>
+
+      <div class="toolbar">
+        <div class="muted" id="f-count">${escHtml(t("loading"))}</div>
+        <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-sm" id="f-copy-link">${escHtml(t("copy_link"))}</button>
+          <button type="button" class="btn btn-sm btn-primary" id="f-csv">${escHtml(t("download_csv"))}</button>
+        </div>
+      </div>
+
+      <div id="findings-table-mount"><p class="muted">${escHtml(t("loading"))}</p></div>
+    </div>`;
+
+  root.querySelectorAll(".tab-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      const nextScope = b.dataset.scope;
+      navigate(buildHash("/findings", nextScope === "kept_apart" ? { scope: "kept_apart", sr1: "1" } : {}));
+    });
+  });
+
+  root.querySelector("#f-cls").addEventListener("change", (e) => updateFilters({ class: e.target.value }));
+  root.querySelector("#f-pair").addEventListener("change", (e) => updateFilters({ pair: e.target.value }));
+  const oddEl = root.querySelector("#f-odd");
+  if (oddEl) oddEl.addEventListener("change", (e) => updateFilters({ odd: e.target.value }));
+  root.querySelector("#f-sr1").addEventListener("change", (e) => updateFilters({ sr1: e.target.value }));
+  root.querySelector("#f-ctx").addEventListener("change", (e) => updateFilters({ ctx: e.target.value }));
+  let qTimer = null;
+  root.querySelector("#f-q").addEventListener("input", (e) => {
+    clearTimeout(qTimer);
+    qTimer = setTimeout(() => updateFilters({ q: e.target.value.trim() }), 220);
+  });
+  root.querySelector("#f-reset").addEventListener("click", () => {
+    navigate(buildHash("/findings", scope === "kept_apart" ? { scope: "kept_apart", sr1: sr1 || "1" } : {}));
+  });
+  root.querySelector("#f-copy-link").addEventListener("click", (e) => {
+    copyText(window.location.href, e.currentTarget, t("copied"));
+  });
+
+  const mount = root.querySelector("#findings-table-mount");
+  const countEl = root.querySelector("#f-count");
+  const csvBtn = root.querySelector("#f-csv");
+
+  if (scope === "headline") {
+    const data = await loadHeadlineFindings();
+    if (!document.body.contains(mount)) return;
+    let filtered = filterHeadlineFindings(data.rows, { cls, pair, odd, sr1, ctx: ctxFilter, q });
+    const sortCols = { sr: [2, true, false], cls: [4, false, false], pair: [5, false, false], odd: [7, false, false], eid: [9, false, false], kind: [10, false, false] };
+    const [ci, isSr, isNum] = sortCols[sortKey] || sortCols.sr;
+    filtered = sortRows(filtered, ci, sortDir, isSr, isNum);
+
+    const total = filtered.length;
+    const totalPages = Math.max(1, Math.ceil(total / pageSize));
+    const curPage = Math.min(page, totalPages);
+    const slice = filtered.slice((curPage - 1) * pageSize, curPage * pageSize);
+
+    countEl.textContent = t("showing_rows", { shown: fmtNum(slice.length, lang), total: fmtNum(total, lang) });
+
+    function sHref(k) {
+      const nd = sortKey === k && sortDir === "asc" ? "desc" : "asc";
+      return buildHash("/findings", { class: cls, pair, odd, sr1, ctx: ctxFilter, q, sort: k, dir: nd });
+    }
+    function sArr(k) {
+      return sortKey === k ? (sortDir === "asc" ? " ▲" : " ▼") : "";
+    }
+
+    const tbody = slice
+      .map((r) => {
+        const clsBadge =
+          r[4] === "repealed_live"
+            ? `<span class="badge badge-repealed">repealed_live</span>`
+            : `<span class="badge badge-missing">missing</span>`;
+        return `<tr>
+          <td class="mono"><a href="#/act/${encodeURIComponent(r[1])}">${escHtml(r[2])}</a></td>
+          <td>${clsBadge}</td>
+          <td class="mono">${r[5].toUpperCase()} → ${r[6].toUpperCase()}</td>
+          <td class="mono">${r[7].toUpperCase()}</td>
+          <td class="mono"><a href="#/finding/${encodeURIComponent(r[0])}">${escHtml(r[9])}</a></td>
+          <td>${escHtml(r[10])}</td>
+          <td>${escHtml(r[11])}</td>
+          <td><a class="btn btn-sm" href="#/finding/${encodeURIComponent(r[0])}">${escHtml(t("col_action"))}</a></td>
+        </tr>`;
+      })
+      .join("");
+
+    mount.innerHTML = `
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th><a href="${sHref("sr")}" style="color:inherit;text-decoration:none">${escHtml(t("col_sr"))}${sArr("sr")}</a></th>
+              <th><a href="${sHref("cls")}" style="color:inherit;text-decoration:none">${escHtml(t("col_class"))}${sArr("cls")}</a></th>
+              <th><a href="${sHref("pair")}" style="color:inherit;text-decoration:none">${escHtml(t("col_pair"))}${sArr("pair")}</a></th>
+              <th><a href="${sHref("odd")}" style="color:inherit;text-decoration:none">${escHtml(t("col_odd"))}${sArr("odd")}</a></th>
+              <th><a href="${sHref("eid")}" style="color:inherit;text-decoration:none">${escHtml(t("col_eid"))}${sArr("eid")}</a></th>
+              <th><a href="${sHref("kind")}" style="color:inherit;text-decoration:none">${escHtml(t("col_kind"))}${sArr("kind")}</a></th>
+              <th>${escHtml(t("col_des"))}</th>
+              <th>${escHtml(t("col_action"))}</th>
+            </tr>
+          </thead>
+          <tbody>${tbody || `<tr><td colspan="8" class="muted">No matching findings.</td></tr>`}</tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <span class="muted">Page ${curPage} / ${totalPages} (${fmtNum(total, lang)} rows)</span>
+        <div style="display:flex;gap:0.4rem">
+          <button type="button" class="btn btn-sm" id="pg-prev" ${curPage <= 1 ? "disabled" : ""}>${escHtml(t("prev"))}</button>
+          <button type="button" class="btn btn-sm" id="pg-next" ${curPage >= totalPages ? "disabled" : ""}>${escHtml(t("next"))}</button>
+        </div>
+      </div>`;
+
+    mount.querySelector("#pg-prev").addEventListener("click", () => updateFilters({ page: String(curPage - 1) }));
+    mount.querySelector("#pg-next").addEventListener("click", () => updateFilters({ page: String(curPage + 1) }));
+
+    csvBtn.onclick = () => {
+      const hdr = ["finding_id", "actid", "sr", "class", "src", "dst", "odd_lang", "odd_role", "eid", "kind", "des", "ctx", "fedlex_link"];
+      const out = filtered.map((r) => [r[0], r[1], r[2], r[4], r[5], r[6], r[7], r[8], r[9], r[10], r[11], r[12], r[13]]);
+      triggerCsvDownload(`lean-swiss-law-findings-headline-${total}.csv`, hdr, out);
+    };
+  } else {
+    // Kept-apart shard per chapter
+    const ch = sr1 || "1";
+    const data = await loadKeptApartChapter(ch);
+    if (!document.body.contains(mount)) return;
+    let filtered = filterKeptApartRows(data.rows, { cls, pair, reason: ctxFilter, q });
+    const sortCols = { sr: [1, true, false], cls: [2, false, false], pair: [3, false, false], eid: [5, false, false], reason: [9, false, false] };
+    const [ci, isSr, isNum] = sortCols[sortKey] || sortCols.sr;
+    filtered = sortRows(filtered, ci, sortDir, isSr, isNum);
+
+    const total = filtered.length;
+    const totalPages = Math.max(1, Math.ceil(total / pageSize));
+    const curPage = Math.min(page, totalPages);
+    const slice = filtered.slice((curPage - 1) * pageSize, curPage * pageSize);
+
+    countEl.textContent = `SR ${ch}: ` + t("showing_rows", { shown: fmtNum(slice.length, lang), total: fmtNum(total, lang) });
+
+    const tbody = slice
+      .map(
+        (r) => `<tr>
+          <td class="mono"><a href="#/act/${encodeURIComponent(r[0])}">${escHtml(r[1])}</a></td>
+          <td><span class="badge badge-muted">${escHtml(r[2])}</span></td>
+          <td class="mono">${r[3].toUpperCase()} → ${r[4].toUpperCase()}</td>
+          <td class="mono">${escHtml(r[5])}</td>
+          <td>${escHtml(r[6])}</td>
+          <td>${escHtml(r[8])}</td>
+          <td class="mono">${escHtml(r[9])}</td>
+          <td><a href="${escHtml(r[10])}" target="_blank" rel="noopener noreferrer">Fedlex ↗</a></td>
+        </tr>`
+      )
+      .join("");
+
+    mount.innerHTML = `
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>${escHtml(t("col_sr"))}</th>
+              <th>${escHtml(t("col_class"))}</th>
+              <th>${escHtml(t("col_pair"))}</th>
+              <th>${escHtml(t("col_eid"))}</th>
+              <th>${escHtml(t("col_kind"))}</th>
+              <th>${escHtml(t("col_ctx"))}</th>
+              <th>Reason</th>
+              <th>Fedlex</th>
+            </tr>
+          </thead>
+          <tbody>${tbody || `<tr><td colspan="8" class="muted">No matching rows in SR ${escHtml(ch)}.</td></tr>`}</tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <span class="muted">Page ${curPage} / ${totalPages} (${fmtNum(total, lang)} rows in SR ${ch})</span>
+        <div style="display:flex;gap:0.4rem">
+          <button type="button" class="btn btn-sm" id="pg-prev" ${curPage <= 1 ? "disabled" : ""}>${escHtml(t("prev"))}</button>
+          <button type="button" class="btn btn-sm" id="pg-next" ${curPage >= totalPages ? "disabled" : ""}>${escHtml(t("next"))}</button>
+        </div>
+      </div>`;
+
+    mount.querySelector("#pg-prev").addEventListener("click", () => updateFilters({ page: String(curPage - 1) }));
+    mount.querySelector("#pg-next").addEventListener("click", () => updateFilters({ page: String(curPage + 1) }));
+
+    csvBtn.onclick = () => {
+      const hdr = ["actid", "sr", "class", "src", "dst", "eid", "kind", "des", "ctx", "reason", "fedlex_link"];
+      triggerCsvDownload(`lean-swiss-law-kept-apart-sr${ch}-${total}.csv`, hdr, filtered);
+    };
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 4. Act Detail View (#/act/<actid>)
+// ---------------------------------------------------------------------------
+export async function renderActView(root, ctx, actid) {
+  const { summary, t, lang, loadAct } = ctx;
+  root.innerHTML = `<div class="container"><p class="muted">${escHtml(t("loading"))}</p></div>`;
+
+  let act;
+  try {
+    act = await loadAct(actid);
+  } catch {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/">${escHtml(t("back_home"))}</a></div>`;
+    return;
+  }
+
+  const titleLang = lang === "fr" || lang === "it" ? lang : "de";
+  const mainTitle = act.titles[titleLang] || act.titles.de;
+  const abbrs = LANGS.map((l) => (act.shorts[l] ? `${l.toUpperCase()}: ${act.shorts[l]}` : "")).filter(Boolean).join(" · ");
+
+  // Footnote link totals across 3 langs
+  const lc = { "0": 0, "1": 0, "2": 0, "3": 0 };
+  for (const l of LANGS) {
+    for (const k of ["0", "1", "2", "3"]) lc[k] += (act.links_counts[l] && act.links_counts[l][k]) || 0;
+  }
+
+  const theoremsList = (act.theorems || [])
+    .map((th) => `<code>${escHtml(act.check_module)}.${escHtml(th.theorem)}</code>`)
+    .join(", ");
+
+  // Group headline findings by class
+  const hlMissing = act.headline.filter((f) => f.cls === "missing");
+  const hlRepealed = act.headline.filter((f) => f.cls === "repealed_live");
+
+  function renderHeadlineGroup(title, list, badgeCls) {
+    if (!list.length) return "";
+    const cards = list
+      .map((f) => {
+        const pairsStr = f.pairs.map((p) => `${p[0].toUpperCase()} → ${p[1].toUpperCase()}`).join(", ");
+        return `
+          <article class="panel" style="margin-top:0.85rem">
+            <div class="panel-header">
+              <div>
+                <span class="badge ${badgeCls}">${escHtml(f.cls)}</span>
+                <strong class="mono" style="margin-left:0.45rem">${escHtml(f.eid)}</strong>
+                ${f.des ? `<span class="muted" style="margin-left:0.4rem">(${escHtml(f.des)})</span>` : ""}
+              </div>
+              <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap">
+                <span class="faint mono" style="font-size:0.78rem">${escHtml(pairsStr)}</span>
+                <a class="btn btn-sm btn-primary no-print" href="#/finding/${encodeURIComponent(f.fid)}">${escHtml(t("open_finding"))}</a>
+              </div>
+            </div>
+            ${renderTriColumnComparison(f, t, lang)}
+          </article>`;
+      })
+      .join("");
+    return `<h3 style="margin-top:1.1rem">${escHtml(title)} (${list.length})</h3>${cards}`;
+  }
+
+  // Kept-apart table (collapsed)
+  const kaRowsHtml = act.kept_apart
+    .slice(0, 500)
+    .map(
+      (r) => `<tr>
+        <td><span class="badge badge-muted">${escHtml(r[0])}</span></td>
+        <td class="mono">${r[1].toUpperCase()} → ${r[2].toUpperCase()}</td>
+        <td class="mono">${escHtml(r[3])}</td>
+        <td>${escHtml(r[4])}</td>
+        <td>${escHtml(r[6])}</td>
+        <td class="mono">${escHtml(r[7])}</td>
+        <td><a href="${escHtml(r[8])}" target="_blank" rel="noopener noreferrer">Fedlex ↗</a></td>
+      </tr>`
+    )
+    .join("");
+
+  // Tier B heuristic tables
+  const tbPrec = getTierBPrecision(summary);
+  const figRowsHtml = act.tierb_figures
+    .slice(0, 300)
+    .map(
+      (r) => `<tr>
+        <td class="mono">${escHtml(r[0])}</td>
+        <td>${escHtml(r[1])}</td>
+        <td>${escHtml(r[2])}${r[3] ? ` (${r[3].toUpperCase()})` : ""}</td>
+        <td>${escHtml(r[4])}</td>
+        <td class="mono">${escHtml(r[5])}</td>
+        <td class="mono">${escHtml(r[6])}</td>
+        <td class="mono">${escHtml(r[7])}</td>
+      </tr>`
+    )
+    .join("");
+
+  const refRowsHtml = act.tierb_refs
+    .slice(0, 300)
+    .map(
+      (r) => `<tr>
+        <td class="mono">${r[0].toUpperCase()}</td>
+        <td class="mono">${escHtml(r[1])}</td>
+        <td>${escHtml(r[2])}</td>
+        <td>${escHtml(r[3])}</td>
+        <td class="mono">${escHtml(r[4])}</td>
+        <td><span class="badge badge-heuristic">${escHtml(r[6])}</span></td>
+      </tr>`
+    )
+    .join("");
+
+  root.innerHTML = `
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="#/browse?ch=${act.sr1}">${escHtml(t("act_back_browse"))}</a>
+        <span>/</span>
+        <a href="#/browse?ch=${act.sr1}">SR ${act.sr1}</a>
+        <span>/</span>
+        <span class="mono">SR ${escHtml(act.sr)}</span>
+      </nav>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">SR ${escHtml(act.sr)}${abbrs ? ` · ${escHtml(abbrs)}` : ""}</p>
+            <h1>${escHtml(mainTitle)}</h1>
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
+            <button type="button" class="btn btn-sm" id="act-print-btn">${escHtml(t("act_print"))}</button>
+          </div>
+        </div>
+
+        <div style="margin-bottom:0.85rem;font-size:0.86rem">
+          <div><strong>DE:</strong> <span lang="de">${escHtml(act.titles.de)}</span>${act.shorts.de ? ` <strong>(${escHtml(act.shorts.de)})</strong>` : ""}</div>
+          <div><strong>FR:</strong> <span lang="fr">${escHtml(act.titles.fr)}</span>${act.shorts.fr ? ` <strong>(${escHtml(act.shorts.fr)})</strong>` : ""}</div>
+          <div><strong>IT:</strong> <span lang="it">${escHtml(act.titles.it)}</span>${act.shorts.it ? ` <strong>(${escHtml(act.shorts.it)})</strong>` : ""}</div>
+        </div>
+
+        ${act.dup_conflict ? `<div class="callout callout-warn">${escHtml(t("act_dup_banner"))}</div>` : ""}
+
+        <div class="meta-grid">
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("act_consolidation"))}</div>
+            <div class="meta-v mono">${escHtml(act.consolidation_date)}</div>
+            <div class="faint" style="font-size:0.76rem">${escHtml(act.is_version_in_force ? t("act_in_force_yes") : t("act_in_force_no"))}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("act_nodes_label"))}</div>
+            <div class="meta-v mono">${fmtNum(act.nodes.de, lang)} / ${fmtNum(act.nodes.fr, lang)} / ${fmtNum(act.nodes.it, lang)}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("act_links_label"))}</div>
+            <div class="meta-v mono">${fmtNum(lc["3"], lang)} / ${fmtNum(lc["2"], lang)} / ${fmtNum(lc["1"], lang)}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("act_fedlex_links"))}</div>
+            <div class="meta-v" style="display:flex;gap:0.65rem;flex-wrap:wrap;font-size:0.84rem">
+              <a href="${escHtml(act.fedlex_act_urls.de)}" target="_blank" rel="noopener noreferrer">DE ↗</a>
+              <a href="${escHtml(act.fedlex_act_urls.fr)}" target="_blank" rel="noopener noreferrer">FR ↗</a>
+              <a href="${escHtml(act.fedlex_act_urls.it)}" target="_blank" rel="noopener noreferrer">IT ↗</a>
+            </div>
+          </div>
+          <div class="meta-box" style="grid-column:1 / -1">
+            <div class="meta-k">${escHtml(t("act_lean_label"))} &amp; ${escHtml(t("act_theorems_label"))}</div>
+            <div style="font-size:0.83rem;margin-top:0.2rem">
+              Data: <code>${escHtml(act.module)}</code> · Check: <code>${escHtml(act.check_module)}</code> · Theorems: ${theoremsList}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="section-block">
+        <h2>${escHtml(t("act_hl_section"))} <span class="badge badge-kernel">${fmtNum(act.counts.hl_pairs, lang)} pairs / ${fmtNum(act.counts.hl_unique, lang)} provisions</span></h2>
+        ${
+          act.headline.length
+            ? renderHeadlineGroup(t("cls_repealed_live"), hlRepealed, "badge-repealed") +
+              renderHeadlineGroup(t("cls_missing"), hlMissing, "badge-missing")
+            : `<div class="panel"><p class="muted" style="margin:0">${escHtml(t("act_no_hl"))}</p></div>`
+        }
+      </section>
+
+      <section class="section-block">
+        <details class="panel-details">
+          <summary>${escHtml(t("act_ka_section", { n: fmtNum(act.counts.kept_apart, lang) }))}</summary>
+          ${
+            act.kept_apart.length
+              ? `<div class="toolbar no-print">
+                   <span class="faint">${act.kept_apart.length > 500 ? `Showing first 500 of ${fmtNum(act.kept_apart.length, lang)} rows (download CSV for all)` : `${fmtNum(act.kept_apart.length, lang)} rows`}</span>
+                   <button type="button" class="btn btn-sm" id="act-ka-csv">${escHtml(t("download_csv"))}</button>
+                 </div>
+                 <div class="table-wrap">
+                   <table class="data-table">
+                     <thead><tr><th>Class</th><th>Pair</th><th>eId</th><th>Kind</th><th>Context</th><th>Reason</th><th>Fedlex</th></tr></thead>
+                     <tbody>${kaRowsHtml}</tbody>
+                   </table>
+                 </div>`
+              : `<p class="muted" style="margin:0">${escHtml(t("act_ka_empty"))}</p>`
+          }
+        </details>
+      </section>
+
+      <section class="section-block">
+        <div class="panel" style="border-left:4px solid var(--cb-amber)">
+          <div class="panel-header">
+            <h2 style="margin:0">${escHtml(t("act_tierb_section"))}</h2>
+            <span class="badge badge-heuristic">Unverified candidates · Tier B</span>
+          </div>
+          <div class="callout callout-warn">${escHtml(t("act_tierb_warn", tbPrec))}</div>
+
+          ${
+            act.tierb_figures.length || act.tierb_refs.length
+              ? `${
+                  act.tierb_figures.length
+                    ? `<details class="panel-details" style="margin-bottom:0.75rem">
+                         <summary>${escHtml(t("act_tierb_figs", { n: fmtNum(act.tierb_figures.length, lang) }))}</summary>
+                         <div class="table-wrap">
+                           <table class="data-table">
+                             <thead><tr><th>eId</th><th>Context</th><th>Pattern</th><th>Types</th><th>DE</th><th>FR</th><th>IT</th></tr></thead>
+                             <tbody>${figRowsHtml}</tbody>
+                           </table>
+                         </div>
+                       </details>`
+                    : ""
+                }${
+                  act.tierb_refs.length
+                    ? `<details class="panel-details" style="margin-bottom:0">
+                         <summary>${escHtml(t("act_tierb_refs", { n: fmtNum(act.tierb_refs.length, lang) }))}</summary>
+                         <div class="table-wrap">
+                           <table class="data-table">
+                             <thead><tr><th>Lang</th><th>eId</th><th>Context</th><th>Citation text</th><th>Target</th><th>Status</th></tr></thead>
+                             <tbody>${refRowsHtml}</tbody>
+                           </table>
+                         </div>
+                       </details>`
+                    : ""
+                }`
+              : `<p class="muted" style="margin:0">${escHtml(t("act_no_tierb"))}</p>`
+          }
+        </div>
+      </section>
+    </div>`;
+
+  root.querySelector("#act-print-btn").addEventListener("click", () => window.print());
+  const kaCsvBtn = root.querySelector("#act-ka-csv");
+  if (kaCsvBtn) {
+    kaCsvBtn.addEventListener("click", () => {
+      const hdr = ["actid", "sr", "class", "src", "dst", "eid", "kind", "des", "ctx", "reason", "fedlex_link"];
+      const out = act.kept_apart.map((r) => [act.actid, act.sr, ...r]);
+      triggerCsvDownload(`lean-swiss-law-sr${act.sr}-kept-apart.csv`, hdr, out);
+    });
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 5. Finding Detail View (#/finding/<fid>)
+// ---------------------------------------------------------------------------
+export async function renderFindingView(root, ctx, fid) {
+  const { config, t, lang, loadAct } = ctx;
+  const tilde = fid.indexOf("~");
+  const actid = tilde > 0 ? fid.slice(0, tilde) : "";
+  if (!actid) {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/">${escHtml(t("back_home"))}</a></div>`;
+    return;
+  }
+
+  root.innerHTML = `<div class="container"><p class="muted">${escHtml(t("loading"))}</p></div>`;
+  let act;
+  try {
+    act = await loadAct(actid);
+  } catch {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/">${escHtml(t("back_home"))}</a></div>`;
+    return;
+  }
+
+  const finding = act.headline.find((f) => f.fid === fid);
+  if (!finding) {
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/act/${encodeURIComponent(actid)}">${escHtml(t("open_act"))}</a></div>`;
+    return;
+  }
+
+  const titleLang = lang === "fr" || lang === "it" ? lang : "de";
+  const actTitle = act.titles[titleLang] || act.titles.de;
+  const pairsText = finding.pairs.map((p) => `${p[0].toUpperCase()} → ${p[1].toUpperCase()}`).join(", ");
+  const clsBadge =
+    finding.cls === "repealed_live"
+      ? `<span class="badge badge-repealed">${escHtml(t("cls_repealed_live"))}</span>`
+      : `<span class="badge badge-missing">${escHtml(t("cls_missing"))}</span>`;
+
+  // Report / false positive block — strictly hidden while site/config.json has empty repo_url & contact_url
+  const reportBase = config.contact_url || (config.repo_url ? `${config.repo_url.replace(/\/$/, "")}/issues/new` : "");
+  const reportBlock = reportBase
+    ? `<section class="panel no-print" id="false-positive-box">
+         <h3>${escHtml(t("finding_fp_title"))}</h3>
+         <p class="muted">${escHtml(t("finding_fp_body", { fid: finding.fid, sr: act.sr, eid: finding.eid }))}</p>
+         <a class="btn btn-sm" href="${escHtml(reportBase)}" target="_blank" rel="noopener noreferrer">${escHtml(t("finding_fp_cta"))} ↗</a>
+       </section>`
+    : "";
+
+  root.innerHTML = `
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="#/browse?ch=${act.sr1}">SR ${act.sr1}</a>
+        <span>/</span>
+        <a href="#/act/${encodeURIComponent(act.actid)}">SR ${escHtml(act.sr)}</a>
+        <span>/</span>
+        <span class="mono">${escHtml(finding.eid)}</span>
+      </nav>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <div style="margin-bottom:0.35rem">${clsBadge} <span class="badge badge-kernel">Tier A · kernel-checked</span></div>
+            <h1 class="mono" style="font-size:1.35rem">SR ${escHtml(act.sr)} · ${escHtml(finding.eid)}</h1>
+            <p class="muted" style="margin:0.2rem 0 0"><a href="#/act/${encodeURIComponent(act.actid)}">${escHtml(actTitle)}</a></p>
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
+            <button type="button" class="btn btn-sm" id="copy-permalink-btn">${escHtml(t("finding_copy_permalink"))}</button>
+            <a class="btn btn-sm" href="#/act/${encodeURIComponent(act.actid)}">${escHtml(t("open_act"))}</a>
+          </div>
+        </div>
+
+        <div class="meta-grid">
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("finding_permalink"))}</div>
+            <div class="meta-v mono" id="finding-id-val">${escHtml(finding.fid)}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("finding_pairs_label"))}</div>
+            <div class="meta-v mono">${escHtml(pairsText)}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("finding_odd_label"))}</div>
+            <div class="meta-v mono">${finding.odd.toUpperCase()} (${escHtml(finding.odd_role)})</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("col_kind"))} / ${escHtml(t("col_ctx"))}</div>
+            <div class="meta-v mono">${escHtml(finding.kind)} · ${escHtml(finding.ctx)}</div>
+          </div>
+          <div class="meta-box" style="grid-column:1 / -1">
+            <div class="meta-k">${escHtml(t("finding_theorem_label"))}</div>
+            <div class="meta-v mono"><code>${escHtml(finding.theorem)}</code> (data: <code>${escHtml(finding.data_module)}</code>)</div>
+          </div>
+        </div>
+      </div>
+
+      <section class="section-block">
+        <h2>${escHtml(t("finding_side_by_side"))}</h2>
+        ${renderTriColumnComparison(finding, t, lang)}
+      </section>
+
+      <div class="section-block">${reportBlock}</div>
+    </div>`;
+
+  root.querySelector("#copy-permalink-btn").addEventListener("click", (e) => {
+    copyText(window.location.href, e.currentTarget, t("copied"));
+  });
+}
+
+// ---------------------------------------------------------------------------
+// 6. Facts & Method View (#/method)
+// ---------------------------------------------------------------------------
+export function renderMethodView(root, ctx) {
+  const { summary, t, lang } = ctx;
+  const f = summary.funnel;
+  const hl = summary.headline;
+  const ka = summary.kept_apart;
+  const lean = summary.lean;
+
+  const summaryVars = {
+    checked: fmtNum(f.checked, lang),
+    snapshot: summary.snapshot,
+    hl_missing: fmtNum(hl.missing, lang),
+    hl_repealed: fmtNum(hl.repealed_live, lang),
+    hl_acts: fmtNum(f.with_headline_finding, lang),
+    ka_total: fmtNum(ka.total_kept_apart, lang),
+    theorems: fmtNum(lean.theorems, lang),
+    commit: summary.git.commit,
+  };
+
+  const citeSentence = t("method_cite_text", summaryVars);
+
+  const precRows = summary.precision
+    .map(
+      (p) => `<tr>
+        <td>${escHtml(t(`cls_${p.class}`) || p.class)}${p.round ? ` (round ${p.round})` : ""}</td>
+        <td><span class="badge ${p.tier === "kernel" ? "badge-kernel" : "badge-heuristic"}">${p.tier === "kernel" ? "Tier A (kernel)" : "Tier B (unverified)"}</span></td>
+        <td class="num">${escHtml(fmtNum(p.population_now, lang))}</td>
+        <td class="num">${p.n}</td>
+        <td class="num">${p.real}</td>
+        <td class="num">${p.artefact}</td>
+        <td class="num">${p.legit}</td>
+        <td class="num">${p.cannot}</td>
+        <td class="num"><strong>${p.pct.toFixed(1)}%</strong></td>
+        <td class="num">${p.ci95[0].toFixed(1)}–${p.ci95[1].toFixed(1)}%</td>
+        <td>${escHtml(p.status === "faults" ? "faults" : "unverified candidates")}</td>
+      </tr>`
+    )
+    .join("");
+
+  const corrRows = summary.corrections
+    .map(
+      (c) => `<tr>
+        <td class="mono" style="white-space:nowrap">${escHtml(c.when)}</td>
+        <td><strong>${escHtml(c.what)}</strong></td>
+        <td class="mono">${escHtml(c.old)}</td>
+        <td class="mono">${escHtml(c.new)}</td>
+        <td>${escHtml(c.why)}</td>
+      </tr>`
+    )
+    .join("");
+
+  const skippedRows = summary.skipped_acts
+    .map(
+      (s) => `<tr>
+        <td class="mono">${escHtml(s.sr)}</td>
+        <td class="mono">${escHtml(s.actid)}</td>
+        <td class="mono">${escHtml(s.reason)}</td>
+      </tr>`
+    )
+    .join("");
+
+  root.innerHTML = `
+    <div class="container">
+      <h1>${escHtml(t("method_title"))}</h1>
+
+      <section class="panel">
+        <h2>${escHtml(t("method_summary_title"))}</h2>
+        <p class="lead" id="plain-summary-text" style="font-size:0.98rem">${escHtml(t("method_summary_text", summaryVars))}</p>
+        <h3 style="margin-top:1.1rem">${escHtml(t("method_cite_title"))}</h3>
+        <div class="cite-box">
+          <p class="cite-text" id="cite-sentence">${escHtml(citeSentence)}</p>
+          <button type="button" class="btn btn-sm btn-primary" id="copy-cite-btn">${escHtml(t("method_copy_cite"))}</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>${escHtml(t("method_provenance"))}</h2>
+        <div class="meta-grid">
+          <div class="meta-box">
+            <div class="meta-k">Source</div>
+            <div class="meta-v"><a href="https://www.fedlex.admin.ch" target="_blank" rel="noopener noreferrer">Fedlex</a> (Swiss Federal Chancellery)</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("snapshot_label"))}</div>
+            <div class="meta-v mono">${escHtml(summary.snapshot)}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("build_label"))}</div>
+            <div class="meta-v mono">${escHtml(summary.git.commit)}</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">${escHtml(t("built_on"))}</div>
+            <div class="meta-v mono">${escHtml(summary.git.commit_date)}</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="explain-grid" style="margin-bottom:1.25rem">
+        <section class="panel" style="margin:0">
+          <h3>${escHtml(t("method_what_checked"))}</h3>
+          <ul style="padding-left:1.15rem;margin:0;font-size:0.88rem">
+            <li><strong>${fmtNum(f.acts_in_force, lang)}</strong> non-treaty Swiss federal acts in force (SR 1–9) on ${escHtml(summary.snapshot)}; <strong>${fmtNum(f.downloaded_3_langs, lang)}</strong> with Akoma Ntoso XML in DE, FR, and IT; <strong>${fmtNum(f.checked, lang)}</strong> checked by Lean 4 (<strong>${fmtNum(f.quarantined, lang)}</strong> quarantined, <strong>${fmtNum(f.skipped, lang)}</strong> skipped).</li>
+            <li><strong>${fmtNum(lean.nodes_total, lang)}</strong> structural nodes (DE: ${fmtNum(lean.nodes.de, lang)}, FR: ${fmtNum(lean.nodes.fr, lang)}, IT: ${fmtNum(lean.nodes.it, lang)}).</li>
+            <li><strong>${fmtNum(summary.links.total, lang)}</strong> tagged footnote links to SR acts (reported as counts, not errors: ${fmtNum(summary.links["0"], lang)} missing from index, ${fmtNum(summary.links["1"], lang)} repealed, ${fmtNum(summary.links["2"], lang)} in force outside corpus, ${fmtNum(summary.links["3"], lang)} in corpus).</li>
+          </ul>
+        </section>
+
+        <section class="panel" style="margin:0">
+          <h3>${escHtml(t("method_what_proved"))}</h3>
+          <ul style="padding-left:1.15rem;margin:0;font-size:0.88rem">
+            <li><strong>${fmtNum(lean.theorems, lang)}</strong> theorems proved by <code>decide +kernel</code> (core Lean 4 only; no <code>sorry</code>, no <code>native_decide</code>, no custom axioms; at most <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>).</li>
+            <li>For each act, the exact list per ordered pair of missing eIds and empty-stub-vs-live-text mismatches, tagged by context.</li>
+            <li>Hand-written correctness lemmas (<code>ChLaw/Correct.lean</code>: <code>cross_spec</code>, <code>linkReport_eq_spec</code>) prove that the comparison returns the exact key-ordered set difference.</li>
+            <li>A mutation test flipping one <code>live</code> flag causes the Lean build to fail.</li>
+          </ul>
+        </section>
+
+        <section class="panel" style="margin:0">
+          <h3>${escHtml(t("method_what_not_proved"))}</h3>
+          <ul style="padding-left:1.15rem;margin:0;font-size:0.88rem">
+            <li><strong>Legal meaning:</strong> a structural difference says nothing about legal effect, intent, or which language is authoritative.</li>
+            <li><strong>Fedlex data &amp; parser:</strong> the kernel checks the parsed data; the XML parser and generator rules are tested by golden tests and council sampling, not proved by Lean.</li>
+            <li><strong>Parent links &amp; key encoding at corpus scale:</strong> checked by Python scripts and generator (kernel-checked on test fixtures).</li>
+            <li><strong>Tier B heuristics:</strong> figures and plain-text references are Python pattern matches, never proved by Lean.</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="panel">
+        <h2>${escHtml(t("method_precision"))}</h2>
+        <div class="callout callout-warn">
+          <strong>Important:</strong> ${escHtml(t("precision_council_note"))} Models, not lawyers. In an earlier council round, two seats voted "real" on four items that the third seat rightly flagged as parser artefacts — the majority can be wrong, so treat precision figures as model-judged estimates.
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Class</th><th>Tier</th><th class="num">Pop.</th><th class="num">n</th>
+                <th class="num">Genuine</th><th class="num">Artefact</th><th class="num">Legit</th><th class="num">Cannot tell</th>
+                <th class="num">Precision</th><th class="num">95% Wilson CI</th><th>Published as</th>
+              </tr>
+            </thead>
+            <tbody>${precRows}</tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>${escHtml(t("method_caveats"))}</h2>
+        <ul style="padding-left:1.2rem;margin:0;font-size:0.9rem">
+          <li><strong>Snapshot only:</strong> reflects Fedlex consolidations applicable on ${escHtml(summary.snapshot)} with XML in all three languages. No historical versions.</li>
+          <li><strong>Scope:</strong> federal acts in SR 1–9 only. International treaties (SR 0.*) and cantonal law are out of scope.</li>
+          <li><strong>Kept-apart differences:</strong> non-body contexts (preamble, transitional/final, amending, annex), Fedlex-generated identifiers (<code>bull_uN</code>, <code>lbl_tab</code>, label-text eIds), and the ${fmtNum(summary.kept_apart.dup_conflict.acts, lang)} acts with conflicting duplicate eIds are never included in headline counts; their precision has not been measured.</li>
+          <li><strong>Tier B unverified candidates:</strong> number-word normalisation for figures and the council resolution policy for plain-text references are not yet implemented; both classes have low measured precision and are never mixed into headline totals.</li>
+          <li><strong>No human legal review:</strong> neither the full findings list nor the worked examples have been reviewed by a lawyer or Federal Chancellery linguist.</li>
+          <li><strong>Best-effort anchors:</strong> Fedlex act URLs are exact; <code>#…</code> provision anchors are best effort.</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>${escHtml(t("method_corrections"))}</h2>
+        <p class="muted" style="font-size:0.86rem">Every number that changed after first measurement during the build (from <code>CORRECTIONS.md</code>).</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>When (CET)</th><th>What</th><th>Old</th><th>New</th><th>Why</th></tr></thead>
+            <tbody>${corrRows}</tbody>
+          </table>
+        </div>
+      </section>
+
+      <details class="panel-details">
+        <summary>${escHtml(t("method_skipped", { n: summary.skipped_acts.length }))}</summary>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>SR</th><th>Act ID</th><th>Reason</th></tr></thead>
+            <tbody>${skippedRows}</tbody>
+          </table>
+        </div>
+      </details>
+    </div>`;
+
+  root.querySelector("#copy-cite-btn").addEventListener("click", (e) => {
+    copyText(citeSentence, e.currentTarget, t("copied"));
+  });
+}
+
+// ---------------------------------------------------------------------------
+// 7. Downloads View (#/downloads)
+// ---------------------------------------------------------------------------
+export function renderDownloadsView(root, ctx) {
+  const { summary, t, lang } = ctx;
+  const tbPrec = getTierBPrecision(summary);
+  const kernelFiles = summary.downloads.filter((d) => d.tier !== "heuristic");
+  const heurFiles = summary.downloads.filter((d) => d.tier === "heuristic");
+
+  function renderTable(files) {
+    return `<div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>${escHtml(t("dl_col_file"))}</th>
+            <th>${escHtml(t("dl_col_tier"))}</th>
+            <th class="num">${escHtml(t("dl_col_size"))}</th>
+            <th>${escHtml(t("dl_col_desc"))}</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${files
+            .map(
+              (d) => `<tr>
+                <td class="mono"><a href="./data/downloads/${encodeURIComponent(d.name)}" download="${escHtml(d.name)}">${escHtml(d.name)}</a></td>
+                <td><span class="badge ${d.tier === "heuristic" ? "badge-heuristic" : d.tier === "kernel" ? "badge-kernel" : "badge-muted"}">${escHtml(d.tier)}</span></td>
+                <td class="num mono">${escHtml(fmtBytes(d.bytes))}</td>
+                <td>${escHtml(t(d.desc_key, tbPrec))}</td>
+              </tr>`
+            )
+            .join("")}
+        </tbody>
+      </table>
+    </div>`;
+  }
+
+  root.innerHTML = `
+    <div class="container">
+      <h1>${escHtml(t("downloads_title"))}</h1>
+      <p class="muted">${escHtml(t("downloads_sub", { snapshot: summary.snapshot }))}</p>
+
+      <section class="panel">
+        <h2>${escHtml(t("tier_kernel"))} &amp; Metadata</h2>
+        ${renderTable(kernelFiles)}
+      </section>
+
+      <section class="panel" style="border-left:4px solid var(--cb-amber)">
+        <h2>${escHtml(t("tier_heuristic"))}</h2>
+        <div class="callout callout-warn">${escHtml(t("act_tierb_warn", tbPrec))}</div>
+        ${renderTable(heurFiles)}
+      </section>
+    </div>`;
+}

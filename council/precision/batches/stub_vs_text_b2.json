@@ -1,0 +1,426 @@
+{
+ "batch": 2,
+ "class": "repealed_live",
+ "items": [
+  {
+   "actid": "eli_cc_2008_112",
+   "class": "repealed_live",
+   "des": "Art. 3",
+   "dst": "fr",
+   "eid": "art_3",
+   "excerpts": {
+    "de": "{art_3} Art. 3 {art_3/para} Die nachstehenden Bundesgesetze werden wie folgt geändert:…[FN: Die Änderungen können unter AS 2008 447 konsultiert werden.]",
+    "fr": "{art_3} Art. 3 {art_3/para} Les lois fédérales mentionnées ci-après sont modifiées comme suit:…[FN: Les mod. peuvent être consultées au RO 2008 447.]",
+    "it": "{art_3} Art. 3 {art_3/para} ...[FN: Le mod. possono essere consultate alla RU 2008 447.]"
+   },
+   "item": 21,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 19 nodes; art_3 present)",
+    "fr": "(top level: 19 nodes; art_3 present)",
+    "it": "(top level: 19 nodes; art_3 present)"
+   },
+   "sr": "362",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2008_112",
+   "class": "repealed_live",
+   "des": "",
+   "dst": "fr",
+   "eid": "art_3/para",
+   "excerpts": {
+    "de": "{art_3} Art. 3 {art_3/para} Die nachstehenden Bundesgesetze werden wie folgt geändert:…[FN: Die Änderungen können unter AS 2008 447 konsultiert werden.]",
+    "fr": "{art_3} Art. 3 {art_3/para} Les lois fédérales mentionnées ci-après sont modifiées comme suit:…[FN: Les mod. peuvent être consultées au RO 2008 447.]",
+    "it": "{art_3} Art. 3 {art_3/para} ...[FN: Le mod. possono essere consultate alla RU 2008 447.]"
+   },
+   "item": 22,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para",
+    "it": "para†"
+   },
+   "sr": "362",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2008_521",
+   "class": "repealed_live",
+   "des": "3",
+   "dst": "de",
+   "eid": "art_3/para_3",
+   "excerpts": {
+    "de": "{art_3} Art. 3Gesuche {art_3/para_1} 1 Gesuche um Ausrichtung der Zulagen nach den Artikeln 1c und 2 sind von den Milchverwertern und Milchverwerterinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 monatlich eingereicht werden.[FN: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft s] {art_3/para_2} 2 Gesuche von Sömmerungsbetrieben sind der Administrationsstelle mindestens jährlich einmal einzureichen. {art_3/para",
+    "fr": "{art_3} Art. 3Demandes {art_3/para_1} 1 Les demandes de versement des suppléments visés aux art. 1c et 2 sont établies par les utilisateurs de lait. Elles sont adressées tous les mois au service administratif visé à l’art. 12.[FN: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en] {art_3/para_2} 2 Les demandes provenant d’exploitations d’estivage sont adressées au service administratif au moins une fois par an. {art_3/para_3} 3 Les deman",
+    "it": "{art_3} Art. 3Domande {art_3/para_1} 1 Le domande di versamento dei supplementi di cui agli articoli 1c e 2 devono essere inoltrate dal valorizzatore. Esse devono essere presentate mensilmente al servizio d’amministrazione secondo l’articolo 12.[FN: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in v] {art_3/para_2} 2 Le domande delle aziende d’estivazione devono essere presentate al servizio d’amministrazione almeno una volta all’anno. {"
+   },
+   "item": 23,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4†",
+    "fr": "para_1 para_2 para_3 para_4†",
+    "it": "para_1 para_2 para_3† para_5"
+   },
+   "sr": "916.350.2",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2008_521",
+   "class": "repealed_live",
+   "des": "3",
+   "dst": "fr",
+   "eid": "art_3/para_3",
+   "excerpts": {
+    "de": "{art_3} Art. 3Gesuche {art_3/para_1} 1 Gesuche um Ausrichtung der Zulagen nach den Artikeln 1c und 2 sind von den Milchverwertern und Milchverwerterinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 monatlich eingereicht werden.[FN: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft s] {art_3/para_2} 2 Gesuche von Sömmerungsbetrieben sind der Administrationsstelle mindestens jährlich einmal einzureichen. {art_3/para",
+    "fr": "{art_3} Art. 3Demandes {art_3/para_1} 1 Les demandes de versement des suppléments visés aux art. 1c et 2 sont établies par les utilisateurs de lait. Elles sont adressées tous les mois au service administratif visé à l’art. 12.[FN: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en] {art_3/para_2} 2 Les demandes provenant d’exploitations d’estivage sont adressées au service administratif au moins une fois par an. {art_3/para_3} 3 Les deman",
+    "it": "{art_3} Art. 3Domande {art_3/para_1} 1 Le domande di versamento dei supplementi di cui agli articoli 1c e 2 devono essere inoltrate dal valorizzatore. Esse devono essere presentate mensilmente al servizio d’amministrazione secondo l’articolo 12.[FN: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in v] {art_3/para_2} 2 Le domande delle aziende d’estivazione devono essere presentate al servizio d’amministrazione almeno una volta all’anno. {"
+   },
+   "item": 24,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4†",
+    "fr": "para_1 para_2 para_3 para_4†",
+    "it": "para_1 para_2 para_3† para_5"
+   },
+   "sr": "916.350.2",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2009_850",
+   "class": "repealed_live",
+   "des": "4",
+   "dst": "de",
+   "eid": "art_10/para_4",
+   "excerpts": {
+    "de": "{art_10} Art. 10Entschädigungsansprüche {art_10/para_1} 1 {art_10/para_1/listintro} Hat PUBLICA das Arbeitsverhältnis gekündigt, ohne dass die betroffene Person daran ein Verschulden trifft, so erhält diese eine Entschädigung wenn: {art_10/para_1/lbl_a} a. das Arbeitsverhältnis mindestens 15 Jahre gedauert hat; oder {art_10/para_1/lbl_b} b. die Person das 51. Altersjahr vollendet hat. {art_10/para_2} 2 {art_10/para_2/listintro} Die Auflösung des ",
+    "fr": "{art_10} Art. 10Droit à une indemnité {art_10/para_1} 1 {art_10/para_1/listintro} Lorsque PUBLICA résilie les rapports de travail sans qu’il y ait faute de l’employé, ce dernier reçoit une indemnité: {art_10/para_1/lbl_a} a. si les rapports de travail ont duré au moins 15 ans, ou {art_10/para_1/lbl_b} b. s’il est âgé d’au moins 51 ans. {art_10/para_2} 2 {art_10/para_2/listintro} La résiliation des rapports de travail est considérée comme due à un",
+    "it": "{art_10} Art. 10Diritto a un’indennità {art_10/para_1} 1 {art_10/para_1/listintro} Qualora PUBLICA disdica il rapporto di lavoro senza colpa della persona interessata, quest’ultima ha diritto a un’indennità se: {art_10/para_1/lbl_a} a. il rapporto di lavoro è durato almeno 15 anni; oppure {art_10/para_1/lbl_b} b. ha raggiunto l’età di 51 anni. {art_10/para_2} 2 {art_10/para_2/listintro} La risoluzione del rapporto di lavoro è considerata come dov"
+   },
+   "item": 25,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_7 para_8",
+    "fr": "para_1 para_2 para_3 para_4† para_7 para_8",
+    "it": "para_1 para_2 para_3 para_4† para_7 para_8"
+   },
+   "sr": "172.220.115",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2009_850",
+   "class": "repealed_live",
+   "des": "4",
+   "dst": "de",
+   "eid": "art_10/para_4",
+   "excerpts": {
+    "de": "{art_10} Art. 10Entschädigungsansprüche {art_10/para_1} 1 {art_10/para_1/listintro} Hat PUBLICA das Arbeitsverhältnis gekündigt, ohne dass die betroffene Person daran ein Verschulden trifft, so erhält diese eine Entschädigung wenn: {art_10/para_1/lbl_a} a. das Arbeitsverhältnis mindestens 15 Jahre gedauert hat; oder {art_10/para_1/lbl_b} b. die Person das 51. Altersjahr vollendet hat. {art_10/para_2} 2 {art_10/para_2/listintro} Die Auflösung des ",
+    "fr": "{art_10} Art. 10Droit à une indemnité {art_10/para_1} 1 {art_10/para_1/listintro} Lorsque PUBLICA résilie les rapports de travail sans qu’il y ait faute de l’employé, ce dernier reçoit une indemnité: {art_10/para_1/lbl_a} a. si les rapports de travail ont duré au moins 15 ans, ou {art_10/para_1/lbl_b} b. s’il est âgé d’au moins 51 ans. {art_10/para_2} 2 {art_10/para_2/listintro} La résiliation des rapports de travail est considérée comme due à un",
+    "it": "{art_10} Art. 10Diritto a un’indennità {art_10/para_1} 1 {art_10/para_1/listintro} Qualora PUBLICA disdica il rapporto di lavoro senza colpa della persona interessata, quest’ultima ha diritto a un’indennità se: {art_10/para_1/lbl_a} a. il rapporto di lavoro è durato almeno 15 anni; oppure {art_10/para_1/lbl_b} b. ha raggiunto l’età di 51 anni. {art_10/para_2} 2 {art_10/para_2/listintro} La risoluzione del rapporto di lavoro è considerata come dov"
+   },
+   "item": 26,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_7 para_8",
+    "fr": "para_1 para_2 para_3 para_4† para_7 para_8",
+    "it": "para_1 para_2 para_3 para_4† para_7 para_8"
+   },
+   "sr": "172.220.115",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2012_462",
+   "class": "repealed_live",
+   "des": "1bis",
+   "dst": "it",
+   "eid": "art_3/para_1_bis",
+   "excerpts": {
+    "de": "{art_3} Art. 3Sportarten[FN: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020,] {art_3/para_1} 1 J+S-Angebote können in den Sportarten nach Anhang 1 durchgeführt werden. {art_3/para_1_bis} 1bis …[FN: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015] {art_3/para_2} 2 Die Sportart Allround darf ausschliesslich für Kinder angeboten werden. {art_3/para_3} 3 Aktivitäten in Sportarten nach Artikel 6 Absatz 2 SpoFöV sind in einem J+S‑Angebo",
+    "fr": "{art_3} Art. 3Sports[FN: Nouvelle teneur selon le ch. I de l’O du DDPS du 8 avr.] {art_3/para_1} 1 Il est possible de réaliser des offres J+S dans les sports énumérés dans l’annexe 1. {art_3/para_1_bis} 1bis …[FN: Introduit par le ch. I de l’O du DDPS du 26 oct. 2015 (R] {art_3/para_2} 2 Le sport Allround ne peut être proposé qu’aux enfants. {art_3/para_3} 3 Toute activité dans l’un des sports visés à l’art. 6, al. 2, OESp est interdite dans les ",
+    "it": "{art_3} Art. 3Discipline sportive[FN: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr] {art_3/para_1} 1 Le offerte G+S possono essere svolte nelle discipline sportive elencate nell’allegato 1. {art_3/para_1_bis} 1bis L’allegato 1a stabilisce quali discipline sportive si suddividono in quali specialità.[FN: Introdotto dalla cifra I dell’O del DDPS del 26 ott. 201] {art_3/para_2} 2 La disciplina sportiva allround è riservata esclusivamente"
+   },
+   "item": 27,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_1_bis† para_2 para_3",
+    "fr": "para_1 para_1_bis† para_2 para_3",
+    "it": "para_1 para_1_bis para_2 para_3"
+   },
+   "sr": "415.011",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2012_462",
+   "class": "repealed_live",
+   "des": "1bis",
+   "dst": "it",
+   "eid": "art_3/para_1_bis",
+   "excerpts": {
+    "de": "{art_3} Art. 3Sportarten[FN: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020,] {art_3/para_1} 1 J+S-Angebote können in den Sportarten nach Anhang 1 durchgeführt werden. {art_3/para_1_bis} 1bis …[FN: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015] {art_3/para_2} 2 Die Sportart Allround darf ausschliesslich für Kinder angeboten werden. {art_3/para_3} 3 Aktivitäten in Sportarten nach Artikel 6 Absatz 2 SpoFöV sind in einem J+S‑Angebo",
+    "fr": "{art_3} Art. 3Sports[FN: Nouvelle teneur selon le ch. I de l’O du DDPS du 8 avr.] {art_3/para_1} 1 Il est possible de réaliser des offres J+S dans les sports énumérés dans l’annexe 1. {art_3/para_1_bis} 1bis …[FN: Introduit par le ch. I de l’O du DDPS du 26 oct. 2015 (R] {art_3/para_2} 2 Le sport Allround ne peut être proposé qu’aux enfants. {art_3/para_3} 3 Toute activité dans l’un des sports visés à l’art. 6, al. 2, OESp est interdite dans les ",
+    "it": "{art_3} Art. 3Discipline sportive[FN: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr] {art_3/para_1} 1 Le offerte G+S possono essere svolte nelle discipline sportive elencate nell’allegato 1. {art_3/para_1_bis} 1bis L’allegato 1a stabilisce quali discipline sportive si suddividono in quali specialità.[FN: Introdotto dalla cifra I dell’O del DDPS del 26 ott. 201] {art_3/para_2} 2 La disciplina sportiva allround è riservata esclusivamente"
+   },
+   "item": 28,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_1_bis† para_2 para_3",
+    "fr": "para_1 para_1_bis† para_2 para_3",
+    "it": "para_1 para_1_bis para_2 para_3"
+   },
+   "sr": "415.011",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2017_161",
+   "class": "repealed_live",
+   "des": "2bis",
+   "dst": "fr",
+   "eid": "art_2/para_2_bis",
+   "excerpts": {
+    "de": "{art_2} Art. 2Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen {art_2/para_1} 1 {art_2/para_1/listintro} Lebensmitteln dürfen Vitamine, Mineralstoffe und sonstige Stoffe zugesetzt werden: {art_2/para_1/lbl_a} a. zur Erhaltung oder zur Verbesserung des Nährwerts; {art_2/para_1/lbl_b} b. aus Gründen der Volksgesundheit. {art_2/para_2} 2 {art_2/para_2/listintro} Zulässig ist der Zusatz von Vitaminen, Mineralstoffen und sonstige Stoffen: {a",
+    "fr": "{art_2} Art. 2Adjonction de vitamines, de sels minéraux et d’autres substances {art_2/para_1} 1 {art_2/para_1/listintro} Des vitamines, des sels minéraux et d’autres substances peuvent être ajoutés aux denrées alimentaires: {art_2/para_1/lbl_a} a. pour en maintenir ou en améliorer la valeur nutritionnelle; {art_2/para_1/lbl_b} b. pour des raisons tenant à la santé publique. {art_2/para_2} 2 {art_2/para_2/listintro} Est autorisée l’adjonction de v",
+    "it": "{art_2} Art. 2Aggiunta di vitamine, sali minerali e altre sostanze {art_2/para_1} 1 {art_2/para_1/listintro} L’aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari è consentita per i seguenti scopi: {art_2/para_1/lbl_a} a. conservare o migliorare il valore nutritivo; {art_2/para_1/lbl_b} b. tutelare la salute della popolazione. {art_2/para_2} 2 {art_2/para_2/listintro} È autorizzata l’aggiunta di vitamine, sali minerali e "
+   },
+   "item": 29,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_2_bis† para_3 para_4 para_5",
+    "fr": "para_1 para_2 para_2_bis para_3 para_4 para_5",
+    "it": "para_1 para_2 para_2_bis para_3 para_4 para_5"
+   },
+   "sr": "817.022.32",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_161",
+   "class": "repealed_live",
+   "des": "2bis",
+   "dst": "it",
+   "eid": "art_2/para_2_bis",
+   "excerpts": {
+    "de": "{art_2} Art. 2Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen {art_2/para_1} 1 {art_2/para_1/listintro} Lebensmitteln dürfen Vitamine, Mineralstoffe und sonstige Stoffe zugesetzt werden: {art_2/para_1/lbl_a} a. zur Erhaltung oder zur Verbesserung des Nährwerts; {art_2/para_1/lbl_b} b. aus Gründen der Volksgesundheit. {art_2/para_2} 2 {art_2/para_2/listintro} Zulässig ist der Zusatz von Vitaminen, Mineralstoffen und sonstige Stoffen: {a",
+    "fr": "{art_2} Art. 2Adjonction de vitamines, de sels minéraux et d’autres substances {art_2/para_1} 1 {art_2/para_1/listintro} Des vitamines, des sels minéraux et d’autres substances peuvent être ajoutés aux denrées alimentaires: {art_2/para_1/lbl_a} a. pour en maintenir ou en améliorer la valeur nutritionnelle; {art_2/para_1/lbl_b} b. pour des raisons tenant à la santé publique. {art_2/para_2} 2 {art_2/para_2/listintro} Est autorisée l’adjonction de v",
+    "it": "{art_2} Art. 2Aggiunta di vitamine, sali minerali e altre sostanze {art_2/para_1} 1 {art_2/para_1/listintro} L’aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari è consentita per i seguenti scopi: {art_2/para_1/lbl_a} a. conservare o migliorare il valore nutritivo; {art_2/para_1/lbl_b} b. tutelare la salute della popolazione. {art_2/para_2} 2 {art_2/para_2/listintro} È autorizzata l’aggiunta di vitamine, sali minerali e "
+   },
+   "item": 30,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_2_bis† para_3 para_4 para_5",
+    "fr": "para_1 para_2 para_2_bis para_3 para_4 para_5",
+    "it": "para_1 para_2 para_2_bis para_3 para_4 para_5"
+   },
+   "sr": "817.022.32",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_687",
+   "class": "repealed_live",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_25/para_2/lbl_b",
+   "excerpts": {
+    "de": "{art_25/para_2} 2 {art_25/para_2/listintro} Der Plangenehmigungsentscheid enthält insbesondere: {art_25/para_2/lbl_a} a. die Entscheide über die Begehren aus Anhörungen und Einsprachen; {art_25/para_2/lbl_b} b.[FN: Aufgehoben durch Ziff. I 1 der V vom 19. Aug. 2020 über] … {art_25/para_2/lbl_c} c. Bedingungen und Auflagen,insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerin",
+    "fr": "{art_25/para_2} 2 {art_25/para_2/listintro} La décision portant sur l’approbation des plans contient notamment: {art_25/para_2/lbl_a} a. les décisions concernant les consultations et les oppositions; {art_25/para_2/lbl_b} b.[FN: Abrogée par le ch. I 1 de l’O du 19 août 2020 portant ad] … {art_25/para_2/lbl_c} c. les conditions et les charges, relatives notamment à la conception technique, aux mesures visant à protéger la santé des travailleurs et",
+    "it": "{art_25/para_2} 2 {art_25/para_2/listintro} La decisione di approvazione dei piani contiene segnatamente: {art_25/para_2/lbl_a} a. le decisioni sulle richieste risultanti da consultazioni e opposizioni; {art_25/para_2/lbl_b} b. le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7–10 LEspr[FN: RS 711]; {art_25/para_2/"
+   },
+   "item": 31,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "fr": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d† lbl_e"
+   },
+   "sr": "142.316",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_687",
+   "class": "repealed_live",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_25/para_2/lbl_b",
+   "excerpts": {
+    "de": "{art_25/para_2} 2 {art_25/para_2/listintro} Der Plangenehmigungsentscheid enthält insbesondere: {art_25/para_2/lbl_a} a. die Entscheide über die Begehren aus Anhörungen und Einsprachen; {art_25/para_2/lbl_b} b.[FN: Aufgehoben durch Ziff. I 1 der V vom 19. Aug. 2020 über] … {art_25/para_2/lbl_c} c. Bedingungen und Auflagen,insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerin",
+    "fr": "{art_25/para_2} 2 {art_25/para_2/listintro} La décision portant sur l’approbation des plans contient notamment: {art_25/para_2/lbl_a} a. les décisions concernant les consultations et les oppositions; {art_25/para_2/lbl_b} b.[FN: Abrogée par le ch. I 1 de l’O du 19 août 2020 portant ad] … {art_25/para_2/lbl_c} c. les conditions et les charges, relatives notamment à la conception technique, aux mesures visant à protéger la santé des travailleurs et",
+    "it": "{art_25/para_2} 2 {art_25/para_2/listintro} La decisione di approvazione dei piani contiene segnatamente: {art_25/para_2/lbl_a} a. le decisioni sulle richieste risultanti da consultazioni e opposizioni; {art_25/para_2/lbl_b} b. le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7–10 LEspr[FN: RS 711]; {art_25/para_2/"
+   },
+   "item": 32,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "fr": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d† lbl_e"
+   },
+   "sr": "142.316",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2017_687",
+   "class": "repealed_live",
+   "des": "d.",
+   "dst": "de",
+   "eid": "art_25/para_2/lbl_d",
+   "excerpts": {
+    "de": "{art_25/para_2} 2 {art_25/para_2/listintro} Der Plangenehmigungsentscheid enthält insbesondere: {art_25/para_2/lbl_a} a. die Entscheide über die Begehren aus Anhörungen und Einsprachen; {art_25/para_2/lbl_b} b.[FN: Aufgehoben durch Ziff. I 1 der V vom 19. Aug. 2020 über] … {art_25/para_2/lbl_c} c. Bedingungen und Auflagen,insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerin",
+    "fr": "{art_25/para_2} 2 {art_25/para_2/listintro} La décision portant sur l’approbation des plans contient notamment: {art_25/para_2/lbl_a} a. les décisions concernant les consultations et les oppositions; {art_25/para_2/lbl_b} b.[FN: Abrogée par le ch. I 1 de l’O du 19 août 2020 portant ad] … {art_25/para_2/lbl_c} c. les conditions et les charges, relatives notamment à la conception technique, aux mesures visant à protéger la santé des travailleurs et",
+    "it": "{art_25/para_2} 2 {art_25/para_2/listintro} La decisione di approvazione dei piani contiene segnatamente: {art_25/para_2/lbl_a} a. le decisioni sulle richieste risultanti da consultazioni e opposizioni; {art_25/para_2/lbl_b} b. le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7–10 LEspr[FN: RS 711]; {art_25/para_2/"
+   },
+   "item": 33,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "fr": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d† lbl_e"
+   },
+   "sr": "142.316",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2017_687",
+   "class": "repealed_live",
+   "des": "d.",
+   "dst": "fr",
+   "eid": "art_25/para_2/lbl_d",
+   "excerpts": {
+    "de": "{art_25/para_2} 2 {art_25/para_2/listintro} Der Plangenehmigungsentscheid enthält insbesondere: {art_25/para_2/lbl_a} a. die Entscheide über die Begehren aus Anhörungen und Einsprachen; {art_25/para_2/lbl_b} b.[FN: Aufgehoben durch Ziff. I 1 der V vom 19. Aug. 2020 über] … {art_25/para_2/lbl_c} c. Bedingungen und Auflagen,insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerin",
+    "fr": "{art_25/para_2} 2 {art_25/para_2/listintro} La décision portant sur l’approbation des plans contient notamment: {art_25/para_2/lbl_a} a. les décisions concernant les consultations et les oppositions; {art_25/para_2/lbl_b} b.[FN: Abrogée par le ch. I 1 de l’O du 19 août 2020 portant ad] … {art_25/para_2/lbl_c} c. les conditions et les charges, relatives notamment à la conception technique, aux mesures visant à protéger la santé des travailleurs et",
+    "it": "{art_25/para_2} 2 {art_25/para_2/listintro} La decisione di approvazione dei piani contiene segnatamente: {art_25/para_2/lbl_a} a. le decisioni sulle richieste risultanti da consultazioni e opposizioni; {art_25/para_2/lbl_b} b. le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7–10 LEspr[FN: RS 711]; {art_25/para_2/"
+   },
+   "item": 34,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "fr": "lbl_a lbl_b† lbl_c lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d† lbl_e"
+   },
+   "sr": "142.316",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2017_725",
+   "class": "repealed_live",
+   "des": "Art. 17",
+   "dst": "fr",
+   "eid": "art_17",
+   "excerpts": {
+    "de": "{art_17} Art. 17Koordinationsbestimmung {art_17/para} …[FN: Text eingefügt hiervor.]",
+    "fr": "{art_17} Art. 17Coordination {art_17/para} À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[FN: RS 817.0], la disposition ci-après aura la teneur suivante:Art. 1, al. 1, let. a, ch. 12…[FN: Texte inséré.]",
+    "it": "{art_17} Art. 17Coordinamento {art_17/para} All’entrata in vigore della legge del 20 giugno 2014[FN: RS 817.0] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:Art. 1 cpv. 1 lett. a n. 12... [FN: Testo inserito qui avanti.]"
+   },
+   "item": 35,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 105 nodes; art_17 present)",
+    "fr": "(top level: 105 nodes; art_17 present)",
+    "it": "(top level: 105 nodes; art_17 present)"
+   },
+   "sr": "314.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_725",
+   "class": "repealed_live",
+   "des": "",
+   "dst": "fr",
+   "eid": "art_17/para",
+   "excerpts": {
+    "de": "{art_17} Art. 17Koordinationsbestimmung {art_17/para} …[FN: Text eingefügt hiervor.]",
+    "fr": "{art_17} Art. 17Coordination {art_17/para} À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[FN: RS 817.0], la disposition ci-après aura la teneur suivante:Art. 1, al. 1, let. a, ch. 12…[FN: Texte inséré.]",
+    "it": "{art_17} Art. 17Coordinamento {art_17/para} All’entrata in vigore della legge del 20 giugno 2014[FN: RS 817.0] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:Art. 1 cpv. 1 lett. a n. 12... [FN: Testo inserito qui avanti.]"
+   },
+   "item": 36,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para†",
+    "fr": "para",
+    "it": "para"
+   },
+   "sr": "314.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_725",
+   "class": "repealed_live",
+   "des": "Art. 17",
+   "dst": "it",
+   "eid": "art_17",
+   "excerpts": {
+    "de": "{art_17} Art. 17Koordinationsbestimmung {art_17/para} …[FN: Text eingefügt hiervor.]",
+    "fr": "{art_17} Art. 17Coordination {art_17/para} À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[FN: RS 817.0], la disposition ci-après aura la teneur suivante:Art. 1, al. 1, let. a, ch. 12…[FN: Texte inséré.]",
+    "it": "{art_17} Art. 17Coordinamento {art_17/para} All’entrata in vigore della legge del 20 giugno 2014[FN: RS 817.0] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:Art. 1 cpv. 1 lett. a n. 12... [FN: Testo inserito qui avanti.]"
+   },
+   "item": 37,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 105 nodes; art_17 present)",
+    "fr": "(top level: 105 nodes; art_17 present)",
+    "it": "(top level: 105 nodes; art_17 present)"
+   },
+   "sr": "314.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_725",
+   "class": "repealed_live",
+   "des": "",
+   "dst": "it",
+   "eid": "art_17/para",
+   "excerpts": {
+    "de": "{art_17} Art. 17Koordinationsbestimmung {art_17/para} …[FN: Text eingefügt hiervor.]",
+    "fr": "{art_17} Art. 17Coordination {art_17/para} À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[FN: RS 817.0], la disposition ci-après aura la teneur suivante:Art. 1, al. 1, let. a, ch. 12…[FN: Texte inséré.]",
+    "it": "{art_17} Art. 17Coordinamento {art_17/para} All’entrata in vigore della legge del 20 giugno 2014[FN: RS 817.0] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:Art. 1 cpv. 1 lett. a n. 12... [FN: Testo inserito qui avanti.]"
+   },
+   "item": 38,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para†",
+    "fr": "para",
+    "it": "para"
+   },
+   "sr": "314.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_131/para_2",
+   "excerpts": {
+    "de": "{art_131} Art. 131[FN: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kra] {art_131/para_1} 1.Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. {art_131/para_2} 2.und 3. …[FN: Aufgehoben durch Ziff. I 2 des BG vom 17. Dez. 2021 über] {art_131/para_4} 4. {art_131/para_4/listintro} Der Dieb wird mi",
+    "fr": "{art_131} Art. 131[FN: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 202] {art_131/para_1} 1.Quiconque, pour se procurer ou procurer à un tiers un enrichissement illégitime, soustrait une chose mobilière appartenant à autrui dans le but de se l’approprier est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. {art_131/para_2} 2.et 3. Abrogés {art_131/para_4} 4. {art_131/para_4/listintro} Le vol est puni d’",
+    "it": "{art_131} Art. 131[FN: Nuovo testo giusta la cifra II della LF del 17 giu. 1994] {art_131/para_1} 1.Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. {art_131/para_2} 2.e 3. …[FN: Abrogati dalla cifra I n. 2 della LF del 17 dic. 2021 su] {art_131/para_4} 4. {art_131/para_4/listintro} Il colpevole è "
+   },
+   "item": 39,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_4 para_5",
+    "fr": "para_1 para_2 para_4 para_5",
+    "it": "para_1 para_2† para_4 para_5"
+   },
+   "sr": "321.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_131/para_2",
+   "excerpts": {
+    "de": "{art_131} Art. 131[FN: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kra] {art_131/para_1} 1.Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. {art_131/para_2} 2.und 3. …[FN: Aufgehoben durch Ziff. I 2 des BG vom 17. Dez. 2021 über] {art_131/para_4} 4. {art_131/para_4/listintro} Der Dieb wird mi",
+    "fr": "{art_131} Art. 131[FN: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 202] {art_131/para_1} 1.Quiconque, pour se procurer ou procurer à un tiers un enrichissement illégitime, soustrait une chose mobilière appartenant à autrui dans le but de se l’approprier est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. {art_131/para_2} 2.et 3. Abrogés {art_131/para_4} 4. {art_131/para_4/listintro} Le vol est puni d’",
+    "it": "{art_131} Art. 131[FN: Nuovo testo giusta la cifra II della LF del 17 giu. 1994] {art_131/para_1} 1.Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. {art_131/para_2} 2.e 3. …[FN: Abrogati dalla cifra I n. 2 della LF del 17 dic. 2021 su] {art_131/para_4} 4. {art_131/para_4/listintro} Il colpevole è "
+   },
+   "item": 40,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_4 para_5",
+    "fr": "para_1 para_2 para_4 para_5",
+    "it": "para_1 para_2† para_4 para_5"
+   },
+   "sr": "321.0",
+   "src": "it"
+  }
+ ]
+}

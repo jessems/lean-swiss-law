@@ -1,0 +1,636 @@
+{
+ "batch": 1,
+ "class": "missing",
+ "items": [
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "missing",
+   "des": "7.",
+   "dst": "fr",
+   "eid": "art_145/para_7",
+   "excerpts": {
+    "de": "{art_145} Art. 145[FN: Fassung gemäss Ziff. I des BG vom 21. Dez. 1950, in Kraf] {art_145/para_1} 1.Wer jemanden bei einem andern eines unehrenhaften Verhaltens oder anderer Tatsachen, die geeignet sind, seinen Ruf zu schädigen, beschuldigt oder verdächtigt,wer eine solche Beschuldigung oder Verdächtigung weiter verbreitet,wird auf Antrag des Verletzten oder der zur Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Ge",
+    "fr": "{art_145} Art. 145[FN: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 202] {art_145/para_1} 1.Quiconque, en s’adressant à un tiers, accuse une personne ou jette sur elle le soupçon de tenir une conduite contraire à l’honneur, ou de tout autre fait propre à porter atteinte à sa considération,quiconque propage une telle accusation ou un tel soupçon,est, sur plainte du lésé ou de l’organe compétent pour rendre l’ordonnance de procéder à une en",
+    "it": "{art_145} Art. 145[FN: Nuovo testo giusta la cifra I della LF del 21 dic. 1950,] {art_145/para_1} 1.Chiunque, comunicando con un terzo, incolpa o rende sospetta una persona di condotta disonorevole o di altri fatti che possano nuocere alla reputazione di lei,chiunque divulga una tale incolpazione o un tale sospetto,è punito, a querela della parte lesa o dell’autorità competente a dare l’ordine di procedere all’istruzione preparatoria, con una pen"
+   },
+   "item": 1,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_5 para_6 para_7†",
+    "fr": "para_1 para_2 para_3 para_4 para_5 para_6",
+    "it": "para_1 para_2 para_3 para_4 para_5 para_6 para_7†"
+   },
+   "sr": "321.0",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2011_731",
+   "class": "missing",
+   "des": "e.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_e",
+   "excerpts": {
+    "de": "{art_4/para} {art_4/para/listintro} Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen: {art_4/para/lbl_a} a. {art_4/para/lbl_a/listintro} warten und reparieren von Rahmen und Fahrwerksteilen: {art_4/para/lbl_a/lbl_1} 1. Rahmen prüfen und ersetzen, {art_4/para/lbl_a/lbl_2} 2. Räder, Radlager und Bereifungen prüfen, zusammenstellen und montieren, {art_4/para/lbl_a/lbl_3} 3. Radaufhängungen un",
+    "fr": "{art_4/para} {art_4/para/list_u1} {art_4/para/list_u1/listintro} La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants: {art_4/para/list_u1/lbl_a} a. {art_4/para/list_u1/lbl_a/listintro} entretenir et réparer des cadres et des châssis: {art_4/para/list_u1/lbl_a/lbl_1} 1. contrôler et remplacer des cadres, {art_4/para/list_u1/lbl_a/lbl_2} 2. contrôler, assembler et monter des roues",
+    "it": "{art_4/para} {art_4/para/listintro} La formazione prevede, nei seguenti campi di competenze operative, le competenze operative qui elencate: {art_4/para/lbl_a} a. {art_4/para/lbl_a/listintro} manutenzione e riparazione di telai e relative componenti: {art_4/para/lbl_a/lbl_1} 1. esaminare e sostituire telai, {art_4/para/lbl_a/lbl_2} 2. esaminare, assemblare e montare ruote, cuscinetti e pneumatici, {art_4/para/lbl_a/lbl_3} 3. esaminare, tenere in "
+   },
+   "item": 2,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f lbl_g",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e lbl_f lbl_g"
+   },
+   "sr": "412.101.221.71",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "5.",
+   "dst": "it",
+   "eid": "art_1_03/para_5",
+   "excerpts": {
+    "de": "{art_1_03} § 1.03Patentpflicht {art_1_03/para} {art_1_03/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I der V des UVEK vom 2. Nov. 2012, in] Wer auf dem Rhein zwischen Basel (Mittlere Rheinbrücke – km 166,53) und Rheinfelden (Strassenbrücke – km 149,10) ein Fahrzeug führen will, bedarf eines Hochrheinpatentes nach dieser Verordnung für die jeweilige Fahrzeugart und ‑grösse. {art_1_03/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I der V des UVEK vom 2. Nov.",
+    "fr": "{art_1_03} Art. 1.03Patente obligatoire {art_1_03/para_1} 1.Pour conduire un bateau sur le secteur du Rhin entre Bâle (pont «Mittlere Rheinbrücke», p.k. 166.53) et Rheinfelden (pont-route, p.k. 149.10), il faut être titulaire d’une patente du Rhin supérieur, conformément au présent règlement, pour le type et la dimension du bateau concerné.[FN: Nouvelle teneur selon le ch. I de l’O du DETEC du 2 nov. 20] {art_1_03/para_2} 2.La grande ou la petite",
+    "it": "{art_1_03} Art. 1.03Obbligo di una patente {art_1_03/para} {art_1_03/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I dell’O del DATEC del 2 nov. 2012] Per condurre un naviglio sul Reno tra Basilea (ponte «Mittlere Rheinbrücke» – km 166.53) e Rheinfelden (ponte-strada – km 149.10) occorre essere titolare di una patente per il Reno superiore, conformemente al presente regolamento, per il tipo e le dimensioni del naviglio interessato. {art_1_03/para/l"
+   },
+   "item": 3,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4 para_5",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2007_692",
+   "class": "missing",
+   "des": "3",
+   "dst": "it",
+   "eid": "art_12/para_3",
+   "excerpts": {
+    "de": "{art_12} Art. 12Ausnahmebewilligung für Nachtarbeit (Art. 17 Abs. 5 und 31 Abs. 4 ArG) {art_12/para_1} 1 {art_12/para_1/listintro} Die Beschäftigung Jugendlicher ab 16 Jahren zwischen 22 und 6 Uhr während höchstens neun Stunden innerhalb von zehn Stunden kann bewilligt werden, sofern: {art_12/para_1/lbl_a} a. {art_12/para_1/lbl_a/listintro} die Beschäftigung in der Nacht unentbehrlich ist, um: {art_12/para_1/lbl_a/lbl_1} 1. die Ziele einer berufl",
+    "fr": "{art_12} Art. 12Autorisation exceptionnelle pour le travail de nuit (art. 17, al. 5, et 31, al. 4, LTr) {art_12/para_1} 1 {art_12/para_1/listintro} L’occupation de jeunes de plus de 16 ans entre 22 heures et 6 heures pendant neuf heures au maximum dans un intervalle de dix heures peut être autorisée pour autant: {art_12/para_1/lbl_a} a. {art_12/para_1/lbl_a/listintro} que cette occupation la nuit soit indispensable pour: {art_12/para_1/lbl_a/lbl_",
+    "it": "{art_12} Art. 12Autorizzazione eccezionale del lavoro notturno (art. 17 cpv. 5 e 31 cpv. 4 LL) {art_12/para_1} 1 {art_12/para_1/listintro} L’occupazione di giovani di età superiore ai 16 anni tra le ore 22.00 e le ore 06.00 per al massimo nove ore in un intervallo di 10 ore può essere autorizzata se: {art_12/para_1/lbl_a} a. {art_12/para_1/lbl_a/listintro} l’occupazione notturna è indispensabile per: {art_12/para_1/lbl_a/lbl_1} 1. raggiungere gli"
+   },
+   "item": 4,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para_1"
+   },
+   "sr": "822.115",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2007_281",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_34_b/para_1/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_34_b/para_1 not found in this language)",
+    "fr": "{art_34_b/para_1} 1 {art_34_b/para_1/listintro} SOAS contient les données: {art_34_b/para_1/lbl_a} a. visées à l’art. 27 qui concernent les donneurs; {art_34_b/para_1/lbl_b} b. visées à l’art. 7 qui concernent les personnes inscrites sur la liste d’attente; {art_34_b/para_1/lbl_c} c. générées pendant la procédure d’attribution par les services impliqués dans l’optique d’une décision d’attribution; {art_34_b/para_1/lbl_d} d. des personnes admises ",
+    "it": "(anchor art_34_b/para_1 not found in this language)"
+   },
+   "item": 5,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c lbl_d lbl_e",
+    "it": ""
+   },
+   "sr": "810.212.4",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "a.",
+   "dst": "de",
+   "eid": "art_1_03/para_3/lbl_a",
+   "excerpts": {
+    "de": "(anchor art_1_03/para_3 not found in this language)",
+    "fr": "{art_1_03/para_3} 3. {art_1_03/para_3/listintro} Pour conduire un bateau sur le secteur entre le garage aval de l’écluse de Birsfelden et le pont-route de Rheinfelden, il suffit: {art_1_03/para_3/lbl_a} a. d’un certificat de conduite valable d’un Etat riverain du Rhin ou de la Belgique; {art_1_03/para_3/lbl_b} b. d’un certificat de conduite selon les art. 1 et 2 de la directive 91/672/CEE du 16 décembre 1991[FN: JO no L 373 du 31.12.1991, p. 29.]",
+    "it": "(anchor art_1_03/para_3 not found in this language)"
+   },
+   "item": 6,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": ""
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "a.",
+   "dst": "fr",
+   "eid": "art_70/para/lbl_a",
+   "excerpts": {
+    "de": "(anchor art_70/para not found in this language)",
+    "fr": "(anchor art_70/para not found in this language)",
+    "it": "{art_70/para} {art_70/para/listintro} 1 Il sistema di pagamento deve disporre di liquidità di cui all’articolo 58 capoverso 1 sufficienti per: {art_70/para/lbl_a} a. far fronte alle proprie obbligazioni di pagamento in tutte le valute anche in caso di inadempienza del partecipante nei confronti del quale esso presenta l’esposizione maggiore, in condizioni di mercato estreme ma plausibili; e {art_70/para/lbl_b} b. poter fornire i propri servizi e "
+   },
+   "item": 7,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "",
+    "it": "lbl_a lbl_b"
+   },
+   "sr": "958.11",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1996_2877_2877_2877",
+   "class": "missing",
+   "des": "P.",
+   "dst": "de",
+   "eid": "art_9/para_4/lbl_P",
+   "excerpts": {
+    "de": "{art_9/para_4} 4 {art_9/para_4/listintro} In Kolonne 3 ist die Art des Begehrens durch den Anfangsbuchstaben anzugeben. Es bezeichnet somit: {art_9/para_4/lbl_B} B: das Betreibungsbegehren; {art_9/para_4/lbl_F} F: das Fortsetzungsbegehren; {art_9/para_4/lbl_V} V: das Verwertungsbegehren. {art_9/para_5} 5 In Kolonne 4 wird durch ein E angegeben, dass ein Empfangsschein verlangt und ausgestellt worden ist; wurde ein solcher nicht verlangt, so wird ",
+    "fr": "{art_9/para_4} 4 {art_9/para_4/listintro} Dans la colonne 3, on indiquera le genre de réquisition par une initiale, de la façon suivante: {art_9/para_4/lbl_P} P: réquisition de poursuite; {art_9/para_4/lbl_C} C: réquisition de continuer la poursuite; {art_9/para_4/lbl_V} V: réquisition de vente. {art_9/para_5} 5 Dans la colonne 4, on indiquera par un R qu’il a été demandé et délivré un reçu; s’il n’en a pas été demandé, tracer un trait horizontal",
+    "it": "{art_9/para_4} 4 {art_9/para_4/listintro} Nella colonna n. 3 si deve indicare il genere della domanda con la relativa iniziale, e cioè con la lettera: {art_9/para_4/lbl_E} E. la domanda d’esecuzione; {art_9/para_4/lbl_P} P. la domanda di proseguire l’esecuzione; e {art_9/para_4/lbl_V} V. la domanda di vendita. {art_9/para_5} 5 Nella colonna n. 4 si menzionerà con una R. se fu chiesta e rilasciata una ricevuta della domanda d’esecuzione, o con un "
+   },
+   "item": 8,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_B lbl_F lbl_V",
+    "fr": "lbl_P lbl_C lbl_V",
+    "it": "lbl_E lbl_P lbl_V"
+   },
+   "sr": "281.31",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "missing",
+   "des": "a.",
+   "dst": "it",
+   "eid": "art_6/para_6/lbl_a",
+   "excerpts": {
+    "de": "{art_6/para_6} 6 {art_6/para_6/listintro} Handelt es sich um mehrere Frachtstücke, so gilt Folgendes: {art_6/para_6/lbl_a} a. Der Luftfrachtführer kann vom Absender verlangen, dass dieser für die einzelnen Frachtstücke separate Luftfrachtbriefe ausstellt. {art_6/para_6/lbl_b} b. Verwendet der Luftfrachtführer elektronische Aufzeichnungen, so kann der Absender vom Luftfrachtführer verlangen, dass dieser ihm für die einzelnen Frachtstücke separate ",
+    "fr": "(anchor art_6/para_6 not found in this language)",
+    "it": "(anchor art_6/para_6 not found in this language)"
+   },
+   "item": 9,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b",
+    "fr": "",
+    "it": ""
+   },
+   "sr": "748.411",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "b.",
+   "dst": "it",
+   "eid": "art_2_01/para_3/lbl_b",
+   "excerpts": {
+    "de": "(anchor art_2_01/para_3 not found in this language)",
+    "fr": "{art_2_01/para_3} 3.Le temps de navigation doit avoir été effectué à bord de bateaux dont la conduite nécessite la grande ou la petite patente du Rhin supérieur ou la grande ou la petite patente du Rhin selon le règlement du 2 juin 2010 relatif au personnel de la navigation sur le Rhin.[FN: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 déc. 2] 180 jours de navigation effective en navigation intérieure comptent pour un an de temps de naviga",
+    "it": "(anchor art_2_01/para_3 not found in this language)"
+   },
+   "item": 10,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "lbl_a lbl_b",
+    "it": ""
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "3.",
+   "dst": "de",
+   "eid": "art_3_05/para_3",
+   "excerpts": {
+    "de": "{art_3_05} § 3.05Befreiungen und Erleichterungen {art_3_05/para} {art_3_05/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 10 der V des UVEK vom 22. Nov. 2007] Wer eine berufsbezogene Abschlussprüfung bestanden hat, kann von dem Teil der Prüfung befreit werden, der sich auf diejenigen Kenntnisse und Fertigkeiten bezieht, die Gegenstand einer von den Schweizerischen Rheinhäfen als gleichwertig anerkannten Prüfung waren. {art_3_05/para/lbl_2} 2. Wer ein ",
+    "fr": "{art_3_05} Art. 3.05Dispenses et extensions {art_3_05/para_1} 1.Le candidat qui a réussi l’examen final d’une formation professionnelle peut être dispensé de la partie de l’examen portant sur les connaissances et aptitudes qui ont fait l’objet d’un examen reconnu comme équivalent par les Ports Rhénans Suisses.[FN: Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov] {art_3_05/para_2} 2.Le titulaire d’un certificat de conduite visé à l’art",
+    "it": "{art_3_05} Art. 3.05Dispense e agevolazioni {art_3_05/para} {art_3_05/para/lbl_1} 1.[FN: Nuovo testo giusta il n. I 10 dell’O del DATEC del 22 nov.] Chi ha superato un esame finale professionale può essere dispensato dall’esame su conoscenze e capacità che sono state oggetto di un esame riconosciuto come equivalente dai Porti Renani Svizzeri. {art_3_05/para/lbl_2} 2. Il titolare di un certificato di capacità nautica ai sensi dell’articolo 1.03 nu"
+   },
+   "item": 11,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1 para_2 para_3 para_4 para_5",
+    "it": "para"
+   },
+   "sr": "747.224.221",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "missing",
+   "des": "Art. 54 a 57",
+   "dst": "de",
+   "eid": "art_54_57",
+   "excerpts": {
+    "de": "(anchor art_54_57 not found in this language)",
+    "fr": "{art_54_57} Art. 54 à 57[FN: Abrogé par le ch. I de la LF du 5 oct. 2007, avec effet au] {chap_7} Chapitre 7Dispositions finales {chap_7/sec_1} Section 1Dispositions cantonales d’exécution",
+    "it": "{art_54_57} Art. 54 a 57[FN: Abrogati dalla cifra I della LF del 5 ott. 2007, con effett] {chap_7} Capitolo 7: Disposizioni finali {chap_7/sec_1} Sezione 1: Disposizioni cantonali d’esecuzione"
+   },
+   "item": 12,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 260 nodes; art_54_57 absent)",
+    "fr": "(top level: 260 nodes; art_54_57 present)",
+    "it": "(top level: 260 nodes; art_54_57 present)"
+   },
+   "sr": "221.213.2",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_27_317_321_377",
+   "class": "missing",
+   "des": "2",
+   "dst": "fr",
+   "eid": "part_3/tit_26/chap_1/lvl_G/lvl_II/lvl_2",
+   "excerpts": {
+    "de": "{part_3/tit_26/chap_1/lvl_G/lvl_II} II. Nichtigkeit von Aktien, die vor der Eintragung ausgegeben werden[FN: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Aktienr]",
+    "fr": "{part_3/tit_26/chap_1/lvl_G/lvl_II} II. Nullité des actions émises avant l’inscription au registre du commerce[FN: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020]",
+    "it": "{part_3/tit_26/chap_1/lvl_G/lvl_II} II. Nullità delle azioni emesse prima dell’iscrizione[FN: Nuovo testo giusta la cifra I della LF del 19 giu. 2020]"
+   },
+   "item": 13,
+   "kind": "level",
+   "siblings_under_parent": {
+    "de": "",
+    "fr": "",
+    "it": "lvl_2"
+   },
+   "sr": "220",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2002_330",
+   "class": "missing",
+   "des": "4.",
+   "dst": "fr",
+   "eid": "art_2_02/para/lbl_4",
+   "excerpts": {
+    "de": "{art_2_02/para} {art_2_02/para/lbl_1} 1. Wer das Kleine Hochrheinpatent erwerben will, muss mindestens 21 Jahre alt und geeignet sein sowie mindestens ein Jahr Fahrzeit an Bord eines Fahrzeuges mit Maschinenantrieb in der Binnenschifffahrt als Matrose oder Matrosen-Motorwart nachweisen. {art_2_02/para/lbl_2} 2. {art_2_02/para/lbl_2/listintro} Geeignet ist, wer: {art_2_02/para/lbl_2/lbl_a} a.[FN: Fassung gemäss Ziff. I der V des UVEK vom 23. Dez. ",
+    "fr": "(anchor art_2_02/para not found in this language)",
+    "it": "{art_2_02/para} {art_2_02/para/lbl_1} 1. Chi intende ottenere la piccola patente per il Reno superiore deve avere almeno 21 anni ed essere idoneo. Deve inoltre provare almeno un anno di navigazione a bordo di un naviglio motorizzato nella navigazione interna quale marinaio o marinaio motorista. {art_2_02/para/lbl_2} 2. {art_2_02/para/lbl_2/listintro} È idoneo chi: {art_2_02/para/lbl_2/lbl_a} a.[FN: Nuovo testo giusta il n. I dell’O del DATEC del "
+   },
+   "item": 14,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4"
+   },
+   "sr": "747.224.221",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2011_731",
+   "class": "missing",
+   "des": "1.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_a/lbl_1",
+   "excerpts": {
+    "de": "{art_4/para/lbl_a} a. {art_4/para/lbl_a/listintro} warten und reparieren von Rahmen und Fahrwerksteilen: {art_4/para/lbl_a/lbl_1} 1. Rahmen prüfen und ersetzen, {art_4/para/lbl_a/lbl_2} 2. Räder, Radlager und Bereifungen prüfen, zusammenstellen und montieren, {art_4/para/lbl_a/lbl_3} 3. Radaufhängungen und Lenkungen prüfen, instand halten und ersetzen, {art_4/para/lbl_a/lbl_4} 4. Federungen und Dämpfungen prüfen, instand halten und instand setzen",
+    "fr": "(anchor art_4/para/lbl_a not found in this language)",
+    "it": "{art_4/para/lbl_a} a. {art_4/para/lbl_a/listintro} manutenzione e riparazione di telai e relative componenti: {art_4/para/lbl_a/lbl_1} 1. esaminare e sostituire telai, {art_4/para/lbl_a/lbl_2} 2. esaminare, assemblare e montare ruote, cuscinetti e pneumatici, {art_4/para/lbl_a/lbl_3} 3. esaminare, tenere in buono stato e sostituire sospensioni delle ruote e sterzi, {art_4/para/lbl_a/lbl_4} 4. esaminare, tenere in buono stato e riparare sospension"
+   },
+   "item": 15,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5"
+   },
+   "sr": "412.101.221.71",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2017_609",
+   "class": "missing",
+   "des": "d.",
+   "dst": "fr",
+   "eid": "art_19/para/lbl_d",
+   "excerpts": {
+    "de": "{art_19/para} {art_19/para/listintro} Das Bundesamt für Gesundheit (BAG) betreibt die Datenbank Swiss Kidney Paired Donation System (SwissKiPaDoS) und stellt sie der Nationalen Zuteilungsstelle zur Erfüllung folgender Aufgaben zur Verfügung: {art_19/para/lbl_a} a. Bearbeiten der Daten inkompatibler und kompatibler Paare; {art_19/para/lbl_b} b. Ermittlung der kompatiblen Paare nach Artikel 7; {art_19/para/lbl_c} c. Ermittlung der besten Kombinatio",
+    "fr": "(anchor art_19/para not found in this language)",
+    "it": "{art_19/para} {art_19/para/listintro} L’Ufficio federale della sanità pubblica (UFSP) gestisce la banca dati Swiss Kidney Paired Donation System (SwissKiPaDoS) e la mette a disposizione del servizio nazionale di attribuzione per l’adempimento dei seguenti compiti: {art_19/para/lbl_a} a. il trattamento dei dati di coppie incompatibili e compatibili; {art_19/para/lbl_b} b. la determinazione delle coppie compatibili ai sensi dell’articolo 7; {art_19"
+   },
+   "item": 16,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "",
+    "it": "lbl_a lbl_b lbl_c lbl_d"
+   },
+   "sr": "810.212.3",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1994_3050_3050_3050",
+   "class": "missing",
+   "des": "3",
+   "dst": "it",
+   "eid": "art_27_bbis/para_3",
+   "excerpts": {
+    "de": "{art_27_bbis} Art. 27bbis[FN: Eingefügt durch Anhang Ziff. 16 der V vom 23. Aug. 2023]Meldepflichten {art_27_bbis/para_1} 1 Das BAZL informiert das Bundesamt für Landestopografie (swisstopo) über den Abschluss eines Plangenehmigungsverfahrens durch Zustellung der Plangenehmigungsverfügung und der vom swisstopo benötigten Pläne. {art_27_bbis/para_2} 2 {art_27_bbis/para_2/listintro} Bei Bauten und Anlagen, die eine Nachführung der amtlichen Vermess",
+    "fr": "(anchor art_27_bbis not found in this language)",
+    "it": "(anchor art_27_bbis not found in this language)"
+   },
+   "item": 17,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3",
+    "fr": "",
+    "it": ""
+   },
+   "sr": "748.131.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "1",
+   "dst": "it",
+   "eid": "art_70/para_1",
+   "excerpts": {
+    "de": "{art_70} Art. 70Liquidität (Art. 82 FinfraG) {art_70/para_1} 1 {art_70/para_1/listintro} Das Zahlungssystem muss über Liquidität gemäss Artikel 58 Absatz 1 verfügen, die ausreicht, um: {art_70/para_1/lbl_a} a. seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und {art_70/para_1/lbl_b} b. seine Die",
+    "fr": "{art_70} Art. 70Liquidités (art. 82 LIMF) {art_70/para_1} 1 {art_70/para_1/listintro} Le système de paiement dispose de liquidités suffisantes au sens de l’art. 58, al. 1, pour: {art_70/para_1/lbl_a} a. honorer ses obligations de paiement dans toutes les devises et dans des conditions de marché extrêmes mais plausibles, même en cas de défaillance du participant l’exposant au plus grand risque, et {art_70/para_1/lbl_b} b. exécuter ses services et ",
+    "it": "{art_70} Art. 70Liquidità (art. 82 LInFi) {art_70/para} {art_70/para/listintro} 1 Il sistema di pagamento deve disporre di liquidità di cui all’articolo 58 capoverso 1 sufficienti per: {art_70/para/lbl_a} a. far fronte alle proprie obbligazioni di pagamento in tutte le valute anche in caso di inadempienza del partecipante nei confronti del quale esso presenta l’esposizione maggiore, in condizioni di mercato estreme ma plausibili; e {art_70/para/l"
+   },
+   "item": 18,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para"
+   },
+   "sr": "958.11",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "missing",
+   "des": "4",
+   "dst": "it",
+   "eid": "art_95/para_4",
+   "excerpts": {
+    "de": "{art_95} Art. 95Bestätigung der Vertragsbedingungen (Art. 108 Bst. a FinfraG) {art_95/para_1} 1 Die Vertragsbedingungen müssen spätestens am übernächsten Geschäftstag nach dem Abschluss des OTC-Derivatgeschäfts gegenseitig bestätigt werden. {art_95/para_2} 2 Nach 16 Uhr abgeschlossene OTC-Derivatgeschäfte sind spätestens am dritten Geschäftstag nach Abschluss zu bestätigen. {art_95/para_3} 3 Für komplexe Transaktionen und für kleine Gegenparteien",
+    "fr": "{art_95} Art. 95Confirmation des termes du contrat (art. 108, let. a, LIMF) {art_95/para_1} 1 Les conditions contractuelles doivent être confirmées mutuellement au plus tard le deuxième jour ouvrable suivant la conclusion de l’opération sur dérivés de gré à gré. {art_95/para_2} 2 Les opérations sur dérivés de gré à gré conclues après 16 heures doivent être confirmées au plus tard le troisième jour ouvrable suivant la conclusion. {art_95/para_3} 3",
+    "it": "{art_95} Art. 95Conferma delle condizioni contrattuali (art. 108 lett. a LInFi) {art_95/para} 1 Le condizioni contrattuali devono essere confermate reciprocamente al più tardi il secondo giorno operativo successivo alla conclusione dell’operazione in derivati OTC.2 Le operazioni in derivati OTC concluse dopo le ore 16 devono essere confermate al più tardi il terzo giorno operativo successivo alla conclusione dell’operazione.3 Per le transazioni c"
+   },
+   "item": 19,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para"
+   },
+   "sr": "958.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2017_609",
+   "class": "missing",
+   "des": "1",
+   "dst": "de",
+   "eid": "art_19/para_1",
+   "excerpts": {
+    "de": "{art_19} Art. 19Betrieb und Zweck {art_19/para} {art_19/para/listintro} Das Bundesamt für Gesundheit (BAG) betreibt die Datenbank Swiss Kidney Paired Donation System (SwissKiPaDoS) und stellt sie der Nationalen Zuteilungsstelle zur Erfüllung folgender Aufgaben zur Verfügung: {art_19/para/lbl_a} a. Bearbeiten der Daten inkompatibler und kompatibler Paare; {art_19/para/lbl_b} b. Ermittlung der kompatiblen Paare nach Artikel 7; {art_19/para/lbl_c} c",
+    "fr": "{art_19} Art. 19Exploitation et objectif {art_19/para_1} 1 {art_19/para_1/listintro} L’Office fédéral de la santé publique (OFSP) exploite la banque de données Swiss Kidney Paired Donation System (SwissKiPaDoS) et la met à la disposition du service national des attributions pour lui permettre d’accomplir les tâches qui lui incombent, à savoir: {art_19/para_1/lbl_a} a. le traitement des données concernant les paires incompatibles et les paires com",
+    "it": "{art_19} Art. 19Gestione e scopo {art_19/para} {art_19/para/listintro} L’Ufficio federale della sanità pubblica (UFSP) gestisce la banca dati Swiss Kidney Paired Donation System (SwissKiPaDoS) e la mette a disposizione del servizio nazionale di attribuzione per l’adempimento dei seguenti compiti: {art_19/para/lbl_a} a. il trattamento dei dati di coppie incompatibili e compatibili; {art_19/para/lbl_b} b. la determinazione delle coppie compatibili "
+   },
+   "item": 20,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para_1",
+    "it": "para"
+   },
+   "sr": "810.212.3",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2017_162",
+   "class": "missing",
+   "des": "1.",
+   "dst": "fr",
+   "eid": "art_1/para_1/lbl_a/lbl_1",
+   "excerpts": {
+    "de": "{art_1/para_1/lbl_a} a. {art_1/para_1/lbl_a/listintro} die Anwendungsbedingungen für: {art_1/para_1/lbl_a/lbl_1} 1. biologische, chemische und physikalische Verfahren zur Verlängerung der Haltbarkeit von Lebensmitteln, {art_1/para_1/lbl_a/lbl_2} 2. Verfahren zur Erhöhung der hygienisch-mikrobiologischen Sicherheit von Lebensmitteln; {art_1/para_1/lbl_b} b. die Verwendung von Enzymen und Extraktionslösungsmitteln in Lebensmitteln. {art_1/para_2} 2",
+    "fr": "(anchor art_1/para_1/lbl_a not found in this language)",
+    "it": "{art_1/para_1/lbl_a} a. {art_1/para_1/lbl_a/listintro} le condizioni di applicazione per: {art_1/para_1/lbl_a/lbl_1} 1. i procedimenti biologici, chimici e fisici per prolungare la conservabilità delle derrate alimentari, {art_1/para_1/lbl_a/lbl_2} 2. i procedimenti per aumentare la sicurezza igienico-microbiologica delle derrate alimentari; {art_1/para_1/lbl_b} b. l’uso di enzimi e solventi da estrazione nelle derrate alimentari. {art_1/para_2} "
+   },
+   "item": 21,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2",
+    "fr": "",
+    "it": "lbl_1 lbl_2"
+   },
+   "sr": "817.022.42",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1998_2863_2863_2863",
+   "class": "missing",
+   "des": "1.",
+   "dst": "it",
+   "eid": "art_41_a/para_4/lbl_b/lbl_1",
+   "excerpts": {
+    "de": "{art_41_a/para_4/lbl_b} b. {art_41_a/para_4/lbl_b/listintro} den topografischen Verhältnissen in Gewässerabschnitten: {art_41_a/para_4/lbl_b/lbl_1} 1. in denen das Gewässer den Talboden weitgehend ausfüllt, und {art_41_a/para_4/lbl_b/lbl_2} 2. die beidseitig von Hängen gesäumt sind, deren Steilheit keine landwirtschaftliche Bewirtschaftung zulässt.[FN: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft] {art_41_a/para_5} 5 {art_41_a/para_5/",
+    "fr": "{art_41_a/para_4/lbl_b} b. {art_41_a/para_4/lbl_b/listintro} aux conditions topographiques sur les tronçons de cours d’eau: {art_41_a/para_4/lbl_b/lbl_1} 1. qui occupent la majeure partie du fond de la vallée, et {art_41_a/para_4/lbl_b/lbl_2} 2. qui sont bordés des deux côtés de versants dont la déclivité ne permet aucune exploitation agricole.[FN: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, e] {art_41_a/para_5} 5 {art_41_a/para_5/list",
+    "it": "(anchor art_41_a/para_4/lbl_b not found in this language)"
+   },
+   "item": 22,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2",
+    "fr": "lbl_1 lbl_2",
+    "it": ""
+   },
+   "sr": "814.201",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2007_101",
+   "class": "missing",
+   "des": "1",
+   "dst": "fr",
+   "eid": "art_12/para_1",
+   "excerpts": {
+    "de": "{art_12} Art. 12Pflichten des Versicherers {art_12/para} {art_12/para/listintro} Bei Abgabe der Versichertenkarte muss der Versicherer die versicherte Person schriftlich, ausführlich und verständlich über die ihr zustehenden Rechte und Pflichten informieren. Diese Information muss insbesondere umfassen: {art_12/para/lbl_a} a. die Pflicht zur Verwendung der Karte beim Bezug von Leistungen; {art_12/para/lbl_b} b. die Aufklärung über die Rechte nach",
+    "fr": "{art_12} Art. 12Obligations de l’assureur {art_12/para} {art_12/para/listintro} Lorsque l’assureur remet la carte d’assuré à la personne assurée, il est tenu d’informer cette dernière par écrit, de manière détaillée et compréhensible, de ses droits et de ses obligations. Cette information fait état notamment: {art_12/para/lbl_a} a. de l’obligation d’utiliser la carte lors du recours à des prestations; {art_12/para/lbl_b} b. des droits mentionnés ",
+    "it": "{art_12} Art. 12Obblighi dell’assicuratore {art_12/para_1} 1 {art_12/para_1/listintro} Alla consegna della tessera d’assicurato, l’assicuratore informa per scritto l’assicurato, in modo dettagliato e comprensibile, in merito ai suoi diritti e obblighi. Fornisce segnatamente informazioni in merito: {art_12/para_1/lbl_a} a. all’obbligo di utilizzare la carta al momento della fruizione di prestazioni; {art_12/para_1/lbl_b} b. ai diritti di cui all’a"
+   },
+   "item": 23,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para",
+    "fr": "para",
+    "it": "para_1"
+   },
+   "sr": "832.105",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2011_731",
+   "class": "missing",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_b/lbl_2",
+   "excerpts": {
+    "de": "{art_4/para/lbl_b} b. {art_4/para/lbl_b/listintro} warten und reparieren von Antriebsbauteilen und Schaltkomponenten: {art_4/para/lbl_b/lbl_1} 1. Kettenantriebe und Kettenschaltungen prüfen und instand halten, {art_4/para/lbl_b/lbl_2} 2. Nabengetriebe prüfen und instand halten, {art_4/para/lbl_b/lbl_3} 3. Kupplungen prüfen und instand setzen, {art_4/para/lbl_b/lbl_4} 4. Getriebe prüfen und instand halten, {art_4/para/lbl_b/lbl_5} 5. Stufenlose An",
+    "fr": "(anchor art_4/para/lbl_b not found in this language)",
+    "it": "{art_4/para/lbl_b} b. {art_4/para/lbl_b/listintro} manutenzione e riparazione di componenti di azionamento e di cambio: {art_4/para/lbl_b/lbl_1} 1. esaminare e tenere in buono stato catene di trasmissione e cambi a catena, {art_4/para/lbl_b/lbl_2} 2. esaminare e tenere in buono stato cambi a mozzo, {art_4/para/lbl_b/lbl_3} 3. esaminare e riparare frizioni, {art_4/para/lbl_b/lbl_4} 4. esaminare e tenere in buono stato sistemi di cambio, {art_4/par"
+   },
+   "item": 24,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5"
+   },
+   "sr": "412.101.221.71",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2020_1016",
+   "class": "missing",
+   "des": "5.",
+   "dst": "fr",
+   "eid": "art_2/para_1/lbl_5",
+   "excerpts": {
+    "de": "{art_2/para_1} 1 {art_2/para_1/listintro} Soweit das EBG oder diese Verordnung nichts anderes vorsehen, sind bei Arbeitgeberentscheiden zuständig: {art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} der Verwaltungsrat gegenüber der Geschäftsführerin oder dem Geschäftsführer sowie gegenüber weiteren Mitgliedern der Geschäftsleitung betreffend: {art_2/para_1/lbl_a/lbl_1} 1. die Begründung, die Änderung und die Auflösung des Arbeitsverhältnisses,",
+    "fr": "{art_2/para_1} 1 {art_2/para_1/listintro} À moins que la LCdF ou la présente ordonnance n’en dispose autrement, sont compétents pour les décisions de l’employeur: {art_2/para_1/lbl_a} a. {art_2/para_1/lbl_a/listintro} le conseil d’administration à l’égard du directeur et des autres membres de la direction concernant: {art_2/para_1/lbl_a/lbl_1} 1. la conclusion, la modification et la résiliation des rapports de travail, {art_2/para_1/lbl_a/lbl_2} ",
+    "it": "{art_2/para_1} 1 {art_2/para_1/listintro} Sempre che la Lferr e la presente ordinanza non dispongano altrimenti, per le decisioni del datore di lavoro sono competenti: {art_2/para_1/lbl_a} a. il consiglio di amministrazione nei confronti del direttore e nei confronti di altri membri della direzione per quanto concerne: {art_2/para_1/lbl_1} 1. la costituzione, la modifica e la risoluzione del rapporto di lavoro, {art_2/para_1/lbl_2} 2. le indennit"
+   },
+   "item": 25,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c lbl_d",
+    "fr": "lbl_a lbl_b lbl_c lbl_d",
+    "it": "lbl_a lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_b lbl_c lbl_d"
+   },
+   "sr": "742.101.21",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2011_731",
+   "class": "missing",
+   "des": "4.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_e/lbl_4",
+   "excerpts": {
+    "de": "{art_4/para/lbl_e} e. {art_4/para/lbl_e/listintro} sicherstellen der internen Kommunikation und verwenden der korrekten Fachsprache: {art_4/para/lbl_e/lbl_1} 1. Technische Begriffe im internen Kommunikationsprozess anwenden, Zusammenhänge erklären und Fachgespräche führen, {art_4/para/lbl_e/lbl_2} 2. Elektrische Elemente und Messgrössen bestimmen, Bauteile ausmessen, diagnostizieren und ersetzen, {art_4/para/lbl_e/lbl_3} 3. Fertigungsverfahren un",
+    "fr": "(anchor art_4/para/lbl_e not found in this language)",
+    "it": "{art_4/para/lbl_e} e. {art_4/para/lbl_e/listintro} cura della comunicazione interna e utilizzo del linguaggio specifico del ramo: {art_4/para/lbl_e/lbl_1} 1. utilizzare termini tecnici nel processo di comunicazione interna, spiegare le interrelazioni e svolgere colloqui professionali, {art_4/para/lbl_e/lbl_2} 2. definire elementi elettrici e unità di misura, misurare componenti, diagnosticare ed eliminare eventuali guasti, {art_4/para/lbl_e/lbl_3"
+   },
+   "item": 26,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4"
+   },
+   "sr": "412.101.221.71",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1972_931_941_1102",
+   "class": "missing",
+   "des": "12e",
+   "dst": "de",
+   "eid": "art_1/para/lbl_12_e",
+   "excerpts": {
+    "de": "{art_1/para} {art_1/para/listintro} Das Gebiet der Eidgenossenschaft zerfällt in folgende Schätzungskreise: {art_1/para/lbl_1} 1.[FN: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über di] Kreis: Kanton Genf und die folgenden Bezirke des Kantons Waadt: Nyon, Morges, Lausanne, Ouest lausannois; {art_1/para/lbl_2} 2.[FN: Fassung gemäss Ziff. I 3 der V vom 19. Aug. 2020 über di] Kreis: die folgenden Bezirke des Kantons Waadt: Jura-Nord vaudois, G",
+    "fr": "{art_1/para} {art_1/para/listintro} Le territoire de la Confédération comprend les arrondissements d’estimation suivants: {art_1/para/lbl_1_r} 1er arrondissement:[FN: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020] le canton de Genève et les districts suivants du canton de Vaud: Nyon, Morges, Lausanne, Ouest lausannois; {art_1/para/lbl_2_e} 2e arrondissement:[FN: Nouvelle teneur selon le ch. I 3 de l’O du 19 août 2020] les districts suiv",
+    "it": "{art_1/para} {art_1/para/listintro} Il territorio della Confederazione è suddiviso nei seguenti circondari di stima: {art_1/para/lbl_1} 1° circondario:[FN: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che] il Cantone di Ginevra e i seguenti distretti del Cantone di Vaud: Nyon, Morges, Losanna, Ouest lausannois; {art_1/para/lbl_2} 2° circondario:[FN: Nuovo testo giusta il n. I 3 dell’O del 19 ago. 2020 che] i seguenti distretti del Cantone"
+   },
+   "item": 27,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_11 lbl_12 lbl_13",
+    "fr": "lbl_1_r lbl_2_e lbl_3_e lbl_4_e lbl_5_e lbl_6_e lbl_7_e lbl_8_e lbl_9_e lbl_10_e lbl_11_e lbl_12_e lbl_13_e",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6 lbl_7 lbl_8 lbl_9 lbl_10 lbl_11 lbl_12 lbl_13"
+   },
+   "sr": "711.11",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2008_832",
+   "class": "missing",
+   "des": "1",
+   "dst": "fr",
+   "eid": "art_25/para_1",
+   "excerpts": {
+    "de": "{art_25} Art. 25[FN: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft]Datenbekanntgabe {art_25/para_1} 1 Die MEBEKO, Ressort Ausbildung, leitet laufend alle Daten nach Artikel 24 Absatz 1 Buchstaben a–g zu den Personen, die die eidgenössische Prüfung bestanden haben, zuhanden des Medizinalberuferegisters an das Bundesamt für Gesundheit (BAG) weiter. {art_25/para_2} 2 Sie meldet auf Anfrage dem Bundesamt für Bevölkerungsschutz zuhanden des",
+    "fr": "{art_25} Art. 25[FN: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en]Communication des données {art_25/para} {art_25/para/lbl_tab} [tab]1 La section «formation universitaire» de la MEBEKO transmet au fur et à mesure à l’Office fédéral de la santé publique (OFSP) toutes les données visées à l’art. 24, al. 1, let. a à g, concernant les candidats ayant réussi l’examen fédéral pour le registre des professions médicales. {art_25/para/lbl_tab}",
+    "it": "{art_25} Art. 25[FN: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vi]Comunicazione dei dati {art_25/para_1} 1 La MEBEKO, sezione «Formazione», trasmette regolarmente all’Ufficio federale della sanità pubblica (UFSP) tutti i dati riguardanti i candidati che hanno superato l’esame federale conformemente all’articolo 24 capoverso 1 lettere a–g, affinché siano riportati nel registro delle professioni mediche. {art_25/para_2} 2 Su richiesta, "
+   },
+   "item": 28,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3",
+    "fr": "para",
+    "it": "para_1 para_2 para_3"
+   },
+   "sr": "811.113.3",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2011_731",
+   "class": "missing",
+   "des": "4.",
+   "dst": "fr",
+   "eid": "art_4/para/lbl_e/lbl_4",
+   "excerpts": {
+    "de": "{art_4/para/lbl_e} e. {art_4/para/lbl_e/listintro} sicherstellen der internen Kommunikation und verwenden der korrekten Fachsprache: {art_4/para/lbl_e/lbl_1} 1. Technische Begriffe im internen Kommunikationsprozess anwenden, Zusammenhänge erklären und Fachgespräche führen, {art_4/para/lbl_e/lbl_2} 2. Elektrische Elemente und Messgrössen bestimmen, Bauteile ausmessen, diagnostizieren und ersetzen, {art_4/para/lbl_e/lbl_3} 3. Fertigungsverfahren un",
+    "fr": "(anchor art_4/para/lbl_e not found in this language)",
+    "it": "{art_4/para/lbl_e} e. {art_4/para/lbl_e/listintro} cura della comunicazione interna e utilizzo del linguaggio specifico del ramo: {art_4/para/lbl_e/lbl_1} 1. utilizzare termini tecnici nel processo di comunicazione interna, spiegare le interrelazioni e svolgere colloqui professionali, {art_4/para/lbl_e/lbl_2} 2. definire elementi elettrici e unità di misura, misurare componenti, diagnosticare ed eliminare eventuali guasti, {art_4/para/lbl_e/lbl_3"
+   },
+   "item": 29,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4",
+    "fr": "",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4"
+   },
+   "sr": "412.101.221.71",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "missing",
+   "des": "1.",
+   "dst": "fr",
+   "eid": "chap_8/lvl_IX/lvl_1",
+   "excerpts": {
+    "de": "{chap_8/lvl_IX} IX. Pflichten beim gewerbsmässigen Ankauf von Schmelzgut {chap_8/lvl_IX/lvl_1} 1. Allgemeine Pflichten",
+    "fr": "(anchor chap_8/lvl_IX not found in this language)",
+    "it": "(anchor chap_8/lvl_IX not found in this language)"
+   },
+   "item": 30,
+   "kind": "level",
+   "siblings_under_parent": {
+    "de": "lvl_1 lvl_2",
+    "fr": "",
+    "it": ""
+   },
+   "sr": "941.311",
+   "src": "de"
+  }
+ ]
+}

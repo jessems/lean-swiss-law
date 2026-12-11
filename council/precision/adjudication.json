@@ -1,0 +1,4 @@
+{
+ "tierb_figures:24": {"vote": "artefact", "by": "orchestrator (claude-opus-5-5)", "why": "SR 412.101.220.61 Art. 8 para 2: the table figures agree; FR writes '2 cours' in digits where DE/IT use a number word. Extractor noise (word vs digit)."},
+ "tierb_refs:24": {"vote": "legit", "by": "orchestrator (claude-opus-5-5)", "why": "AsylV 2 Art. 56 para 1 cites 'Artikeln 57-60'; Art. 57-59b exist and are in force, Art. 60 is a repealed stub (parsed DE). A range whose last article was repealed later; not a wrong citation of a non-existent provision."}
+}

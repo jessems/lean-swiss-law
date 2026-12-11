@@ -1,0 +1,7 @@
+{"examples": [
+ {"act": "SR 220 (OR)", "class": "missing", "where": "Art. 644 para. 2", "detail": "German and French have paragraph art_644/para_2; the Italian XML encodes the same sentence as a heading-level container (lvl_2) outside the article.", "status": "verified"},
+ {"act": "SR 142.316 (VPGA)", "class": "repealed_live", "where": "Art. 25 para. 2 let. b and d", "detail": "German and French: let. b repealed, let. d in force. Italian: let. d repealed (footnote 'Abrogata ... 19 ago. 2020'), let. b in force with text.", "status": "verified"},
+ {"act": "SR 211.432.261 (GeomV)", "class": "missing", "where": "Art. 4 para. 2", "detail": "German and Italian have paragraph 2 with letters a-d; the French XML nests it in paragraph 1 behind a [tab] placeholder, its letters reusing the eIds of paragraph 1's letters.", "status": "verified"},
+ {"act": "SR 173.41 (PatGG)", "class": "missing", "where": "Art. 35 para. 2", "detail": "The German paragraph is numbered '22' (eId art_35/para_22); French and Italian have para_2.", "status": "verified"},
+ {"act": "SR 220 (OR)", "class": "missing", "where": "Art. 1033", "detail": "German has two paragraphs (the second with items 1-3); French and Italian have one paragraph with the same content.", "status": "verified"}
+]}

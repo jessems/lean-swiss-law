@@ -1,0 +1,157 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "missing_b2",
+ "votes": [
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "it merges para_2 text into para_1/listintro; para_2 eId absent"
+  },
+  {
+   "item": 32,
+   "vote": "real",
+   "why": "fr lbl_9_e vs de lbl_9; same item, different eId"
+  },
+  {
+   "item": 33,
+   "vote": "real",
+   "why": "fr lacks art_4_04/para anchor; eIds differ"
+  },
+  {
+   "item": 34,
+   "vote": "real",
+   "why": "de lacks art_34_b/para_1 anchor; uses different structure"
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "fr/it lack art_3335 though de has it; eId differs"
+  },
+  {
+   "item": 36,
+   "vote": "real",
+   "why": "it uses para/lbl_N while fr has para_N"
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "fr lacks art_3_06/para anchor; paragraph eId differs"
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "fr lacks art_11_b/para_1 anchor; eId differs"
+  },
+  {
+   "item": 39,
+   "vote": "real",
+   "why": "de/fr lack lvl_3 under lvl_VII; it adds level"
+  },
+  {
+   "item": 40,
+   "vote": "real",
+   "why": "de para_1 vs fr/it para for single paragraph; eIds differ"
+  },
+  {
+   "item": 41,
+   "vote": "real",
+   "why": "fr lacks art_4_02/para anchor; eIds differ"
+  },
+  {
+   "item": 42,
+   "vote": "real",
+   "why": "fr list wrapped differently; lbl_b/lbl_4 absent"
+  },
+  {
+   "item": 43,
+   "vote": "real",
+   "why": "fr lacks art_3_06/para anchor; eIds differ"
+  },
+  {
+   "item": 44,
+   "vote": "real",
+   "why": "it lacks art_2_04/para_1 anchor; uses other structure"
+  },
+  {
+   "item": 45,
+   "vote": "real",
+   "why": "it has no lbl elements in art_13/para_1; letters inline; lbl_f stub absent"
+  },
+  {
+   "item": 46,
+   "vote": "real",
+   "why": "de para/lbl_N vs fr para_N; eIds differ"
+  },
+  {
+   "item": 47,
+   "vote": "real",
+   "why": "it lacks para_3 that de has; fr also differs"
+  },
+  {
+   "item": 48,
+   "vote": "real",
+   "why": "it lacks art_2_04/para_1 anchor; uses other structure"
+  },
+  {
+   "item": 49,
+   "vote": "real",
+   "why": "fr list wrapped differently; lbl_f/lbl_2 absent"
+  },
+  {
+   "item": 50,
+   "vote": "real",
+   "why": "fr has para_1 with inline letters, no lbl_b element"
+  },
+  {
+   "item": 51,
+   "vote": "real",
+   "why": "de lacks art_5/para anchor; fr uses para/lbl_N"
+  },
+  {
+   "item": 52,
+   "vote": "real",
+   "why": "fr lacks lbl_3 level in art_1_03/para; structure differs"
+  },
+  {
+   "item": 53,
+   "vote": "real",
+   "why": "fr/it have single para; de has para_2 (footnote confirms)"
+  },
+  {
+   "item": 54,
+   "vote": "real",
+   "why": "it para vs fr para_1/para_2; eIds differ"
+  },
+  {
+   "item": 55,
+   "vote": "real",
+   "why": "it restarts numbering lbl_1..3 where de/fr use lbl_13..15"
+  },
+  {
+   "item": 56,
+   "vote": "real",
+   "why": "fr lacks lbl_2 anchor under art_3_02; structure differs"
+  },
+  {
+   "item": 57,
+   "vote": "real",
+   "why": "it has one para; de/fr have para_2 (footnote confirms)"
+  },
+  {
+   "item": 58,
+   "vote": "real",
+   "why": "fr has no lbl_a element; letter inline"
+  },
+  {
+   "item": 59,
+   "vote": "real",
+   "why": "de has para_1 without lbl elements; lbl_a absent"
+  },
+  {
+   "item": 60,
+   "vote": "real",
+   "why": "de/it lack art_34_b/para_1 anchor; eIds differ"
+  }
+ ]
+}

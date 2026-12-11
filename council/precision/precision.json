@@ -1,0 +1,116 @@
+{
+ "precision": [
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    91.1,
+    99.7
+   ],
+   "class": "missing",
+   "legit": 1,
+   "n": 60,
+   "pct": 98.3,
+   "population": 1849,
+   "population_now": 1804,
+   "real": 59,
+   "round": 1,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "faults"
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    91.1,
+    99.7
+   ],
+   "class": "missing",
+   "legit": 1,
+   "n": 60,
+   "pct": 98.3,
+   "population": 1804,
+   "population_now": 1804,
+   "real": 59,
+   "round": 2,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261211,
+   "status": "faults"
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    89.8,
+    100.0
+   ],
+   "class": "repealed_live",
+   "legit": 0,
+   "n": 34,
+   "pct": 100.0,
+   "population": 40,
+   "population_now": 34,
+   "real": 34,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "faults"
+  },
+  {
+   "artefact": 26,
+   "cannot": 0,
+   "ci95": [
+    1.8,
+    21.3
+   ],
+   "class": "tierb_figures",
+   "legit": 2,
+   "n": 30,
+   "pct": 6.7,
+   "population": 8672,
+   "population_now": 8672,
+   "real": 2,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "unverified"
+  },
+  {
+   "artefact": 5,
+   "cannot": 7,
+   "ci95": [
+    36.1,
+    69.8
+   ],
+   "class": "tierb_refs_de",
+   "legit": 2,
+   "n": 30,
+   "pct": 53.3,
+   "population": 332,
+   "population_now": 332,
+   "real": 16,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 42,
+   "status": "unverified"
+  }
+ ]
+}

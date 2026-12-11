@@ -1,0 +1,157 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "tierb_figures_b1",
+  "votes": [
+    {
+      "item": 1,
+      "vote": "artefact",
+      "why": "All state CHF 1.15; extractor split French \"1 fr. 15\" and missed currency in Italian."
+    },
+    {
+      "item": 2,
+      "vote": "artefact",
+      "why": "All state five years (\"fünf\" / \"5\" / \"cinque\"); word vs digit."
+    },
+    {
+      "item": 3,
+      "vote": "artefact",
+      "why": "All state three years (\"drei\" / \"3\" / \"tre\"); word vs digit."
+    },
+    {
+      "item": 4,
+      "vote": "artefact",
+      "why": "All state two weeks (\"2\" / \"deux\" / \"due\"); word vs digit."
+    },
+    {
+      "item": 5,
+      "vote": "artefact",
+      "why": "All state seventh day before and after Easter (\"siebten\" / \"7e\" / \"settimo\"); word vs digit."
+    },
+    {
+      "item": 6,
+      "vote": "artefact",
+      "why": "All state 18% by volume; extractor missed percentage in German compound \"Volumenprozenten\"."
+    },
+    {
+      "item": 7,
+      "vote": "artefact",
+      "why": "All state three years (\"drei\" / \"3\" / \"tre\"); word vs digit."
+    },
+    {
+      "item": 8,
+      "vote": "artefact",
+      "why": "All state quota 14.2; extractor split Italian \"n. 14.2\" into \"14; 2\"."
+    },
+    {
+      "item": 9,
+      "vote": "real",
+      "why": "German and Italian cite Art. 3a, whereas French cites Art. 2 para. 6."
+    },
+    {
+      "item": 10,
+      "vote": "artefact",
+      "why": "All state sections 1.1.1 to 1.1.3; extractor misparsed French \"ch. 1.1.1\"."
+    },
+    {
+      "item": 11,
+      "vote": "artefact",
+      "why": "All state 9 hours, 4 weeks, and 11 hours; words vs digits."
+    },
+    {
+      "item": 12,
+      "vote": "artefact",
+      "why": "All state ten years (\"zehn\" / \"10\" / \"dieci\"); word vs digit."
+    },
+    {
+      "item": 13,
+      "vote": "artefact",
+      "why": "All state three years (\"drei\" / \"3\" / \"tre\"); word vs digit."
+    },
+    {
+      "item": 14,
+      "vote": "artefact",
+      "why": "Waiting period is one day; Italian uses digit \"1 giorno\" whereas German/French use words."
+    },
+    {
+      "item": 15,
+      "vote": "artefact",
+      "why": "All state thirty years (\"30\" / \"trente\" / \"trent’anni\"); word vs digit."
+    },
+    {
+      "item": 16,
+      "vote": "legit",
+      "why": "Cardinal tenure \"3–12 Monaten\" expresses the same period after three months as ordinal \"4e/4° au/al 12e/12° mois\"."
+    },
+    {
+      "item": 17,
+      "vote": "artefact",
+      "why": "All state four days per week (\"4\" / \"4\" / \"quattro\"); word vs digit."
+    },
+    {
+      "item": 18,
+      "vote": "artefact",
+      "why": "All state one hour (\"1\" / \"1\" / \"un’ora\"); word vs digit."
+    },
+    {
+      "item": 19,
+      "vote": "artefact",
+      "why": "All state 30, 5, and 60 days; \"fünf\" / \"cinque\" vs \"5\" is word vs digit."
+    },
+    {
+      "item": 20,
+      "vote": "artefact",
+      "why": "All state 8 ares, 5 animals, and 20%; \"acht\" / \"otto\" vs \"8\" is word vs digit."
+    },
+    {
+      "item": 21,
+      "vote": "artefact",
+      "why": "All state five years (\"fünf\" / \"5\" / \"cinque\"); word vs digit."
+    },
+    {
+      "item": 22,
+      "vote": "artefact",
+      "why": "Second rest period is ten years; Italian uses digit \"10 anni\" while French/German use words."
+    },
+    {
+      "item": 23,
+      "vote": "real",
+      "why": "German and Italian state the protocol date (8 December 2005); French omits the date."
+    },
+    {
+      "item": 24,
+      "vote": "artefact",
+      "why": "Table figures match; French intro uses digit \"2 cours\" whereas German and Italian use words."
+    },
+    {
+      "item": 25,
+      "vote": "artefact",
+      "why": "All state five years (\"fünf\" / \"5\" / \"cinque\"); word vs digit."
+    },
+    {
+      "item": 26,
+      "vote": "legit",
+      "why": "All state a 30-day horizon; German and Italian repeat \"30\" in a parenthetical defined term."
+    },
+    {
+      "item": 27,
+      "vote": "artefact",
+      "why": "All state 7 days and 3 weeks (\"7\"/\"sette\" and \"dreiwöchigen\"/\"3\"); words vs digits."
+    },
+    {
+      "item": 28,
+      "vote": "artefact",
+      "why": "All mean one representative (\"einer/einem\" / \"1\" / \"un\"); word/article vs digit."
+    },
+    {
+      "item": 29,
+      "vote": "artefact",
+      "why": "All state at most five years (\"fünf\" / \"5\" / \"cinque\"); word vs digit."
+    },
+    {
+      "item": 30,
+      "vote": "artefact",
+      "why": "All cite Title 6, Chapter 2; extractor missed Roman numerals (\"VI\", \"II\") and ordinal \"sesto\"."
+    }
+  ]
+}

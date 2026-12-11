@@ -1,0 +1,636 @@
+{
+ "batch": 2,
+ "class": "repealed_live",
+ "items": [
+  {
+   "actid": "eli_cc_1996_3393_3393_3393",
+   "class": "repealed_live",
+   "des": "Art. 48a",
+   "dst": "de",
+   "eid": "art_48_a",
+   "excerpts": {
+    "de": "{art_48_a} Art. 48a[FN: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraf] {chap_5/sec_2} 2. Abschnitt: Steuerrückerstattung an die konzessionierten Transportunternehmungen",
+    "fr": "{art_48_a} Art. 48a[FN: Introduit par le ch. I de l’O du 23 oct. 2013 (RO 2013 4] {chap_5/sec_2} Section 2Remboursement de l’impôt aux entreprises de transport concessionnaires",
+    "it": "{art_48_a} Art. 48a[FN: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 201] {chap_5/sec_2} Sezione 2:Restituzione dell’imposta alle imprese di trasporto concessionarie"
+   },
+   "item": 31,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 723 nodes; art_48_a present)",
+    "fr": "(top level: 723 nodes; art_48_a present)",
+    "it": "(top level: 723 nodes; art_48_a present)"
+   },
+   "sr": "641.611",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1993_3043_3043_3043",
+   "class": "repealed_live",
+   "des": "6.",
+   "dst": "de",
+   "eid": "art_1_a/para_1/lbl_g/lbl_6",
+   "excerpts": {
+    "de": "{art_1_a/para_1/lbl_g} g. {art_1_a/para_1/lbl_g/listintro} wer teilnimmt an: {art_1_a/para_1/lbl_g/lbl_1} 1. der militärtechnischen Vorbildung, {art_1_a/para_1/lbl_g/lbl_2} 2. ausserdienstlichen Schiessübungen, {art_1_a/para_1/lbl_g/lbl_3} 3. einer freiwilligen militärischen oder wehrsportlichen Tätigkeit oder an einer freiwilligen Zivilschutztätigkeit ausser Dienst, {art_1_a/para_1/lbl_g/lbl_4} 4. militärischen Übungen und an Instruktionsdienste",
+    "fr": "{art_1_a/para_1/lbl_g} g. {art_1_a/para_1/lbl_g/listintro} quiconque prend part: {art_1_a/para_1/lbl_g/lbl_1} 1. à l’instruction technique prémilitaire, {art_1_a/para_1/lbl_g/lbl_2} 2. aux exercices de tir hors du service, {art_1_a/para_1/lbl_g/lbl_3} 3. à une activité militaire volontaire ou sportive militaire ou à une activité volontaire de protection civile hors du service, {art_1_a/para_1/lbl_g/lbl_4} 4. comme civil, personnel instructeur ou ",
+    "it": "{art_1_a/para_1/lbl_g} g. {art_1_a/para_1/lbl_g/listintro} chiunque partecipa: {art_1_a/para_1/lbl_g/lbl_1} 1. all’istruzione tecnica premilitare, {art_1_a/para_1/lbl_g/lbl_2} 2. agli esercizi di tiro fuori servizio, {art_1_a/para_1/lbl_g/lbl_3} 3. a un’attività militare, volontaria o sportiva militare oppure a un’attività volontaria fuori servizio nella protezione civile, {art_1_a/para_1/lbl_g/lbl_4} 4. come civile oppure membro del personale d’"
+   },
+   "item": 32,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6",
+    "fr": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6†",
+    "it": "lbl_1 lbl_2 lbl_3 lbl_4 lbl_5 lbl_6†"
+   },
+   "sr": "833.1",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1996_3393_3393_3393",
+   "class": "repealed_live",
+   "des": "Art. 48a",
+   "dst": "de",
+   "eid": "art_48_a",
+   "excerpts": {
+    "de": "{art_48_a} Art. 48a[FN: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraf] {chap_5/sec_2} 2. Abschnitt: Steuerrückerstattung an die konzessionierten Transportunternehmungen",
+    "fr": "{art_48_a} Art. 48a[FN: Introduit par le ch. I de l’O du 23 oct. 2013 (RO 2013 4] {chap_5/sec_2} Section 2Remboursement de l’impôt aux entreprises de transport concessionnaires",
+    "it": "{art_48_a} Art. 48a[FN: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 201] {chap_5/sec_2} Sezione 2:Restituzione dell’imposta alle imprese di trasporto concessionarie"
+   },
+   "item": 33,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 723 nodes; art_48_a present)",
+    "fr": "(top level: 723 nodes; art_48_a present)",
+    "it": "(top level: 723 nodes; art_48_a present)"
+   },
+   "sr": "641.611",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2010_98",
+   "class": "repealed_live",
+   "des": "Art. 20a",
+   "dst": "it",
+   "eid": "art_20_a",
+   "excerpts": {
+    "de": "{art_20_a} Art. 20a[FN: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011] {chap_3} 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung {chap_3/sec_1} 1. Abschnitt: …",
+    "fr": "{art_20_a} Art. 20a[FN: Introduit par le ch. I de l’O du 17 août 2011 (RO 2011 3] {chap_3} Chapitre 3Unités de l’administration fédérale décentralisée {chap_3/sec_1} Section 1…",
+    "it": "{art_20_a} Art. 20a[FN: Introdotto dalla cifra I dell’O del 17 ago. 2011 (RU 201] {chap_3} Capitolo 3:Unità amministrative dell’Amministrazione federale decentralizzata {chap_3/sec_1} Sezione 1: ..."
+   },
+   "item": 34,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 258 nodes; art_20_a present)",
+    "fr": "(top level: 258 nodes; art_20_a present)",
+    "it": "(top level: 258 nodes; art_20_a present)"
+   },
+   "sr": "172.215.1",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2012_462",
+   "class": "repealed_live",
+   "des": "1bis",
+   "dst": "it",
+   "eid": "art_3/para_1_bis",
+   "excerpts": {
+    "de": "{art_3} Art. 3Sportarten[FN: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020,] {art_3/para_1} 1 J+S-Angebote können in den Sportarten nach Anhang 1 durchgeführt werden. {art_3/para_1_bis} 1bis …[FN: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015] {art_3/para_2} 2 Die Sportart Allround darf ausschliesslich für Kinder angeboten werden. {art_3/para_3} 3 Aktivitäten in Sportarten nach Artikel 6 Absatz 2 SpoFöV sind in einem J+S‑Angebo",
+    "fr": "{art_3} Art. 3Sports[FN: Nouvelle teneur selon le ch. I de l’O du DDPS du 8 avr.] {art_3/para_1} 1 Il est possible de réaliser des offres J+S dans les sports énumérés dans l’annexe 1. {art_3/para_1_bis} 1bis …[FN: Introduit par le ch. I de l’O du DDPS du 26 oct. 2015 (R] {art_3/para_2} 2 Le sport Allround ne peut être proposé qu’aux enfants. {art_3/para_3} 3 Toute activité dans l’un des sports visés à l’art. 6, al. 2, OESp est interdite dans les ",
+    "it": "{art_3} Art. 3Discipline sportive[FN: Nuovo testo giusta la cifra I dell’O del DDPS dell’8 apr] {art_3/para_1} 1 Le offerte G+S possono essere svolte nelle discipline sportive elencate nell’allegato 1. {art_3/para_1_bis} 1bis L’allegato 1a stabilisce quali discipline sportive si suddividono in quali specialità.[FN: Introdotto dalla cifra I dell’O del DDPS del 26 ott. 201] {art_3/para_2} 2 La disciplina sportiva allround è riservata esclusivamente"
+   },
+   "item": 35,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_1_bis† para_2 para_3",
+    "fr": "para_1 para_1_bis† para_2 para_3",
+    "it": "para_1 para_1_bis para_2 para_3"
+   },
+   "sr": "415.011",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1996_1725_1725_1725",
+   "class": "repealed_live",
+   "des": "2",
+   "dst": "fr",
+   "eid": "art_16/para_2",
+   "excerpts": {
+    "de": "{art_16} Art. 16 {art_16/para_1} 1 Stellen, welche Vollzugsaufgaben aufgrund dieses Gesetzes oder anderer Erlasse im Bereich der technischen Vorschriften wahrnehmen, können Gebühren erheben. {art_16/para_2} 2 Der Bundesrat erlässt die Gebührenvorschriften. …[FN: Zweiter Satz aufgehoben durch Ziff. I des BG vom 12. Juni 2] {chap_3_a} 3a. Kapitel:[FN: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft]Inverkehrbringen von nach ausländischen",
+    "fr": "{art_16} Art. 16 {art_16/para_1} 1 Les organes chargés de tâches d’exécution en vertu de la présente loi ou en vertu d’autres dispositions dans le domaine des prescriptions techniques peuvent percevoir des émoluments. {art_16/para_2} 2 Le Conseil fédéral arrête les dispositions sur les émoluments. …[FN: Phrase abrogée par le ch. I de la LF du 12 juin 2009, a]. {chap_3_a} Chapitre 3a[FN: Introduit par le ch. I de la LF du 12 juin 2009, en vig]Mise",
+    "it": "{art_16} Art. 16 {art_16/para_1} 1 Gli organismi incaricati di compiti d’esecuzione in virtù della presente legge o di altre disposizioni nel settore delle prescrizioni tecniche possono riscuotere emolumenti. {art_16/para_2} 2 ...[FN: Abrogato dal n. I della LF del 12 giu. 2009, con effetto da] {chap_3_a} Capitolo 3a:[FN: Introdotto dal n. I della LF del 12 giu. 2009, in vigore da]Immissione in commercio di prodotti fabbricati conformementea pres"
+   },
+   "item": 36,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2",
+    "fr": "para_1 para_2",
+    "it": "para_1 para_2†"
+   },
+   "sr": "946.51",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "repealed_live",
+   "des": "Art. 86bis",
+   "dst": "it",
+   "eid": "art_86_bis",
+   "excerpts": {
+    "de": "{art_86_bis} Art. 86bis [FN: Eingefügt durch Ziff. I der V vom 28. Sept. 2007 (AS 200] {chap_5/lvl_E} E. Die Revision der Renten, der Hilflosenentschädigung und des Assistenzbeitrages[FN: Ursprünglich vor Art. 86. Fassung gemäss Ziff. I der V v]",
+    "fr": "{art_86_bis} Art. 86bis [FN: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007] {chap_5/lvl_E} E. Révision de la rente, de l’allocation pour impotent et de la contribution d’assistance[FN: Anciennement avant art. 86. Nouvelle teneur selon le ch.]",
+    "it": "{art_86_bis} Art. 86bis [FN: Introdotto dalla cifra I dell’O del 28 set. 2007, in vig] {chap_5/lvl_E} E. Revisione della rendita, dell’assegno per grandi invalidi e del contributo per l’assistenza[FN: Originario avanti l’art. 86. Nuovo testo giusta la cifra]"
+   },
+   "item": 37,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 1051 nodes; art_86_bis present)",
+    "fr": "(top level: 1051 nodes; art_86_bis present)",
+    "it": "(top level: 1051 nodes; art_86_bis present)"
+   },
+   "sr": "831.201",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1995_3867_3867_3867",
+   "class": "repealed_live",
+   "des": "Art. 59b",
+   "dst": "it",
+   "eid": "art_59_b",
+   "excerpts": {
+    "de": "{art_59_b} Art. 59b[FN: Eingefügt durch Ziff. I 8 der V vom 18. Aug. 2004 (AS 20]",
+    "fr": "{art_59_b} Art. 59b[FN: Introduit par le ch. I 8 de l’O du 18 août 2004 (RO 2004]",
+    "it": "{art_59_b} Art. 59b[FN: Introdotto dalla cifra I n. 8 dell’O del 18 ago. 2004 (R]"
+   },
+   "item": 38,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 1719 nodes; art_59_b present)",
+    "fr": "(top level: 1719 nodes; art_59_b present)",
+    "it": "(top level: 1719 nodes; art_59_b present)"
+   },
+   "sr": "832.102",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_251/para_2",
+   "excerpts": {
+    "de": "{art_251} Art. 251[FN: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraf] {art_251/para_1} 1.Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig be",
+    "fr": "{art_251} Art. 251[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_251/para_1} 1.Quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite,crée un titre faux, falsifie un titre, abuse de la signature ou de la marque à la main réelles d’autrui pour fabriquer un titre supposé, ou constate ou fait constater faussement, dans un tit",
+    "it": "{art_251} Art. 251[FN: Nuovo testo giusta la cifra I della LF del 17 giu. 1994,] {art_251/para_1} 1.Chiunque, al fine di nuocere al patrimonio o ad altri diritti di una persona o di procacciare a sé o ad altri un indebito profitto,forma un documento falso od altera un documento vero, oppure abusa dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un documento suppositizio, oppure attesta o fa attestare in un documento, c"
+   },
+   "item": 39,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2†",
+    "fr": "para_1 para_2",
+    "it": "para_1 para_2†"
+   },
+   "sr": "311.0",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_63_1185_1183_1185",
+   "class": "repealed_live",
+   "des": "Art. 134bis",
+   "dst": "it",
+   "eid": "art_134_bis",
+   "excerpts": {
+    "de": "{art_134_bis} Art. 134bis [FN: Eingefügt durch Ziff. 1 der V vom 18. Okt. 1974 (AS 1974 15]",
+    "fr": "{art_134_bis} Art 134bis [FN: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594]",
+    "it": "{art_134_bis} Art. 134bis [FN: Introdotto dalla cifra I dell’O del 18 ott. 1974 (RU 1974 1]"
+   },
+   "item": 40,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 1228 nodes; art_134_bis present)",
+    "fr": "(top level: 1228 nodes; art_134_bis present)",
+    "it": "(top level: 1230 nodes; art_134_bis present)"
+   },
+   "sr": "831.101",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1993_1363_1363_1363",
+   "class": "repealed_live",
+   "des": "Art. 8",
+   "dst": "de",
+   "eid": "art_8",
+   "excerpts": {
+    "de": "{art_8} Art. 8[FN: Aufgehobn durch Ziff. I der V des EFD vom 16. April 2014]",
+    "fr": "{art_8} Art. 8[FN: Abrogé par le ch. I de l’O du DFF du 16 avr. 2014, avec]",
+    "it": "{art_8} Art. 8[FN: Abrogato dalla cifra I dell’O del DFF del 16 apr. 2014,]"
+   },
+   "item": 41,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 44 nodes; art_8 present)",
+    "fr": "(top level: 44 nodes; art_8 present)",
+    "it": "(top level: 44 nodes; art_8 present)"
+   },
+   "sr": "642.118.1",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1991_1974_1974_1974",
+   "class": "repealed_live",
+   "des": "Art. 8",
+   "dst": "it",
+   "eid": "art_8",
+   "excerpts": {
+    "de": "{art_8} Art. 8[FN: Aufgehoben durch Ziff. II 22 des BG vom 20. März 2008 zur f]",
+    "fr": "{art_8} Art. 8[FN: Abrogé par le ch. II 22 de la LF du 20 mars 2008 relative à]",
+    "it": "{art_8} Art. 8[FN: Abgrogato dal n. II 22 della LF del 20 mar. 2008 concernent]"
+   },
+   "item": 42,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 39 nodes; art_8 present)",
+    "fr": "(top level: 39 nodes; art_8 present)",
+    "it": "(top level: 39 nodes; art_8 present)"
+   },
+   "sr": "451.51",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_139/para_2",
+   "excerpts": {
+    "de": "{art_139} Art. 139 {art_139/para_1} 1.Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. {art_139/para_2} 2.…[FN: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über] {art_139/para_3} 3. {art_139/para_3/listintro} Der Dieb wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft, wenn",
+    "fr": "{art_139} Art. 139[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_139/para_1} 1.Quiconque, pour se procurer ou procurer à un tiers un enrichissement illégitime, soustrait une chose mobilière appartenant à autrui dans le but de se l’approprier est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. {art_139/para_2} 2.Abrogé {art_139/para_3} 3. {art_139/para_3/listintro} Le vol est puni d’une pei",
+    "it": "{art_139} Art. 139 {art_139/para_1} 1.Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. {art_139/para_2} 2.… [FN: Abrogato dalla cifra I n. 1 della LF del 17 dic. 2021 su] {art_139/para_3} 3. {art_139/para_3/listintro} Il colpevole è punito con una pena detentiva da sei mesi a dieci anni se: {art_13"
+   },
+   "item": 43,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3 para_4",
+    "fr": "para_1 para_2 para_3 para_4",
+    "it": "para_1 para_2† para_3 para_4"
+   },
+   "sr": "311.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_251/para_2",
+   "excerpts": {
+    "de": "{art_251} Art. 251[FN: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraf] {art_251/para_1} 1.Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig be",
+    "fr": "{art_251} Art. 251[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_251/para_1} 1.Quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite,crée un titre faux, falsifie un titre, abuse de la signature ou de la marque à la main réelles d’autrui pour fabriquer un titre supposé, ou constate ou fait constater faussement, dans un tit",
+    "it": "{art_251} Art. 251[FN: Nuovo testo giusta la cifra I della LF del 17 giu. 1994,] {art_251/para_1} 1.Chiunque, al fine di nuocere al patrimonio o ad altri diritti di una persona o di procacciare a sé o ad altri un indebito profitto,forma un documento falso od altera un documento vero, oppure abusa dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un documento suppositizio, oppure attesta o fa attestare in un documento, c"
+   },
+   "item": 44,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2†",
+    "fr": "para_1 para_2",
+    "it": "para_1 para_2†"
+   },
+   "sr": "311.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2010_98",
+   "class": "repealed_live",
+   "des": "Art. 20a",
+   "dst": "it",
+   "eid": "art_20_a",
+   "excerpts": {
+    "de": "{art_20_a} Art. 20a[FN: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011] {chap_3} 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung {chap_3/sec_1} 1. Abschnitt: …",
+    "fr": "{art_20_a} Art. 20a[FN: Introduit par le ch. I de l’O du 17 août 2011 (RO 2011 3] {chap_3} Chapitre 3Unités de l’administration fédérale décentralisée {chap_3/sec_1} Section 1…",
+    "it": "{art_20_a} Art. 20a[FN: Introdotto dalla cifra I dell’O del 17 ago. 2011 (RU 201] {chap_3} Capitolo 3:Unità amministrative dell’Amministrazione federale decentralizzata {chap_3/sec_1} Sezione 1: ..."
+   },
+   "item": 45,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 258 nodes; art_20_a present)",
+    "fr": "(top level: 258 nodes; art_20_a present)",
+    "it": "(top level: 258 nodes; art_20_a present)"
+   },
+   "sr": "172.215.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2006_693",
+   "class": "repealed_live",
+   "des": "Art. 11 und 12",
+   "dst": "it",
+   "eid": "art_11_12",
+   "excerpts": {
+    "de": "{art_11_12} Art. 11 und 12[FN: Aufgehoben durch Ziff. I der V vom 4. Sept. 2024, mit Wirku]",
+    "fr": "{art_11_12} Art. 11 et 12[FN: Abrogés par le ch. I de l’O du 4 sept. 2024, avec effet au]",
+    "it": "{art_11_12} Art. 11 e 12[FN: Introdotto dalla cifra I n. 9 dell’O del 1° feb. 2017 sull’]"
+   },
+   "item": 46,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 134 nodes; art_11_12 present)",
+    "fr": "(top level: 134 nodes; art_11_12 present)",
+    "it": "(top level: 134 nodes; art_11_12 present)"
+   },
+   "sr": "311.01",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "2.",
+   "dst": "fr",
+   "eid": "art_307/para_2",
+   "excerpts": {
+    "de": "{art_307} Art. 307 {art_307/para_1} 1 Wer in einem gerichtlichen Verfahren als Zeuge, Sachverständiger, Übersetzer oder Dolmetscher zur Sache falsch aussagt, einen falschen Befund oder ein falsches Gutachten abgibt oder falsch übersetzt, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft. {art_307/para_2} 2 …[FN: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über] {art_307/para_3} 3 Bezieht sich die falsche Äusserung auf T",
+    "fr": "{art_307} Art. 307[FN: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 202] {art_307/para_1} 1 Quiconque, étant témoin, expert, traducteur ou interprète en justice, fait une déposition fausse sur les faits de la cause, fournit un constat ou un rapport faux, ou fait une traduction fausse est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. {art_307/para_2} 2 Abrogé {art_307/para_3} 3 L’auteur est puni d’une",
+    "it": "{art_307} Art. 307 {art_307/para_1} 1 Chiunque come testimonio, perito, traduttore od interprete in un procedimento giudiziario, fa sui fatti della causa una falsa deposizione, una falsa constatazione o fornisce una falsa perizia o traduce falsamente, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. {art_307/para_2} 2.…[FN: Abrogato dalla cifra I n. 1 della LF del 17 dic. 2021 su] {art_307/para_3} 3 Se la falsità conc"
+   },
+   "item": 47,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2† para_3",
+    "fr": "para_1 para_2 para_3",
+    "it": "para_1 para_2† para_3"
+   },
+   "sr": "311.0",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_63_1185_1183_1185",
+   "class": "repealed_live",
+   "des": "Art 134bis",
+   "dst": "it",
+   "eid": "art_134_bis",
+   "excerpts": {
+    "de": "{art_134_bis} Art. 134bis [FN: Eingefügt durch Ziff. 1 der V vom 18. Okt. 1974 (AS 1974 15]",
+    "fr": "{art_134_bis} Art 134bis [FN: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594]",
+    "it": "{art_134_bis} Art. 134bis [FN: Introdotto dalla cifra I dell’O del 18 ott. 1974 (RU 1974 1]"
+   },
+   "item": 48,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 1228 nodes; art_134_bis present)",
+    "fr": "(top level: 1228 nodes; art_134_bis present)",
+    "it": "(top level: 1230 nodes; art_134_bis present)"
+   },
+   "sr": "831.101",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1966_1565_1621_1604",
+   "class": "repealed_live",
+   "des": "3",
+   "dst": "de",
+   "eid": "art_34/para_3",
+   "excerpts": {
+    "de": "{art_34} Art. 34Einschränkung der Entschädigungspflicht {art_34/para_1} 1 Entschädigungen werden nicht geleistet oder bei leichterem Verschulden herabgesetzt, wenn ein Geschädigter die Seuche mitverschuldet, dieselbe nicht oder zu spät gemeldet oder sonst wie die seuchenpolizeilichen Vorschriften und Anordnungen nicht in allen Teilen befolgt hat. {art_34/para_2} 2 {art_34/para_2/listintro} Insbesondere werden keine Entschädigungen geleistet: {art",
+    "fr": "{art_34} Art. 34Limitation des indemnités {art_34/para_1} 1 L’indemnité n’est pas versée ou est réduite si la faute est légère, lorsqu’une personne lésée porte une part de responsabilité dans l’apparition de l’épizootie, ne l’a pas annoncée ou l’a annoncée trop tard, ou n’a pas appliqué de façon complète les prescriptions et ordres émanant de la police des épizooties. {art_34/para_2} 2 {art_34/para_2/listintro} En outre, aucune indemnité n’est no",
+    "it": "{art_34} Art. 34Limitazione dell’obbligo delle indennità {art_34/para_1} 1 L’indennità non è pagata, o è ridotta in caso di colpa lieve, se una persona lesa è corresponsabile dell’epizoozia, l’ha annunciata troppo tardi o non affatto o non ha adempiuto completamente le prescrizioni e gli ordini di polizia delle epizoozie. {art_34/para_2} 2 {art_34/para_2/listintro} Nessuna indennità è pagata segnatamente: {art_34/para_2/lbl_1} 1. per cani e gatti"
+   },
+   "item": 49,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3",
+    "fr": "para_1 para_2 para_3†",
+    "it": "para_1 para_2 para_3†"
+   },
+   "sr": "916.40",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1998_3033_3033_3033",
+   "class": "repealed_live",
+   "des": "2",
+   "dst": "de",
+   "eid": "art_115/para_2",
+   "excerpts": {
+    "de": "{art_115} Art. 115Aufgaben der landwirtschaftlichen Forschungsanstalt[FN: Fassung gemäss Ziff. I des BG vom 16. Juni 2023, in Kraft s] {art_115/para_1} 1 {art_115/para_1/listintro} Die landwirtschaftliche Forschungsanstalt hat insbesondere folgende Aufgaben: {art_115/para_1/lbl_a} a. Sie erarbeitet die wissenschaftlichen Erkenntnisse und die technischen Grundlagen für die landwirtschaftliche Praxis, Bildung und Beratung. {art_115/para_1/lbl_b} b.",
+    "fr": "{art_115} Art. 115Tâches de la station de recherches agronomiques [FN: Nouvelle teneur selon le ch. I de la LF du 16 juin 2023, en] {art_115/para_1} 1 {art_115/para_1/listintro} La station de recherches agronomiques a notamment les tâches suivantes:[FN: Nouvelle teneur selon le ch. I de la LF du 16 juin 2023, en] {art_115/para_1/lbl_a} a. élaborer les résultats scientifiques et les bases techniques destinés à la pratique, à la formation et à la v",
+    "it": "{art_115} Art. 115Compiti della stazione di ricerca agronomica[FN: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in] {art_115/para_1} 1 {art_115/para_1/listintro} La stazione di ricerca agronomica ha segnatamente i seguenti compiti:[FN: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in] {art_115/para_1/lbl_a} a. elaborare le conoscenze scientifiche e le basi tecniche per la prassi, la formazione e la consulenza agricole; {art"
+   },
+   "item": 50,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2",
+    "fr": "para_1 para_2†",
+    "it": "para_1 para_2†"
+   },
+   "sr": "910.1",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1959_1271_1321_1317",
+   "class": "repealed_live",
+   "des": "3.",
+   "dst": "de",
+   "eid": "art_60/para_3",
+   "excerpts": {
+    "de": "{art_60} Art. 60 {art_60/para_1} 1.Wer eine durch diese Verordnung vorgeschriebene Bewilligung nicht einholt, wer die zu einem Tagesausweis gehörenden Kontrollschilder oder die Ersatzfahrzeugbewilligung nicht rechtzeitig der Behörde zurückgibt,wird mit Busse[FN: Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in K] bestraft.[FN: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraf] {art_60/para_2} 2.Wer Beschränkungen, Auflagen oder Befri",
+    "fr": "{art_60} Art. 60 {art_60/para_1} 1.Celui qui ne se sera pas procuré une autorisation exigée par la présente ordonnance, celui qui n’aura pas restitué à temps à l’autorité les plaques de contrôle correspondant à un permis à court terme ou une autorisation d’utiliser un véhicule de remplacement,sera puni de l’amende[FN: Nouvelle expression selon le ch. I de l’O du 28 mars 200].[FN: Nouvelle teneur du par. selon le ch. I de l’O du 11 avr.] {art_60/p",
+    "it": "{art_60} Art. 60 {art_60/para_1} 1.Chi non si munisce di un permesso prescritto dalla presente ordinanza, chi non restituisce per tempo all’autorità le targhe relative a una licenza temporanea oppure il permesso per l’uso di un veicolo di riserva, è punito con la multa[FN: Nuova espressione giusta la cifra I dell’O del 28 mar. 2].[FN: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2001,] {art_60/para_2} 2.Chi non osserva le restrizioni, le con"
+   },
+   "item": 51,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_3 para_4 para_5 para_6",
+    "fr": "para_1 para_2 para_3† para_4 para_5 para_6",
+    "it": "para_1 para_2 para_3† para_4 para_5 para_6"
+   },
+   "sr": "741.31",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2002_183",
+   "class": "repealed_live",
+   "des": "Art. 32",
+   "dst": "de",
+   "eid": "art_32",
+   "excerpts": {
+    "de": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wir] {art_32/para_2} 2 und 3 …[FN: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wi]",
+    "fr": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au] {art_32/para_2_3} 2 et 3 …[FN: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet]",
+    "it": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effet] {art_32/para_2_3} 2 e 3 …[FN: Abrogati dalla cifra I dell’O del 18 ott. 2006, con effe]"
+   },
+   "item": 52,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 243 nodes; art_32 present)",
+    "fr": "(top level: 243 nodes; art_32 present)",
+    "it": "(top level: 243 nodes; art_32 present)"
+   },
+   "sr": "232.121",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_1993_1363_1363_1363",
+   "class": "repealed_live",
+   "des": "Art. 8",
+   "dst": "de",
+   "eid": "art_8",
+   "excerpts": {
+    "de": "{art_8} Art. 8[FN: Aufgehobn durch Ziff. I der V des EFD vom 16. April 2014]",
+    "fr": "{art_8} Art. 8[FN: Abrogé par le ch. I de l’O du DFF du 16 avr. 2014, avec]",
+    "it": "{art_8} Art. 8[FN: Abrogato dalla cifra I dell’O del DFF del 16 apr. 2014,]"
+   },
+   "item": 53,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 44 nodes; art_8 present)",
+    "fr": "(top level: 44 nodes; art_8 present)",
+    "it": "(top level: 44 nodes; art_8 present)"
+   },
+   "sr": "642.118.1",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_54_757_781_799",
+   "class": "repealed_live",
+   "des": "Art. 201–212",
+   "dst": "it",
+   "eid": "art_201_212",
+   "excerpts": {
+    "de": "{art_201_212} Art. 201–212[FN: Diese aufgehobenen Art. werden (mit Ausnahme von Art. 21] {book_2/tit_6} Sechster Titel: Verbrechen und Vergehen gegen die Familie {book_2/tit_6/lvl_u1} Inzest",
+    "fr": "{art_201_212} Art. 201 à 212[FN: Ces disp. abrogées (à l’exception de l’art. 211) sont re] {book_2/tit_6} Titre 6 Crimes ou délits contre la famille {book_2/tit_6/lvl_u1} Inceste",
+    "it": "{art_201_212} Art. 201 a 212[FN: Questi art. (salvo l’art. 211) sono sostituiti dagli art] {book_2/tit_6} Titolo sesto: Dei crimini o dei delitti contro la famiglia {book_2/tit_6/lvl_u1} Incesto"
+   },
+   "item": 54,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 2484 nodes; art_201_212 present)",
+    "fr": "(top level: 2483 nodes; art_201_212 present)",
+    "it": "(top level: 2484 nodes; art_201_212 present)"
+   },
+   "sr": "311.0",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2000_44",
+   "class": "repealed_live",
+   "des": "c.",
+   "dst": "it",
+   "eid": "art_7/para_3/lbl_c",
+   "excerpts": {
+    "de": "{art_7/para_3} 3 {art_7/para_3/listintro} Zur Verfolgung dieser Ziele nimmt das BAZL folgende Funktionen wahr: {art_7/para_3/lbl_a} a. Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der schweizerischen Zivilluftfahrt vor und setzt sie um. {art_7/para_3/lbl_b} b. Es bewilligt und beaufsichtigt Infrastrukturanlagen, Luftfahrtunternehmen, Luftfahrtpersonal und Luftfahrtmaterial der Zivilluftfahrt. {art_7/para_3/lbl_c} c.[FN: Au",
+    "fr": "{art_7/para_3} 3 {art_7/para_3/listintro} Dans ce cadre, l’OFAC exerce les fonctions suivantes: {art_7/para_3/lbl_a} a. préparer et appliquer les décisions en vue d’une politique cohérente dans le domaine de l’aviation civile suisse; {art_7/para_3/lbl_b} b. exercer la surveillance des infrastructures, du matériel et du personnel aéronautique ainsi que des transporteurs aériens et délivrer les autorisations en la matière; {art_7/para_3/lbl_c} c.[F",
+    "it": "{art_7/para_3} 3 {art_7/para_3/listintro} Per conseguire tali obiettivi, l’UFAC svolge le seguenti funzioni: {art_7/para_3/lbl_a} a. prepara e applica le decisioni per una politica coerente nel settore dell’aviazione civile svizzera; {art_7/para_3/lbl_b} b. esercita la sorveglianza sull’infrastruttura, il materiale, il personale aeronautico e le imprese di trasporto aereo e rilascia le relative autorizzazioni; {art_7/para_3/lbl_c} c. esercita la "
+   },
+   "item": 55,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c† lbl_d lbl_e",
+    "fr": "lbl_a lbl_b lbl_c† lbl_d lbl_e",
+    "it": "lbl_a lbl_b lbl_c lbl_d lbl_e"
+   },
+   "sr": "172.217.1",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_2002_183",
+   "class": "repealed_live",
+   "des": "Art. 32",
+   "dst": "de",
+   "eid": "art_32",
+   "excerpts": {
+    "de": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wir] {art_32/para_2} 2 und 3 …[FN: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wi]",
+    "fr": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au] {art_32/para_2_3} 2 et 3 …[FN: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet]",
+    "it": "{art_32} Art. 32 {art_32/para_1} 1 …[FN: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effet] {art_32/para_2_3} 2 e 3 …[FN: Abrogati dalla cifra I dell’O del 18 ott. 2006, con effe]"
+   },
+   "item": 56,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 243 nodes; art_32 present)",
+    "fr": "(top level: 243 nodes; art_32 present)",
+    "it": "(top level: 243 nodes; art_32 present)"
+   },
+   "sr": "232.121",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_2000_44",
+   "class": "repealed_live",
+   "des": "c.",
+   "dst": "fr",
+   "eid": "art_7/para_2/lbl_c",
+   "excerpts": {
+    "de": "{art_7/para_2} 2 {art_7/para_2/listintro} Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele: {art_7/para_2/lbl_a} a. Gewährleistung eines hohen Sicherheitsstandards in der schweizerischen Zivilluftfahrt; {art_7/para_2/lbl_b} b. Sicherstellung eines attraktiven, bedarfsgerechten Angebotes der schweizerischen Luftfahrt durch die Stärkung der Wettbewerbsfähigkeit der schweizerischen Luftfahrtunternehmen im schweizerischen",
+    "fr": "{art_7/para_2} 2 {art_7/para_2/listintro} Conformément à son mandat politique, il poursuit notamment les objectifs suivants: {art_7/para_2/lbl_a} a. garantir un niveau de sécurité élevé dans l’aviation civile suisse; {art_7/para_2/lbl_b} b. garantir une offre attrayante et conforme aux besoins dans le domaine de l’aviation civile en renforçant la compétitivité des entreprises suisses de transport aérien aux niveaux national et international; {art",
+    "it": "{art_7/para_2} 2 {art_7/para_2/listintro} Conformemente al suo mandato politico, esso persegue in particolare i seguenti obiettivi: {art_7/para_2/lbl_a} a. garantire un livello di sicurezza elevato nell’aviazione civile svizzera; {art_7/para_2/lbl_b} b. garantire un’offerta attrattiva e conforme ai bisogni nel settore dell’aviazione civile rafforzando la competitività delle imprese svizzere di trasporto aereo a livello nazionale e internazionale;"
+   },
+   "item": 57,
+   "kind": "item",
+   "siblings_under_parent": {
+    "de": "lbl_a lbl_b lbl_c",
+    "fr": "lbl_a lbl_b lbl_c",
+    "it": "lbl_a lbl_b lbl_c†"
+   },
+   "sr": "172.217.1",
+   "src": "it"
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "repealed_live",
+   "des": "Dbis",
+   "dst": "it",
+   "eid": "chap_5/lvl_D_bis",
+   "excerpts": {
+    "de": "{chap_5} Fünfter Abschnitt: Das Verfahren {chap_5/lvl_A} A. Die Anmeldung",
+    "fr": "{chap_5} Chapitre VLa procédure {chap_5/lvl_A} A. La demande",
+    "it": "{chap_5} Capo quinto: La procedura {chap_5/lvl_A} A. La richiesta"
+   },
+   "item": 58,
+   "kind": "level",
+   "siblings_under_parent": {
+    "de": "lvl_A lvl_B lvl_C lvl_D lvl_D_bis† lvl_E",
+    "fr": "lvl_A lvl_B lvl_C lvl_D lvl_D_bis† lvl_E",
+    "it": "lvl_A lvl_B lvl_C lvl_D lvl_D_bis lvl_E"
+   },
+   "sr": "831.201",
+   "src": "fr"
+  },
+  {
+   "actid": "eli_cc_2017_161",
+   "class": "repealed_live",
+   "des": "2bis",
+   "dst": "fr",
+   "eid": "art_2/para_2_bis",
+   "excerpts": {
+    "de": "{art_2} Art. 2Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen {art_2/para_1} 1 {art_2/para_1/listintro} Lebensmitteln dürfen Vitamine, Mineralstoffe und sonstige Stoffe zugesetzt werden: {art_2/para_1/lbl_a} a. zur Erhaltung oder zur Verbesserung des Nährwerts; {art_2/para_1/lbl_b} b. aus Gründen der Volksgesundheit. {art_2/para_2} 2 {art_2/para_2/listintro} Zulässig ist der Zusatz von Vitaminen, Mineralstoffen und sonstige Stoffen: {a",
+    "fr": "{art_2} Art. 2Adjonction de vitamines, de sels minéraux et d’autres substances {art_2/para_1} 1 {art_2/para_1/listintro} Des vitamines, des sels minéraux et d’autres substances peuvent être ajoutés aux denrées alimentaires: {art_2/para_1/lbl_a} a. pour en maintenir ou en améliorer la valeur nutritionnelle; {art_2/para_1/lbl_b} b. pour des raisons tenant à la santé publique. {art_2/para_2} 2 {art_2/para_2/listintro} Est autorisée l’adjonction de v",
+    "it": "{art_2} Art. 2Aggiunta di vitamine, sali minerali e altre sostanze {art_2/para_1} 1 {art_2/para_1/listintro} L’aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari è consentita per i seguenti scopi: {art_2/para_1/lbl_a} a. conservare o migliorare il valore nutritivo; {art_2/para_1/lbl_b} b. tutelare la salute della popolazione. {art_2/para_2} 2 {art_2/para_2/listintro} È autorizzata l’aggiunta di vitamine, sali minerali e "
+   },
+   "item": 59,
+   "kind": "paragraph",
+   "siblings_under_parent": {
+    "de": "para_1 para_2 para_2_bis† para_3 para_4 para_5",
+    "fr": "para_1 para_2 para_2_bis para_3 para_4 para_5",
+    "it": "para_1 para_2 para_2_bis para_3 para_4 para_5"
+   },
+   "sr": "817.022.32",
+   "src": "de"
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "repealed_live",
+   "des": "Art. 86bis",
+   "dst": "it",
+   "eid": "art_86_bis",
+   "excerpts": {
+    "de": "{art_86_bis} Art. 86bis [FN: Eingefügt durch Ziff. I der V vom 28. Sept. 2007 (AS 200] {chap_5/lvl_E} E. Die Revision der Renten, der Hilflosenentschädigung und des Assistenzbeitrages[FN: Ursprünglich vor Art. 86. Fassung gemäss Ziff. I der V v]",
+    "fr": "{art_86_bis} Art. 86bis [FN: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007] {chap_5/lvl_E} E. Révision de la rente, de l’allocation pour impotent et de la contribution d’assistance[FN: Anciennement avant art. 86. Nouvelle teneur selon le ch.]",
+    "it": "{art_86_bis} Art. 86bis [FN: Introdotto dalla cifra I dell’O del 28 set. 2007, in vig] {chap_5/lvl_E} E. Revisione della rendita, dell’assegno per grandi invalidi e del contributo per l’assistenza[FN: Originario avanti l’art. 86. Nuovo testo giusta la cifra]"
+   },
+   "item": 60,
+   "kind": "article",
+   "siblings_under_parent": {
+    "de": "(top level: 1051 nodes; art_86_bis present)",
+    "fr": "(top level: 1051 nodes; art_86_bis present)",
+    "it": "(top level: 1051 nodes; art_86_bis present)"
+   },
+   "sr": "831.201",
+   "src": "fr"
+  }
+ ]
+}

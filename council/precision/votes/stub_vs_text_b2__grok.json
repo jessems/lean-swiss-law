@@ -1,0 +1,27 @@
+{
+  "seat": "grok",
+  "model": "grok-4.7-build-fast",
+  "batch": "stub_vs_text_b2",
+  "votes": [
+    {"item": 21, "vote": "real", "why": "Italian article 3 is only an ellipsis; French has the amending sentence."},
+    {"item": 22, "vote": "real", "why": "Italian paragraph is only an ellipsis; French has the amending sentence."},
+    {"item": 23, "vote": "real", "why": "Italian para 3 is a stub; German para 3 is live."},
+    {"item": 24, "vote": "real", "why": "Italian para 3 is a stub; French para 3 opens with real text."},
+    {"item": 25, "vote": "real", "why": "French para 4 is a stub; German para 4 is live."},
+    {"item": 26, "vote": "real", "why": "Italian para 4 is a stub; German para 4 is live."},
+    {"item": 27, "vote": "real", "why": "German 1bis is an ellipsis; Italian 1bis states the annex rule."},
+    {"item": 28, "vote": "real", "why": "French 1bis is an ellipsis; Italian 1bis states the annex rule."},
+    {"item": 29, "vote": "real", "why": "German para 2bis is a stub; French para 2bis is live."},
+    {"item": 30, "vote": "real", "why": "German para 2bis is a stub; Italian para 2bis is live."},
+    {"item": 31, "vote": "real", "why": "German letter b is an ellipsis; Italian letter b has expropriation text."},
+    {"item": 32, "vote": "real", "why": "French letter b is an ellipsis; Italian letter b has expropriation text."},
+    {"item": 33, "vote": "real", "why": "Italian letter d is a stub; German letter d is live."},
+    {"item": 34, "vote": "real", "why": "Italian letter d is a stub; French letter d is live."},
+    {"item": 35, "vote": "real", "why": "German article 17 body is an ellipsis; French has the coordination sentence."},
+    {"item": 36, "vote": "real", "why": "German paragraph is only an ellipsis; French has the coordination sentence."},
+    {"item": 37, "vote": "real", "why": "German article 17 body is an ellipsis; Italian has the coordination sentence."},
+    {"item": 38, "vote": "real", "why": "German paragraph is only an ellipsis; Italian has the coordination sentence."},
+    {"item": 39, "vote": "legit", "why": "French Abrogés is the same joined repeal that German marks with an ellipsis."},
+    {"item": 40, "vote": "legit", "why": "French Abrogés is the same joined repeal that Italian marks with an ellipsis."}
+  ]
+}

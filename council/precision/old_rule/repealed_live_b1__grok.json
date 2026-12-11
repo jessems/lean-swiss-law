@@ -1,0 +1,157 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "repealed_live_b1",
+ "votes": [
+  {
+   "item": 1,
+   "vote": "real",
+   "why": "French paragraph text is Abrogé; German is only an ellipsis."
+  },
+  {
+   "item": 2,
+   "vote": "artefact",
+   "why": "Italian body is also an ellipsis; the footnote says Introdotto."
+  },
+  {
+   "item": 3,
+   "vote": "real",
+   "why": "French letter d has the permit text; Italian is a repeal stub."
+  },
+  {
+   "item": 4,
+   "vote": "real",
+   "why": "German letter d has the permit text; Italian is a repeal stub."
+  },
+  {
+   "item": 5,
+   "vote": "artefact",
+   "why": "German article body is empty; its footnote never says Aufgehoben."
+  },
+  {
+   "item": 6,
+   "vote": "artefact",
+   "why": "Every body is an ellipsis; the Italian footnote says Nuovo testo."
+  },
+  {
+   "item": 7,
+   "vote": "artefact",
+   "why": "The section is empty; the Italian child footnote omits the repeal word."
+  },
+  {
+   "item": 8,
+   "vote": "artefact",
+   "why": "Italian body is also an ellipsis; the footnote says Introdotto."
+  },
+  {
+   "item": 9,
+   "vote": "artefact",
+   "why": "Every body is an ellipsis; Italian spells the repeal word Abogato."
+  },
+  {
+   "item": 10,
+   "vote": "artefact",
+   "why": "The article body is empty; Italian spells the repeal word Abgrogato."
+  },
+  {
+   "item": 11,
+   "vote": "artefact",
+   "why": "Every body is an ellipsis; the Italian footnote says Introdotto."
+  },
+  {
+   "item": 12,
+   "vote": "real",
+   "why": "French paragraph text is Abrogé; German is only an ellipsis."
+  },
+  {
+   "item": 13,
+   "vote": "artefact",
+   "why": "All three are repeal stubs; a semicolon makes the German text look live."
+  },
+  {
+   "item": 14,
+   "vote": "artefact",
+   "why": "French body is only an ellipsis and its footnote never says Abrogé."
+  },
+  {
+   "item": 15,
+   "vote": "real",
+   "why": "Italian states the annex rule; the German paragraph is an ellipsis stub."
+  },
+  {
+   "item": 16,
+   "vote": "real",
+   "why": "Italian adds a see-also sentence; French is only an ellipsis."
+  },
+  {
+   "item": 17,
+   "vote": "real",
+   "why": "French paragraph text is Abrogé; German is only an ellipsis."
+  },
+  {
+   "item": 18,
+   "vote": "artefact",
+   "why": "German body is an ellipsis; the footnote says Fassung, not Aufgehoben."
+  },
+  {
+   "item": 19,
+   "vote": "real",
+   "why": "French paragraph text is Abrogé; Italian is only an ellipsis."
+  },
+  {
+   "item": 20,
+   "vote": "real",
+   "why": "French paragraph text is Abrogé; Italian is only an ellipsis."
+  },
+  {
+   "item": 21,
+   "vote": "artefact",
+   "why": "Every body is an ellipsis; German hyphenates the repeal word Auf-gehoben."
+  },
+  {
+   "item": 22,
+   "vote": "real",
+   "why": "German keeps a see-also sentence; French is only an ellipsis."
+  },
+  {
+   "item": 23,
+   "vote": "real",
+   "why": "French paragraph text is Abrogé; German is only an ellipsis."
+  },
+  {
+   "item": 24,
+   "vote": "real",
+   "why": "German keeps the fee sentence; the Italian paragraph is only an ellipsis."
+  },
+  {
+   "item": 25,
+   "vote": "artefact",
+   "why": "German article body is empty; its footnote never says Aufgehoben."
+  },
+  {
+   "item": 26,
+   "vote": "real",
+   "why": "German still says wird mit Busse bestraft; French is only an ellipsis."
+  },
+  {
+   "item": 27,
+   "vote": "real",
+   "why": "Italian letter b states the expropriation rule; German is an ellipsis stub."
+  },
+  {
+   "item": 28,
+   "vote": "artefact",
+   "why": "Italian article body is empty; the footnote says sostituiti, not abrogato."
+  },
+  {
+   "item": 29,
+   "vote": "real",
+   "why": "Italian states the sports-annex rule; French is an ellipsis stub."
+  },
+  {
+   "item": 30,
+   "vote": "artefact",
+   "why": "French body is only an ellipsis; its footnote never says Abrogé."
+  }
+ ]
+}

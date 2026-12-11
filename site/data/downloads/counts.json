@@ -1,0 +1,342 @@
+{
+ "acts": {
+  "checked": 1761,
+  "corpus": 1785,
+  "dup_conflict": 42,
+  "not_parsed": 0,
+  "not_selected": 0,
+  "quarantined": 0,
+  "selected": 1784,
+  "skipped": 24
+ },
+ "classes": {
+  "missing": {
+   "body": 29430,
+   "by_ctx": {
+    "amending": 71,
+    "annex": 9700,
+    "body": 29430,
+    "preamble": 12,
+    "transitional_final": 7171
+   },
+   "by_pair": {
+    "de-fr": 6301,
+    "de-it": 8316,
+    "fr-de": 6599,
+    "fr-it": 8998,
+    "it-de": 7893,
+    "it-fr": 8277
+   },
+   "total": 46384
+  },
+  "repealed_live": {
+   "body": 45,
+   "by_ctx": {
+    "amending": 91,
+    "annex": 12,
+    "body": 45,
+    "preamble": 0,
+    "transitional_final": 39
+   },
+   "by_pair": {
+    "de-fr": 14,
+    "de-it": 36,
+    "fr-de": 41,
+    "fr-it": 40,
+    "it-de": 39,
+    "it-fr": 17
+   },
+   "total": 187
+  }
+ },
+ "command": "python3 -I tools/generate.py --all",
+ "dup_conflict": {
+  "acts": 42,
+  "missing_body": 8715,
+  "repealed_live_body": 5
+ },
+ "examples": [
+  {
+   "act": "SR 220 (OR)",
+   "class": "missing",
+   "detail": "German and French have paragraph art_644/para_2; the Italian XML encodes the same sentence as a heading-level container (lvl_2) outside the article.",
+   "status": "verified",
+   "where": "Art. 644 para. 2"
+  },
+  {
+   "act": "SR 142.316 (VPGA)",
+   "class": "repealed_live",
+   "detail": "German and French: let. b repealed, let. d in force. Italian: let. d repealed (footnote 'Abrogata ... 19 ago. 2020'), let. b in force with text.",
+   "status": "verified",
+   "where": "Art. 25 para. 2 let. b and d"
+  },
+  {
+   "act": "SR 211.432.261 (GeomV)",
+   "class": "missing",
+   "detail": "German and Italian have paragraph 2 with letters a-d; the French XML nests it in paragraph 1 behind a [tab] placeholder, its letters reusing the eIds of paragraph 1's letters.",
+   "status": "verified",
+   "where": "Art. 4 para. 2"
+  },
+  {
+   "act": "SR 173.41 (PatGG)",
+   "class": "missing",
+   "detail": "The German paragraph is numbered '22' (eId art_35/para_22); French and Italian have para_2.",
+   "status": "verified",
+   "where": "Art. 35 para. 2"
+  },
+  {
+   "act": "SR 220 (OR)",
+   "class": "missing",
+   "detail": "German has two paragraphs (the second with items 1-3); French and Italian have one paragraph with the same content.",
+   "status": "verified",
+   "where": "Art. 1033"
+  }
+ ],
+ "generated_id": {
+  "missing_body": 18911,
+  "missing_total": 43636,
+  "repealed_live_body": 6,
+  "repealed_live_total": 51
+ },
+ "generator": "tools/generate.py v1",
+ "headline": {
+  "missing": {
+   "body": 1804,
+   "by_pair": {
+    "de-fr": 366,
+    "de-it": 255,
+    "fr-de": 265,
+    "fr-it": 355,
+    "it-de": 181,
+    "it-fr": 382
+   }
+  },
+  "repealed_live": {
+   "body": 34,
+   "by_pair": {
+    "de-fr": 4,
+    "de-it": 7,
+    "fr-de": 2,
+    "fr-it": 5,
+    "it-de": 8,
+    "it-fr": 8
+   }
+  }
+ },
+ "lean": {
+  "cross_theorems": 1761,
+  "index_entries": 17342,
+  "link_theorems": 5241,
+  "nodes": {
+   "de": 407826,
+   "fr": 408124,
+   "it": 407403
+  },
+  "theorems": 7003
+ },
+ "links": {
+  "0": 0,
+  "1": 1349,
+  "2": 6085,
+  "3": 45744,
+  "by_lang": {
+   "de": {
+    "0": 0,
+    "1": 450,
+    "2": 2029,
+    "3": 15221
+   },
+   "fr": {
+    "0": 0,
+    "1": 456,
+    "2": 2027,
+    "3": 15207
+   },
+   "it": {
+    "0": 0,
+    "1": 443,
+    "2": 2029,
+    "3": 15316
+   }
+  },
+  "ignored_non_cc": 0,
+  "total": 53178
+ },
+ "precision": [
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    91.1,
+    99.7
+   ],
+   "class": "missing",
+   "legit": 1,
+   "n": 60,
+   "pct": 98.3,
+   "population": 1849,
+   "population_now": 1804,
+   "real": 59,
+   "round": 1,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "faults"
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    91.1,
+    99.7
+   ],
+   "class": "missing",
+   "legit": 1,
+   "n": 60,
+   "pct": 98.3,
+   "population": 1804,
+   "population_now": 1804,
+   "real": 59,
+   "round": 2,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261211,
+   "status": "faults"
+  },
+  {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    89.8,
+    100.0
+   ],
+   "class": "repealed_live",
+   "legit": 0,
+   "n": 34,
+   "pct": 100.0,
+   "population": 40,
+   "population_now": 34,
+   "real": 34,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "faults"
+  },
+  {
+   "artefact": 26,
+   "cannot": 0,
+   "ci95": [
+    1.8,
+    21.3
+   ],
+   "class": "tierb_figures",
+   "legit": 2,
+   "n": 30,
+   "pct": 6.7,
+   "population": 8672,
+   "population_now": 8672,
+   "real": 2,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "unverified"
+  },
+  {
+   "artefact": 5,
+   "cannot": 7,
+   "ci95": [
+    36.1,
+    69.8
+   ],
+   "class": "tierb_refs_de",
+   "legit": 2,
+   "n": 30,
+   "pct": 53.3,
+   "population": 332,
+   "population_now": 332,
+   "real": 16,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 42,
+   "status": "unverified"
+  }
+ ],
+ "snapshot": "2026-12-10",
+ "tierb": {
+  "figures": {
+   "all_differ": 314,
+   "body": 7364,
+   "odd_one_out": 8358,
+   "provisions_compared": 293385,
+   "with_differences": 8672
+  },
+  "refs": {
+   "de": {
+    "body": {
+     "ok": 52070,
+     "target_act_not_in_corpus": 385,
+     "target_missing": 121,
+     "target_repealed": 211,
+     "unresolved": 14600
+    },
+    "by_class": {
+     "ok": 57158,
+     "target_act_not_in_corpus": 679,
+     "target_missing": 175,
+     "target_repealed": 321,
+     "unresolved": 24858
+    },
+    "refs": 83191
+   },
+   "fr": {
+    "body": {
+     "ok": 49275,
+     "target_act_not_in_corpus": 195,
+     "target_missing": 276,
+     "target_repealed": 166,
+     "unresolved": 16999
+    },
+    "by_class": {
+     "ok": 54071,
+     "target_act_not_in_corpus": 349,
+     "target_missing": 381,
+     "target_repealed": 265,
+     "unresolved": 27964
+    },
+    "refs": 83030
+   },
+   "it": {
+    "body": {
+     "ok": 49593,
+     "target_act_not_in_corpus": 306,
+     "target_missing": 289,
+     "target_repealed": 173,
+     "unresolved": 17275
+    },
+    "by_class": {
+     "ok": 54581,
+     "target_act_not_in_corpus": 496,
+     "target_missing": 379,
+     "target_repealed": 264,
+     "unresolved": 28624
+    },
+    "refs": 84344
+   }
+  }
+ }
+}

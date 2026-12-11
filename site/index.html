@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lean-swiss-law — Swiss Federal Law Multilingual Structure Dashboard</title>
+  <meta name="description" content="Kernel-checked structural differences between German, French, and Italian versions of Swiss federal legislation on Fedlex.">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" id="skip-link">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a href="#/" class="brand" id="brand-link">
+          <span class="brand-mark" aria-hidden="true">CH</span>
+          <span class="brand-text">
+            <span class="brand-title">lean-swiss-law</span>
+            <span class="brand-sub" data-i18n="brand_sub">Federal law XML comparison</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary" id="main-nav">
+          <a href="#/" data-route="home" data-i18n="nav_overview">Overview</a>
+          <a href="#/browse" data-route="browse" data-i18n="nav_browse">Browse SR</a>
+          <a href="#/findings" data-route="findings" data-i18n="nav_findings">Findings</a>
+          <a href="#/method" data-route="method" data-i18n="nav_method">Facts &amp; Method</a>
+          <a href="#/downloads" data-route="downloads" data-i18n="nav_downloads">Downloads</a>
+        </nav>
+      </div>
+
+      <div class="header-controls">
+        <div class="search-wrap" role="search">
+          <label class="sr-only" for="global-search" data-i18n="search_label">Search acts</label>
+          <input
+            id="global-search"
+            type="search"
+            autocomplete="off"
+            spellcheck="false"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="search-results"
+            placeholder="Search SR, abbr., title… (/)"
+            data-i18n-placeholder="search_placeholder"
+          >
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <div id="search-results" class="search-dropdown" role="listbox" hidden></div>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Interface language">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle colour theme" title="Toggle colour theme">
+          <span id="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="notice-strip" role="note">
+    <div class="container notice-inner">
+      <span data-i18n="top_notice">Research tool built from Fedlex open data. Not an official publication of Swiss federal law and not legal advice.</span>
+      <span class="notice-meta" id="header-snapshot"></span>
+    </div>
+  </div>
+
+  <main id="main-content" class="site-main" tabindex="-1">
+    <div class="container loading-state" id="app-loading">
+      <p data-i18n="loading">Loading dashboard data…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <p class="footer-title">lean-swiss-law</p>
+        <p class="muted" data-i18n="footer_disclaimer">Independent research project using Fedlex open data (Swiss Federal Chancellery). A finding reports a difference in the published XML between language versions, not a judgement on the law or the legislator. For official texts, consult Fedlex.</p>
+      </div>
+      <div class="footer-col footer-meta">
+        <div id="footer-build-info" class="muted"></div>
+        <div id="footer-config-links" class="footer-links"></div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

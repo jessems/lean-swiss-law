@@ -1,0 +1,21 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "answers": [
+  {
+   "q": 1,
+   "choice": "B",
+   "why": "Annex 'this Act' means host act; in amending provisions it normally means the act being amended. Resolving to host there is wrong; leaving unresolved loses recall."
+  },
+  {
+   "q": 2,
+   "choice": "A",
+   "why": "Pick the in-force act whose full title matches; if both match or both in force, leave unresolved. Old acts' abbreviations rarely cited in current text."
+  },
+  {
+   "q": 3,
+   "choice": "A",
+   "why": "Treaties with matching title resolve to 0.x SR and can be checked; EU acts, absent from the corpus, should be reported as outside corpus."
+  }
+ ]
+}

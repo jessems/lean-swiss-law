@@ -1,0 +1,157 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "stub_vs_text_b2",
+ "votes": [
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "it lbl_c is a stub; de and fr have text"
+  },
+  {
+   "item": 32,
+   "vote": "real",
+   "why": "it art_3 intro is only '...'; de and fr carry text"
+  },
+  {
+   "item": 33,
+   "vote": "artefact",
+   "why": "Text sits in child para with generated eId; article not really a stub"
+  },
+  {
+   "item": 34,
+   "vote": "real",
+   "why": "fr and it para_3 are stubs; de has text"
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "de art_17 is only '…'; fr and it carry text"
+  },
+  {
+   "item": 36,
+   "vote": "legit",
+   "why": "de/it '…' with footnote, fr writes 'Abrogé'; same repealed status"
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "it lbl_c is a stub; de and fr have text"
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "de art_17 is only '…'; fr and it carry text"
+  },
+  {
+   "item": 39,
+   "vote": "real",
+   "why": "it lbl_c is a stub; de and fr have text"
+  },
+  {
+   "item": 40,
+   "vote": "legit",
+   "why": "de/it '…' with footnote, fr writes 'Abrogé'; same repealed status"
+  },
+  {
+   "item": 41,
+   "vote": "real",
+   "why": "de and fr 1bis are stubs; it carries text"
+  },
+  {
+   "item": 42,
+   "vote": "legit",
+   "why": "fr/it join repealed paras 2 and 3 in one paragraph; layout choice"
+  },
+  {
+   "item": 43,
+   "vote": "artefact",
+   "why": "fr item has acronym text (e.g. 'à la LCB'); not a stub, program misread"
+  },
+  {
+   "item": 44,
+   "vote": "artefact",
+   "why": "fr item has acronym text (e.g. 'à la LCB'); not a stub, program misread"
+  },
+  {
+   "item": 45,
+   "vote": "real",
+   "why": "fr and it para_3 are stubs; de has text"
+  },
+  {
+   "item": 46,
+   "vote": "real",
+   "why": "de/fr lbl_c are repealed stubs; it has text"
+  },
+  {
+   "item": 47,
+   "vote": "real",
+   "why": "it art_3 intro is only '...'; de and fr carry text"
+  },
+  {
+   "item": 48,
+   "vote": "real",
+   "why": "de and it para_2bis are stubs; fr has text"
+  },
+  {
+   "item": 49,
+   "vote": "legit",
+   "why": "de/it '…' with footnote, fr writes 'Abrogé'; same repealed status"
+  },
+  {
+   "item": 50,
+   "vote": "legit",
+   "why": "fr/it join repealed paras 2 and 3 in one paragraph; layout choice"
+  },
+  {
+   "item": 51,
+   "vote": "legit",
+   "why": "de/it '…' with footnote, fr writes 'Abrogé'; same repealed status"
+  },
+  {
+   "item": 52,
+   "vote": "real",
+   "why": "de para_2bis is a stub; fr and it carry text"
+  },
+  {
+   "item": 53,
+   "vote": "real",
+   "why": "it art_3 intro is only '...'; de and fr carry text"
+  },
+  {
+   "item": 54,
+   "vote": "artefact",
+   "why": "fr item has acronym text (e.g. 'à la LCB'); not a stub, program misread"
+  },
+  {
+   "item": 55,
+   "vote": "legit",
+   "why": "Repealed range 'und 3'/'et 3' joined in text; same repealed status"
+  },
+  {
+   "item": 56,
+   "vote": "artefact",
+   "why": "Text sits in child para with generated eId; article not really a stub"
+  },
+  {
+   "item": 57,
+   "vote": "real",
+   "why": "fr para_4 is a stub; de and it have text"
+  },
+  {
+   "item": 58,
+   "vote": "legit",
+   "why": "de/it '…' with footnote, fr writes 'Abrogé'; same repealed status"
+  },
+  {
+   "item": 59,
+   "vote": "real",
+   "why": "it lbl_b has text; de and fr lbl_b is a repealed stub"
+  },
+  {
+   "item": 60,
+   "vote": "legit",
+   "why": "fr/de repealed paras differ only in 'und 3' split; all repealed"
+  }
+ ]
+}

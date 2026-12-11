@@ -1,0 +1,157 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "missing_r2_b2",
+ "votes": [
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "Italian flattens lbl_1..10 beside lbl_a; fr nests under lbl_a"
+  },
+  {
+   "item": 32,
+   "vote": "legit",
+   "why": "de keeps repealed paras 7 and 8 separate; fr/it join as para_7_8"
+  },
+  {
+   "item": 33,
+   "vote": "real",
+   "why": "fr has para_2/lbl_b; de/it use para/lbl_2 structure"
+  },
+  {
+   "item": 34,
+   "vote": "real",
+   "why": "fr has para_3; de/it have single para with lbl_ numbering"
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "fr lacks lvl_VII; its numbering is shifted"
+  },
+  {
+   "item": 36,
+   "vote": "real",
+   "why": "fr splits art into three paras; de/it single para"
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "fr lacks para/lbl_1; de/it have it"
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "German lacks para_2 (para_1, para_3 only)"
+  },
+  {
+   "item": 39,
+   "vote": "real",
+   "why": "fr has para_2; de/it single para"
+  },
+  {
+   "item": 40,
+   "vote": "real",
+   "why": "fr eIds lbl_12_e vs lbl_12 in de/it"
+  },
+  {
+   "item": 41,
+   "vote": "real",
+   "why": "fr lacks para/lbl_2; de/it have it"
+  },
+  {
+   "item": 42,
+   "vote": "real",
+   "why": "fr has para_3; de/it single para"
+  },
+  {
+   "item": 43,
+   "vote": "real",
+   "why": "Italian flattens lbl_1..10 beside lbl_a; fr nests under lbl_a"
+  },
+  {
+   "item": 44,
+   "vote": "real",
+   "why": "de/it have repealed para_7 stub; fr lacks it"
+  },
+  {
+   "item": 45,
+   "vote": "real",
+   "why": "fr has para_2; de/it single para"
+  },
+  {
+   "item": 46,
+   "vote": "real",
+   "why": "para_1 absent in de/it; only fr has it"
+  },
+  {
+   "item": 47,
+   "vote": "real",
+   "why": "Italian wraps items in list_u elements; eId differs"
+  },
+  {
+   "item": 48,
+   "vote": "real",
+   "why": "fr lacks para/lbl_a structure; de/it have it"
+  },
+  {
+   "item": 49,
+   "vote": "real",
+   "why": "Italian uses para_1 where de/fr use para; eId differs"
+  },
+  {
+   "item": 50,
+   "vote": "real",
+   "why": "fr lacks para/lbl_2; de/it have it"
+  },
+  {
+   "item": 51,
+   "vote": "real",
+   "why": "it single para; de/fr have para_2"
+  },
+  {
+   "item": 52,
+   "vote": "real",
+   "why": "Italian lacks para_1/lbl_b; uses para"
+  },
+  {
+   "item": 53,
+   "vote": "real",
+   "why": "fr lacks para_5; de/it have it"
+  },
+  {
+   "item": 54,
+   "vote": "real",
+   "why": "para_3 only in fr; de/it lack it"
+  },
+  {
+   "item": 55,
+   "vote": "real",
+   "why": "fr single para with tabs; de/it have para_3"
+  },
+  {
+   "item": 56,
+   "vote": "real",
+   "why": "fr lacks para_2 anchor; de/it have items"
+  },
+  {
+   "item": 57,
+   "vote": "real",
+   "why": "it lacks nesting under lbl_a; fr has lbl_a/lbl_7"
+  },
+  {
+   "item": 58,
+   "vote": "real",
+   "why": "fr lacks para/lbl_2; de/it have it"
+  },
+  {
+   "item": 59,
+   "vote": "real",
+   "why": "fr lacks para anchor; de/it have lbl_d"
+  },
+  {
+   "item": 60,
+   "vote": "real",
+   "why": "fr eId misspelled 'para_ 2' with space; de has para_2"
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "batch": 1,
+ "class": "tierb_figures",
+ "items": [
+  {
+   "ctx": "body",
+   "eid": "art_1/para_1/lbl_c",
+   "excerpts": {
+    "de": "Fr. 1.15/Zkm für Fahrten auf Strecken der Kategorie C;",
+    "fr": "1 fr. 15/T-km pour les courses sur les tronçons de la catégorie C;",
+    "it": "1.15 fr. per tkm per corse effettuate su tratte della categoria C;"
+   },
+   "figures": {
+    "de": "CHF 1.15",
+    "fr": "1; CHF 15",
+    "it": "1.15"
+   },
+   "item": 1,
+   "odd_language": "",
+   "sr": "742.122.4",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_22/para_4/lbl_a",
+   "excerpts": {
+    "de": "Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue…",
+    "fr": "examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de no…",
+    "it": "verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi…"
+   },
+   "figures": {
+    "de": "",
+    "fr": "5",
+    "it": ""
+   },
+   "item": 2,
+   "odd_language": "fr",
+   "sr": "412.101.221.78",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_10/para/lbl_a",
+   "excerpts": {
+    "de": "Milchtechnologin oder Milchtechnologe EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;",
+    "fr": "les technologues du lait CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;",
+    "it": "attestato federale di capacità di tecnologo del latte AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;"
+   },
+   "figures": {
+    "de": "",
+    "fr": "3",
+    "it": ""
+   },
+   "item": 3,
+   "odd_language": "fr",
+   "sr": "412.101.221.63",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_23/para_2",
+   "excerpts": {
+    "de": "Die Mitarbeiterin kann auf Wunsch maximal 2 Wochen vor der errechneten Geburt die Arbeit aussetzen.",
+    "fr": "La collaboratrice peut, si elle le souhaite, cesser de travailler deux semaines au plus avant la date présumée de l’accouchement.",
+    "it": "Se lo desidera, la collaboratrice può sospendere il lavoro al più presto due settimane prima della data prevista per il parto."
+   },
+   "figures": {
+    "de": "2",
+    "fr": "",
+    "it": ""
+   },
+   "item": 4,
+   "odd_language": "de",
+   "sr": "172.220.115",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_38/para_4/lbl_a",
+   "excerpts": {
+    "de": "vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;",
+    "fr": "du 7e jour avant Pâques au 7e jour après Pâques inclusivement;",
+    "it": "dal settimo giorno precedente la Pasqua al settimo giorno successivo alla Pasqua incluso;"
+   },
+   "figures": {
+    "de": "",
+    "fr": "7; 7",
+    "it": ""
+   },
+   "item": 5,
+   "odd_language": "fr",
+   "sr": "830.1",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_1/para/lbl_d/lbl_2",
+   "excerpts": {
+    "de": "Naturweine aus frischen Weintrauben mit einem Alkoholgehalt von nicht mehr als 18 Volumenprozenten ohne Zusatz von gebrannten Wassern;",
+    "fr": "un vin naturel obtenu à partir de raisins frais dont la teneur en alcool ne dépasse pas 18 % du volume lorsqu’il n’est pas additionné de boissons distillées;",
+    "it": "i vini naturali di uve fresche non contenenti più del 18 per cento di volume di alcol, senza aggiunta di bevande distillate;"
+   },
+   "figures": {
+    "de": "18",
+    "fr": "18%",
+    "it": "18%"
+   },
+   "item": 6,
+   "odd_language": "de",
+   "sr": "680.11",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_10/para/lbl_a",
+   "excerpts": {
+    "de": "Strassentransportfachfrau EFZ/Strassentransportfachmann EFZ mit mindestens drei Jahren beruflicher Praxis;",
+    "fr": "les conducteurs de véhicules lourds CFC justifiant d’au moins 3 ans d’expérience professionnelle;",
+    "it": "attestato federale di capacità di autista di veicoli pesanti AFC con almeno tre anni di esperienza professionale;"
+   },
+   "figures": {
+    "de": "",
+    "fr": "3",
+    "it": ""
+   },
+   "item": 7,
+   "odd_language": "fr",
+   "sr": "412.101.221.84",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_41/para_1/lbl_b",
+   "excerpts": {
+    "de": "beim Teilzollkontingent Nr. 14.2 (Veredelungskartoffeln): die Menge der Veredelungskartoffeln, die die Veredelungsbetriebe während der Bemessungsperiode von inländischen Produzenten zur Verarbeitung …",
+    "fr": "concernant le contingent tarifaire partiel no 14.2 (pommes de terre destinées à la transformation): la quantité de pommes de terre prises en charge auprès des producteurs suisses par les entreprises …",
+    "it": "per il contingente doganale parziale n. 14.2 (Patate destinate alla valorizzazione): la quantità di patate destinate alla valorizzazione che le aziende di valorizzazione hanno ritirato durante il per…"
+   },
+   "figures": {
+    "de": "14.2",
+    "fr": "14.2",
+    "it": "14; 2"
+   },
+   "item": 8,
+   "odd_language": "it",
+   "sr": "916.01",
+   "type": "figures"
+  },
+  {
+   "ctx": "annex",
+   "eid": "annex_1/lvl_u1/lbl_3_2",
+   "excerpts": {
+    "de": "AFIS für Flugplätze der Kategorie II im Umfang der gemäss Artikel 3a vereinbarten Leistungen, soweit nicht Platzverkehrskontrolldienst erbracht wird.",
+    "fr": "AFIS pour les aérodromes de catégorie II dans le cadre des prestations convenues aux termes de l’art. 2, al. 6, pour autant qu’aucun service de contrôle d’aérodrome ne soit fourni.",
+    "it": "AFIS per aerodromi della categoria II, per un volume di servizi concordato secondo l’articolo 3a, per quanto non sia fornito il servizio di controllo d’aerodromo."
+   },
+   "figures": {
+    "de": "3",
+    "fr": "2; 6",
+    "it": "3"
+   },
+   "item": 9,
+   "odd_language": "fr",
+   "sr": "748.132.1",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_4/para_1",
+   "excerpts": {
+    "de": "Als persistent, bioakkumulierbar und toxisch (PBT) gelten Stoffe, die die Kriterien nach Anhang XIII Abschnitte 1.1.1–1.1.3 der EU-REACH-Verordnung erfüllen.",
+    "fr": "Sont réputées persistantes, bioaccumulables et toxiques (PBT) les substances qui remplissent les critères définis à l’annexe XIII, ch. 1.1.1 à 1.1.3, du règlement UE-REACH.",
+    "it": "Sono considerate persistenti, bioaccumulabili e tossiche (PBT) le sostanze che soddisfano i criteri definiti nell’allegato XIII punti 1.1.1–1.1.3 del regolamento UE-REACH."
+   },
+   "figures": {
+    "de": "1.1.1; 1.1.3",
+    "fr": "1; 1.1; 1.1.3",
+    "it": "1.1.1; 1.1.3"
+   },
+   "item": 10,
+   "odd_language": "fr",
+   "sr": "813.11",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_34_a/para_3/lbl_d/lbl_1",
+   "excerpts": {
+    "de": "Sie muss mindestens 9 Stunden und im Durchschnitt von vier Wochen 11 Stunden betragen.",
+    "fr": "il doit durer au moins neuf heures et atteindre onze heures en moyenne sur quatre semaines,",
+    "it": "deve essere di almeno nove ore e raggiungere, nella media di quattro settimane, 11 ore,"
+   },
+   "figures": {
+    "de": "11; 9",
+    "fr": "",
+    "it": "11"
+   },
+   "item": 11,
+   "odd_language": "",
+   "sr": "822.112",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_16/para_2/lbl_a",
+   "excerpts": {
+    "de": "im Falle der Verurteilung zu einer bedingten Freiheitsstrafe oder bedingten Geldstrafe oder zu einer gemeinnützigen Arbeit: nach zehn Jahren;",
+    "fr": "dans le cas d’une condamnation à une peine privative de liberté avec sursis, à une peine pécuniaire avec sursis ou à un travail d’intérêt général: après 10 ans;",
+    "it": "in caso di condanna a una pena detentiva con la condizionale, a una pena pecuniaria con la condizionale o a un lavoro di pubblica utilità, dopo dieci anni;"
+   },
+   "figures": {
+    "de": "",
+    "fr": "10",
+    "it": ""
+   },
+   "item": 12,
+   "odd_language": "fr",
+   "sr": "363",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_10/para/lbl_c",
+   "excerpts": {
+    "de": "eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Restaurantfachfrau und des Restaurantfachmanns EFZ und mit mindestens drei Jahren berufl…",
+    "fr": "…justifiant des connaissances professionnelles requises propres aux spécialistes en restauration CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;",
+    "it": "attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’impiegato di ristorazione AFC e almeno tre anni di esperienza profession…"
+   },
+   "figures": {
+    "de": "",
+    "fr": "3",
+    "it": ""
+   },
+   "item": 13,
+   "odd_language": "fr",
+   "sr": "412.101.220.06",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_6/para_4",
+   "excerpts": {
+    "de": "Die Wartezeit nach einer Saisontätigkeit (Art. 7) oder nach einer Tätigkeit in einem Beruf, in dem häufig wechselnde oder befristete Anstellungen üblich sind (Art. 8), beträgt einen Tag. Sie ist inne…",
+    "fr": "Au terme de l’exercice d’une activité à caractère saisonnier (art. 7) ou d’une profession dans laquelle les changements d’employeurs sont fréquents ou les rapports de service de durée limitée (art. 8…",
+    "it": "…li frequenti cambiamenti di datore di lavoro o rapporti di impiego di durata limitata (art. 8), il periodo di attesa è di 1 giorno. Dev’essere compiuto una sola volta durante un periodo di controllo."
+   },
+   "figures": {
+    "de": "7; 8",
+    "fr": "7; 8",
+    "it": "1; 7; 8"
+   },
+   "item": 14,
+   "odd_language": "it",
+   "sr": "837.02",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_662/para_1",
+   "excerpts": {
+    "de": "…zt jemand ein Grundstück, das nicht im Grundbuch aufgenommen ist, ununterbrochen und unangefochten während 30 Jahren als sein Eigentum, so kann er verlangen, dass er als Eigentümer eingetragen werde.",
+    "fr": "Celui qui a possédé pendant trente ans sans interruption, paisiblement et comme propriétaire, un immeuble non immatriculé, peut en requérir l’inscription à titre de propriétaire.",
+    "it": "Colui che possiede da trent’anni, senza interruzione, pacificamente e come proprietario un fondo non intavolato nel registro, può domandare che sia intavolato come sua proprietà."
+   },
+   "figures": {
+    "de": "30",
+    "fr": "",
+    "it": ""
+   },
+   "item": 15,
+   "odd_language": "de",
+   "sr": "210",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_15/para_1/lbl_b",
+   "excerpts": {
+    "de": "bei einer Anstellungsdauer von 3–12 Monaten: 21 Arbeitstage;",
+    "fr": "du 4e au 12e mois de service: 21 jours de travail",
+    "it": "dal 4° al 12° mese di servizio 21 giorni di lavoro"
+   },
+   "figures": {
+    "de": "12; 21; 3",
+    "fr": "12; 21; 4",
+    "it": "12; 21; 4"
+   },
+   "item": 16,
+   "odd_language": "de",
+   "sr": "221.215.329.2",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_5/para_1",
+   "excerpts": {
+    "de": "Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.",
+    "fr": "La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.",
+    "it": "La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base."
+   },
+   "figures": {
+    "de": "4",
+    "fr": "4",
+    "it": ""
+   },
+   "item": 17,
+   "odd_language": "it",
+   "sr": "412.101.221.24",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_18/para_1/list_u3/lbl_c",
+   "excerpts": {
+    "de": "bildgebende Diagnostik im Umfang von 1 Stunde; dafür gilt Folgendes:",
+    "fr": "imagerie diagnostique d’une durée de 1 heure; les règles suivantes s’appliquent:",
+    "it": "«diagnostica per immagini» della durata di un’ora; vale quanto segue:"
+   },
+   "figures": {
+    "de": "1",
+    "fr": "1",
+    "it": ""
+   },
+   "item": 18,
+   "odd_language": "it",
+   "sr": "412.101.220.64",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_40/para_3",
+   "excerpts": {
+    "de": "…I stellt das Aufgebot zu einem Ausbildungskurs, einem Probeeinsatz oder einem Assessment spätestens 30 Tage im Voraus zu. Für Kurse, die länger als fünf Tage dauern, gilt eine Aufgebotsfrist von 60 …",
+    "fr": "… un cours de formation, à une affectation à l’essai ou à un test d’aptitude au plus tard 30 jours à l’avance. Pour les cours d’une durée supérieure à 5 jours, le délai de convocation est de 60 jours.",
+    "it": "…corso di formazione, a un periodo d’impiego a titolo di prova o a un test attitudinale al più tardi 30 giorni prima. Per i corsi di durata superiore a cinque giorni, il termine di convocazione è di …"
+   },
+   "figures": {
+    "de": "30; 60",
+    "fr": "30; 5; 60",
+    "it": "30; 60"
+   },
+   "item": 19,
+   "odd_language": "fr",
+   "sr": "824.01",
+   "type": "figures"
+  },
+  {
+   "ctx": "annex",
+   "eid": "annex_6/lvl_u1/lvl_B/lvl_2/list_u1/lbl_2_4/lbl_b",
+   "excerpts": {
+    "de": "…ält, muss eine Fläche von acht Aren zur Verfügung stehen; halten sich gleichzeitig fünf oder mehr Tiere auf derselben Fläche auf, so kann die Fläche pro Tier um maximal 20 Prozent verkleinert werden.",
+    "fr": "la surface du pâturage destinée aux équidés doit être de 8 ares par animal présent; si cinq équidés ou plus sont au pâturage ensemble, la surface par animal peut être réduite de 20 % au plus;",
+    "it": "…sere disponibile una superficie di otto are. Se sulla stessa superficie sono presenti contemporaneamente cinque o più animali la superficie per animale può essere ridotta al massimo del 20 per cento;"
+   },
+   "figures": {
+    "de": "20%",
+    "fr": "20%; 8",
+    "it": "20%"
+   },
+   "item": 20,
+   "odd_language": "fr",
+   "sr": "910.13",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_22/para_4/lbl_a",
+   "excerpts": {
+    "de": "Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue…",
+    "fr": "examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de no…",
+    "it": "verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi…"
+   },
+   "figures": {
+    "de": "",
+    "fr": "5",
+    "it": ""
+   },
+   "item": 21,
+   "odd_language": "fr",
+   "sr": "412.101.220.63",
+   "type": "figures"
+  },
+  {
+   "ctx": "annex",
+   "eid": "annex_4/lvl_u1/lvl_10/lvl_10_4/bull_u18/bull_u5",
+   "excerpts": {
+    "de": "Zwischen dem Auftreten von Xanthomonas fragariae und der nächsten Anpflanzung muss eine Ruhezeit von mindestens einem Jahr liegen; Zwischen dem Auftreten von Phytophthora fragariae und der nächsten A…",
+    "fr": "il doit y avoir une période de repos d’au moins un an entre la présence de Xanthomonas fragariae et la plantation suivante; il doit y avoir une période de repos d’au moins dix ans entre la présence d…",
+    "it": "…ione successiva deve trascorrere un periodo di riposo di almeno un anno; tra la comparsa di Phytophthora fragariae e la piantagione successiva deve trascorrere un periodo di riposo di almeno 10 anni;"
+   },
+   "figures": {
+    "de": "",
+    "fr": "",
+    "it": "10"
+   },
+   "item": 22,
+   "odd_language": "it",
+   "sr": "916.201",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_4/para_1_bis",
+   "excerpts": {
+    "de": "…ter Einhaltung der Voraussetzungen nach Absatz 1 kann das Schweizerische Rote Kreuz das Schutzzeichen des dritten Zusatzprotokolls vom 8. Dezember 2005 zu den Genfer Abkommen vorübergehend verwenden.",
+    "fr": "…tances exceptionnelles et pour faciliter son travail, faire usage à titre temporaire de l’emblème du troisième Protocole aux Conventions de Genève si les conditions prévues à l’al. 1 sont respectées.",
+    "it": "… Croce Rossa svizzera può far uso temporaneamente dell’emblema del terzo Protocollo aggiuntivo dell’8 dicembre 2005 alle Convenzioni di Ginevra se le condizioni di cui al capoverso 1 sono rispettate."
+   },
+   "figures": {
+    "de": "1; 2005-12-08",
+    "fr": "1",
+    "it": "1; 2005-12-08"
+   },
+   "item": 23,
+   "odd_language": "fr",
+   "sr": "232.22",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_8/para_2",
+   "excerpts": {
+    "de": "…enzbereich Dauer 1 Kurs 1 Verarbeiten von Fleisch Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben Anzahl Tage 4 4 2 Kurs 2 schwerpunktspezifischer Handlungskompetenzbereich Anzahl Tage 3 3",
+    "fr": "Les jours et les contenus sont répartis sur 2 cours comme suit: Domaine spécifique Production et transformation Préparation et vente Année Cours Domaine de compétences opérationnelles Durée 1 Cours 1…",
+    "it": "…e Durata 1 Corso 1 Trasformazione della carne Garanzia della sostenibilità e degli obiettivi di qualità N. giorni 4 4 2 Corso 2 Campo di competenze operative specifico dell’orientamento N. giorni 3 3"
+   },
+   "figures": {
+    "de": "1; 1; 2; 2; 3; 3; 4; 4",
+    "fr": "1; 1; 2; 2; 2; 3; 3; 4; 4",
+    "it": "1; 1; 2; 2; 3; 3; 4; 4"
+   },
+   "item": 24,
+   "odd_language": "fr",
+   "sr": "412.101.220.61",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_23/para_4/lbl_a",
+   "excerpts": {
+    "de": "Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen. Dabei berücksichtig…",
+    "fr": "examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant,…",
+    "it": "verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattic…"
+   },
+   "figures": {
+    "de": "",
+    "fr": "5",
+    "it": ""
+   },
+   "item": 25,
+   "odd_language": "fr",
+   "sr": "412.101.222.23",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_12/para_1",
+   "excerpts": {
+    "de": "…n, der in einem durch Ab- und Zuflussannahmen definierten Stressszenario mit einem Zeithorizont von 30 Kalendertagen (30-Tage-Horizont) zu erwarten ist. Die Annahmen der Mittelabflüsse und der Abflu…",
+    "fr": "…ttendue dans un scénario de crise reposant sur des hypothèses de sortie et d’entrée de trésorerie à 30 jours. Les hypothèses concernant les sorties de trésorerie et les taux de sortie sont fixées da…",
+    "it": "…nario di stress di liquidità basato su ipotesi di deflussi e afflussi per un orizzonte temporale di 30 giorni di calendario (orizzonte temporale di 30 giorni). Le ipotesi riguardanti i deflussi di f…"
+   },
+   "figures": {
+    "de": "2; 3; 30; 30",
+    "fr": "2; 3; 30",
+    "it": "2; 3; 30; 30"
+   },
+   "item": 26,
+   "odd_language": "fr",
+   "sr": "952.06",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_58/para_1/lbl_a",
+   "excerpts": {
+    "de": "Soldaten und Gefreite in Kaderfunktionen, Unteroffiziere, höhere Unteroffiziere und Offiziere: einen Kadervorkurs von höchstens 7 Tagen und einen dreiwöchigen Wiederholungskurs;",
+    "fr": "…nt une fonction de cadres, les sous-officiers, les sous-officiers supérieurs et les officiers accomplissent un cours préparatoire de cadres de 7 jours maximum et un cours de répétition de 3 semaines;",
+    "it": "i soldati e gli appuntati con funzioni di quadro, i sottufficiali, i sottufficiali superiori e gli ufficiali: un corso preparatorio dei quadri di sette giorni al massimo e un corso di ripetizione di …"
+   },
+   "figures": {
+    "de": "7",
+    "fr": "3; 7",
+    "it": ""
+   },
+   "item": 27,
+   "odd_language": "",
+   "sr": "512.21",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_15/para_1/lbl_c",
+   "excerpts": {
+    "de": "einer Vertreterin oder einem Vertreter der Berufsfachschule;",
+    "fr": "1 représentant de l’école professionnelle;",
+    "it": "un rappresentante della scuola professionale;"
+   },
+   "figures": {
+    "de": "",
+    "fr": "1",
+    "it": ""
+   },
+   "item": 28,
+   "odd_language": "fr",
+   "sr": "412.101.221.64",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_65/para",
+   "excerpts": {
+    "de": "Die Aufbewahrungsdauer für die Daten im Restdatenspeicher beträgt höchstens fünf Jahre.",
+    "fr": "La durée de conservation des données dans le système de stockage des données résiduelles est de 5 ans au plus.",
+    "it": "La durata di conservazione dei dati nella Memoria dei dati residui è di cinque anni al massimo."
+   },
+   "figures": {
+    "de": "",
+    "fr": "5",
+    "it": ""
+   },
+   "item": 29,
+   "odd_language": "fr",
+   "sr": "121.2",
+   "type": "figures"
+  },
+  {
+   "ctx": "body",
+   "eid": "art_143/para_2",
+   "excerpts": {
+    "de": "Im Übrigen gelten die Bestimmungen nach dem 6. Titel 2. Kapitel.",
+    "fr": "Au surplus, les dispositions du chapitre II du titre VI sont applicables.",
+    "it": "Per il resto, si applicano le disposizioni di cui al titolo sesto capitolo 2 ."
+   },
+   "figures": {
+    "de": "2; 6",
+    "fr": "",
+    "it": "2"
+   },
+   "item": 30,
+   "odd_language": "",
+   "sr": "131.234",
+   "type": "figures"
+  }
+ ]
+}

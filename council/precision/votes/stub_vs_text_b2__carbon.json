@@ -1,0 +1,107 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "stub_vs_text_b2",
+  "votes": [
+    {
+      "item": 21,
+      "vote": "real",
+      "why": "IT art_3 has only \"...\", while FR retains the amending-clause introductory sentence."
+    },
+    {
+      "item": 22,
+      "vote": "real",
+      "why": "IT art_3/para has only \"...\", while FR retains the amending-clause introductory sentence."
+    },
+    {
+      "item": 23,
+      "vote": "real",
+      "why": "IT para_3 is a repealed stub (\"3 e 4 ...\"), while DE para_3 has live text."
+    },
+    {
+      "item": 24,
+      "vote": "real",
+      "why": "IT para_3 is a repealed stub (\"3 e 4 ...\"), while FR para_3 has live text."
+    },
+    {
+      "item": 25,
+      "vote": "artefact",
+      "why": "DE para_4 is also a repealed stub (\"4–6 …\"); detector missed en-dash range."
+    },
+    {
+      "item": 26,
+      "vote": "artefact",
+      "why": "DE para_4 is also a repealed stub (\"4–6 …\"); detector missed en-dash range."
+    },
+    {
+      "item": 27,
+      "vote": "real",
+      "why": "DE para_1_bis is a stub (\"…\"), while IT still contains full sentence text despite repeal footnote."
+    },
+    {
+      "item": 28,
+      "vote": "real",
+      "why": "FR para_1_bis is a stub (\"…\"), while IT still contains full sentence text despite repeal footnote."
+    },
+    {
+      "item": 29,
+      "vote": "real",
+      "why": "DE para_2_bis is a repealed stub (\"...\"), while FR still retains the unrepealed provision text."
+    },
+    {
+      "item": 30,
+      "vote": "real",
+      "why": "DE para_2_bis is a repealed stub (\"...\"), while IT still retains the unrepealed provision text."
+    },
+    {
+      "item": 31,
+      "vote": "real",
+      "why": "DE lbl_b is a stub (\"…\"), while IT retains live text (IT repealed lbl_d instead of lbl_b)."
+    },
+    {
+      "item": 32,
+      "vote": "real",
+      "why": "FR lbl_b is a stub (\"…\"), while IT retains live text (IT repealed lbl_d instead of lbl_b)."
+    },
+    {
+      "item": 33,
+      "vote": "real",
+      "why": "IT lbl_d is a stub (\"...\"), while DE has live text (IT repealed lbl_d instead of lbl_b)."
+    },
+    {
+      "item": 34,
+      "vote": "real",
+      "why": "IT lbl_d is a stub (\"...\"), while FR has live text (IT repealed lbl_d instead of lbl_b)."
+    },
+    {
+      "item": 35,
+      "vote": "real",
+      "why": "DE art_17 body is a stub (\"…\"), while FR retains the coordination clause text."
+    },
+    {
+      "item": 36,
+      "vote": "real",
+      "why": "DE art_17/para is a stub (\"…\"), while FR retains the coordination clause text."
+    },
+    {
+      "item": 37,
+      "vote": "real",
+      "why": "DE art_17 body is a stub (\"…\"), while IT retains the coordination clause text."
+    },
+    {
+      "item": 38,
+      "vote": "real",
+      "why": "DE art_17/para is a stub (\"…\"), while IT retains the coordination clause text."
+    },
+    {
+      "item": 39,
+      "vote": "artefact",
+      "why": "FR para_2 is also a repealed stub (\"2. et 3. Abrogés\"); detector missed inline \"Abrogés\"."
+    },
+    {
+      "item": 40,
+      "vote": "artefact",
+      "why": "FR para_2 is also a repealed stub (\"2. et 3. Abrogés\"); detector missed inline \"Abrogés\"."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "missing_r2_b2",
+  "votes": [
+    {
+      "item": 31,
+      "vote": "real",
+      "why": "IT places sub-item 7 flat as art_2/para_1/lbl_7, whereas FR and DE nest it as art_2/para_1/lbl_a/lbl_7."
+    },
+    {
+      "item": 32,
+      "vote": "legit",
+      "why": "FR and IT join repealed paragraphs 7 and 8 into para_7_8, while DE keeps separate stubs para_7 and para_8."
+    },
+    {
+      "item": 33,
+      "vote": "real",
+      "why": "FR encodes 2. as paragraph art_2_03/para_2 (para_2/lbl_b), whereas IT and DE nest item art_2_03/para/lbl_2/lbl_b."
+    },
+    {
+      "item": 34,
+      "vote": "real",
+      "why": "FR encodes 3. as paragraph art_3_02/para_3, whereas DE and IT use item art_3_02/para/lbl_3 inside one paragraph."
+    },
+    {
+      "item": 35,
+      "vote": "real",
+      "why": "IT misnests section X inside chap_8/lvl_VII; FR has no chap_8/lvl_VII (misnesting under lvl_VI; DE uses chap_8/lvl_X)."
+    },
+    {
+      "item": 36,
+      "vote": "real",
+      "why": "FR divides Art. 21 into three paragraphs (para_1..para_3), whereas DE and IT publish one unnumbered art_21/para."
+    },
+    {
+      "item": 37,
+      "vote": "real",
+      "why": "IT and DE use art_3_02/para/lbl_1/lbl_c, whereas FR encodes 1. as paragraph art_3_02/para_1/lbl_c."
+    },
+    {
+      "item": 38,
+      "vote": "real",
+      "why": "FR and IT have art_2/para_2, whereas DE merges that sentence into para_1 and skips directly to para_3."
+    },
+    {
+      "item": 39,
+      "vote": "real",
+      "why": "FR encodes 2. as paragraph art_1_04/para_2, whereas IT and DE encode it as item art_1_04/para/lbl_2."
+    },
+    {
+      "item": 40,
+      "vote": "real",
+      "why": "DE and IT use art_1/para/lbl_12, whereas FR includes the French ordinal suffix in eId art_1/para/lbl_12_e."
+    },
+    {
+      "item": 41,
+      "vote": "real",
+      "why": "IT and DE use art_2_03/para/lbl_2/lbl_b, whereas FR encodes 2. as paragraph art_2_03/para_2/lbl_b."
+    },
+    {
+      "item": 42,
+      "vote": "real",
+      "why": "FR encodes 3. as paragraph art_2_05/para_3, whereas DE and IT encode it as item art_2_05/para/lbl_3."
+    },
+    {
+      "item": 43,
+      "vote": "real",
+      "why": "IT places sub-item 8 flat as art_2/para_1/lbl_8, whereas FR and DE nest it as art_2/para_1/lbl_a/lbl_8."
+    },
+    {
+      "item": 44,
+      "vote": "real",
+      "why": "IT and DE retain repealed stub paragraph art_145/para_7, whereas FR omits paragraph 7 altogether."
+    },
+    {
+      "item": 45,
+      "vote": "real",
+      "why": "FR encodes 2. as paragraph art_2_01/para_2, whereas IT and DE encode it as item art_2_01/para/lbl_2."
+    },
+    {
+      "item": 46,
+      "vote": "real",
+      "why": "FR numbers the sole paragraph as art_11/para_1 (para_1/lbl_b), whereas IT and DE use unnumbered art_11/para/lbl_b."
+    },
+    {
+      "item": 47,
+      "vote": "real",
+      "why": "IT splits the list into two blockLists (list_u1, list_u2), changing art_19/para_3/lbl_a to art_19/para_3/list_u1/lbl_a."
+    },
+    {
+      "item": 48,
+      "vote": "real",
+      "why": "IT and DE use unnumbered art_19/para/lbl_a, whereas FR numbers the sole paragraph as art_19/para_1/lbl_a."
+    },
+    {
+      "item": 49,
+      "vote": "real",
+      "why": "DE and FR use unnumbered art_14/para/lbl_a, whereas IT numbers the sole paragraph as art_14/para_1/lbl_a."
+    },
+    {
+      "item": 50,
+      "vote": "real",
+      "why": "DE and IT encode 2. as item art_2_05/para/lbl_2, whereas FR encodes it as paragraph art_2_05/para_2."
+    },
+    {
+      "item": 51,
+      "vote": "real",
+      "why": "FR and DE have art_70/para_1..para_4, whereas IT collapses all four paragraphs into one art_70/para."
+    },
+    {
+      "item": 52,
+      "vote": "real",
+      "why": "DE and FR use art_70/para_1/lbl_b, whereas IT collapses paragraphs 1-4 into one art_70/para/lbl_b."
+    },
+    {
+      "item": 53,
+      "vote": "real",
+      "why": "DE and IT have art_66/para_5, whereas FR erroneously places paragraph 5 inside art_66/para_4."
+    },
+    {
+      "item": 54,
+      "vote": "real",
+      "why": "FR uses art_2_01/para_3/lbl_a, whereas IT and DE wrap one art_2_01/para and nest a. under art_2_01/para/bull_u5/lbl_a."
+    },
+    {
+      "item": 55,
+      "vote": "real",
+      "why": "IT and DE have art_25/para_1..para_3, whereas FR collapses all three as lbl_tab items inside art_25/para."
+    },
+    {
+      "item": 56,
+      "vote": "real",
+      "why": "FR absorbs paragraph 2 and letters a-d into art_4/para_1, skipping art_4/para_2 present in DE and IT."
+    },
+    {
+      "item": 57,
+      "vote": "real",
+      "why": "FR and DE nest 1-10 under art_2/para_1/lbl_a, whereas IT places them flat as art_2/para_1/lbl_1..lbl_10."
+    },
+    {
+      "item": 58,
+      "vote": "real",
+      "why": "IT and DE encode 2. as item art_3_05/para/lbl_2, whereas FR encodes it as paragraph art_3_05/para_2."
+    },
+    {
+      "item": 59,
+      "vote": "real",
+      "why": "DE and IT use unnumbered art_4/para/lbl_d, whereas FR numbers the sole paragraph as art_4/para_1/lbl_d."
+    },
+    {
+      "item": 60,
+      "vote": "real",
+      "why": "FR and IT misspell the eId with a space as 'art_2/para_ 2' instead of 'art_2/para_2' in DE."
+    }
+  ]
+}

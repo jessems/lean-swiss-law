@@ -1,0 +1,226 @@
+{
+ "missing": {
+  "entry": {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    91.1,
+    99.7
+   ],
+   "class": "missing",
+   "legit": 1,
+   "n": 60,
+   "pct": 98.3,
+   "population": 1849,
+   "population_now": 1804,
+   "real": 59,
+   "round": 1,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "faults"
+  },
+  "items_no_longer_in_population": [],
+  "items_without_three_votes": [],
+  "per_seat": {
+   "carbon": {
+    "legit": 1,
+    "real": 59
+   },
+   "grok": {
+    "real": 60
+   },
+   "sonnet": {
+    "legit": 1,
+    "real": 59
+   }
+  },
+  "splits": []
+ },
+ "missing_r2": {
+  "entry": {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    91.1,
+    99.7
+   ],
+   "class": "missing",
+   "legit": 1,
+   "n": 60,
+   "pct": 98.3,
+   "population": 1804,
+   "population_now": 1804,
+   "real": 59,
+   "round": 2,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261211,
+   "status": "faults"
+  },
+  "items_no_longer_in_population": [],
+  "items_without_three_votes": [],
+  "per_seat": {
+   "carbon": {
+    "legit": 1,
+    "real": 59
+   },
+   "grok": {
+    "legit": 1,
+    "real": 59
+   },
+   "sonnet": {
+    "legit": 1,
+    "real": 59
+   }
+  },
+  "splits": []
+ },
+ "stub_vs_text": {
+  "entry": {
+   "artefact": 0,
+   "cannot": 0,
+   "ci95": [
+    89.8,
+    100.0
+   ],
+   "class": "repealed_live",
+   "legit": 0,
+   "n": 34,
+   "pct": 100.0,
+   "population": 40,
+   "population_now": 34,
+   "real": 34,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "faults"
+  },
+  "items_no_longer_in_population": [
+   5,
+   6,
+   25,
+   26,
+   39,
+   40
+  ],
+  "items_without_three_votes": [],
+  "per_seat": {
+   "carbon": {
+    "artefact": 2,
+    "real": 32
+   },
+   "grok": {
+    "real": 34
+   },
+   "sonnet": {
+    "real": 34
+   }
+  },
+  "splits": []
+ },
+ "tierb_figures": {
+  "entry": {
+   "artefact": 26,
+   "cannot": 0,
+   "ci95": [
+    1.8,
+    21.3
+   ],
+   "class": "tierb_figures",
+   "legit": 2,
+   "n": 30,
+   "pct": 6.7,
+   "population": 8672,
+   "population_now": 8672,
+   "real": 2,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 20261210,
+   "status": "unverified"
+  },
+  "items_no_longer_in_population": [],
+  "items_without_three_votes": [],
+  "per_seat": {
+   "carbon": {
+    "artefact": 26,
+    "legit": 2,
+    "real": 2
+   },
+   "grok": {
+    "artefact": 25,
+    "legit": 2,
+    "real": 3
+   },
+   "sonnet": {
+    "artefact": 26,
+    "cannot": 1,
+    "legit": 1,
+    "real": 2
+   }
+  },
+  "splits": [
+   24
+  ]
+ },
+ "tierb_refs": {
+  "entry": {
+   "artefact": 5,
+   "cannot": 7,
+   "ci95": [
+    36.1,
+    69.8
+   ],
+   "class": "tierb_refs_de",
+   "legit": 2,
+   "n": 30,
+   "pct": 53.3,
+   "population": 332,
+   "population_now": 332,
+   "real": 16,
+   "seats": [
+    "carbon",
+    "grok",
+    "sonnet"
+   ],
+   "seed": 42,
+   "status": "unverified"
+  },
+  "items_no_longer_in_population": [],
+  "items_without_three_votes": [],
+  "per_seat": {
+   "carbon": {
+    "artefact": 4,
+    "cannot": 1,
+    "legit": 3,
+    "real": 22
+   },
+   "grok": {
+    "artefact": 5,
+    "cannot": 7,
+    "legit": 1,
+    "real": 17
+   },
+   "sonnet": {
+    "artefact": 7,
+    "cannot": 9,
+    "real": 14
+   }
+  },
+  "splits": [
+   24
+  ]
+ }
+}
