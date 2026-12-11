@@ -22,7 +22,7 @@ Built and checked:
 - **Second reader**: corroboration per finding, version drift, reverse view, Romansh single-rendering report.
 - **Portal**: pilot (keys of 3 acts per canton against the official structure), recall check (random acts per canton), confirmation of every finding of a structured act.
 - **Council**: three blind seats on all non-PDF findings and on the PDF-derived classes (sample).
-- **Dashboard**: canton map, Cantons page, canton pages, cantonal search, act and finding pages (Gemini 4 Neon); see `site/NOTES.md`.
+- **Dashboard**: canton map, Cantons page, canton pages, cantonal search, act and finding pages with the portal status of each finding (Gemini 4 Neon); after merging `origin/main` (federal authority pages), one authority page per canton (`#/authority/canton-be`, ...) for the body that publishes the systematic collection, as far as verified on the portal (`data/cantons/authorities.json`): Fribourg and Valais State Chancellery, Graubünden Standeskanzlei; for Bern the portal texts read do not name the publishing body, so the page is titled "Canton of Bern – systematic collection (BSG)" and says so. See `site/NOTES.md`.
 
 ## Scale ladder
 
