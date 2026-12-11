@@ -1,0 +1,127 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b3",
+ "votes": [
+  {
+   "item": 51,
+   "vote": "artefact",
+   "why": "it Art. 10 first paragraph ('Le borse di studio sono versate…') present, numeral lost in PDF"
+  },
+  {
+   "item": 52,
+   "vote": "artefact",
+   "why": "it Art. 13 first paragraph ('La borsa di studio è concessa…') present unnumbered"
+  },
+  {
+   "item": 53,
+   "vote": "artefact",
+   "why": "it Art. 14 first paragraph present unnumbered ('La concessione di borse di studio…')"
+  },
+  {
+   "item": 54,
+   "vote": "artefact",
+   "why": "it Art. 14 second paragraph ('Per le formazioni all'estero…') present unnumbered"
+  },
+  {
+   "item": 55,
+   "vote": "artefact",
+   "why": "it Art. 14 third paragraph ('Se il curricolo…') present unnumbered"
+  },
+  {
+   "item": 56,
+   "vote": "artefact",
+   "why": "it Art. 18 paragraph 1 present ('1 La borsa di studio copre…'); it paragraphs not keyed"
+  },
+  {
+   "item": 57,
+   "vote": "artefact",
+   "why": "it Art. 22 first paragraph ('Una commissione arbitrale…') present unnumbered"
+  },
+  {
+   "item": 58,
+   "vote": "artefact",
+   "why": "it Art. 22 second paragraph ('La commissione è composta…') present unnumbered"
+  },
+  {
+   "item": 59,
+   "vote": "artefact",
+   "why": "it Art. 22 third paragraph ('Sono applicabili…Concordato sull'arbitrato') present unnumbered"
+  },
+  {
+   "item": 60,
+   "vote": "artefact",
+   "why": "it Art. 5 paragraph 1 present ('1 I beneficiari…'); it paragraphs not keyed in PDF"
+  },
+  {
+   "item": 61,
+   "vote": "artefact",
+   "why": "it Art. 5 later paragraphs beyond excerpt cut; act-wide pattern is unkeyed it paragraphs, text present"
+  },
+  {
+   "item": 62,
+   "vote": "artefact",
+   "why": "it Art. 5 later paragraphs beyond excerpt cut; act-wide pattern is unkeyed it paragraphs, text present"
+  },
+  {
+   "item": 63,
+   "vote": "artefact",
+   "why": "it Art. 6 paragraph 1 present ('1 Fa stato quale domicilio…'); it paragraphs not keyed"
+  },
+  {
+   "item": 64,
+   "vote": "artefact",
+   "why": "it Art. 6 later paragraphs beyond excerpt cut; act-wide pattern of unkeyed it paragraphs"
+  },
+  {
+   "item": 65,
+   "vote": "artefact",
+   "why": "it Art. 6 later paragraphs beyond excerpt cut; act-wide pattern of unkeyed it paragraphs"
+  },
+  {
+   "item": 66,
+   "vote": "artefact",
+   "why": "de Art. 39bis first paragraph ('Die Teilrevision…') present unnumbered"
+  },
+  {
+   "item": 67,
+   "vote": "artefact",
+   "why": "de Art. 39bis second paragraph ('Sie tritt spätestens nach 12 Monaten…') present unnumbered"
+  },
+  {
+   "item": 68,
+   "vote": "artefact",
+   "why": "de Art. 39bis third paragraph ('Der Vorstand VK legt das Datum…') present unnumbered"
+  },
+  {
+   "item": 69,
+   "vote": "artefact",
+   "why": "de Art. 10 text ('Streitigkeiten zwischen den Vereinbarungskantonen…') present, just without a numeral"
+  },
+  {
+   "item": 70,
+   "vote": "cannot",
+   "why": "de excerpt shows only Art. 17–18; cannot see whether de has Art. 7 text"
+  },
+  {
+   "item": 71,
+   "vote": "artefact",
+   "why": "it Art. 71 second paragraph ('Una modifica…') present, numeral lost in PDF"
+  },
+  {
+   "item": 72,
+   "vote": "artefact",
+   "why": "it Art. 71 paragraph 3 ('3 Mediante risoluzione unanime…') present"
+  },
+  {
+   "item": 73,
+   "vote": "cannot",
+   "why": "Paragraph 10 lies beyond the excerpt cut in both languages; it has 9 keyed paragraphs"
+  },
+  {
+   "item": 74,
+   "vote": "artefact",
+   "why": "de Art. 5 intro ('Die FDKG:') present, only without the numeral '1' that it prints"
+  }
+ ]
+}

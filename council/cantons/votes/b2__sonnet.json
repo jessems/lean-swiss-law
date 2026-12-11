@@ -1,0 +1,132 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b2",
+ "votes": [
+  {
+   "item": 26,
+   "vote": "artefact",
+   "why": "de Art. 18 has the fourth paragraph ('Der Bezug von Produkten…') unnumbered in PDF text"
+  },
+  {
+   "item": 27,
+   "vote": "artefact",
+   "why": "de Art. 20 second paragraph present ('Die operative Versammlung…'), numeral lost in PDF"
+  },
+  {
+   "item": 28,
+   "vote": "artefact",
+   "why": "de Art. 22 second paragraph ('Massgebend…') present, numeral lost in PDF"
+  },
+  {
+   "item": 29,
+   "vote": "artefact",
+   "why": "de Art. 3 second paragraph ('Sie dient…') present, numeral lost in PDF"
+  },
+  {
+   "item": 30,
+   "vote": "artefact",
+   "why": "de Art. 3 fifth paragraph ('Sie verfolgt ausschliesslich…') present, numeral lost in PDF"
+  },
+  {
+   "item": 31,
+   "vote": "artefact",
+   "why": "de Art. 5 first paragraph present unnumbered in PDF text"
+  },
+  {
+   "item": 32,
+   "vote": "artefact",
+   "why": "de Art. 9 fifth paragraph ('Die Mitglieder werden…') present, numeral lost in PDF"
+  },
+  {
+   "item": 33,
+   "vote": "artefact",
+   "why": "fr Art. 3a second paragraph ('Pour éviter tout comportement violent…') present, numeral lost in PDF"
+  },
+  {
+   "item": 34,
+   "vote": "artefact",
+   "why": "de Art. 19 paragraph 5 present ('5 Jede Person…'); de paragraph keys not parsed in PDF"
+  },
+  {
+   "item": 35,
+   "vote": "artefact",
+   "why": "de Art. 17 second paragraph present unnumbered; de paragraphs not keyed beyond first"
+  },
+  {
+   "item": 36,
+   "vote": "artefact",
+   "why": "de Art. 17 paragraph 6 present ('6 Wenn ein Fischer…'); de paragraphs not keyed"
+  },
+  {
+   "item": 37,
+   "vote": "artefact",
+   "why": "de Art. 20 first paragraph ('Der Konkordatskanton…') present unnumbered"
+  },
+  {
+   "item": 38,
+   "vote": "artefact",
+   "why": "de Art. 35 second paragraph ('Der Fang und die Verwendung…') present unnumbered"
+  },
+  {
+   "item": 39,
+   "vote": "artefact",
+   "why": "de Art. 4 paragraph 2 ('Jeder gefangene Barsch…') present; table interrupts parsing"
+  },
+  {
+   "item": 40,
+   "vote": "artefact",
+   "why": "de Art. 4 has paragraphs 3–5 numbered, so 6 almost certainly present; parsing stopped at table"
+  },
+  {
+   "item": 41,
+   "vote": "artefact",
+   "why": "de Art. 47 first paragraph ('Der Gebrauch des Bodennetzes…') present unnumbered"
+  },
+  {
+   "item": 42,
+   "vote": "artefact",
+   "why": "de Art. 48 first paragraph ('Der Gebrauch des Schwebnetzes…') present unnumbered"
+  },
+  {
+   "item": 43,
+   "vote": "artefact",
+   "why": "de Art. 56 paragraph 3 ('Lebende Köderfische dürfen nur durch das Maul…') present unnumbered"
+  },
+  {
+   "item": 44,
+   "vote": "artefact",
+   "why": "fr Art. 2 second paragraph ('La définition des grandes lignes…') present unnumbered"
+  },
+  {
+   "item": 45,
+   "vote": "artefact",
+   "why": "fr Art. 21 paragraph 3 present ('3 Les organes cantonaux…'); fr paragraphs not keyed"
+  },
+  {
+   "item": 46,
+   "vote": "artefact",
+   "why": "fr Art. 3 paragraph 3 present ('3 Ils se concertent…'); fr paragraphs not keyed"
+  },
+  {
+   "item": 47,
+   "vote": "artefact",
+   "why": "fr Art. 8 paragraph 4 present ('4 Conformément à l'art. 126…')"
+  },
+  {
+   "item": 48,
+   "vote": "artefact",
+   "why": "de Art. 3A paragraph 3 present ('3 Die Mitwirkung…'); de paragraphs not keyed"
+  },
+  {
+   "item": 49,
+   "vote": "artefact",
+   "why": "it Art. 12ter first paragraph ('La CDS tiene un registro') present unnumbered"
+  },
+  {
+   "item": 50,
+   "vote": "artefact",
+   "why": "it Art. 8 first paragraph ('I Cantoni concordatari…') present unnumbered"
+  }
+ ]
+}

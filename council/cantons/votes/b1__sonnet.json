@@ -1,0 +1,132 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b1",
+ "votes": [
+  {
+   "item": 1,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 2,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 3,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 4,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 5,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 6,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 7,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 8,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 9,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 10,
+   "vote": "real",
+   "why": "fr paragraphs sit under bold Art. 16 marker; de under Art. T4-2, so keys differ"
+  },
+  {
+   "item": 11,
+   "vote": "real",
+   "why": "Bold Art. 16 marker placed in T4-1 (de) vs T4-2 (fr); text under different article keys"
+  },
+  {
+   "item": 12,
+   "vote": "artefact",
+   "why": "Para 3 shows letters a–d in both languages; fr e/f come from later list misattached by parser"
+  },
+  {
+   "item": 13,
+   "vote": "artefact",
+   "why": "Para 3 shows letters a–d in both languages; fr e/f come from later list misattached by parser"
+  },
+  {
+   "item": 14,
+   "vote": "real",
+   "why": "fr para 1 follows T4-1 heading; de places it after bold Art. 16 marker, so keyed elsewhere"
+  },
+  {
+   "item": 15,
+   "vote": "real",
+   "why": "de T4-2 has paragraph text; fr puts the bold Art. 16 marker first, leaving T4-2 stub"
+  },
+  {
+   "item": 16,
+   "vote": "artefact",
+   "why": "fr has the '5a' heading line too, only without title text; present in dst"
+  },
+  {
+   "item": 17,
+   "vote": "artefact",
+   "why": "Both have '5a' heading; fr bare heading read as stub paragraph 5a"
+  },
+  {
+   "item": 18,
+   "vote": "real",
+   "why": "de para 3 is a bare '3' without text; fr para 3 has text; splits differ"
+  },
+  {
+   "item": 19,
+   "vote": "artefact",
+   "why": "de Art. 9 para 2 present ('2Nach Abschluss…'); PDF digit glued to text, not parsed"
+  },
+  {
+   "item": 20,
+   "vote": "artefact",
+   "why": "de Art. 13 has paragraph 3 ('3 Die Kosten…'); PDF parse failed to key de paragraphs"
+  },
+  {
+   "item": 21,
+   "vote": "artefact",
+   "why": "de paragraphs present but PDF text lost the numerals; same text status"
+  },
+  {
+   "item": 22,
+   "vote": "artefact",
+   "why": "de paragraph 2 present but PDF text lost the numerals"
+  },
+  {
+   "item": 23,
+   "vote": "artefact",
+   "why": "de Art. 13 paragraphs present without numerals in PDF text; same content"
+  },
+  {
+   "item": 24,
+   "vote": "artefact",
+   "why": "de Art. 13 paragraph 5 present without numeral in PDF text"
+  },
+  {
+   "item": 25,
+   "vote": "artefact",
+   "why": "de Art. 13 paragraph 6 present without numeral in PDF text"
+  }
+ ]
+}
