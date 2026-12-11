@@ -1,0 +1,191 @@
+{
+ "acts": [
+  {
+   "actid": "gr/130.100",
+   "keys": {
+    "de": 106,
+    "it": 106,
+    "rm": 106
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2026-01-01",
+    "it": "2026-01-01",
+    "rm": "2026-01-01"
+   }
+  },
+  {
+   "actid": "gr/150.200",
+   "keys": {
+    "de": 127,
+    "it": 127,
+    "rm": 127
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2026-01-01",
+    "it": "2026-01-01",
+    "rm": "2026-01-01"
+   }
+  },
+  {
+   "actid": "gr/173.200",
+   "keys": {
+    "de": 149,
+    "it": 149,
+    "rm": 149
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2025-01-01",
+    "it": "2025-01-01",
+    "rm": "2025-01-01"
+   }
+  },
+  {
+   "actid": "gr/177.100",
+   "keys": {
+    "de": 121,
+    "it": 121,
+    "rm": 121
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2024-04-01",
+    "it": "2024-04-01",
+    "rm": "2024-04-01"
+   }
+  },
+  {
+   "actid": "gr/210.200",
+   "keys": {
+    "de": 74,
+    "it": 74,
+    "rm": 74
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2025-01-01",
+    "it": "2025-01-01",
+    "rm": "2025-01-01"
+   }
+  },
+  {
+   "actid": "gr/217.100",
+   "keys": {
+    "de": 121,
+    "it": 121,
+    "rm": 121
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2025-01-01",
+    "it": "2025-01-01",
+    "rm": "2025-01-01"
+   }
+  },
+  {
+   "actid": "gr/219.210",
+   "keys": {
+    "de": 16,
+    "it": 16,
+    "rm": 16
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2007-01-01",
+    "it": "2007-01-01",
+    "rm": "2007-01-01"
+   }
+  },
+  {
+   "actid": "gr/425.130",
+   "keys": {
+    "de": 77,
+    "it": 77,
+    "rm": 77
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2026-07-01",
+    "it": "2026-07-01",
+    "rm": "2026-07-01"
+   }
+  },
+  {
+   "actid": "gr/430.350",
+   "keys": {
+    "de": 42,
+    "it": 42,
+    "rm": 42
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2008-01-01",
+    "it": "2008-01-01",
+    "rm": "2008-01-01"
+   }
+  },
+  {
+   "actid": "gr/548.200",
+   "keys": {
+    "de": 48,
+    "it": 48,
+    "rm": 48
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2025-01-01",
+    "it": "2025-01-01",
+    "rm": "2025-01-01"
+   }
+  },
+  {
+   "actid": "gr/870.100",
+   "keys": {
+    "de": 67,
+    "it": 67,
+    "rm": 67
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2019-01-01",
+    "it": "2019-01-01",
+    "rm": "2019-01-01"
+   }
+  },
+  {
+   "actid": "gr/910.400",
+   "keys": {
+    "de": 34,
+    "it": 34,
+    "rm": 34
+   },
+   "official_diffs": [],
+   "status": "ok",
+   "versions": {
+    "de": "2023-07-01",
+    "it": "2023-07-01",
+    "rm": "2023-07-01"
+   }
+  }
+ ],
+ "summary": {
+  "acts": 12,
+  "acts_with_official_rm_diffs": 0,
+  "official_rm_diffs": 0,
+  "requests_used_total": 154,
+  "with_structured_text": 12
+ }
+}
