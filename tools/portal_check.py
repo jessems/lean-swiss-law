@@ -43,7 +43,7 @@ def norm_art(s):
 
 
 def norm_label(s):
-    return re.sub(r"[\s.)\\(]", "", clean(s).lower())
+    return re.sub(r"[\s.)\\(]", "", clean(s).lower()).replace("–", "-")
 
 
 def blank_or_repeal(text):
@@ -57,6 +57,7 @@ TOKEN = re.compile(r"<div class='article'>|<div class='paragraph'>|<table class=
 def parse_xhtml(x):
     """Official keys -> live (True) / stub (False), in document order."""
     keys = {}
+    art_stub, art_text = set(), set()
     art = para = None
     items = []  # stack of labels by depth
     pos = [m.start() for m in TOKEN.finditer(x)] + [len(x)]
@@ -68,11 +69,19 @@ def parse_xhtml(x):
             para, items = None, []
             if art:
                 keys.setdefault(art, True)
+                t = re.search(r"<div class='article_title'>(.*?)</div>", chunk, re.S)
+                if t and blank_or_repeal(clean(t.group(1))):
+                    art_stub.add(art)  # repealed article: its title is an ellipsis
         elif chunk.startswith("<div class='paragraph'>") and art:
             m = re.search(r"<span class='number'>(.*?)</span>", chunk, re.S)
             items = []
             if not m:
                 para = None
+                body = chunk.split("</div>")[0]
+                if "abrogation_ellip" in body or blank_or_repeal(clean(body)):
+                    art_stub.add(art)
+                else:
+                    art_text.add(art)
                 continue
             para = f"{art}/para_{norm_label(m.group(1))}"
             stub = "abrogation_ellip" in chunk.split("</div>")[0] or blank_or_repeal(
@@ -98,8 +107,16 @@ def parse_xhtml(x):
             key = parent + "".join(f"/let_{l}" for l in items)
             stub = "abrogation_ellip" in row or blank_or_repeal(clean(text))
             keys[key] = not stub
-    # containers: an article is a stub iff it has descendants and all are stubs, or its own
-    # text is an ellipsis (handled as no paragraph: articles without paragraphs stay live)
+    # containers (as the parsers): a node with descendants is live iff its own text is
+    # non-blank or some descendant is live
+    for a in art_stub - art_text:
+        if not any(kk.startswith(a + "/") for kk in keys):
+            keys[a] = False
+    for k in list(keys):
+        if not keys[k]:
+            pre = k + "/"
+            if any(v for kk, v in keys.items() if kk.startswith(pre)):
+                keys[k] = True
     return keys
 
 

@@ -1,0 +1,433 @@
+{
+ "acts": [
+  {
+   "actid": "be/661.11",
+   "canton": "BE",
+   "langs": {
+    "de": {
+     "common": 1856,
+     "live_disagree": [
+      "art_t4-1"
+     ],
+     "official_keys": 1861,
+     "only_official": [
+      "art_229/para_1/let_a",
+      "art_229/para_1/let_b",
+      "art_229/para_1/let_c",
+      "art_229/para_1/let_d",
+      "art_t4-1/para_1"
+     ],
+     "only_primary": [
+      "art_229/para_1/let_1",
+      "art_229/para_1/let_2",
+      "art_38/para_1/let_g/let_1",
+      "art_38/para_1/let_g/let_2",
+      "art_38/para_1/let_g/let_3",
+      "art_38/para_1/let_g/let_4",
+      "art_38/para_1/let_m/let_1",
+      "art_38/para_1/let_m/let_2",
+      "art_38/para_1/let_m/let_3",
+      "art_38/para_1/let_n/let_1",
+      "art_38/para_1/let_n/let_2",
+      "art_85/para_2/let_b/let_1",
+      "art_85/para_2/let_b/let_2",
+      "art_85/para_2/let_b/let_3",
+      "art_85/para_2/let_b/let_4"
+     ],
+     "portal_version": "2026-01-01",
+     "primary_keys": 1872
+    },
+    "fr": {
+     "common": 1847,
+     "live_disagree": [
+      "art_t4-2"
+     ],
+     "official_keys": 1861,
+     "only_official": [
+      "art_229/para_1/let_a",
+      "art_229/para_1/let_b",
+      "art_229/para_1/let_c",
+      "art_229/para_1/let_d",
+      "art_t4-2/para_1",
+      "art_t4-2/para_2",
+      "art_t4-2/para_3",
+      "art_t4-2/para_3/let_a",
+      "art_t4-2/para_3/let_b",
+      "art_t4-2/para_3/let_c",
+      "art_t4-2/para_3/let_d",
+      "art_t4-2/para_3/let_e",
+      "art_t4-2/para_3/let_f",
+      "art_t4-2/para_4"
+     ],
+     "only_primary": [
+      "art_16/para_3/let_e",
+      "art_16/para_3/let_f",
+      "art_229/para_1/let_1",
+      "art_229/para_1/let_2",
+      "art_38/para_1/let_g/let_1",
+      "art_38/para_1/let_g/let_2",
+      "art_38/para_1/let_g/let_3",
+      "art_38/para_1/let_g/let_4",
+      "art_38/para_1/let_m/let_1",
+      "art_38/para_1/let_m/let_2",
+      "art_38/para_1/let_m/let_3",
+      "art_38/para_1/let_n/let_1",
+      "art_38/para_1/let_n/let_2",
+      "art_85/para_2/let_b/let_1",
+      "art_85/para_2/let_b/let_2"
+     ],
+     "portal_version": "2026-01-01",
+     "primary_keys": 1865
+    }
+   }
+  },
+  {
+   "actid": "be/661.521.1",
+   "canton": "BE",
+   "langs": {
+    "de": {
+     "common": 40,
+     "live_disagree": [],
+     "official_keys": 40,
+     "only_official": [],
+     "only_primary": [
+      "art_2/para_3",
+      "art_5/para_4",
+      "art_6/para_5"
+     ],
+     "portal_version": "2019-01-01",
+     "primary_keys": 43
+    },
+    "fr": {
+     "common": 40,
+     "live_disagree": [],
+     "official_keys": 40,
+     "only_official": [],
+     "only_primary": [
+      "art_2/para_3",
+      "art_5/para_4",
+      "art_6/para_5",
+      "art_7/para_5a"
+     ],
+     "portal_version": "2019-01-01",
+     "primary_keys": 44
+    }
+   }
+  },
+  {
+   "actid": "be/945.1-1",
+   "canton": "BE",
+   "langs": {
+    "de": {
+     "common": 55,
+     "live_disagree": [],
+     "official_keys": 55,
+     "only_official": [],
+     "only_primary": [
+      "art_2/para_1/let_b/let_1",
+      "art_2/para_1/let_b/let_2",
+      "art_2/para_1/let_b/let_3"
+     ],
+     "portal_version": "2001-11-05",
+     "primary_keys": 58
+    },
+    "fr": {
+     "common": 55,
+     "live_disagree": [],
+     "official_keys": 55,
+     "only_official": [],
+     "only_primary": [
+      "art_2/para_1/let_b/let_1",
+      "art_2/para_1/let_b/let_2",
+      "art_2/para_1/let_b/let_3"
+     ],
+     "portal_version": "2001-11-05",
+     "primary_keys": 58
+    }
+   }
+  },
+  {
+   "actid": "fr/551.34",
+   "canton": "FR",
+   "langs": {
+    "de": {
+     "common": 14,
+     "live_disagree": [],
+     "official_keys": 14,
+     "only_official": [],
+     "only_primary": [
+      "art_2/para_1/let_a/let_1",
+      "art_2/para_1/let_a/let_2",
+      "art_2/para_1/let_b/let_1",
+      "art_2/para_1/let_b/let_2",
+      "art_2/para_1/let_b/let_3",
+      "art_2/para_1/let_c/let_1"
+     ],
+     "portal_version": "2019-07-01",
+     "primary_keys": 20
+    },
+    "fr": {
+     "common": 14,
+     "live_disagree": [],
+     "official_keys": 14,
+     "only_official": [],
+     "only_primary": [
+      "art_2/para_1/let_a/let_1",
+      "art_2/para_1/let_a/let_2",
+      "art_2/para_1/let_b/let_1",
+      "art_2/para_1/let_b/let_2",
+      "art_2/para_1/let_b/let_3",
+      "art_2/para_1/let_c/let_1"
+     ],
+     "portal_version": "2019-07-01",
+     "primary_keys": 20
+    }
+   }
+  },
+  {
+   "actid": "fr/122.93.12",
+   "canton": "FR",
+   "langs": {
+    "de": {
+     "common": 72,
+     "live_disagree": [],
+     "official_keys": 72,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2024-01-01",
+     "primary_keys": 72
+    },
+    "fr": {
+     "common": 72,
+     "live_disagree": [],
+     "official_keys": 72,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2024-01-01",
+     "primary_keys": 72
+    }
+   }
+  },
+  {
+   "actid": "fr/122.70.14",
+   "canton": "FR",
+   "langs": {
+    "de": {
+     "common": 101,
+     "live_disagree": [],
+     "official_keys": 101,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2022-07-01",
+     "primary_keys": 101
+    },
+    "fr": {
+     "common": 101,
+     "live_disagree": [],
+     "official_keys": 101,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2022-07-01",
+     "primary_keys": 101
+    }
+   }
+  },
+  {
+   "actid": "vs/540.1",
+   "canton": "VS",
+   "langs": {
+    "de": {
+     "common": 265,
+     "live_disagree": [],
+     "official_keys": 265,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2025-01-01",
+     "primary_keys": 265
+    },
+    "fr": {
+     "common": 265,
+     "live_disagree": [],
+     "official_keys": 265,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2025-01-01",
+     "primary_keys": 265
+    }
+   }
+  },
+  {
+   "actid": "vs/540.101",
+   "canton": "VS",
+   "langs": {
+    "de": {
+     "common": 182,
+     "live_disagree": [],
+     "official_keys": 184,
+     "only_official": [
+      "art_a1-1/para_3/let_a",
+      "art_a1-1/para_3/let_b"
+     ],
+     "only_primary": [
+      "art_11/para_3/let_a/let_1",
+      "art_11/para_3/let_a/let_2",
+      "art_11/para_3/let_a/let_3",
+      "art_11/para_3/let_a/let_4"
+     ],
+     "portal_version": "2025-07-01",
+     "primary_keys": 186
+    },
+    "fr": {
+     "common": 182,
+     "live_disagree": [],
+     "official_keys": 184,
+     "only_official": [
+      "art_a1-1/para_3/let_a",
+      "art_a1-1/para_3/let_b"
+     ],
+     "only_primary": [
+      "art_11/para_3/let_a/let_1",
+      "art_11/para_3/let_a/let_2",
+      "art_11/para_3/let_a/let_3",
+      "art_11/para_3/let_a/let_4"
+     ],
+     "portal_version": "2025-07-01",
+     "primary_keys": 186
+    }
+   }
+  },
+  {
+   "actid": "vs/805.1",
+   "canton": "VS",
+   "langs": {
+    "de": {
+     "common": 188,
+     "live_disagree": [],
+     "official_keys": 188,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2015-01-01",
+     "primary_keys": 188
+    },
+    "fr": {
+     "common": 188,
+     "live_disagree": [],
+     "official_keys": 188,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2015-01-01",
+     "primary_keys": 188
+    }
+   }
+  },
+  {
+   "actid": "gr/740.400",
+   "canton": "GR",
+   "langs": {
+    "de": {
+     "common": 42,
+     "live_disagree": [],
+     "official_keys": 42,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2017-06-01",
+     "primary_keys": 42
+    },
+    "it": {
+     "common": 42,
+     "live_disagree": [],
+     "official_keys": 42,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2017-06-01",
+     "primary_keys": 42
+    }
+   }
+  },
+  {
+   "actid": "gr/217.310",
+   "canton": "GR",
+   "langs": {
+    "de": {
+     "common": 71,
+     "live_disagree": [],
+     "official_keys": 71,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2016-06-01",
+     "primary_keys": 71
+    },
+    "it": {
+     "common": 71,
+     "live_disagree": [],
+     "official_keys": 71,
+     "only_official": [],
+     "only_primary": [],
+     "portal_version": "2016-06-01",
+     "primary_keys": 71
+    }
+   }
+  },
+  {
+   "actid": "gr/430.300",
+   "canton": "GR",
+   "langs": {
+    "de": {
+     "common": 79,
+     "live_disagree": [
+      "art_17"
+     ],
+     "official_keys": 100,
+     "only_official": [
+      "art_a1-1",
+      "art_a1-1/para_1",
+      "art_a1-1/para_2",
+      "art_a1-1/para_3",
+      "art_a1-2",
+      "art_a1-2/para_1",
+      "art_a1-2/para_1/let_a",
+      "art_a1-2/para_1/let_b",
+      "art_a1-3",
+      "art_a1-3/para_1",
+      "art_a1-3/para_11",
+      "art_a1-3/para_2",
+      "art_a1-3/para_3",
+      "art_a1-4",
+      "art_a1-4/para_1"
+     ],
+     "only_primary": [],
+     "portal_version": "2025-01-01",
+     "primary_keys": 79
+    },
+    "it": {
+     "common": 79,
+     "live_disagree": [
+      "art_17"
+     ],
+     "official_keys": 100,
+     "only_official": [
+      "art_a1-1",
+      "art_a1-1/para_1",
+      "art_a1-1/para_2",
+      "art_a1-1/para_3",
+      "art_a1-2",
+      "art_a1-2/para_1",
+      "art_a1-2/para_1/let_a",
+      "art_a1-2/para_1/let_b",
+      "art_a1-3",
+      "art_a1-3/para_1",
+      "art_a1-3/para_11",
+      "art_a1-3/para_2",
+      "art_a1-3/para_3",
+      "art_a1-4",
+      "art_a1-4/para_1"
+     ],
+     "only_primary": [],
+     "portal_version": "2025-01-01",
+     "primary_keys": 79
+    }
+   }
+  }
+ ],
+ "seed": 20261211
+}
