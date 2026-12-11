@@ -414,6 +414,7 @@ async function routeNow() {
     loadAuthoritiesIndex: () => fetchJson("./data/authorities/index.json"),
     loadAuthority: (id) => fetchJson(`./data/authorities/${encodeURIComponent(id)}.json`),
     loadReports: () => fetchJson("./data/reports.json").catch(() => ({})),
+    loadFedcons: () => fetchJson("./data/fedcons.json"),
     loadCantonMap: () => fetchJson("./data/canton_map.json"),
     loadCantonSummary: () => fetchJson("./data/cantons/summary.json"),
     loadCantonAuthorities: () => fetchJson("./data/cantons/authorities.json"),
@@ -457,6 +458,9 @@ async function routeNow() {
     await renderActView(main, ctx, parsed.id);
   } else if (parsed.route === "finding") {
     await renderFindingView(main, ctx, parsed.id);
+  } else if (parsed.route === "numbering") {
+    const mod = await import("./numbering.js");
+    await mod.renderNumberingView(main, ctx, parsed.params);
   } else if (parsed.route === "method") {
     renderMethodView(main, ctx);
   } else if (parsed.route === "downloads") {
