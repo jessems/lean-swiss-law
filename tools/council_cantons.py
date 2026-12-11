@@ -161,7 +161,9 @@ def tally():
         prec = round(100 * real / judged, 1) if judged else None
         out["classes"][k] = {"population": s["populations"][k], "judged": judged, "votes": dict(sorted(c.items())),
                              "precision": prec, "wilson_low": lo, "wilson_high": hi,
-                             "published_as": "findings" if prec is not None and prec >= 90 else "unverified candidates"}
+                             "published_as": ("kept apart (PDF-derived, never headline)" if k.startswith("pdf_")
+                                              else "kept apart (no class member in the headline)" if k.startswith("html_")
+                                              else "findings" if prec is not None and prec >= 90 else "unverified candidates")}
     (C / "precision.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     print(json.dumps(out["classes"], indent=1))
 

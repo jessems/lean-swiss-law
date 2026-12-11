@@ -1,0 +1,127 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b3",
+ "votes": [
+  {
+   "item": 51,
+   "vote": "artefact",
+   "why": "Italian number 1 sits on the margin-title line; the program skipped it."
+  },
+  {
+   "item": 52,
+   "vote": "real",
+   "why": "Italian article 13 has the duration sentence but no paragraph number 1."
+  },
+  {
+   "item": 53,
+   "vote": "real",
+   "why": "Italian article 14 has the free-choice sentence but no paragraph number 1."
+  },
+  {
+   "item": 54,
+   "vote": "real",
+   "why": "Italian article 14 has the abroad sentence but no paragraph number 2."
+  },
+  {
+   "item": 55,
+   "vote": "real",
+   "why": "Italian article 14 has the cost sentence but no paragraph number 3."
+  },
+  {
+   "item": 56,
+   "vote": "artefact",
+   "why": "Italian number 1 sits on the margin-title line; the program skipped it."
+  },
+  {
+   "item": 57,
+   "vote": "real",
+   "why": "Italian article 22 has the tribunal sentence but no paragraph number 1."
+  },
+  {
+   "item": 58,
+   "vote": "real",
+   "why": "Italian article 22 has the membership sentence but no paragraph number 2."
+  },
+  {
+   "item": 59,
+   "vote": "real",
+   "why": "Italian article 22 has the concordat sentence but no paragraph number 3."
+  },
+  {
+   "item": 60,
+   "vote": "artefact",
+   "why": "Italian number 1 sits on the margin-title line; the program skipped it."
+  },
+  {
+   "item": 61,
+   "vote": "cannot",
+   "why": "Excerpt ends inside paragraph 1, so Italian paragraphs 2 and 3 are unseen."
+  },
+  {
+   "item": 62,
+   "vote": "cannot",
+   "why": "Excerpt ends inside paragraph 1, so Italian paragraph 3 is not shown."
+  },
+  {
+   "item": 63,
+   "vote": "artefact",
+   "why": "Italian number 1 sits on the margin-title line; the program skipped it."
+  },
+  {
+   "item": 64,
+   "vote": "real",
+   "why": "Italian article 6 has the parents sentence but no paragraph number 2."
+  },
+  {
+   "item": 65,
+   "vote": "cannot",
+   "why": "Both excerpts end during paragraph 2, so paragraph 3 is not shown."
+  },
+  {
+   "item": 66,
+   "vote": "real",
+   "why": "German article 39bis has the applicability sentence but no paragraph number 1."
+  },
+  {
+   "item": 67,
+   "vote": "real",
+   "why": "German article 39bis has the twelve-month sentence but no paragraph number 2."
+  },
+  {
+   "item": 68,
+   "vote": "real",
+   "why": "German article 39bis has the date sentence but no paragraph number 3."
+  },
+  {
+   "item": 69,
+   "vote": "artefact",
+   "why": "Both languages have one unnumbered article 10; Italian paragraph 1 is a parse."
+  },
+  {
+   "item": 70,
+   "vote": "real",
+   "why": "Italian markdown contains article 7; the German excerpt has no article 7."
+  },
+  {
+   "item": 71,
+   "vote": "real",
+   "why": "Italian article 71 has the ratification sentence but no paragraph number 2."
+  },
+  {
+   "item": 72,
+   "vote": "artefact",
+   "why": "Italian paragraph 3 is present as 3 Mediante; the parser missed it."
+  },
+  {
+   "item": 73,
+   "vote": "cannot",
+   "why": "Excerpts stop at paragraph 3, so paragraph 10 cannot be compared."
+  },
+  {
+   "item": 74,
+   "vote": "real",
+   "why": "German article 5 has the competence list but no paragraph number 1."
+  }
+ ]
+}

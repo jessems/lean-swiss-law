@@ -1,0 +1,132 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b1",
+ "votes": [
+  {
+   "item": 1,
+   "vote": "artefact",
+   "why": "French excerpt has paragraph 1 under T4-2; Art. 16 heading stole the key."
+  },
+  {
+   "item": 2,
+   "vote": "artefact",
+   "why": "French excerpt has paragraph 2 under T4-2; Art. 16 heading stole the key."
+  },
+  {
+   "item": 3,
+   "vote": "artefact",
+   "why": "French excerpt has paragraph 3 under T4-2; Art. 16 heading stole the key."
+  },
+  {
+   "item": 4,
+   "vote": "artefact",
+   "why": "French excerpt lists letter a under T4-2; heading Art. 16 reparented it."
+  },
+  {
+   "item": 5,
+   "vote": "artefact",
+   "why": "French excerpt lists letter b under T4-2; heading Art. 16 reparented it."
+  },
+  {
+   "item": 6,
+   "vote": "artefact",
+   "why": "French excerpt lists letter c under T4-2; heading Art. 16 reparented it."
+  },
+  {
+   "item": 7,
+   "vote": "artefact",
+   "why": "French excerpt lists letter d under T4-2; heading Art. 16 reparented it."
+  },
+  {
+   "item": 8,
+   "vote": "artefact",
+   "why": "French excerpt lists letter e under T4-2; heading Art. 16 reparented it."
+  },
+  {
+   "item": 9,
+   "vote": "artefact",
+   "why": "French excerpt lists letter f under T4-2; heading Art. 16 reparented it."
+  },
+  {
+   "item": 10,
+   "vote": "artefact",
+   "why": "French excerpt has paragraph 4 under T4-2; Art. 16 heading stole the key."
+  },
+  {
+   "item": 11,
+   "vote": "artefact",
+   "why": "Both languages contain the T4-1 sentence; German Art. 16 heading emptied the article."
+  },
+  {
+   "item": 12,
+   "vote": "artefact",
+   "why": "Both excerpts end paragraph 3 at repealed letter d; no letter e."
+  },
+  {
+   "item": 13,
+   "vote": "artefact",
+   "why": "Both excerpts end paragraph 3 at repealed letter d; no letter f."
+  },
+  {
+   "item": 14,
+   "vote": "artefact",
+   "why": "German has the same numbered sentence under an inserted Art. 16 heading."
+  },
+  {
+   "item": 15,
+   "vote": "artefact",
+   "why": "French T4-2 contains the full text; Art. 16 heading made it look empty."
+  },
+  {
+   "item": 16,
+   "vote": "artefact",
+   "why": "French has the 5a line; the program read that heading as a paragraph."
+  },
+  {
+   "item": 17,
+   "vote": "artefact",
+   "why": "French 5a is an empty heading line, not a paragraph of article 7."
+  },
+  {
+   "item": 18,
+   "vote": "real",
+   "why": "German paragraph 3 is a bare number; French paragraph 3 has the denunciation."
+  },
+  {
+   "item": 19,
+   "vote": "artefact",
+   "why": "German text has designation 2 glued as 2Nach; parser missed it."
+  },
+  {
+   "item": 20,
+   "vote": "artefact",
+   "why": "German paragraph 3 is present as 3 Die Kosten; parser missed it."
+  },
+  {
+   "item": 21,
+   "vote": "real",
+   "why": "German article 1 has the same sentence but no paragraph number 1."
+  },
+  {
+   "item": 22,
+   "vote": "real",
+   "why": "German article 1 has the second sentence but no paragraph number 2."
+  },
+  {
+   "item": 23,
+   "vote": "real",
+   "why": "German article 13 has that sentence as an unnumbered block, not paragraph 3."
+  },
+  {
+   "item": 24,
+   "vote": "real",
+   "why": "German article 13 has the product-vote rule without a paragraph number 5."
+  },
+  {
+   "item": 25,
+   "vote": "real",
+   "why": "German article 13 has the federal-participation rule without a paragraph number 6."
+  }
+ ]
+}

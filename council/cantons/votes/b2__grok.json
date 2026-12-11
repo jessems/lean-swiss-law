@@ -1,0 +1,132 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b2",
+ "votes": [
+  {
+   "item": 26,
+   "vote": "real",
+   "why": "German article 18 has the private-use sentence but no paragraph number 4."
+  },
+  {
+   "item": 27,
+   "vote": "real",
+   "why": "German article 20 has the operational-budget sentence but no paragraph number 2."
+  },
+  {
+   "item": 28,
+   "vote": "real",
+   "why": "German article 22 has the benefit-key sentence but no paragraph number 2."
+  },
+  {
+   "item": 29,
+   "vote": "real",
+   "why": "German article 3 has the harmonisation sentence but no paragraph number 2."
+  },
+  {
+   "item": 30,
+   "vote": "real",
+   "why": "German article 3 has the public-interest sentence but no paragraph number 5."
+  },
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "German article 5 has the supervision sentence but no paragraph number 1."
+  },
+  {
+   "item": 32,
+   "vote": "real",
+   "why": "German article 9 has the election sentence but no paragraph number 5."
+  },
+  {
+   "item": 33,
+   "vote": "real",
+   "why": "French article 3a has the conditions sentence but no paragraph number 2."
+  },
+  {
+   "item": 34,
+   "vote": "artefact",
+   "why": "German paragraph 5 is present as 5 Jede Person; parser missed it."
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "German article 17 has the renewal sentence but no paragraph number 2."
+  },
+  {
+   "item": 36,
+   "vote": "artefact",
+   "why": "German paragraph 6 is present as 6 Wenn ein Fischer; parser missed it."
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "German article 20 has the reporting sentence but no paragraph number 1."
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "German article 35 has the bait-fish sentence but no paragraph number 2."
+  },
+  {
+   "item": 39,
+   "vote": "real",
+   "why": "German article 4 has the perch sentence but no paragraph number 2."
+  },
+  {
+   "item": 40,
+   "vote": "cannot",
+   "why": "Both excerpts cut inside paragraph 5, so paragraph 6 is not shown."
+  },
+  {
+   "item": 41,
+   "vote": "real",
+   "why": "German article 47 has the bottom-net rule but no paragraph number 1."
+  },
+  {
+   "item": 42,
+   "vote": "real",
+   "why": "German article 48 has the floating-net rule but no paragraph number 1."
+  },
+  {
+   "item": 43,
+   "vote": "real",
+   "why": "German article 56 has the hook sentence but no paragraph number 3."
+  },
+  {
+   "item": 44,
+   "vote": "real",
+   "why": "French article 2 has the CRJA sentence but no paragraph number 2."
+  },
+  {
+   "item": 45,
+   "vote": "artefact",
+   "why": "French paragraph 3 is present as 3 Les organes; parser missed it."
+  },
+  {
+   "item": 46,
+   "vote": "artefact",
+   "why": "French paragraph 3 is present as 3 Ils se concertent; parser missed it."
+  },
+  {
+   "item": 47,
+   "vote": "artefact",
+   "why": "French paragraph 4 is present as 4 Conformément; parser missed it."
+  },
+  {
+   "item": 48,
+   "vote": "artefact",
+   "why": "German paragraph 3 is present as 3 Die Mitwirkung; parser missed it."
+  },
+  {
+   "item": 49,
+   "vote": "artefact",
+   "why": "Both languages use unnumbered blocks; the German paragraph 1 key is a parse."
+  },
+  {
+   "item": 50,
+   "vote": "artefact",
+   "why": "Both languages use unnumbered blocks; no paragraph digit 1 in Italian either."
+  }
+ ]
+}
