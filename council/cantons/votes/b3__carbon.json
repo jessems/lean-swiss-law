@@ -1,0 +1,127 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b3",
+  "votes": [
+    {
+      "item": 51,
+      "vote": "artefact",
+      "why": "Para 1 is present with number 1 in it; left-margin heading 'Prima e seconda 1' blocked parsing."
+    },
+    {
+      "item": 52,
+      "vote": "real",
+      "why": "De numbers Art. 13 paragraph 1, whereas the it rendering omits paragraph number 1."
+    },
+    {
+      "item": 53,
+      "vote": "real",
+      "why": "De numbers Art. 14 paragraphs 1–3, whereas the it rendering omits all paragraph numbers."
+    },
+    {
+      "item": 54,
+      "vote": "real",
+      "why": "De numbers Art. 14 paragraphs 1–3, whereas the it rendering omits all paragraph numbers."
+    },
+    {
+      "item": 55,
+      "vote": "real",
+      "why": "De numbers Art. 14 paragraphs 1–3, whereas the it rendering omits all paragraph numbers."
+    },
+    {
+      "item": 56,
+      "vote": "artefact",
+      "why": "Para 1 is present with number 1 in it; left-margin heading 'Calcolo delle 1' blocked parsing."
+    },
+    {
+      "item": 57,
+      "vote": "real",
+      "why": "De numbers Art. 22 paragraphs 1–3, whereas the it rendering omits all paragraph numbers."
+    },
+    {
+      "item": 58,
+      "vote": "real",
+      "why": "De numbers Art. 22 paragraphs 1–3, whereas the it rendering omits all paragraph numbers."
+    },
+    {
+      "item": 59,
+      "vote": "real",
+      "why": "De numbers Art. 22 paragraphs 1–3, whereas the it rendering omits all paragraph numbers."
+    },
+    {
+      "item": 60,
+      "vote": "artefact",
+      "why": "Para 1 is present with number 1 in it; left-margin heading 'Beneficiari di una 1' blocked parsing."
+    },
+    {
+      "item": 61,
+      "vote": "cannot",
+      "why": "Excerpts cut off inside para 1, and it sibling list is empty because para 1 failed to parse."
+    },
+    {
+      "item": 62,
+      "vote": "cannot",
+      "why": "Excerpts cut off inside para 1, and it sibling list is empty because para 1 failed to parse."
+    },
+    {
+      "item": 63,
+      "vote": "artefact",
+      "why": "Para 1 is present with number 1 in it; left-margin heading 'Domicilio 1' blocked parsing."
+    },
+    {
+      "item": 64,
+      "vote": "real",
+      "why": "De numbers Art. 6 paragraph 2, whereas the it rendering omits paragraph number 2."
+    },
+    {
+      "item": 65,
+      "vote": "cannot",
+      "why": "Excerpts cut off inside para 2, and it sibling list is empty after para 1 failed to parse."
+    },
+    {
+      "item": 66,
+      "vote": "real",
+      "why": "It numbers Art. 39bis paragraphs 1–3, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 67,
+      "vote": "real",
+      "why": "It numbers Art. 39bis paragraphs 1–3, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 68,
+      "vote": "real",
+      "why": "It numbers Art. 39bis paragraphs 1–3, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 69,
+      "vote": "artefact",
+      "why": "Neither rendering numbers Art. 10; parser misread wrapped cross-reference line '1 numero 2...' in it as para_1."
+    },
+    {
+      "item": 70,
+      "vote": "cannot",
+      "why": "De excerpt shows only Art. 17–18 and sibling list starts at art_11, leaving Art. 7 unseen."
+    },
+    {
+      "item": 71,
+      "vote": "real",
+      "why": "De numbers Art. 71 paragraphs 1–3, whereas the it rendering omits number 2 between 1 and 3."
+    },
+    {
+      "item": 72,
+      "vote": "artefact",
+      "why": "Para 3 is present with number 3 in it; missing number 2 made parser stop after para 1."
+    },
+    {
+      "item": 73,
+      "vote": "real",
+      "why": "Both sibling lists parse paras 1–9 cleanly, while para 10 exists in de and is absent in it."
+    },
+    {
+      "item": 74,
+      "vote": "real",
+      "why": "It numbers the sole paragraph of Art. 5 as 1, whereas the de rendering has no paragraph number."
+    }
+  ]
+}

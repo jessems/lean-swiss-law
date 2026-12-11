@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b1",
+  "votes": [
+    {
+      "item": 1,
+      "vote": "artefact",
+      "why": "Para 1 exists in fr Art. T4-2; inner **Art. 16** line made parser reassign it to art_16."
+    },
+    {
+      "item": 2,
+      "vote": "artefact",
+      "why": "Para 2 exists in fr Art. T4-2; inner **Art. 16** line made parser reassign it to art_16."
+    },
+    {
+      "item": 3,
+      "vote": "artefact",
+      "why": "Para 3 exists in fr Art. T4-2; inner **Art. 16** line made parser reassign it to art_16."
+    },
+    {
+      "item": 4,
+      "vote": "artefact",
+      "why": "Letter a exists in fr Art. T4-2; inner **Art. 16** line made parser reassign paras to art_16."
+    },
+    {
+      "item": 5,
+      "vote": "artefact",
+      "why": "Letter b exists in fr Art. T4-2; inner **Art. 16** line made parser reassign paras to art_16."
+    },
+    {
+      "item": 6,
+      "vote": "artefact",
+      "why": "Letter c exists in fr Art. T4-2; inner **Art. 16** line made parser reassign paras to art_16."
+    },
+    {
+      "item": 7,
+      "vote": "artefact",
+      "why": "Letter d exists in fr Art. T4-2; inner **Art. 16** line made parser reassign paras to art_16."
+    },
+    {
+      "item": 8,
+      "vote": "artefact",
+      "why": "Letter e exists in fr Art. T4-2; inner **Art. 16** line made parser reassign paras to art_16."
+    },
+    {
+      "item": 9,
+      "vote": "artefact",
+      "why": "Letter f exists in fr Art. T4-2; inner **Art. 16** line made parser reassign paras to art_16."
+    },
+    {
+      "item": 10,
+      "vote": "artefact",
+      "why": "Para 4 exists in fr Art. T4-2; inner **Art. 16** line made parser reassign it to art_16."
+    },
+    {
+      "item": 11,
+      "vote": "artefact",
+      "why": "Art. T4-1 has full text in de; inner **Art. 16** heading made parser treat Art. T4-1 as empty."
+    },
+    {
+      "item": 12,
+      "vote": "artefact",
+      "why": "Letter e belongs to Art. T4-2 para 3 (present in both), mismerged into art_16 via inner **Art. 16**."
+    },
+    {
+      "item": 13,
+      "vote": "artefact",
+      "why": "Letter f belongs to Art. T4-2 para 3 (present in both), mismerged into art_16 via inner **Art. 16**."
+    },
+    {
+      "item": 14,
+      "vote": "artefact",
+      "why": "Para 1 exists in de Art. T4-1; inner **Art. 16** heading made parser reassign it to art_16."
+    },
+    {
+      "item": 15,
+      "vote": "artefact",
+      "why": "Art. T4-2 has full text in fr; inner **Art. 16** heading made parser treat Art. T4-2 as empty."
+    },
+    {
+      "item": 16,
+      "vote": "real",
+      "why": "Heading 5a has title text in de, whereas fr omits the title, rendering only bare 5a *****."
+    },
+    {
+      "item": 17,
+      "vote": "artefact",
+      "why": "Textless section heading 5a ***** in fr was misparsed as paragraph 5a of Art. 7."
+    },
+    {
+      "item": 18,
+      "vote": "real",
+      "why": "De merges two sentences in para 1, leaving para 3 as an empty number while fr has text."
+    },
+    {
+      "item": 19,
+      "vote": "artefact",
+      "why": "Para 2 is present in de (2Nach Abschluss...), but missing space after digit prevented parser recognition."
+    },
+    {
+      "item": 20,
+      "vote": "artefact",
+      "why": "Para 3 is present in de (3 Die Kosten...); parser missed Art. 13 paragraphs after unspaced 1Die."
+    },
+    {
+      "item": 21,
+      "vote": "real",
+      "why": "Fr numbers Art. 1 paragraphs 1–3, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 22,
+      "vote": "real",
+      "why": "Fr numbers Art. 1 paragraphs 1–3, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 23,
+      "vote": "real",
+      "why": "Fr numbers Art. 13 paragraphs 1–9, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 24,
+      "vote": "real",
+      "why": "Fr numbers Art. 13 paragraphs 1–9, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 25,
+      "vote": "real",
+      "why": "Fr numbers Art. 13 paragraphs 1–9, whereas the de rendering omits all paragraph numbers."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b2",
+  "votes": [
+    {
+      "item": 26,
+      "vote": "real",
+      "why": "Fr numbers Art. 18 paragraphs 1–4, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 27,
+      "vote": "real",
+      "why": "Fr numbers Art. 20 paragraphs 1–3, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 28,
+      "vote": "real",
+      "why": "Fr numbers Art. 22 paragraphs 1–3, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 29,
+      "vote": "real",
+      "why": "Fr numbers Art. 3 paragraphs 1–6, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 30,
+      "vote": "real",
+      "why": "Fr numbers Art. 3 paragraphs 1–6, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 31,
+      "vote": "real",
+      "why": "Fr numbers Art. 5 paragraph 1, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 32,
+      "vote": "real",
+      "why": "Fr numbers Art. 9 paragraphs 1–5, whereas the de rendering omits all paragraph numbers."
+    },
+    {
+      "item": 33,
+      "vote": "real",
+      "why": "De numbers Art. 3a paragraphs 1–4, whereas the fr rendering omits number 2 between 1 and 3."
+    },
+    {
+      "item": 34,
+      "vote": "artefact",
+      "why": "Para 5 is present with number 5 in de; unspaced 1Die made parser skip all Art. 19 paragraphs."
+    },
+    {
+      "item": 35,
+      "vote": "real",
+      "why": "Fr numbers Art. 17 paragraphs 1–6, whereas the de rendering omits number 2 between 1 and 3."
+    },
+    {
+      "item": 36,
+      "vote": "artefact",
+      "why": "Para 6 is present with number 6 in de; missing number 2 made parser stop after para 1."
+    },
+    {
+      "item": 37,
+      "vote": "real",
+      "why": "Fr numbers Art. 20 paragraphs 1–2, whereas the de rendering omits both paragraph numbers."
+    },
+    {
+      "item": 38,
+      "vote": "real",
+      "why": "Fr numbers Art. 35 paragraphs 1–2, whereas the de rendering omits both paragraph numbers."
+    },
+    {
+      "item": 39,
+      "vote": "real",
+      "why": "Fr numbers Art. 4 paragraph 2, whereas the de rendering omits number 2 between 1 and 3."
+    },
+    {
+      "item": 40,
+      "vote": "cannot",
+      "why": "Excerpt cuts off inside para 5, and sibling list stopped at para 1 after missing number 2."
+    },
+    {
+      "item": 41,
+      "vote": "real",
+      "why": "Fr numbers the sole paragraph of Art. 47 as 1, whereas the de rendering omits number 1."
+    },
+    {
+      "item": 42,
+      "vote": "real",
+      "why": "Fr numbers the sole paragraph of Art. 48 as 1, whereas the de rendering omits number 1."
+    },
+    {
+      "item": 43,
+      "vote": "real",
+      "why": "Fr numbers Art. 56 paragraphs 1–5, whereas the de rendering omits paragraph number 3 (and 2, 5)."
+    },
+    {
+      "item": 44,
+      "vote": "real",
+      "why": "De numbers Art. 2 paragraph 2, whereas the fr rendering omits paragraph number 2."
+    },
+    {
+      "item": 45,
+      "vote": "artefact",
+      "why": "Para 3 is present with number 3 in fr; missing number 1 made parser skip Art. 21 paragraphs."
+    },
+    {
+      "item": 46,
+      "vote": "artefact",
+      "why": "Para 3 is present with number 3 in fr; unspaced 1Les made parser skip Art. 3 paragraphs."
+    },
+    {
+      "item": 47,
+      "vote": "artefact",
+      "why": "Para 4 is present with number 4 in fr; missing number 3 made parser stop after para 2."
+    },
+    {
+      "item": 48,
+      "vote": "artefact",
+      "why": "Para 3 is present with number 3 in de; missing number 2 made parser stop after para 1."
+    },
+    {
+      "item": 49,
+      "vote": "artefact",
+      "why": "Neither rendering numbers Art. 12ter paragraphs; parser misread split PDF footnote code '1 9F' in de as para_1."
+    },
+    {
+      "item": 50,
+      "vote": "artefact",
+      "why": "Neither rendering numbers Art. 8 paragraphs; parser misread wrapped line '1 HFKG gedeckt sind.' in de as para_1."
+    }
+  ]
+}
