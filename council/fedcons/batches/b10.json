@@ -1,0 +1,922 @@
+{
+ "batch": "b10",
+ "items": [
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/850/fr#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 181,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.88",
+   "to": "5",
+   "xml_excerpt_fr": "<item art_4/para/lbl_b> ⟦b.⟧ Application de la couche de vernis et exécution de la finition:\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ mettre à disposition le vernis,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ appliquer le vernis,\n<item art_4/para/lbl_b/lbl_7> ⟦7.⟧ exécuter la finition,\n<item art_4/para/lbl_b/lbl_8> ⟦8.⟧ préparer les pièces de montage pour la livraison;"
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_c",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/850/fr#art_4_para_lbl_c",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_c|num' the program read number position 0 followed by 9 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 182,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.88",
+   "to": "9",
+   "xml_excerpt_fr": "<item art_4/para/lbl_c> ⟦c.⟧ Montage, maniement et entretien des installations, des machines et des outils:\n<item art_4/para/lbl_c/lbl_9> ⟦9.⟧ exécuter le travail de démontage et de montage,\n<item art_4/para/lbl_c/lbl_10> ⟦10.⟧ utiliser les installations, les machines et les outils,\n<item art_4/para/lbl_c/lbl_11> ⟦11.⟧ effectuer les travaux d’entretien."
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/850/it#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 183,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.88",
+   "to": "5",
+   "xml_excerpt_it": "<item art_4/para/lbl_b> ⟦b.⟧ applicazione delle vernici di copertura ed esecuzione dei lavori di rifinitura:\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ preparare le vernici di copertura,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ applicare le vernici di copertura,\n<item art_4/para/lbl_b/lbl_7> ⟦7.⟧ eseguire i lavori di finitura,\n<item art_4/para/lbl_b/lbl_8> ⟦8.⟧ preparare i componenti per la consegna;"
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_c",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/850/it#art_4_para_lbl_c",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_c|num' the program read number position 0 followed by 9 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 184,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.88",
+   "to": "9",
+   "xml_excerpt_it": "<item art_4/para/lbl_c> ⟦c.⟧ montaggio, utilizzo e manutenzione di impianti, macchine e attrezzi:\n<item art_4/para/lbl_c/lbl_9> ⟦9.⟧ eseguire lavori di montaggio e smontaggio,\n<item art_4/para/lbl_c/lbl_10> ⟦10.⟧ utilizzare impianti, macchine e attrezzi,\n<item art_4/para/lbl_c/lbl_11> ⟦11.⟧ eseguire i lavori di manutenzione."
+  },
+  {
+   "actid": "eli_cc_2013_4",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2013/4/de#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 185,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.91",
+   "to": "5",
+   "xml_excerpt_de": "<item art_4/para/lbl_b> ⟦b.⟧ Sicherstellen der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes:\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ Arbeitssicherheit und Gesundheitsschutz sicherstellen,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ Umweltschutz sicherstellen."
+  },
+  {
+   "actid": "eli_cc_2013_4",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2013/4/fr#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 186,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.91",
+   "to": "5",
+   "xml_excerpt_fr": "<item art_4/para/lbl_b> ⟦b.⟧ sécurité au travail, protection de la santé et protection de l’environnement:\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ assurer la sécurité au travail et la protection de la santé,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ assurer la protection de l’environnement."
+  },
+  {
+   "actid": "eli_cc_2013_4",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2013/4/it#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 187,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.91",
+   "to": "5",
+   "xml_excerpt_it": "<item art_4/para/lbl_b> ⟦b.⟧ Sicurezza sul lavoro, protezione della salute e dell’ambiente\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ garantire la sicurezza sul lavoro e la protezione della salute,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ garantire la protezione dell’ambiente."
+  },
+  {
+   "actid": "eli_cc_2019_585",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para_2/lbl_a": [
+      []
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para_2/lbl_a": [
+      []
+     ]
+    },
+    "it": {
+     "children_of_art_4/para_2/lbl_a": [
+      [
+       "item b."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para_2/lbl_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2019/585/it#art_4_para_2_lbl_a",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para_2/lbl_a|let' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 188,
+   "key": "art_4/para_2/lbl_a|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "412.101.220.60",
+   "to": "2",
+   "xml_excerpt_it": "<item art_4/para_2/lbl_a> ⟦a.⟧ nel campo di competenze operative «fabbricazione e riparazione di strumenti musicali» di cui al capoverso 1 lettera b: le competenze operative 5 e 6;\n<item art_4/para_2/lbl_a/lbl_b> ⟦b.⟧ nel campo di competenze operative «manutenzione e regolazione di strumenti musicali» di cui al capoverso 1 lettera c: la competenza operativa 2."
+  },
+  {
+   "actid": "eli_cc_1969_760_780_777",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    }
+   },
+   "eid": "art_8",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1969/760_780_777/de#art_8",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_8|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 189,
+   "key": "art_8|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "172.041.0",
+   "to": "5",
+   "xml_excerpt_de": "<article art_8> ⟦Art. 8⟧ «Parteientschädigung» \n<paragraph art_8/para_1> ⟦1⟧  Die Partei, die Anspruch auf Parteientschädigung erhebt, hat der Beschwerdeinstanz vor dem Beschwerdeentscheid eine detaillierte Kostennote einzureichen; reicht sie die Kostennote nicht rechtzeitig ein, so setzt die Beschwerdeinstanz die Parteientschädigung von Amtes wegen und nach Ermessen fest.\n<paragraph art_8/para_2> ⟦2⟧  Die Artikel 8–13 des Reglements vom 11. Dezember 2006 [footnote: [AS 2006 5305. AS 2008 2209 Art. 22]. Heute: des R vom 21. Febr. 2008 (SR 173.320.2).] über die Kosten und Entschädigungen vor dem Bundesverwaltungsgericht sind sinngemäss auf die Parteientschädigung anwendbar. [footnote: Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007 (AS 2007 1075).] \n<paragraph art_8/para_3> ⟦3⟧ und 4 … [footnote: Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit 1. Mai 2007 (AS 2007 1075).] \n<paragraph art_8/para_5> ⟦5⟧  Unnötige Kosten, Kosten von Bundesbehörden und, in der Regel, Kosten von anderen Behörden, die als Parteien auftreten, begründen keinen Anspruch auf Parteientschädigung.\n<paragraph art_8/para_6> ⟦6⟧  Obsiegt die Partei nur teilweise, so ist die Parteientschädigung verhältnismässig zu kürzen.\n<paragraph art_8/para_7> ⟦7⟧  Die Behörde kann auch eine Entschädigung festsetzen, wenn das Verfahren gegenstandslos wird. [footnote: Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007 (AS 2007 1075).]"
+  },
+  {
+   "actid": "eli_cc_1969_760_780_777",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    }
+   },
+   "eid": "art_8",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1969/760_780_777/fr#art_8",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_8|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 190,
+   "key": "art_8|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "172.041.0",
+   "to": "5",
+   "xml_excerpt_fr": "<article art_8> ⟦Art. 8⟧ «Dépens» \n<paragraph art_8/para_1> ⟦1⟧  La partie qui prétend à des dépens doit faire parvenir avant le prononcé une note détaillée à l’autorité de recours; si elle ne reçoit pas cette note en temps utile, l’autorité de recours fixe les dépens d’office et selon sa libre appréciation.\n<paragraph art_8/para_2> ⟦2⟧  Les art. 8 à 13 du règlement du 11 décembre 2006 concernant les frais, dépens et indemnités fixés par le Tribunal administratif fédéral [footnote: [RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008 (RS 173.320.2).] sont applicables par analogie aux dépens. [footnote: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007 (RO 2007 1075).] \n<paragraph art_8/para_3> ⟦3⟧ et 4 … [footnote: Abrogés par le ch. I de l’O du 21 fév. 2007, avec effet au 1er mai 2007 (RO 2007 1075).] \n<paragraph art_8/para_5> ⟦5⟧  Les frais inutiles, les frais d’autorités fédérales parties [footnote: RO 1970 695] et, en règle générale, les frais d’autres autorités parties [footnote: RO 1970 695] ne donnent pas droit à une indemnité.\n<paragraph art_8/para_6> ⟦6⟧  Lorsqu’une partie n’obtient que partiellement gain de cause, les dépens auxquels elle peut prétendre sont réduits en proportion.\n<paragraph art_8/para_7> ⟦7⟧  L’autorité peut aussi allouer des dépens lorsque la procédure devient sans objet. [footnote: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007 (RO 2007 1075).]"
+  },
+  {
+   "actid": "eli_cc_1969_760_780_777",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_8": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    }
+   },
+   "eid": "art_8",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1969/760_780_777/it#art_8",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_8|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 191,
+   "key": "art_8|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "172.041.0",
+   "to": "5",
+   "xml_excerpt_it": "<article art_8> ⟦Art. 8⟧ «Spese ripetibili» \n<paragraph art_8/para_1> ⟦1⟧  La parte che muove una pretesa di spese ripetibili sottopone all’autorità di ricorso una nota particolareggiata delle spese prima della decisione del ricorso; se la nota non è presentata in tempo utile, l’autorità di ricorso fissa d’ufficio e secondo il suo libero apprezzamento quali siano le spese ripetibili.\n<paragraph art_8/para_2> ⟦2⟧  Gli articoli 8–13 del regolamento dell’11 dicembre 2006 [footnote: [RU 2006 5305. RU 2008 2209 art. 22]. Ora: R del 21 feb. 2008 (RS 173.320.2).] sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale sono applicabili per analogia alle spese ripetibili. [footnote: Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).] \n<paragraph art_8/para_3> ⟦3⟧ e 4 … [footnote: Abrogati dal n. I dell’O del 21 feb. 2007, con effetto dal 1° mag. 2007 (RU 2007 1075).] \n<paragraph art_8/para_5> ⟦5⟧  Le spese inutili, quelle delle autorità federali e, di regola, quelle delle altre autorità ricorrenti non danno diritto all’indennità.\n<paragraph art_8/para_6> ⟦6⟧  Se la parte vince solo parzialmente, le spese ripetibili sono ridotte in proporzione.\n<paragraph art_8/para_7> ⟦7⟧  L’autorità può stabilire un’indennità anche se la causa diviene priva di oggetto. [footnote: Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).]"
+  },
+  {
+   "actid": "eli_cc_1971_37_37_37",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_17_a": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_17_a": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_17_a": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_17_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1971/37_37_37/de#art_17_a",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_17_a|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 192,
+   "key": "art_17_a|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.301",
+   "to": "4",
+   "xml_excerpt_de": "<article art_17_a> ⟦Art. 17a⟧ [footnote: Ursprünglich: Art. 17. Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2119).] «Bewertung des Vermögens» \n<paragraph art_17_a/para_1> ⟦1⟧  Das anrechenbare Vermögen ist nach den Grundsätzen der Gesetzgebung über die direkte kantonale Steuer für die Bewertung des Vermögens im Wohnsitzkanton zu bewerten.\n<paragraph art_17_a/para_2> ⟦2⟧ und 3 … [footnote: Aufgehoben durch Ziff. I der V vom 16. Sept. 1998, mit Wirkung seit 1. Jan. 1999 (AS 1998 2582).] \n<paragraph art_17_a/para_4> ⟦4⟧  Dienen Grundstücke dem Bezüger oder einer Person, die in der EL-Berechnung eingeschlossen ist, nicht zu eigenen Wohnzwecken, so sind diese zum Verkehrswert einzusetzen.\n<paragraph art_17_a/para_5> ⟦5⟧  Bei der entgeltlichen oder unentgeltlichen Entäusserung eines Grundstückes ist der Verkehrswert für die Prüfung, ob ein Vermögensverzicht im Sinne von Artikel 11a Absatz 2 ELG vorliegt, massgebend. Der Verkehrswert gelangt nicht zur Anwendung, wenn von Gesetzes wegen ein Rechtsanspruch auf den Erwerb zu einem tieferen Wert besteht. [footnote: Eingefügt durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2582). Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 …] \n<paragraph art_17_a/para_6> ⟦6⟧  Die Kantone können anstelle des Verkehrswertes einheitlich den für die interkantonale Steuerausscheidung massgebenden Repartitionswert anwenden. [footnote: Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2582).]"
+  },
+  {
+   "actid": "eli_cc_1971_37_37_37",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_53",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1971/37_37_37/de#art_53",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_53|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 193,
+   "key": "art_53|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.301",
+   "to": "3",
+   "xml_excerpt_de": "<article art_53> ⟦Art. 53⟧ «Zwischen kantonalen Stellen und gemeinnützigen Institutionen» \n<paragraph art_53/para_1> ⟦1⟧ und 2 … [footnote: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3726).] \n<paragraph art_53/para_3> ⟦3⟧  Die Kantone können mit den gemeinnützigen Institutionen Vereinbarungen über die Koordination der Tätigkeit der für die Gewährung von Ergänzungsleistungen zuständigen kantonalen Stellen und der Organe der gemeinnützigen Institutionen treffen."
+  },
+  {
+   "actid": "eli_cc_1971_37_37_37",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_17_a": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_17_a": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_17_a": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_17_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1971/37_37_37/fr#art_17_a",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_17_a|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 194,
+   "key": "art_17_a|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.301",
+   "to": "4",
+   "xml_excerpt_fr": "<article art_17_a> ⟦Art. 17a⟧ [footnote: Anciennement art. 17. Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2119).] «Évaluation de la fortune» \n<paragraph art_17_a/para_1> ⟦1⟧  La fortune prise en compte doit être évaluée selon les règles de la législation sur l’impôt cantonal direct du canton du domicile.\n<paragraph art_17_a/para_2> ⟦2⟧  et 3… [footnote: Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999 (RO 1998 2582).] \n<paragraph art_17_a/para_4> ⟦4⟧  Lorsque des immeubles ne servent pas d’habitation au requérant ou à une personne comprise dans le calcul de la prestation complémentaire, ils seront pris en compte à la valeur vénale.\n<paragraph art_17_a/para_5> ⟦5⟧  En cas de dessaisissement d’un immeuble, à titre onéreux ou gratuit, est déterminante la valeur vénale pour savoir s’il y a renonciation à des parts de fortune au sens de l’art. 11a, al. 2, LPC. La valeur vénale n’est pas applicable si, légalement, il existe un droit d’acquérir l’immeuble à une valeur inférieure. [footnote: Introduit par le ch. I de l’O du 16 sept. 1998 (RO 1998 2582). Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1…] \n<paragraph art_17_a/para_6> ⟦6⟧  En lieu et place de la valeur vénale, les cantons peuvent appliquer uniformément la valeur de répartition déterminante pour les répartitions intercantonales. [footnote: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2582).]"
+  },
+  {
+   "actid": "eli_cc_1971_37_37_37",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_53",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1971/37_37_37/fr#art_53",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_53|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 195,
+   "key": "art_53|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.301",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_53> ⟦Art. 53⟧ «Entre les services des cantons et les institutions d’utilité publique» \n<paragraph art_53/para_1> ⟦1⟧  et 2 … [footnote: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).] \n<paragraph art_53/para_3> ⟦3⟧  Les cantons peuvent passer des accords avec les institutions d’utilité publique en vue de coordonner l’activité de ces dernières à celle de leurs propres services chargés de l’octroi des prestations complémentaires."
+  },
+  {
+   "actid": "eli_cc_1971_37_37_37",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_53": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_53",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1971/37_37_37/it#art_53",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_53|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 196,
+   "key": "art_53|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.301",
+   "to": "3",
+   "xml_excerpt_it": "<article art_53> ⟦Art. 53⟧ «Tra gli organi cantonali e le istituzioni di utilità pubblica» \n<paragraph art_53/para_1> ⟦1⟧ 1 e 2 ... [footnote: Abrogati dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).] \n<paragraph art_53/para_3> ⟦3⟧  I Cantoni possono stipulare accordi con le istituzioni di utilità pubblica per coordinare l’attività di queste con quella degli organi cantonali che assegnano le prestazioni complementari."
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_13": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_13": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_13": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_13",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1974/11_11_11/it#art_13",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_13|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 197,
+   "key": "art_13|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "641.10",
+   "to": "5",
+   "xml_excerpt_it": "<article art_13> ⟦Art. 13⟧ «Norma» \n<paragraph art_13/para_1> ⟦1⟧  La tassa ha per oggetto il trasferimento a titolo oneroso della proprietà dei documenti di cui al capoverso 2, sempreché uno dei contraenti o dei mediatori sia un negoziatore di titoli secondo il capoverso 3. [footnote: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).] \n<paragraph art_13/para_2> ⟦2⟧  Sono documenti imponibili:\n<item art_13/para_2/lbl_a> ⟦a.⟧ i titoli seguenti emessi da persona domiciliata in Svizzera:\n<item art_13/para_2/lbl_a/lbl_1> ⟦1.⟧ obbligazioni (art. 4 cpv. 3 e 4),\n<item art_13/para_2/lbl_a/lbl_2> ⟦2.⟧ [footnote: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; …] le azioni, le quote sociali di società a garanzia limitata, le quote sociali e i buoni di partecipazione di società cooperative, i buoni di partecipazione, i buoni di godimento,\n<item art_13/para_2/lbl_a/lbl_3> ⟦3.⟧ [footnote: Nuovo testo giusta l’all. n.II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5…] quote di investimenti collettivi di capitale ai sensi della LICol [footnote: RS 951.31] ;\n<item art_13/para_2/lbl_b> ⟦b.⟧ i titoli emessi da persona domiciliata all’estero, equiparabili nella loro funzione economica a quelli di cui alla lettera a. Il Consiglio federale deve esentare dalla tassa l’emissione di titoli esteri ove l’evoluzione monetaria o del mercato dei capitali lo esiga;\n<item art_13/para_2/lbl_c> ⟦c.⟧ i certificati concernenti sottopartecipazioni a titoli del genere indicato alle lettere a e b. [footnote: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).] \n<paragraph art_13/para_3> ⟦3⟧  Sono negoziatori di titoli:\n<item art_13/para_3/lbl_a> ⟦a.⟧ [footnote: Nuovo testo giusta il’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 …] le banche e le società finanziarie affini alle banche ai sensi della legge dell’8 novembre 1934 [footnote: RS 952.0] sulle banche, la Banca nazionale svizzera, nonché le controparti centrali ai sensi della legge del 19 giugno 2015 [footnote: RS 958.1] sull’infrastruttura finanziaria;\n<item art_13/para_3/lbl_b> ⟦b.⟧ le person …[cut]"
+  },
+  {
+   "actid": "eli_cc_1976_2423_2423_2423",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_145": [
+      [
+       "paragraph (no number) (stub)",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_145": [
+      [
+       "paragraph 1. (stub)",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_145": [
+      [
+       "paragraph 1. (stub)",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    }
+   },
+   "eid": "art_145",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/it#art_145",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_145|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 198,
+   "key": "art_145|para",
+   "lang": "it",
+   "same_finding_in_languages": "fr,it",
+   "sr": "741.51",
+   "to": "3",
+   "xml_excerpt_it": "<article art_145> ⟦Art. 145⟧ «Conducenti di ciclomotori» \n<paragraph art_145/para_1> ⟦1.⟧ e 2. ...  [footnote: Abrogati dalla cifra I dell’O del 3 lug. 2002, con effetto dal 1° apr. 2003 (RU 2002 3259).] \n<paragraph art_145/para_3> ⟦3.⟧ Chi conduce un ciclomotore senza la licenza di circolazione o la targa necessarie, chi permette a terzi di usare un ciclomotore senza targhe o senza licenza di circolazione,chi fa uso di un ciclomotore provvisto illegalmente di una licenza di circolazione,è punito con la multa.\n<paragraph art_145/para_4> ⟦4.⟧ Chi conduce un ciclomotore per il quale non è stata stipulata l’assicurazione prescritta sulla responsabilità civile,chi lascia usare ad altri un ciclomotore per il quale non è stata stipulata l’assicurazione prescritta sulla responsabilità civile,è punito con la multa. [footnote: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).] \n<paragraph art_145/para_5> ⟦5.⟧ Il detentore di un ciclomotore che non annuncia entro il termine il cambiamento di detentore e la sostituzione del veicolo,il titolare di una licenza di condurre per ciclomotori che non notifica tempestivamente una circostanza che esige la modificazione o la sostituzione di questo documento,è punito con la multa. [footnote: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).]"
+  },
+  {
+   "actid": "eli_cc_1976_725_724_724",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_14",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1976/725_724_724/de#art_14",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_14|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 199,
+   "key": "art_14|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "747.201",
+   "to": "5",
+   "xml_excerpt_de": "<article art_14> ⟦Art. 14⟧ «Amtliche Prüfung» \n<paragraph art_14/para_1> ⟦1⟧  Vor der Erteilung des Schiffsausweises ist das Schiff amtlich zu prüfen.\n<paragraph art_14/para_1_bis> ⟦1bis⟧  Bei einem Fahrgast- oder einem Güterschiff oder einem schwimmenden Gerät beurteilt die Behörde die zum Sicherheitsnachweis eingereichten Unterlagen risikoorientiert auf der Grundlage von Prüfberichten unabhängiger Sachverständiger oder von eigenen Stichproben. [footnote: Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2020 (AS 2019 1749; BBl 2016 6435).] \n<paragraph art_14/para_2> ⟦2⟧  Der Bundesrat kann typengeprüfte Schiffe von der Einzelprüfung befreien.\n<paragraph art_14/para_3> ⟦3⟧ und 4 … [footnote: Aufgehoben durch Ziff. I des BG vom 17. März 2017, mit Wirkung seit 1. Jan. 2020 (AS 2019 1749; BBl 2016 6435).] \n<paragraph art_14/para_5> ⟦5⟧  Der Bundesrat erlässt die Vorschriften über die Prüfung der Schiffe."
+  },
+  {
+   "actid": "eli_cc_1976_725_724_724",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_14",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1976/725_724_724/fr#art_14",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_14|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 200,
+   "key": "art_14|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "747.201",
+   "to": "5",
+   "xml_excerpt_fr": "<article art_14> ⟦Art. 14⟧ «Inspection officielle» \n<paragraph art_14/para_1> ⟦1⟧  Avant que le permis soit délivré, le bateau doit être soumis à une inspection officielle.\n<paragraph art_14/para_1_bis> ⟦1bis⟧  Pour un bateau à passagers, un bateau à marchandises ou un engin flottant, l’autorité compétente évalue les documents du dossier de sécurité en fonction des risques sur la base des rapports d’inspection établis par des experts indépendants ou de ses propres sondages. [footnote: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2020 (RO 2019 1749; FF 2016 6217).] \n<paragraph art_14/para_2> ⟦2⟧  Le Conseil fédéral peut dispenser de l’inspection individuelle les bateaux qui ont fait l’objet d’une expertise des types.\n<paragraph art_14/para_3> ⟦3⟧  et 4 … [footnote: Abrogés par le ch. I de la LF du 17 mars 2017, avec effet au 1er janv. 2020 (RO 2019 1749; FF 2016 6217).] \n<paragraph art_14/para_5> ⟦5⟧  Le Conseil fédéral édicte les dispositions relatives à l’inspection des bateaux."
+  }
+ ]
+}

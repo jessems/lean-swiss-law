@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b01",
+ "votes": [
+  {
+   "item": 1,
+   "vote": "real",
+   "why": "Sections jump from § 63 to § 70; §§ 64–69 have no stubs."
+  },
+  {
+   "item": 2,
+   "vote": "real",
+   "why": "Sections jump from § 79 to § 84; §§ 80–83 are absent."
+  },
+  {
+   "item": 3,
+   "vote": "real",
+   "why": "French text jumps from § 63 to § 70 with nothing between."
+  },
+  {
+   "item": 4,
+   "vote": "real",
+   "why": "French text jumps from § 79 to § 84; intervening sections are absent."
+  },
+  {
+   "item": 5,
+   "vote": "real",
+   "why": "Italian text jumps from § 63 to § 70; missing sections have no stubs."
+  },
+  {
+   "item": 6,
+   "vote": "real",
+   "why": "Italian text jumps from § 79 to § 84 with no stubs between."
+  },
+  {
+   "item": 7,
+   "vote": "real",
+   "why": "Art. 6 is absent; published articles run Art. 5 then Art. 7."
+  },
+  {
+   "item": 8,
+   "vote": "real",
+   "why": "French articles run Art. 5 then Art. 7; Art. 6 is missing."
+  },
+  {
+   "item": 9,
+   "vote": "real",
+   "why": "Italian articles run Art. 5 then Art. 7; Art. 6 is not published."
+  },
+  {
+   "item": 10,
+   "vote": "real",
+   "why": "Italian drops the Art. 5–8 repeal stub kept in German and French."
+  },
+  {
+   "item": 11,
+   "vote": "real",
+   "why": "Art. 29 is not an article; the sequence runs Art. 28 then Art. 30."
+  },
+  {
+   "item": 12,
+   "vote": "real",
+   "why": "French articles run Art. 28 then Art. 30; Art. 29 is absent."
+  },
+  {
+   "item": 13,
+   "vote": "real",
+   "why": "Italian articles run Art. 28 then Art. 30; no Art. 29 stub."
+  },
+  {
+   "item": 14,
+   "vote": "real",
+   "why": "Art. 2 is missing; the act runs Art. 1 then Art. 3."
+  },
+  {
+   "item": 15,
+   "vote": "real",
+   "why": "French articles run Art. 1 then Art. 3; Art. 2 is absent."
+  },
+  {
+   "item": 16,
+   "vote": "real",
+   "why": "Italian articles run Art. 1 then Art. 3; Art. 2 is not published."
+  },
+  {
+   "item": 17,
+   "vote": "real",
+   "why": "French stub names 71a and 71d only, so 71b and 71c are uncovered."
+  },
+  {
+   "item": 18,
+   "vote": "cannot",
+   "why": "Shown letter suffixes run 64a–64f; the claimed jump from g is not displayed."
+  },
+  {
+   "item": 19,
+   "vote": "artefact",
+   "why": "Published suffixes are letters 39a–39e starting at a, not latin from ter."
+  },
+  {
+   "item": 20,
+   "vote": "artefact",
+   "why": "French suffixes are 39a–39e; no latin suffix starts at ter."
+  }
+ ]
+}

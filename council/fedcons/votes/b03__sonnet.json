@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b03",
+ "votes": [
+  {
+   "item": 41,
+   "vote": "real",
+   "why": "Two different paragraphs 2 share eId art_28/para_2."
+  },
+  {
+   "item": 42,
+   "vote": "real",
+   "why": "Two different items a. share eId art_112/para_2/lbl_a in German."
+  },
+  {
+   "item": 43,
+   "vote": "real",
+   "why": "Item b. and a repealed stub both carry eId art_112/para_2/lbl_b."
+  },
+  {
+   "item": 44,
+   "vote": "real",
+   "why": "Sezione 4 and Sezione 5 elements both carry eId sec_5."
+  },
+  {
+   "item": 45,
+   "vote": "real",
+   "why": "Two different items a. share eId art_4/para_1/lbl_a in French."
+  },
+  {
+   "item": 46,
+   "vote": "real",
+   "why": "Two different items c. share eId art_4/para_1/lbl_c in French."
+  },
+  {
+   "item": 47,
+   "vote": "real",
+   "why": "Art. 72g and the 72gsepties–72gundecies stub both carry eId art_72_g."
+  },
+  {
+   "item": 48,
+   "vote": "real",
+   "why": "Two different items a. share eId art_7/para_3/lbl_a."
+  },
+  {
+   "item": 49,
+   "vote": "real",
+   "why": "Two different items b. share eId art_7/para_3/lbl_b."
+  },
+  {
+   "item": 50,
+   "vote": "real",
+   "why": "Levels I. and II. both carry eId chap_VI_a/lvl_I."
+  },
+  {
+   "item": 51,
+   "vote": "real",
+   "why": "Two level elements numbered 2. share eId chap_8/lvl_II/lvl_2."
+  },
+  {
+   "item": 52,
+   "vote": "real",
+   "why": "Several level elements numbered 1. share eId chap_8/lvl_VI/lvl_1."
+  },
+  {
+   "item": 53,
+   "vote": "real",
+   "why": "Several level elements numbered 1. share eId chap_8/lvl_VII/lvl_1."
+  },
+  {
+   "item": 54,
+   "vote": "real",
+   "why": "Several level elements numbered 2. share eId chap_8/lvl_VII/lvl_2."
+  },
+  {
+   "item": 55,
+   "vote": "real",
+   "why": "Several level elements numbered 2. share eId chap_8/lvl_VII/lvl_2."
+  },
+  {
+   "item": 56,
+   "vote": "real",
+   "why": "Two level elements numbered 3. share eId chap_8/lvl_VII/lvl_3."
+  },
+  {
+   "item": 57,
+   "vote": "real",
+   "why": "Several different paragraphs 1. share eId art_III/para_1."
+  },
+  {
+   "item": 58,
+   "vote": "real",
+   "why": "Several different paragraphs 2. share eId art_III/para_2."
+  },
+  {
+   "item": 59,
+   "vote": "real",
+   "why": "Eight different paragraphs 1. share eId art_IV/para_1."
+  },
+  {
+   "item": 60,
+   "vote": "real",
+   "why": "Eight different paragraphs 2. share eId art_IV/para_2."
+  }
+ ]
+}

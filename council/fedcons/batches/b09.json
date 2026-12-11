@@ -1,0 +1,961 @@
+{
+ "batch": "b09",
+ "items": [
+  {
+   "actid": "eli_cc_2017_502",
+   "class": "label_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_10/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_10/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_10/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i."
+      ]
+     ]
+    }
+   },
+   "eid": "art_10/para",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2017/502/it#art_10_para",
+   "finding": "list letters or numbers skip (a, b, d): in the sequence 'art_10/para|let' the program read number position 4 followed by 6 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 161,
+   "key": "art_10/para|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "814.501",
+   "to": "6",
+   "xml_excerpt_it": "<paragraph art_10/para>Non sono soggetti all’obbligo della licenza:\n<item art_10/para/lbl_a> ⟦a.⟧ il trasporto di materiale radioattivo che si situa al di sotto dell’attività che riguarda la massa per i materiali esenti o dei limiti di attività per le spedizioni esenti, che sono fissati:\n<item art_10/para/lbl_a/lbl_1> ⟦1.⟧ nell’allegato A sottosezione 2.2.7.2 tabelle 2.2.7.2.2.1 e 2.2.7.2.2.2 dell’Accordo europeo del 30 settembre 1957 [footnote: RS 0.741.621. Gli all. all’ADR non sono pubblicati nella RU. Possono essere consultati gratuitamente sul sito Internet della Commissione eco…] relativo al trasporto internazionale su strada delle merci pericolose (ADR) e nell’ordinanza del 29 novembre 2002 [footnote: RS 741.621] concernente il trasporto di merci pericolose su strada (SDR), o\n<item art_10/para/lbl_a/lbl_2> ⟦2.⟧ nel Regolamento concernente il trasporto internazionale per ferrovia delle merci pericolose (RID) secondo l’appendice C sottosezione 2.2.7.2 tabelle 2.2.7.2.2.1 e 2.2.7.2.2.2 del protocollo del 3 giugno 1999 [footnote: RS 0.742.403.12. Gli all. al RID non sono pubblicati nella RU. Possono essere consultati gratuitamente sul sito Internet dell’Organizzazione…] recante modifica della Convenzione relativa ai trasporti internazionali ferroviari (COTIF) del 9 maggio 1980 e nell’ordinanza del 31 ottobre 2012 [footnote: RS 742.412] concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD);\n<item art_10/para/lbl_b> ⟦b.⟧ il trasporto di sostanze radioattive sotto forma di colli esenti:\n<item art_10/para/lbl_b/lbl_1> ⟦1.⟧ secondo l’allegato A, sezione 3.2.1 tabella A (numeri ONU 2908, 2909, 2910, 2911 e 3507) ADR e secondo l’SDR,\n<item art_10/para/lbl_b/lbl_2> ⟦2.⟧ secondo la sezione 3.2.1 tabella A (numeri ONU 2908, 2909, 2910, 2911 e 3507) RID e secondo l’RSD,\n<item art_10/para/lbl_b/lbl_3> ⟦3.⟧ secondo l’articolo 16 dell’ordinanza del 17 agosto 2005 [footnote: RS 748.411] sul trasporto aereo (OTrA),\n<item art_10/para/lbl_b/lbl_4> ⟦4.⟧ secondo l’ordinanza del 2 marzo 2010 [footnote: RS 747.224.141] sulla messa in vigore dell’Accordo europeo sul trasporto internazionale di merci pericolose per via navigabile interna;\n<item art_10/para/lbl_c> ⟦c.⟧ il trasporto di sostanze radioattive per via aerea (numeri ONU 2908, 2909, 2910, 2911, 2912, 2913, 2915, 2916, 2978, 3321, 3322, 3332 e 3507 conformemente all’allega …[cut]"
+  },
+  {
+   "actid": "eli_cc_2017_502",
+   "class": "label_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_2/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i.",
+       "item j.",
+       "item k.",
+       "item l.",
+       "item m.",
+       "item n.",
+       "item o.",
+       "item p.",
+       "item q.",
+       "item r.",
+       "item s.",
+       "item t.",
+       "item u.",
+       "item v."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_2/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i.",
+       "item j.",
+       "item k.",
+       "item l.",
+       "item m.",
+       "item n.",
+       "item o.",
+       "item p.",
+       "item q.",
+       "item r.",
+       "item s.",
+       "item t.",
+       "item u.",
+       "item v."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_2/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i.",
+       "item j.",
+       "item k.",
+       "item k.",
+       "item m.",
+       "item n.",
+       "item o.",
+       "item p.",
+       "item q.",
+       "item r.",
+       "item s.",
+       "item t.",
+       "item u.",
+       "item v."
+      ]
+     ]
+    }
+   },
+   "eid": "art_2/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2017/502/it#art_2_para_1",
+   "finding": "list letters or numbers skip (a, b, d): in the sequence 'art_2/para_1|let' the program read number position 11 followed by 13 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "11",
+   "item": 162,
+   "key": "art_2/para_1|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "814.501",
+   "to": "13",
+   "xml_excerpt_it": "<paragraph art_2/para_1> ⟦1⟧  Ai fini della presente ordinanza si intende per:\n<item art_2/para_1/lbl_a> ⟦a.⟧ situazione di esposizione pianificata: una situazione di esposizione che si verifica per il funzionamento pianificato di una sorgente di radiazioni o risulta da attività umane che modificano le vie d’esposizione causando un’esposizione o un’esposizione potenziale dell’essere umano o dell’ambiente;\n<item art_2/para_1/lbl_b> ⟦b.⟧ situazione di esposizione di emergenza: una situazione di esposizione dovuta a un’emergenza secondo l’articolo 132;\n<item art_2/para_1/lbl_c> ⟦c.⟧ situazione di esposizione esistente: una situazione di esposizione già presente quando si deve prendere una decisione sul suo controllo e che non richiede o non richiede più provvedimenti immediati; si tratta in particolare di siti e di oggetti radiologicamente contaminati, di radon, di materiali contenenti radionuclidi presenti in natura nonché di contaminazione a lungo termine in seguito a un’emergenza;\n<item art_2/para_1/lbl_d> ⟦d.⟧ esposizione professionale: l’esposizione dovuta a un’attività professionale: un’esposizione professionale può interessare lavoratori dipendenti e indipendenti, apprendisti e studenti;\n<item art_2/para_1/lbl_e> ⟦e.⟧ esposizione medica: l’esposizione di pazienti o individui asintomatici a scopi diagnostici o terapeutici con l’obiettivo di migliorarne la salute nonché l’esposizione di persone che assistono i pazienti a titolo non professionale e di persone che partecipano a progetti di ricerca sull’essere umano;\n<item art_2/para_1/lbl_f> ⟦f.⟧ esposizione della popolazione: ogni esposizione di persone, escluse le esposizioni professionali e mediche;\n<item art_2/para_1/lbl_g> ⟦g.⟧ periti in radioprotezione: periti secondo l’articolo 16 LRaP che possiedono le conoscenze specialistiche, la formazione e l’esperienza in radioprotezione necessarie per garantire la protezione efficace dell’essere umano e dell’ambiente; i periti sono impiegati per l’attuazione delle prescrizioni imposte dalla legge contenute nelle istruzioni sulla radioprotezione aziendali e per il loro controllo all’interno dell’azienda;\n<item art_2/para_1/lbl_h> ⟦h.⟧ materiali contenenti radionuclidi presenti in natura (NORM [footnote: NORM = Naturally occurring radioactive material] ): materiali con radionuclidi presenti in natura che non contengono sostanze radioattive artificiali; i material …[cut]"
+  },
+  {
+   "actid": "eli_cc_2020_1016",
+   "class": "label_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_16/para": [
+      [
+       "item a.",
+       "item b",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_16/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item f.",
+       "item g."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_16/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f."
+      ]
+     ]
+    }
+   },
+   "eid": "art_16/para",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2020/1016/fr#art_16_para",
+   "finding": "list letters or numbers skip (a, b, d): in the sequence 'art_16/para|let' the program read number position 4 followed by 6 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 163,
+   "key": "art_16/para|let",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "742.101.21",
+   "to": "6",
+   "xml_excerpt_fr": "<paragraph art_16/para>Sont assurées auprès de PUBLICA dans le cadre des dispositions réglementaires les prestations suivantes du ServAS:\n<item art_16/para/lbl_a> ⟦a.⟧ le salaire de base (art. 6);\n<item art_16/para/lbl_b> ⟦b.⟧ la part de salaire variable (art. 7);\n<item art_16/para/lbl_c> ⟦c.⟧ la prime de fonction (art. 8);\n<item art_16/para/lbl_d> ⟦d.⟧ la compensation du renchérissement (art. 44 OPers);\n<item art_16/para/lbl_f> ⟦f.⟧ les primes de prestations (art. 49 OPers);\n<item art_16/para/lbl_g> ⟦g.⟧ l’allocation liée au marché de l’emploi (art. 50 OPers)."
+  },
+  {
+   "actid": "eli_cc_1977_2027_2027_2027",
+   "class": "label_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_45_a/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_45_a/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item d."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_45_a/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f."
+      ]
+     ]
+    }
+   },
+   "eid": "art_45_a/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1977/2027_2027_2027/fr#art_45_a_para_2",
+   "finding": "list letters or numbers out of order: in the sequence 'art_45_a/para_2|let' the program read number position 5 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 164,
+   "key": "art_45_a/para_2|let",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "232.141",
+   "to": "4",
+   "xml_excerpt_fr": "<paragraph art_45_a/para_2> ⟦2⟧  Par source au sens de l’al. 1 on entend notamment:\n<item art_45_a/para_2/lbl_a> ⟦a.⟧ le pays fournisseur des ressources génétiques au sens des art. 2 et 15 de la Convention du 5 juin 1992 sur la diversité biologique [footnote: RS 0.451.43] ;\n<item art_45_a/para_2/lbl_b> ⟦b.⟧ le système multilatéral au sens de l’art. 10, al. 2, du Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l’alimentation et l’agriculture [footnote: RS 0.910.6] ;\n<item art_45_a/para_2/lbl_c> ⟦c.⟧ les communautés autochtones et locales au sens de l’art. 8, let. j, de la Convention du 5 juin 1992 sur la diversité biologique;\n<item art_45_a/para_2/lbl_d> ⟦d.⟧ le pays d’origine des ressources génétiques au sens de l’art. 2 de la Convention du 5 juin 1992 sur la diversité biologique;\n<item art_45_a/para_2/lbl_e> ⟦e.⟧ les sources ex situ telles que les jardins botaniques ou les banques de gènes;\n<item art_45_a/para_2/lbl_d> ⟦d.⟧ la littérature scientifique."
+  },
+  {
+   "actid": "eli_cc_1992_2538_2538_2538",
+   "class": "label_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_16/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_16/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_16/para_1": [
+      [
+       "item a.",
+       "item d.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    }
+   },
+   "eid": "art_16/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1992/2538_2538_2538/it#art_16_para_1",
+   "finding": "list letters or numbers out of order: in the sequence 'art_16/para_1|let' the program read number position 4 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 165,
+   "key": "art_16/para_1|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "921.01",
+   "to": "3",
+   "xml_excerpt_it": "<paragraph art_16/para_1> ⟦1⟧  L’UFAM elabora i dati di base di interesse nazionale per la protezione dalle catastrofi naturali. A tale scopo: \n<item art_16/para_1/lbl_a> ⟦a.⟧ rileva i dati riguardanti la protezione dalle catastrofi naturali;\n<item art_16/para_1/lbl_d> ⟦d.⟧ tiene un inventario delle misure cofinanziate dalla Confederazione;\n<item art_16/para_1/lbl_c> ⟦c.⟧ analizza gli eventi;\n<item art_16/para_1/lbl_d> ⟦d.⟧ allestisce panoramiche."
+  },
+  {
+   "actid": "eli_cc_1991_1184_1184_1184",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_22/para_3/list_u2/bull_u1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_22_para_3_list_u2_bull_u1",
+   "finding": "a list does not start at a / 1: in the sequence 'art_22/para_3/list_u2/bull_u1|num' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 166,
+   "key": "art_22/para_3/list_u2/bull_u1|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "642.11",
+   "to": "2",
+   "xml_excerpt_de": "<item art_22/para_3/list_u2/bull_u1> ⟦⟧ \n<item art_22/para_3/list_u2/bull_u1/lbl_2> ⟦2.⟧ Ist dieser Zinssatz negativ oder null, so beträgt der Ertragsanteil null Prozent."
+  },
+  {
+   "actid": "eli_cc_1991_1184_1184_1184",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_22/para_3/list_u2/bull_u1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/fr#art_22_para_3_list_u2_bull_u1",
+   "finding": "a list does not start at a / 1: in the sequence 'art_22/para_3/list_u2/bull_u1|num' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 167,
+   "key": "art_22/para_3/list_u2/bull_u1|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "642.11",
+   "to": "2",
+   "xml_excerpt_fr": "<item art_22/para_3/list_u2/bull_u1> ⟦⟧ \n<item art_22/para_3/list_u2/bull_u1/lbl_2> ⟦2.⟧ si le taux d’intérêt est nul ou négatif, la part de rendement est de 0 %;"
+  },
+  {
+   "actid": "eli_cc_1991_1184_1184_1184",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_22/para_3/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_22/para_3/list_u2/bull_u1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/it#art_22_para_3_list_u2_bull_u1",
+   "finding": "a list does not start at a / 1: in the sequence 'art_22/para_3/list_u2/bull_u1|num' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 168,
+   "key": "art_22/para_3/list_u2/bull_u1|num",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "642.11",
+   "to": "2",
+   "xml_excerpt_it": "<item art_22/para_3/list_u2/bull_u1> ⟦⟧ \n<item art_22/para_3/list_u2/bull_u1/lbl_2> ⟦2.⟧ se tale tasso d’interesse è pari o inferiore a zero, la quota di reddito corrisponde allo zero per cento;"
+  },
+  {
+   "actid": "eli_cc_1991_1256_1256_1256",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_7/para_2/list_u2/bull_u1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/de#art_7_para_2_list_u2_bull_u1",
+   "finding": "a list does not start at a / 1: in the sequence 'art_7/para_2/list_u2/bull_u1|num' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 169,
+   "key": "art_7/para_2/list_u2/bull_u1|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "642.14",
+   "to": "2",
+   "xml_excerpt_de": "<item art_7/para_2/list_u2/bull_u1> ⟦⟧ \n<item art_7/para_2/list_u2/bull_u1/lbl_2> ⟦2.⟧ Ist dieser Zinssatz negativ oder null, so beträgt der Ertragsanteil null Prozent."
+  },
+  {
+   "actid": "eli_cc_1991_1256_1256_1256",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_7/para_2/list_u2/bull_u1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/fr#art_7_para_2_list_u2_bull_u1",
+   "finding": "a list does not start at a / 1: in the sequence 'art_7/para_2/list_u2/bull_u1|num' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 170,
+   "key": "art_7/para_2/list_u2/bull_u1|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "642.14",
+   "to": "2",
+   "xml_excerpt_fr": "<item art_7/para_2/list_u2/bull_u1> ⟦⟧ \n<item art_7/para_2/list_u2/bull_u1/lbl_2> ⟦2.⟧ si le taux d’intérêt est nul ou négatif, la part de rendement est de 0 %;"
+  },
+  {
+   "actid": "eli_cc_1991_1256_1256_1256",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7/para_2/list_u2/bull_u1": [
+      [
+       "item 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_7/para_2/list_u2/bull_u1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/it#art_7_para_2_list_u2_bull_u1",
+   "finding": "a list does not start at a / 1: in the sequence 'art_7/para_2/list_u2/bull_u1|num' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 171,
+   "key": "art_7/para_2/list_u2/bull_u1|num",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "642.14",
+   "to": "2",
+   "xml_excerpt_it": "<item art_7/para_2/list_u2/bull_u1> ⟦⟧ \n<item art_7/para_2/list_u2/bull_u1/lbl_2> ⟦2.⟧ se tale tasso d’interesse è pari o inferiore a zero, la quota di reddito corrisponde allo zero per cento;"
+  },
+  {
+   "actid": "eli_cc_2002_237",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_35/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_35/para_1": [
+      [
+       "item b.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_35/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    }
+   },
+   "eid": "art_35/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2002/237/fr#art_35_para_1",
+   "finding": "a list does not start at a / 1: in the sequence 'art_35/para_1|let' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 172,
+   "key": "art_35/para_1|let",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "351.6",
+   "to": "2",
+   "xml_excerpt_fr": "<paragraph art_35/para_1> ⟦1⟧  Lorsqu’il y a des motifs de croire qu’une personne a commis un crime relevant de la compétence de la Cour, cette personne a, en plus des droits prévus à l’art. 34:le droit d’être informée avant d’être interrogée qu’elle est soupçonnée d’avoir commis un crime relevant de la compétence de la Cour;\n<item art_35/para_1/lbl_b> ⟦b.⟧ le droit de garder le silence, sans que cela soit pris en considération pour la détermination de sa culpabilité ou de son innocence;\n<item art_35/para_1/lbl_c> ⟦c.⟧ le droit d’être assistée par le défenseur de son choix ou, si elle n’en a pas, de se faire désigner un défenseur d’office par le service central et, le cas échéant, de bénéficier de l’assistance judiciaire;\n<item art_35/para_1/lbl_d> ⟦d.⟧ le droit d’être interrogée en présence de son défenseur, à moins qu’elle n’ait délibérément renoncé à son droit de se faire assister."
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 1.",
+       "item 2.",
+       "item 3.",
+       "item 4."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/816/de#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 173,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr",
+   "sr": "412.101.221.87",
+   "to": "5",
+   "xml_excerpt_de": "<item art_4/para/lbl_b> ⟦b.⟧ Einsetzen und Unterhalten von Arbeitsmitteln:\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ handgeführte Arbeitsmittel bedienen,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ Motorsäge und Werkzeuge unterhalten,\n<item art_4/para/lbl_b/lbl_7> ⟦7.⟧ Motorsägekette unterhalten,\n<item art_4/para/lbl_b/lbl_8> ⟦8.⟧ Betriebs- und Hilfsstoffe sicher einsetzen, lagern und entsorgen;"
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11.",
+       "item 12."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11.",
+       "item 12."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 1.",
+       "item 2.",
+       "item 3.",
+       "item 4."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_c",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/816/de#art_4_para_lbl_c",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_c|num' the program read number position 0 followed by 9 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 174,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr",
+   "sr": "412.101.221.87",
+   "to": "9",
+   "xml_excerpt_de": "<item art_4/para/lbl_c> ⟦c.⟧ Einhalten der Vorgaben zum Schutz der Gesundheit und Umwelt sowie zur Arbeitssicherheit:\n<item art_4/para/lbl_c/lbl_9> ⟦9.⟧ Gefahren erkennen und Risiken einschätzen,\n<item art_4/para/lbl_c/lbl_10> ⟦10.⟧ Sicherheitsregeln einhalten und Schutzmassnahmen ergreifen,\n<item art_4/para/lbl_c/lbl_11> ⟦11.⟧ Vorgaben zur Notfallorganisation einhalten und erste Hilfe leisten,\n<item art_4/para/lbl_c/lbl_12> ⟦12.⟧ Vorgaben zum Schutz der Gesundheit und Umwelt einhalten;"
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_d": [
+      [
+       "item 13.",
+       "item 14.",
+       "item 15."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_d": [
+      [
+       "item 13.",
+       "item 14.",
+       "item 15."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_d": [
+      [
+       "item 1.",
+       "item 2.",
+       "item 3."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_d",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/816/de#art_4_para_lbl_d",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_d|num' the program read number position 0 followed by 13 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 175,
+   "key": "art_4/para/lbl_d|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr",
+   "sr": "412.101.221.87",
+   "to": "13",
+   "xml_excerpt_de": "<item art_4/para/lbl_d> ⟦d.⟧ Ausführen von Jungwaldpflege- und Pflanzarbeiten:\n<item art_4/para/lbl_d/lbl_13> ⟦13.⟧ Baumarten erkennen und waldbauliche Ansprüche bei der Pflege berücksichtigen,\n<item art_4/para/lbl_d/lbl_14> ⟦14.⟧ Verjüngungsarbeiten ausführen,\n<item art_4/para/lbl_d/lbl_15> ⟦15.⟧ Massnahmen der Jungwaldpflege ausführen."
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 1.",
+       "item 2.",
+       "item 3.",
+       "item 4."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/816/fr#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 176,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr",
+   "sr": "412.101.221.87",
+   "to": "5",
+   "xml_excerpt_fr": "<item art_4/para/lbl_b> ⟦b.⟧ engager et entretenir des moyens techniques:\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ utiliser les moyens techniques manuels,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ entretenir la tronçonneuse et les outils,\n<item art_4/para/lbl_b/lbl_7> ⟦7.⟧ entretenir la chaîne de la tronçonneuse,\n<item art_4/para/lbl_b/lbl_8> ⟦8.⟧ manipuler les carburants et les adjuvants;"
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11.",
+       "item 12."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11.",
+       "item 12."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 1.",
+       "item 2.",
+       "item 3.",
+       "item 4."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_c",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/816/fr#art_4_para_lbl_c",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_c|num' the program read number position 0 followed by 9 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 177,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr",
+   "sr": "412.101.221.87",
+   "to": "9",
+   "xml_excerpt_fr": "<item art_4/para/lbl_c> ⟦c.⟧ respecter les prescriptions en matière de protection de la santé et de l’environnement ainsi qu’en matière de sécurité au travail:\n<item art_4/para/lbl_c/lbl_9> ⟦9.⟧ identifier les dangers et apprécier les risques,\n<item art_4/para/lbl_c/lbl_10> ⟦10.⟧ appliquer lesrègles de sécurité et les mesures de protection,\n<item art_4/para/lbl_c/lbl_11> ⟦11.⟧ respecter les consignes de l’organisation des secours et porter secours,\n<item art_4/para/lbl_c/lbl_12> ⟦12.⟧ appliquer les règles et les consignes de protection de la santé et de l’environnement;"
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_d": [
+      [
+       "item 13.",
+       "item 14.",
+       "item 15."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_d": [
+      [
+       "item 13.",
+       "item 14.",
+       "item 15."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_d": [
+      [
+       "item 1.",
+       "item 2.",
+       "item 3."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_d",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/816/fr#art_4_para_lbl_d",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_d|num' the program read number position 0 followed by 13 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 178,
+   "key": "art_4/para/lbl_d|num",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr",
+   "sr": "412.101.221.87",
+   "to": "13",
+   "xml_excerpt_fr": "<item art_4/para/lbl_d> ⟦d.⟧ exécuter des travaux de soins aux jeunes peuplements et des plantations:\n<item art_4/para/lbl_d/lbl_13> ⟦13.⟧ identifier les essences et tenir compte des exigences sylvicoles,\n<item art_4/para/lbl_d/lbl_14> ⟦14.⟧ réaliser des travaux de plantation,\n<item art_4/para/lbl_d/lbl_15> ⟦15.⟧ réaliser des soins aux jeunes peuplements."
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_b": [
+      [
+       "item 5.",
+       "item 6.",
+       "item 7.",
+       "item 8."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/850/de#art_4_para_lbl_b",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_b|num' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 179,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.88",
+   "to": "5",
+   "xml_excerpt_de": "<item art_4/para/lbl_b> ⟦b.⟧ Verarbeiten von Decklackmaterial und Durchführen von Abschlussarbeiten:\n<item art_4/para/lbl_b/lbl_5> ⟦5.⟧ Decklackmaterial bereitstellen,\n<item art_4/para/lbl_b/lbl_6> ⟦6.⟧ Decklackmaterial applizieren,\n<item art_4/para/lbl_b/lbl_7> ⟦7.⟧ Finisharbeiten durchführen,\n<item art_4/para/lbl_b/lbl_8> ⟦8.⟧ Bauteile zur Auslieferung bereitstellen;"
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4/para/lbl_c": [
+      [
+       "item 9.",
+       "item 10.",
+       "item 11."
+      ]
+     ]
+    }
+   },
+   "eid": "art_4/para/lbl_c",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/850/de#art_4_para_lbl_c",
+   "finding": "a list does not start at a / 1: in the sequence 'art_4/para/lbl_c|num' the program read number position 0 followed by 9 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 180,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.88",
+   "to": "9",
+   "xml_excerpt_de": "<item art_4/para/lbl_c> ⟦c.⟧ Montieren, Bedienen und Unterhalten von Anlagen, Maschinen und Werkzeugen:\n<item art_4/para/lbl_c/lbl_9> ⟦9.⟧ Demontage- und Montagearbeiten durchführen,\n<item art_4/para/lbl_c/lbl_10> ⟦10.⟧ Anlagen, Maschinen und Werkzeuge bedienen,\n<item art_4/para/lbl_c/lbl_11> ⟦11.⟧ Unterhaltsarbeiten durchführen."
+  }
+ ]
+}

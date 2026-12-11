@@ -1,0 +1,282 @@
+{
+ "batch": "r2_b01",
+ "items": [
+  {
+   "actid": "eli_cc_2002_258_fga",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_104": [
+      [
+       "paragraph 1",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_104": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_104": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_104",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2002/258_fga/de#art_104",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_104|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 327,
+   "key": "art_104|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "131.225",
+   "to": "3",
+   "xml_excerpt_de": "<article art_104> ⟦Art. 104⟧ [footnote: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art…] \n<paragraph art_104/para_1> ⟦1⟧  Der Einbürgerungsrat beschliesst über die Erteilung des Gemeinde- und des Ortsbürgerrechts. Er gibt die Einbürgerung im amtlichen Publikationsorgan der politischen Gemeinde bekannt und legt seinen Beschluss mit Informationen über die Eignung der gesuchstellenden Person für die Einbürgerung öffentlich auf.- Stimmberechtigte der politischen Gemeinde können beim Einbürgerungsrat nach Massgabe des Gesetzes schriftlich und begründet Einsprache gegen die Einbürgerung erheben. Der Einbürgerungsrat gibt der um das Bürgerrecht nachsuchenden Person Gelegenheit zur Stellungnahme.\n<paragraph art_104/para_3> ⟦3⟧  Über die Einbürgerung, gegen die gültig Einsprache erhoben wurde, entscheidet in Gemeinden mit Bürgerversammlung die Bürgerversammlung, in Gemeinden mit Parlament das Gemeindeparlament.\n<paragraph art_104/para_4> ⟦4⟧  Die Regierung beschliesst über die Erteilung des Kantonsbürgerrechts, nachdem das Gemeindebürgerrecht erteilt worden ist."
+  },
+  {
+   "actid": "eli_cc_2010_72",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_35": [
+      [
+       "paragraph 1",
+       "paragraph 22"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_35": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_35": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_35",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2010/72/de#art_35",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_35|para' the program read number position 1 followed by 22 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 328,
+   "key": "art_35|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "173.41",
+   "to": "22",
+   "xml_excerpt_de": "<article art_35> ⟦Art. 35⟧ «Instruktionsrichterin oder Instruktionsrichter» \n<paragraph art_35/para_1> ⟦1⟧  Die Präsidentin oder der Präsident leitet als Instruktionsrichterin beziehungsweise Instruktionsrichter das Verfahren bis zum Entscheid. Mit dieser Aufgabe kann sie oder er betrauen:\n<item art_35/para_1/lbl_a> ⟦a.⟧ eine andere juristisch ausgebildete Richterin oder einen anderen juristisch ausgebildeten Richter; oder\n<item art_35/para_1/lbl_b> ⟦b.⟧ die zweite hauptamtliche Richterin oder den zweiten hauptamtlichen Richter. [footnote: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2753; BBl 2017 7527 7539).] \n<paragraph art_35/para_22> ⟦22⟧  Die Instruktionsrichterin beziehungsweise der Instruktionsrichter kann jederzeit eine Richterin oder einen Richter mit technischer Ausbildung beiziehen; diese oder dieser hat beratende Stimme."
+  },
+  {
+   "actid": "eli_cc_2011_220",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_38": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_38": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_38": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_38",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2011/220/fr#art_38",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_38|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 329,
+   "key": "art_38|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "946.39",
+   "to": "5",
+   "xml_excerpt_fr": "<article art_38> ⟦Art. 38⟧ «Établissement de déclarations d’origine de remplacement» \n<paragraph art_38/para_1> ⟦1⟧  Seuls les exportateurs enregistrés peuvent établir des déclarations d’origine de remplacement.\n<paragraph art_38/para_2> ⟦2⟧  Les déclarations d’origine de remplacement doivent porter la mention «Attestation de remplacement» ou «Replacement statement».\n<paragraph art_38/para_3> ⟦3⟧  Le réexportateur en Suisse établit une ou plusieurs déclarations d’origine de remplacement avec les indications suivantes:\n<item art_38/para_3/lbl_a> ⟦a.⟧ toutes les indications concernant les produits réexpédiés, telles que figurant sur la déclaration d’origine ou le certificat d’origine Formule A délivré dans le pays bénéficiaire;\n<item art_38/para_3/lbl_b> ⟦b.⟧ la date à laquelle la déclaration d’origine ou le certificat d’origine Formule A ont été délivrés dans le pays bénéficiaire;\n<item art_38/para_3/lbl_c> ⟦c.⟧ les indications nécessaires selon la déclaration d’origine ou le certificat d’origine Formule A délivrés dans le pays bénéficiaire, y compris les mentions d’un éventuel cumul;\n<item art_38/para_3/lbl_d> ⟦d.⟧ le nom, l’adresse et le numéro REX du réexportateur en Suisse;\n<item art_38/para_3/lbl_e> ⟦e.⟧ le nom et l’adresse du destinataire des marchandises dans l’UE, en Norvège ou en Turquie, et\n<item art_38/para_3/lbl_f> ⟦f.⟧ la date et le lieu de l’établissement de la déclaration d’origine de remplacement.\n<item art_38/para_3/lbl_tab> ⟦[tab]⟧ 4 Lorsqu’un certificat d’origine Formule A ou une déclaration d’origine est remplacé, le réexportateur fait figurer les indications suivantes sur le certificat d’origine Formule A original ou sur la déclaration d’origine:\n<item art_38/para_3/lbl_a> ⟦a.⟧ les indications relatives à la déclaration d’origine de remplacement;\n<item art_38/para_3/lbl_b> ⟦b.⟧ le nom et l’adresse du réexportateur en Suisse;\n<item art_38/para_3/lbl_c> ⟦c.⟧ le nom et l’adresse du destinataire dans l’UE, en Norvège ou en Turquie.\n<paragraph art_38/para_5> ⟦5⟧  La déclaration d’origine remplacée doit porter la mention «Remplacée» ou «Replaced»."
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_61": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_61": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_61": [
+      [
+       "paragraph 1",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_61",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2015/854/it#art_61",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_61|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 330,
+   "key": "art_61|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "958.11",
+   "to": "3",
+   "xml_excerpt_it": "<article art_61> ⟦Art. 61⟧ «Pubblicazione dei dati» (art. 76 LInFi)\n<paragraph art_61/para_1> ⟦1⟧  Il repertorio di dati sulle negoziazioni pubblica almeno settimanalmente le posizioni aperte, il volume delle transazioni e i valori per le seguenti categorie di derivati:\n<item art_61/para_1/lbl_a> ⟦a.⟧ derivati su merci;\n<item art_61/para_1/lbl_b> ⟦b.⟧ derivati su crediti;\n<item art_61/para_1/lbl_c> ⟦c.⟧ derivati su valute;\n<item art_61/para_1/lbl_d> ⟦d.⟧ derivati su azioni;\n<item art_61/para_1/lbl_e> ⟦e.⟧ derivati su tassi d’interesse;\n<item art_61/para_1/lbl_f> ⟦f.⟧ altri derivati.2 I dati devono essere facilmente accessibili al pubblico. \n<paragraph art_61/para_3> ⟦3⟧  I dati pubblicati non devono permettere di trarre conclusioni sulle parti contrattuali."
+  },
+  {
+   "actid": "eli_cc_2017_161",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2017/161/it#art_4",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_4|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 331,
+   "key": "art_4|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "817.022.32",
+   "to": "4",
+   "xml_excerpt_it": "<article art_4> ⟦Art. 4⟧ [footnote: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).] «Quantità minime e massime» \n<paragraph art_4/para_1> ⟦1⟧  L’aggiunta di vitamine, sali minerali o altre sostanze deve essere dosata in modo che sia contenuta una quantità significativa di tali sostanze. La quantità è considerata significativa quando soddisfa i requisiti di cui all’allegato 10 parte A numero 2 dell’ordinanza del DFI del 16 dicembre 2016 [footnote: RS 817.022.16] concernente le informazioni sulle derrate alimentari (OID). [footnote: Nuovo testo giusta il n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 292).] \n<paragraph art_4/para_2> ⟦2⟧  Per l’aggiunta di vitamine e sali minerali valgono per ogni razione giornaliera di cui all’allegato 7 le quantità massime di cui all’allegato 1. [footnote: Nuovo testo giusta il n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 292).] 3 Per l’aggiunta di altre sostanze che hanno effetti nutrizionali o fisiologici valgono per ogni razione giornaliera di cui all’allegato 7 le quantità massime di cui all’allegato 2.\n<paragraph art_4/para_4> ⟦4⟧  Affinché sia possibile compensare le perdite di vitamine durante il deposito, il tenore iniziale di ogni vitamina nella derrata alimentare deve essere tale da poter garantire la quantità di vitamine dichiarata al momento della consegna ai consumatori.\n<paragraph art_4/para_5> ⟦5⟧  Nell’aggiunta di colture batteriche vive devono essere contenute almeno 108 UFC [footnote: UFC = unità formanti colonia] nella razione giornaliera secondo l’allegato 7."
+  },
+  {
+   "actid": "eli_cc_2018_305",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_19": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_19": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_19": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_19",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2018/305/de#art_19",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_19|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 332,
+   "key": "art_19|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "412.101.220.75",
+   "to": "5",
+   "xml_excerpt_de": "<article art_19> ⟦Art. 19⟧ «Bestehen, Notenberechnung, Notengewichtung» \n<paragraph art_19/para_1> ⟦1⟧  Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:\n<item art_19/para_1/lbl_a> ⟦a.⟧ der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4 bewertet wird; und \n<item art_19/para_1/lbl_b> ⟦b.⟧ die Gesamtnote mindestens 4 beträgt.\n<paragraph art_19/para_2> ⟦2⟧  Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote; dabei gilt folgende Gewichtung:\n<item art_19/para_2/lbl_a> ⟦a.⟧ praktische Arbeit: 30 %;\n<item art_19/para_2/lbl_b> ⟦b.⟧ Berufskenntnisse: 20 %;\n<item art_19/para_2/lbl_c> ⟦c.⟧ Allgemeinbildung: 20 %;\n<item art_19/para_2/lbl_d> ⟦d.⟧ Erfahrungsnote: 30 %.\n<paragraph art_19/para_3> ⟦3⟧  Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung: \n<item art_19/para_3/lbl_a> ⟦a.⟧ Note für den Unterricht in den Berufskenntnissen: 30 %;\n<item art_19/para_3/lbl_b> ⟦b.⟧ Note für die überbetrieblichen Kurse: 70 %.Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten.\n<paragraph art_19/para_5> ⟦5⟧  Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der fünf benoteten Kompetenznachweise."
+  }
+ ]
+}

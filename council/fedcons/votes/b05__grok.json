@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b05",
+ "votes": [
+  {
+   "item": 81,
+   "vote": "real",
+   "why": "Distinct provisions under different § headings share eId art_V/para_2."
+  },
+  {
+   "item": 82,
+   "vote": "real",
+   "why": "Distinct provisions under different § headings share eId art_V/para_3."
+  },
+  {
+   "item": 83,
+   "vote": "real",
+   "why": "Distinct provisions under different § headings share eId art_VI/para_1."
+  },
+  {
+   "item": 84,
+   "vote": "real",
+   "why": "Distinct provisions under different § headings share eId art_VI/para_3."
+  },
+  {
+   "item": 85,
+   "vote": "real",
+   "why": "Distinct provisions under different § headings share eId art_IV/para_2."
+  },
+  {
+   "item": 86,
+   "vote": "real",
+   "why": "Distinct provisions under different § headings share eId art_IV/para_7."
+  },
+  {
+   "item": 87,
+   "vote": "real",
+   "why": "Distinct provisions under different § headings share eId art_V/para_1."
+  },
+  {
+   "item": 88,
+   "vote": "real",
+   "why": "French labels run a–e then d again; the last item repeats d."
+  },
+  {
+   "item": 89,
+   "vote": "real",
+   "why": "Italian items are labeled a, d, c, d, so d occurs twice."
+  },
+  {
+   "item": 90,
+   "vote": "real",
+   "why": "Italian list has two items labeled d and no e."
+  },
+  {
+   "item": 91,
+   "vote": "real",
+   "why": "The old and new Italian letter a are both still published."
+  },
+  {
+   "item": 92,
+   "vote": "real",
+   "why": "The old and new Italian letter e are both still published."
+  },
+  {
+   "item": 93,
+   "vote": "real",
+   "why": "Italian definitions label k twice and have no separate l."
+  },
+  {
+   "item": 94,
+   "vote": "real",
+   "why": "The same Italian letter c is printed twice, word for word."
+  },
+  {
+   "item": 95,
+   "vote": "real",
+   "why": "A live paragraph 2 and a repealed stub are both numbered 2."
+  },
+  {
+   "item": 96,
+   "vote": "real",
+   "why": "The repealed range 3 e 4 and a live paragraph 4 both designate 4."
+  },
+  {
+   "item": 97,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the unmarked transitional heading."
+  },
+  {
+   "item": 98,
+   "vote": "legit",
+   "why": "Numbering restarts at 1 under the unmarked transitional provision."
+  },
+  {
+   "item": 99,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the unmarked transitional heading."
+  },
+  {
+   "item": 100,
+   "vote": "legit",
+   "why": "Art. 180b is only inline, so its own paragraphs restart at 1."
+  }
+ ]
+}

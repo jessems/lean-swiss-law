@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b13",
+ "votes": [
+  {
+   "item": 241,
+   "vote": "real",
+   "why": "German Art. 2 jumps from para 1 to 3; fr/it have para 2."
+  },
+  {
+   "item": 242,
+   "vote": "artefact",
+   "why": "Para 2 is a stub numbered \"2. und 3.\" covering 3; no gap."
+  },
+  {
+   "item": 243,
+   "vote": "artefact",
+   "why": "Stub \"2. et 3. Abrogés\" covers para 3; no gap."
+  },
+  {
+   "item": 244,
+   "vote": "artefact",
+   "why": "Stub \"2. e 3.\" covers para 3; no gap."
+  },
+  {
+   "item": 245,
+   "vote": "artefact",
+   "why": "Stub \"5 und 6\" covers para 6; no gap before 7."
+  },
+  {
+   "item": 246,
+   "vote": "artefact",
+   "why": "Stub \"5 e 6\" covers para 6; no gap before 7."
+  },
+  {
+   "item": 247,
+   "vote": "artefact",
+   "why": "Stub \"3 et 4\" covers para 4; no gap before 5."
+  },
+  {
+   "item": 248,
+   "vote": "artefact",
+   "why": "Stub \"3 e 4\" covers para 4; no gap before 5."
+  },
+  {
+   "item": 249,
+   "vote": "legit",
+   "why": "Transitional provision under the article restarts paragraph numbering at 1."
+  },
+  {
+   "item": 250,
+   "vote": "legit",
+   "why": "Disposition transitoire restarts numbering at 1; separate text reproduced inside the article."
+  },
+  {
+   "item": 251,
+   "vote": "legit",
+   "why": "Disposizione transitoria restarts numbering at 1; separate provision, not an irregularity."
+  },
+  {
+   "item": 252,
+   "vote": "real",
+   "why": "Italian art_180_a contains the paragraphs of Art. 180b too; para 1,2 repeat after 3."
+  },
+  {
+   "item": 253,
+   "vote": "real",
+   "why": "Art. 29 paragraphs sit inside art_28 markup; order breaks 3 then 1."
+  },
+  {
+   "item": 254,
+   "vote": "real",
+   "why": "Art. 29 paragraphs sit inside art_28 markup; order breaks 3 then 1."
+  },
+  {
+   "item": 255,
+   "vote": "real",
+   "why": "Art. 29 paragraphs sit inside art_28 markup; order breaks 3 then 1."
+  },
+  {
+   "item": 256,
+   "vote": "real",
+   "why": "German places para 1bis after para 2; fr/it put it after 1."
+  },
+  {
+   "item": 257,
+   "vote": "cannot",
+   "why": "Excerpt cut before the stray \"3.\" paragraph after para 4; context not visible."
+  },
+  {
+   "item": 258,
+   "vote": "real",
+   "why": "Italian paragraph numbered 33 instead of 3; order break confirmed."
+  },
+  {
+   "item": 259,
+   "vote": "real",
+   "why": "A paragraph numbered \"8.\" with heading text precedes paragraph 1 in the markup."
+  },
+  {
+   "item": 260,
+   "vote": "real",
+   "why": "A paragraph numbered \"8.\" with heading text precedes paragraph 1 in the markup."
+  }
+ ]
+}

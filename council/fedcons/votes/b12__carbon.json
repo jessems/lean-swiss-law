@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b12",
+  "votes": [
+    {"item": 221, "vote": "artefact", "why": "Paragraphs 5 and 6 are present in the repealed range stub '4–6 …'."},
+    {"item": 222, "vote": "artefact", "why": "Paragraphs 5 and 6 are present in the repealed range stub '4 à 6 …'."},
+    {"item": 223, "vote": "artefact", "why": "Paragraphs 5 and 6 are present in the repealed range stub '4 a 6 ...'."},
+    {"item": 224, "vote": "artefact", "why": "Paragraph 2 is present as para_ 2 with an empty leading num element before '2'."},
+    {"item": 225, "vote": "artefact", "why": "Paragraph 2 is present as para_ 2 with an empty leading num element before '2'."},
+    {"item": 226, "vote": "artefact", "why": "Paragraph 2 is present as para_ 2 with an empty leading num element before '2'."},
+    {"item": 227, "vote": "real", "why": "Paragraph 2 is missing altogether from published Italian XML between paragraphs 1 and 3."},
+    {"item": 228, "vote": "artefact", "why": "Paragraph 3 is present in the repealed range stub '2 und 3 …'."},
+    {"item": 229, "vote": "artefact", "why": "Paragraph 3 is present in the repealed range stub '2 et 3 …'."},
+    {"item": 230, "vote": "artefact", "why": "Paragraph 3 is present in the repealed range stub '2 e 3 ...'."},
+    {"item": 231, "vote": "real", "why": "Published Italian XML concatenates paragraph 2 text onto para_1 without a paragraph element, jumping 1 to 3."},
+    {"item": 232, "vote": "real", "why": "Published Italian XML mis-tags paragraphs 2, 2bis, 2ter as item lbl_tab inside para_1, jumping 1 to 3."},
+    {"item": 233, "vote": "real", "why": "Published German XML mis-tags paragraph 4 as item lbl_tab inside para_3, so paragraphs jump 3 to 5."},
+    {"item": 234, "vote": "real", "why": "Published Italian XML misnumbers the second paragraph as '3' instead of '2'."},
+    {"item": 235, "vote": "real", "why": "Published German XML mis-tags paragraph 3 as item lbl_tab inside para_2, so paragraphs jump 2 to 4."},
+    {"item": 236, "vote": "real", "why": "Published Italian XML concatenates paragraph 2 text onto para_1/lbl_d without a paragraph element, jumping 1 to 3."},
+    {"item": 237, "vote": "real", "why": "Published Italian XML misnumbers the fourth paragraph as '43' instead of '4'."},
+    {"item": 238, "vote": "real", "why": "Published Italian XML misnumbers the third paragraph as '33' instead of '3'."},
+    {"item": 239, "vote": "artefact", "why": "Paragraph 3 is present in the range stub '2 et 3 …'."},
+    {"item": 240, "vote": "artefact", "why": "Paragraph 3 is present in the range stub '2 e 3 …'."}
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b08",
+ "votes": [
+  {
+   "item": 141,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 142,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 143,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 144,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 145,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 146,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 147,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 148,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 149,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 150,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 151,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 152,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 153,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 154,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 155,
+   "vote": "real",
+   "why": "Italian list runs a, d, c, d; letter b is absent."
+  },
+  {
+   "item": 156,
+   "vote": "real",
+   "why": "Italian list is a, b, c, d, d, f, g; letter e is missing."
+  },
+  {
+   "item": 157,
+   "vote": "legit",
+   "why": "Italian alphabet omits j and k, so i then l is consecutive."
+  },
+  {
+   "item": 158,
+   "vote": "legit",
+   "why": "Italian alphabet omits j and k, so i then l is consecutive."
+  },
+  {
+   "item": 159,
+   "vote": "legit",
+   "why": "Italian alphabet omits j and k, so i then l is consecutive."
+  },
+  {
+   "item": 160,
+   "vote": "legit",
+   "why": "Italian alphabet omits j and k, so i then l is consecutive."
+  }
+ ]
+}

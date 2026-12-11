@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b04",
+  "votes": [
+    {"item": 61, "vote": "real", "why": "Six <paragraph> elements in art_IV share the identical eId 'art_IV/para_3'."},
+    {"item": 62, "vote": "real", "why": "Six <paragraph> elements in art_IV share the identical eId 'art_IV/para_3'."},
+    {"item": 63, "vote": "real", "why": "Six <paragraph> elements in art_IV share the identical eId 'art_IV/para_3'."},
+    {"item": 64, "vote": "real", "why": "Six <paragraph> elements in art_IV share the identical eId 'art_IV/para_4'."},
+    {"item": 65, "vote": "real", "why": "Four <paragraph> elements in art_IV share the identical eId 'art_IV/para_5'."},
+    {"item": 66, "vote": "real", "why": "Four <paragraph> elements in art_IV share the identical eId 'art_IV/para_5'."},
+    {"item": 67, "vote": "real", "why": "Two <paragraph> elements in art_IV share the identical eId 'art_IV/para_8'."},
+    {"item": 68, "vote": "real", "why": "Two <paragraph> elements in art_V share the identical eId 'art_V/para_3'."},
+    {"item": 69, "vote": "real", "why": "Two <paragraph> elements in art_VI share the identical eId 'art_VI/para_4'."},
+    {"item": 70, "vote": "real", "why": "Four <paragraph> elements in art_III share the identical eId 'art_III/para_1'."},
+    {"item": 71, "vote": "real", "why": "Four <paragraph> elements in art_III share the identical eId 'art_III/para_2'."},
+    {"item": 72, "vote": "real", "why": "Eight <paragraph> elements in art_IV share the identical eId 'art_IV/para_1'."},
+    {"item": 73, "vote": "real", "why": "Eight <paragraph> elements in art_IV share the identical eId 'art_IV/para_1'."},
+    {"item": 74, "vote": "real", "why": "Eight <paragraph> elements in art_IV share the identical eId 'art_IV/para_2'."},
+    {"item": 75, "vote": "real", "why": "Eight <paragraph> elements in art_IV share the identical eId 'art_IV/para_2'."},
+    {"item": 76, "vote": "real", "why": "Six <paragraph> elements in art_IV share the identical eId 'art_IV/para_3'."},
+    {"item": 77, "vote": "real", "why": "Six <paragraph> elements in art_IV share the identical eId 'art_IV/para_4'."},
+    {"item": 78, "vote": "real", "why": "Three <paragraph> elements in art_IV share the identical eId 'art_IV/para_6'."},
+    {"item": 79, "vote": "real", "why": "Four <paragraph> elements in art_V share the identical eId 'art_V/para_1'."},
+    {"item": 80, "vote": "real", "why": "Four <paragraph> elements in art_V share the identical eId 'art_V/para_2'."}
+  ]
+}

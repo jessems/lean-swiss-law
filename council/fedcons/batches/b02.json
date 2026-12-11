@@ -1,0 +1,798 @@
+{
+ "batch": "b02",
+ "items": [
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    }
+   },
+   "eid": "art_39",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1961/29_29_29/it#art_39",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 39|lat' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 21,
+   "key": "|art 39|lat",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.201",
+   "to": "2",
+   "xml_excerpt_it": "<article art_39> ⟦Art. 39⟧ [footnote: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).] «Supplemento per cure intensive» \n<paragraph art_39/para_1> ⟦1⟧  Vi è assistenza intensiva a minorenni ai sensi dell’articolo 42ter capoverso 3 LAI quando questi necessitano, a causa di un danno alla salute, di un’assistenza supplementare di almeno quattro ore in media al giorno.\n<paragraph art_39/para_2> ⟦2⟧  Come assistenza si considera il maggior bisogno di cure e di cure di base rispetto a quelle richieste da minorenni non invalidi della stessa età. Non si considera il tempo dedicato a misure mediche ordinate dal medico e applicate dal personale sanitario ausiliario, nonché alle misure pedagogico-terapeutiche.\n<paragraph art_39/para_3> ⟦3⟧  Se un minorenne necessita, a causa di un danno alla salute, una sorveglianza supplementare permanente, quest’u …[cut]"
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    }
+   },
+   "eid": "art_25",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1986/926_926_926/de#art_25",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 25|let' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 22,
+   "key": "|art 25|let",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "221.213.2",
+   "to": "2",
+   "xml_excerpt_de": "<article art_25> ⟦Art. 25⟧ «Vorräte» \n<paragraph art_25/para_1> ⟦1⟧  Der Pächter muss die Futter-, Streue- und Düngervorräte zurücklassen, die einer ordentlichen Bewirtschaftung im letzten Pachtjahr entsprechen, wenn Vertrag oder Ortsgebrauch nichts anderes bestimmen.\n<paragraph art_25/para_2> ⟦2⟧  Hat er beim Pachtantritt weniger empfangen, so hat er ein Recht auf Ersatz des Mehrwertes; hat er mehr empfangen, so hat er für Ersatz zu sorgen oder den Minderwert zu ersetzen."
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    }
+   },
+   "eid": "art_25",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1986/926_926_926/fr#art_25",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 25|let' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 23,
+   "key": "|art 25|let",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "221.213.2",
+   "to": "2",
+   "xml_excerpt_fr": "<article art_25> ⟦Art. 25⟧ «Provisions» \n<paragraph art_25/para_1> ⟦1⟧  Le fermier sortant doit laisser sur place, le fourrage, la litière et les engrais de la dernière année, dans la mesure exigée par une exploitation normale, à moins que le contrat de bail ou l’usage local ne prévoie un régime différent.\n<paragraph art_25/para_2> ⟦2⟧  S’il en a reçu moins lors de son entrée en jouissance, il a droit à une indemnité pour l’excédent; s’il en a reçu davantage, il doit remplacer ce qui manque ou compenser la moins-value."
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 21a",
+      "Art. 22",
+      "Art. 22a",
+      "Art. 22b",
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 25b",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 29"
+     ]
+    }
+   },
+   "eid": "art_25",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1986/926_926_926/it#art_25",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 25|let' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 24,
+   "key": "|art 25|let",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "221.213.2",
+   "to": "2",
+   "xml_excerpt_it": "<article art_25> ⟦Art. 25⟧ «Scorte» \n<paragraph art_25/para_1> ⟦1⟧  Salvo clausola contrattuale od uso locale diverso, l’affittuario uscente deve lasciare sul posto provviste di foraggio, strame e concime dell’ultimo anno di affitto nella misura corrispondente ad un normale esercizio.\n<paragraph art_25/para_2> ⟦2⟧  Egli ha diritto alla rifusione del maggior valore se all’inizio dell’affitto ne ha ricevuto una minore quantità; se ne ha ricevuto una quantità maggiore, la deve compensare in natura od in denaro."
+  },
+  {
+   "actid": "eli_cc_1988_517_517_517",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter und 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter et 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter e 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1988/517_517_517/de#art_10",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 10|lat' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 25,
+   "key": "|art 10|lat",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "922.01",
+   "to": "2",
+   "xml_excerpt_de": "<article art_10> ⟦Art. 10⟧ [footnote: Fassung gemäss Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).] «Entschädigung von Schäden durch Tiere geschützter Arten» \n<paragraph art_10/para_1> ⟦1⟧  Der Bund leistet den Kantonen folgende Abgeltungen an die Kosten der Entschädigung von Wildschäden: \n<item art_10/para_1/lbl_a> ⟦a.⟧ Luchse, Bären, Wölfe, Goldschakale und Steinadler: 80 Prozent der Kosten für Schäden an landwirtschaftlichen Nutztieren;\n<item art_10/para_1/lbl_b> ⟦b.⟧ Fischotter: 50 Prozent der Kosten für Schäden an Fischen und Krebsen in Anlagen zur Fischzucht oder zur Fischhälterung;\n<item art_10/para_1/lbl_c> ⟦c.⟧ Biber: 50 Prozent der Kosten für Schäden an Wald und landwirtschaftlichen Kulturen sowie Bauten und Anlagen nach Artikel 13 Absatz 5 des Jagdgesetzes.\n<paragraph art_10/para_2> ⟦2⟧  Die Kantone ermitteln, ob der Schaden durch ein Tier nach Abs …[cut]"
+  },
+  {
+   "actid": "eli_cc_1988_517_517_517",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter und 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter et 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter e 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1988/517_517_517/fr#art_10",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 10|lat' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 26,
+   "key": "|art 10|lat",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "922.01",
+   "to": "2",
+   "xml_excerpt_fr": "<article art_10> ⟦Art. 10⟧ [footnote: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).] «Indemnisation de dommages causés par des animaux d’espèces protégées» \n<paragraph art_10/para_1> ⟦1⟧  La Confédération verse aux cantons les indemnités suivantes pour les dommages causés par la faune sauvage: \n<item art_10/para_1/lbl_a> ⟦a.⟧ lynx, ours, loups, chacals dorés et aigles royaux: 80 % des coûts des dommages causés aux animaux de rente agricoles;\n<item art_10/para_1/lbl_b> ⟦b.⟧ loutres: 50 % des coûts des dommages causés aux poissons et écrevisses dans des installations de pisciculture ou des bassins de stockage;\n<item art_10/para_1/lbl_c> ⟦c.⟧ castors: 50 % des coûts des dommages causés aux forêts, aux cultures agricoles ainsi qu’aux bâtiments et installations visés à l’art. 13, al. 5, de la loi sur la chasse.\n<paragraph art_10/para_2 …[cut]"
+  },
+  {
+   "actid": "eli_cc_1988_517_517_517",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter und 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter et 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 9bis  (stub)",
+      "Art. 9ter  (stub)",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 9c",
+      "Art. 9d",
+      "Art. 10",
+      "Art. 10ter e 10quater  (stub)",
+      "Art. 10quinquies  (stub)",
+      "Art. 10a",
+      "Art. 10b",
+      "Art. 10c"
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1988/517_517_517/it#art_10",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 10|lat' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 27,
+   "key": "|art 10|lat",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "922.01",
+   "to": "2",
+   "xml_excerpt_it": "<article art_10> ⟦Art. 10⟧ [footnote: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).] «Risarcimento dei danni causati da animali di specie protette» \n<paragraph art_10/para_1> ⟦1⟧  La Confederazione paga ai Cantoni le seguenti indennità a copertura dei costi per il risarcimento di danni causati dalla selvaggina: \n<item art_10/para_1/lbl_a> ⟦a.⟧ linci, orsi, lupi, sciacalli dorati e aquile reali: l’80 per cento dei costi per danni ad animali da reddito agricoli;\n<item art_10/para_1/lbl_b> ⟦b.⟧ lontre: il 50 per cento dei costi per danni a pesci e gamberi in impianti di piscicoltura o di soggiorno;\n<item art_10/para_1/lbl_c> ⟦c.⟧ castori: il 50 per cento dei costi per danni al bosco e a colture agricole nonché a edifici e impianti secondo l’articolo 13 capoverso 5 della legge sulla caccia.\n<paragraph art_10/para_2> ⟦2⟧  I Cantoni verificano  …[cut]"
+  },
+  {
+   "actid": "eli_cc_1955_871_893_899",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_86_k/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1955/871_893_899/fr#art_86_k_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_86_k/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 28,
+   "key": "art_86_k",
+   "lang": "fr",
+   "same_finding_in_languages": "fr,it",
+   "sr": "232.14",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_86_k/para_1> ⟦1⟧  Si la rétention des marchandises risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.\n---\n<paragraph art_86_k/para_1> ⟦1⟧  S’il s’agit d’un petit envoi, l’OFDF retient les marchandises:\n<item art_86_k/para_1/lbl_a> ⟦a.⟧ si, à la suite d’une demande d’intervention au sens de l’art. 86b, al. 1, il a des raisons de soupçonner que ces marchandises destinées à être introduites sur le territoire douanier ou à être acheminées hors de celui-ci portent atteinte à un brevet valable en Suisse, et\n<item art_86_k/para_1/lbl_b> ⟦b.⟧ si une demande de destruction d’un petit envoi (art. 86b, al. 2, let. b) a été déposée."
+  },
+  {
+   "actid": "eli_cc_1966_1585_1641_1624",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_56/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1966/1585_1641_1624/it#art_56_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_56/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 29,
+   "key": "art_56",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "642.211",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_56/para_1> ⟦1⟧  Le persone al servizio della Confederazione che, alla scadenza della prestazione imponibile, erano domiciliate o soggiornavano all’estero e vi erano esentate dalle imposte dirette in virtù di una convenzione o dell’uso internazionale, hanno diritto al rimborso dell’imposta preventiva dedotta da questa prestazione.\n---\n<paragraph art_56/para_1> ⟦1⟧  I banchieri privati sottoposti alla legge federale dell’8 novembre 1934 [footnote: RS 952.0] su le banche e le casse di risparmio, che esercitano la loro attività come ditta individuale, devono presentare all’AFC l’istanza di rimborso dell’imposta preventiva dedotta dai redditi fruttati dall’attivo dell’impresa."
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_13/para_3/lbl_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1974/11_11_11/it#art_13_para_3_lbl_a",
+   "finding": "the same eId on two elements in the same context: eId 'art_13/para_3/lbl_a' is used by more than one element",
+   "from_or_value": "lbl_a",
+   "item": 30,
+   "key": "art_13/para_3",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "641.10",
+   "to": "",
+   "xml_excerpt_it": "<item art_13/para_3/lbl_a> ⟦a.⟧ [footnote: Nuovo testo giusta il’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 …] le banche e le società finanziarie affini alle banche ai sensi della legge dell’8 novembre 1934 [footnote: RS 952.0] sulle banche, la Banca nazionale svizzera, nonché le controparti centrali ai sensi della legge del 19 giugno 2015 [footnote: RS 958.1] sull’infrastruttura finanziaria;\n---\n<item art_13/para_3/lbl_a> ⟦a.⟧ gli istituti di cui all’articolo 48 della legge federale del 25 giugno 1982 [footnote: RS 831.40] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e all’articolo 331 del Codice delle obbligazioni [footnote: RS 220] , il fondo di garanzia nonché l’istituto collettore di cui agli articoli 56 e 60 LPP;"
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_13/para_3/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1974/11_11_11/it#art_13_para_3_lbl_b",
+   "finding": "the same eId on two elements in the same context: eId 'art_13/para_3/lbl_b' is used by more than one element",
+   "from_or_value": "lbl_b",
+   "item": 31,
+   "key": "art_13/para_3",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "641.10",
+   "to": "",
+   "xml_excerpt_it": "<item art_13/para_3/lbl_b> ⟦b.⟧ le persone fisiche e giuridiche e le società di persone svizzere, gli stabilimenti e succursali svizzeri di imprese straniere che non rientrano nella definizione della lettera a e la cui attività consiste esclusivamente o essenzialmente:\n<item art_13/para_3/lbl_b/lbl_1> ⟦1.⟧ nell’esercizio del commercio di documenti imponibili per il conto di terzi (negoziatori), oppure\n<item art_13/para_3/lbl_b/lbl_2> ⟦2.⟧ nella mediazione della compravendita di documenti imponibili come consulenti in investimenti o gerenti di patrimoni (mediatori);\n---\n<item art_13/para_3/lbl_b> ⟦b.⟧ le fondazioni di libero passaggio di cui agli articoli 10 capoverso 3 e 19 dell’ordinanza del 3 ottobre 1994 [footnote: RS 831.425] sul libero passaggio;"
+  },
+  {
+   "actid": "eli_cc_1979_337_337_337",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_16/para_2/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1979/337_337_337/de#art_16_para_2_lbl_b",
+   "finding": "the same eId on two elements in the same context: eId 'art_16/para_2/lbl_b' is used by more than one element",
+   "from_or_value": "lbl_b",
+   "item": 32,
+   "key": "art_16/para_2",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "747.201.1",
+   "to": "",
+   "xml_excerpt_de": "<item art_16/para_2/lbl_b> ⟦b.⟧ Schiffe, die kürzer sind als 2,50 m;\n---\n<item art_16/para_2/lbl_b> ⟦b.⟧ der Norm SN EN ISO 6185-1, 2001, Aufblasbare Boote – Teil 1: Boote mit einer Motorhöchstleistung von 4,5 kW [footnote: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzeral…] entsprechen;"
+  },
+  {
+   "actid": "eli_cc_1979_337_337_337",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_40_a_bis/para_1/lbl_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1979/337_337_337/it#art_40_a_bis_para_1_lbl_a",
+   "finding": "the same eId on two elements in the same context: eId 'art_40_a_bis/para_1/lbl_a' is used by more than one element",
+   "from_or_value": "lbl_a",
+   "item": 33,
+   "key": "art_40_a_bis/para_1",
+   "lang": "it",
+   "same_finding_in_languages": "de,it",
+   "sr": "747.201.1",
+   "to": "",
+   "xml_excerpt_it": "<item art_40_a_bis/para_1/lbl_a> ⟦a.⟧ presenta una concentrazione di alcol nel sangue dello 0,10 per mille o superiore;\n---\n<item art_40_a_bis/para_1/lbl_a> ⟦a.⟧ interventi urgenti e relativi spostamenti eseguiti da personale dei servizi antincendio di milizia o di altri servizi di soccorso di milizia;"
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_107/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1985/2_621_625_589_fga/it#art_107_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_107/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 34,
+   "key": "art_107",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.214",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_107/para_2> ⟦2⟧  Le parrocchie adempiono i compiti ecclesiastici comunali quali risultano dalla presente Costituzione e dallo Statuto ecclesiastico.\n---\n<paragraph art_107/para_2> ⟦2⟧  I decreti istitutivi esistenti sono riconosciuti come accordi contrattuali ai sensi dell’articolo 107 capoverso 5."
+  },
+  {
+   "actid": "eli_cc_1995_4897_4897_4897",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_9/para_1_bis",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1995/4897_4897_4897/de#art_9_para_1_bis",
+   "finding": "the same eId on two elements in the same context: eId 'art_9/para_1_bis' is used by more than one element",
+   "from_or_value": "para_1_bis",
+   "item": 35,
+   "key": "art_9",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "748.215.1",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_9/para_1_bis> ⟦1bis⟧  Das Verfahren für die Zulassung von Luftfahrzeugen der Standardkategorie sowie von deren Triebwerken und Propellern richtet sich abweichend von Artikel 4 Absatz 4 der Verordnung (EG) Nr. 216/2008 [footnote: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).] nach der Verordnung (EU) Nr. 748/2012 [footnote: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).] . [footnote: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008 (AS 2008 3629). Fassung gemäss Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft s…]\n---\n<paragraph art_9/para_1_bis> ⟦1bis⟧  Das Verfahren für die Zulassung von Luftfahrzeugen der Standardkategorie sowie von deren Triebwerken und Propellern richtet sich abweichend von Artikel 2 Absatz 3 Buchstabe d der Verordnung (EU) 2018/1139 [footnote: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).] nach der Verordnung (EU) Nr. 748/2012 [footnote: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).] . [footnote: Eingefügt durch Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 184).]"
+  },
+  {
+   "actid": "eli_cc_1997_2972_2972_2972",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_21/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1997/2972_2972_2972/de#art_21_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_21/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 36,
+   "key": "art_21",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "814.018",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_21/para_1> ⟦1⟧  Das BAZG kann Personen eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC erteilen, wenn sie sich verpflichten, insgesamt jährlich mindestens 25 t VOC: [footnote: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).] \n<item art_21/para_1/lbl_a> ⟦a.⟧ so zu verwenden oder so zu behandeln, dass sie nicht in die Umwelt gelangen können;\n<item art_21/para_1/lbl_b> ⟦b.⟧ zu exportieren;\n<item art_21/para_1/lbl_c> ⟦c.⟧ [footnote: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).] zu Gemischen und Gegenständen zu verarbeiten, in denen der VOC-Anteil höchstens 3 Prozent (% Masse) beträgt; oder\n<item art_21/para_1/lbl_d> ⟦d.⟧ [footnote: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).] zu Gemischen und Gegenständen zu verarbeiten, die nicht auf der Produkte-Positivliste aufgeführt sind. [footnote: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3117).]\n---\n<paragraph art_21/para_1> ⟦1⟧ a … [footnote: Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3049). Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Jan. 20…]"
+  },
+  {
+   "actid": "eli_cc_1997_2972_2972_2972",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_21/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1997/2972_2972_2972/it#art_21_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_21/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 37,
+   "key": "art_21",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "814.018",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_21/para_1> ⟦1⟧  L’UDSC può accordare un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa alle persone che per almeno 25 t di COV all’anno si impegnano: [footnote: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).] \n<item art_21/para_1/lbl_a> ⟦a.⟧ a utilizzarle o trattarle in modo che non possano pervenire nell’ambiente;\n<item art_21/para_1/lbl_b> ⟦b.⟧ a esportarle;\n<item art_21/para_1/lbl_c> ⟦c.⟧ [footnote: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).] a trasformarle in miscele o oggetti nei quali il tenore di COV è al massimo del 3 per cento (% massa); oppure\n<item art_21/para_1/lbl_d> ⟦d.⟧ [footnote: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).] a trasformarle in miscele o oggetti che non figurano nell’elenco dei prodotti. [footnote: Nuovo testo giusta la cifra I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3117).]\n---\n<paragraph art_21/para_1> ⟦1⟧ a … [footnote: Introdotto dalla cifra I dell’O del 4 dic. 2000 (RU 2000 3049). Abrogato dalla cifra I dell’O del 27 giu. 2012, con effetto dal 1° gen. 2013…]"
+  },
+  {
+   "actid": "eli_cc_2002_596",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 3
+    },
+    "fr": {
+     "elements_with_this_eid": 3
+    },
+    "it": {
+     "elements_with_this_eid": 3
+    }
+   },
+   "eid": "lvl_3_a/lvl_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2002/596/de#lvl_3_a_lvl_3",
+   "finding": "the same eId on two elements in the same context: eId 'lvl_3_a/lvl_3' is used by more than one element",
+   "from_or_value": "lvl_3",
+   "item": 38,
+   "key": "lvl_3_a",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "741.437",
+   "to": "",
+   "xml_excerpt_de": "<level lvl_3_a/lvl_3> ⟦3⟧ «a.1Messgeräte» \n<item lvl_3_a/lvl_3/lbl_3a_1_1> ⟦3a.1.1⟧ Für die Messung der Partikelanzahlkonzentration dürfen nur Messmittel verwendet werden, die nach der Verordnung des EJPD vom 19. März 2006 [footnote: SR 941.242] über Abgasmessmittel für Verbrennungsmotoren zugelassen und geeicht sind.\n<item lvl_3_a/lvl_3/lbl_3a_1_2> ⟦3a.1.2⟧ Reparierte Messmittel sind nach der Messmittelverordnung vom 15. Februar 2006 [footnote: SR 941.210] der zuständigen Stelle zur Nacheichung zu übergeben.\n---\n<level lvl_3_a/lvl_3> ⟦3⟧ «a.2Messung der Partikelanzahlkonzentration» \n<item lvl_3_a/lvl_3/lbl_3a_2_1> ⟦3a.2.1⟧ Allgemeine Messbedingungen\n<item lvl_3_a/lvl_3/lbl_3a_2_1_1> ⟦3a.2.1.1⟧ Der Motor muss nach den Angaben des Herstellers gewartet und eingestellt sein und die vom Hersteller angegebene Betriebstemperatur aufweisen.\n<item lvl_3_a/lvl_3/lbl_3a_2_1_2> ⟦3a.2.1.2⟧ Die Messung erfolgt am stehenden Fahrzeug, das Getriebe in Neutralstellung. Es muss handelsüblicher Treibstoff ohne Zusätze verwendet werden.\n<item lvl_3_a/lvl_3/lbl_3a_2_1_3> ⟦3a.2.1.3⟧ Die Auspuffanlage darf weder ein Leck noch eine Vorrichtung aufweisen, das oder die eine Verdünnung der Abgase zur Folge hat. Verfügt ein Fahrzeug über mehrere Auspuffendrohre, so ist an jedem eine Messreihe vorzunehmen. Massgebend ist die M …[cut]\n---\n<level lvl_3_a/lvl_3> ⟦3⟧ «a.3Sollwert» \n<item lvl_3_a/lvl_3/lbl_3a_3_1> ⟦3a.3.1⟧ Das Messresultat darf den Sollwert von 2,5 × 105 Partikel/cm3 (250 000 Partikel/cm3) nicht überschreiten.\n<item lvl_3_a/lvl_3/lbl_3a_3_2> ⟦3a.3.2⟧ Vereinfachtes Verfahren\n<item lvl_3_a/lvl_3/bull_u3> ⟦⟧ Der Sollwert nach Ziffer 3a.3.1 gilt als eingehalten, wenn eine vereinfachte Messung im unteren Leerlauf ohne Last nicht mehr als 1 × 105 Partikel/cm3 (100 000 Partikel/cm3) ergibt."
+  },
+  {
+   "actid": "eli_cc_2002_596",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 3
+    },
+    "fr": {
+     "elements_with_this_eid": 3
+    },
+    "it": {
+     "elements_with_this_eid": 3
+    }
+   },
+   "eid": "lvl_3_a/lvl_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2002/596/it#lvl_3_a_lvl_3",
+   "finding": "the same eId on two elements in the same context: eId 'lvl_3_a/lvl_3' is used by more than one element",
+   "from_or_value": "lvl_3",
+   "item": 39,
+   "key": "lvl_3_a",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "741.437",
+   "to": "",
+   "xml_excerpt_it": "<level lvl_3_a/lvl_3> ⟦3⟧ «a.1Strumenti di misurazione» \n<item lvl_3_a/lvl_3/lbl_3a_1_1> ⟦3a.1.1⟧ Per la misurazione della concentrazione numerica di particelle possono essere usati soltanto strumenti di misurazione ammessi e sottoposti a verificazione conformemente all’ordinanza del DFGP del 19 marzo 2006 [footnote: RS 941.242] sugli strumenti di misurazione dei gas di scarico dei motori a combustione.\n<item lvl_3_a/lvl_3/lbl_3a_1_2> ⟦3a.1.2⟧ Gli strumenti di misurazione riparati devono essere consegnati conformemente all’ordinanza del 15 febbraio 2006 [footnote: RS 941.210] sugli strumenti di misurazione al servizio competente affinché proceda a una verificazione successiva.\n---\n<level lvl_3_a/lvl_3> ⟦3⟧ «a.2Misurazione della concentrazione numerica di particelle» \n<item lvl_3_a/lvl_3/lbl_3a_2_1> ⟦3a.2.1⟧ Condizioni generali di misurazione\n<item lvl_3_a/lvl_3/lbl_3a_2_1_1> ⟦3a.2.1.1⟧ Il motore deve risultare manutenzionato e regolato nonché presentare la temperatura di funzionamento secondo le indicazioni del costruttore.\n<item lvl_3_a/lvl_3/lbl_3a_2_1_2> ⟦3a.2.1.2⟧ La misurazione è effettuata su veicolo fermo, con le marce disinnestate. Deve essere impiegato un carburante ordinario senza additivi.\n<item lvl_3_a/lvl_3/lbl_3a_2_1_3> ⟦3a.2.1.3⟧ L’impianto di scarico non deve avere falle né dispositivi che comportino una diluizione dei gas di scarico. Se un veicolo è munito di più tubi di scappamento, deve essere effettuata una serie di misurazioni a ognuno di essi.  …[cut]\n---\n<level lvl_3_a/lvl_3> ⟦3⟧ «a.3Valore di riferimento» \n<item lvl_3_a/lvl_3/lbl_3a_3_1> ⟦3a.3.1⟧ Il risultato della misurazione non deve superare il valore di riferimento di 2,5 × 105 particelle/cm3 (250 000 particelle/cm3).\n<item lvl_3_a/lvl_3/lbl_3a_3_2> ⟦3a.3.2⟧ Procedura semplificata\n<item lvl_3_a/lvl_3/bull_u3> ⟦⟧ Il valore di riferimento di cui al numero 3a.3.1 è rispettato se da una misurazione semplificata al regime del minimo a vuoto non risultano più di 1 × 105 particelle/cm3 (100 000 particelle/cm3)."
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_6/para_3/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2005/556/fr#art_6_para_3_lbl_b",
+   "finding": "the same eId on two elements in the same context: eId 'art_6/para_3/lbl_b' is used by more than one element",
+   "from_or_value": "lbl_b",
+   "item": 40,
+   "key": "art_6/para_3",
+   "lang": "fr",
+   "same_finding_in_languages": "fr,it",
+   "sr": "748.411",
+   "to": "",
+   "xml_excerpt_fr": "<item art_6/para_3/lbl_b> ⟦b.⟧ le deuxième, signé par l’expéditeur et le transporteur, doit porter la mention «pour le destinataire»;\n---\n<item art_6/para_3/lbl_b> ⟦b.⟧ l’expéditeur peut demander au transporteur l’établissement de récépissés de marchandises distincts en cas d’utilisation de supports électroniques."
+  }
+ ]
+}

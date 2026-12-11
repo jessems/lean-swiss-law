@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b12",
+ "votes": [
+  {
+   "item": 221,
+   "vote": "artefact",
+   "why": "Stub '4–6' covers paragraphs 5 and 6."
+  },
+  {
+   "item": 222,
+   "vote": "artefact",
+   "why": "Stub '4 à 6' covers paragraphs 5 and 6."
+  },
+  {
+   "item": 223,
+   "vote": "artefact",
+   "why": "Stub '4 a 6' covers paragraphs 5 and 6."
+  },
+  {
+   "item": 224,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present as the following designation; the empty num was misread."
+  },
+  {
+   "item": 225,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present as the following designation; the empty num was misread."
+  },
+  {
+   "item": 226,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present as the following designation; the empty num was misread."
+  },
+  {
+   "item": 227,
+   "vote": "real",
+   "why": "Italian paragraphs are 1, 3 and 4; paragraph 2 is absent."
+  },
+  {
+   "item": 228,
+   "vote": "artefact",
+   "why": "Stub '2 und 3' already covers paragraph 3."
+  },
+  {
+   "item": 229,
+   "vote": "artefact",
+   "why": "Stub '2 et 3' already covers paragraph 3."
+  },
+  {
+   "item": 230,
+   "vote": "artefact",
+   "why": "Stub '2 e 3' already covers paragraph 3."
+  },
+  {
+   "item": 231,
+   "vote": "artefact",
+   "why": "Paragraph 2 begins inside paragraph 1, at the glued number 2."
+  },
+  {
+   "item": 232,
+   "vote": "artefact",
+   "why": "Paragraphs 2, 2bis and 2ter are present as table items."
+  },
+  {
+   "item": 233,
+   "vote": "artefact",
+   "why": "Paragraph 4 is present in the table item before paragraph 5."
+  },
+  {
+   "item": 234,
+   "vote": "real",
+   "why": "Italian paragraphs are 1 then 3; paragraph 2 is absent."
+  },
+  {
+   "item": 235,
+   "vote": "artefact",
+   "why": "Paragraph 3 is present in the table item before paragraph 4."
+  },
+  {
+   "item": 236,
+   "vote": "artefact",
+   "why": "Paragraph 2 is glued onto letter d of paragraph 1."
+  },
+  {
+   "item": 237,
+   "vote": "real",
+   "why": "Italian paragraphs run 1, 2, 3, then 43."
+  },
+  {
+   "item": 238,
+   "vote": "real",
+   "why": "Italian paragraphs run 1, 2, 33, 4, jumping from 2 to 33."
+  },
+  {
+   "item": 239,
+   "vote": "artefact",
+   "why": "Stub '2 et 3' already covers paragraph 3."
+  },
+  {
+   "item": 240,
+   "vote": "artefact",
+   "why": "Stub '2 e 3' already covers paragraph 3."
+  }
+ ]
+}

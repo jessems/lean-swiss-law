@@ -1,0 +1,8 @@
+{"seat": "sonnet", "model": "claude-sonnet-5-5", "batch": "r2_b01", "votes": [
+{"item": 327, "vote": "real", "why": "DE art. 104 has paras 1, 3, 4 as elements; para 2 text merged into para 1 without own num."},
+{"item": 328, "vote": "real", "why": "DE art. 35 second paragraph is published with num 22 instead of 2."},
+{"item": 329, "vote": "real", "why": "FR art. 38: paragraph 4 appears only as a [tab] item inside para 3; elements are 1, 2, 3, 5."},
+{"item": 330, "vote": "real", "why": "IT art. 61: paragraph 2 text is fused into item f of para 1; no para 2 element."},
+{"item": 331, "vote": "real", "why": "IT art. 4: paragraph 3 is fused into para 2's text; elements are 1, 2, 4, 5."},
+{"item": 332, "vote": "real", "why": "DE art. 19: paragraph 4 text is fused after para 3's list; no para 4 element."}
+]}

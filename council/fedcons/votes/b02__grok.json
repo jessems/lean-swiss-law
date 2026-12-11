@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b02",
+ "votes": [
+  {
+   "item": 21,
+   "vote": "artefact",
+   "why": "Italian suffixes are 39a–39e; a latin start at ter is not shown."
+  },
+  {
+   "item": 22,
+   "vote": "real",
+   "why": "Letter suffixes of Art. 25 start at 25b; 25a is absent."
+  },
+  {
+   "item": 23,
+   "vote": "real",
+   "why": "French letter suffixes start at 25b and skip 25a."
+  },
+  {
+   "item": 24,
+   "vote": "real",
+   "why": "Italian letter suffixes start at 25b; 25a is not published."
+  },
+  {
+   "item": 25,
+   "vote": "real",
+   "why": "Latin suffixes start at 10ter; the 10bis stub is missing."
+  },
+  {
+   "item": 26,
+   "vote": "real",
+   "why": "French latin suffixes start at 10ter; 10bis is absent."
+  },
+  {
+   "item": 27,
+   "vote": "real",
+   "why": "Italian latin suffixes start at 10ter; 10bis is not published."
+  },
+  {
+   "item": 28,
+   "vote": "real",
+   "why": "Two different French paragraphs both carry eId art_86_k/para_1."
+  },
+  {
+   "item": 29,
+   "vote": "real",
+   "why": "Two different Italian paragraphs both use eId art_56/para_1."
+  },
+  {
+   "item": 30,
+   "vote": "real",
+   "why": "Two different Italian items both use eId art_13/para_3/lbl_a."
+  },
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "Two different Italian items both use eId art_13/para_3/lbl_b."
+  },
+  {
+   "item": 32,
+   "vote": "real",
+   "why": "Two different German items both use eId art_16/para_2/lbl_b."
+  },
+  {
+   "item": 33,
+   "vote": "real",
+   "why": "Two different Italian items both use eId art_40_a_bis/para_1/lbl_a."
+  },
+  {
+   "item": 34,
+   "vote": "real",
+   "why": "Two paragraphs, main text and transitional, share eId art_107/para_2."
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "The old and new German 1bis both use eId art_9/para_1_bis."
+  },
+  {
+   "item": 36,
+   "vote": "real",
+   "why": "The live paragraph and the repealed stub both use eId art_21/para_1."
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "Italian live text and the repealed stub both use eId art_21/para_1."
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "Three German levels a.1, a.2 and a.3 share eId lvl_3_a/lvl_3."
+  },
+  {
+   "item": 39,
+   "vote": "real",
+   "why": "Three Italian levels a.1, a.2 and a.3 share eId lvl_3_a/lvl_3."
+  },
+  {
+   "item": 40,
+   "vote": "real",
+   "why": "Two different French items both use eId art_6/para_3/lbl_b."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b07",
+ "votes": [
+  {
+   "item": 121,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 122,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 123,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 124,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 125,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 126,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 127,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 128,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 129,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 130,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 131,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 132,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 133,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 134,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 135,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 136,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 137,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 138,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 139,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  },
+  {
+   "item": 140,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements (railway regulation annex)."
+  }
+ ]
+}

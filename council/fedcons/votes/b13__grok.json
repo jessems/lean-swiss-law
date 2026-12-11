@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b13",
+ "votes": [
+  {
+   "item": 241,
+   "vote": "real",
+   "why": "German Art. 2 goes from paragraph 1 to 3; 2 is absent."
+  },
+  {
+   "item": 242,
+   "vote": "artefact",
+   "why": "Stub '2. und 3.' is a range, so paragraph 3 is present."
+  },
+  {
+   "item": 243,
+   "vote": "artefact",
+   "why": "Stub '2. et 3.' is a range, so paragraph 3 is present."
+  },
+  {
+   "item": 244,
+   "vote": "artefact",
+   "why": "Stub '2. e 3.' is a range, so paragraph 3 is present."
+  },
+  {
+   "item": 245,
+   "vote": "artefact",
+   "why": "Stub '5 und 6' is a range, so paragraph 6 is present."
+  },
+  {
+   "item": 246,
+   "vote": "artefact",
+   "why": "Stub '5 e 6' is a range, so paragraph 6 is present."
+  },
+  {
+   "item": 247,
+   "vote": "artefact",
+   "why": "Stub '3 et 4' is a range, so paragraph 4 is present."
+  },
+  {
+   "item": 248,
+   "vote": "artefact",
+   "why": "Stub '3 e 4' is a range, so paragraph 4 is present."
+  },
+  {
+   "item": 249,
+   "vote": "legit",
+   "why": "Numbering restarts under the unmarked heading Übergangsbestimmung."
+  },
+  {
+   "item": 250,
+   "vote": "legit",
+   "why": "Numbering restarts under the unmarked transitional heading."
+  },
+  {
+   "item": 251,
+   "vote": "legit",
+   "why": "Numbering restarts under the unmarked heading Disposizione transitoria."
+  },
+  {
+   "item": 252,
+   "vote": "real",
+   "why": "Art. 180b is inline; its paragraphs 1 and 2 sit inside Art. 180a."
+  },
+  {
+   "item": 253,
+   "vote": "real",
+   "why": "Art. 29 is inline; its paragraphs 1 and 2 sit inside Art. 28."
+  },
+  {
+   "item": 254,
+   "vote": "real",
+   "why": "Art. 29 is inline; its paragraphs 1 and 2 sit inside Art. 28."
+  },
+  {
+   "item": 255,
+   "vote": "real",
+   "why": "Art. 29 is inline; its paragraphs 1 and 2 sit inside Art. 28."
+  },
+  {
+   "item": 256,
+   "vote": "real",
+   "why": "German places paragraph 1bis after paragraph 2."
+  },
+  {
+   "item": 257,
+   "vote": "cannot",
+   "why": "Excerpt ends inside paragraph 4, before the reported later 3."
+  },
+  {
+   "item": 258,
+   "vote": "real",
+   "why": "Italian paragraph num is 33, then paragraph 4."
+  },
+  {
+   "item": 259,
+   "vote": "real",
+   "why": "A paragraph numbered 8. precedes paragraphs 1, 2 and 3."
+  },
+  {
+   "item": 260,
+   "vote": "real",
+   "why": "A paragraph numbered 8. precedes paragraphs 1, 2 and 3."
+  }
+ ]
+}

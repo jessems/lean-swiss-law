@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b15",
+ "votes": [
+  {
+   "item": 281,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 282,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 283,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 284,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 285,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 286,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 287,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 288,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 289,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 290,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 291,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 292,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 293,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 294,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 295,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 296,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 297,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 298,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 299,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 300,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b06",
+  "votes": [
+    {"item": 101, "vote": "real", "why": "German XML retains both the old and 2025 amended paragraph '1bis' in Art. 9."},
+    {"item": 102, "vote": "real", "why": "Two <paragraph> elements carry <num>1</num> in XML ('a' of stub 1a sits outside <num>)."},
+    {"item": 103, "vote": "real", "why": "Paragraph 3 is duplicated verbatim twice in Art. 15 of the Italian XML."},
+    {"item": 104, "vote": "real", "why": "Italian XML has <num>2</num> on the fifth paragraph where DE/FR have '2quater'."},
+    {"item": 105, "vote": "real", "why": "Italian XML retains both the amended and old paragraph 2 in Art. 9."},
+    {"item": 106, "vote": "real", "why": "Broken XML merges Art. 29's paragraphs 1–2 directly into <article art_28>."},
+    {"item": 107, "vote": "real", "why": "Broken XML merges Art. 29's paragraphs 1–2 directly into <article art_28>."},
+    {"item": 108, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_III that lack separate XML elements."},
+    {"item": 109, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 110, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 111, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 112, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 113, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 114, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 115, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 116, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 117, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 118, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 119, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_IV that lack separate XML elements."},
+    {"item": 120, "vote": "legit", "why": "Numbering legitimately restarts under '§' sub-headings within art_VI that lack separate XML elements."}
+  ]
+}

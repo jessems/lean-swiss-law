@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b09",
+  "votes": [
+    {"item": 161, "vote": "cannot", "why": "Excerpt cuts off inside item c., so items d. and f. cannot be inspected."},
+    {"item": 162, "vote": "real", "why": "The 12th of 22 items in published Italian XML is mislabeled 'k.' instead of 'l.' before 'm.'."},
+    {"item": 163, "vote": "real", "why": "Published French XML labels the six items a., b., c., d., f., g., skipping e."},
+    {"item": 164, "vote": "real", "why": "The sixth item in published French XML is mislabeled 'd.' instead of 'f.' after 'e.'."},
+    {"item": 165, "vote": "real", "why": "The second item in published Italian XML is mislabeled 'd.' instead of 'b.', preceding 'c.'."},
+    {"item": 166, "vote": "artefact", "why": "Item 2. continues item 1. from list_u1, wrapped in unnumbered continuation block list_u2/bull_u1."},
+    {"item": 167, "vote": "artefact", "why": "Item 2. continues item 1. from list_u1, wrapped in unnumbered continuation block list_u2/bull_u1."},
+    {"item": 168, "vote": "artefact", "why": "Item 2. continues item 1. from list_u1, wrapped in unnumbered continuation block list_u2/bull_u1."},
+    {"item": 169, "vote": "artefact", "why": "Item 2. continues item 1. from list_u1, wrapped in unnumbered continuation block list_u2/bull_u1."},
+    {"item": 170, "vote": "artefact", "why": "Item 2. continues item 1. from list_u1, wrapped in unnumbered continuation block list_u2/bull_u1."},
+    {"item": 171, "vote": "artefact", "why": "Item 2. continues item 1. from list_u1, wrapped in unnumbered continuation block list_u2/bull_u1."},
+    {"item": 172, "vote": "real", "why": "Published French XML merges item a. into the intro without designation 'a.', starting list items at 'b.'."},
+    {"item": 173, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–8. under b.)."},
+    {"item": 174, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (9.–12. under c.)."},
+    {"item": 175, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (13.–15. under d.)."},
+    {"item": 176, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–8. under b.)."},
+    {"item": 177, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (9.–12. under c.)."},
+    {"item": 178, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (13.–15. under d.)."},
+    {"item": 179, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–8. under b.)."},
+    {"item": 180, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (9.–11. under c.)."}
+  ]
+}

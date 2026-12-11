@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b12",
+ "votes": [
+  {
+   "item": 221,
+   "vote": "artefact",
+   "why": "Stub '4–6' covers paragraphs 4 to 6; no skip."
+  },
+  {
+   "item": 222,
+   "vote": "artefact",
+   "why": "Stub '4–6' covers paragraphs 4 to 6; no skip."
+  },
+  {
+   "item": 223,
+   "vote": "artefact",
+   "why": "Stub '4–6' covers paragraphs 4 to 6; no skip."
+  },
+  {
+   "item": 224,
+   "vote": "artefact",
+   "why": "Paragraph 2 present (second num holds 2); program read it as unnumbered."
+  },
+  {
+   "item": 225,
+   "vote": "artefact",
+   "why": "Paragraph 2 present (second num holds 2); program read it as unnumbered."
+  },
+  {
+   "item": 226,
+   "vote": "artefact",
+   "why": "Paragraph 2 present (second num holds 2); program read it as unnumbered."
+  },
+  {
+   "item": 227,
+   "vote": "real",
+   "why": "Italian has paragraphs 1,3,4; no paragraph 2 element though de/fr do."
+  },
+  {
+   "item": 228,
+   "vote": "artefact",
+   "why": "Stub 'und 3' covers paragraphs 2 and 3; no skip."
+  },
+  {
+   "item": 229,
+   "vote": "artefact",
+   "why": "Stub 'und 3' covers paragraphs 2 and 3; no skip."
+  },
+  {
+   "item": 230,
+   "vote": "artefact",
+   "why": "Stub 'und 3' covers paragraphs 2 and 3; no skip."
+  },
+  {
+   "item": 231,
+   "vote": "real",
+   "why": "No paragraph 2 element; '2' sits inline in para 1 text."
+  },
+  {
+   "item": 232,
+   "vote": "real",
+   "why": "Paragraph 2 only as '[tab] 2' item inside para 1; no element."
+  },
+  {
+   "item": 233,
+   "vote": "real",
+   "why": "Paragraph 4 only as '[tab] 4' item inside para 3; no element."
+  },
+  {
+   "item": 234,
+   "vote": "real",
+   "why": "Italian has paragraphs 1 then 3; no paragraph 2 element."
+  },
+  {
+   "item": 235,
+   "vote": "real",
+   "why": "Paragraph 3 only as '[tab] 3' item inside para 2; no element."
+  },
+  {
+   "item": 236,
+   "vote": "real",
+   "why": "No paragraph 2 element; '2' sits inline in para 1 text."
+  },
+  {
+   "item": 237,
+   "vote": "real",
+   "why": "Published paragraph designation 43 follows 3 (typo for 4)."
+  },
+  {
+   "item": 238,
+   "vote": "real",
+   "why": "Published designation 33 sits between 2 and 4 (typo for 3)."
+  },
+  {
+   "item": 239,
+   "vote": "artefact",
+   "why": "Stub 'et 3' covers paragraphs 2 and 3; no skip."
+  },
+  {
+   "item": 240,
+   "vote": "artefact",
+   "why": "Stub 'et 3' covers paragraphs 2 and 3; no skip."
+  }
+ ]
+}

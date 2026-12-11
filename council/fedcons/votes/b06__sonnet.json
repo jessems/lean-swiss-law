@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b06",
+ "votes": [
+  {
+   "item": 101,
+   "vote": "real",
+   "why": "Two paragraphs 1bis (old and new versions) in German article 9."
+  },
+  {
+   "item": 102,
+   "vote": "real",
+   "why": "Paragraph 1 twice: repealed \"1a\" stub has its num read as 1."
+  },
+  {
+   "item": 103,
+   "vote": "real",
+   "why": "Italian paragraph 3 occurs twice, with and without footnote."
+  },
+  {
+   "item": 104,
+   "vote": "real",
+   "why": "Italian paragraphs run 2, 2bis, 2ter, then 2 again (should be 2quater)."
+  },
+  {
+   "item": 105,
+   "vote": "real",
+   "why": "Italian paragraph 2 occurs twice (two versions of same text)."
+  },
+  {
+   "item": 106,
+   "vote": "legit",
+   "why": "Art. 29 swallowed in art_28; its paragraphs 1–2 legitimately restart numbering."
+  },
+  {
+   "item": 107,
+   "vote": "legit",
+   "why": "Art. 29 swallowed in art_28; its paragraphs 1–2 legitimately restart numbering."
+  },
+  {
+   "item": 108,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 109,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 110,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 111,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 112,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 113,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 114,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 115,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 116,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 117,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 118,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 119,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  },
+  {
+   "item": 120,
+   "vote": "legit",
+   "why": "Paragraph numbering restarts under unmarked § sub-headings within the article."
+  }
+ ]
+}

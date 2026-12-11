@@ -1,0 +1,984 @@
+{
+ "batch": "b13",
+ "items": [
+  {
+   "actid": "eli_cc_40_62_63_63",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/40/62_63_63/de#art_2",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_2|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 241,
+   "key": "art_2|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "747.11",
+   "to": "3",
+   "xml_excerpt_de": "<article art_2> ⟦Art. 2⟧ \n<paragraph art_2/para_1> ⟦1⟧  Die kantonalen Aufsichtsbehörden über das Grundbuch üben die Aufsicht über die Führung des Schiffsregisters aus. Die Oberaufsicht steht dem Bundesrate zu.\n<paragraph art_2/para_3> ⟦3⟧  Die Vorschriften über die Aufsicht im Grundbuchwesen finden entsprechende Anwendung."
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    }
+   },
+   "eid": "art_131",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/43/359_375_369/de#art_131",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_131|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 242,
+   "key": "art_131|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "321.0",
+   "to": "4",
+   "xml_excerpt_de": "<article art_131> ⟦Art. 131⟧ [footnote: Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).] \n<paragraph art_131/para_1> ⟦1.⟧ Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.\n<paragraph art_131/para_2> ⟦2.⟧ und 3.  … [footnote: Aufgehoben durch Ziff. I 2 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl…] \n<paragraph art_131/para_4> ⟦4.⟧ Der Dieb wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft, wenn er:\n<item art_131/para_4/lbl_a> ⟦a.⟧ gewerbsmässig stiehlt;\n<item art_131/para_4/lbl_b> ⟦b.⟧ den Diebstahl als Mitglied einer Bande ausführt, die sich zur fortgesetzten Verübung von Raub oder Diebstahl zusammengefunden hat;\n<item art_131/para_4/lbl_c> ⟦c.⟧ zum Zweck des Diebstahls eine Schusswaffe oder eine andere gefährliche Waffe mit sich führt oder eine Explosion verursacht; oder\n<item art_131/para_4/lbl_d> ⟦d.⟧ sonst wie durch die Art, wie er den Diebstahl begeht, seine besondere Gefährlichkeit offenbart. [footnote: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018…] \n<paragraph art_131/para_5> ⟦5.⟧ In leichten Fällen erfolgt disziplinarische Bestrafung."
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    }
+   },
+   "eid": "art_131",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/43/359_375_369/fr#art_131",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_131|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 243,
+   "key": "art_131|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "321.0",
+   "to": "4",
+   "xml_excerpt_fr": "<article art_131> ⟦Art. 131⟧ [footnote: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; …] \n<paragraph art_131/para_1> ⟦1.⟧ Quiconque, pour se procurer ou procurer à un tiers un enrichissement illégitime, soustrait une chose mobilière appartenant à autrui dans le but de se l’approprier est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.\n<paragraph art_131/para_2> ⟦2.⟧ et 3.  Abrogés\n<paragraph art_131/para_4> ⟦4.⟧ Le vol est puni d’une peine privative de liberté de six mois à dix ans:\n<item art_131/para_4/lbl_a> ⟦a.⟧ si son auteur en fait métier;\n<item art_131/para_4/lbl_b> ⟦b.⟧ s’il commet l’acte en qualité d’affilié à une bande formée pour commettre des brigandages ou des vols;\n<item art_131/para_4/lbl_c> ⟦c.⟧ s’il se munit d’une arme à feu ou d’une autre arme dangereuse ou cause une explosion pour commettre le vol, ou\n<item art_131/para_4/lbl_d> ⟦d.⟧ si de toute autre manière la façon d’agir dénote qu’il est particulièrement dangereux.\n<paragraph art_131/para_5> ⟦5.⟧ L’infraction est punie disciplinairement si elle est de peu de gravité."
+  },
+  {
+   "actid": "eli_cc_43_359_375_369",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_131": [
+      [
+       "paragraph 1.",
+       "paragraph 2. (stub)",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    }
+   },
+   "eid": "art_131",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/43/359_375_369/it#art_131",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_131|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 244,
+   "key": "art_131|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "321.0",
+   "to": "4",
+   "xml_excerpt_it": "<article art_131> ⟦Art. 131⟧ [footnote: Nuovo testo giusta la cifra II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290; FF 1991 II 797).] \n<paragraph art_131/para_1> ⟦1.⟧ Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.\n<paragraph art_131/para_2> ⟦2.⟧ e 3. … [footnote: Abrogati dalla cifra I n. 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 234…] \n<paragraph art_131/para_4> ⟦4.⟧ Il colpevole è punito con una pena detentiva da sei mesi a dieci an-ni se:\n<item art_131/para_4/lbl_a> ⟦a.⟧ fa mestiere del furto;\n<item art_131/para_4/lbl_b> ⟦b.⟧ ha perpetrato il furto come associato ad una banda intesa a commettere furti o rapine;\n<item art_131/para_4/lbl_c> ⟦c.⟧ per commettere il furto si è munito di un’arma da fuoco o di un’altra arma pericolosa o ha cagionato un’esplosione; o\n<item art_131/para_4/lbl_d> ⟦d.⟧ per il modo in cui ha perpetrato il furto, si dimostra comunque particolarmente pericoloso. [footnote: Nuovo testo giusta la cifra I n. 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 201…] \n<paragraph art_131/para_5> ⟦5.⟧ Nei casi poco gravi si applica una pena disciplinare."
+  },
+  {
+   "actid": "eli_cc_54_15_15_25",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5 (stub)",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5 (stub)",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5 (stub)",
+       "paragraph 7"
+      ]
+     ]
+    }
+   },
+   "eid": "art_14",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/54/15_15_25/de#art_14",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_14|para' the program read number position 5 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 245,
+   "key": "art_14|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "281.52",
+   "to": "7",
+   "xml_excerpt_de": "<article art_14> ⟦Art. 14⟧ \n<paragraph art_14/para_1> ⟦1⟧  Die Beschwerde ist gegen die Konkursverwaltung und, wenn damit die Weglassung oder zu geringe Belastung beitragspflichtiger Genossenschafter gerügt wird, ausserdem gegen diese zu richten.\n<paragraph art_14/para_2> ⟦2⟧  Wird der Verteilungsmodus angefochten oder die Belastung eines Genossenschafters als ungerechtfertigt oder übersetzt beanstandet, so sind die von der beantragten Änderung betroffenen Genossenschafter durch die Aufsichtsbehörde zum Verfahren beizuladen. Sie erhalten mit der Beiladung die Stellung einer Beschwerdepartei.\n<paragraph art_14/para_3> ⟦3⟧  Wird die Beschwerde nicht als unzulässig zurückgewiesen, so ist dem Beschwerdegegner Gelegenheit zu mündlicher oder schriftlicher Antwort zu geben. Ebenso ist die Erklärung der Weiterziehung eines Beschwerdeentscheides dem Gegner zur Beantwortung zuzustellen.\n<paragraph art_14/para_4> ⟦4⟧  Der Beweis kann mit allen Beweismitteln des kantonalen ordentlichen Zivilprozesses geführt werden.\n<paragraph art_14/para_5> ⟦5⟧ und 6 … [footnote: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996 (AS 1996 2920).] \n<paragraph art_14/para_7> ⟦7⟧  Der Beschwerdeentscheid wirkt im Verteilungsverfahren für und gegen alle Genossenschafter. Der Rückgriffsklage eines im Beschwerdeverfahren nicht als Partei beteiligt gewesenen Genossenschafters kann jedoch seine Rechtskraft nicht entgegengehalten werden."
+  },
+  {
+   "actid": "eli_cc_54_15_15_25",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5 (stub)",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5 (stub)",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5 (stub)",
+       "paragraph 7"
+      ]
+     ]
+    }
+   },
+   "eid": "art_14",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/54/15_15_25/it#art_14",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_14|para' the program read number position 5 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 246,
+   "key": "art_14|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "281.52",
+   "to": "7",
+   "xml_excerpt_it": "<article art_14> ⟦Art. 14⟧ \n<paragraph art_14/para_1> ⟦1⟧  Il reclamo va diretto contro l’amministrazione del fallimento e, in quanto censuri che si è omesso di chiedere il contributo a certi soci o si è imposto loro un contributo troppo esiguo, pure contro questi soci.\n<paragraph art_14/para_2> ⟦2⟧  Se il reclamante impugna il modo di riparto o contesta come ingiustificato od esagerato il contributo a carico d’un socio, l’autorità di vigilanza invita ad intervenire nella procedura anche i soci colpiti dalla modificazione proposta, i quali assumono pertanto veste di controparte.\n<paragraph art_14/para_3> ⟦3⟧  Se il reclamo non è respinto in ordine, la possibilità di rispondere oralmente o per iscritto dev’essere accordata alla controparte. Ad essa va pure intimato per la risposta il ricorso contro la decisione presa sul reclamo.\n<paragraph art_14/para_4> ⟦4⟧  La prova può essere fornita con tutti i mezzi ammessi dalle disposizioni cantonali in materia di procedura civile ordinaria.\n<paragraph art_14/para_5> ⟦5⟧ e 6 … [footnote: Abrogati dal n. I del R del TF del 5 giu. 1996 (RU 1996 2920).] \n<paragraph art_14/para_7> ⟦7⟧  La decisione presa sul reclamo ha valore, nella procedura di riparto, pro e contro tutti i soci. Non può tuttavia essere opposta come cosa giudicata all’azione di regresso promossa da un socio che non ha partecipato alla procedura di reclamo."
+  },
+  {
+   "actid": "eli_cc_VI_142_141_127",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3–4 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/VI/142_141_127/fr#art_7",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_7|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 247,
+   "key": "art_7|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr,it",
+   "sr": "721.313",
+   "to": "5",
+   "xml_excerpt_fr": "<article art_7> ⟦Art. 7⟧ \n<paragraph art_7/para_1> ⟦1⟧  Le gouvernement du canton de Lucerne, de concert avec les autres cantons riverains, établira en son temps un règlement sur l’ouverture et la fermeture des barrages.\n<paragraph art_7/para_2> ⟦2⟧  Si les parties ne peuvent s’entendre à cet égard, le Conseil fédéral décidera sur les points contestés.\n<paragraph art_7/para_3> ⟦3⟧  et 4 … [footnote: Disp. trans. sans objet.] \n<paragraph art_7/para_5> ⟦5⟧  Dans le règlement à établir on aura égard, sans restriction, aux principes suivants:\n<item art_7/para_5/lbl_1> ⟦1.⟧ Le niveau le plus bas actuel sera aussi maintenu à l’avenir. Il est indiqué par la hauteur d’un pieu fixe, qui se trouve placé dans le barrage actuel et dont l’extrémité est munie d’un bouton arrondi;\n<item art_7/para_5/lbl_2> ⟦2.⟧ Lors de la régularisation des barrages à l’issue du lac on prendra pour règle de tenir les niveaux du lac aussi bas que possible. En conséquence, dès le moment où le lac commencera à s’élever au-dessus du point le plus bas fixé, on ouvrira les écluses en proportion de la crue et on déterminera l’écoulement selon le besoin; cela dans des limites telles que par suite des nouvelles dispositions pour l’écoulement de la Reuss, il ne puisse en résulter pour les contrées riveraines sur territoire du canton de Lucerne aucun préjudice plus considérable que celui auquel elles sont exposées dans les conditions actuelles;\n<item art_7/para_5/lbl_3> ⟦3.⟧ Dans le cas où la quantité d’eau, s’écoulant du lac, viendrait à augmenter sensiblement, par suite d’une crue de l’Emme, à tel point qu’un danger soit à prévoir pour les régions inférieures de la Reuss, le gouvernement de Lucerne doit, en conformité de l’opinion émise dans le préavis d’experts du 18 septembre 1858, avoir le droit de restreindre, à l’aide du barrage, l’écoulement du lac dans la mesure nécessaire pendant la durée ordinairement courte des hautes eaux de l’Emme. Cette diminution de l’écoulement ne doit toutefois pas excéder le maximum de 4000 pieds cubes par seconde, ni durer chaque fois au delà de vingt-quatre heures."
+  },
+  {
+   "actid": "eli_cc_VI_142_141_127",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3–4 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/VI/142_141_127/it#art_7",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_7|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 248,
+   "key": "art_7|para",
+   "lang": "it",
+   "same_finding_in_languages": "fr,it",
+   "sr": "721.313",
+   "to": "5",
+   "xml_excerpt_it": "<article art_7> ⟦Art. 7⟧ \n<paragraph art_7/para_1> ⟦1⟧  Relativamente all’aprire e chiudere le cateratte il Cantone di Lucerna, d’accordo cogli altri Cantoni adiacenti al lago, stabilirà a suo tempo un regola mento.\n<paragraph art_7/para_2> ⟦2⟧  Se le parti non possono in questo affare intendersi, il Consiglio federale decide i punti in quistione.\n<paragraph art_7/para_3> ⟦3⟧ e 4 ... [footnote: Disp. trans. prive d’oggetto.] \n<paragraph art_7/para_5> ⟦5⟧  Nel regolamento da stabilirsi si avranno segnatamente in piena considerazione i principî seguenti:\n<item art_7/para_5/lbl_1> ⟦1.⟧ Il più basso livello attuale sarà pure mantenuto per l’avvenire. Esso sarà indicato mediante l’altezza di un palo fisso che si trova collocato nell’argine attuale e la cui estremità è munita di un bottone arrotondato.\n<item art_7/para_5/lbl_2> ⟦2.⟧ Nel regolare il congegno delle cateratte allo sbocco del lago si avrà per norma di tenere i livelli del lago al più basso possibile. Quindi, dal momento che il lago comincerà ad alzarsi sopra il più basso livello fissato, dovrà cominciarsi ad aprire le cateratte in acconcia proporzione, determinando l’emissione dell’acqua secondo il bisogno; ma ciò sempre entro limiti tali che dietro le nuove disposizioni pel decorso della Reuss non ne derivino al Paese inferiormente adiacente nel territorio del Cantone di Lucerna danni maggiori di quelli cui non si trovi nelle condizioni attuali esposto.\n<item art_7/para_5/lbl_3> ⟦3.⟧ Nel caso che la copia d’acqua scaricantesi dal lago venga per un rigonfiamento dell’Emma ad accrescersi a segno da far temere pericolo per le regioni della Reuss inferiori, il Governo di Lucerna, conformemente alla opinione espressa nel preavviso dei periti del 18 settembre 1858, avrà la facoltà, durante il tempo ordinariamente non lungo della piena dell’Emma, di ristringere col mezzo delle chiuse l’emissario del lago in quella misura che si richiede. Questa restrizione però non potrà oltrepassare il maximum di 4 000 piedi cubi per secondo, nè mai durare per oltre a 24 ore."
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_107",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1985/2_621_625_589_fga/de#art_107",
+   "finding": "paragraph order breaks: in the sequence 'art_107|para' the program read number position 5 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 249,
+   "key": "art_107|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.214",
+   "to": "1",
+   "xml_excerpt_de": "<article art_107> ⟦Art. 107⟧ «Aufgaben» \n<paragraph art_107/para_1> ⟦1⟧  Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeindegesetz. [footnote: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art…] \n<paragraph art_107/para_2> ⟦2⟧  Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde, wie sie sich aus der Verfassung und dem Organisationsstatut ergeben.\n<paragraph art_107/para_3> ⟦3⟧  Die Ortsbürgergemeinden erfüllen die Aufgaben, die ihnen im Ausscheidungsdekret übertragen sind.\n<paragraph art_107/para_4> ⟦4⟧  Die Aufgaben der Korporationsbürgergemeinden richten sich nach dem Recht der Korporationen.\n<paragraph art_107/para_5> ⟦5⟧  Im Rahmen der Verfassung können die verschiedenen Gemeinden vertragliche Vereinbarungen über die Aufgabenteilung treffen. Solche Verträge bedürfen der Genehmigung des Regierungsrats, sofern es sich nicht um gleichartige Gemeinden handelt. [footnote: Zweiter Satz angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl …] Übergangsbestimmung\n<paragraph art_107/para_1> ⟦1⟧  Zweckgebundenes Vermögen ist jener Gemeinde zu übertragen, die die entsprechende Aufgabe inskünftig zu erfüllen hat. Die entsprechenden Verträge sind spätestens fünf Jahre nach dem Inkrafttreten der Verfassung abzuschliessen. Nach Ablauf dieser Frist kann der Regierungsrat Ersatzvornahmen treffen.\n<paragraph art_107/para_2> ⟦2⟧  Die bisherigen Ausscheidungsdekrete werden als vertragliche Vereinbarungen nach Artikel 107 Absatz 4 anerkannt."
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_107",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1985/2_621_625_589_fga/fr#art_107",
+   "finding": "paragraph order breaks: in the sequence 'art_107|para' the program read number position 5 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 250,
+   "key": "art_107|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.214",
+   "to": "1",
+   "xml_excerpt_fr": "<article art_107> ⟦Art. 107⟧ «Tâches» \n<paragraph art_107/para_1> ⟦1⟧  Les tâches des communes municipales sont régies par la loi sur les communes. [footnote: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. …] \n<paragraph art_107/para_2> ⟦2⟧  Les paroisses accomplissent les tâches ecclésiastiques d’une commune telles qu’elles résultent de la constitution cantonale et de la constitution ecclésiastique.\n<paragraph art_107/para_3> ⟦3⟧  Les communes bourgeoises se chargent des tâches qui leur sont déléguées par le décret de classification.\n<paragraph art_107/para_4> ⟦4⟧  Les tâches des communes corporatives sont déterminées par le droit des corporations.\n<paragraph art_107/para_5> ⟦5⟧  Dans les limites de la constitution, les différentes communes ont la faculté de conclure des conventions relatives à la répartition des tâches. Ces conventions requièrent l’approbation du Conseil d’État si elles sont conclues entre des communes de différents types. [footnote: Phrase acceptée en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 39…] Disposition transitoire à l’art. 107\n<paragraph art_107/para_1> ⟦1⟧  Tout patrimoine à affectation spéciale doit être transféré à la commune qui, à l’avenir, accomplira les tâches correspondantes. Les conventions en la matière doivent être conclues au plus tard cinq années après l’entrée en vigueur de la constitution. Après l’écoulement de ce délai, le Conseil d’État peut lui-même prendre les mesures de substitution appropriées.\n<paragraph art_107/para_2> ⟦2⟧  Les décrets de classification existants valent comme conventions au sens de l’art. 107, al. 4."
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_107",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1985/2_621_625_589_fga/it#art_107",
+   "finding": "paragraph order breaks: in the sequence 'art_107|para' the program read number position 5 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 251,
+   "key": "art_107|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.214",
+   "to": "1",
+   "xml_excerpt_it": "<article art_107> ⟦Art. 107⟧ «Compiti» \n<paragraph art_107/para_1> ⟦1⟧  I compiti dei Comuni politici sono retti dalla legge comunale. [footnote: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).] \n<paragraph art_107/para_2> ⟦2⟧  Le parrocchie adempiono i compiti ecclesiastici comunali quali risultano dalla presente Costituzione e dallo Statuto ecclesiastico.\n<paragraph art_107/para_3> ⟦3⟧  I Comuni patriziali adempiono i compiti delegati loro dal decreto istitutivo.\n<paragraph art_107/para_4> ⟦4⟧  I compiti dei Comuni corporativi sono retti dal diritto delle corporazioni.\n<paragraph art_107/para_5> ⟦5⟧  Nei limiti fissati dalla presente Costituzione, i diversi Comuni possono concludere accordi contrattuali relativi alla ripartizione dei compiti. Tali contratti richiedono l’approvazione del Consiglio di Stato, sempre che non si tratti di Comuni dello stesso tipo. [footnote: Per. accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 …] Disposizione transitoria\n<paragraph art_107/para_1> ⟦1⟧  Qualsivoglia patrimonio a destinazione vincolata dev’essere trasferito al Comune che in futuro sarà chiamato ad adempiere il compito corrispondente. I relativi contratti devono essere conclusi il più tardi cinque anni dopo l’entrata in vigore della presente Costituzione. Trascorso infruttuosamente questo termine, il Consiglio di Stato può prendere misure sostitutive.\n<paragraph art_107/para_2> ⟦2⟧  I decreti istitutivi esistenti sono riconosciuti come accordi contrattuali ai sensi dell’articolo 107 capoverso 5."
+  },
+  {
+   "actid": "eli_cc_1988_1776_1776_1776",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_180_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_180_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_180_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_180_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1988/1776_1776_1776/it#art_180_a",
+   "finding": "paragraph order breaks: in the sequence 'art_180_a|para' the program read number position 3 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 252,
+   "key": "art_180_a|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "291",
+   "to": "1",
+   "xml_excerpt_it": "<article art_180_a> ⟦Art. 180a⟧ [footnote: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).] \n<paragraph art_180_a/para_1> ⟦1⟧  Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusa, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui l’instante è venuto a conoscenza del motivo di ricusa o avrebbe potuto venirne a conoscenza usando la dovuta attenzione. \n<paragraph art_180_a/para_2> ⟦2⟧  Entro 30 giorni dal deposito dell’istanza di ricusa, l’instante può chiedere la ricusa al giudice. Questi decide definitivamente.\n<paragraph art_180_a/para_3> ⟦3⟧  Salvo diversa pattuizione delle parti, durante la procedura di ricusa il tribunale arbitrale può continuare il procedimento fino e compresa la pronuncia del lodo, senza escludere l’arbitro ricusato.Art. 180b [footnote: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).] \n<paragraph art_180_a/para_1> ⟦1⟧  Ciascun arbitro può essere destituito per accordo tra le parti.\n<paragraph art_180_a/para_2> ⟦2⟧  Se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, una parte può, salvo diversa pattuizione, chiederne la destituzione al giudice con istanza scritta e motivata. Il giudice decide definitivamente."
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_28",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2006/14_fga/de#art_28",
+   "finding": "paragraph order breaks: in the sequence 'art_28|para' the program read number position 3 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 253,
+   "key": "art_28|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.211",
+   "to": "1",
+   "xml_excerpt_de": "<article art_28> ⟦Art. 28⟧ \n<paragraph art_28/para_1> ⟦1⟧  Eine Initiative ist gültig, wenn sie:\n<item art_28/para_1/lbl_a> ⟦a.⟧ die Einheit der Materie wahrt;\n<item art_28/para_1/lbl_b> ⟦b.⟧ nicht gegen übergeordnetes Recht verstösst;\n<item art_28/para_1/lbl_c> ⟦c.⟧ nicht offensichtlich undurchführbar ist.\n<paragraph art_28/para_2> ⟦2⟧  Der Kantonsrat erklärt eine Volksinitiative, welche diese Voraussetzungen nicht erfüllt, für ungültig. Er kann sie aber auch für teilweise gültig erklären oder aufteilen.\n<paragraph art_28/para_3> ⟦3⟧  Der Kantonsrat entscheidet mit einer Mehrheit von zwei Dritteln der anwesenden Mitglieder.Art. 29\n<paragraph art_28/para_1> ⟦1⟧  Die Volksabstimmung über eine Initiative findet innert 30 Monaten nach Einreichung statt.\n<paragraph art_28/para_2> ⟦2⟧  Beschliesst der Kantonsrat bei einer Initiative in der Form der allgemeinen Anregung, keine ausformulierte Vorlage ausarbeiten zu lassen, so findet die Volksabstimmung innert 18 Monaten nach Einreichung der Initiative statt."
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_28",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2006/14_fga/fr#art_28",
+   "finding": "paragraph order breaks: in the sequence 'art_28|para' the program read number position 3 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 254,
+   "key": "art_28|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.211",
+   "to": "1",
+   "xml_excerpt_fr": "<article art_28> ⟦Art. 28⟧ \n<paragraph art_28/para_1> ⟦1⟧  Une initiative est validée si:\n<item art_28/para_1/lbl_a> ⟦a.⟧ elle respecte le principe de l’unité de la matière;\n<item art_28/para_1/lbl_b> ⟦b.⟧ elle n’est pas contraire au droit supérieur;\n<item art_28/para_1/lbl_c> ⟦c.⟧ elle n’est pas manifestement inexécutable.\n<paragraph art_28/para_2> ⟦2⟧  Le Grand Conseil invalide les initiatives populaires qui ne satisfont pas à ces conditions. Il peut aussi ne les invalider que partiellement ou les dissocier.\n<paragraph art_28/para_3> ⟦3⟧  Le Grand Conseil décide à une majorité de deux tiers de ses membres présents.Art. 29\n<paragraph art_28/para_1> ⟦1⟧  Une initiative populaire doit être soumise au vote du peuple dans les 30 mois qui suivent son dépôt.\n<paragraph art_28/para_2> ⟦2⟧  Si, dans le cas d’une initiative conçue en termes généraux, le Grand Conseil décide de ne pas faire préparer de projet rédigé, la votation populaire doit avoir lieu dans les 18 mois qui suivent le dépôt de l’initiative."
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_28": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_28",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2006/14_fga/it#art_28",
+   "finding": "paragraph order breaks: in the sequence 'art_28|para' the program read number position 3 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 255,
+   "key": "art_28|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.211",
+   "to": "1",
+   "xml_excerpt_it": "<article art_28> ⟦Art. 28⟧ \n<paragraph art_28/para_1> ⟦1⟧  Un’iniziativa è valida se:\n<item art_28/para_1/lbl_a> ⟦a.⟧ rispetta il principio dell’unità della materia;\n<item art_28/para_1/lbl_b> ⟦b.⟧ non è contraria al diritto superiore;\n<item art_28/para_1/lbl_c> ⟦c.⟧ non è manifestamente inattuabile.\n<paragraph art_28/para_2> ⟦2⟧  Il Gran Consiglio dichiara non valide le iniziative popolari che non soddisfano tali condizioni. Può però anche dichiararle non valide soltanto in parte o scinderle.\n<paragraph art_28/para_3> ⟦3⟧  Il Gran Consiglio decide a maggioranza dei due terzi dei membri presenti.Art. 29\n<paragraph art_28/para_1> ⟦1⟧  Un’iniziativa popolare dev’essere sottoposta al voto del Popolo nei 30 mesi dopo il deposito.\n<paragraph art_28/para_2> ⟦2⟧  Se l’iniziativa è in forma di proposta generica e il Gran Consiglio decide di non far preparare un progetto elaborato, la votazione popolare deve avvenire nei 18 mesi dopo il deposito dell’iniziativa."
+  },
+  {
+   "actid": "eli_cc_2012_393",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_5": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 1bis"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_5": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_5": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_5",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2012/393/de#art_5",
+   "finding": "paragraph order breaks: in the sequence 'art_5|para' the program read number position 2 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 256,
+   "key": "art_5|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "946.32",
+   "to": "1",
+   "xml_excerpt_de": "<article art_5> ⟦Art. 5⟧ «Pflichten» \n<paragraph art_5/para_1> ⟦1⟧  Wer einen Ursprungsnachweis beantragt, ausfertigt oder den Auftrag dazu gibt, muss:\n<item art_5/para_1/lbl_a> ⟦a.⟧ über die notwendigen Angaben verfügen und deren Richtigkeit nachweisen können; und\n<item art_5/para_1/lbl_b> ⟦b.⟧ [footnote: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 713).] Belege zu den Angaben auf Ursprungsnachweisen während dreier Jahre aufbewahren; vorbehalten bleiben längere Aufbewahrungsfristen nach den rechtlichen Grundlagen nach Artikel 1.\n<paragraph art_5/para_2> ⟦2⟧  Wer einen Ursprungsnachweis beantragt, ausfertigt oder den Auftrag dazu gibt und nachträglich feststellt, dass der Ursprungsnachweis zu Unrecht ausgestellt worden ist, muss dies dem Bundesamt für Zoll und Grenzsicherheit (BAZG) [footnote: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf …] melden.\n<paragraph art_5/para_1_bis> ⟦1bis⟧  Die Aufbewahrungsfristen für Belege zu den Angaben auf Ursprungsnachweisen gelten auch für Belege zu den Angaben auf Lieferantenerklärungen nach Artikel 4 Buchstabe f. [footnote: Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 713).]"
+  },
+  {
+   "actid": "eli_cc_2013_765",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_71_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_71_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 3."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_71_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_71_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2013/765/fr#art_71_a",
+   "finding": "paragraph order breaks: in the sequence 'art_71_a|para' the program read number position 4 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 257,
+   "key": "art_71_a|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "910.13",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_71_a> ⟦Art. 71a⟧ «Contribution pour le non-recours aux herbicides dans les grandes cultures et les cultures spéciales» \n<paragraph art_71_a/para_1> ⟦1⟧  La contribution pour le non-recours aux herbicides dans les grandes cultures et les cultures spéciales est versée par hectare et échelonnée pour les cultures principales suivantes: \n<item art_71_a/para_1/lbl_a> ⟦a.⟧ le colza, les pommes de terre et les légumes de conserve de plein champ;\n<item art_71_a/para_1/lbl_b> ⟦b.⟧ les cultures spéciales sans le tabac et les racines de chicorée; \n<item art_71_a/para_1/lbl_c> ⟦c.⟧ les cultures principales des autres terres ouvertes.\n<paragraph art_71_a/para_2> ⟦2⟧  Aucune contribution visée à l’al. 1 n’est versée pour:\n<item art_71_a/para_2/lbl_a> ⟦a.⟧ [footnote: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024 (Contribution à la biodiversité régionale et à la qualité du paysage), en vigueur depui…] les surfaces de promotion de la biodiversité selon l’art. 55, à l’exception des surfaces viticoles présentant une biodiversité naturelle;\n<item art_71_a/para_2/lbl_b> ⟦b.⟧ les bandes semées pour organismes utiles dans les terres ouvertes selon l’art. 71b, al. 1, let. a;\n<item art_71_a/para_2/lbl_c> ⟦c.⟧ la culture de champignons;\n<item art_71_a/para_2/lbl_d> ⟦d.⟧ les surfaces cultivées toute l’année sous abri.\n<paragraph art_71_a/para_3> ⟦3⟧  Sur toute la surface, aucun herbicide ne doit être utilisé, selon les modalités suivantes: \n<item art_71_a/para_3/lbl_a> ⟦a.⟧ concernant les cultures principales visées à l’al. 1, let. a et c:\n<item art_71_a/para_3/lbl_a/lbl_1> ⟦1.⟧ sur l’ensemble des surfaces de l’exploitation affectées à la culture principale annoncée, et\n<item art_71_a/para_3/lbl_a/lbl_2> ⟦2.⟧ entre la récolte de la culture principale précédente et la récolte de la culture donnant droit à des contributions;\n<item art_71_a/para_3/lbl_b> ⟦b.⟧ concernant les cultures spéciales visées à l’al. 1, let. b, comme suit:\n<item art_71_a/para_3/lbl_b/lbl_1> ⟦1.⟧ concernant les cultures pérennes: sur la surface cultivée pendant quatre années consécutives,\n<item art_71_a/para_3/lbl_b/lbl_2> ⟦2.⟧ concernant les cultures maraîchères annuelles de plein champ, les cultures annuelles de petits fruits et les cultures annuelles de plantes aromatiques et médicinales: sur la surface cultivée pendant une année.\n<paragraph art_71_a/para_4> ⟦4⟧  L’utilisation d’herbicides est …[cut]"
+  },
+  {
+   "actid": "eli_cc_2020_520",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 33",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2020/520/it#art_7",
+   "finding": "paragraph order breaks: in the sequence 'art_7|para' the program read number position 33 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "33",
+   "item": 258,
+   "key": "art_7|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "510.211.3",
+   "to": "4",
+   "xml_excerpt_it": "<article art_7> ⟦Art. 7⟧ «Idoneità medico-aeronautica dei piloti collaudatori» \n<paragraph art_7/para_1> ⟦1⟧  Possono eseguire voli soltanto i piloti collaudatori dichiarati idonei al volo dall’Istituto di medicina aeronautica (IMA). L’idoneità al volo è verificata dall’IMA periodicamente, tuttavia almeno una volta l’anno, in conformità alle regolamentazioni civili e militari riconosciute.\n<paragraph art_7/para_2> ⟦2⟧  L’IMA ordina la sospensione temporanea per motivi medici dei piloti collaudatori i cui risultati dell’esame medico-aeronautico sono temporaneamente incompatibili con l’impiego nel servizio di volo.\n<paragraph art_7/para_33> ⟦33⟧ Se il pilota collaudatore deve essere sospeso definitivamente dal servizio di volo per motivi medici, l’IMA presenta una proposta in tal senso ad armasuisse.\n<paragraph art_7/para_4> ⟦4⟧  Se la decisione medico-aeronautica è impugnata dal pilota collaudatore, il capo dell’armamento la sottopone al DDPS unitamente al suo parere. Il DDPS decide previa consultazione di un gruppo di medici specialisti presieduto dal medico in capo dell’esercito."
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_34_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_34_a": [
+      [
+       "paragraph 8.",
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_34_a": [
+      [
+       "paragraph 8.",
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_34_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/fr#art_34_a",
+   "finding": "paragraph order breaks: in the sequence 'art_34_a|para' the program read number position 8 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "8",
+   "item": 259,
+   "key": "art_34_a|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr,it",
+   "sr": "941.311",
+   "to": "1",
+   "xml_excerpt_fr": "<article art_34_a> ⟦Art. 34a⟧ [footnote: Introduit par l’annexe ch. 4 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).] \n<paragraph art_34_a/para_8> ⟦8.⟧ Traitement des données dans le cadre de la surveillance du négoce de métaux précieux bancaires \n<paragraph art_34_a/para_1> ⟦1⟧  Le bureau central traite des données, y compris des données personnelles, dans le cadre de la surveillance qu’il exerce en vertu de l’art. 12, let. bter, LBA [footnote: RS 955.0] et de l’art. 42ter de la loi.\n<paragraph art_34_a/para_2> ⟦2⟧  Ces données sont traitées aux fins suivantes:\n<item art_34_a/para_2/lbl_a> ⟦a.⟧ l’audit des assujettis;\n<item art_34_a/para_2/lbl_b> ⟦b.⟧ la surveillance;\n<item art_34_a/para_2/lbl_c> ⟦c.⟧ la conduite d’une procédure;\n<item art_34_a/para_2/lbl_d> ⟦d.⟧ l’évaluation des garanties de respect des obligations découlant de la LBA;\n<item art_34_a/para_2/lbl_e> ⟦e.⟧ l’assistance administrative et l’entraide judiciaire nationales et internationales.\n<paragraph art_34_a/para_3> ⟦3⟧  Le bureau central tient un registre des assujettis."
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_34_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_34_a": [
+      [
+       "paragraph 8.",
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_34_a": [
+      [
+       "paragraph 8.",
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_34_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/it#art_34_a",
+   "finding": "paragraph order breaks: in the sequence 'art_34_a|para' the program read number position 8 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "8",
+   "item": 260,
+   "key": "art_34_a|para",
+   "lang": "it",
+   "same_finding_in_languages": "fr,it",
+   "sr": "941.311",
+   "to": "1",
+   "xml_excerpt_it": "<article art_34_a> ⟦Art. 34a⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_34_a/para_8> ⟦8.⟧ Trattamento di dati nell’ambito della vigilanza sul commercio di metalli preziosi bancari\n<paragraph art_34_a/para_1> ⟦1⟧  L’Ufficio centrale tratta dati, compresi i dati personali, nell’ambito della vigilanza ai sensi dell’articolo 12 lettera bter LRD [footnote: RS 955.0] e dell’articolo 42ter della legge.\n<paragraph art_34_a/para_2> ⟦2⟧  Questi dati sono trattati per gli scopi seguenti:\n<item art_34_a/para_2/lbl_a> ⟦a.⟧ controllo degli assoggettati alla vigilanza;\n<item art_34_a/para_2/lbl_b> ⟦b.⟧ esercizio della vigilanza;\n<item art_34_a/para_2/lbl_c> ⟦c.⟧ conduzione di un procedimento;\n<item art_34_a/para_2/lbl_d> ⟦d.⟧ verifica della garanzia dell’osservanza degli obblighi derivanti dalla LRD;\n<item art_34_a/para_2/lbl_e> ⟦e.⟧ assistenza amministrativa e giudiziaria nazionale e internazionale.\n<paragraph art_34_a/para_3> ⟦3⟧  L’Ufficio centrale tiene un elenco degli assoggettati alla vigilanza."
+  }
+ ]
+}

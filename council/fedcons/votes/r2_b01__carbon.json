@@ -1,0 +1,37 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "r2_b01",
+  "votes": [
+    {
+      "item": 327,
+      "vote": "real",
+      "why": "Paragraph 2 is merged into para_1 without number or element; published XML jumps 1 to 3."
+    },
+    {
+      "item": 328,
+      "vote": "real",
+      "why": "Published German XML has typo <num>22</num> (art_35/para_22) instead of 2, jumping from 1 to 22."
+    },
+    {
+      "item": 329,
+      "vote": "real",
+      "why": "Paragraph 4 is mis-encoded as item lbl_tab inside para_3; published <paragraph> elements skip 3 to 5."
+    },
+    {
+      "item": 330,
+      "vote": "real",
+      "why": "Paragraph 2 is fused as plain text into para_1/lbl_f; published <paragraph> elements skip 1 to 3."
+    },
+    {
+      "item": 331,
+      "vote": "real",
+      "why": "Paragraph 3 is fused as plain text inside para_2; published <paragraph> elements skip 2 to 4."
+    },
+    {
+      "item": 332,
+      "vote": "real",
+      "why": "Paragraph 4 is fused unnumbered into para_3/lbl_b; published <paragraph> elements skip 3 to 5."
+    }
+  ]
+}

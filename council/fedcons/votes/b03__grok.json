@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b03",
+ "votes": [
+  {
+   "item": 41,
+   "vote": "real",
+   "why": "Art. 28 and the swallowed Art. 29 both use eId art_28/para_2."
+  },
+  {
+   "item": 42,
+   "vote": "real",
+   "why": "Two different German items both use eId art_112/para_2/lbl_a."
+  },
+  {
+   "item": 43,
+   "vote": "real",
+   "why": "Two different German items both use eId art_112/para_2/lbl_b."
+  },
+  {
+   "item": 44,
+   "vote": "real",
+   "why": "Italian sections numbered 4 and 5 are both given eId sec_5."
+  },
+  {
+   "item": 45,
+   "vote": "real",
+   "why": "Two different French items both use eId art_4/para_1/lbl_a."
+  },
+  {
+   "item": 46,
+   "vote": "real",
+   "why": "Two different French items both use eId art_4/para_1/lbl_c."
+  },
+  {
+   "item": 47,
+   "vote": "real",
+   "why": "Live Art. 72g and the repealed septies–undecies stub share eId art_72_g."
+  },
+  {
+   "item": 48,
+   "vote": "real",
+   "why": "Two different German items both use eId art_7/para_3/lbl_a."
+  },
+  {
+   "item": 49,
+   "vote": "real",
+   "why": "Two different German items both use eId art_7/para_3/lbl_b."
+  },
+  {
+   "item": 50,
+   "vote": "real",
+   "why": "The level numbered II also carries eId chap_VI_a/lvl_I."
+  },
+  {
+   "item": 51,
+   "vote": "real",
+   "why": "Two French levels with different headings share eId chap_8/lvl_II/lvl_2."
+  },
+  {
+   "item": 52,
+   "vote": "real",
+   "why": "Several French levels numbered 1 share eId chap_8/lvl_VI/lvl_1."
+  },
+  {
+   "item": 53,
+   "vote": "real",
+   "why": "Several Italian levels numbered 1 share eId chap_8/lvl_VII/lvl_1."
+  },
+  {
+   "item": 54,
+   "vote": "real",
+   "why": "Several Italian levels numbered 2 share eId chap_8/lvl_VII/lvl_2."
+  },
+  {
+   "item": 55,
+   "vote": "real",
+   "why": "Further Italian levels numbered 2 also share eId chap_8/lvl_VII/lvl_2."
+  },
+  {
+   "item": 56,
+   "vote": "real",
+   "why": "Two Italian levels numbered 3 share eId chap_8/lvl_VII/lvl_3."
+  },
+  {
+   "item": 57,
+   "vote": "real",
+   "why": "Separate § provisions numbered 1 share eId art_III/para_1."
+  },
+  {
+   "item": 58,
+   "vote": "real",
+   "why": "Separate § provisions numbered 2 share eId art_III/para_2."
+  },
+  {
+   "item": 59,
+   "vote": "real",
+   "why": "Separate defect lists numbered 1 share eId art_IV/para_1."
+  },
+  {
+   "item": 60,
+   "vote": "real",
+   "why": "Separate provisions numbered 2 share eId art_IV/para_2."
+  }
+ ]
+}

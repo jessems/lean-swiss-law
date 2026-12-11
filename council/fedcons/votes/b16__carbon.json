@@ -1,0 +1,107 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b16",
+  "votes": [
+    {
+      "item": 301,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. VI."
+    },
+    {
+      "item": 302,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. VI."
+    },
+    {
+      "item": 303,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. V."
+    },
+    {
+      "item": 304,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. V."
+    },
+    {
+      "item": 305,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. V."
+    },
+    {
+      "item": 306,
+      "vote": "artefact",
+      "why": "Paragraph 5 continues Art. 219's numbering after paragraphs 1–4; scoping to subdiv_u4 created a false start."
+    },
+    {
+      "item": 307,
+      "vote": "artefact",
+      "why": "Paragraph 5 continues Art. 219's numbering after paragraphs 1–4; scoping to subdiv_u4 created a false start."
+    },
+    {
+      "item": 308,
+      "vote": "artefact",
+      "why": "Paragraph 5 continues Art. 219's numbering after paragraphs 1–4; scoping to subdiv_u4 created a false start."
+    },
+    {
+      "item": 309,
+      "vote": "real",
+      "why": "First paragraph genuinely lacks designation 1 while second paragraph is numbered 2 in French XML."
+    },
+    {
+      "item": 310,
+      "vote": "artefact",
+      "why": "Designation 1 is present in the child lbl_tab element after [tab], outside paragraph <num>."
+    },
+    {
+      "item": 311,
+      "vote": "real",
+      "why": "First paragraph genuinely lacks designation 1 while second paragraph is numbered 2 in Italian XML."
+    },
+    {
+      "item": 312,
+      "vote": "artefact",
+      "why": "Designations 1–2 are present in the repealed range stub '1.–2.' in para_u1 outside <num>."
+    },
+    {
+      "item": 313,
+      "vote": "artefact",
+      "why": "Designation 1 is present in the child lbl_tab element after [tab], outside paragraph <num>."
+    },
+    {
+      "item": 314,
+      "vote": "artefact",
+      "why": "Designation 1 is present in the child lbl_tab element after [tab], outside paragraph <num>."
+    },
+    {
+      "item": 315,
+      "vote": "artefact",
+      "why": "Designation 1 is present in the child lbl_tab element after [tab], outside paragraph <num>."
+    },
+    {
+      "item": 316,
+      "vote": "artefact",
+      "why": "Paragraph 1 is represented as an unnumbered stub '...' in subdiv_u2 before Art. 12 paragraph 2."
+    },
+    {
+      "item": 317,
+      "vote": "artefact",
+      "why": "Designation 1 is present in the child lbl_tab element after [tab], outside paragraph <num>."
+    },
+    {
+      "item": 318,
+      "vote": "artefact",
+      "why": "Designation 1 is present at the start of para_u1 text outside <num>."
+    },
+    {
+      "item": 319,
+      "vote": "artefact",
+      "why": "Designation 1 is present in the child lbl_tab element after [tab], outside paragraph <num>."
+    },
+    {
+      "item": 320,
+      "vote": "artefact",
+      "why": "Designation 1 is present in the child lbl_tab element after [tab], outside paragraph <num>."
+    }
+  ]
+}

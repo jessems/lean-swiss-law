@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b06",
+ "votes": [
+  {
+   "item": 101,
+   "vote": "real",
+   "why": "The old and new German paragraph 1bis are both published."
+  },
+  {
+   "item": 102,
+   "vote": "real",
+   "why": "The live paragraph 1 and the repealed stub are both numbered 1."
+  },
+  {
+   "item": 103,
+   "vote": "real",
+   "why": "Italian Art. 15 publishes two paragraphs both numbered 3."
+  },
+  {
+   "item": 104,
+   "vote": "real",
+   "why": "Italian Art. 2 numbers two paragraphs 2 and has no 2quater."
+  },
+  {
+   "item": 105,
+   "vote": "real",
+   "why": "The old and new Italian paragraph 2 are both published."
+  },
+  {
+   "item": 106,
+   "vote": "legit",
+   "why": "Numbering restarts after inline Art. 29, which is not its own article."
+  },
+  {
+   "item": 107,
+   "vote": "legit",
+   "why": "Numbering restarts after the inline Art. 29 heading."
+  },
+  {
+   "item": 108,
+   "vote": "legit",
+   "why": "Paragraph 1 restarts under each §, and those § are not separate elements."
+  },
+  {
+   "item": 109,
+   "vote": "legit",
+   "why": "Paragraph 1 restarts under each § inside Art. IV, not one continuous list."
+  },
+  {
+   "item": 110,
+   "vote": "legit",
+   "why": "Paragraph 2 restarts under each § heading left inline in the text."
+  },
+  {
+   "item": 111,
+   "vote": "legit",
+   "why": "Paragraph 2 restarts under later § headings that are not separate elements."
+  },
+  {
+   "item": 112,
+   "vote": "legit",
+   "why": "Paragraph 3 restarts under each §, which the markup did not split out."
+  },
+  {
+   "item": 113,
+   "vote": "legit",
+   "why": "Paragraph 3 restarts under later § headings left in the running text."
+  },
+  {
+   "item": 114,
+   "vote": "legit",
+   "why": "Paragraph 3 restarts again under further unmarked § headings."
+  },
+  {
+   "item": 115,
+   "vote": "legit",
+   "why": "Paragraph 4 restarts under each § rather than continuing one list."
+  },
+  {
+   "item": 116,
+   "vote": "legit",
+   "why": "Paragraph 4 restarts under later § headings that are not elements."
+  },
+  {
+   "item": 117,
+   "vote": "legit",
+   "why": "Paragraph 5 restarts under each § inside the flattened article."
+  },
+  {
+   "item": 118,
+   "vote": "legit",
+   "why": "Paragraph 5 restarts under later § headings left inline."
+  },
+  {
+   "item": 119,
+   "vote": "legit",
+   "why": "Paragraph 8 restarts under a later §, not as one list."
+  },
+  {
+   "item": 120,
+   "vote": "legit",
+   "why": "Paragraph 1 restarts under each § of Art. VI, unmarked as elements."
+  }
+ ]
+}

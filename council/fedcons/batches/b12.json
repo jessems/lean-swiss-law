@@ -1,0 +1,939 @@
+{
+ "batch": "b12",
+ "items": [
+  {
+   "actid": "eli_cc_2009_850",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2009/850/de#art_10",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_10|para' the program read number position 4 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 221,
+   "key": "art_10|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "172.220.115",
+   "to": "7",
+   "xml_excerpt_de": "<article art_10> ⟦Art. 10⟧ «Entschädigungsansprüche» \n<paragraph art_10/para_1> ⟦1⟧  Hat PUBLICA das Arbeitsverhältnis gekündigt, ohne dass die betroffene Person daran ein Verschulden trifft, so erhält diese eine Entschädigung wenn:\n<item art_10/para_1/lbl_a> ⟦a.⟧ das Arbeitsverhältnis mindestens 15 Jahre gedauert hat; oder\n<item art_10/para_1/lbl_b> ⟦b.⟧ die Person das 51. Altersjahr vollendet hat.\n<paragraph art_10/para_2> ⟦2⟧  Die Auflösung des Arbeitsverhältnisses gilt als verschuldet, wenn:\n<item art_10/para_2/lbl_a> ⟦a.⟧ es durch PUBLICA aus einem Grund nach Artikel 10 Absätze 3 Buchstaben a–d oder 4 BPG aufgelöst wird; oder\n<item art_10/para_2/lbl_b> ⟦b.⟧ die Mitarbeiterin oder der Mitarbeiter zumutbare andere Arbeit bei PUBLICA oder einem anderen Arbeitgeber nach Artikel 3 BPG ablehnt. [footnote: Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom 11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit…] \n<paragraph art_10/para_3> ⟦3⟧  Die Entschädigung nach Absatz 1 kann auch bei Beendigung des Arbeitsverhältnisses im gegenseitigen Einvernehmen ausgerichtet werden.\n<paragraph art_10/para_4> ⟦4⟧ –6 … [footnote: Aufgehoben durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom 11. April 2013, vom BR genehmigt am 13. Sept. 2013 und mit Wirkung…] \n<paragraph art_10/para_7> ⟦7⟧  Personen, die innerhalb eines Jahres nach der Auflösung des Arbeitsverhältnisses bei einem Arbeitgeber nach Artikel 3 BPG angestellt werden, müssen die Entschädigung entsprechend der in dieses Jahr fallenden Anzahl Anstellungsmonate beim neuen Arbeitgeber anteilsmässig zurückerstatten.\n<paragraph art_10/para_8> ⟦8⟧  Die Absätze 1 und 7 finden keine Anwendung für Angestellte, die der Kaderlohnverordnung vom 19. Dezember 2003 [footnote: SR 172.220.12] unterstehen."
+  },
+  {
+   "actid": "eli_cc_2009_850",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2009/850/fr#art_10",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_10|para' the program read number position 4 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 222,
+   "key": "art_10|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "172.220.115",
+   "to": "7",
+   "xml_excerpt_fr": "<article art_10> ⟦Art. 10⟧ «Droit à une indemnité» \n<paragraph art_10/para_1> ⟦1⟧  Lorsque PUBLICA résilie les rapports de travail sans qu’il y ait faute de l’employé, ce dernier reçoit une indemnité:\n<item art_10/para_1/lbl_a> ⟦a.⟧ si les rapports de travail ont duré au moins 15 ans, ou\n<item art_10/para_1/lbl_b> ⟦b.⟧ s’il est âgé d’au moins 51 ans.\n<paragraph art_10/para_2> ⟦2⟧  La résiliation des rapports de travail est considérée comme due à une faute de l’employé:\n<item art_10/para_2/lbl_a> ⟦a.⟧ lorsque PUBLICA les résilie pour l’un des motifs cités à l’art. 10, al. 3, let. a à d, ou 4, LPers; ou\n<item art_10/para_2/lbl_b> ⟦b.⟧ lorsque l’employé refuse un autre travail pouvant raisonnablement être exigé de lui chez PUBLICA ou chez un autre employeur au sens de l’art. 3 LPers. [footnote: Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du 11 avr. 2013, approuvé par le CF le 13 sept. 2013, en vigueur depu…] \n<paragraph art_10/para_3> ⟦3⟧  L’indemnité prévue à l’al. 1 peut aussi être versée lorsqu’il est mis fin aux rapports de travail d’un commun accord.\n<paragraph art_10/para_4> ⟦4⟧ à 6 … [footnote: Abrogés par le ch. I du R de la Commission de la caisse PUBLICA du 11 avr. 2013, approuvé par le CF le 13 sept. 2013, avec effet au 1er oct.…] \n<paragraph art_10/para_7> ⟦7⟧  Les personnes qui sont engagées auprès d’un employeur au sens de l’art. 3 LPers dans l’année qui suit la résiliation des rapports de travail doivent rembourser l’indemnité qu’elles ont perçue au prorata du nombre de mois de travail déjà effectués au cours de cette année auprès du nouvel employeur.\n<paragraph art_10/para_8> ⟦8⟧  Les al. 1 et 7 ne s’appliquent pas aux employés soumis à l’ordonnance du 19 décembre 2003 sur les salaires des cadres [footnote: RS 172.220.12] ."
+  },
+  {
+   "actid": "eli_cc_2009_850",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4 (stub)",
+       "paragraph 7",
+       "paragraph 8"
+      ]
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2009/850/it#art_10",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_10|para' the program read number position 4 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 223,
+   "key": "art_10|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "172.220.115",
+   "to": "7",
+   "xml_excerpt_it": "<article art_10> ⟦Art. 10⟧ «Diritto a un’indennità» \n<paragraph art_10/para_1> ⟦1⟧  Qualora PUBLICA disdica il rapporto di lavoro senza colpa della persona interessata, quest’ultima ha diritto a un’indennità se:\n<item art_10/para_1/lbl_a> ⟦a.⟧ il rapporto di lavoro è durato almeno 15 anni; oppure\n<item art_10/para_1/lbl_b> ⟦b.⟧ ha raggiunto l’età di 51 anni.\n<paragraph art_10/para_2> ⟦2⟧  La risoluzione del rapporto di lavoro è considerata come dovuta a una colpa della persona impiegata se:\n<item art_10/para_2/lbl_a> ⟦a.⟧ PUBLICA risolve il rapporto per uno dei motivi menzionati nell’articolo 10 capoversi 3 lettere a–d o 4 LPers; oppure\n<item art_10/para_2/lbl_b> ⟦b.⟧ il collaboratore rifiuta di svolgere, presso PUBLICA o un datore di lavoro secondo l’articolo 3 LPers, un altro lavoro ragionevolmente esigibile. [footnote: Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013, approvato dal CF il 13 set. 2013, in vigore dal 1°…] \n<paragraph art_10/para_3> ⟦3⟧  L’indennità di cui al capoverso 1 può essere versata anche in caso di cessazione di comune accordo del rapporto di lavoro.\n<paragraph art_10/para_4> ⟦4⟧  a 6 ... [footnote: Abrogati dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013, approvato dal CF il 13 set. 2013, con effetto dal 1° ott. 2…] \n<paragraph art_10/para_7> ⟦7⟧  Le persone che sono assunte da uno dei datori di lavoro giusta l’articolo 3 LPers entro un anno dalla risoluzione del rapporto di lavoro, devono restituire l’indennità in proporzione del numero di mesi di assunzione nell’anno in questione presso il nuovo datore di lavoro.\n<paragraph art_10/para_8> ⟦8⟧  I capoversi 1 e 7 non sono applicabili agli impiegati che sottostanno all’ordinanza del 19 dicembre 2003 [footnote: RS 172.220.12] sulla retribuzione dei quadri."
+  },
+  {
+   "actid": "eli_cc_2010_826",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_12",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2010/826/de#art_12",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_12|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 224,
+   "key": "art_12|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "173.713.162",
+   "to": "3",
+   "xml_excerpt_de": "<article art_12> ⟦Art. 12⟧ «Honorar» \n<paragraph art_12/para_1> ⟦1⟧  Das Honorar wird nach dem notwendigen und ausgewiesenen Zeitaufwand der Anwältin oder des Anwalts für die Verteidigung bemessen. Der Stundenansatz beträgt mindestens 200 und höchstens 300 Franken.\n<paragraph art_12/para_ 2> ⟦⟧ ⟦2⟧  Reicht die Anwältin oder der Anwalt die Kostennote nicht bis zum Abschluss der Parteiverhandlungen oder innerhalb der von der Verfahrensleitung angesetzten Frist oder, im Verfahren vor der Beschwerdekammer, spätestens mit der einzigen oder letzten Eingabe ein, so setzt das Gericht das Honorar nach Ermessen fest.\n<paragraph art_12/para_3> ⟦3⟧  Reisezeit wird zum halben Stundenansatz gemäss Absatz 1 entschädigt; Wartezeit wird voll entschädigt. [footnote: Eingefügt durch Ziff. I der V des BStGer vom 29. Juli 2025, in Kraft seit 1. Jan. 2026 (AS 2025 500).]"
+  },
+  {
+   "actid": "eli_cc_2010_826",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_12",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2010/826/fr#art_12",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_12|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 225,
+   "key": "art_12|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "173.713.162",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_12> ⟦Art. 12⟧ «Honoraires» \n<paragraph art_12/para_1> ⟦1⟧  Les honoraires sont fixés en fonction du temps effectivement consacré à la cause et nécessaire à la défense de la partie représentée. Le tarif horaire est de 200 francs au minimum et de 300 francs au maximum. \n<paragraph art_12/para_ 2> ⟦⟧ ⟦2⟧  Lorsque l’avocat ne fait pas parvenir le décompte de ses prestations avant la clôture des débats ou dans le délai fixé par la direction de la procédure, ou encore, dans la procédure devant la Cour des plaintes, avec son unique ou sa dernière écriture, le montant des honoraires est fixé selon l’appréciation de la cour.\n<paragraph art_12/para_3> ⟦3⟧  Le temps de déplacement est indemnisé à hauteur de la moitié du tarif horaire fixé à l’al. 1, le temps d’attente est indemnisé intégralement. [footnote: Introduit par le ch. I de l’O du TPF du 29 juil. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 500).]"
+  },
+  {
+   "actid": "eli_cc_2010_826",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_12",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2010/826/it#art_12",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_12|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 226,
+   "key": "art_12|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "173.713.162",
+   "to": "3",
+   "xml_excerpt_it": "<article art_12> ⟦Art. 12⟧ «Onorari» \n<paragraph art_12/para_1> ⟦1⟧  L’onorario è fissato secondo il tempo, comprovato e necessario, impiegato dall’avvocato per la causa e necessario alla difesa della parte rappresentata. L’indennità oraria ammonta almeno a 200 e al massimo a 300 franchi. \n<paragraph art_12/para_ 2> ⟦⟧ ⟦2⟧  Se l’avvocato non presenta alcuna nota delle spese entro la conclusione dell’udienza finale o entro un termine fissato da chi dirige il procedimento oppure, nelle procedure davanti alla Corte dei reclami penali, al più tardi al momento dell’inoltro dell’unica o ultima memoria, il giudice fissa l’onorario secondo libero apprezzamento.\n<paragraph art_12/para_3> ⟦3⟧  Il tempo di viaggio è compensato alla metà dell’indennità oraria in conformità al capoverso 1; il tempo di attesa è compensato per intero. [footnote: Introdotto dalla cifra I dall’O del TPF del 29 lug. 2025, in vigore dal 1° gen. 2026 (RU 2025 500).]"
+  },
+  {
+   "actid": "eli_cc_2011_364",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_21": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_21": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_21": [
+      [
+       "paragraph 1",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_21",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2011/364/it#art_21",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_21|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 227,
+   "key": "art_21|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "812.121.6",
+   "to": "3",
+   "xml_excerpt_it": "<article art_21> ⟦Art. 21⟧ «Autorizzazione del paziente» \n<paragraph art_21/para_1> ⟦1⟧  L’UFSP rilascia a un paziente un’autorizzazione per seguire una cura basata sulla prescrizione di diacetilmorfina (autorizzazione del paziente ) se: \n<item art_21/para_1/lbl_a> ⟦a.⟧ sono adempiti i criteri di ammissione di cui all’articolo 10; \n<item art_21/para_1/lbl_b> ⟦b.⟧ la direzione medica ha presentato la domanda di ammissione a una cura basata sulla prescrizione di diacetilmorfina e di rilascio di un’autorizzazione del paziente conformemente al capoverso 2;\n<item art_21/para_1/lbl_c> ⟦c.⟧ l’autorità cantonale competente secondo l’articolo 3e capoverso 1 LStup non ha sollevato obiezioni; e\n<item art_21/para_1/lbl_d> ⟦d.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).] la cura basata sulla prescrizione di diacetilmorfina è prescritta presso un’istituzione titolare di un’autorizzazione secondo l’articolo 16 capoverso 1.\n<paragraph art_21/para_3> ⟦3⟧ In caso di autorizzazione di una consegna secondo l’articolo 13 capoverso 5 o di annuncio di delega a un’istituzione esterna appropriata secondo l’articolo 14a capoverso 2, l’UFSP può adeguare l’autorizzazione del paziente e prevedere oneri e condizioni adattati. [footnote: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).] \n<paragraph art_21/para_4> ⟦4⟧  L’autorizzazione è valida al massimo cinque anni. Può essere rinnovata su richiesta se i presupposti per il rilascio sono adempiti. [footnote: Introdotto dal n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).]"
+  },
+  {
+   "actid": "eli_cc_2011_577",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_16",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2011/577/de#art_16",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_16|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 228,
+   "key": "art_16|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "741.71",
+   "to": "4",
+   "xml_excerpt_de": "<article art_16> ⟦Art. 16⟧ «Strafverfolgung durch die Kantone» \n<paragraph art_16/para_1> ⟦1⟧  Die Kantone verfolgen Übertretungen, die sie in ihrem Zuständigkeitsbereich feststellen (Art. 11 Abs. 1 Bst. b). [footnote: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Aug. 2023 (AS 2023 337; BBl 2019 5889).] \n<paragraph art_16/para_2> ⟦2⟧  und 3 … [footnote: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl …] \n<paragraph art_16/para_4> ⟦4⟧  Der Bussenertrag fällt den Kantonen zu."
+  },
+  {
+   "actid": "eli_cc_2011_577",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_16",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2011/577/fr#art_16",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_16|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 229,
+   "key": "art_16|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "741.71",
+   "to": "4",
+   "xml_excerpt_fr": "<article art_16> ⟦Art. 16⟧ «Poursuite pénale par les cantons» \n<paragraph art_16/para_1> ⟦1⟧  Les cantons poursuivent les contraventions qui relèvent de leur compétence (art. 11, al. 1, let. b). [footnote: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020, en vigueur depuis le 1er août 2023 (RO 2023 337; FF 2019 5609).] \n<paragraph art_16/para_2> ⟦2⟧  et 3 … [footnote: Abrogés par l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015…] \n<paragraph art_16/para_4> ⟦4⟧  Le produit des amendes revient aux cantons."
+  },
+  {
+   "actid": "eli_cc_2011_577",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_16": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_16",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2011/577/it#art_16",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_16|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 230,
+   "key": "art_16|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "741.71",
+   "to": "4",
+   "xml_excerpt_it": "<article art_16> ⟦Art. 16⟧ «Perseguimento penale da parte dei Cantoni» \n<paragraph art_16/para_1> ⟦1⟧  I Cantoni perseguono le contravvenzioni che rientrano nella loro sfera di competenza (art. 11 cpv. 1 lett. b). [footnote: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° ago. 2023 (RU 2023 337; FF 2019 4847).] \n<paragraph art_16/para_2> ⟦2⟧  e 3 ... [footnote: Abrogati dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015…] \n<paragraph art_16/para_4> ⟦4⟧  Il provento delle multe è devoluto ai Cantoni."
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_66": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_66": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_66": [
+      [
+       "paragraph 1",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_66",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2015/854/it#art_66",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_66|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 231,
+   "key": "art_66|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "958.11",
+   "to": "3",
+   "xml_excerpt_it": "<article art_66> ⟦Art. 66⟧ «Principi di compensazione e regolamento» (art. 82 LInFi)\n<paragraph art_66/para_1> ⟦1⟧  Il sistema di pagamento garantisce una compensazione e un regolamento corretti e conformi alla legge delle obbligazioni di pagamento.2 Esso stabilisce il momento a partire dal quale:\n<item art_66/para_1/lbl_a> ⟦a.⟧ un ordine di pagamento non può più essere modificato o revocato;\n<item art_66/para_1/lbl_b> ⟦b.⟧ un pagamento è regolato.\n<paragraph art_66/para_3> ⟦3⟧  I sistemi di pagamento che utilizzano un’infrastruttura di regolamento comune fissano momenti identici per:\n<item art_66/para_3/lbl_a> ⟦a.⟧ l’immissione degli ordini di pagamento nel sistema dell’infrastruttura di regolamento comune; \n<item art_66/para_3/lbl_b> ⟦b.⟧ l’irrevocabilità degli ordini di pagamento.\n<paragraph art_66/para_4> ⟦4⟧  Il sistema di pagamento regola i pagamenti per quanto possibile in tempo reale, ma al più tardi alla fine del giorno di valuta."
+  },
+  {
+   "actid": "eli_cc_2018_31",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 2bis",
+       "paragraph 2ter",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 2bis",
+       "paragraph 2ter",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2018/31/it#art_10",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_10|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 232,
+   "key": "art_10|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "780.1",
+   "to": "3",
+   "xml_excerpt_it": "<article art_10> ⟦Art. 10⟧ «Diritto di consultare gli atti e diritto d’accesso ai dati» \n<paragraph art_10/para_1> ⟦1⟧  Per quanto concerne i dati raccolti nell’ambito di un procedimento penale o per l’esecuzione di una domanda di assistenza giudiziaria:\n<item art_10/para_1/lbl_a> ⟦a.⟧ il diritto di consultare gli atti e il diritto di essere informati sui dati nell’ambito di un procedimento pendente sono retti dal diritto di procedura applicabile;\n<item art_10/para_1/lbl_b> ⟦b.⟧ [footnote: Nuovo testo giusta l’all. 1 n. II 66 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5…] il diritto d’accesso ai dati dopo la chiusura del procedimento è retto dalla legge federale del 25 settembre 2020 [footnote: RS 235.1] sulla protezione dei dati (LPD) se l’autorità incaricata della domanda di assistenza giudiziaria è un’autorità federale o dal diritto cantonale se è un’autorità cantonale.\n<item art_10/para_1/lbl_tab> ⟦[tab]⟧ 2 Il diritto d’accesso ai dati raccolti nell’ambito della ricerca di persone scomparse o di condannati è retto dalla LPD se l’autorità incaricata della ricerca è un’autorità federale o dal diritto cantonale se è un’autorità cantonale. L’articolo 279 CPP [footnote: RS 312.0] è applicabile per analogia.\n<item art_10/para_1/lbl_tab> ⟦[tab]⟧ 2bis Il diritto d’accesso ai dati raccolti nell’ambito dell’esecuzione della LAIn [footnote: RS 121] è retto dalla LAIn. [footnote: Vedi art. 46 n. 1.] \n<item art_10/para_1/lbl_tab> ⟦[tab]⟧ 2ter Il diritto d’accesso ai dati raccolti nell’ambito di localizzazioni tramite telefonia mobile ai sensi dell’articolo 23q capoverso 3 LMSI [footnote: RS 120] è retto dalla LPD se l’autorità incaricata della sorveglianza è un’autorità federale o dal diritto cantonale se è un’autorità cantonale. [footnote: Introdotto dal n. I 13 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565…] \n<paragraph art_10/para_3> ⟦3⟧  La persona interessata dalla sorveglianza può far valere i suoi diritti presso l’autorità investita del procedimento o, se nessuna autorità ne è più investita, presso l’ultima che ne è stata investita. Il Servizio non è competente per accordare l’accesso ai dati.\n<paragraph art_10/para_4> ⟦4⟧  Il Consiglio federale stabilisce le modalità della garanzia di questi diritti. In particolare, garantisce i d …[cut]"
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2018/615/de#art_7",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_7|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 233,
+   "key": "art_7|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "831.201.74",
+   "to": "5",
+   "xml_excerpt_de": "<article art_7> ⟦Art. 7⟧ «Voraussetzungen für die Teilnahme von Leistungserbringern» \n<paragraph art_7/para_1> ⟦1⟧  Die intensive Frühintervention darf nur von Leistungserbringern durchgeführt werden, die vom BSV anerkannt sind.\n<paragraph art_7/para_2> ⟦2⟧  Der Leistungserbringer stellt beim BSV ein Gesuch um Anerkennung.\n<paragraph art_7/para_3> ⟦3⟧  Die Anerkennung wird erteilt, wenn der Leistungserbringer eine Methode zur intensiven Frühintervention anbietet, die:\n<item art_7/para_3/lbl_a> ⟦a.⟧ wissenschaftlich anerkannt ist;\n<item art_7/para_3/lbl_b> ⟦b.⟧ einen verhaltenstherapeutischen oder einen entwicklungsorientierten Ansatz oder eine Kombination dieser beiden Ansätze verfolgt;\n<item art_7/para_3/lbl_c> ⟦c.⟧ die Bereiche Kognition, Kommunikation und Sprache, soziale Interaktion und emotionale Entwicklung umfasst;\n<item art_7/para_3/lbl_d> ⟦d.⟧ [footnote: Fassung gemäss Ziff. I der V des BSV vom 20. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 623).] eine Intensität von durchschnittlich mindestens 15 Wochenstunden hat, wobei die Intensität während einer Verlängerung nach Artikel 4 Absatz 2 weniger gross sein kann;\n<item art_7/para_3/lbl_dbis> ⟦dbis.⟧ [footnote: Eingefügt durch Ziff. I der V des BSV vom 20. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 623).] auf eine Therapiedauer von zwei Jahren ausgerichtet ist;\n<item art_7/para_3/lbl_e> ⟦e.⟧ die Inhaberinnen und Inhaber der elterlichen Sorge einbezieht; und\n<item art_7/para_3/lbl_f> ⟦f.⟧ von einem interdisziplinär zusammengesetzten Team durchgeführt wird.\n<item art_7/para_3/lbl_tab> ⟦[tab]⟧ 4 Der Leistungserbringer muss zudem folgende Voraussetzungen erfüllen:\n<item art_7/para_3/lbl_a> ⟦a.⟧ Er muss an eine öffentlich-rechtliche Institution angegliedert sein.\n<item art_7/para_3/lbl_b> ⟦b.⟧ [footnote: Fassung gemäss Ziff. I der V des BSV vom 20. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 623).] Er muss entweder durch eine Fachärztin oder einen Facharzt für Kinder- und Jugendpsychiatrie und -psychotherapie, eine Fachärztin oder einen Facharzt für Kinder- und Jugendmedizin mit Schwerpunkt Neuropädiatrie oder eine Fachärztin oder einen Facharzt für Kinder- und Jugendmedizin mit Schwerpunkt Entwicklungspädiatrie geführt werden oder die vom Leistungserbringer durchgeführten medizinischen Massnahmen müssen durch eine solche Fachärztin oder einen solchen Facharzt begleitet werden.\n<item art_7/para_3 …[cut]"
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_14",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2018/615/it#art_14",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_14|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 234,
+   "key": "art_14|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "831.201.74",
+   "to": "3",
+   "xml_excerpt_it": "<article art_14> ⟦Art. 14⟧ «Prestazioni accessorie» \n<paragraph art_14/para_1> ⟦1⟧  L’AI rimborsa ai detentori dell’autorità parentale le spese di viaggio se il fornitore di prestazioni non mette a disposizione un servizio di trasporto collettivo, nonché le spese per vitto e alloggio fuori casa. Si applica l’articolo 90 capoversi 2–5 OAI.\n<paragraph art_14/para_3> ⟦3⟧  L’AI rimborsa ai fornitori di prestazioni le spese per la redazione dei rapporti richiesti e per il rilevamento di ulteriori dati per il modello di risultato in base alla struttura tariffale TARMED per le prestazioni mediche e in base alle tariffe delle pertinenti convenzioni tariffali per le prestazioni fornite da ergoterapisti, fisioterapisti e psicoterapeuti."
+  },
+  {
+   "actid": "eli_cc_2018_682",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_78": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_78": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_78": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_78",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2018/682/de#art_78",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_78|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 235,
+   "key": "art_78|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "916.20",
+   "to": "4",
+   "xml_excerpt_de": "<article art_78> ⟦Art. 78⟧ «Kontrolle der Zulassung» \n<paragraph art_78/para_1> ⟦1⟧  Der EPSD kontrolliert jährlich, ob der Betrieb die Voraussetzungen für die Zulassung für die Ausstellung von Pflanzenpässen noch erfüllt.\n<paragraph art_78/para_2> ⟦2⟧  Er kann die Kontrollfrequenz verringern, wenn:\n<item art_78/para_2/lbl_a> ⟦a.⟧ ein anerkannter Risikomanagementplan vorliegt; oder\n<item art_78/para_2/lbl_b> ⟦b.⟧ er das vom Betrieb ausgehende phytosanitäre Risiko für gering hält.\n<item art_78/para_2/lbl_tab> ⟦[tab]⟧ 3 Er kann die Kontrollfrequenz erhöhen, wenn er das vom Betrieb ausgehende phytosanitäre Risiko für hoch hält.\n<paragraph art_78/para_4> ⟦4⟧  Die Kontrollen werden mittels Inspektionen, Probenahmen und Tests vorgenommen.\n<paragraph art_78/para_5> ⟦5⟧  Der EPSD widerruft die Zulassung oder knüpft ihre Beibehaltung an Auflagen, wenn der Betrieb:\n<item art_78/para_5/lbl_a> ⟦a.⟧ die Voraussetzungen für die Zulassung für die Ausstellung von Pflanzenpässen nicht mehr erfüllt;\n<item art_78/para_5/lbl_b> ⟦b.⟧ seine Pflichten (Art. 80–82) nicht mehr erfüllt; oder\n<item art_78/para_5/lbl_c> ⟦c.⟧ die vom EPSD angeordneten Massnahmen nicht ergreift."
+  },
+  {
+   "actid": "eli_cc_2019_759",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_86": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_86": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_86": [
+      [
+       "paragraph 1",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_86",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2019/759/it#art_86",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_86|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 236,
+   "key": "art_86|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "950.11",
+   "to": "3",
+   "xml_excerpt_it": "<article art_86> ⟦Art. 86⟧ «Strumenti finanziari» (art. 59 cpv. 1 LSerFi)\n<paragraph art_86/para_1> ⟦1⟧  Oltre ai valori mobiliari di cui all’articolo 59 capoverso 1 LSerFi sono equiparabili ai valori mobiliari sotto forma di azioni:\n<item art_86/para_1/lbl_a> ⟦a.⟧ le obbligazioni convertibili in relazione a titoli di partecipazione se le obbligazioni convertibili e i titoli di partecipazione sono emessi dal medesimo emittente o dal medesimo gruppo imprenditoriale;\n<item art_86/para_1/lbl_b> ⟦b.⟧ i diritti di opzione e i diritti preferenziali di sottoscrizione negoziabili che sono assegnati agli azionisti esistenti nell’ambito di un aumento di capitale o tramite l’emissione di obbligazioni convertibili;\n<item art_86/para_1/lbl_c> ⟦c.⟧ le opzioni di collaboratori su titoli di partecipazione del datore di lavoro o di un’impresa ad esso legata;\n<item art_86/para_1/lbl_d> ⟦d.⟧ le distribuzioni di dividendi sotto forma di diritti su azioni.2 Sono considerati titoli di credito aventi carattere di derivati i derivati e i titoli di credito il cui profilo di profitti e perdite è strutturato come quello di un derivato secondo l’articolo 2 lettera c LInFi [footnote: RS 958.1] .\n<paragraph art_86/para_3> ⟦3⟧  Sono considerati titoli di credito non aventi carattere di derivati segnatamente:\n<item art_86/para_3/lbl_a> ⟦a.⟧ le obbligazioni di prestito con tassi di interesse basati sui tassi di riferimento;\n<item art_86/para_3/lbl_b> ⟦b.⟧ le obbligazioni di prestito che offrono protezione dall’inflazione; \n<item art_86/para_3/lbl_c> ⟦c.⟧ le obbligazioni di prestito con diritto di rimborso o di acquisto anticipato;\n<item art_86/para_3/lbl_d> ⟦d.⟧ le obbligazioni zero-coupon."
+  },
+  {
+   "actid": "eli_cc_2020_520",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_6": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_6": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_6": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 43"
+      ]
+     ]
+    }
+   },
+   "eid": "art_6",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2020/520/it#art_6",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_6|para' the program read number position 3 followed by 43 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 237,
+   "key": "art_6|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "510.211.3",
+   "to": "43",
+   "xml_excerpt_it": "<article art_6> ⟦Art. 6⟧ «Istruzione, perfezionamento ed allenamento degli ingegneri addetti alle prove in volo» \n<paragraph art_6/para_1> ⟦1⟧  L’istruzione degli ingegneri addetti alle prove in volo dopo la loro assunzione comprende:\n<item art_6/para_1/lbl_a> ⟦a.⟧ il lavoro pratico sotto la direzione di un ingegnere addetto alle prove in volo o di un pilota collaudatore dotato della necessaria esperienza;\n<item art_6/para_1/lbl_b> ⟦b.⟧ la frequentazione di un corso annuale presso una scuola statale estera per piloti collaudatori con il conseguimento del livello di competenza 1 dell’AESA quale ingegnere capo addetto alle prove in volo; in via eccezionale, il capo dell’armamento può ordinare un’altra istruzione equivalente.\n<paragraph art_6/para_2> ⟦2⟧  La conclusione dell’istruzione con successo costituisce la condizione per la continuazione del rapporto di lavoro.\n<paragraph art_6/para_3> ⟦3⟧  Il perfezionamento e l’allenamento degli ingegneri addetti alle prove in volo comprendono:\n<item art_6/para_3/lbl_a> ⟦a.⟧ il perfezionamento teorico conforme alle esigenze militari e civili per la padronanza delle tecnologie più recenti;\n<item art_6/para_3/lbl_b> ⟦b.⟧ l’allenamento nel servizio di volo sufficiente per l’adempimento dei compiti assegnati.\n<paragraph art_6/para_43> ⟦43⟧  L’istruzione, il perfezionamento e l’allenamento degli ingegneri addetti alle prove in volo sono stabiliti dal capopilota collaudatore."
+  },
+  {
+   "actid": "eli_cc_2020_520",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_7": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 33",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2020/520/it#art_7",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_7|para' the program read number position 2 followed by 33 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 238,
+   "key": "art_7|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "510.211.3",
+   "to": "33",
+   "xml_excerpt_it": "<article art_7> ⟦Art. 7⟧ «Idoneità medico-aeronautica dei piloti collaudatori» \n<paragraph art_7/para_1> ⟦1⟧  Possono eseguire voli soltanto i piloti collaudatori dichiarati idonei al volo dall’Istituto di medicina aeronautica (IMA). L’idoneità al volo è verificata dall’IMA periodicamente, tuttavia almeno una volta l’anno, in conformità alle regolamentazioni civili e militari riconosciute.\n<paragraph art_7/para_2> ⟦2⟧  L’IMA ordina la sospensione temporanea per motivi medici dei piloti collaudatori i cui risultati dell’esame medico-aeronautico sono temporaneamente incompatibili con l’impiego nel servizio di volo.\n<paragraph art_7/para_33> ⟦33⟧ Se il pilota collaudatore deve essere sospeso definitivamente dal servizio di volo per motivi medici, l’IMA presenta una proposta in tal senso ad armasuisse.\n<paragraph art_7/para_4> ⟦4⟧  Se la decisione medico-aeronautica è impugnata dal pilota collaudatore, il capo dell’armamento la sottopone al DDPS unitamente al suo parere. Il DDPS decide previa consultazione di un gruppo di medici specialisti presieduto dal medico in capo dell’esercito."
+  },
+  {
+   "actid": "eli_cc_25_524_573_523",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 3 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/25/524_573_523/fr#art_4",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_4|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 239,
+   "key": "art_4|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr,it",
+   "sr": "354.1",
+   "to": "4",
+   "xml_excerpt_fr": "<article art_4> ⟦§ 4⟧ \n<paragraph art_4/para_1> ⟦1⟧  L’expédition des transports de police est opérée par les administrations de chemins de fer sans paiement préalable de taxes, sur la base d’une légitimation [footnote: Nouvelle dénomination selon les chap. 2 (Transports de police) et 4 (Indigents) du tarif 630 des entreprises suisses de transport, du 1er no…] ; le compte est présenté ensuite aux autorités cantonales de police.\n<paragraph art_4/para_2> ⟦2⟧ et 3 … [footnote: Sans objet.] \n<paragraph art_4/para_4> ⟦4⟧  Les offices de police sont seuls compétents pour délivrer les bons de transport. [footnote: Sont actuellement compétents pour délivrer les légitimations, dont font partie les bons de transport, les offices qui y sont autorisés par l…]"
+  },
+  {
+   "actid": "eli_cc_25_524_573_523",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 3 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/25/524_573_523/it#art_4",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_4|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 240,
+   "key": "art_4|para",
+   "lang": "it",
+   "same_finding_in_languages": "fr,it",
+   "sr": "354.1",
+   "to": "4",
+   "xml_excerpt_it": "<article art_4> ⟦§ 4⟧ \n<paragraph art_4/para_1> ⟦1⟧  La spedizione dei trasporti di polizia viene eseguita, senza previo pagamento di tasse e in base a una legittimazione [footnote: Nuova denominazione giusta i cap. 2 (Trasporti di polizia) e 4 (Indigenti) della Tariffa 630 delle imprese svizzere di trasporto, del 1° nov…] , dalle amministrazioni ferroviarie che ne presentano in seguito il conto alle autorità cantonali di polizia.\n<paragraph art_4/para_2> ⟦2⟧ e 3 … [footnote: Privi d’oggetto.] \n<paragraph art_4/para_4> ⟦4⟧  Le autorità di polizia sono sole competenti a rilasciare buoni di trasporto. [footnote: Ora sono competenti a concedere le legittimazioni, che comprendono anche i buoni di trasporto, gli Uffici autorizzati giusta i cap. 2 n. 28 …]"
+  }
+ ]
+}

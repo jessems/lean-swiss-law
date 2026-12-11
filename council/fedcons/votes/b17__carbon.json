@@ -1,0 +1,37 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b17",
+  "votes": [
+    {
+      "item": 321,
+      "vote": "real",
+      "why": "First paragraph genuinely lacks designation 1 while second paragraph is numbered 2 in French XML."
+    },
+    {
+      "item": 322,
+      "vote": "artefact",
+      "why": "Designation 1 is present at the start of para_u1 text outside <num>."
+    },
+    {
+      "item": 323,
+      "vote": "real",
+      "why": "First paragraph genuinely lacks designation 1 while second paragraph is numbered 2 in French XML."
+    },
+    {
+      "item": 324,
+      "vote": "real",
+      "why": "Section heading '8.' is mistagged as the first paragraph of art_34_a in French XML."
+    },
+    {
+      "item": 325,
+      "vote": "real",
+      "why": "Section heading '8.' is mistagged as the first paragraph of art_34_a in Italian XML."
+    },
+    {
+      "item": 326,
+      "vote": "artefact",
+      "why": "Designation 1bis is present inside art_2/para_1 text, not split into its own <paragraph>/<num>."
+    }
+  ]
+}

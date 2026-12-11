@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b15",
+ "votes": [
+  {
+   "item": 281,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 282,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 283,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 284,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 285,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 286,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 287,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 288,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 289,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 290,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 291,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 292,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 293,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 294,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 295,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 296,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 297,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 298,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 299,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 300,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  }
+ ]
+}

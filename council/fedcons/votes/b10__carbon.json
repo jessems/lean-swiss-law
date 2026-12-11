@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b10",
+  "votes": [
+    {"item": 181, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–8. under b.)."},
+    {"item": 182, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (9.–11. under c.)."},
+    {"item": 183, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–8. under b.)."},
+    {"item": 184, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (9.–11. under c.)."},
+    {"item": 185, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–6. under b.)."},
+    {"item": 186, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–6. under b.)."},
+    {"item": 187, "vote": "legit", "why": "Sub-items are intentionally numbered continuously across lettered domains (5.–6. under b.)."},
+    {"item": 188, "vote": "real", "why": "Published Italian XML erroneously nests item 'b.' inside item 'a.' as a sub-list starting at 'b.'."},
+    {"item": 189, "vote": "artefact", "why": "Paragraph 4 is present in the repealed range stub '3 und 4 …'."},
+    {"item": 190, "vote": "artefact", "why": "Paragraph 4 is present in the repealed range stub '3 et 4 …'."},
+    {"item": 191, "vote": "artefact", "why": "Paragraph 4 is present in the repealed range stub '3 e 4 …'."},
+    {"item": 192, "vote": "artefact", "why": "Paragraph 3 is present in the repealed range stub '2 und 3 …'."},
+    {"item": 193, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 und 2 …'."},
+    {"item": 194, "vote": "artefact", "why": "Paragraph 3 is present in the repealed range stub '2 et 3…'."},
+    {"item": 195, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 et 2 …'."},
+    {"item": 196, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 e 2 ...'."},
+    {"item": 197, "vote": "real", "why": "Paragraph 3 is an active list, not a range, and published Italian XML lacks a paragraph 4 element."},
+    {"item": 198, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1. e 2. ...'."},
+    {"item": 199, "vote": "artefact", "why": "Paragraph 4 is present in the repealed range stub '3 und 4 …'."},
+    {"item": 200, "vote": "artefact", "why": "Paragraph 4 is present in the repealed range stub '3 et 4 …'."}
+  ]
+}

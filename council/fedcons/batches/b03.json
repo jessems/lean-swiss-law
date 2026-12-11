@@ -1,0 +1,525 @@
+{
+ "batch": "b03",
+ "items": [
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_28/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2006/14_fga/de#art_28_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_28/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 41,
+   "key": "art_28",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.211",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_28/para_2> ⟦2⟧  Der Kantonsrat erklärt eine Volksinitiative, welche diese Voraussetzungen nicht erfüllt, für ungültig. Er kann sie aber auch für teilweise gültig erklären oder aufteilen.\n---\n<paragraph art_28/para_2> ⟦2⟧  Beschliesst der Kantonsrat bei einer Initiative in der Form der allgemeinen Anregung, keine ausformulierte Vorlage ausarbeiten zu lassen, so findet die Volksabstimmung innert 18 Monaten nach Einreichung der Initiative statt."
+  },
+  {
+   "actid": "eli_cc_2007_249",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_112/para_2/lbl_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/249/de#art_112_para_2_lbl_a",
+   "finding": "the same eId on two elements in the same context: eId 'art_112/para_2/lbl_a' is used by more than one element",
+   "from_or_value": "lbl_a",
+   "item": 42,
+   "key": "art_112/para_2",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "631.0",
+   "to": "",
+   "xml_excerpt_de": "<item art_112/para_2/lbl_a> ⟦a.⟧ Angaben über die Identität von Personen;\n---\n<item art_112/para_2/lbl_a> ⟦a.⟧ Daten von Zollanmeldungen: den inländischen Behörden;"
+  },
+  {
+   "actid": "eli_cc_2007_249",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_112/para_2/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/249/de#art_112_para_2_lbl_b",
+   "finding": "the same eId on two elements in the same context: eId 'art_112/para_2/lbl_b' is used by more than one element",
+   "from_or_value": "lbl_b",
+   "item": 43,
+   "key": "art_112/para_2",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "631.0",
+   "to": "",
+   "xml_excerpt_de": "<item art_112/para_2/lbl_b> ⟦b.⟧ Angaben über Abgabepflichten;\n---\n<item art_112/para_2/lbl_b> ⟦b.⟧ [footnote: Aufgehoben durch Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941…] …"
+  },
+  {
+   "actid": "eli_cc_2008_269",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 0
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "sec_5",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2008/269/it#sec_5",
+   "finding": "the same eId on two elements in the same context: eId 'sec_5' is used by more than one element",
+   "from_or_value": "sec_5",
+   "item": 44,
+   "key": "",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "732.114.5",
+   "to": "",
+   "xml_excerpt_it": "⟦Sezione 4:⟧ «Integrità del contenitore» \n<article art_7> ⟦Art. 7⟧ «Spessore della parete dell’involucro a pressione in acciaio» \n<paragraph art_7/para_1> ⟦1⟧  Il titolare della licenza deve controllare periodicamente l’involucro a pressione in acciaio alla ricerca di diminuzioni dello spessore delle pareti.\n<paragraph art_7/para_2> ⟦2⟧  Quali regole tecniche riconosciute per determinare lo spessore minimo della parete dell’involucro a pressione in acciaio sono considerate le norme dell’ASME-Codes [footnote: American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III, Subsection NB, NB‑3640, edizione 2004.] .\n<paragraph art_7/para_3> ⟦3⟧  Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la centrale nucleare se riscontra valori inferiori allo spessore minimo della parete per la pressione di riferimento (senza supplementi, fattore di sicurezza uguale a 1.0).\n<article art_8> ⟦Art. 8⟧ «Crepe e scrostamenti nell’involucro di calcestruzzo» \n<paragraph art_8/para_1> ⟦1⟧  Il titolare della licenza deve controllare periodicamente lo stato dell’involucro di calcestruzzo del contenitore.\n<paragraph art_8/para_2> ⟦2⟧  Deve mettere senza ind …[cut]\n---\n⟦Sezione 5:⟧ «Entrata in vigore» [footnote: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).] \n<article art_9> ⟦Art. 9⟧ \n<paragraph art_9/para>La presente ordinanza entra in vigore il 1° maggio 2008."
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_4/para_1/lbl_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2008/387/fr#art_4_para_1_lbl_a",
+   "finding": "the same eId on two elements in the same context: eId 'art_4/para_1/lbl_a' is used by more than one element",
+   "from_or_value": "lbl_a",
+   "item": 45,
+   "key": "art_4/para_1",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "211.432.261",
+   "to": "",
+   "xml_excerpt_fr": "<item art_4/para_1/lbl_a> ⟦a.⟧ bases scientifiques:\n<item art_4/para_1/lbl_a/lbl_1> ⟦1.⟧ mathématiques,\n<item art_4/para_1/lbl_a/lbl_2> ⟦2.⟧ physique;\n---\n<item art_4/para_1/lbl_a> ⟦a.⟧ première langue nationale;"
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_4/para_1/lbl_c",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2008/387/fr#art_4_para_1_lbl_c",
+   "finding": "the same eId on two elements in the same context: eId 'art_4/para_1/lbl_c' is used by more than one element",
+   "from_or_value": "lbl_c",
+   "item": 46,
+   "key": "art_4/para_1",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "211.432.261",
+   "to": "",
+   "xml_excerpt_fr": "<item art_4/para_1/lbl_c> ⟦c.⟧ technologie de l’information:\n<item art_4/para_1/lbl_c/lbl_1> ⟦1.⟧ informatique,\n<item art_4/para_1/lbl_c/lbl_2> ⟦2.⟧ systèmes d’information géographique;\n---\n<item art_4/para_1/lbl_c> ⟦c.⟧ géographie de la Suisse;"
+  },
+  {
+   "actid": "eli_cc_2009_824",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_72_g",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2009/824/de#art_72_g",
+   "finding": "the same eId on two elements in the same context: eId 'art_72_g' is used by more than one element",
+   "from_or_value": "art_72_g",
+   "item": 47,
+   "key": "",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "510.911",
+   "to": "",
+   "xml_excerpt_de": "<article art_72_g> ⟦Art. 72g⟧ «Datenaufbewahrung» \n<paragraph art_72_g/para_1> ⟦1⟧  Die im System FoD enthaltenen Daten werden während maximal 5 Jahren ab ihrer Erhebung aufbewahrt.\n<paragraph art_72_g/para_2> ⟦2⟧  Jede am System FoD teilnehmende Person kann jederzeit die Vernichtung der sie betreffenden Daten im System FoD verlangen. Die Daten müssen innerhalb von 30 Tagen vernichtet werden.\n<paragraph art_72_g/para_3> ⟦3⟧  Die Daten nach Absatz 1 dürfen in anonymisierter Form aufbewahrt werden.\n<paragraph art_72_g/para_4> ⟦4⟧  … [footnote: Aufgehoben durch Ziff. I der V vom 1. April 2026, mit Wirkung seit 1. Juni 2026 (AS 2026 173).]\n---\n<article art_72_g> ⟦Art. 72g⟧ «septies–72gundecies» [footnote: Eingefügt durch Ziff. I der V vom 10. Juni 2016 (AS 2016 2101). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2…]"
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_7/para_3/lbl_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2018/615/de#art_7_para_3_lbl_a",
+   "finding": "the same eId on two elements in the same context: eId 'art_7/para_3/lbl_a' is used by more than one element",
+   "from_or_value": "lbl_a",
+   "item": 48,
+   "key": "art_7/para_3",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "831.201.74",
+   "to": "",
+   "xml_excerpt_de": "<item art_7/para_3/lbl_a> ⟦a.⟧ wissenschaftlich anerkannt ist;\n---\n<item art_7/para_3/lbl_a> ⟦a.⟧ Er muss an eine öffentlich-rechtliche Institution angegliedert sein."
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "art_7/para_3/lbl_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2018/615/de#art_7_para_3_lbl_b",
+   "finding": "the same eId on two elements in the same context: eId 'art_7/para_3/lbl_b' is used by more than one element",
+   "from_or_value": "lbl_b",
+   "item": 49,
+   "key": "art_7/para_3",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "831.201.74",
+   "to": "",
+   "xml_excerpt_de": "<item art_7/para_3/lbl_b> ⟦b.⟧ einen verhaltenstherapeutischen oder einen entwicklungsorientierten Ansatz oder eine Kombination dieser beiden Ansätze verfolgt;\n---\n<item art_7/para_3/lbl_b> ⟦b.⟧ [footnote: Fassung gemäss Ziff. I der V des BSV vom 20. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 623).] Er muss entweder durch eine Fachärztin oder einen Facharzt für Kinder- und Jugendpsychiatrie und -psychotherapie, eine Fachärztin oder einen Facharzt für Kinder- und Jugendmedizin mit Schwerpunkt Neuropädiatrie oder eine Fachärztin oder einen Facharzt für Kinder- und Jugendmedizin mit Schwerpunkt Entwicklungspädiatrie geführt werden oder die vom Leistungserbringer durchgeführten medizinischen Massnahmen müssen durch eine solche Fachärztin oder einen solchen Facharzt begleitet werden."
+  },
+  {
+   "actid": "eli_cc_47_689_701_723",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 1
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "chap_VI_a/lvl_I",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/47/689_701_723/it#chap_VI_a_lvl_I",
+   "finding": "the same eId on two elements in the same context: eId 'chap_VI_a/lvl_I' is used by more than one element",
+   "from_or_value": "lvl_I",
+   "item": 50,
+   "key": "chap_VI_a",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "711",
+   "to": "",
+   "xml_excerpt_it": "<level chap_VI_a/lvl_I> ⟦I.⟧ «Competenza» \n<level chap_VI_a/lvl_I/lvl_a> ⟦a.⟧ «Per materia» [footnote: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).] \n<article art_64> ⟦Art. 64⟧ \n<paragraph art_64/para_1> ⟦1⟧  La commissione di stima decide segnatamente: [footnote: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° ago. 1972 (RU 1972 1076; FF 1970 I 774).] \n<item art_64/para_1/lbl_a> ⟦a.⟧ [footnote: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).] sull’importo dell’indennità (art. 16 e 17);\n<item art_64/para_1/lbl_b> ⟦b.⟧ sulle domande intese a far eccettuare le parti costitutive e gli accessori dall’espropriazione (art. 11) e sulle domande per l’ampliamento dell’espropriazione (art. 12 e 13);\n<item art_64/para_1/lbl_b_bis> ⟦bbis.⟧ [footnote: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).] sulle pretese d’indennità per i danni derivanti da atti preparatori (art. 15 cpv. 3);\n<item art_64/para_1/lbl_c> ⟦c.⟧ sulle domande d’indennità derivanti dall’obbligo di tutelare l’interesse pub …[cut]\n---\n<level chap_VI_a/lvl_I> ⟦II.⟧ «Procedura» \n<level chap_VI_a/lvl_I/lvl_1> ⟦1.⟧ «Convocazione» \n<article art_66> ⟦Art. 66⟧ [footnote: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).] \n<paragraph art_66/para_1> ⟦1⟧  Se non è raggiunto un accordo nella procedura di conciliazione, il presidente della commissione di stima apre d’ufficio la procedura di stima.\n<paragraph art_66/para_2> ⟦2⟧  Col consenso delle parti, la procedura di stima può però essere rimandata fino a dopo il compimento dell’opera.\n<level chap_VI_a/lvl_I/lvl_2> ⟦2.⟧ «Citazione; discussione» \n<article art_67> ⟦Art. 67⟧ \n<paragraph art_67/para_1> ⟦1⟧  La commissione di stima decide sulla base della discussione orale delle parti e, di regola, di un’ispezione oculare. Il presidente cita le parti almeno trenta giorni prima, avvertendole che si procederà alla discussione e all’ispezione oculare anche in loro assenza. [footnote: Nuovo testo del per. giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).] \n<paragraph art_67/para_2> ⟦2⟧  Sono inoltre citate alla discussione sulla fissazione dell’indennità le persone toccate …[cut]"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 1
+    }
+   },
+   "eid": "chap_8/lvl_II/lvl_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/fr#chap_8_lvl_II_lvl_2",
+   "finding": "the same eId on two elements in the same context: eId 'chap_8/lvl_II/lvl_2' is used by more than one element",
+   "from_or_value": "lvl_2",
+   "item": 51,
+   "key": "chap_8/lvl_II",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "941.311",
+   "to": "",
+   "xml_excerpt_fr": "<level chap_8/lvl_II/lvl_2> ⟦2.⟧ «Condition personnelle» \n<article art_165_a> ⟦Art. 165a⟧ [footnote: Introduit par le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2219).] \n<paragraph art_165_a/para>La bonne réputation, selon l’art. 25, al. 2 et 3, de la loi, est attestée par la production d’un extrait du casier judiciaire destiné aux particuliers.\n---\n<level chap_8/lvl_II/lvl_2> ⟦2.⟧ «Acceptation de matières pour la fonte» \n<article art_168_a> ⟦Art. 168a⟧ [footnote: Introduit par le ch. I de l’O du 19 juin 1995 (RO 1995 3113). Nouvelle teneur selon le ch. I de l’O du 26 mai 2010, en vigueur depuis le 1er…] \n<paragraph art_168_a/para_1> ⟦1⟧  Le titulaire d’une patente de fondeur ne doit accepter des matières pour la fonte et des produits de la fonte que de personnes en mesure d’établir leur qualité de propriétaire légitime.\n<paragraph art_168_a/para_2> ⟦2⟧  L’identité du client doit être vérifiée au moyen d’un document probant, tel qu’un passeport ou une carte d’identité.\n<paragraph art_168_a/para_3> ⟦3⟧  En cas de doute sur la provenance de la marchandise ou si les offres émanent d’inconnus, le titulaire de la patente de fondeur est tenu de clarifier minutieusement la provenance des matières pour la fonte et des produits de la fonte. [footnote: Nouvelle teneur selon l’annexe ch. 4 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).] \n<paragraph art_168_a/para_4> ⟦4⟧  En ce qui concerne l’obligation, pour le titulaire d’une patente de fondeur, de dénoncer les infractions aux lois pénales cantonales, les pre …[cut]"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 0
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 0
+    }
+   },
+   "eid": "chap_8/lvl_VI/lvl_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/fr#chap_8_lvl_VI_lvl_1",
+   "finding": "the same eId on two elements in the same context: eId 'chap_8/lvl_VI/lvl_1' is used by more than one element",
+   "from_or_value": "lvl_1",
+   "item": 52,
+   "key": "chap_8/lvl_VI",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "941.311",
+   "to": "",
+   "xml_excerpt_fr": "<level chap_8/lvl_VI/lvl_1> ⟦1.⟧ «Autorisation» \n<article art_171> ⟦Art. 171⟧ [footnote: Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er août 1995 (RO 1995 3113).] \n<paragraph art_171/para_1> ⟦1⟧  Les fabricants qui fondent leurs déchets de fabrication en vue de la vente doivent être titulaires d’une autorisation individuelle de fondeur. Ils ne sont pas autorisés à fondre pour des tiers.\n<paragraph art_171/para_2> ⟦2⟧  Les produits de la fonte, destinés à l’essai ou à la vente provenant de titulaires d’une autorisation individuelle de fondeur doivent être munis du poinçon individuel de fondeur.\n---\n<level chap_8/lvl_VI/lvl_1> ⟦1.⟧ «Enregistrement et autorisation» \n<article art_172_a> ⟦Art. 172a⟧ [footnote: Introduit par l’annexe ch. 4 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).] \n<paragraph art_172_a/para>VIII. Patente d’acheteurL’enregistrement et l’autorisation pour l’achat par métier de matières pour la fonte doivent être demandés par écrit au bureau central.\n---\n<level chap_8/lvl_VI/lvl_1> ⟦1.⟧ «Obligations générales» \n<article art_172_d> ⟦Art. 172d⟧ [footnote: Introduit par l’annexe ch. 4 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).] \n<paragraph art_172_d/para>IX. Obligations en matière d’achat par métier de matières pour la fonte L’art. 168 est applicable par analogie aux acheteurs enregistrés et aux titulaires d’une patente d’acheteur."
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 0
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "chap_8/lvl_VII/lvl_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/it#chap_8_lvl_VII_lvl_1",
+   "finding": "the same eId on two elements in the same context: eId 'chap_8/lvl_VII/lvl_1' is used by more than one element",
+   "from_or_value": "lvl_1",
+   "item": 53,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "941.311",
+   "to": "",
+   "xml_excerpt_it": "<level chap_8/lvl_VII/lvl_1> ⟦1.⟧ «Patente» \n<article art_171> ⟦Art. 171⟧ [footnote: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).] \n<paragraph art_171/para_1> ⟦1⟧  I fabbricanti che fondono i loro cascami di fabbricazione per la vendita devono essere titolari di una patente individuale di fonditore. Non possono effettuare fusioni per conto di terzi.\n<paragraph art_171/para_2> ⟦2⟧  I prodotti della fusione destinati ad essere controllati o venduti, provenienti da titolari di una patente individuale di fonditore, devono essere contrassegnati dal marchio individuale di fonditore.\n---\n<level chap_8/lvl_VII/lvl_1> ⟦1.⟧ «Registrazione o autorizzazione» \n<article art_172_a> ⟦Art. 172a⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_172_a/para>VIII. Patente di acquirente La domanda di registrazione o di autorizzazione per l’acquisto a titolo professionale di materie da fondere deve essere presentata per scritto all’Ufficio centrale.\n---\n<level chap_8/lvl_VII/lvl_1> ⟦1.⟧ «Obblighi generali» \n<article art_172_d> ⟦Art. 172d⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_172_d/para>IX. Obblighi per l’acquisto a titolo professionale di materie da fondereL’articolo 168 si applica per analogia agli acquirenti registrati e ai titolari di una patente di acquirente.."
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 0
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "chap_8/lvl_VII/lvl_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/it#chap_8_lvl_VII_lvl_2",
+   "finding": "the same eId on two elements in the same context: eId 'chap_8/lvl_VII/lvl_2' is used by more than one element",
+   "from_or_value": "lvl_2",
+   "item": 54,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "941.311",
+   "to": "",
+   "xml_excerpt_it": "<level chap_8/lvl_VII/lvl_2> ⟦2.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).] «Marchio individuale di fonditore» \n<article art_172> ⟦Art. 172⟧ [footnote: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).] \n<paragraph art_172/para_1> ⟦1⟧  Il marchio individuale di fonditore non deve contenere il termine «fonditore».\n<paragraph art_172/para_2> ⟦2⟧  L’immagine del marchio individuale di fonditore può corrispondere a quella del marchio d’artefice. L’immagine del marchio apposta sui prodotti della fusione deve misurare almeno 5 mm.\n<paragraph art_172/para_3> ⟦3⟧  Per la registrazione del marchio individuale di fonditore sono applicabili per analogia le prescrizioni per il deposito di un m …[cut]\n---\n<level chap_8/lvl_VII/lvl_2> ⟦2.⟧ «Documenti giustificativi» \n<article art_172_b> ⟦Art. 172b⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_172_b/para_1> ⟦1⟧  La garanzia di un’attività commerciale ineccepibile di cui all’articolo 31a capoverso 3 della legge deve essere provata per scritto.\n<paragraph art_172_b/para_2> ⟦2⟧  Per i privati la domanda deve essere corredata da: \n<item art_172_b/para_2/lbl_a> ⟦a.⟧ un attestato di domicilio rilasciato dall’autorità comunale in Svizzera o all’estero;\n<item art_172_b/para_2/lbl_b> ⟦b.⟧ una descrizione delle attività e della situazione finanziaria; \n<item art_172_b/para_2/lbl_c> ⟦c.⟧ un estratto del casellario giudiziale rilasciato dall’autorità nazionale dello Stato di domi …[cut]\n---\n<level chap_8/lvl_VII/lvl_2> ⟦2.⟧ «Obblighi di diligenza e di documentazione» \n<article art_172_e> ⟦Art. 172e⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_172_e/para_1> ⟦1⟧  Gli articoli 168a e 168b si applicano per analogia all’accettazione di materie da fondere sia da parte degli acquirenti registrati sia da parte dei titolari di una patente di acquirente.\n<paragraph art_172_e/para_2> ⟦2⟧  Gli acquisti devono essere documentati in forma adeguata. A tal fine devono essere rilevate almeno le seguenti indicazioni:\n<item art_172_e/para_2/lbl_a> ⟦a.⟧ nome e indirizzo del cliente;\n<item art_172_e/para_2/lbl_b> ⟦b.⟧ la data di ricevimento della merce;\n<item art_172_e/para_2/lbl_c> ⟦c.⟧ la descrizione esatta della merce …[cut]"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 1
+    },
+    "fr": {
+     "elements_with_this_eid": 0
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "chap_8/lvl_VII/lvl_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/it#chap_8_lvl_VII_lvl_2",
+   "finding": "the same eId on two elements in the same context: eId 'chap_8/lvl_VII/lvl_2' is used by more than one element",
+   "from_or_value": "lvl_2",
+   "item": 55,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "941.311",
+   "to": "",
+   "xml_excerpt_it": "<level chap_8/lvl_VII/lvl_2> ⟦2.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).] «Marchio individuale di fonditore» \n<article art_172> ⟦Art. 172⟧ [footnote: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).] \n<paragraph art_172/para_1> ⟦1⟧  Il marchio individuale di fonditore non deve contenere il termine «fonditore».\n<paragraph art_172/para_2> ⟦2⟧  L’immagine del marchio individuale di fonditore può corrispondere a quella del marchio d’artefice. L’immagine del marchio apposta sui prodotti della fusione deve misurare almeno 5 mm.\n<paragraph art_172/para_3> ⟦3⟧  Per la registrazione del marchio individuale di fonditore sono applicabili per analogia le prescrizioni per il deposito di un m …[cut]\n---\n<level chap_8/lvl_VII/lvl_2> ⟦2.⟧ «Documenti giustificativi» \n<article art_172_b> ⟦Art. 172b⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_172_b/para_1> ⟦1⟧  La garanzia di un’attività commerciale ineccepibile di cui all’articolo 31a capoverso 3 della legge deve essere provata per scritto.\n<paragraph art_172_b/para_2> ⟦2⟧  Per i privati la domanda deve essere corredata da: \n<item art_172_b/para_2/lbl_a> ⟦a.⟧ un attestato di domicilio rilasciato dall’autorità comunale in Svizzera o all’estero;\n<item art_172_b/para_2/lbl_b> ⟦b.⟧ una descrizione delle attività e della situazione finanziaria; \n<item art_172_b/para_2/lbl_c> ⟦c.⟧ un estratto del casellario giudiziale rilasciato dall’autorità nazionale dello Stato di domi …[cut]\n---\n<level chap_8/lvl_VII/lvl_2> ⟦2.⟧ «Obblighi di diligenza e di documentazione» \n<article art_172_e> ⟦Art. 172e⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_172_e/para_1> ⟦1⟧  Gli articoli 168a e 168b si applicano per analogia all’accettazione di materie da fondere sia da parte degli acquirenti registrati sia da parte dei titolari di una patente di acquirente.\n<paragraph art_172_e/para_2> ⟦2⟧  Gli acquisti devono essere documentati in forma adeguata. A tal fine devono essere rilevate almeno le seguenti indicazioni:\n<item art_172_e/para_2/lbl_a> ⟦a.⟧ nome e indirizzo del cliente;\n<item art_172_e/para_2/lbl_b> ⟦b.⟧ la data di ricevimento della merce;\n<item art_172_e/para_2/lbl_c> ⟦c.⟧ la descrizione esatta della merce …[cut]"
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 0
+    },
+    "fr": {
+     "elements_with_this_eid": 0
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "chap_8/lvl_VII/lvl_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/50/363_375_420/it#chap_8_lvl_VII_lvl_3",
+   "finding": "the same eId on two elements in the same context: eId 'chap_8/lvl_VII/lvl_3' is used by more than one element",
+   "from_or_value": "lvl_3",
+   "item": 56,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "941.311",
+   "to": "",
+   "xml_excerpt_it": "<level chap_8/lvl_VII/lvl_3> ⟦3.⟧ «Rilascio, rinnovo, revoca e pubblicazione» \n<article art_172_c> ⟦Art. 172c⟧ [footnote: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] \n<paragraph art_172_c/para>l rilascio, al rinnovo, alla revoca e alla pubblicazione della patente di acquirente si applicano per analogia gli articoli 165c, 166, 166a e 166b.\n---\n<level chap_8/lvl_VII/lvl_3> ⟦3.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).] «Operazioni» \n<level chap_8/lvl_VII/lvl_3/lvl_a> ⟦a.⟧ «Verifica della provenienza» \n<article art_175> ⟦Art. 175⟧ [footnote: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).] \n<paragraph art_175/para_1> ⟦1⟧  I prodotti della fusione presentati per il controllo ad un ufficio di controllo o ad un saggiatore del commercio devono essere iscritti nel registro delle operazioni o nella contabilità. Ne è rilasciata ricevuta al commerciante.\n<paragraph art_175/para_2> ⟦2⟧  Il saggiatore verifica se i prodotti della fusione sono contrassegnati conformemente agli articoli 169 e 171. In caso negativo, o vi è da ritenere che i prodotti siano stati acquistati in modo illecito, il controllo viene rinviato. Il caso è sottoposto, con un rapporto accompagnato, se occorre, da ragguagli particolareggiati, all’Ufficio centrale; quest’ultimo prende le misure necessarie e, se del caso, procede in via penale (art. 181).\n<paragraph art_175/para_3> ⟦3⟧  Se vi è il sospetto che i prodotti presentati per il controllo sono stat …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_III/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_III_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_III/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 57,
+   "key": "art_III",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_III/para_1> ⟦1.⟧ Die Querschnittsmasse der Wagen müssen den Vorschriften der Bahnverwaltungen entsprechen, auf deren Strecken die Wagen übergehen sollen.Diese Vorschriften müssen den beteiligten Staaten bekanntgegeben werden.\n---\n<paragraph art_III/para_1> ⟦1.⟧ Kurbeln oder Handräder von Handbremsen müssen so eingerichtet sein, dass die Bremse beim Drehen der Kurbel oder des Handrades im Sinne des Uhrzeigers angezogen wird.\n---\n<paragraph art_III/para_1> ⟦1.⟧ Personenwagen, Personenzug-Gepäckwagen und Postwagen, die in Züge zur Beförderung von Reisenden eingestellt werden sollen, müssen eine selbsttätige, durchgehende Bremse haben, die mit der Bremsbauart der Bahn zusammenarbeitet, auf deren Strecken die Wagen übergehen."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_III/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_III_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_III/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 58,
+   "key": "art_III",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_III/para_2> ⟦2.⟧ \n<blockList art_III/para_2/list_u1>Güterwagen, die ohne besondere Prüfung ihrer Querschnittsmasse auf alle dem internationalen Verkehr dienenden Strecken, mit Ausnahme der ausdrücklich ausgenommenen Strecken übergehen können, müssen folgenden Bedingungen entsprechen … [footnote: Satzteil aufgehoben durch Art. 2 des BRB vom 15. Juni 1956 (AS 1956 735).] :\n<item art_III/para_2/list_u1/lbl_a> ⟦a.⟧ Sie müssen bei Mittelstellung im geraden Gleis im Stillstand mit allen dem Federspiele folgenden Teilen innerhalb der Begrenzungslinie nach Anlage A bleiben; die dem Federspiele nicht folgenden Wagenteile (Achslager usw.) dürfen diese Begrenzungslinie nach unten um 15 mm überragen, parallel zur Mittelachse dieser Linie gemessen.\n<item art_III/para_2/list_u1/bull_u2> ⟦ …[cut]\n---\n<paragraph art_III/para_2> ⟦2.⟧ Wenn neu zu bauende Güterwagen mit Handbremse ein Bremserhaus erhalten, muss das Bremserhaus tief liegen, allseitig umschlossen und von beiden Wagenseiten aus zugänglich sein.§ 31\n---\n<paragraph art_III/para_2> ⟦2.⟧ In den Personenwagen müssen Notbremsgriffe zum Betätigen der durchgehenden Bremse angebracht sein, und zwar derart, dass die Reisenden, ohne eine Türöffnung durchschreiten zu müssen, einen Notbremsgriff leicht sehen und erreichen können. In den Vorräumen an den Enden der Wagen und in den Aborträumen sind Notbremsgriffe nicht erforderlich.In dem Dienstabteil der Gepäckwagen und in den Postwagen müssen Notbremsgriffe angebracht sein.§ 32Güterwagen, die mit durchgehender Güterzugbremse ausgerüstet werden sollen, müssen eine von der Technischen Einheit international zugelassene Güterzugbremse erhalten.§ 33An neu zu bauenden Wagen mit hölzernen Fussböden müssen über den bremsbaren Rädern Funkenschutzbleche oder andere gleichwertige Schutzmittel vorhanden sein.§ 3 …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 8
+    },
+    "fr": {
+     "elements_with_this_eid": 8
+    },
+    "it": {
+     "elements_with_this_eid": 8
+    }
+   },
+   "eid": "art_IV/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 59,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_1> ⟦1.⟧ Die Achslager müssen mit Schmiermitteln ausreichend versehen sein.Bei Wagen mit Zeitschmierung darf die Schmierfrist nicht abgelaufen sein.\n---\n<paragraph art_IV/para_1> ⟦1.⟧ Spuren einer Bewegung eines Rades auf der Achswelle.Das Austreten von Öl zwischen Achswelle und Radnabe gilt nicht als Beweis, dass sich das Rad auf der Achswelle bewegt hat, es muss vielmehr eine Verschiebung nachgewiesen werden können.\n---\n<paragraph art_IV/para_1> ⟦1.⟧ Achslagergehäuse, das so beschädigt ist, dass es das Schmiermittel nicht mehr zurückhält.Brüche an der Staubringtasche, die nicht in den Ölraum reichen, berechtigen nicht zur Zurückweisung."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 8
+    },
+    "fr": {
+     "elements_with_this_eid": 8
+    },
+    "it": {
+     "elements_with_this_eid": 8
+    }
+   },
+   "eid": "art_IV/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 60,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_2> ⟦2.⟧ Wagen mit Achslagern für Zeitschmierung, die ein Nachfüllen zulassen, sind als Wagen mit Bedarfsschmierung zu behandeln, wenn die Schmierfrist während des Aufenthaltes auf anderen Bahnen abläuft.§ 44Eigene leere Wagen müssen von der Heimatbahn ohne Rücksicht auf ihren Unterhaltungszustand übernommen werden.B. Schäden, die zur Zurückweisung berechtigen§ 45 Radsätze\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Rad, dessen Nabe gesprungen ist.\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Achslagergehäuse, dessen Führungsansätze die Führungsstellen an den Achshaltern nicht bei jeder Stellung des Gehäuses übergreifen."
+  }
+ ]
+}

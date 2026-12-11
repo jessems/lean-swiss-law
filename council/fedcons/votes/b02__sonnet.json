@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b02",
+ "votes": [
+  {
+   "item": 21,
+   "vote": "real",
+   "why": "Latin suffix series for Art. 39 starts at ter; no bis."
+  },
+  {
+   "item": 22,
+   "vote": "real",
+   "why": "Art. 25 followed by 25b; 25a absent."
+  },
+  {
+   "item": 23,
+   "vote": "real",
+   "why": "Art. 25 followed by 25b; 25a absent."
+  },
+  {
+   "item": 24,
+   "vote": "real",
+   "why": "Art. 25 followed by 25b; 25a absent."
+  },
+  {
+   "item": 25,
+   "vote": "real",
+   "why": "Art. 10 followed by 10ter; bis absent (10ter/quater stubs)."
+  },
+  {
+   "item": 26,
+   "vote": "real",
+   "why": "Art. 10 followed by 10ter; bis absent (10ter/quater stubs)."
+  },
+  {
+   "item": 27,
+   "vote": "real",
+   "why": "Art. 10 followed by 10ter; bis absent (10ter/quater stubs)."
+  },
+  {
+   "item": 28,
+   "vote": "real",
+   "why": "Two paragraphs with different content carry eId art_86_k/para_1 in French."
+  },
+  {
+   "item": 29,
+   "vote": "real",
+   "why": "Two different paragraphs share eId art_56/para_1 in Italian."
+  },
+  {
+   "item": 30,
+   "vote": "real",
+   "why": "Two different items a. share eId art_13/para_3/lbl_a."
+  },
+  {
+   "item": 31,
+   "vote": "real",
+   "why": "Two different items b. share eId art_13/para_3/lbl_b."
+  },
+  {
+   "item": 32,
+   "vote": "real",
+   "why": "Two different items share eId art_16/para_2/lbl_b in German."
+  },
+  {
+   "item": 33,
+   "vote": "real",
+   "why": "Two different items share eId art_40_a_bis/para_1/lbl_a."
+  },
+  {
+   "item": 34,
+   "vote": "real",
+   "why": "Two paragraphs 2 with different content share eId art_107/para_2."
+  },
+  {
+   "item": 35,
+   "vote": "real",
+   "why": "Two paragraphs 1bis (different regulation versions) share eId art_9/para_1_bis."
+  },
+  {
+   "item": 36,
+   "vote": "real",
+   "why": "Full paragraph 1 and a stub \"1 a …\" share eId art_21/para_1."
+  },
+  {
+   "item": 37,
+   "vote": "real",
+   "why": "Full paragraph 1 and a stub \"1 a …\" share eId art_21/para_1."
+  },
+  {
+   "item": 38,
+   "vote": "real",
+   "why": "Three level elements share eId lvl_3_a/lvl_3 in the markup."
+  },
+  {
+   "item": 39,
+   "vote": "real",
+   "why": "Three level elements share eId lvl_3_a/lvl_3 in the markup."
+  },
+  {
+   "item": 40,
+   "vote": "real",
+   "why": "Two different items b. share eId art_6/para_3/lbl_b in French."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b17",
+ "votes": [
+  {
+   "item": 321,
+   "vote": "real",
+   "why": "Opening paragraph has no number; the next designation is 2."
+  },
+  {
+   "item": 322,
+   "vote": "artefact",
+   "why": "Opening text begins with '1'; that paragraph is numbered."
+  },
+  {
+   "item": 323,
+   "vote": "real",
+   "why": "Opening paragraph has no number; the next designation is 2."
+  },
+  {
+   "item": 324,
+   "vote": "real",
+   "why": "The first paragraph designation is 8., then paragraphs 1 to 3."
+  },
+  {
+   "item": 325,
+   "vote": "real",
+   "why": "The first paragraph designation is 8., then paragraphs 1 to 3."
+  },
+  {
+   "item": 326,
+   "vote": "artefact",
+   "why": "'1bis' is printed inside paragraph 1, before separate 1ter."
+  }
+ ]
+}
