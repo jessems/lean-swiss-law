@@ -109,10 +109,58 @@ See [`REPRODUCE.md`](REPRODUCE.md). The whole pipeline, from an empty cache to t
 - Only tagged footnote links are checked. Citations in the running text are not checked by the kernel.
 - A link whose target is in the corpus shows that the target exists in the corpus, not that it is the act meant.
 - The three language versions are compared as published. The data does not say which version is authoritative.
-- Federal acts only. Cantonal law is not included.
+- The sections above cover federal acts only. Four multilingual cantons are covered separately, with their own numbers, in [Cantonal layer](#cantonal-layer); no cantonal number is ever added to a federal one.
+
+<!-- cantons:start -->
+## Cantonal layer
+
+Four cantons publish their law in more than one official language: Bern and Fribourg (German, French), Valais (German, French) and Graubünden (German, Romansh, Italian). The cantonal layer applies the same kernel-checked comparison to them. **A cantonal finding is a difference between the language versions as rendered in [benjamin-arfa/swiss-law](https://github.com/benjamin-arfa/swiss-law) (snapshot of 2026-12-07, commit `c5f9137565b8520591492145a1c83c5fd6f1982b`).** It is not the cantons' official text. Only a finding that was confirmed on the canton's official portal may be called a difference in the official publication. Graubünden is compared in German and Italian only, because the primary source has no Romansh.
+
+Every number in this section is filled in by `tools/render_cantons.py` from [`results/counts_cantons.json`](results/counts_cantons.json) and the files in [`results/cantons/`](results/cantons/). None is typed by hand, and none is ever added to a federal number.
+
+| Canton | Languages compared | Acts in the primary | Not in force | Acts compared (structured / PDF-derived) | Compared provisions | Kernel-checked differences, all classes | Candidates (body, structured, designation keys) | Corroborated by the second reader | Headline | Headline per 1,000 provisions |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bern (BE) | de–fr | 1,088 | 368 | 629 / 0 | 76,098 | 18 | 2 | 0 | 0 | 0.00 |
+| Fribourg (FR) | de–fr | 1,598 | 799 | 707 / 64 | 71,599 | 234 | 0 | 0 | 0 | 0.00 |
+| Valais (VS) | de–fr | 916 | 236 | 664 / 0 | 76,887 | 0 | 0 | 0 | 0 | 0.00 |
+| Graubünden (GR) | de–it | 669 | 258 | 361 / 24 | 37,543 | 26 | 0 | 0 | 0 | 0.00 |
+
+- **What was compared.** Per act, the kernel proves the exact list of differences between the language versions (`crossL` in [`ChLaw/Cantons/Basic.lean`](ChLaw/Cantons/Basic.lean), specified for all inputs in [`ChLaw/Cantons/Correct.lean`](ChLaw/Cantons/Correct.lean), which also proves that on de, fr, it it is the federal comparison). In all, 2,449 acts were checked, the build is green, and 278 differences were listed in all classes together.
+- **Headline.** The headline counts a difference only if all of these hold: it is in the body; it comes from an act whose text came from the canton's structured data in every language; its keys come from designations; it is not in an act with conflicting duplicate identifiers; and the second rendering, [jonashertner/swisslaw-git](https://github.com/jonashertner/swisslaw-git) (snapshot of 2026-10-27), shows the same difference when it holds the same version of the act. The headline is **0** in all four cantons.
+- **Why so few.** The cantons' structured data appear to hold one structure per act for all its languages. On the official portals the structured texts of 48 randomly drawn acts (fixed seed) showed 0 structural differences between languages. Almost all listed differences come from acts that the primary source read from PDF. These are kept apart. Where the second rendering read an act from PDF and the primary has it structured, the second rendering shows 516 differences that the structured rendering does not have (0 that it does). Differences of this kind come from reading structure out of PDFs, not from the law.
+- **Kept apart, never headline.** PDF-derived acts; preambles, transitional and final provisions, amending provisions and annexes; acts with conflicting duplicate identifiers; ranges and positional identifiers; "renderings disagree" (the second rendering contradicts the difference); "not comparable" (the second rendering lacks the act, the language or the version); acts not in force, with a missing language, or with different versions per language (not compared).
+
+### Checked against the official portals
+
+| Canton | Random acts checked on the portal | Acts whose official structure differs between languages | 95 % interval (share of acts) | Structured findings checked on the portal | Confirmed | Not confirmed | Not found | PDF-derived findings (portal has only PDF) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bern | 12 | 0 | 0.0–24.3 % | 18 | 1 | 13 | 4 | 0 |
+| Fribourg | 12 | 0 | 0.0–24.3 % | 0 | 0 | 0 | 0 | 234 |
+| Valais | 12 | 0 | 0.0–24.3 % | 0 | 0 | 0 | 0 | 0 |
+| Graubünden | 12 | 0 | 0.0–24.3 % | 0 | 0 | 0 | 0 | 26 |
+
+### Precision (AI council)
+
+Council precision has not been measured.
+
+Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted blind on Markdown excerpts in each language; the majority counts. "Real" means the two Markdown renderings differ as reported. That is a fact about the renderings: it says nothing about the official text, which only the portal check above speaks to. A class is published as findings only at 90 % or more. None of the cantonal classes is published as findings; they are unverified candidates or kept apart.
+
+### Version drift between the two renderings
+
+| Canton | Acts compared in both sources | Primary newer than second reader | Second reader newer | Only in the primary | Only in the second reader |
+|---|---:|---:|---:|---:|---:|
+| Bern | 636 | 8 | 0 | 2 | 1 |
+| Fribourg | 788 | 8 | 31 | 6 | 1 |
+| Valais | 662 | 48 | 0 | 2 | 0 |
+| Graubünden | 403 | 43 | 27 | 0 | 0 |
+
+The full report, with what was not done, is [`CANTONS.md`](CANTONS.md). The method and the rules of the parsers are in [`docs/CANTONS_SPEC.md`](docs/CANTONS_SPEC.md).
+<!-- cantons:end -->
 
 ## Credits and licence
 
 - Modelled on lean-dutch-law, and with the method of [lean-us-law](https://github.com/lexifina/lean-us-law) and [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law), which apply the same approach to US and Canadian law. This repository is independent work from the Swiss official sources.
 - **Code:** MIT licence, see [`LICENSE`](LICENSE).
 - **Data:** Fedlex, the publication platform of the Swiss Federal Chancellery, at [fedlex.admin.ch](https://www.fedlex.admin.ch). The terms of use of the data are not restated here. Check them on Fedlex before reuse.
+- **Cantonal data:** the Markdown renderings of [benjamin-arfa/swiss-law](https://github.com/benjamin-arfa/swiss-law) (MIT licence; primary source of the cantonal layer) and [jonashertner/swisslaw-git](https://github.com/jonashertner/swisslaw-git) (CC0 1.0; second reader), both made from the cantons' official collections; the texts of acts themselves are not protected by copyright (Art. 5 URG). Spot checks against the official portals of the cantons (belex.sites.be.ch, bdlf.fr.ch, lex.vs.ch, gr-lex.gr.ch).
+- **Canton boundaries:** Swiss Federal Statistical Office (BFS), Kartengeometrien ThemaKart, Set 2026 (asset 36390072), Swiss OGD OPEN-BY (open use, source must be cited).

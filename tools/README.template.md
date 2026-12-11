@@ -98,10 +98,15 @@ See [`REPRODUCE.md`](REPRODUCE.md). The whole pipeline, from an empty cache to t
 - Only tagged footnote links are checked. Citations in the running text are not checked by the kernel.
 - A link whose target is in the corpus shows that the target exists in the corpus, not that it is the act meant.
 - The three language versions are compared as published. The data does not say which version is authoritative.
-- Federal acts only. Cantonal law is not included.
+- The sections above cover federal acts only. Four multilingual cantons are covered separately, with their own numbers, in [Cantonal layer](#cantonal-layer); no cantonal number is ever added to a federal one.
+
+<!-- cantons:start -->
+<!-- cantons:end -->
 
 ## Credits and licence
 
 - Modelled on lean-dutch-law, and with the method of [lean-us-law](https://github.com/lexifina/lean-us-law) and [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law), which apply the same approach to US and Canadian law. This repository is independent work from the Swiss official sources.
 - **Code:** MIT licence, see [`LICENSE`](LICENSE).
 - **Data:** Fedlex, the publication platform of the Swiss Federal Chancellery, at [fedlex.admin.ch](https://www.fedlex.admin.ch). The terms of use of the data are not restated here. Check them on Fedlex before reuse.
+- **Cantonal data:** the Markdown renderings of [benjamin-arfa/swiss-law](https://github.com/benjamin-arfa/swiss-law) (MIT licence; primary source of the cantonal layer) and [jonashertner/swisslaw-git](https://github.com/jonashertner/swisslaw-git) (CC0 1.0; second reader), both made from the cantons' official collections; the texts of acts themselves are not protected by copyright (Art. 5 URG). Spot checks against the official portals of the cantons (belex.sites.be.ch, bdlf.fr.ch, lex.vs.ch, gr-lex.gr.ch).
+- **Canton boundaries:** Swiss Federal Statistical Office (BFS), Kartengeometrien ThemaKart, Set 2026 (asset 36390072), Swiss OGD OPEN-BY (open use, source must be cited).

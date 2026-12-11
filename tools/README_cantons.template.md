@@ -1,0 +1,28 @@
+## Cantonal layer
+
+Four cantons publish their law in more than one official language: Bern and Fribourg (German, French), Valais (German, French) and Graubünden (German, Romansh, Italian). The cantonal layer applies the same kernel-checked comparison to them. **A cantonal finding is a difference between the language versions as rendered in [benjamin-arfa/swiss-law](https://github.com/benjamin-arfa/swiss-law) (snapshot of {{snapshot.primary_date}}, commit `{{snapshot.primary_commit}}`).** It is not the cantons' official text. Only a finding that was confirmed on the canton's official portal may be called a difference in the official publication. Graubünden is compared in German and Italian only, because the primary source has no Romansh.
+
+Every number in this section is filled in by `tools/render_cantons.py` from [`results/counts_cantons.json`](results/counts_cantons.json) and the files in [`results/cantons/`](results/cantons/). None is typed by hand, and none is ever added to a federal number.
+
+{{> canton_table}}
+
+- **What was compared.** Per act, the kernel proves the exact list of differences between the language versions (`crossL` in [`ChLaw/Cantons/Basic.lean`](ChLaw/Cantons/Basic.lean), specified for all inputs in [`ChLaw/Cantons/Correct.lean`](ChLaw/Cantons/Correct.lean), which also proves that on de, fr, it it is the federal comparison). In all, {{counts.lean.cross_theorems}} acts were checked, the build is green, and {{derived.findings_total}} differences were listed in all classes together.
+- **Headline.** The headline counts a difference only if all of these hold: it is in the body; it comes from an act whose text came from the canton's structured data in every language; its keys come from designations; it is not in an act with conflicting duplicate identifiers; and the second rendering, [jonashertner/swisslaw-git](https://github.com/jonashertner/swisslaw-git) (snapshot of {{snapshot.second_date}}), shows the same difference when it holds the same version of the act. The headline is **{{derived.headline_total}}** in all four cantons.
+- **Why so few.** The cantons' structured data appear to hold one structure per act for all its languages. On the official portals the structured texts of {{derived.recall_acts}} randomly drawn acts (fixed seed) showed {{derived.recall_acts_with_diffs}} structural differences between languages. Almost all listed differences come from acts that the primary source read from PDF. These are kept apart. Where the second rendering read an act from PDF and the primary has it structured, the second rendering shows {{derived.reverse_pdf_absent}} differences that the structured rendering does not have ({{derived.reverse_pdf_also}} that it does). Differences of this kind come from reading structure out of PDFs, not from the law.
+- **Kept apart, never headline.** PDF-derived acts; preambles, transitional and final provisions, amending provisions and annexes; acts with conflicting duplicate identifiers; ranges and positional identifiers; "renderings disagree" (the second rendering contradicts the difference); "not comparable" (the second rendering lacks the act, the language or the version); acts not in force, with a missing language, or with different versions per language (not compared).
+
+### Checked against the official portals
+
+{{> portal_table}}
+
+### Precision (AI council)
+
+{{> council_table}}
+
+Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted blind on Markdown excerpts in each language; the majority counts. "Real" means the two Markdown renderings differ as reported. That is a fact about the renderings: it says nothing about the official text, which only the portal check above speaks to. A class is published as findings only at 90 % or more. None of the cantonal classes is published as findings; they are unverified candidates or kept apart.
+
+### Version drift between the two renderings
+
+{{> drift_table}}
+
+The full report, with what was not done, is [`CANTONS.md`](CANTONS.md). The method and the rules of the parsers are in [`docs/CANTONS_SPEC.md`](docs/CANTONS_SPEC.md).
