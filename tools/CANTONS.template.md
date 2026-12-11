@@ -1,0 +1,86 @@
+# CANTONS.md: the cantonal layer of lean-swiss-law (unattended run of 11 Dec 2026)
+
+Branch `cantons`, local commits only (nothing pushed). Numbers in tables and in bold come from `results/counts_cantons.json`, `results/cantons/*.json` and `council/cantons/precision.json` via `tools/render_cantons.py`; this file is rendered from `tools/CANTONS.template.md`.
+
+**Wording.** A cantonal finding is *a difference between the language versions as rendered in benjamin-arfa/swiss-law (snapshot {{snapshot.primary_date}}, commit `{{snapshot.primary_commit}}`)*. Only what was confirmed on a canton's official portal is called a difference in the official publication. Precision was judged by AI models, not by lawyers.
+
+## Sources
+
+- **Primary** (Lean data, kernel-checked theorems): [benjamin-arfa/swiss-law](https://github.com/benjamin-arfa/swiss-law), MIT, commit `{{snapshot.primary_commit}}` of {{snapshot.primary_date}}, shallow clone of 2026-12-11. Files `ch/<canton>/<lang>/<number>.md`. Origin per file from the front matter: `LexWork` and `LexFind+LexWork` = the canton's structured data; `LexFind` = text read from a PDF (page-break artefacts, no bold article lines). The extra files compared with swisslaw-git are acts not in force (`is_active: false`); where the flag is absent the act is taken to be in force (the data does not say more). Romansh is not in this source.
+- **Second reader** (corroboration only, Python): [jonashertner/swisslaw-git](https://github.com/jonashertner/swisslaw-git), CC0 1.0, commit `{{snapshot.second_commit}}` (versions up to {{snapshot.second_date}}). Texts of acts are not protected by copyright (Art. 5 URG).
+- **Official portals** (spot checks, GET only, 1 request/s, robots.txt read first; **{{derived.requests_used}}** of the 200 allowed requests used): belex.sites.be.ch, bdlf.fr.ch, lex.vs.ch, gr-lex.gr.ch. Each portal's JSON record of an act (`/api/<lang>/texts_of_law/<number>`) contains the official structured text (`xhtml_tol`), which `tools/portal_check.py` reads into the same keys as the parsers.
+- **Canton boundaries**: BFS ThemaKart Set 2026 (cantons 2026-01-01, generalised), Swiss OGD OPEN-BY; simplified to 42 KB (`site/data/canton_map.json`).
+- **Owner decisions during the run**: the two sources were swapped at 02:04 (benjamin-arfa/swiss-law became primary, swisslaw-git the second reader); a second-reader corroboration rule was added to the publication rule; cantonal authority pages were requested for the dashboard after the merge of `origin/main`.
+
+## What built, what did not
+
+Built and checked:
+- **Kernel**: `crossL` (`ChLaw/Cantons/Basic.lean`) compares any list of language trees pairwise, reusing the federal `merge`; `ChLaw/Cantons/Correct.lean` proves for all inputs that it returns exactly the plain specification (`crossL_spec`, `crossL_eq_some`, `crossL_two`, `crossL_three`) and that on de, fr, it it equals the federal `cross` (`cross_eq_crossL`); `ChLaw/Cantons/Test.lean` proves and refutes fixtures. Axioms used: `propext`, `Classical.choice`, `Quot.sound` only. Federal theorems untouched.
+- **Data and theorems**: **{{counts.lean.cross_theorems}}** acts as Lean data, one theorem each (`crossL [...] [...] = some [...] := by decide +kernel`), build green, **{{counts.cantons.BE.acts.quarantined}}** quarantined (BE), the same for the others (see table).
+- **Guards**: `check_federal_unchanged` (federal results byte-identical to the baseline; federal Lean and tools identical to `40bc63f`), `check_lean_source`, `check_keys_cantons`, `check_counts_cantons`, mutation test (flip a `live`, drop a node: the check fails), generator determinism (two runs byte-identical).
+- **Parsers**: primary `tools/parse_md_arfa.py`, second reader `tools/parse_md_canton.py` (de/fr/it/rm), golden tests for at least three acts per canton each; rules in `docs/CANTONS_SPEC.md` sections 5 and 6.
+- **Second reader**: corroboration per finding, version drift, reverse view, Romansh single-rendering report.
+- **Portal**: pilot (keys of 3 acts per canton against the official structure), recall check (random acts per canton), confirmation of every finding of a structured act.
+- **Council**: three blind seats on all non-PDF findings and on the PDF-derived classes (sample).
+- **Dashboard**: canton map, Cantons page, canton pages, cantonal search, act and finding pages (Gemini 4 Neon); see `site/NOTES.md`.
+
+## Scale ladder
+
+1. **Pilot** (3 acts per canton): every pilot difference read against the Markdown and the portal (be/661.11, be/661.521.1, be/945.1-1; FR, VS and GR pilots had none). Primary keys against official keys:
+
+{{> agreement_table}}
+
+2. **Rung 2** (60 acts per canton, fixed seed): primary against second reader, both structured and same version (table above). Three parser gaps were fixed (CORRECTIONS.md, cantonal layer).
+3. **All acts**: {{derived.compared_total_acts}} acts compared, build green.
+
+## Per canton
+
+{{> canton_table}}
+
+Kept apart (never headline), per canton: see `results/counts_cantons.json` → `findings.by_class_group`. Second reader on all findings: see `corroboration.status`.
+
+### Official portals
+
+{{> portal_table}}
+
+The portal confirmation rate of the headline cannot be computed: the headline is empty. The confirmation rate over all structured-act findings is in the table (Bern only, the other cantons have none).
+
+### Council precision
+
+{{> council_table}}
+
+### Version drift
+
+{{> drift_table}}
+
+## Five findings (each read by the orchestrating model against both renderings and the portal; not checked by a lawyer)
+
+1. **BE 945.1-1 (Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse), Art. 12 para. 3**: **confirmed on the official portal.** The German text has a paragraph number 3 with no text; its paragraph 1 holds two sentences that the French text splits into paragraphs 1 and 2, so the French paragraph 3 ("La dénonciation devient effective …") is the German paragraph 2. Kept apart (the article sits under "7 Schlussbestimmungen", context transitional/final), so it is not in the headline. https://www.belex.sites.be.ch/app/de/texts_of_law/945.1-1 · https://www.belex.sites.be.ch/app/fr/texts_of_law/945.1-1
+2. **BE 661.11 (Steuergesetz), transitional articles T4-1 and T4-2** (15 differences): **not confirmed** — the official structure is identical in both languages; the primary rendering places a quoted amending heading ("Art. 16") under a different transitional article in French. The second reader agrees with the portal (renderings disagree). https://www.belex.sites.be.ch/app/de/texts_of_law/661.11 · https://www.belex.sites.be.ch/app/fr/texts_of_law/661.11
+3. **BE 661.521.1, "5a"**: **not confirmed** — a heading "5a" in German and a numbered paragraph "5a" without text in French in the primary rendering; the portal has neither difference. https://www.belex.sites.be.ch/app/de/texts_of_law/661.521.1
+4. **FR 559.4 (PTI Schweiz convention), 88 differences** (PDF-derived): **not checkable on the portal** (PDF only). In the German PDF text the paragraph numbers are lost, so French paragraphs have no German counterpart by key; the provisions themselves are present in both. Council seats split on whether this is "real" (renderings differ) or an artefact. https://bdlf.fr.ch/app/de/texts_of_law/559.4
+5. **GR 803.110, Art. 21 para. 2** (Romansh report, second reader only): in swisslaw-git the Italian paragraph 2 is empty while German and Romansh have text; **not confirmed** — the official Italian text has the paragraph. https://www.gr-lex.gr.ch/app/it/texts_of_law/803.110
+
+Also read: VS 112.1 — swisslaw-git (PDF-derived German) has no article where the French has "Article unique"; the portal has Art. 1 in both languages (not confirmed).
+
+## Quarantine
+
+**{{counts.cantons.BE.acts.quarantined}}** / **{{counts.cantons.FR.acts.quarantined}}** / **{{counts.cantons.VS.acts.quarantined}}** / **{{counts.cantons.GR.acts.quarantined}}** acts quarantined (BE / FR / VS / GR): under the 1 % gate.
+
+## Providers and escalations
+
+- Claude Sonnet 5.5: second-reader parser, primary parser, generator and guards, corroboration and Romansh report, parser fixes (rung 2), council seat. Gemini 4 Neon (medium): dashboard. Gemini 4 Carbon and Grok 4.7 Fast: council seats. Claude Opus 5.5 (orchestrator): kernel generalisation and lemmas, portal tooling, pilot reading, adjudication, docs.
+- Escalations (Claude Fable 5.2): none. All providers were available.
+
+## Build time and memory
+
+See `results/cantons/generator_stats.json` and the build logs (`logs/build-cantons-*.log`, not committed): a clean cantonal build took about 10 minutes with `LEAN_NUM_THREADS=3`; the largest Lean process peaked at about 0.55 GB.
+
+## What was not done
+
+- Romansh is not kernel-checked (the primary has none); the Romansh comparison is a Python report on one rendering (unverified candidates).
+- PDF-derived acts were not checked against the official PDFs (the portal has no structured text for them).
+- Annex documents and old amendment tables are not read by the primary parser; unnumbered paragraphs and headings are not nodes.
+- In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force.
+- No per-directorate data: the primary source has no responsible directorate per act.
+- No human (lawyer or linguist) review; no outreach to the cantons or to the maintainers of the two renderings.
