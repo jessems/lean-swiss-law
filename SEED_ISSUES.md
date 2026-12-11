@@ -339,3 +339,59 @@ AS footnote) is read as repealed. About 0.6 % of containers have no repeal note;
   `council/precision/`.
 
 **Files to touch:** `tools/parse_akn.py`, `tests/test_parse.py`, `CORRECTIONS.md`, `docs/SPEC.md` (section 5.8).
+
+---
+
+## 14. Cantonal layer: Romansh in the kernel
+
+**Labels:** `cantons`, `data source`
+
+**Context.** The primary cantonal source (benjamin-arfa/swiss-law) has no Romansh, so Graubünden is kernel-checked
+in German and Italian only. Romansh is compared only in the second reader (swisslaw-git), in Python
+(`tools/romansh_report.py`, `results/cantons/romansh_summary.json`), as unverified candidates of a single rendering.
+
+**Acceptance criteria**
+- A Romansh source with a second, independent rendering, or the official portal's structured text (`/api/rm/texts_of_law/<nr>`) read under the portal's rate limit, as the basis of `crossL ["de", "rm", "it"]`.
+- Graubünden theorems over three languages; `crossL_three` in `ChLaw/Cantons/Correct.lean` already states what they mean.
+
+**Files to touch:** `tools/parse_md_arfa.py` or a new reader, `tools/generate_cantons.py`, `docs/CANTONS_SPEC.md`.
+
+---
+
+## 15. Cantonal layer: PDF-derived acts
+
+**Labels:** `cantons`, `parser`, `kept apart`
+
+**Context.** Every cantonal difference outside Bern comes from acts whose text the primary source read from a PDF
+(`source: LexFind`). These are kept apart. The portals publish these acts as PDF only, so the portal check cannot
+reach them by code. Where the second reader read an act from a PDF and the primary has it structured, the PDF-derived
+differences are absent from the structured rendering (`results/cantons/second_reader_diffs.json`).
+
+**Acceptance criteria**
+- A sample of the PDF-derived differences (`group = act_pdf` in `results/cantons/findings.csv.gz`) read against the official PDF of each language, with the result recorded per item.
+- A decision on whether this class should be listed at all.
+
+---
+
+## 16. Cantonal layer: "renderings disagree" list for the two maintainers
+
+**Labels:** `cantons`, `outreach`
+
+**Context.** `results/cantons/corroboration.csv` lists the differences in which the two Markdown renderings
+disagree (`second_status = contradicted`), together with the official portal's answer (`results/cantons/portal_confirmation.json`).
+These are likely conversion artefacts in one of the two renderings. No outreach was done.
+
+**Acceptance criteria**
+- A neutral list per repository, each item with the portal link, the two renderings' lines and the portal's structure.
+
+---
+
+## 17. Cantonal layer: annex articles and remaining parser gaps
+
+**Labels:** `cantons`, `parser`
+
+**Context.** The pilot against the official portal (`results/cantons/pilot_portal_agreement.json`) found annex
+articles (`A1-1`, ...) and some item rows that the primary parser does not read. See `docs/CANTONS_SPEC.md` section 6 (known limits) and `CORRECTIONS.md` (cantonal layer).
+
+**Acceptance criteria**
+- Golden tests for each gap; the pilot rerun from the cached portal records with the agreement per canton.
