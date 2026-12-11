@@ -85,9 +85,9 @@
     "fr"
    ],
    "provisions": {
-    "compared": 76098,
+    "compared": 76225,
     "definition": "nodes present in all compared languages, ctx body, id_kind designation in all; `compared` = html acts without dup_conflict",
-    "html_dup_conflict": 6473,
+    "html_dup_conflict": 6489,
     "pdf": 0
    }
   },
@@ -168,7 +168,7 @@
     "fr"
    ],
    "provisions": {
-    "compared": 71599,
+    "compared": 71603,
     "definition": "nodes present in all compared languages, ctx body, id_kind designation in all; `compared` = html acts without dup_conflict",
     "html_dup_conflict": 385,
     "pdf": 3588
@@ -187,7 +187,7 @@
      "html": 361,
      "pdf": 24
     },
-    "dup_conflict": 4,
+    "dup_conflict": 3,
     "not_compared": 284,
     "quarantined": 0,
     "total": 669
@@ -237,9 +237,9 @@
     "it"
    ],
    "provisions": {
-    "compared": 37543,
+    "compared": 38298,
     "definition": "nodes present in all compared languages, ctx body, id_kind designation in all; `compared` = html acts without dup_conflict",
-    "html_dup_conflict": 1538,
+    "html_dup_conflict": 792,
     "pdf": 659
    }
   },
@@ -288,7 +288,7 @@
     "fr"
    ],
    "provisions": {
-    "compared": 76887,
+    "compared": 76889,
     "definition": "nodes present in all compared languages, ctx body, id_kind designation in all; `compared` = html acts without dup_conflict",
     "html_dup_conflict": 815,
     "pdf": 0
@@ -5136,7 +5136,7 @@
    }
   ],
   "method": "official structured text (xhtml_tol) of the canton's LexWork portal, checked by code; Wilson 95 % intervals",
-  "requests_used_total": 129
+  "requests_used_total": 142
  },
  "precision": []
 }

@@ -5,21 +5,17 @@
    "canton": "BE",
    "langs": {
     "de": {
-     "common": 1856,
+     "common": 1860,
      "live_disagree": [
       "art_t4-1"
      ],
      "official_keys": 1861,
      "only_official": [
-      "art_229/para_1/let_a",
-      "art_229/para_1/let_b",
-      "art_229/para_1/let_c",
-      "art_229/para_1/let_d",
       "art_t4-1/para_1"
      ],
      "only_primary": [
-      "art_229/para_1/let_1",
-      "art_229/para_1/let_2",
+      "art_229/para_1/let_c/let_1",
+      "art_229/para_1/let_c/let_2",
       "art_38/para_1/let_g/let_1",
       "art_38/para_1/let_g/let_2",
       "art_38/para_1/let_g/let_3",
@@ -35,19 +31,15 @@
       "art_85/para_2/let_b/let_4"
      ],
      "portal_version": "2026-01-01",
-     "primary_keys": 1872
+     "primary_keys": 1876
     },
     "fr": {
-     "common": 1847,
+     "common": 1851,
      "live_disagree": [
       "art_t4-2"
      ],
      "official_keys": 1861,
      "only_official": [
-      "art_229/para_1/let_a",
-      "art_229/para_1/let_b",
-      "art_229/para_1/let_c",
-      "art_229/para_1/let_d",
       "art_t4-2/para_1",
       "art_t4-2/para_2",
       "art_t4-2/para_3",
@@ -62,8 +54,8 @@
      "only_primary": [
       "art_16/para_3/let_e",
       "art_16/para_3/let_f",
-      "art_229/para_1/let_1",
-      "art_229/para_1/let_2",
+      "art_229/para_1/let_c/let_1",
+      "art_229/para_1/let_c/let_2",
       "art_38/para_1/let_g/let_1",
       "art_38/para_1/let_g/let_2",
       "art_38/para_1/let_g/let_3",
@@ -77,7 +69,7 @@
       "art_85/para_2/let_b/let_2"
      ],
      "portal_version": "2026-01-01",
-     "primary_keys": 1865
+     "primary_keys": 1869
     }
    }
   },
@@ -261,13 +253,10 @@
    "canton": "VS",
    "langs": {
     "de": {
-     "common": 182,
+     "common": 184,
      "live_disagree": [],
      "official_keys": 184,
-     "only_official": [
-      "art_a1-1/para_3/let_a",
-      "art_a1-1/para_3/let_b"
-     ],
+     "only_official": [],
      "only_primary": [
       "art_11/para_3/let_a/let_1",
       "art_11/para_3/let_a/let_2",
@@ -275,16 +264,13 @@
       "art_11/para_3/let_a/let_4"
      ],
      "portal_version": "2025-07-01",
-     "primary_keys": 186
+     "primary_keys": 188
     },
     "fr": {
-     "common": 182,
+     "common": 184,
      "live_disagree": [],
      "official_keys": 184,
-     "only_official": [
-      "art_a1-1/para_3/let_a",
-      "art_a1-1/para_3/let_b"
-     ],
+     "only_official": [],
      "only_primary": [
       "art_11/para_3/let_a/let_1",
       "art_11/para_3/let_a/let_2",
@@ -292,7 +278,7 @@
       "art_11/para_3/let_a/let_4"
      ],
      "portal_version": "2025-07-01",
-     "primary_keys": 186
+     "primary_keys": 188
     }
    }
   },

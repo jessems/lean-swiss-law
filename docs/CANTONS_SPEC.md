@@ -305,7 +305,7 @@ without token are matched by word. (h) A numbered heading such as `### 1 00 VERW
 
 ## 6. Primary parser rules (benjamin-arfa/swiss-law)
 Authoritative description of `tools/parse_md_arfa.py` (subcommands `plan`, `parse`); tests `tests/test_parse_md_arfa.py`
-(24 tests: unit tests on the literal strings below, snippets, and 12 golden acts with pinned sha256). Counts are from the full
+(32 tests: unit tests on the literal strings below, snippets, and 18 golden acts with pinned sha256; the last six acts were added with the rung-2 fixes of 6.12). Counts are from the full
 run on the snapshot of `SNAPSHOT_CANTONS` (benjamin-arfa/swiss-law `c5f9137`, files `ch/<ct>/<lang>/<number>.md`; BE 1,088 de /
 1,005 fr, FR 1,598 / 1,598, VS 916 / 900, GR 669 de / 669 it). The input is untrusted third-party data: the parser only reads it.
 Run `python3 -I tools/parse_md_arfa.py plan`, then `python3 -I tools/parse_md_arfa.py parse --all [--jobs N]` (or `--act be/101.1
@@ -377,10 +377,10 @@ line; bullet; table row; standalone footnote call `[n]` (belongs to the current 
 `undefined_footnote_call` and kept as text) and amendment markers `*****` are never text; the footnote texts called from a node
 (its article header and title, its own lines) are its `fn`. Typographic differences of the rendering handled: an article header
 split over two lines (`**Art. 74` / `*******`), the marker inside the bold (`**Art. 93 *******` = `Art. 93` + `*****`),
-`Art. T1-1` / `Art. A1-1` / `Art. 3–5 *****` as plain (unbolded) lines.
+`Art. T1-1` / `Art. A1-1` / `Art. 3–5 *****` as plain (unbolded) lines, and the plain article forms of 6.12 (`Art. 10c bis`, `Art. 63a bis *****`, `Art. 97a'`, `Art. Art. 56b *****`, `Art. 107.`, `Art. 6 à 77`).
 
 **6.5 Nodes and keys.**
-* *Article*: bold line `**Art. <d>**` or plain `Art. <d>` (full line, optionally `*****` or `(nouveau)`). Key `art_<n>` (flat), `n` =
+* *Article*: bold line `**Art. <d>**` or plain `Art. <d>` (full line, optionally `*****` or `(nouveau)`; plain lines with a suffix word, an apostrophe, a doubled prefix, a trailing dot or a `6 à 77` range only under the lookahead of 6.12). Key `art_<n>` (flat), `n` =
   `norm_designation`: lower case, spaces removed, no dots (`.` -> `_`, `'` -> `prime`, as `tools/parse_md_canton.py`, so that `Art. 1.1` -> `1_1` cannot
   collide with `Art. 11`: BE 24 and VS 32 article headings have a dot), `1er`/`Article premier` -> `1`, `3 a` -> `3a`, `63a bis` -> `63abis`, `§ 3` -> `3`,
   prefixed `T1-1` -> `t1-1`, `A1-1` -> `a1-1`, `A1-1.1` -> `a1-1_1`, `T1 - 1` -> `t1-1`. Ranges `3–5`, `33-37`
@@ -392,8 +392,8 @@ split over two lines (`**Art. 74` / `*******`), the marker inside the bold (`**A
   number before the first article gives a top-level `para_<n>` (parent `""`).
 * *List item*: `  * a) text` (labels `a)`, `1)`, `aa)`, `a1)`, `3bis)`; a bullet without label is text, not a node) and table rows:
   `a ***** |  text`, `b)  |  text`, `|  1\.  |  text` (+ `---|---|---` after each row, the nested list of the source) are items when the first
-  cell is a label; rows of data tables (a header row followed by one `---|---`) are items only for `a)`/`1.`-style labels outside
-  annexes, else text. Label: `a)`, `a.`, `(a)`, `1\.` -> `a`, `1`; `b–d` -> `b-d` (range). Key `<parent>/let_<label>`; nesting by label kind
+  cell is a label; rows of data tables (a header row whose `---|---` follows it directly) are items only for `a)`/`1.`-style labels outside
+  annexes, else text (inside annexes only `a)` + text rows without a data cell are items, 6.12). Label: `a)`, `a.`, `(a)`, `1\.` -> `a`, `1`; `b–d` -> `b-d` (range). Key `<parent>/let_<label>`; nesting by label kind
   (alpha < num): a different kind is a child of the previous item, a kind already on the stack is a sibling at that level.
 * *Heading*: a single-line block (not directly after a paragraph number) that begins with a designation (`3.1 Text`, `2.4a`, `II. Text`,
   `A. Text`, `T1 Text`, `A1.1 Text`, `5a Text`) **and** is followed (next non-blank line) by an article start, another such heading or a ctx marker, and
@@ -441,8 +441,8 @@ bisherigen Rechtes`/`Abrogation d'un texte législatif` in different places of a
 `<n> text` at the start of a line, accepted only in sequence (1, 2, 3, ...); no items, no numbered headings; the ctx from title lines; form feeds removed. Not
 reliable for layouts with margin columns (GR: 20 of 44 acts give no node; FR 23/19 of 87). Counts: FR de 4,053 / fr 4,308 nodes, GR de 764 / it 750. Never headline.
 
-**6.9 Anomalies** (`{type, eid, detail}`): `duplicate_eid` (all parsed files, de/fr; GR de/it): BE 122/129, FR 269/283, GR 21/20, VS 13/13 (html acts: BE 23 acts, of which 14 with `agrees=false`;
-FR 8 / 2; GR 5 / 3; VS 7 / 4: quoted articles inside transitional provisions (be/661.11 T4: `Art. 16` inside `Art. T4-1`), repeated `a)` in separate data tables, `Art. 1.1`
+**6.9 Anomalies** (`{type, eid, detail}`): `duplicate_eid` (all parsed files, de/fr; GR de/it): BE 70/77, FR 265/279, GR 15/14, VS 12/12 (html acts: BE 20 acts, of which 14 with `agrees=false`;
+FR 6 / 2; GR 3 / 2; VS 6 / 4; before the fixes of 6.12: BE 122/129 (23 / 14), FR 269/283 (8 / 2), GR 21/20 (5 / 3), VS 13/13 (7 / 4): quoted articles inside transitional provisions (be/661.11 T4: `Art. 16` inside `Art. T4-1`), repeated `a)` in separate data tables, `Art. 1.1`
 vs `Art. 11`, numbered headings `1`, `2` in classification tables; acts with `agrees=false` must be kept apart, section 4); `empty_not_stub` (BE 12/11, FR 209/211 incl.
 pdf 200/210, VS 2/2: a number or title with no text and no marker: be/945.1-1 art. 12 para. 3 de, 7 BE acts, 6 FR acts, 2 VS acts in html); `no_nodes` (BE 9 acts per language,
 FR 23/19 pdf, GR 20/20 pdf: acts without articles, e.g. be/153.411.101, be/430.261.11); `undefined_footnote_call` (0); `parent_missing` (0); `unparseable_designation` (0).
@@ -459,9 +459,40 @@ files with identical key sets): BE 99.63% / 99.02% / 78.5% (1,256 files), FR 99.
 Residual differences are the second reader's nested numeric items (`let_a/let_1_2`, `let_N_N`) and numbered headings its rendering has and the primary lacks (BE `hd_N` 162), and
 the primary's `art_a1-1/para_n/let_n` annex rows (BE 146) and `Art. 33-37`-style tables.
 
+**6.12 Rung-2 fixes (2026-12-11).** Three gaps found by comparing 60 `html` acts per canton with the second reader and the portal pilot; each
+changes only the shapes below (checked by diffing the parsed JSON of all 5,002 files before and after: nothing else moves; tests
+`Rung2Fixes` and `test_rung2_*`). (1) *Non-bold article lines.* A line that is only an article designation, not bold and not taken by the
+plain rule of 6.4, starts an article when it follows a blank line, has at most 59 characters and matches `Art.|Artikel|Article|Articolo|§`
++ optional second prefix + a designation (`10c`, `63a`, `A1-1`) with an optional apostrophe and suffix word (`bis`, `ter`, `quater`, ...), optionally a
+range (`–`, `-`, `à`, `au`), an optional `.` and an optional `*****`, **and** the next non-blank line is a short title (at most 150 characters, not a
+paragraph number, bullet, table row, marker, footnote call or article start) followed, after optional blank lines, by a paragraph-number line (`1`, `2 …`);
+or the next non-blank line is a lone repeal stub (`… [4]`). The title becomes the `heading` of the article (as under a bold article) and sets its ctx
+by the title rule. `Art. 10c bis` gives `art_10cbis`. Quotations in amending text do not qualify: `Art. 862:` (colon), `Artikel 66 gilt sinngemäss.` (sentence),
+a designation glued to the line above, a designation followed by text without paragraph structure; the bold `**Art. 16**` quoted in be/661.11 `Art. T4-1`
+is read as before (the de/fr key differences of that act are unchanged: 13 missing, 2 `repealed_live`). The corpus has the shape in 6 acts: fr/431.0.1
+(`Art. 10c bis`), fr/214.5.1 (`Art. 107.`), fr/122.0.4 (`Art. 6 à 77`), gr/210.100 (`Art. 63a bis *****`, `Art. 63a ter *****`), gr/720.000 (`Art. 97a' *****`),
+vs/170.2 (`Art. Art. 56b *****`); the paragraphs of these articles were attached to the previous article (duplicates, first kept), they now sit under their own article.
+(2) *Item rows with an amendment marker and nested rows.* A table block counts as a data table (header row + one `---|---`) only if its first row
+does not start with `|` **and** the separator is the block's second line. The lists `a ***** |  text`, `b ***** |  text`, `c ***** |  text`, `|  1\. ***** |  text`
++ `---|---|---`, `d ***** |  text` (be/661.11 art. 229; the same layout in 21 more BE acts and in vs/822.201) were read as a data table whose bare labels `a`, `b`
+were text and whose nested `1\.` rows became `let_1`, `let_2` directly under the paragraph; they are now `let_a` .. `let_d` with `let_c/let_1`, `let_c/let_2`.
+(3) *Annexes.* GR annex articles (gr/430.300 `art_a1-1` .. `art_a1-4`: 21 official keys per language) are **not in the file**: the Markdown holds only the link line of the list
+`##  Anhänge` / `Allegati` (`* [Anhang 1 *****: Höchstanrechenbare Gehaltsansätze (Art. 9 Abs. 1)](https://www.gr-lex.gr.ch/api/annex_document_dictionaries/7945)`),
+the annex itself is a separate annex document of the portal (no `Art. A1-n` line in the file; of the GR files only 2 have such lines, and they are read). They cannot be parsed
+and stay a coverage limit (GR pilot: 90.1% of the official keys). The shape that is in the file and was lost: in annexes the rows of a table were all text; a row `a)  |  text  |`
+(label with `)` and text only, no data cell) is now an item (vs/540.101 annex 1 `art_a1-1/para_3/let_a`, `let_b`, as on the portal; fr/121.1, fr/770.32), while tariff rows
+with a data cell (`|  a)  |  Motorfahrrad  |  Fr. 21`) and numbered rows (`1\.`, `1.1.`) stay text.
+Effect (nodes per canton and language, before -> after): BE de 91,541 -> 91,710 and fr 91,534 -> 91,703 (+169 each: fix 2), FR 81,679 -> 81,695 and 81,934 -> 81,950 (+16: fix 1 +7, fix 3 +9),
+GR 42,013 -> 42,022 and 41,999 -> 42,008 (+9: fix 1), VS 83,214 -> 83,233 (+19: fix 1 +2, fix 2 +15, fix 3 +12, the last two overlap in vs/822.201). Key differences between the languages
+in `html` acts (ordered pairs): unchanged, BE 15 `missing` and 3 `repealed_live` in 3 acts, FR/GR/VS 0. Rung 2 (60 acts per canton, `tools/rung2_cantons.py`): BE keys in common
+99.18% -> 99.20% of the primary's / 99.47% -> 99.58% of the second reader's, identical key sets 98 -> 100 of 116 files; FR 99.91% -> 99.94% / 99.86% -> 99.95%, 108 -> 110 of 118; VS and GR unchanged.
+Portal pilot (12 acts, `tools/pilot_cantons.py`, cached portal records only): official keys found BE 99.51% -> 99.72% (only_official 19 -> 11, the rest is the T4 artefact of be/661.11),
+VS 99.69% -> 100%, FR 100%, GR 90.14% (unchanged: the annex documents). gr/210.100 had conflicting duplicate eids (`Art. 63a bis` paragraphs under `Art. 63a`); it has none now and enters the compared corpus
+(GR compared provisions 37,543 -> 38,298).
+
 **6.11 Known limits.** (a) Unnumbered paragraphs/headings and plain bullets are not nodes. (b) `5a *****` is a paragraph or a heading (6.10). (c) `empty_not_stub` nodes are
 `live=false` by the literal rule but have no marker: weak evidence (the rendering may have lost the text); keep apart like the federal `lbl_tab` limit. (d) Heading detection
 is heuristic (lookahead to an article start): a numbered classification line can become `hd_1`; ctx differs between languages in about 0.1-0.2% of common keys. (e) Items in data
-tables of annexes are text. (f) `Art. 97a'` -> `97aprime` and `Art. 1.1` -> `1_1` follow the second reader (the frozen spec only says: no dots). (g) The amendment tables, annex documents and PDF-embedded annexes are never read. (h) The in-force
+tables of annexes are text (except `a)` + text rows, 6.12). (f) `Art. 97a'` -> `97aprime` and `Art. 1.1` -> `1_1` follow the second reader (the frozen spec only says: no dots). (g) The amendment tables, annex documents and PDF-embedded annexes are never read. (h) The in-force
 determination rests on the LexFind catalog flag (6.3): 42 acts flagged `false` are in force in swisslaw-git. (i) The plain parser (6.8) is best effort. (j) A trailer after the last
-article (`Bern, 12. September 1984 ...`) is appended to the text of the last node, so a repealed last article followed by a signature block reads live.
+article (`Bern, 12. September 1984 ...`) is appended to the text of the last node, so a repealed last article followed by a signature block reads live. (k) GR annex documents (and those of the other cantons that are only a link line under `##  Anhänge`) are not in the primary Markdown (6.12); the portal's `art_a1-n` keys of such acts have no counterpart. (l) Tariff and data rows of annex tables stay text.

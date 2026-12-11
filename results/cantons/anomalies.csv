@@ -1,100 +1,4 @@
 actid,lang,source,type,eid,detail
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 155 repeats line 148
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 162 repeats line 148
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 171 repeats line 148
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 180 repeats line 148
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 189 repeats line 148
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 198 repeats line 148
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 157 repeats line 150
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 164 repeats line 150
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 173 repeats line 150
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 182 repeats line 150
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 191 repeats line 150
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 200 repeats line 150
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 159 repeats line 152
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 166 repeats line 152
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 175 repeats line 152
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 184 repeats line 152
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 193 repeats line 152
-be/122.26,de,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 202 repeats line 152
-be/122.26,de,parser,duplicate_eid,art_10/para_2a/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 219 repeats line 210
-be/122.26,de,parser,duplicate_eid,art_10/para_2a/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 228 repeats line 210
-be/122.26,de,parser,duplicate_eid,art_10/para_2a/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 221 repeats line 212
-be/122.26,de,parser,duplicate_eid,art_10/para_2a/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 230 repeats line 212
-be/122.26,de,parser,duplicate_eid,art_10/para_2a/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 223 repeats line 214
-be/122.26,de,parser,duplicate_eid,art_10/para_2a/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 232 repeats line 214
-be/122.26,de,parser,duplicate_eid,art_10/para_2b/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 247 repeats line 240
-be/122.26,de,parser,duplicate_eid,art_10/para_2b/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 249 repeats line 242
-be/122.26,de,parser,duplicate_eid,art_10/para_2b/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 251 repeats line 244
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 267 repeats line 260
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 274 repeats line 260
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 283 repeats line 260
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 290 repeats line 260
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 299 repeats line 260
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 308 repeats line 260
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 269 repeats line 262
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 276 repeats line 262
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 285 repeats line 262
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 292 repeats line 262
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 301 repeats line 262
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 310 repeats line 262
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 271 repeats line 264
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 278 repeats line 264
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 287 repeats line 264
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 294 repeats line 264
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 303 repeats line 264
-be/122.26,de,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 312 repeats line 264
-be/122.26,de,parser,duplicate_eid,art_10/para_3c/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 353 repeats line 346
-be/122.26,de,parser,duplicate_eid,art_10/para_3c/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 355 repeats line 348
-be/122.26,de,parser,duplicate_eid,art_10/para_3c/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 357 repeats line 350
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 157 repeats line 150
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 164 repeats line 150
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 173 repeats line 150
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 182 repeats line 150
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 191 repeats line 150
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 200 repeats line 150
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 159 repeats line 152
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 166 repeats line 152
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 175 repeats line 152
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 184 repeats line 152
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 193 repeats line 152
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 202 repeats line 152
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 161 repeats line 154
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 168 repeats line 154
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 177 repeats line 154
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 186 repeats line 154
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 195 repeats line 154
-be/122.26,fr,parser,duplicate_eid,art_10/para_2/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 204 repeats line 154
-be/122.26,fr,parser,duplicate_eid,art_10/para_2a/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 221 repeats line 212
-be/122.26,fr,parser,duplicate_eid,art_10/para_2a/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 230 repeats line 212
-be/122.26,fr,parser,duplicate_eid,art_10/para_2a/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 223 repeats line 214
-be/122.26,fr,parser,duplicate_eid,art_10/para_2a/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 232 repeats line 214
-be/122.26,fr,parser,duplicate_eid,art_10/para_2a/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 225 repeats line 216
-be/122.26,fr,parser,duplicate_eid,art_10/para_2a/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 234 repeats line 216
-be/122.26,fr,parser,duplicate_eid,art_10/para_2b/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 249 repeats line 242
-be/122.26,fr,parser,duplicate_eid,art_10/para_2b/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 251 repeats line 244
-be/122.26,fr,parser,duplicate_eid,art_10/para_2b/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 253 repeats line 246
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 269 repeats line 262
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 276 repeats line 262
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 285 repeats line 262
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 292 repeats line 262
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 301 repeats line 262
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 310 repeats line 262
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 271 repeats line 264
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 278 repeats line 264
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 287 repeats line 264
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 294 repeats line 264
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 303 repeats line 264
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 312 repeats line 264
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 273 repeats line 266
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 280 repeats line 266
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 289 repeats line 266
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 296 repeats line 266
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 305 repeats line 266
-be/122.26,fr,parser,duplicate_eid,art_10/para_3/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 314 repeats line 266
-be/122.26,fr,parser,duplicate_eid,art_10/para_3c/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 355 repeats line 348
-be/122.26,fr,parser,duplicate_eid,art_10/para_3c/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 357 repeats line 350
-be/122.26,fr,parser,duplicate_eid,art_10/para_3c/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 359 repeats line 352
 be/153.01,de,parser,duplicate_eid,hd_4,kind=heading repeats kind=heading; first kept; agrees=true; differs=-; line 2026 repeats line 1221
 be/153.01,fr,parser,duplicate_eid,hd_4,kind=heading repeats kind=heading; first kept; agrees=true; differs=-; line 2027 repeats line 1222
 be/153.011.1,de,parser,empty_not_stub,art_105,line 1989: article has no text and no children (title only or empty)
@@ -190,10 +94,6 @@ be/767.2,fr,parser,duplicate_eid,art_2/para_1/let_1,kind=item repeats kind=item;
 be/767.2,fr,parser,duplicate_eid,art_2/para_1/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 69 repeats line 51
 be/767.2,fr,parser,duplicate_eid,art_2/para_1/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 65 repeats line 53
 be/767.2,fr,parser,duplicate_eid,art_2/para_1/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 71 repeats line 53
-be/812.112,de,parser,duplicate_eid,art_31e/para_1/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 794 repeats line 781
-be/812.112,de,parser,duplicate_eid,art_31e/para_1/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 796 repeats line 783
-be/812.112,fr,parser,duplicate_eid,art_31e/para_1/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 795 repeats line 782
-be/812.112,fr,parser,duplicate_eid,art_31e/para_1/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 797 repeats line 784
 be/860.111,de,parser,duplicate_eid,art_8,kind=article repeats kind=article; first kept; agrees=false; differs=des; line 663 repeats line 271
 be/860.111,de,parser,duplicate_eid,art_8/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 666 repeats line 274
 be/860.111,de,parser,duplicate_eid,art_8/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 670 repeats line 278
@@ -226,10 +126,6 @@ be/862.71-1,de,parser,duplicate_eid,art_2/para_1/let_c,kind=item repeats kind=it
 be/862.71-1,fr,parser,duplicate_eid,art_2/para_1/let_a,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 77 repeats line 66
 be/862.71-1,fr,parser,duplicate_eid,art_2/para_1/let_b,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 79 repeats line 68
 be/862.71-1,fr,parser,duplicate_eid,art_2/para_1/let_c,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 81 repeats line 70
-be/922.111,de,parser,duplicate_eid,art_17a/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 378 repeats line 373
-be/922.111,de,parser,duplicate_eid,art_17a/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 380 repeats line 375
-be/922.111,fr,parser,duplicate_eid,art_17a/para_2/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 379 repeats line 374
-be/922.111,fr,parser,duplicate_eid,art_17a/para_2/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 381 repeats line 376
 be/935.901,de,parser,empty_not_stub,art_11,line 290: article has no text and no children (title only or empty)
 be/935.901,fr,parser,empty_not_stub,art_11,line 291: article has no text and no children (title only or empty)
 be/945.1-1,de,parser,empty_not_stub,art_12/para_3,line 211: paragraph has no text and no children (title only or empty)
@@ -515,8 +411,6 @@ fr/126.21,fr,parser,empty_not_stub,art_3,line 595: article has no text and no ch
 fr/126.21,fr,parser,empty_not_stub,art_4,line 596: article has no text and no children (title only or empty)
 fr/192.6,de,parser,empty_not_stub,art_9,line 281: article has no text and no children (title only or empty)
 fr/192.6,fr,parser,empty_not_stub,art_9,line 268: article has no text and no children (title only or empty)
-fr/214.5.1,de,parser,duplicate_eid,art_106/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 1623 repeats line 1615
-fr/214.5.1,fr,parser,duplicate_eid,art_106/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 1625 repeats line 1617
 fr/261.16,de,parser,duplicate_eid,art_4/para_1/let_1/let_a,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 120 repeats line 102
 fr/261.16,de,parser,duplicate_eid,art_4/para_1/let_1/let_b,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 122 repeats line 104
 fr/261.16,de,parser,duplicate_eid,art_4/para_1/let_1/let_c,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 124 repeats line 106
@@ -641,12 +535,6 @@ fr/412.1.8,fr,parser,duplicate_eid,art_5,kind=article repeats kind=article; firs
 fr/412.1.8,fr,parser,duplicate_eid,art_5,kind=article repeats kind=article; first kept; agrees=false; differs=live; line 1005 repeats line 73
 fr/412.1.8,fr,parser,empty_not_stub,art_5,line 1004: article has no text and no children (title only or empty)
 fr/412.1.8,fr,parser,empty_not_stub,art_5,line 1005: article has no text and no children (title only or empty)
-fr/431.0.1,de,parser,duplicate_eid,art_10c/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 238 repeats line 222
-fr/431.0.1,de,parser,duplicate_eid,art_10c/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 242 repeats line 226
-fr/431.0.1,de,parser,duplicate_eid,art_10c/para_3,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 246 repeats line 230
-fr/431.0.1,fr,parser,duplicate_eid,art_10c/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 238 repeats line 222
-fr/431.0.1,fr,parser,duplicate_eid,art_10c/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 242 repeats line 226
-fr/431.0.1,fr,parser,duplicate_eid,art_10c/para_3,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 246 repeats line 230
 fr/431.0.18,de,parser,duplicate_eid,art_4,kind=article repeats kind=article; first kept; agrees=false; differs=live; line 235 repeats line 61
 fr/431.0.18,de,parser,empty_not_stub,art_4,line 235: article has no text and no children (title only or empty)
 fr/431.0.18,fr,parser,duplicate_eid,art_4,kind=article repeats kind=article; first kept; agrees=false; differs=live; line 243 repeats line 61
@@ -1229,14 +1117,6 @@ gr/150.200,de,parser,duplicate_eid,art_21,kind=article repeats kind=article; fir
 gr/150.200,de,parser,duplicate_eid,art_21/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 450 repeats line 263
 gr/150.200,it,parser,duplicate_eid,art_21,kind=article repeats kind=article; first kept; agrees=false; differs=des; line 447 repeats line 260
 gr/150.200,it,parser,duplicate_eid,art_21/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 450 repeats line 263
-gr/210.100,de,parser,duplicate_eid,art_63a/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1197 repeats line 1165
-gr/210.100,de,parser,duplicate_eid,art_63a/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1213 repeats line 1165
-gr/210.100,de,parser,duplicate_eid,art_63a/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1201 repeats line 1169
-gr/210.100,de,parser,duplicate_eid,art_63a/para_3,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 1205 repeats line 1173
-gr/210.100,it,parser,duplicate_eid,art_63a/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1197 repeats line 1165
-gr/210.100,it,parser,duplicate_eid,art_63a/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1213 repeats line 1165
-gr/210.100,it,parser,duplicate_eid,art_63a/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1201 repeats line 1169
-gr/210.100,it,parser,duplicate_eid,art_63a/para_3,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 1205 repeats line 1173
 gr/217.200,de,parser,duplicate_eid,art_13/para_1/let_d/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 236 repeats line 231
 gr/217.200,de,parser,duplicate_eid,art_13/para_1/let_d/let_1,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 245 repeats line 231
 gr/217.200,de,parser,duplicate_eid,art_13/para_1/let_d/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 238 repeats line 233
@@ -1256,10 +1136,6 @@ gr/217.200,it,parser,duplicate_eid,art_18/para_1/let_a/let_1,kind=item repeats k
 gr/217.200,it,parser,duplicate_eid,art_18/para_1/let_a/let_2,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 388 repeats line 379
 gr/217.200,it,parser,duplicate_eid,art_18/para_1/let_a/let_3,kind=item repeats kind=item; first kept; agrees=true; differs=-; line 390 repeats line 381
 gr/546.710,de,parser,duplicate_eid,art_40,kind=article repeats kind=article; first kept; agrees=false; differs=ctx; line 622 repeats line 241
-gr/720.000,de,parser,duplicate_eid,art_97/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 2333 repeats line 2297
-gr/720.000,de,parser,duplicate_eid,art_97/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 2337 repeats line 2305
-gr/720.000,it,parser,duplicate_eid,art_97/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 2333 repeats line 2297
-gr/720.000,it,parser,duplicate_eid,art_97/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 2337 repeats line 2305
 gr/801.100,de,parser,duplicate_eid,art_19,kind=article repeats kind=article; first kept; agrees=false; differs=des; line 620 repeats line 336
 gr/801.100,de,parser,duplicate_eid,art_19/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 623 repeats line 339
 gr/801.100,de,parser,duplicate_eid,art_19/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 627 repeats line 343
@@ -1268,8 +1144,6 @@ gr/801.100,it,parser,duplicate_eid,art_19/para_1,kind=paragraph repeats kind=par
 gr/801.100,it,parser,duplicate_eid,art_19/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 627 repeats line 343
 vs/160.3,de,parser,empty_not_stub,art_26/para_8,line 356: paragraph has no text and no children (title only or empty)
 vs/160.3,fr,parser,empty_not_stub,art_26/para_8,line 357: paragraph has no text and no children (title only or empty)
-vs/170.2,de,parser,duplicate_eid,art_56a/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 1432 repeats line 1403
-vs/170.2,fr,parser,duplicate_eid,art_56a/para_1,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 1432 repeats line 1403
 vs/172.132,de,parser,duplicate_eid,art_13a/para_4,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 254 repeats line 246
 vs/172.132,fr,parser,duplicate_eid,art_13a/para_4,kind=paragraph repeats kind=paragraph; first kept; agrees=true; differs=-; line 252 repeats line 244
 vs/211.100,de,parser,duplicate_eid,art_4/para_2,kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 140 repeats line 115

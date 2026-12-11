@@ -309,6 +309,14 @@ DESTOK = r"[A-Za-z]{0,2}(?:\d+[A-Za-z]*)+(?:[.\-]\d+[A-Za-z]*)*"
 ART_PLAIN_RE = re.compile(
     r"^((?:Articolo|Artikel|Article|Art\.)\s*" + DESTOK + r"(?:\s*[–—-]\s*(?:Art\.\s*)?" + DESTOK + r")?)"
     r"(?:\s+\((?:nouveau|neu|nuovo)\))?\s*(?:\*+\s*)?(?:\*{5})?$")
+# A non-bold article line that ART_PLAIN_RE does not take: a suffix word (`Art. 10c bis`), an apostrophe (`Art. 97a'`),
+# a doubled prefix (`Art. Art. 56b *****`), a trailing dot (`Art. 107.`), a `6 à 77` range. It starts an article only
+# under the lookahead of nonbold_article_follow() (title + paragraph structure, or a repeal stub), never on its own.
+SUFFIX_WORD = r"(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)"
+DESTOK_X = DESTOK + r"(?:['’])?(?:\s+" + SUFFIX_WORD + r")?"
+ART_PLAIN_X_RE = re.compile(
+    r"^((?:Articolo|Artikel|Article|Art\.|§)\s*(?:(?:Articolo|Artikel|Article|Art\.)\s*)?"
+    + DESTOK_X + r"(?:\s*(?:[–—-]|à|au)\s*(?:Art\.\s*)?" + DESTOK_X + r")?)\s*\.?\s*(?:\*{5})?$", re.I)
 BULLET_RE = re.compile(r"^(\s*)\*\s+(.*)$")
 LABEL_RE = re.compile(
     r"^(\(?(?:[a-z]{1,3}\d?|\d{1,3}[a-z]{0,3}|[ivxlc]{1,6})(?:\s?[–—]\s?(?:[a-z]{1,3}|\d{1,3}))?(?:\)|\.|\\\.))(?:\s+|$)(.*)$")
@@ -319,6 +327,7 @@ HEADING_RE = re.compile(
     r"^(?P<num>(?:[IVXLC]+\.?|[A-Z]\.|\d+[a-z]?(?:\.\d+[a-z]?)*\.?|[TA]\d+[a-z]?(?:\.\d+[a-z]?)*\.?))\s+(?P<txt>\S.*)$")
 BARE_HEADING_RE = re.compile(r"^(?P<num>\d+[a-z]?(?:\.\d+[a-z]?)+\.?|[TA]\d+(?:\.\d+)*)(?P<txt>)$")
 STRICT_LABEL_RE = re.compile(r"^\s*(\(?(?:[a-z]{1,3}|\d{1,3}[a-z]{0,2}|[ivxlc]{1,6})(?:\)|\\?\.))\s*$")
+ANNEX_ALPHA_LABEL_RE = re.compile(r"^\s*(\(?[a-z]{1,3}\))\s*$")  # `a)` rows of annex tables are items, `1.` / `1.1.` rows are not
 FNCALL_LINE = re.compile(r"^\s*(?:\[\d+\]\s*)+$")
 MARK_LINE = re.compile(r"^\s*\*{5,}\s*$")
 
@@ -433,6 +442,27 @@ def parse_structured(body, first_line, lang):
     def is_art_start(ln):
         s = ln.rstrip()
         return bool(ART_BOLD_RE.match(s) or ART_BOLD_OPEN_RE.match(s) or ART_PLAIN_RE.match(s.strip()))
+
+    def nonbold_article_follow(i):
+        """Lines after a non-bold article designation at line i. -> (is_article, index of its title line or None).
+
+        An article as a bold one would be: [blank lines] a short title line [blank lines] a paragraph-number line
+        (`1`, `2 …`), or a lone repeal stub (`… [4]`). Anything else (a quotation inside amending text, a table cell,
+        a sentence) is not."""
+        j = next_nonblank(i + 1)
+        if j >= N:
+            return False, None
+        t = lines[j].strip()
+        ts = CALL_RE.sub("", MARK_RE.sub("", t)).strip()
+        if ts and is_blank_text(ts) and re.search(r"[….]", ts):
+            return True, None  # `Art. 6 à 77` + `… [4]`: a repealed article
+        if not ts or len(ts) > 150 or t.startswith("#") or "|" in t or PNUM_RE.match(t) or PNUM_STUB_RE.match(t) \
+                or BULLET_RE.match(lines[j]) or MARK_LINE.match(t) or FNCALL_LINE.match(t) or is_art_start(lines[j]):
+            return False, None
+        k = next_nonblank(j + 1)
+        if k < N and (PNUM_RE.match(lines[k].strip()) or PNUM_STUB_RE.match(lines[k].strip())):
+            return True, j
+        return False, None
 
     def heading_like(ln):
         s = MARK_RE.sub("", ln).strip()
@@ -601,9 +631,25 @@ def parse_structured(body, first_line, lang):
             mp = ART_PLAIN_RE.match(s)
             if mp and len(s) < 60:
                 m = mp
+        nb_title = None
+        if m is None and was_blank and len(s) < 60:
+            mx = ART_PLAIN_X_RE.match(s)
+            if mx:
+                ok, nb_title = nonbold_article_follow(i)
+                if ok:
+                    m = mx
         if m is not None:
-            start_article(m.group(1), ab, ln)
+            art = start_article(m.group(1), ab, ln)
             i += 1
+            if nb_title is not None:  # `Art. 10c bis` / blank / `Urheberrechte`: the title under a non-bold header
+                cleaned = B.clean(lines[nb_title].strip(), art)
+                if cleaned and not is_stub_text(cleaned):
+                    art["heading"] = cleaned
+                    state["title_ok"] = False
+                    mk = classify_marker(cleaned)
+                    if mk and mk != "annex":
+                        art["ctx"] = mk
+                    i = nb_title + 1
             continue
 
         # paragraph number -------------------------------------------------------------------
@@ -665,9 +711,11 @@ def parse_structured(body, first_line, lang):
             def is_sep(row):
                 return set(row.replace("|", "").replace(" ", "").replace(":", "")) <= {"-"}
             has_sep = any(is_sep(lines[k]) for k in block)
-            # a data table has one header row (not starting with '|') followed by '---|---'; the nested lists of the
-            # source are rows '|  1\\.  |  text' each followed by its own '---|---|---'
-            is_data = has_sep and not lines[block[0]].lstrip().startswith("|")
+            # a data table has one header row (not starting with '|') whose '---|---' follows directly; the nested lists
+            # of the source are rows '|  1\\.  |  text' each followed by its own '---|---|---', and a list `a ***** |  text`
+            # whose nested rows bring separators later in the block is not a data table (be/661.11 art. 229)
+            is_data = has_sep and not lines[block[0]].lstrip().startswith("|") and len(block) > 1 \
+                and is_sep(lines[block[1]])
             for k in block:
                 row = lines[k]
                 if is_sep(row):
@@ -682,8 +730,13 @@ def parse_structured(body, first_line, lang):
                 first = MARK_RE.sub("", cells[0]).strip()
                 in_annex = state["target"] is not None and state["target"]["ctx"] == "annex"
                 lab = None
-                if first and not (is_data and in_annex):  # rows of data tables in annexes are not items
-                    lab = (STRICT_LABEL_RE if is_data else TROW_LABEL_RE).match(first)
+                if first:
+                    if not is_data:
+                        lab = TROW_LABEL_RE.match(first)
+                    elif not in_annex:
+                        lab = STRICT_LABEL_RE.match(first)
+                    elif len(cells) == 2:  # rows of data tables in annexes are text (tariff rows `a) | text | Fr. 21` have a
+                        lab = ANNEX_ALPHA_LABEL_RE.match(first)  # data cell), except `a)` + text only (vs/540.101 annex 1)
                 if lab and len(cells) >= 2 and state["target"] is not None:
                     it = start_item(lab.group(1), absline(k))
                     for c in cells[1:]:

@@ -54,6 +54,19 @@ SHA256 = {
     ("gr/820.100", "it"): "ea0d5b77f61fca608963a624d914944e44d83e02d9529c397482aa8cbab9a827",
     ("gr/219.140", "de"): "c128b978da43d2f07cddbc82d5d960a8ab2540f2bee977a60ed121f168fca99a",
     ("gr/219.140", "it"): "6b72f7eb1d86966ec2e7d3e0649f13029e70d995d02340d25bb60718ebcaa732",
+    # added with the rung-2 parser fixes (non-bold article lines, `a ***** |` item rows, annex `a)` rows, GR annex documents)
+    ("be/661.11", "de"): "2745b3c769f0df35dc506ffa942bd8268aab317561cb800446d66a64905dc23d",
+    ("be/661.11", "fr"): "700df9eb75e44b7dc9af00c074a2a84fbc4f9e7ac74121838d1ddb02a4ac9e0d",
+    ("fr/431.0.1", "de"): "842f00711b7ab8d96b978636799936afd5a7e68345cd4549385138ef4377ffca",
+    ("fr/431.0.1", "fr"): "681a11164df3dd2446a2973716c32447fae9f896b006e6fedf056909d39e2c4d",
+    ("gr/210.100", "de"): "9fa6025542add24aa0015b18089614a023604671551181c6981abf98f0ea0ad2",
+    ("gr/210.100", "it"): "f8a1abf51681ebe117941ef73f4e7b31c33827392a422ec3a30479468e761144",
+    ("vs/540.101", "de"): "f4eb1706fa1bbc796a179b239c685d32d6226de89406ed3d2059bd5725dc9aab",
+    ("vs/540.101", "fr"): "90816f18ec1cb28ff1f08dd4d2ff3c35efd6b53896f921f9381f7c50d443b043",
+    ("gr/430.300", "de"): "211c3e100d2b672281b10b5224127f8296d8d813c5f29b8a786a8dd71c07f974",
+    ("gr/430.300", "it"): "f3eb31abb199798b042533ae0c476142badbe94769c91c0f4c7c82d4274851d2",
+    ("fr/122.0.4", "de"): "8ffc80f845956f36a531e20be622ba2e68d5792f8cefdcb03e485ce59327452a",
+    ("fr/122.0.4", "fr"): "6a399fcc5e24e2061a29ec8a26f0ceee705f8475e332c43b6bbb929404badfc7",
 }
 DOCS = {}  # (act, lang) -> {"nodes": {eid: node}, "list": [...], "anomalies": [...], "text": raw markdown}
 
@@ -92,6 +105,7 @@ class Normalisers(unittest.TestCase):
             "Art. A1-1.1": ("a1-1_1", "designation"), "Art. 1.1": ("1_1", "designation"),
             "Art. 97a'": ("97aprime", "designation"),
             "Art. 107.": ("107", "designation"), "Art. Art. 56b": ("56b", "designation"),
+            "Art. 10c bis": ("10cbis", "designation"), "Art. 63a ter": ("63ater", "designation"),
             "Art. 3–5": ("3-5", "range"), "Art. 33-37": ("33-37", "range"), "Art. 30 - 35": ("30-35", "range"),
             "Art. 6 à 77": ("6-77", "range"), "Art. 58a–58c": ("58a-58c", "range"),
             "Art. 8–8c": ("8-8c", "range"), "Art. 1 – Art. 10": ("1-10", "range"),
@@ -245,6 +259,87 @@ class Snippets(unittest.TestCase):
         self.assertIn("x", nodes["art_2/para_1"]["text"])
 
 
+class Rung2Fixes(unittest.TestCase):
+    """The three gaps found by rung 2 of the scale ladder (docs/CANTONS_SPEC.md 6.4, 6.5)."""
+
+    def test_non_bold_article_with_suffix_word_and_title_after_blank(self):
+        # fr/431.0.1: `**Art. 10c**` is bold, `Art. 10c bis` + blank + title is not
+        body = ("**Art. 10c**\nVerwertung\n\n1\n\nEins\n\nArt. 10c bis\n\nUrheberrechte\n\n1\n\nZwei\n\n2\n\nDrei\n\n"
+                "**Art. 10d**\nWeiteres\n\n1\n\nVier\n")
+        nodes, anomalies = snippet(body)
+        self.assertEqual(list(nodes), ["art_10c", "art_10c/para_1", "art_10cbis", "art_10cbis/para_1",
+                                       "art_10cbis/para_2", "art_10d", "art_10d/para_1"])
+        self.assertEqual((nodes["art_10cbis"]["kind"], nodes["art_10cbis"]["des"], nodes["art_10cbis"]["heading"],
+                          nodes["art_10cbis"]["text"]), ("article", "Art. 10c bis", "Urheberrechte", ""))
+        self.assertEqual(nodes["art_10cbis/para_1"]["text"], "Zwei")
+        self.assertEqual(nodes["art_10c/para_1"]["text"], "Eins")
+        self.assertEqual([a for a in anomalies if a["type"] == "duplicate_eid"], [])
+
+    def test_non_bold_article_variants(self):
+        body = ("**Art. 1**\nT\n\n1\n\nx\n\nArt. 63a bis *****\n\nc) Titel\n\n1\n\na\n\nArt. 63a ter *****\n\nd) Titel\n\n1\n\nb\n\n"
+                "Art. 97a' *****\n\nIII. Zuteilung\n\n1\n\nc\n\nArt. Art. 56b *****\n\nVollzug\n\n1\n\nd\n\n"
+                "Art. 107.\n\nInkraft\n\n1\n\ne\n\nArt. 6 à 77\n\n... [4]\n\n**Art. 8**\nT\n\n1\n\nf\n")
+        nodes, anomalies = snippet(body, fn_tail="  1. [1] a\n  2. [2] b\n  3. [3] c\n  4. [4] Abrogé\n")
+        self.assertEqual([k for k, v in nodes.items() if v["kind"] == "article"],
+                         ["art_1", "art_63abis", "art_63ater", "art_97aprime", "art_56b", "art_107", "art_6-77", "art_8"])
+        self.assertEqual(nodes["art_63abis"]["heading"], "c) Titel")
+        self.assertEqual(nodes["art_97aprime"]["heading"], "III. Zuteilung")
+        self.assertEqual(nodes["art_56b"]["des"], "Art. Art. 56b")
+        self.assertEqual(nodes["art_107"]["des"], "Art. 107")
+        for k in ("art_63abis/para_1", "art_63ater/para_1", "art_97aprime/para_1", "art_56b/para_1", "art_107/para_1"):
+            self.assertEqual(nodes[k]["parent"], k.split("/")[0], k)
+        # a repealed range: no title, the lone stub line
+        self.assertEqual((nodes["art_6-77"]["id_kind"], nodes["art_6-77"]["live"], nodes["art_6-77"]["text"]),
+                         ("range", False, "..."))
+        self.assertEqual(nodes["art_1"]["live"], True)
+        self.assertEqual([a for a in anomalies if a["type"] == "duplicate_eid"], [])
+
+    def test_non_bold_article_lookalikes_are_not_articles(self):
+        # a quotation / sentence / title without paragraph structure / a line glued to the text above is no article
+        body = ("**Art. 1**\nT\n\n1\n\nEs gilt:\nArt. 13 bis\n\nTitel\n\n2\n\nZwei\n\nArt. 12 bis\n\nDies ist eine Zeile.\n\n"
+                "Noch eine Zeile.\n\nArt. 862:\n\nWortlaut des Artikels.\n\nArtikel 66 gilt sinngemäss.\n\n3\n\nDrei\n")
+        nodes, anomalies = snippet(body)
+        self.assertEqual(list(nodes), ["art_1", "art_1/para_1", "art_1/para_2", "art_1/para_3"])
+        self.assertIn("Art. 13 bis", nodes["art_1/para_1"]["text"])
+        self.assertIn("Art. 12 bis", nodes["art_1/para_2"]["text"])
+        self.assertIn("Art. 862:", nodes["art_1/para_2"]["text"])
+        # the bold quotation keeps its old behaviour (be/661.11 T4: `**Art. 16**` inside `Art. T4-1`)
+        n2, an2 = snippet("**Art. 1**\nT\n\n1\n\nx\n\nArt. T4-1 *****\n\n**Art. 16**\n1\n\nQuote\n\nArt. T4-2 *****\n\n1\n\ny\n")
+        self.assertIn("art_16", n2)
+        self.assertEqual([a["eid"] for a in an2 if a["type"] == "duplicate_eid"], [])
+
+    def test_item_rows_with_marker_and_nested_rows(self):
+        # be/661.11 art. 229: `a ***** |  text` rows with nested `|  1\\. ***** |  text` rows each followed by `---|---|---`
+        body = ("**Art. 229**\nVerjährung\n\n1\n\nDie Strafverfolgung verjährt\n\na ***** |  drei Jahre\nb ***** |  sechs Jahre\n"
+                "c ***** |  bei vollendeter Hinterziehung\n|  1\\. ***** |  zehn Jahre\n---|---|---\n|  2\\. ***** |  zehn Jahre nach\n"
+                "---|---|---\nd ***** |  15 Jahre\n2\n\nText\n\n")
+        nodes, _ = snippet(body)
+        self.assertEqual([k for k in nodes if k.startswith("art_229/para_1/")],
+                         ["art_229/para_1/let_a", "art_229/para_1/let_b", "art_229/para_1/let_c",
+                          "art_229/para_1/let_c/let_1", "art_229/para_1/let_c/let_2", "art_229/para_1/let_d"])
+        self.assertTrue(all(nodes[k]["live"] for k in nodes))
+        self.assertEqual(nodes["art_229/para_1/let_c"]["text"], "bei vollendeter Hinterziehung")
+        self.assertEqual(nodes["art_229/para_1/let_c/let_2"]["parent"], "art_229/para_1/let_c")
+        self.assertEqual(nodes["art_229/para_1/let_d"]["parent"], "art_229/para_1")
+        # the separator that directly follows the first row still makes a data table (header + rows): rows are text
+        nodes, _ = snippet("**Art. 2**\n\n1\n\nTabelle\n\nName  |  Wert\n---|---\na  |  1\nb  |  2\n\n")
+        self.assertEqual(list(nodes), ["art_2", "art_2/para_1"])
+
+    def test_annex_rows_a_paren_are_items_data_rows_are_not(self):
+        # vs/540.101 annex 1 para 3: `a)  |  text  |` + `---|---|---`, nested 3-column rows are table data
+        body = ("**Art. 1**\nT\n\n1\n\nx\n\nA1 Anhang 1\n\nArt. A1-1\n\n1\n\nMindestens:\n\na)  |  Text eins  |\n---|---|---\n"
+                "|  1\\.  |  Zeile  |  2x pro Jahr\n---|---|---|---\nb)  |  Text zwei  |\n---|---|---\n\n"
+                "2\n\n1\\.  |  Motorfahrrad  |\n---|---|---\n|  a)  |  Elektrisch  |  Fr. 21\n---|---|---|---\n"
+                "|  b)  |  Anderes  |  Fr. 42\n---|---|---|---\n")
+        nodes, _ = snippet(body)
+        self.assertEqual([k for k in nodes if k.startswith("art_a1-1")],
+                         ["art_a1-1", "art_a1-1/para_1", "art_a1-1/para_1/let_a", "art_a1-1/para_1/let_b", "art_a1-1/para_2"])
+        self.assertEqual(nodes["art_a1-1/para_1/let_a"]["ctx"], "annex")
+        self.assertIn("Zeile", nodes["art_a1-1/para_1/let_a"]["text"])      # the numbered row is text of the item
+        self.assertIn("Elektrisch", nodes["art_a1-1/para_2"]["text"])       # tariff rows: text
+        self.assertEqual(nodes["art_a1-1/para_1"]["parent"], "art_a1-1")
+
+
 GOLDEN = {
     # act: {lang: (nodes, kinds, repealed, ctx counts)}
     "be/101.1": {"de": (685, {"article": 146, "heading": 42, "item": 117, "paragraph": 380}, 3,
@@ -396,6 +491,55 @@ class GoldenActs(unittest.TestCase):
         de, fr = DOCS[("be/661.521.1", "de")]["nodes"], DOCS[("be/661.521.1", "fr")]["nodes"]
         self.assertEqual(sorted(set(de) - set(fr)), ["hd_5a"])
         self.assertEqual(sorted(set(fr) - set(de)), ["art_7/para_5a"])
+
+    def test_rung2_non_bold_articles(self):
+        for lang, title in (("de", "Urheberrechte"), ("fr", "Droits d'auteur")):
+            n = DOCS[("fr/431.0.1", lang)]["nodes"]
+            self.assertEqual((n["art_10cbis"]["kind"], n["art_10cbis"]["heading"], n["art_10cbis"]["live"]),
+                             ("article", title, True), lang)
+            self.assertEqual([k for k in n if k.startswith("art_10cbis/")], ["art_10cbis/para_%d" % i for i in range(1, 6)])
+            self.assertEqual([k for k in n if k.startswith("art_10c/")], ["art_10c/para_%d" % i for i in range(1, 4)])
+            self.assertEqual([a for a in DOCS[("fr/431.0.1", lang)]["anomalies"] if a["type"] == "duplicate_eid"], [])
+        self.assertEqual(set(DOCS[("fr/431.0.1", "de")]["nodes"]), set(DOCS[("fr/431.0.1", "fr")]["nodes"]))
+        for lang in ("de", "it"):
+            n = DOCS[("gr/210.100", lang)]["nodes"]                       # `Art. 63a bis *****`, `Art. 63a ter *****`
+            self.assertEqual([k for k in n if k.startswith(("art_63abis", "art_63ater"))],
+                             ["art_63abis", "art_63abis/para_1", "art_63abis/para_2", "art_63abis/para_3", "art_63ater",
+                              "art_63ater/para_1"])
+        for lang in ("de", "fr"):                                          # `Art. 6 à 77` + `... [4]`
+            n = DOCS[("fr/122.0.4", lang)]["nodes"]
+            self.assertEqual((n["art_6-77"]["id_kind"], n["art_6-77"]["live"]), ("range", False))
+
+    def test_rung2_be_661_11_items_and_unchanged_t4(self):
+        for lang in ("de", "fr"):
+            n = DOCS[("be/661.11", lang)]["nodes"]
+            self.assertEqual([k for k in n if k.startswith("art_229/para_1/")],
+                             ["art_229/para_1/let_a", "art_229/para_1/let_b", "art_229/para_1/let_c",
+                              "art_229/para_1/let_c/let_1", "art_229/para_1/let_c/let_2", "art_229/para_1/let_d"], lang)
+            self.assertNotIn("art_229/para_1/let_1", n)
+            self.assertEqual(n["art_229/para_1/let_c/let_1"]["parent"], "art_229/para_1/let_c")
+            self.assertTrue(all(n[k]["live"] for k in n if k.startswith("art_229/para_1/")))
+        # the quoted `Art. 16` and the T4 articles are read as before: the only de/fr differences are the 13 + 2 known ones
+        de, fr = DOCS[("be/661.11", "de")]["nodes"], DOCS[("be/661.11", "fr")]["nodes"]
+        self.assertEqual(sorted(set(de) - set(fr)), ["art_t4-2/para_%s" % x for x in ("1", "2", "3", "3/let_a", "3/let_b", "3/let_c",
+                                                                                      "3/let_d", "3/let_e", "3/let_f", "4")])
+        self.assertEqual(sorted(set(fr) - set(de)), ["art_16/para_3/let_e", "art_16/para_3/let_f", "art_t4-1/para_1"])
+        self.assertEqual(sorted(k for k in set(de) & set(fr) if de[k]["live"] != fr[k]["live"]), ["art_t4-1", "art_t4-2"])
+
+    def test_rung2_annex_rows_and_gr_annex_documents(self):
+        for lang in ("de", "fr"):
+            n = DOCS[("vs/540.101", lang)]["nodes"]
+            self.assertEqual((n["art_a1-1/para_3/let_a"]["ctx"], n["art_a1-1/para_3/let_b"]["live"]), ("annex", True), lang)
+            self.assertEqual(n["art_a1-1/para_3/let_a"]["parent"], "art_a1-1/para_3")
+        # gr/430.300: the annex is a separate annex document (a link line under `##  Anhänge`), not in the file: there is no
+        # `Art. A1-1` to read, so the portal's art_a1-1 .. art_a1-4 cannot come from the primary Markdown
+        for lang in ("de", "it"):
+            d = DOCS[("gr/430.300", lang)]
+            body = d["text"].split("\n#  Änderungstabelle")[0].split("\n#  Tabella modifiche")[0]
+            self.assertEqual([ln for ln in body.split("\n") if re.match(r"^(\*\*)?Art\. A\d", ln)], [])
+            self.assertEqual(sum(1 for ln in body.split("\n") if "annex_document_dictionaries" in ln), 1)
+            self.assertEqual([k for k in d["nodes"] if k.startswith("art_a")], [])
+            self.assertNotIn("annex", {n["ctx"] for n in d["list"]})
 
     def test_pdf_derived_acts(self):
         for act, lang, arts in (("fr/121.4", "de", 23), ("fr/121.4", "fr", 23), ("gr/219.140", "de", None)):
