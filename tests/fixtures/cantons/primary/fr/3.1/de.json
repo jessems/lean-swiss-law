@@ -1,0 +1,57 @@
+{
+"actid": "fr/3.1",
+"anomalies": [],
+"canton": "FR",
+"lang": "de",
+"nodes": [
+{
+"ctx": "body",
+"des": "",
+"eid": "art_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 1,
+"live": true,
+"order": 0,
+"parent": "",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "1",
+"eid": "art_1/para_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "paragraph",
+"line": 2,
+"live": true,
+"order": 1,
+"parent": "art_1",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "",
+"eid": "art_2",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 3,
+"live": true,
+"order": 2,
+"parent": "",
+"text": "x"
+}
+],
+"number": "3.1",
+"sha256": "d7a757782ed3a95e7ba2702f5c276cd4c414a25d6bbe6de981aa20d9ed963e7f",
+"short": "FX",
+"text_source": "html",
+"title": "Fixture fr/3.1 de",
+"url": "https://example.invalid/fr/de/3.1",
+"version": "2026-01-01"
+}

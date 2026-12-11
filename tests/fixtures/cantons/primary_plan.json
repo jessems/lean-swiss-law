@@ -1,0 +1,347 @@
+{
+ "acts": [
+  {
+   "actid": "be/1.1",
+   "canton": "BE",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/be/de/1.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/1.1 de",
+     "url": "https://example.invalid/be/de/1.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/be/fr/1.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/1.1 fr",
+     "url": "https://example.invalid/be/fr/1.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "1.1",
+   "slug": "1.1"
+  },
+  {
+   "actid": "be/2.1",
+   "canton": "BE",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/be/de/2.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/2.1 de",
+     "url": "https://example.invalid/be/de/2.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/be/fr/2.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/2.1 fr",
+     "url": "https://example.invalid/be/fr/2.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "2.1",
+   "slug": "2.1"
+  },
+  {
+   "actid": "be/6.1",
+   "canton": "BE",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/be/de/6.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/6.1 de",
+     "url": "https://example.invalid/be/de/6.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/be/fr/6.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/6.1 fr",
+     "url": "https://example.invalid/be/fr/6.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "6.1",
+   "slug": "6.1"
+  },
+  {
+   "actid": "be/6.2",
+   "canton": "BE",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/be/de/6.2.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/6.2 de",
+     "url": "https://example.invalid/be/de/6.2",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/be/fr/6.2.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/6.2 fr",
+     "url": "https://example.invalid/be/fr/6.2",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "6.2",
+   "slug": "6.2"
+  },
+  {
+   "actid": "be/7.1",
+   "canton": "BE",
+   "class": "version_mismatch",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/be/de/7.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/7.1 de",
+     "url": "https://example.invalid/be/de/7.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/be/fr/7.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/7.1 fr",
+     "url": "https://example.invalid/be/fr/7.1",
+     "version": "2025-01-01"
+    }
+   },
+   "number": "7.1",
+   "slug": "7.1"
+  },
+  {
+   "actid": "be/8.1",
+   "canton": "BE",
+   "class": "missing_language",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/be/de/8.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture be/8.1 de",
+     "url": "https://example.invalid/be/de/8.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "8.1",
+   "slug": "8.1"
+  },
+  {
+   "actid": "fr/3.1",
+   "canton": "FR",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/fr/de/3.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture fr/3.1 de",
+     "url": "https://example.invalid/fr/de/3.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/fr/fr/3.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture fr/3.1 fr",
+     "url": "https://example.invalid/fr/fr/3.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "3.1",
+   "slug": "3.1"
+  },
+  {
+   "actid": "fr/9.1",
+   "canton": "FR",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/fr/de/9.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture fr/9.1 de",
+     "url": "https://example.invalid/fr/de/9.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/fr/fr/9.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture fr/9.1 fr",
+     "url": "https://example.invalid/fr/fr/9.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "9.1",
+   "slug": "9.1"
+  },
+  {
+   "actid": "gr/11.1",
+   "canton": "GR",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "it"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/gr/de/11.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture gr/11.1 de",
+     "url": "https://example.invalid/gr/de/11.1",
+     "version": "2026-01-01"
+    },
+    "it": {
+     "file": "ch/gr/it/11.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture gr/11.1 it",
+     "url": "https://example.invalid/gr/it/11.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "11.1",
+   "slug": "11.1"
+  },
+  {
+   "actid": "gr/5.1",
+   "canton": "GR",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "it"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/gr/de/5.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture gr/5.1 de",
+     "url": "https://example.invalid/gr/de/5.1",
+     "version": "2026-01-01"
+    },
+    "it": {
+     "file": "ch/gr/it/5.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture gr/5.1 it",
+     "url": "https://example.invalid/gr/it/5.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "5.1",
+   "slug": "5.1"
+  },
+  {
+   "actid": "vs/10.1",
+   "canton": "VS",
+   "class": "html",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/vs/de/10.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture vs/10.1 de",
+     "url": "https://example.invalid/vs/de/10.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/vs/fr/10.1.md",
+     "short": "FX",
+     "text": "html",
+     "title": "Fixture vs/10.1 fr",
+     "url": "https://example.invalid/vs/fr/10.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "10.1",
+   "slug": "10.1"
+  },
+  {
+   "actid": "vs/4.1",
+   "canton": "VS",
+   "class": "pdf",
+   "expected_langs": [
+    "de",
+    "fr"
+   ],
+   "langs": {
+    "de": {
+     "file": "ch/vs/de/4.1.md",
+     "short": "FX",
+     "text": "pdf",
+     "title": "Fixture vs/4.1 de",
+     "url": "https://example.invalid/vs/de/4.1",
+     "version": "2026-01-01"
+    },
+    "fr": {
+     "file": "ch/vs/fr/4.1.md",
+     "short": "FX",
+     "text": "pdf",
+     "title": "Fixture vs/4.1 fr",
+     "url": "https://example.invalid/vs/fr/4.1",
+     "version": "2026-01-01"
+    }
+   },
+   "number": "4.1",
+   "slug": "4.1"
+  }
+ ],
+ "source": {
+  "fixture": true
+ }
+}

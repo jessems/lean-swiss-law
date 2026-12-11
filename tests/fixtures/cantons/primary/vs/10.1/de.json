@@ -1,0 +1,29 @@
+{
+"actid": "vs/10.1",
+"anomalies": [],
+"canton": "VS",
+"lang": "de",
+"nodes": [
+{
+"ctx": "body",
+"des": "",
+"eid": "art_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 1,
+"live": true,
+"order": 0,
+"parent": "",
+"text": "x"
+}
+],
+"number": "10.1",
+"sha256": "0dd67887070ffd37c4cd08cb0e7f2a5037b950f60e2e5e2331528dc0cd37aa9a",
+"short": "FX",
+"text_source": "html",
+"title": "Fixture vs/10.1 de",
+"url": "https://example.invalid/vs/de/10.1",
+"version": "2026-01-01"
+}

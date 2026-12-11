@@ -1,0 +1,43 @@
+{
+"actid": "vs/4.1",
+"anomalies": [],
+"canton": "VS",
+"lang": "de",
+"nodes": [
+{
+"ctx": "body",
+"des": "",
+"eid": "art_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 1,
+"live": true,
+"order": 0,
+"parent": "",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "",
+"eid": "art_2",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 2,
+"live": true,
+"order": 1,
+"parent": "",
+"text": "x"
+}
+],
+"number": "4.1",
+"sha256": "5448975627051447c41ad81fe95e121389e50556a9e5028e1fdd3f002539eed9",
+"short": "FX",
+"text_source": "pdf",
+"title": "Fixture vs/4.1 de",
+"url": "https://example.invalid/vs/de/4.1",
+"version": "2026-01-01"
+}

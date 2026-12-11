@@ -1,0 +1,57 @@
+{
+"actid": "gr/11.1",
+"anomalies": [],
+"canton": "GR",
+"lang": "it",
+"nodes": [
+{
+"ctx": "body",
+"des": "",
+"eid": "art_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 1,
+"live": true,
+"order": 0,
+"parent": "",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "1",
+"eid": "art_1/para_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "paragraph",
+"line": 2,
+"live": true,
+"order": 1,
+"parent": "art_1",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "a",
+"eid": "art_1/para_1/let_a",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "item",
+"line": 3,
+"live": true,
+"order": 2,
+"parent": "art_1/para_1",
+"text": "x"
+}
+],
+"number": "11.1",
+"sha256": "b9b10273828aff260c0d194e712c1a4c8699b536cc05ce477319550ddf1cb3b7",
+"short": "FX",
+"text_source": "html",
+"title": "Fixture gr/11.1 it",
+"url": "https://example.invalid/gr/it/11.1",
+"version": "2026-01-01"
+}

@@ -1,0 +1,57 @@
+{
+"actid": "gr/5.1",
+"anomalies": [],
+"canton": "GR",
+"lang": "it",
+"nodes": [
+{
+"ctx": "body",
+"des": "",
+"eid": "art_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 1,
+"live": true,
+"order": 0,
+"parent": "",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "",
+"eid": "art_2",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 2,
+"live": true,
+"order": 1,
+"parent": "",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "",
+"eid": "art_3",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 3,
+"live": true,
+"order": 2,
+"parent": "",
+"text": "x"
+}
+],
+"number": "5.1",
+"sha256": "104c65df5f875650083e809e18aec709b0063145dde28ca47c84f8819f0e5cb4",
+"short": "FX",
+"text_source": "html",
+"title": "Fixture gr/5.1 it",
+"url": "https://example.invalid/gr/it/5.1",
+"version": "2026-01-01"
+}

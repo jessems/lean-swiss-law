@@ -1,0 +1,71 @@
+{
+"actid": "gr/11.1",
+"anomalies": [],
+"canton": "GR",
+"lang": "de",
+"nodes": [
+{
+"ctx": "body",
+"des": "",
+"eid": "art_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 1,
+"live": true,
+"order": 0,
+"parent": "",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "1",
+"eid": "art_1/para_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "paragraph",
+"line": 2,
+"live": true,
+"order": 1,
+"parent": "art_1",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "a",
+"eid": "art_1/para_1/let_a",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "item",
+"line": 3,
+"live": true,
+"order": 2,
+"parent": "art_1/para_1",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "b",
+"eid": "art_1/para_1/let_b",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "item",
+"line": 4,
+"live": true,
+"order": 3,
+"parent": "art_1/para_1",
+"text": "x"
+}
+],
+"number": "11.1",
+"sha256": "d7164a97c8364b03cfa184676fe628a5dad963e6d994ec286fb58dea826d4325",
+"short": "FX",
+"text_source": "html",
+"title": "Fixture gr/11.1 de",
+"url": "https://example.invalid/gr/de/11.1",
+"version": "2026-01-01"
+}

@@ -1,0 +1,49 @@
+{
+"actid": "be/6.2",
+"anomalies": [
+{
+"detail": "kind=article repeats kind=article; first kept; agrees=true; differs=-",
+"eid": "art_2",
+"type": "duplicate_eid"
+}
+],
+"canton": "BE",
+"lang": "fr",
+"nodes": [
+{
+"ctx": "body",
+"des": "",
+"eid": "art_1",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 1,
+"live": true,
+"order": 0,
+"parent": "",
+"text": "x"
+},
+{
+"ctx": "body",
+"des": "",
+"eid": "art_2",
+"fn": [],
+"heading": "",
+"id_kind": "designation",
+"kind": "article",
+"line": 2,
+"live": true,
+"order": 1,
+"parent": "",
+"text": "x"
+}
+],
+"number": "6.2",
+"sha256": "1524740f8d4c6de4ecfe868a0e6d38882ba430fcc6843c8667e3ed40d5f0db9a",
+"short": "FX",
+"text_source": "html",
+"title": "Fixture be/6.2 fr",
+"url": "https://example.invalid/be/fr/6.2",
+"version": "2026-01-01"
+}
