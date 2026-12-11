@@ -22,7 +22,12 @@ LOG = CACHE / "reqlog.txt"
 UA = "lean-swiss-law research client (max 1 req/s)"
 MAX_REQUESTS = 200
 HOSTS = {"BE": "https://www.belex.sites.be.ch", "FR": "https://bdlf.fr.ch",
-         "VS": "https://lex.vs.ch", "GR": "https://www.gr-lex.gr.ch"}
+         "VS": "https://lex.vs.ch", "GR": "https://www.gr-lex.gr.ch",
+         # LexWork portals of single-language cantons (consistency pilot)
+         "SG": "https://www.gesetzessammlung.sg.ch", "AG": "https://gesetzessammlungen.ag.ch",
+         "LU": "https://srl.lu.ch", "BS": "https://www.gesetzessammlung.bs.ch", "BL": "https://bl.clex.ch",
+         "ZG": "https://bgs.zg.ch", "TG": "https://www.rechtsbuch.tg.ch", "SO": "https://bgs.so.ch",
+         "GL": "https://gesetze.gl.ch", "AR": "https://ar.clex.ch"}
 
 
 def used():

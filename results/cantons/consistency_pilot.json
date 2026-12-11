@@ -1,0 +1,6474 @@
+{
+ "cantons": {
+  "ag/de": {
+   "acts_checked": 401,
+   "acts_with_hits": 7,
+   "article_gap": 1,
+   "articles": 10624,
+   "duplicate": 2,
+   "letter_gap": 3,
+   "not_in_force": 520,
+   "paragraph_gap": 2,
+   "pdf_derived_skipped": 60
+  },
+  "ar/de": {
+   "acts_checked": 266,
+   "acts_with_hits": 9,
+   "articles": 6459,
+   "letter_gap": 12,
+   "not_in_force": 115,
+   "pdf_derived_skipped": 60
+  },
+  "be/de": {
+   "acts_checked": 720,
+   "acts_with_hits": 46,
+   "articles": 20829,
+   "duplicate": 21,
+   "letter_gap": 47,
+   "not_in_force": 368,
+   "paragraph_gap": 1
+  },
+  "be/fr": {
+   "acts_checked": 638,
+   "acts_with_hits": 43,
+   "articles": 19395,
+   "duplicate": 27,
+   "letter_gap": 46,
+   "not_in_force": 367
+  },
+  "bl/de": {
+   "acts_checked": 859,
+   "acts_with_hits": 27,
+   "article_gap": 8,
+   "articles": 15945,
+   "duplicate": 15,
+   "letter_gap": 8,
+   "not_in_force": 289,
+   "paragraph_gap": 3
+  },
+  "bs/de": {
+   "acts_checked": 1065,
+   "acts_with_hits": 19,
+   "article_gap": 2,
+   "articles": 17228,
+   "duplicate": 3,
+   "letter_gap": 10,
+   "not_in_force": 455,
+   "paragraph_gap": 5,
+   "pdf_derived_skipped": 2
+  },
+  "fr/de": {
+   "acts_checked": 707,
+   "acts_with_hits": 3,
+   "articles": 18071,
+   "duplicate": 2,
+   "not_in_force": 799,
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 92
+  },
+  "fr/fr": {
+   "acts_checked": 707,
+   "acts_with_hits": 3,
+   "articles": 18071,
+   "duplicate": 2,
+   "not_in_force": 799,
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 92
+  },
+  "gl/de": {
+   "acts_checked": 470,
+   "acts_with_hits": 14,
+   "articles": 9786,
+   "letter_gap": 15,
+   "not_in_force": 255,
+   "paragraph_gap": 2,
+   "pdf_derived_skipped": 7
+  },
+  "gr/de": {
+   "acts_checked": 361,
+   "acts_with_hits": 4,
+   "articles": 9588,
+   "duplicate": 3,
+   "letter_gap": 2,
+   "not_in_force": 258,
+   "pdf_derived_skipped": 50
+  },
+  "gr/it": {
+   "acts_checked": 361,
+   "acts_with_hits": 4,
+   "articles": 9588,
+   "duplicate": 3,
+   "letter_gap": 2,
+   "not_in_force": 258,
+   "pdf_derived_skipped": 50
+  },
+  "lu/de": {
+   "acts_checked": 583,
+   "acts_with_hits": 23,
+   "article_order": 1,
+   "articles": 13905,
+   "duplicate": 6,
+   "letter_gap": 15,
+   "not_in_force": 398,
+   "paragraph_gap": 5,
+   "pdf_derived_skipped": 38
+  },
+  "sg/de": {
+   "acts_checked": 719,
+   "acts_with_hits": 9,
+   "article_gap": 3,
+   "articles": 15172,
+   "duplicate": 2,
+   "letter_gap": 3,
+   "not_in_force": 676,
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 10
+  },
+  "so/de": {
+   "acts_checked": 416,
+   "acts_with_hits": 8,
+   "article_gap": 1,
+   "article_order": 1,
+   "articles": 11076,
+   "duplicate": 5,
+   "letter_gap": 5,
+   "not_in_force": 544,
+   "pdf_derived_skipped": 138
+  },
+  "tg/de": {
+   "acts_checked": 456,
+   "acts_with_hits": 11,
+   "article_gap": 3,
+   "articles": 11046,
+   "letter_gap": 7,
+   "not_in_force": 152,
+   "paragraph_gap": 5,
+   "pdf_derived_skipped": 1
+  },
+  "vs/de": {
+   "acts_checked": 680,
+   "acts_with_hits": 15,
+   "article_gap": 2,
+   "articles": 17739,
+   "duplicate": 4,
+   "letter_gap": 3,
+   "not_in_force": 236,
+   "paragraph_gap": 6
+  },
+  "vs/fr": {
+   "acts_checked": 664,
+   "acts_with_hits": 15,
+   "article_gap": 2,
+   "articles": 17460,
+   "duplicate": 4,
+   "letter_gap": 3,
+   "not_in_force": 236,
+   "paragraph_gap": 6
+  },
+  "zg/de": {
+   "acts_checked": 628,
+   "acts_with_hits": 13,
+   "article_gap": 3,
+   "article_order": 1,
+   "articles": 9224,
+   "duplicate": 9,
+   "letter_gap": 5,
+   "not_in_force": 227,
+   "paragraph_gap": 3,
+   "pdf_derived_skipped": 60
+  }
+ },
+ "hits": [
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_99/para_1",
+   "file": "swiss-law-arfa/ch/be/de/101.1.md",
+   "have": [
+    "a",
+    "e"
+   ],
+   "lang": "de",
+   "line": 1648,
+   "missing": [
+    "b",
+    "c",
+    "d"
+   ],
+   "number": "101.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_24/para_1",
+   "file": "swiss-law-arfa/ch/be/de/102.111.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p"
+   ],
+   "lang": "de",
+   "line": 443,
+   "missing": [
+    "e",
+    "f"
+   ],
+   "number": "102.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_133/para_1",
+   "file": "swiss-law-arfa/ch/be/de/151.211.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "k"
+   ],
+   "lang": "de",
+   "line": 2495,
+   "missing": [
+    "h",
+    "i"
+   ],
+   "number": "151.211"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_8/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.211.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "l",
+    "m",
+    "n"
+   ],
+   "lang": "de",
+   "line": 251,
+   "missing": [
+    "i",
+    "k"
+   ],
+   "number": "152.211"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_4/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.111.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "n",
+    "o",
+    "r",
+    "u",
+    "v",
+    "w"
+   ],
+   "lang": "de",
+   "line": 141,
+   "missing": [
+    "b",
+    "c",
+    "k",
+    "l",
+    "m",
+    "p",
+    "q",
+    "s",
+    "t"
+   ],
+   "number": "152.221.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f",
+    "i"
+   ],
+   "lang": "de",
+   "line": 307,
+   "missing": [
+    "d",
+    "e",
+    "g",
+    "h"
+   ],
+   "number": "152.221.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.131.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s"
+   ],
+   "lang": "de",
+   "line": 65,
+   "missing": [
+    "k"
+   ],
+   "number": "152.221.131"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.131.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "h",
+    "i",
+    "k",
+    "l"
+   ],
+   "lang": "de",
+   "line": 159,
+   "missing": [
+    "e",
+    "f",
+    "g"
+   ],
+   "number": "152.221.131"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.141.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f"
+   ],
+   "lang": "de",
+   "line": 214,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "152.221.141"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_11/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.141.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 246,
+   "missing": [
+    "e",
+    "f"
+   ],
+   "number": "152.221.141"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.181.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "p",
+    "t"
+   ],
+   "lang": "de",
+   "line": 196,
+   "missing": [
+    "n",
+    "o",
+    "q",
+    "r",
+    "s"
+   ],
+   "number": "152.221.181"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_12/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.181.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f"
+   ],
+   "lang": "de",
+   "line": 284,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "152.221.181"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.191.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n"
+   ],
+   "lang": "de",
+   "line": 38,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "152.221.191"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/de/152.221.191.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "lang": "de",
+   "line": 64,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "152.221.191"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_47/para_1",
+   "file": "swiss-law-arfa/ch/be/de/153.011.1.md",
+   "have": [
+    "a",
+    "b",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q"
+   ],
+   "lang": "de",
+   "line": 987,
+   "missing": [
+    "c",
+    "d",
+    "e"
+   ],
+   "number": "153.011.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_196/para_1",
+   "file": "swiss-law-arfa/ch/be/de/153.011.1.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 3452,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "153.011.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_209/para_2",
+   "file": "swiss-law-arfa/ch/be/de/153.011.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g"
+   ],
+   "lang": "de",
+   "line": 3638,
+   "missing": [
+    "e",
+    "f"
+   ],
+   "number": "153.011.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 127 repeats line 123",
+   "eid": "art_28/para_1/let_1",
+   "file": "swiss-law-arfa/ch/be/de/154.61.md",
+   "lang": "de",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 129 repeats line 125",
+   "eid": "art_28/para_1/let_2",
+   "file": "swiss-law-arfa/ch/be/de/154.61.md",
+   "lang": "de",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 138 repeats line 131",
+   "eid": "art_28/para_1/let_3",
+   "file": "swiss-law-arfa/ch/be/de/154.61.md",
+   "lang": "de",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 140 repeats line 133",
+   "eid": "art_28/para_1/let_4",
+   "file": "swiss-law-arfa/ch/be/de/154.61.md",
+   "lang": "de",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 84 repeats line 80",
+   "eid": "art_6/para_2",
+   "file": "swiss-law-arfa/ch/be/de/154.61.md",
+   "lang": "de",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_24/para_1",
+   "file": "swiss-law-arfa/ch/be/de/170.511.md",
+   "have": [
+    "a",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "de",
+   "line": 418,
+   "missing": [
+    "b",
+    "c",
+    "e",
+    "f"
+   ],
+   "number": "170.511"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_31/para_1",
+   "file": "swiss-law-arfa/ch/be/de/170.511.md",
+   "have": [
+    "a",
+    "d"
+   ],
+   "lang": "de",
+   "line": 553,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "170.511"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 897 repeats line 731",
+   "eid": "art_79",
+   "file": "swiss-law-arfa/ch/be/de/211.1.md",
+   "lang": "de",
+   "number": "211.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_3/para_1",
+   "file": "swiss-law-arfa/ch/be/de/213.318.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "n",
+    "o"
+   ],
+   "lang": "de",
+   "line": 72,
+   "missing": [
+    "i",
+    "k",
+    "l",
+    "m"
+   ],
+   "number": "213.318"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_7/para_1",
+   "file": "swiss-law-arfa/ch/be/de/213.318.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m"
+   ],
+   "lang": "de",
+   "line": 141,
+   "missing": [
+    "e",
+    "f",
+    "g"
+   ],
+   "number": "213.318"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 254 repeats line 234",
+   "eid": "art_12b/para_2",
+   "file": "swiss-law-arfa/ch/be/de/215.341.1.md",
+   "lang": "de",
+   "number": "215.341.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 471 repeats line 459",
+   "eid": "art_19/para_4",
+   "file": "swiss-law-arfa/ch/be/de/430.251.1.md",
+   "lang": "de",
+   "number": "430.251.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_26/para_2",
+   "file": "swiss-law-arfa/ch/be/de/431.51.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "k",
+    "l"
+   ],
+   "lang": "de",
+   "line": 374,
+   "missing": [
+    "h",
+    "i"
+   ],
+   "number": "431.51"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des,live; line 933 repeats line 695",
+   "eid": "art_21",
+   "file": "swiss-law-arfa/ch/be/de/432.210.md",
+   "lang": "de",
+   "number": "432.210"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 854 repeats line 636",
+   "eid": "art_31",
+   "file": "swiss-law-arfa/ch/be/de/432.211.1.md",
+   "lang": "de",
+   "number": "432.211.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 201 repeats line 192",
+   "eid": "art_11/para_1",
+   "file": "swiss-law-arfa/ch/be/de/432.213.12.md",
+   "lang": "de",
+   "number": "432.213.12"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_5/para_2",
+   "file": "swiss-law-arfa/ch/be/de/432.271.1.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 129,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "432.271.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_21g/para_1",
+   "file": "swiss-law-arfa/ch/be/de/435.111.1.md",
+   "have": [
+    "a",
+    "c"
+   ],
+   "lang": "de",
+   "line": 679,
+   "missing": [
+    "b"
+   ],
+   "number": "435.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des,live; line 957 repeats line 874",
+   "eid": "art_33",
+   "file": "swiss-law-arfa/ch/be/de/435.111.1.md",
+   "lang": "de",
+   "number": "435.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_41/para_1",
+   "file": "swiss-law-arfa/ch/be/de/435.111.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 671,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "435.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_36/para_1",
+   "file": "swiss-law-arfa/ch/be/de/436.11.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "r"
+   ],
+   "lang": "de",
+   "line": 820,
+   "missing": [
+    "p",
+    "q"
+   ],
+   "number": "436.11"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_50/para_1",
+   "file": "swiss-law-arfa/ch/be/de/436.111.1.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 887,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "436.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_37/para_1",
+   "file": "swiss-law-arfa/ch/be/de/436.91.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u"
+   ],
+   "lang": "de",
+   "line": 751,
+   "missing": [
+    "m",
+    "n"
+   ],
+   "number": "436.91"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_39/para_1",
+   "file": "swiss-law-arfa/ch/be/de/436.91.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "m",
+    "n"
+   ],
+   "lang": "de",
+   "line": 808,
+   "missing": [
+    "i",
+    "k",
+    "l"
+   ],
+   "number": "436.91"
+  },
+  {
+   "canton": "BE",
+   "check": "paragraph_gap",
+   "eid": "art_65",
+   "file": "swiss-law-arfa/ch/be/de/439.32-1.md",
+   "have": [
+    3,
+    4
+   ],
+   "lang": "de",
+   "line": 1100,
+   "missing": [
+    1,
+    2
+   ],
+   "number": "439.32-1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_31/para_2",
+   "file": "swiss-law-arfa/ch/be/de/631.1.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 636,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "631.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=ctx; line 6087 repeats line 374",
+   "eid": "art_16",
+   "file": "swiss-law-arfa/ch/be/de/661.11.md",
+   "lang": "de",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=ctx; line 6088 repeats line 377",
+   "eid": "art_16/para_1",
+   "file": "swiss-law-arfa/ch/be/de/661.11.md",
+   "lang": "de",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_7/para_1/let_4",
+   "file": "swiss-law-arfa/ch/be/de/661.312.59.md",
+   "have": [
+    "a",
+    "c",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 278,
+   "missing": [
+    "b"
+   ],
+   "number": "661.312.59"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 1156 repeats line 1152",
+   "eid": "art_6/let_a",
+   "file": "swiss-law-arfa/ch/be/de/725.1.md",
+   "lang": "de",
+   "number": "725.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 1158 repeats line 1154",
+   "eid": "art_6/let_b",
+   "file": "swiss-law-arfa/ch/be/de/725.1.md",
+   "lang": "de",
+   "number": "725.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_42/para_1",
+   "file": "swiss-law-arfa/ch/be/de/741.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "n",
+    "o",
+    "p",
+    "q"
+   ],
+   "lang": "de",
+   "line": 854,
+   "missing": [
+    "i",
+    "k",
+    "l",
+    "m"
+   ],
+   "number": "741.111"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 212 repeats line 208",
+   "eid": "art_6/para_3",
+   "file": "swiss-law-arfa/ch/be/de/762.415.md",
+   "lang": "de",
+   "number": "762.415"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 133 repeats line 129",
+   "eid": "art_6/para_3",
+   "file": "swiss-law-arfa/ch/be/de/811.011.md",
+   "lang": "de",
+   "number": "811.011"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/de/811.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "u",
+    "v",
+    "w"
+   ],
+   "lang": "de",
+   "line": 65,
+   "missing": [
+    "q",
+    "r",
+    "s",
+    "t"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_3/para_1",
+   "file": "swiss-law-arfa/ch/be/de/811.111.md",
+   "have": [
+    "a",
+    "e"
+   ],
+   "lang": "de",
+   "line": 100,
+   "missing": [
+    "b",
+    "c",
+    "d"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/be/de/811.111.md",
+   "have": [
+    "a",
+    "b",
+    "e"
+   ],
+   "lang": "de",
+   "line": 140,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_75/para_4",
+   "file": "swiss-law-arfa/ch/be/de/811.111.md",
+   "have": [
+    "a",
+    "b",
+    "f"
+   ],
+   "lang": "de",
+   "line": 1292,
+   "missing": [
+    "c",
+    "d",
+    "e"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_17/para_2",
+   "file": "swiss-law-arfa/ch/be/de/822.111.md",
+   "have": [
+    "a",
+    "d"
+   ],
+   "lang": "de",
+   "line": 231,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "822.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/be/de/836.11.md",
+   "have": [
+    "a",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 41,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "836.11"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_2",
+   "file": "swiss-law-arfa/ch/be/de/842.111.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "f"
+   ],
+   "lang": "de",
+   "line": 267,
+   "missing": [
+    "e"
+   ],
+   "number": "842.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_14/para_1",
+   "file": "swiss-law-arfa/ch/be/de/860.1.md",
+   "have": [
+    "a",
+    "g",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "de",
+   "line": 181,
+   "missing": [
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "number": "860.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_80/para_1",
+   "file": "swiss-law-arfa/ch/be/de/860.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "de",
+   "line": 1467,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "860.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 663 repeats line 271",
+   "eid": "art_8",
+   "file": "swiss-law-arfa/ch/be/de/860.111.md",
+   "lang": "de",
+   "number": "860.111"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 840 repeats line 521",
+   "eid": "art_27",
+   "file": "swiss-law-arfa/ch/be/de/860.22.md",
+   "lang": "de",
+   "number": "860.22"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 848 repeats line 531",
+   "eid": "art_27/para_1/let_b",
+   "file": "swiss-law-arfa/ch/be/de/860.22.md",
+   "lang": "de",
+   "number": "860.22"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_13/para_1",
+   "file": "swiss-law-arfa/ch/be/de/910.112.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 188,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "910.112"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_21/para_2",
+   "file": "swiss-law-arfa/ch/be/de/910.112.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 484,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "910.112"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/de/910.113.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "lang": "de",
+   "line": 63,
+   "missing": [
+    11
+   ],
+   "number": "910.113"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_3/para_1",
+   "file": "swiss-law-arfa/ch/be/de/930.1.md",
+   "have": [
+    "a",
+    "b",
+    "i",
+    "k"
+   ],
+   "lang": "de",
+   "line": 87,
+   "missing": [
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "number": "930.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_19/para_1",
+   "file": "swiss-law-arfa/ch/be/de/935.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "i"
+   ],
+   "lang": "de",
+   "line": 428,
+   "missing": [
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "number": "935.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/de/935.211.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "de",
+   "line": 79,
+   "missing": [
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "number": "935.211.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_99/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/101.1.md",
+   "have": [
+    "a",
+    "e"
+   ],
+   "lang": "fr",
+   "line": 1649,
+   "missing": [
+    "b",
+    "c",
+    "d"
+   ],
+   "number": "101.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_24/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/102.111.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p"
+   ],
+   "lang": "fr",
+   "line": 444,
+   "missing": [
+    "e",
+    "f"
+   ],
+   "number": "102.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_133/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/151.211.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "k"
+   ],
+   "lang": "fr",
+   "line": 2499,
+   "missing": [
+    "h",
+    "i"
+   ],
+   "number": "151.211"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_8/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.211.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "l",
+    "m",
+    "n"
+   ],
+   "lang": "fr",
+   "line": 253,
+   "missing": [
+    "i",
+    "k"
+   ],
+   "number": "152.211"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_4/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.111.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "n",
+    "o",
+    "r",
+    "u",
+    "v",
+    "w"
+   ],
+   "lang": "fr",
+   "line": 141,
+   "missing": [
+    "b",
+    "c",
+    "k",
+    "l",
+    "m",
+    "p",
+    "q",
+    "s",
+    "t"
+   ],
+   "number": "152.221.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f",
+    "i"
+   ],
+   "lang": "fr",
+   "line": 307,
+   "missing": [
+    "d",
+    "e",
+    "g",
+    "h"
+   ],
+   "number": "152.221.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.131.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s"
+   ],
+   "lang": "fr",
+   "line": 65,
+   "missing": [
+    "k"
+   ],
+   "number": "152.221.131"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.131.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "h",
+    "i",
+    "k",
+    "l"
+   ],
+   "lang": "fr",
+   "line": 159,
+   "missing": [
+    "e",
+    "f",
+    "g"
+   ],
+   "number": "152.221.131"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.141.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 215,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "152.221.141"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_11/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.141.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g",
+    "h",
+    "i"
+   ],
+   "lang": "fr",
+   "line": 247,
+   "missing": [
+    "e",
+    "f"
+   ],
+   "number": "152.221.141"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.181.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "p",
+    "t"
+   ],
+   "lang": "fr",
+   "line": 197,
+   "missing": [
+    "n",
+    "o",
+    "q",
+    "r",
+    "s"
+   ],
+   "number": "152.221.181"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_12/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.181.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 285,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "152.221.181"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.191.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n"
+   ],
+   "lang": "fr",
+   "line": 39,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "152.221.191"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/152.221.191.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "lang": "fr",
+   "line": 65,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "152.221.191"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_47/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/153.011.1.md",
+   "have": [
+    "a",
+    "b",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q"
+   ],
+   "lang": "fr",
+   "line": 988,
+   "missing": [
+    "c",
+    "d",
+    "e"
+   ],
+   "number": "153.011.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_196/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/153.011.1.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 3457,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "153.011.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_209/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/153.011.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "g"
+   ],
+   "lang": "fr",
+   "line": 3643,
+   "missing": [
+    "e",
+    "f"
+   ],
+   "number": "153.011.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 122 repeats line 118",
+   "eid": "art_28/para_1/let_1",
+   "file": "swiss-law-arfa/ch/be/fr/154.61.md",
+   "lang": "fr",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 124 repeats line 120",
+   "eid": "art_28/para_1/let_2",
+   "file": "swiss-law-arfa/ch/be/fr/154.61.md",
+   "lang": "fr",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 133 repeats line 126",
+   "eid": "art_28/para_1/let_3",
+   "file": "swiss-law-arfa/ch/be/fr/154.61.md",
+   "lang": "fr",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 135 repeats line 128",
+   "eid": "art_28/para_1/let_4",
+   "file": "swiss-law-arfa/ch/be/fr/154.61.md",
+   "lang": "fr",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 81 repeats line 77",
+   "eid": "art_6/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/154.61.md",
+   "lang": "fr",
+   "number": "154.61"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_24/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/170.511.md",
+   "have": [
+    "a",
+    "d",
+    "g",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "fr",
+   "line": 418,
+   "missing": [
+    "b",
+    "c",
+    "e",
+    "f"
+   ],
+   "number": "170.511"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_31/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/170.511.md",
+   "have": [
+    "a",
+    "d"
+   ],
+   "lang": "fr",
+   "line": 553,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "170.511"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 897 repeats line 731",
+   "eid": "art_79",
+   "file": "swiss-law-arfa/ch/be/fr/211.1.md",
+   "lang": "fr",
+   "number": "211.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_3/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/213.318.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "n",
+    "o"
+   ],
+   "lang": "fr",
+   "line": 72,
+   "missing": [
+    "i",
+    "k",
+    "l",
+    "m"
+   ],
+   "number": "213.318"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_7/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/213.318.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m"
+   ],
+   "lang": "fr",
+   "line": 141,
+   "missing": [
+    "e",
+    "f",
+    "g"
+   ],
+   "number": "213.318"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 255 repeats line 235",
+   "eid": "art_12b/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/215.341.1.md",
+   "lang": "fr",
+   "number": "215.341.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 471 repeats line 459",
+   "eid": "art_19/para_4",
+   "file": "swiss-law-arfa/ch/be/fr/430.251.1.md",
+   "lang": "fr",
+   "number": "430.251.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_26/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/431.51.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "k",
+    "l"
+   ],
+   "lang": "fr",
+   "line": 373,
+   "missing": [
+    "h",
+    "i"
+   ],
+   "number": "431.51"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des,live; line 934 repeats line 696",
+   "eid": "art_21",
+   "file": "swiss-law-arfa/ch/be/fr/432.210.md",
+   "lang": "fr",
+   "number": "432.210"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 855 repeats line 637",
+   "eid": "art_31",
+   "file": "swiss-law-arfa/ch/be/fr/432.211.1.md",
+   "lang": "fr",
+   "number": "432.211.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 202 repeats line 193",
+   "eid": "art_11/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/432.213.12.md",
+   "lang": "fr",
+   "number": "432.213.12"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_5/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/432.271.1.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 129,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "432.271.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_21g/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/435.111.1.md",
+   "have": [
+    "a",
+    "c"
+   ],
+   "lang": "fr",
+   "line": 680,
+   "missing": [
+    "b"
+   ],
+   "number": "435.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des,live; line 958 repeats line 875",
+   "eid": "art_33",
+   "file": "swiss-law-arfa/ch/be/fr/435.111.1.md",
+   "lang": "fr",
+   "number": "435.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_41/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/435.111.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 672,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "435.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_36/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/436.11.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "r"
+   ],
+   "lang": "fr",
+   "line": 820,
+   "missing": [
+    "p",
+    "q"
+   ],
+   "number": "436.11"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_50/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/436.111.1.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 887,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "436.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_37/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/436.91.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u"
+   ],
+   "lang": "fr",
+   "line": 751,
+   "missing": [
+    "m",
+    "n"
+   ],
+   "number": "436.91"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_39/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/436.91.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "m",
+    "n"
+   ],
+   "lang": "fr",
+   "line": 808,
+   "missing": [
+    "i",
+    "k",
+    "l"
+   ],
+   "number": "436.91"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=ctx; line 6088 repeats line 375",
+   "eid": "art_16",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=ctx; line 6089 repeats line 378",
+   "eid": "art_16/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=ctx; line 6093 repeats line 387",
+   "eid": "art_16/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=ctx; line 6097 repeats line 391",
+   "eid": "art_16/para_3",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=ctx; line 6101 repeats line 395",
+   "eid": "art_16/para_3/let_a",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=ctx; line 6103 repeats line 397",
+   "eid": "art_16/para_3/let_b",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=ctx; line 6105 repeats line 399",
+   "eid": "art_16/para_3/let_c",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live,ctx; line 6107 repeats line 401",
+   "eid": "art_16/para_3/let_d",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=ctx; line 6113 repeats line 402",
+   "eid": "art_16/para_4",
+   "file": "swiss-law-arfa/ch/be/fr/661.11.md",
+   "lang": "fr",
+   "number": "661.11"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_7/para_1/let_4",
+   "file": "swiss-law-arfa/ch/be/fr/661.312.59.md",
+   "have": [
+    "a",
+    "c",
+    "d",
+    "e"
+   ],
+   "lang": "fr",
+   "line": 279,
+   "missing": [
+    "b"
+   ],
+   "number": "661.312.59"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 1156 repeats line 1152",
+   "eid": "art_6/let_a",
+   "file": "swiss-law-arfa/ch/be/fr/725.1.md",
+   "lang": "fr",
+   "number": "725.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 1158 repeats line 1154",
+   "eid": "art_6/let_b",
+   "file": "swiss-law-arfa/ch/be/fr/725.1.md",
+   "lang": "fr",
+   "number": "725.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_42/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/741.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "n",
+    "o",
+    "p",
+    "q"
+   ],
+   "lang": "fr",
+   "line": 855,
+   "missing": [
+    "i",
+    "k",
+    "l",
+    "m"
+   ],
+   "number": "741.111"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 212 repeats line 208",
+   "eid": "art_6/para_3",
+   "file": "swiss-law-arfa/ch/be/fr/762.415.md",
+   "lang": "fr",
+   "number": "762.415"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/811.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "u",
+    "v",
+    "w"
+   ],
+   "lang": "fr",
+   "line": 65,
+   "missing": [
+    "q",
+    "r",
+    "s",
+    "t"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_3/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/811.111.md",
+   "have": [
+    "a",
+    "e"
+   ],
+   "lang": "fr",
+   "line": 100,
+   "missing": [
+    "b",
+    "c",
+    "d"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/811.111.md",
+   "have": [
+    "a",
+    "b",
+    "e"
+   ],
+   "lang": "fr",
+   "line": 140,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_75/para_4",
+   "file": "swiss-law-arfa/ch/be/fr/811.111.md",
+   "have": [
+    "a",
+    "b",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 1292,
+   "missing": [
+    "c",
+    "d",
+    "e"
+   ],
+   "number": "811.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_17/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/822.111.md",
+   "have": [
+    "a",
+    "d"
+   ],
+   "lang": "fr",
+   "line": 232,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "822.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/836.11.md",
+   "have": [
+    "a",
+    "d",
+    "e"
+   ],
+   "lang": "fr",
+   "line": 42,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "836.11"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_9/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/842.111.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 268,
+   "missing": [
+    "e"
+   ],
+   "number": "842.111.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_14/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/860.1.md",
+   "have": [
+    "a",
+    "g",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "fr",
+   "line": 181,
+   "missing": [
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "number": "860.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_80/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/860.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "fr",
+   "line": 1467,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "860.1"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 663 repeats line 271",
+   "eid": "art_8",
+   "file": "swiss-law-arfa/ch/be/fr/860.111.md",
+   "lang": "fr",
+   "number": "860.111"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 841 repeats line 522",
+   "eid": "art_27",
+   "file": "swiss-law-arfa/ch/be/fr/860.22.md",
+   "lang": "fr",
+   "number": "860.22"
+  },
+  {
+   "canton": "BE",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 849 repeats line 532",
+   "eid": "art_27/para_1/let_b",
+   "file": "swiss-law-arfa/ch/be/fr/860.22.md",
+   "lang": "fr",
+   "number": "860.22"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_13/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/910.112.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 188,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "910.112"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_21/para_2",
+   "file": "swiss-law-arfa/ch/be/fr/910.112.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ],
+   "lang": "fr",
+   "line": 484,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "910.112"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/910.113.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "lang": "fr",
+   "line": 63,
+   "missing": [
+    11
+   ],
+   "number": "910.113"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_3/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/930.1.md",
+   "have": [
+    "a",
+    "b",
+    "i",
+    "k"
+   ],
+   "lang": "fr",
+   "line": 87,
+   "missing": [
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "number": "930.1"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_19/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/935.111.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "i"
+   ],
+   "lang": "fr",
+   "line": 430,
+   "missing": [
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "number": "935.111"
+  },
+  {
+   "canton": "BE",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/be/fr/935.211.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "fr",
+   "line": 80,
+   "missing": [
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "number": "935.211.1"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_23/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/10.md",
+   "have": [
+    "a",
+    "c",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 399,
+   "missing": [
+    "b"
+   ],
+   "number": "10"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_71/para_2",
+   "file": "swiss-law-arfa/ch/lu/de/10.md",
+   "have": [
+    "a",
+    "b",
+    "d"
+   ],
+   "lang": "de",
+   "line": 1167,
+   "missing": [
+    "c"
+   ],
+   "number": "10"
+  },
+  {
+   "canton": "LU",
+   "check": "paragraph_gap",
+   "eid": "art_18",
+   "file": "swiss-law-arfa/ch/lu/de/228.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 293,
+   "missing": [
+    2
+   ],
+   "number": "228"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_13/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/255.md",
+   "have": [
+    "a",
+    "b",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 238,
+   "missing": [
+    "c"
+   ],
+   "number": "255"
+  },
+  {
+   "canton": "LU",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 1908 repeats line 1745",
+   "eid": "art_82",
+   "file": "swiss-law-arfa/ch/lu/de/30.md",
+   "lang": "de",
+   "number": "30"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_10/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/408.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "g",
+    "h"
+   ],
+   "lang": "de",
+   "line": 170,
+   "missing": [
+    "f"
+   ],
+   "number": "408"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_37/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/430.md",
+   "have": [
+    "a",
+    "b",
+    "d",
+    "f",
+    "h"
+   ],
+   "lang": "de",
+   "line": 620,
+   "missing": [
+    "c",
+    "e",
+    "g"
+   ],
+   "number": "430"
+  },
+  {
+   "canton": "LU",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 110 repeats line 86",
+   "eid": "art_3/para_2/let_i",
+   "file": "swiss-law-arfa/ch/lu/de/539m.md",
+   "lang": "de",
+   "number": "539m"
+  },
+  {
+   "canton": "LU",
+   "check": "paragraph_gap",
+   "eid": "art_12",
+   "file": "swiss-law-arfa/ch/lu/de/540s.md",
+   "have": [
+    1,
+    12
+   ],
+   "lang": "de",
+   "line": 256,
+   "missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "number": "540s"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_13/para_3",
+   "file": "swiss-law-arfa/ch/lu/de/542.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e"
+   ],
+   "lang": "de",
+   "line": 283,
+   "missing": [
+    "d"
+   ],
+   "number": "542"
+  },
+  {
+   "canton": "LU",
+   "check": "paragraph_gap",
+   "eid": "art_14",
+   "file": "swiss-law-arfa/ch/lu/de/542.md",
+   "have": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "lang": "de",
+   "line": 294,
+   "missing": [
+    4
+   ],
+   "number": "542"
+  },
+  {
+   "after": "art_27",
+   "canton": "LU",
+   "check": "article_order",
+   "eid": "art_1a",
+   "file": "swiss-law-arfa/ch/lu/de/543a.md",
+   "lang": "de",
+   "line": 424,
+   "number": "543a"
+  },
+  {
+   "canton": "LU",
+   "check": "paragraph_gap",
+   "eid": "art_2",
+   "file": "swiss-law-arfa/ch/lu/de/545n.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 54,
+   "missing": [
+    2
+   ],
+   "number": "545n"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_6/para_5",
+   "file": "swiss-law-arfa/ch/lu/de/546j.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "h"
+   ],
+   "lang": "de",
+   "line": 154,
+   "missing": [
+    "g"
+   ],
+   "number": "546j"
+  },
+  {
+   "canton": "LU",
+   "check": "paragraph_gap",
+   "eid": "art_22",
+   "file": "swiss-law-arfa/ch/lu/de/547c.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 434,
+   "missing": [
+    2
+   ],
+   "number": "547c"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_7/para_4",
+   "file": "swiss-law-arfa/ch/lu/de/547f.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e"
+   ],
+   "lang": "de",
+   "line": 171,
+   "missing": [
+    "d"
+   ],
+   "number": "547f"
+  },
+  {
+   "canton": "LU",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 226 repeats line 218",
+   "eid": "art_38/para_3",
+   "file": "swiss-law-arfa/ch/lu/de/652.md",
+   "lang": "de",
+   "number": "652"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_15/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/739.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e"
+   ],
+   "lang": "de",
+   "line": 267,
+   "missing": [
+    "d"
+   ],
+   "number": "739"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_19/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/755.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k"
+   ],
+   "lang": "de",
+   "line": 375,
+   "missing": [
+    "d"
+   ],
+   "number": "755"
+  },
+  {
+   "canton": "LU",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 56 repeats line 52",
+   "eid": "art_1/para_2",
+   "file": "swiss-law-arfa/ch/lu/de/806b.md",
+   "lang": "de",
+   "number": "806b"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_6/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/855.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "f",
+    "g",
+    "h"
+   ],
+   "lang": "de",
+   "line": 167,
+   "missing": [
+    "e"
+   ],
+   "number": "855"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_10/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/855.md",
+   "have": [
+    "a",
+    "c",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 237,
+   "missing": [
+    "b"
+   ],
+   "number": "855"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_17/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/855.md",
+   "have": [
+    "a",
+    "b",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 307,
+   "missing": [
+    "c"
+   ],
+   "number": "855"
+  },
+  {
+   "canton": "LU",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 124 repeats line 116",
+   "eid": "art_6/para_3",
+   "file": "swiss-law-arfa/ch/lu/de/885a.md",
+   "lang": "de",
+   "number": "885a"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_33/para_4",
+   "file": "swiss-law-arfa/ch/lu/de/902.md",
+   "have": [
+    "a",
+    "b",
+    "d"
+   ],
+   "lang": "de",
+   "line": 315,
+   "missing": [
+    "c"
+   ],
+   "number": "902"
+  },
+  {
+   "canton": "LU",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 84 repeats line 80",
+   "eid": "art_3/para_2",
+   "file": "swiss-law-arfa/ch/lu/de/950.md",
+   "lang": "de",
+   "number": "950"
+  },
+  {
+   "canton": "LU",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/lu/de/955.md",
+   "have": [
+    "a",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 46,
+   "missing": [
+    "b"
+   ],
+   "number": "955"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_131/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/I A/1/1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m"
+   ],
+   "lang": "de",
+   "line": 1832,
+   "missing": [
+    "f",
+    "g"
+   ],
+   "number": "1"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_12/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/III B/1/1.md",
+   "have": [
+    1,
+    4
+   ],
+   "lang": "de",
+   "line": 111,
+   "missing": [
+    2,
+    3
+   ],
+   "number": "1"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_65/para_5",
+   "file": "swiss-law-arfa/ch/gl/de/III B/1/1.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    22
+   ],
+   "lang": "de",
+   "line": 540,
+   "missing": [
+    20,
+    21
+   ],
+   "number": "1"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_15/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/III B/1/6.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f"
+   ],
+   "lang": "de",
+   "line": 299,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "6"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_12/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/III F/1/1.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    22
+   ],
+   "lang": "de",
+   "line": 183,
+   "missing": [
+    18,
+    19
+   ],
+   "number": "1"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_196/para_3",
+   "file": "swiss-law-arfa/ch/gl/de/IV A/21/1.md",
+   "have": [
+    1,
+    2,
+    5
+   ],
+   "lang": "de",
+   "line": 2398,
+   "missing": [
+    3,
+    4
+   ],
+   "number": "1"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_216/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/IV A/21/1.md",
+   "have": [
+    "a",
+    "b",
+    "g",
+    "h"
+   ],
+   "lang": "de",
+   "line": 2651,
+   "missing": [
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "number": "1"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_15/para_1/let_b",
+   "file": "swiss-law-arfa/ch/gl/de/V C/1/4.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "lang": "de",
+   "line": 232,
+   "missing": [
+    5,
+    6
+   ],
+   "number": "4"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_15/para_1/let_c",
+   "file": "swiss-law-arfa/ch/gl/de/V C/1/4.md",
+   "have": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "lang": "de",
+   "line": 254,
+   "missing": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "number": "4"
+  },
+  {
+   "canton": "GL",
+   "check": "paragraph_gap",
+   "eid": "art_14",
+   "file": "swiss-law-arfa/ch/gl/de/V C/4/3.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 235,
+   "missing": [
+    2
+   ],
+   "number": "3"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_8/para_2",
+   "file": "swiss-law-arfa/ch/gl/de/VI E/212/2.md",
+   "have": [
+    "a",
+    "b",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m"
+   ],
+   "lang": "de",
+   "line": 212,
+   "missing": [
+    "c",
+    "d",
+    "e"
+   ],
+   "number": "2"
+  },
+  {
+   "canton": "GL",
+   "check": "paragraph_gap",
+   "eid": "art_6",
+   "file": "swiss-law-arfa/ch/gl/de/VII B/532/17.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 80,
+   "missing": [
+    2
+   ],
+   "number": "17"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_61/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/VIII A/1/1.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 1202,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "1"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_35/para_3",
+   "file": "swiss-law-arfa/ch/gl/de/VIII A/1/6.md",
+   "have": [
+    "a",
+    "b",
+    "e",
+    "f",
+    "g"
+   ],
+   "lang": "de",
+   "line": 733,
+   "missing": [
+    "c",
+    "d"
+   ],
+   "number": "6"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/VIII A/3/6.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "i",
+    "j",
+    "k"
+   ],
+   "lang": "de",
+   "line": 131,
+   "missing": [
+    "g",
+    "h"
+   ],
+   "number": "6"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/gl/de/VIII A/3/7.md",
+   "have": [
+    "a",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 58,
+   "missing": [
+    "b",
+    "c",
+    "d"
+   ],
+   "number": "7"
+  },
+  {
+   "canton": "GL",
+   "check": "letter_gap",
+   "eid": "art_5/para_2",
+   "file": "swiss-law-arfa/ch/gl/de/VIII C/32/2.md",
+   "have": [
+    1,
+    4,
+    7,
+    8
+   ],
+   "lang": "de",
+   "line": 77,
+   "missing": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "number": "2"
+  },
+  {
+   "canton": "ZG",
+   "check": "paragraph_gap",
+   "eid": "art_9",
+   "file": "swiss-law-arfa/ch/zg/de/141.111.md",
+   "have": [
+    1,
+    3,
+    4
+   ],
+   "lang": "de",
+   "line": 210,
+   "missing": [
+    2
+   ],
+   "number": "141.111"
+  },
+  {
+   "after": "art_24",
+   "canton": "ZG",
+   "check": "article_gap",
+   "eid": "art_32",
+   "file": "swiss-law-arfa/ch/zg/de/154.11.md",
+   "lang": "de",
+   "line": 300,
+   "missing": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "number": "154.11"
+  },
+  {
+   "canton": "ZG",
+   "check": "letter_gap",
+   "eid": "art_40/para_1",
+   "file": "swiss-law-arfa/ch/zg/de/154.21.md",
+   "have": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "lang": "de",
+   "line": 756,
+   "missing": [
+    3
+   ],
+   "number": "154.21"
+  },
+  {
+   "canton": "ZG",
+   "check": "paragraph_gap",
+   "eid": "art_57b",
+   "file": "swiss-law-arfa/ch/zg/de/171.1.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 891,
+   "missing": [
+    2
+   ],
+   "number": "171.1"
+  },
+  {
+   "after": "art_114",
+   "canton": "ZG",
+   "check": "article_gap",
+   "eid": "art_702",
+   "file": "swiss-law-arfa/ch/zg/de/211.1.md",
+   "lang": "de",
+   "line": 1281,
+   "missing": [
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204
+   ],
+   "number": "211.1"
+  },
+  {
+   "after": "art_702",
+   "canton": "ZG",
+   "check": "article_order",
+   "eid": "art_115",
+   "file": "swiss-law-arfa/ch/zg/de/211.1.md",
+   "lang": "de",
+   "line": 1286,
+   "number": "211.1"
+  },
+  {
+   "canton": "ZG",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/zg/de/213.42.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 272,
+   "missing": [
+    "f",
+    "g"
+   ],
+   "number": "213.42"
+  },
+  {
+   "after": "art_28",
+   "canton": "ZG",
+   "check": "article_gap",
+   "eid": "art_30",
+   "file": "swiss-law-arfa/ch/zg/de/312.1.md",
+   "lang": "de",
+   "line": 459,
+   "missing": [
+    29
+   ],
+   "number": "312.1"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 235 repeats line 233",
+   "eid": "art_9/para_1/let_11",
+   "file": "swiss-law-arfa/ch/zg/de/414.14.md",
+   "lang": "de",
+   "number": "414.14"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 228 repeats line 227",
+   "eid": "art_9/para_1/let_5",
+   "file": "swiss-law-arfa/ch/zg/de/414.14.md",
+   "lang": "de",
+   "number": "414.14"
+  },
+  {
+   "canton": "ZG",
+   "check": "letter_gap",
+   "eid": "art_27/para_1",
+   "file": "swiss-law-arfa/ch/zg/de/414.31.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f",
+    "g"
+   ],
+   "lang": "de",
+   "line": 488,
+   "missing": [
+    "d"
+   ],
+   "number": "414.31"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live; line 328 repeats line 327",
+   "eid": "art_18/para_1/let_c",
+   "file": "swiss-law-arfa/ch/zg/de/414.411.md",
+   "lang": "de",
+   "number": "414.411"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live; line 519 repeats line 513",
+   "eid": "art_22/para_2/let_a",
+   "file": "swiss-law-arfa/ch/zg/de/414.411.md",
+   "lang": "de",
+   "number": "414.411"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live; line 520 repeats line 514",
+   "eid": "art_22/para_2/let_b",
+   "file": "swiss-law-arfa/ch/zg/de/414.411.md",
+   "lang": "de",
+   "number": "414.411"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live; line 521 repeats line 515",
+   "eid": "art_22/para_2/let_c",
+   "file": "swiss-law-arfa/ch/zg/de/414.411.md",
+   "lang": "de",
+   "number": "414.411"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live; line 522 repeats line 516",
+   "eid": "art_22/para_2/let_d",
+   "file": "swiss-law-arfa/ch/zg/de/414.411.md",
+   "lang": "de",
+   "number": "414.411"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live; line 523 repeats line 517",
+   "eid": "art_22/para_2/let_e",
+   "file": "swiss-law-arfa/ch/zg/de/414.411.md",
+   "lang": "de",
+   "number": "414.411"
+  },
+  {
+   "canton": "ZG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des,live; line 524 repeats line 518",
+   "eid": "art_22/para_2/let_f",
+   "file": "swiss-law-arfa/ch/zg/de/414.411.md",
+   "lang": "de",
+   "number": "414.411"
+  },
+  {
+   "canton": "ZG",
+   "check": "letter_gap",
+   "eid": "art_3/para_2",
+   "file": "swiss-law-arfa/ch/zg/de/432.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "j"
+   ],
+   "lang": "de",
+   "line": 83,
+   "missing": [
+    "i"
+   ],
+   "number": "432.1"
+  },
+  {
+   "canton": "ZG",
+   "check": "letter_gap",
+   "eid": "art_1/para_2",
+   "file": "swiss-law-arfa/ch/zg/de/753.5.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "i"
+   ],
+   "lang": "de",
+   "line": 48,
+   "missing": [
+    "h"
+   ],
+   "number": "753.5"
+  },
+  {
+   "canton": "ZG",
+   "check": "paragraph_gap",
+   "eid": "art_2",
+   "file": "swiss-law-arfa/ch/zg/de/824.4.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 49,
+   "missing": [
+    2
+   ],
+   "number": "824.4"
+  },
+  {
+   "canton": "FR",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 178 repeats line 170",
+   "eid": "art_4c/para_2",
+   "file": "swiss-law-arfa/ch/fr/fr/115.6.md",
+   "lang": "fr",
+   "number": "115.6"
+  },
+  {
+   "canton": "FR",
+   "check": "paragraph_gap",
+   "eid": "art_29",
+   "file": "swiss-law-arfa/ch/fr/fr/725.3.md",
+   "have": [
+    2,
+    3
+   ],
+   "lang": "fr",
+   "line": 450,
+   "missing": [
+    1
+   ],
+   "number": "725.3"
+  },
+  {
+   "canton": "FR",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1050 repeats line 1046",
+   "eid": "art_60/para_3",
+   "file": "swiss-law-arfa/ch/fr/fr/952.1.md",
+   "lang": "fr",
+   "number": "952.1"
+  },
+  {
+   "canton": "FR",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 178 repeats line 170",
+   "eid": "art_4c/para_2",
+   "file": "swiss-law-arfa/ch/fr/de/115.6.md",
+   "lang": "de",
+   "number": "115.6"
+  },
+  {
+   "canton": "FR",
+   "check": "paragraph_gap",
+   "eid": "art_29",
+   "file": "swiss-law-arfa/ch/fr/de/725.3.md",
+   "have": [
+    2,
+    3
+   ],
+   "lang": "de",
+   "line": 450,
+   "missing": [
+    1
+   ],
+   "number": "725.3"
+  },
+  {
+   "canton": "FR",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 1050 repeats line 1046",
+   "eid": "art_60/para_3",
+   "file": "swiss-law-arfa/ch/fr/de/952.1.md",
+   "lang": "de",
+   "number": "952.1"
+  },
+  {
+   "canton": "SO",
+   "check": "letter_gap",
+   "eid": "art_27/para_1",
+   "file": "swiss-law-arfa/ch/so/de/111.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e"
+   ],
+   "lang": "de",
+   "line": 365,
+   "missing": [
+    "d"
+   ],
+   "number": "111.1"
+  },
+  {
+   "canton": "SO",
+   "check": "letter_gap",
+   "eid": "art_3quater/para_3",
+   "file": "swiss-law-arfa/ch/so/de/121.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e"
+   ],
+   "lang": "de",
+   "line": 129,
+   "missing": [
+    "d"
+   ],
+   "number": "121.1"
+  },
+  {
+   "canton": "SO",
+   "check": "letter_gap",
+   "eid": "art_5bis/para_1",
+   "file": "swiss-law-arfa/ch/so/de/121.2.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f"
+   ],
+   "lang": "de",
+   "line": 122,
+   "missing": [
+    "d"
+   ],
+   "number": "121.2"
+  },
+  {
+   "canton": "SO",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=live; line 203 repeats line 186",
+   "eid": "art_4/para_1/let_b/let_4",
+   "file": "swiss-law-arfa/ch/so/de/122.218.md",
+   "lang": "de",
+   "number": "122.218"
+  },
+  {
+   "canton": "SO",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=live; line 205 repeats line 188",
+   "eid": "art_4/para_1/let_b/let_5",
+   "file": "swiss-law-arfa/ch/so/de/122.218.md",
+   "lang": "de",
+   "number": "122.218"
+  },
+  {
+   "canton": "SO",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=live; line 329 repeats line 294",
+   "eid": "art_4/para_1/let_g/let_1",
+   "file": "swiss-law-arfa/ch/so/de/122.218.md",
+   "lang": "de",
+   "number": "122.218"
+  },
+  {
+   "canton": "SO",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=live; line 331 repeats line 296",
+   "eid": "art_4/para_1/let_g/let_2",
+   "file": "swiss-law-arfa/ch/so/de/122.218.md",
+   "lang": "de",
+   "number": "122.218"
+  },
+  {
+   "canton": "SO",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=live; line 386 repeats line 371",
+   "eid": "art_4/para_1/let_l/let_3",
+   "file": "swiss-law-arfa/ch/so/de/122.218.md",
+   "lang": "de",
+   "number": "122.218"
+  },
+  {
+   "canton": "SO",
+   "check": "letter_gap",
+   "eid": "art_2/para_1/let_c",
+   "file": "swiss-law-arfa/ch/so/de/131.3.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "lang": "de",
+   "line": 201,
+   "missing": [
+    13
+   ],
+   "number": "131.3"
+  },
+  {
+   "after": "art_12bis",
+   "canton": "SO",
+   "check": "article_gap",
+   "eid": "art_27",
+   "file": "swiss-law-arfa/ch/so/de/423.581.2.md",
+   "lang": "de",
+   "line": 57,
+   "missing": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "number": "423.581.2"
+  },
+  {
+   "canton": "SO",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/so/de/613.41.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e"
+   ],
+   "lang": "de",
+   "line": 42,
+   "missing": [
+    "d"
+   ],
+   "number": "613.41"
+  },
+  {
+   "after": "art_60",
+   "canton": "SO",
+   "check": "article_order",
+   "eid": "art_59ter",
+   "file": "swiss-law-arfa/ch/so/de/831.1.md",
+   "lang": "de",
+   "line": 1398,
+   "number": "831.1"
+  },
+  {
+   "canton": "BS",
+   "check": "paragraph_gap",
+   "eid": "art_14",
+   "file": "swiss-law-arfa/ch/bs/de/119.100.md",
+   "have": [
+    2,
+    3
+   ],
+   "lang": "de",
+   "line": 326,
+   "missing": [
+    1
+   ],
+   "number": "119.100"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_29/para_1",
+   "file": "swiss-law-arfa/ch/bs/de/154.810.md",
+   "have": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "lang": "de",
+   "line": 510,
+   "missing": [
+    4
+   ],
+   "number": "154.810"
+  },
+  {
+   "canton": "BS",
+   "check": "paragraph_gap",
+   "eid": "art_14",
+   "file": "swiss-law-arfa/ch/bs/de/166.100.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "lang": "de",
+   "line": 304,
+   "missing": [
+    10
+   ],
+   "number": "166.100"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_37/para_1",
+   "file": "swiss-law-arfa/ch/bs/de/211.110.md",
+   "have": [
+    1,
+    10
+   ],
+   "lang": "de",
+   "line": 174,
+   "missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "number": "211.110"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_24/para_2",
+   "file": "swiss-law-arfa/ch/bs/de/212.260.md",
+   "have": [
+    "a",
+    "b",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 371,
+   "missing": [
+    "c"
+   ],
+   "number": "212.260"
+  },
+  {
+   "canton": "BS",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 589 repeats line 360",
+   "eid": "art_30",
+   "file": "swiss-law-arfa/ch/bs/de/270.100.md",
+   "lang": "de",
+   "number": "270.100"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_101/para_1",
+   "file": "swiss-law-arfa/ch/bs/de/410.100.md",
+   "have": [
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "lang": "de",
+   "line": 1751,
+   "missing": [
+    3,
+    6
+   ],
+   "number": "410.100"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/bs/de/491.100.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 80,
+   "missing": [
+    2
+   ],
+   "number": "491.100"
+  },
+  {
+   "canton": "BS",
+   "check": "paragraph_gap",
+   "eid": "art_20",
+   "file": "swiss-law-arfa/ch/bs/de/510.200.md",
+   "have": [
+    2,
+    3
+   ],
+   "lang": "de",
+   "line": 310,
+   "missing": [
+    1
+   ],
+   "number": "510.200"
+  },
+  {
+   "canton": "BS",
+   "check": "paragraph_gap",
+   "eid": "art_4",
+   "file": "swiss-law-arfa/ch/bs/de/510.500.md",
+   "have": [
+    1,
+    4
+   ],
+   "lang": "de",
+   "line": 74,
+   "missing": [
+    2,
+    3
+   ],
+   "number": "510.500"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_14/para_1",
+   "file": "swiss-law-arfa/ch/bs/de/569.100.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 229,
+   "missing": [
+    2
+   ],
+   "number": "569.100"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_35/para_1",
+   "file": "swiss-law-arfa/ch/bs/de/640.100.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "h"
+   ],
+   "lang": "de",
+   "line": 847,
+   "missing": [
+    "g"
+   ],
+   "number": "640.100"
+  },
+  {
+   "canton": "BS",
+   "check": "paragraph_gap",
+   "eid": "art_234",
+   "file": "swiss-law-arfa/ch/bs/de/640.100.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "lang": "de",
+   "line": 4572,
+   "missing": [
+    29
+   ],
+   "number": "640.100"
+  },
+  {
+   "after": "art_22a",
+   "canton": "BS",
+   "check": "article_gap",
+   "eid": "art_24",
+   "file": "swiss-law-arfa/ch/bs/de/832.700.md",
+   "lang": "de",
+   "line": 312,
+   "missing": [
+    23
+   ],
+   "number": "832.700"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_14/para_2",
+   "file": "swiss-law-arfa/ch/bs/de/832.710.md",
+   "have": [
+    "a",
+    "c"
+   ],
+   "lang": "de",
+   "line": 230,
+   "missing": [
+    "b"
+   ],
+   "number": "832.710"
+  },
+  {
+   "canton": "BS",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 906 repeats line 687",
+   "eid": "art_42",
+   "file": "swiss-law-arfa/ch/bs/de/910.210.md",
+   "lang": "de",
+   "number": "910.210"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_21/para_2",
+   "file": "swiss-law-arfa/ch/bs/de/952.200.md",
+   "have": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "lang": "de",
+   "line": 343,
+   "missing": [
+    2
+   ],
+   "number": "952.200"
+  },
+  {
+   "after": "art_13",
+   "canton": "BS",
+   "check": "article_gap",
+   "eid": "art_15",
+   "file": "swiss-law-arfa/ch/bs/de/BeE 750.100.md",
+   "lang": "de",
+   "line": 223,
+   "missing": [
+    14
+   ],
+   "number": "BeE 750.100"
+  },
+  {
+   "canton": "BS",
+   "check": "letter_gap",
+   "eid": "art_27/para_1",
+   "file": "swiss-law-arfa/ch/bs/de/RiE 153.100.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "m"
+   ],
+   "lang": "de",
+   "line": 526,
+   "missing": [
+    "l"
+   ],
+   "number": "RiE 153.100"
+  },
+  {
+   "canton": "BS",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 983 repeats line 826",
+   "eid": "art_55",
+   "file": "swiss-law-arfa/ch/bs/de/RiE 411.610.md",
+   "lang": "de",
+   "number": "RiE 411.610"
+  },
+  {
+   "canton": "BL",
+   "check": "paragraph_gap",
+   "eid": "art_22",
+   "file": "swiss-law-arfa/ch/bl/de/140.51.md",
+   "have": [
+    1,
+    2,
+    4
+   ],
+   "lang": "de",
+   "line": 322,
+   "missing": [
+    3
+   ],
+   "number": "140.51"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 97 repeats line 81",
+   "eid": "art_2/para_3",
+   "file": "swiss-law-arfa/ch/bl/de/143.120.md",
+   "lang": "de",
+   "number": "143.120"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 133 repeats line 117",
+   "eid": "art_3a/para_4",
+   "file": "swiss-law-arfa/ch/bl/de/143.120.md",
+   "lang": "de",
+   "number": "143.120"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_8/para_4/let_a",
+   "file": "swiss-law-arfa/ch/bl/de/145.35.md",
+   "have": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "lang": "de",
+   "line": 333,
+   "missing": [
+    4
+   ],
+   "number": "145.35"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_9a/para_1",
+   "file": "swiss-law-arfa/ch/bl/de/145.35.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "j"
+   ],
+   "lang": "de",
+   "line": 456,
+   "missing": [
+    "i"
+   ],
+   "number": "145.35"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_10/para_1",
+   "file": "swiss-law-arfa/ch/bl/de/145.35.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "g",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 516,
+   "missing": [
+    "f"
+   ],
+   "number": "145.35"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_4/para_4/let_2",
+   "file": "swiss-law-arfa/ch/bl/de/149.11.md",
+   "have": [
+    "a",
+    "b",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 131,
+   "missing": [
+    "c"
+   ],
+   "number": "149.11"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/bl/de/150.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "l"
+   ],
+   "lang": "de",
+   "line": 112,
+   "missing": [
+    "k"
+   ],
+   "number": "150.1"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 544 repeats line 536",
+   "eid": "art_25a/para_2",
+   "file": "swiss-law-arfa/ch/bl/de/170.md",
+   "lang": "de",
+   "number": "170"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 3566 repeats line 3457",
+   "eid": "art_171",
+   "file": "swiss-law-arfa/ch/bl/de/180.md",
+   "lang": "de",
+   "number": "180"
+  },
+  {
+   "after": "art_12",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_99",
+   "file": "swiss-law-arfa/ch/bl/de/211.201.md",
+   "lang": "de",
+   "line": 272,
+   "missing": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "number": "211.201"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_14/para_1/let_7",
+   "file": "swiss-law-arfa/ch/bl/de/211.71.md",
+   "have": [
+    "a",
+    "b",
+    "d",
+    "e",
+    "f",
+    "g",
+    "i",
+    "k",
+    "l"
+   ],
+   "lang": "de",
+   "line": 376,
+   "missing": [
+    "c",
+    "h"
+   ],
+   "number": "211.71"
+  },
+  {
+   "after": "art_6d",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_47a",
+   "file": "swiss-law-arfa/ch/bl/de/211.md",
+   "lang": "de",
+   "line": 183,
+   "missing": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "number": "211"
+  },
+  {
+   "after": "art_93a",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_104",
+   "file": "swiss-law-arfa/ch/bl/de/211.md",
+   "lang": "de",
+   "line": 990,
+   "missing": [
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ],
+   "number": "211"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 1876 repeats line 1645",
+   "eid": "art_68",
+   "file": "swiss-law-arfa/ch/bl/de/331.md",
+   "lang": "de",
+   "number": "331"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 393 repeats line 381",
+   "eid": "art_18/para_4",
+   "file": "swiss-law-arfa/ch/bl/de/362.12.md",
+   "lang": "de",
+   "number": "362.12"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_3/para_2",
+   "file": "swiss-law-arfa/ch/bl/de/369.14.md",
+   "have": [
+    "a",
+    "c"
+   ],
+   "lang": "de",
+   "line": 66,
+   "missing": [
+    "b"
+   ],
+   "number": "369.14"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 85 repeats line 77",
+   "eid": "art_3/para_2",
+   "file": "swiss-law-arfa/ch/bl/de/454.1.md",
+   "lang": "de",
+   "number": "454.1"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 87 repeats line 83",
+   "eid": "art_2/para_2",
+   "file": "swiss-law-arfa/ch/bl/de/490.1.md",
+   "lang": "de",
+   "number": "490.1"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 405 repeats line 403",
+   "eid": "art_32/para_1/let_1",
+   "file": "swiss-law-arfa/ch/bl/de/493.md",
+   "lang": "de",
+   "number": "493"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 424 repeats line 407",
+   "eid": "art_32/para_1/let_2",
+   "file": "swiss-law-arfa/ch/bl/de/493.md",
+   "lang": "de",
+   "number": "493"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 426 repeats line 409",
+   "eid": "art_32/para_1/let_3",
+   "file": "swiss-law-arfa/ch/bl/de/493.md",
+   "lang": "de",
+   "number": "493"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 96 repeats line 88",
+   "eid": "art_4/para_2",
+   "file": "swiss-law-arfa/ch/bl/de/516.31.md",
+   "lang": "de",
+   "number": "516.31"
+  },
+  {
+   "after": "art_40",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_42",
+   "file": "swiss-law-arfa/ch/bl/de/543.4.md",
+   "lang": "de",
+   "line": 767,
+   "missing": [
+    41
+   ],
+   "number": "543.4"
+  },
+  {
+   "canton": "BL",
+   "check": "letter_gap",
+   "eid": "art_85/para_1",
+   "file": "swiss-law-arfa/ch/bl/de/640.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "j"
+   ],
+   "lang": "de",
+   "line": 2763,
+   "missing": [
+    "i"
+   ],
+   "number": "640"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des,live; line 3480 repeats line 3334",
+   "eid": "art_112",
+   "file": "swiss-law-arfa/ch/bl/de/640.md",
+   "lang": "de",
+   "number": "640"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 285 repeats line 281",
+   "eid": "art_9a/para_4",
+   "file": "swiss-law-arfa/ch/bl/de/691.11.md",
+   "lang": "de",
+   "number": "691.11"
+  },
+  {
+   "canton": "BL",
+   "check": "paragraph_gap",
+   "eid": "art_40",
+   "file": "swiss-law-arfa/ch/bl/de/700.11.md",
+   "have": [
+    1,
+    10
+   ],
+   "lang": "de",
+   "line": 635,
+   "missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "number": "700.11"
+  },
+  {
+   "canton": "BL",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 1918 repeats line 1751",
+   "eid": "art_51",
+   "file": "swiss-law-arfa/ch/bl/de/700.md",
+   "lang": "de",
+   "number": "700"
+  },
+  {
+   "after": "art_9",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_11",
+   "file": "swiss-law-arfa/ch/bl/de/790.442.md",
+   "lang": "de",
+   "line": 207,
+   "missing": [
+    10
+   ],
+   "number": "790.442"
+  },
+  {
+   "after": "art_6",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_8",
+   "file": "swiss-law-arfa/ch/bl/de/790.533.md",
+   "lang": "de",
+   "line": 159,
+   "missing": [
+    7
+   ],
+   "number": "790.533"
+  },
+  {
+   "after": "art_9",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_99",
+   "file": "swiss-law-arfa/ch/bl/de/834.400.md",
+   "lang": "de",
+   "line": 212,
+   "missing": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "number": "834.400"
+  },
+  {
+   "canton": "BL",
+   "check": "paragraph_gap",
+   "eid": "art_23",
+   "file": "swiss-law-arfa/ch/bl/de/902.md",
+   "have": [
+    11,
+    2
+   ],
+   "lang": "de",
+   "line": 312,
+   "missing": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "number": "902"
+  },
+  {
+   "after": "art_41",
+   "canton": "BL",
+   "check": "article_gap",
+   "eid": "art_43",
+   "file": "swiss-law-arfa/ch/bl/de/980.11.md",
+   "lang": "de",
+   "line": 610,
+   "missing": [
+    42
+   ],
+   "number": "980.11"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_60/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/111.1.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "lang": "de",
+   "line": 821,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "111.1"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_1/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/131.12.md",
+   "have": [
+    "a",
+    "d",
+    "e"
+   ],
+   "lang": "de",
+   "line": 46,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "131.12"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_7/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/142.212.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "f",
+    "g",
+    "h"
+   ],
+   "lang": "de",
+   "line": 136,
+   "missing": [
+    "d",
+    "e"
+   ],
+   "number": "142.212"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_30/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/142.212.md",
+   "have": [
+    "a",
+    "d"
+   ],
+   "lang": "de",
+   "line": 543,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "142.212"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/211.1.md",
+   "have": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "lang": "de",
+   "line": 53,
+   "missing": [
+    2,
+    3
+   ],
+   "number": "211.1"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_6/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/211.1.md",
+   "have": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "lang": "de",
+   "line": 137,
+   "missing": [
+    4,
+    5,
+    6
+   ],
+   "number": "211.1"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_47/para_2",
+   "file": "swiss-law-arfa/ch/ar/de/211.1.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10
+   ],
+   "lang": "de",
+   "line": 668,
+   "missing": [
+    5,
+    6,
+    7
+   ],
+   "number": "211.1"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_10/para_2",
+   "file": "swiss-law-arfa/ch/ar/de/521.13.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 271,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "521.13"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_30/para_2",
+   "file": "swiss-law-arfa/ch/ar/de/621.11.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 649,
+   "missing": [
+    "f",
+    "g"
+   ],
+   "number": "621.11"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_44/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/721.11.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "h",
+    "i"
+   ],
+   "lang": "de",
+   "line": 791,
+   "missing": [
+    "g"
+   ],
+   "number": "721.11"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_6/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/811.1.md",
+   "have": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "lang": "de",
+   "line": 172,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "811.1"
+  },
+  {
+   "canton": "AR",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/ar/de/833.141.md",
+   "have": [
+    "a",
+    "d"
+   ],
+   "lang": "de",
+   "line": 94,
+   "missing": [
+    "b",
+    "c"
+   ],
+   "number": "833.141"
+  },
+  {
+   "canton": "SG",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 1018 repeats line 798",
+   "eid": "art_42",
+   "file": "swiss-law-arfa/ch/sg/de/140.1.md",
+   "lang": "de",
+   "number": "140.1"
+  },
+  {
+   "canton": "SG",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des,live; line 2048 repeats line 1810",
+   "eid": "art_110",
+   "file": "swiss-law-arfa/ch/sg/de/151.2.md",
+   "lang": "de",
+   "number": "151.2"
+  },
+  {
+   "canton": "SG",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/sg/de/312.310.md",
+   "have": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "lang": "de",
+   "line": 61,
+   "missing": [
+    2
+   ],
+   "number": "312.310"
+  },
+  {
+   "canton": "SG",
+   "check": "paragraph_gap",
+   "eid": "art_24",
+   "file": "swiss-law-arfa/ch/sg/de/381.31.md",
+   "have": [
+    1,
+    5
+   ],
+   "lang": "de",
+   "line": 436,
+   "missing": [
+    2,
+    3,
+    4
+   ],
+   "number": "381.31"
+  },
+  {
+   "canton": "SG",
+   "check": "letter_gap",
+   "eid": "art_7/para_3",
+   "file": "swiss-law-arfa/ch/sg/de/552.1.md",
+   "have": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "lang": "de",
+   "line": 130,
+   "missing": [
+    2
+   ],
+   "number": "552.1"
+  },
+  {
+   "canton": "SG",
+   "check": "letter_gap",
+   "eid": "art_41/para_1",
+   "file": "swiss-law-arfa/ch/sg/de/651.1.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "f",
+    "g"
+   ],
+   "lang": "de",
+   "line": 752,
+   "missing": [
+    "e"
+   ],
+   "number": "651.1"
+  },
+  {
+   "after": "art_11",
+   "canton": "SG",
+   "check": "article_gap",
+   "eid": "art_14",
+   "file": "swiss-law-arfa/ch/sg/de/751.12.md",
+   "lang": "de",
+   "line": 263,
+   "missing": [
+    12,
+    13
+   ],
+   "number": "751.12"
+  },
+  {
+   "after": "art_12",
+   "canton": "SG",
+   "check": "article_gap",
+   "eid": "art_17",
+   "file": "swiss-law-arfa/ch/sg/de/912.4.md",
+   "lang": "de",
+   "line": 224,
+   "missing": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "number": "912.4"
+  },
+  {
+   "after": "art_42",
+   "canton": "SG",
+   "check": "article_gap",
+   "eid": "art_46",
+   "file": "swiss-law-arfa/ch/sg/de/963.70.md",
+   "lang": "de",
+   "line": 519,
+   "missing": [
+    43,
+    44,
+    45
+   ],
+   "number": "963.70"
+  },
+  {
+   "canton": "GR",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 447 repeats line 260",
+   "eid": "art_21",
+   "file": "swiss-law-arfa/ch/gr/de/150.200.md",
+   "lang": "de",
+   "number": "150.200"
+  },
+  {
+   "canton": "GR",
+   "check": "letter_gap",
+   "eid": "art_6/para_1",
+   "file": "swiss-law-arfa/ch/gr/de/710.150.md",
+   "have": [
+    "a",
+    "c",
+    "f"
+   ],
+   "lang": "de",
+   "line": 109,
+   "missing": [
+    "b",
+    "d",
+    "e"
+   ],
+   "number": "710.150"
+  },
+  {
+   "canton": "GR",
+   "check": "letter_gap",
+   "eid": "art_38/para_1",
+   "file": "swiss-law-arfa/ch/gr/de/720.000.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n"
+   ],
+   "lang": "de",
+   "line": 952,
+   "missing": [
+    "d"
+   ],
+   "number": "720.000"
+  },
+  {
+   "canton": "GR",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 620 repeats line 336",
+   "eid": "art_19",
+   "file": "swiss-law-arfa/ch/gr/de/801.100.md",
+   "lang": "de",
+   "number": "801.100"
+  },
+  {
+   "canton": "GR",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 627 repeats line 343",
+   "eid": "art_19/para_2",
+   "file": "swiss-law-arfa/ch/gr/de/801.100.md",
+   "lang": "de",
+   "number": "801.100"
+  },
+  {
+   "canton": "GR",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 447 repeats line 260",
+   "eid": "art_21",
+   "file": "swiss-law-arfa/ch/gr/it/150.200.md",
+   "lang": "it",
+   "number": "150.200"
+  },
+  {
+   "canton": "GR",
+   "check": "letter_gap",
+   "eid": "art_6/para_1",
+   "file": "swiss-law-arfa/ch/gr/it/710.150.md",
+   "have": [
+    "a",
+    "c",
+    "f"
+   ],
+   "lang": "it",
+   "line": 109,
+   "missing": [
+    "b",
+    "d",
+    "e"
+   ],
+   "number": "710.150"
+  },
+  {
+   "canton": "GR",
+   "check": "letter_gap",
+   "eid": "art_38/para_1",
+   "file": "swiss-law-arfa/ch/gr/it/720.000.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n"
+   ],
+   "lang": "it",
+   "line": 952,
+   "missing": [
+    "d"
+   ],
+   "number": "720.000"
+  },
+  {
+   "canton": "GR",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 620 repeats line 336",
+   "eid": "art_19",
+   "file": "swiss-law-arfa/ch/gr/it/801.100.md",
+   "lang": "it",
+   "number": "801.100"
+  },
+  {
+   "canton": "GR",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 627 repeats line 343",
+   "eid": "art_19/para_2",
+   "file": "swiss-law-arfa/ch/gr/it/801.100.md",
+   "lang": "it",
+   "number": "801.100"
+  },
+  {
+   "canton": "AG",
+   "check": "paragraph_gap",
+   "eid": "art_10",
+   "file": "swiss-law-arfa/ch/ag/de/122.200.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 191,
+   "missing": [
+    2
+   ],
+   "number": "122.200"
+  },
+  {
+   "canton": "AG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 110 repeats line 108",
+   "eid": "art_4/para_3/let_a",
+   "file": "swiss-law-arfa/ch/ag/de/150.721.md",
+   "lang": "de",
+   "number": "150.721"
+  },
+  {
+   "canton": "AG",
+   "check": "duplicate",
+   "detail": "kind=item repeats kind=item; first kept; agrees=false; differs=des; line 115 repeats line 112",
+   "eid": "art_4/para_3/let_b",
+   "file": "swiss-law-arfa/ch/ag/de/150.721.md",
+   "lang": "de",
+   "number": "150.721"
+  },
+  {
+   "after": "art_7",
+   "canton": "AG",
+   "check": "article_gap",
+   "eid": "art_9",
+   "file": "swiss-law-arfa/ch/ag/de/155.615.md",
+   "lang": "de",
+   "line": 114,
+   "missing": [
+    8
+   ],
+   "number": "155.615"
+  },
+  {
+   "canton": "AG",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/ag/de/311.211.md",
+   "have": [
+    1,
+    5,
+    6
+   ],
+   "lang": "de",
+   "line": 58,
+   "missing": [
+    2,
+    3,
+    4
+   ],
+   "number": "311.211"
+  },
+  {
+   "canton": "AG",
+   "check": "paragraph_gap",
+   "eid": "art_8g",
+   "file": "swiss-law-arfa/ch/ag/de/515.211.md",
+   "have": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "lang": "de",
+   "line": 527,
+   "missing": [
+    4
+   ],
+   "number": "515.211"
+  },
+  {
+   "canton": "AG",
+   "check": "letter_gap",
+   "eid": "art_2/para_1",
+   "file": "swiss-law-arfa/ch/ag/de/651.132.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "j",
+    "k"
+   ],
+   "lang": "de",
+   "line": 71,
+   "missing": [
+    "i"
+   ],
+   "number": "651.132"
+  },
+  {
+   "canton": "AG",
+   "check": "letter_gap",
+   "eid": "art_3/para_1",
+   "file": "swiss-law-arfa/ch/ag/de/831.921.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "m"
+   ],
+   "lang": "de",
+   "line": 72,
+   "missing": [
+    "h",
+    "i",
+    "k",
+    "l"
+   ],
+   "number": "831.921"
+  },
+  {
+   "after": "art_90",
+   "canton": "TG",
+   "check": "article_gap",
+   "eid": "art_129",
+   "file": "swiss-law-arfa/ch/tg/de/170.1.md",
+   "lang": "de",
+   "line": 1396,
+   "missing": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ],
+   "number": "170.1"
+  },
+  {
+   "canton": "TG",
+   "check": "paragraph_gap",
+   "eid": "art_37",
+   "file": "swiss-law-arfa/ch/tg/de/188.21.md",
+   "have": [
+    1,
+    3,
+    4
+   ],
+   "lang": "de",
+   "line": 646,
+   "missing": [
+    2
+   ],
+   "number": "188.21"
+  },
+  {
+   "canton": "TG",
+   "check": "paragraph_gap",
+   "eid": "art_41c",
+   "file": "swiss-law-arfa/ch/tg/de/411.11.md",
+   "have": [
+    1,
+    4
+   ],
+   "lang": "de",
+   "line": 551,
+   "missing": [
+    2,
+    3
+   ],
+   "number": "411.11"
+  },
+  {
+   "canton": "TG",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/tg/de/412.212.md",
+   "have": [
+    1,
+    2,
+    5
+   ],
+   "lang": "de",
+   "line": 159,
+   "missing": [
+    3,
+    4
+   ],
+   "number": "412.212"
+  },
+  {
+   "canton": "TG",
+   "check": "paragraph_gap",
+   "eid": "art_3",
+   "file": "swiss-law-arfa/ch/tg/de/413.226.md",
+   "have": [
+    2,
+    3
+   ],
+   "lang": "de",
+   "line": 138,
+   "missing": [
+    1
+   ],
+   "number": "413.226"
+  },
+  {
+   "canton": "TG",
+   "check": "letter_gap",
+   "eid": "art_2/para_2",
+   "file": "swiss-law-arfa/ch/tg/de/413.253.md",
+   "have": [
+    1,
+    2,
+    3,
+    9
+   ],
+   "lang": "de",
+   "line": 97,
+   "missing": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "number": "413.253"
+  },
+  {
+   "canton": "TG",
+   "check": "letter_gap",
+   "eid": "art_2/para_4",
+   "file": "swiss-law-arfa/ch/tg/de/413.253.md",
+   "have": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "lang": "de",
+   "line": 115,
+   "missing": [
+    4,
+    5
+   ],
+   "number": "413.253"
+  },
+  {
+   "canton": "TG",
+   "check": "letter_gap",
+   "eid": "art_129/para_1",
+   "file": "swiss-law-arfa/ch/tg/de/640.1.md",
+   "have": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "lang": "de",
+   "line": 2278,
+   "missing": [
+    3,
+    4,
+    5
+   ],
+   "number": "640.1"
+  },
+  {
+   "after": "art_1",
+   "canton": "TG",
+   "check": "article_gap",
+   "eid": "art_6",
+   "file": "swiss-law-arfa/ch/tg/de/831.2.md",
+   "lang": "de",
+   "line": 39,
+   "missing": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "number": "831.2"
+  },
+  {
+   "after": "art_9",
+   "canton": "TG",
+   "check": "article_gap",
+   "eid": "art_15",
+   "file": "swiss-law-arfa/ch/tg/de/831.2.md",
+   "lang": "de",
+   "line": 117,
+   "missing": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "number": "831.2"
+  },
+  {
+   "canton": "TG",
+   "check": "letter_gap",
+   "eid": "art_9/para_1",
+   "file": "swiss-law-arfa/ch/tg/de/831.2.md",
+   "have": [
+    1,
+    8
+   ],
+   "lang": "de",
+   "line": 111,
+   "missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "number": "831.2"
+  },
+  {
+   "canton": "TG",
+   "check": "letter_gap",
+   "eid": "art_7/para_1",
+   "file": "swiss-law-arfa/ch/tg/de/831.411.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l"
+   ],
+   "lang": "de",
+   "line": 142,
+   "missing": [
+    "f"
+   ],
+   "number": "831.411"
+  },
+  {
+   "canton": "TG",
+   "check": "paragraph_gap",
+   "eid": "art_22b",
+   "file": "swiss-law-arfa/ch/tg/de/832.1.md",
+   "have": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "lang": "de",
+   "line": 458,
+   "missing": [
+    4,
+    5
+   ],
+   "number": "832.1"
+  },
+  {
+   "canton": "TG",
+   "check": "paragraph_gap",
+   "eid": "art_25c",
+   "file": "swiss-law-arfa/ch/tg/de/832.1.md",
+   "have": [
+    2,
+    3
+   ],
+   "lang": "de",
+   "line": 549,
+   "missing": [
+    1
+   ],
+   "number": "832.1"
+  },
+  {
+   "canton": "TG",
+   "check": "letter_gap",
+   "eid": "art_5/para_1",
+   "file": "swiss-law-arfa/ch/tg/de/832.10.md",
+   "have": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "lang": "de",
+   "line": 102,
+   "missing": [
+    4,
+    5
+   ],
+   "number": "832.10"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_1",
+   "file": "swiss-law-arfa/ch/vs/fr/170.5.md",
+   "have": [
+    1,
+    2,
+    4
+   ],
+   "lang": "fr",
+   "line": 47,
+   "missing": [
+    3
+   ],
+   "number": "170.5"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_26",
+   "file": "swiss-law-arfa/ch/vs/fr/173.7.md",
+   "have": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "lang": "fr",
+   "line": 400,
+   "missing": [
+    3
+   ],
+   "number": "173.7"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_36",
+   "file": "swiss-law-arfa/ch/vs/fr/178.101.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "fr",
+   "line": 629,
+   "missing": [
+    2
+   ],
+   "number": "178.101"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 141 repeats line 116",
+   "eid": "art_4/para_2",
+   "file": "swiss-law-arfa/ch/vs/fr/211.100.md",
+   "lang": "fr",
+   "number": "211.100"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_14",
+   "file": "swiss-law-arfa/ch/vs/fr/281.100.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "fr",
+   "line": 187,
+   "missing": [
+    2
+   ],
+   "number": "281.100"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 145 repeats line 139",
+   "eid": "art_9/para_3",
+   "file": "swiss-law-arfa/ch/vs/fr/314.1.md",
+   "lang": "fr",
+   "number": "314.1"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_11",
+   "file": "swiss-law-arfa/ch/vs/fr/400.102.md",
+   "have": [
+    1,
+    5
+   ],
+   "lang": "fr",
+   "line": 192,
+   "missing": [
+    2,
+    3,
+    4
+   ],
+   "number": "400.102"
+  },
+  {
+   "canton": "VS",
+   "check": "letter_gap",
+   "eid": "art_54/para_1/let_g",
+   "file": "swiss-law-arfa/ch/vs/fr/400.200.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "lang": "fr",
+   "line": 995,
+   "missing": [
+    13
+   ],
+   "number": "400.200"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_8",
+   "file": "swiss-law-arfa/ch/vs/fr/400.9.md",
+   "have": [
+    1,
+    2,
+    4
+   ],
+   "lang": "fr",
+   "line": 135,
+   "missing": [
+    3
+   ],
+   "number": "400.9"
+  },
+  {
+   "canton": "VS",
+   "check": "letter_gap",
+   "eid": "art_5/para_1/let_b",
+   "file": "swiss-law-arfa/ch/vs/fr/641.5.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "fr",
+   "line": 173,
+   "missing": [
+    2
+   ],
+   "number": "641.5"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 522 repeats line 282",
+   "eid": "art_10",
+   "file": "swiss-law-arfa/ch/vs/fr/701.1.md",
+   "lang": "fr",
+   "number": "701.1"
+  },
+  {
+   "canton": "VS",
+   "check": "letter_gap",
+   "eid": "art_3/para_3",
+   "file": "swiss-law-arfa/ch/vs/fr/725.109.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s"
+   ],
+   "lang": "fr",
+   "line": 190,
+   "missing": [
+    "d"
+   ],
+   "number": "725.109"
+  },
+  {
+   "after": "art_6",
+   "canton": "VS",
+   "check": "article_gap",
+   "eid": "art_8",
+   "file": "swiss-law-arfa/ch/vs/fr/800.102.md",
+   "lang": "fr",
+   "line": 141,
+   "missing": [
+    7
+   ],
+   "number": "800.102"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 181 repeats line 163",
+   "eid": "art_12/para_3",
+   "file": "swiss-law-arfa/ch/vs/fr/810.10.md",
+   "lang": "fr",
+   "number": "810.10"
+  },
+  {
+   "after": "art_85",
+   "canton": "VS",
+   "check": "article_gap",
+   "eid": "art_87",
+   "file": "swiss-law-arfa/ch/vs/fr/850.100.md",
+   "lang": "fr",
+   "line": 1634,
+   "missing": [
+    86
+   ],
+   "number": "850.100"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_1",
+   "file": "swiss-law-arfa/ch/vs/de/170.5.md",
+   "have": [
+    1,
+    2,
+    4
+   ],
+   "lang": "de",
+   "line": 47,
+   "missing": [
+    3
+   ],
+   "number": "170.5"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_26",
+   "file": "swiss-law-arfa/ch/vs/de/173.7.md",
+   "have": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "lang": "de",
+   "line": 400,
+   "missing": [
+    3
+   ],
+   "number": "173.7"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_36",
+   "file": "swiss-law-arfa/ch/vs/de/178.101.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 629,
+   "missing": [
+    2
+   ],
+   "number": "178.101"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 140 repeats line 115",
+   "eid": "art_4/para_2",
+   "file": "swiss-law-arfa/ch/vs/de/211.100.md",
+   "lang": "de",
+   "number": "211.100"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_14",
+   "file": "swiss-law-arfa/ch/vs/de/281.100.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 185,
+   "missing": [
+    2
+   ],
+   "number": "281.100"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 144 repeats line 138",
+   "eid": "art_9/para_3",
+   "file": "swiss-law-arfa/ch/vs/de/314.1.md",
+   "lang": "de",
+   "number": "314.1"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_11",
+   "file": "swiss-law-arfa/ch/vs/de/400.102.md",
+   "have": [
+    1,
+    5
+   ],
+   "lang": "de",
+   "line": 192,
+   "missing": [
+    2,
+    3,
+    4
+   ],
+   "number": "400.102"
+  },
+  {
+   "canton": "VS",
+   "check": "letter_gap",
+   "eid": "art_54/para_1/let_g",
+   "file": "swiss-law-arfa/ch/vs/de/400.200.md",
+   "have": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "lang": "de",
+   "line": 993,
+   "missing": [
+    13
+   ],
+   "number": "400.200"
+  },
+  {
+   "canton": "VS",
+   "check": "paragraph_gap",
+   "eid": "art_8",
+   "file": "swiss-law-arfa/ch/vs/de/400.9.md",
+   "have": [
+    1,
+    2,
+    4
+   ],
+   "lang": "de",
+   "line": 135,
+   "missing": [
+    3
+   ],
+   "number": "400.9"
+  },
+  {
+   "canton": "VS",
+   "check": "letter_gap",
+   "eid": "art_5/para_1/let_b",
+   "file": "swiss-law-arfa/ch/vs/de/641.5.md",
+   "have": [
+    1,
+    3
+   ],
+   "lang": "de",
+   "line": 173,
+   "missing": [
+    2
+   ],
+   "number": "641.5"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=article repeats kind=article; first kept; agrees=false; differs=des; line 521 repeats line 281",
+   "eid": "art_10",
+   "file": "swiss-law-arfa/ch/vs/de/701.1.md",
+   "lang": "de",
+   "number": "701.1"
+  },
+  {
+   "canton": "VS",
+   "check": "letter_gap",
+   "eid": "art_3/para_3",
+   "file": "swiss-law-arfa/ch/vs/de/725.109.md",
+   "have": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s"
+   ],
+   "lang": "de",
+   "line": 190,
+   "missing": [
+    "d"
+   ],
+   "number": "725.109"
+  },
+  {
+   "after": "art_6",
+   "canton": "VS",
+   "check": "article_gap",
+   "eid": "art_8",
+   "file": "swiss-law-arfa/ch/vs/de/800.102.md",
+   "lang": "de",
+   "line": 141,
+   "missing": [
+    7
+   ],
+   "number": "800.102"
+  },
+  {
+   "canton": "VS",
+   "check": "duplicate",
+   "detail": "kind=paragraph repeats kind=paragraph; first kept; agrees=false; differs=live; line 181 repeats line 163",
+   "eid": "art_12/para_3",
+   "file": "swiss-law-arfa/ch/vs/de/810.10.md",
+   "lang": "de",
+   "number": "810.10"
+  },
+  {
+   "after": "art_85",
+   "canton": "VS",
+   "check": "article_gap",
+   "eid": "art_87",
+   "file": "swiss-law-arfa/ch/vs/de/850.100.md",
+   "lang": "de",
+   "line": 1632,
+   "missing": [
+    86
+   ],
+   "number": "850.100"
+  }
+ ],
+ "seed": 20261211
+}
