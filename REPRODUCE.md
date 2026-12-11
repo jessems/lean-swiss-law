@@ -164,3 +164,46 @@ python3 -m http.server --directory site 8000
 
 Then open `http://127.0.0.1:8000/` in a browser. All paths are relative and routing is hash-based, so the site also works when hosted under a sub-path (such as GitHub Pages `/<repo>/`).
 
+
+## Cantonal layer (Bern, Fribourg, Valais, Graubünden)
+
+Separate from the federal pipeline; it never changes a federal file (guard: `tools/check_federal_unchanged.py`,
+baseline `data/federal_baseline.sha256`). Sources, commits and dates are in `SNAPSHOT_CANTONS`; the interface and the
+parser rules in [`docs/CANTONS_SPEC.md`](docs/CANTONS_SPEC.md).
+
+```sh
+# 1. sources (shallow clones, GET only; record the commit in SNAPSHOT_CANTONS)
+git clone --depth 1 https://github.com/benjamin-arfa/swiss-law .cache/swiss-law-arfa        # primary
+git clone --depth 1 https://github.com/jonashertner/swisslaw-git .cache/swisslaw-git        # second reader
+# 2. plans and parsers
+python3 -I tools/parse_md_arfa.py plan && python3 -I tools/parse_md_arfa.py parse --all --jobs 4
+python3 -I tools/canton_plan.py && python3 -I tools/parse_md_canton.py --all --jobs 4
+python3 -I tests/test_parse_md_arfa.py && python3 -I tests/test_parse_md_canton.py
+# 3. Lean data and theorems, build with quarantine loop (LEAN_NUM_THREADS=3)
+python3 -I tools/generate_cantons.py --all
+sh tools/build_cantons.sh
+# 4. second reader, counts, guards
+python3 -I tools/corroborate_cantons.py
+python3 -I tools/romansh_report.py
+python3 -I tools/second_reader_diffs.py
+python3 -I tools/rung2_cantons.py
+python3 -I tools/counts_cantons.py
+python3 -I tools/check_counts_cantons.py && python3 -I tools/check_keys_cantons.py
+python3 -I tools/check_lean_source.py && python3 -I tools/check_federal_unchanged.py
+sh tools/mutation_test_cantons.sh
+# 5. official portals (network: at most 1 request/s, 200 requests in total, cached in .cache/portal/)
+python3 -I tools/pilot_cantons.py
+python3 -I tools/portal_recall.py --per-canton 12
+python3 -I tools/portal_confirmation.py
+# 6. council (votes are written by the three seats from council/cantons/prompt.md), then
+python3 -I tools/council_cantons.py tally
+python3 -I tools/counts_cantons.py
+# 7. canton map, documents, dashboard
+python3 -I tools/build_canton_map.py
+python3 -I tools/render_readme.py && python3 -I tools/render_cantons.py
+python3 -I tools/build_site.py
+```
+
+The portal steps read cached records when they exist, so a rerun makes no new requests. Romansh (Graubünden) is
+not in the primary source: `tools/romansh_report.py` compares it in the second reader only, in Python, and its output
+is a list of unverified candidates, never kernel-checked.

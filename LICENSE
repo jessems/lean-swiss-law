@@ -26,3 +26,11 @@ guards and the README rendering) is adapted from lean-dutch-law (MIT), which in 
 builds on lean-us-law and lean-canadian-law. The legal texts and metadata are published by
 the Swiss Federal Chancellery on Fedlex (fedlex.admin.ch); they are not covered by this
 license.
+
+Cantonal layer: the Markdown renderings of cantonal law are by benjamin-arfa/swiss-law
+(https://github.com/benjamin-arfa/swiss-law, MIT licence, Copyright (c) 2024-2026 Arfa Digital
+Consulting) and jonashertner/swisslaw-git (https://github.com/jonashertner/swisslaw-git, CC0 1.0;
+made by Jonas Hertner); the texts of acts are not protected by copyright (Art. 5 URG) and are
+published officially by the cantons of Bern, Fribourg, Valais and Graubünden. Canton boundaries:
+Swiss Federal Statistical Office (BFS), Kartengeometrien ThemaKart Set 2026, Swiss OGD OPEN-BY
+(open use, source must be cited).
