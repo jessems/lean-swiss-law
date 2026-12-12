@@ -1,0 +1,117 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b24",
+  "votes": [
+    {
+      "item": 576,
+      "vote": "artefact",
+      "why": "Cites in-force federal DFI ambulatory medical coverage ordinance (SR 832.107.1), wrongly checked in Fribourg's cantonal index."
+    },
+    {
+      "item": 577,
+      "vote": "artefact",
+      "why": "Cites in-force federal Accident Prevention Ordinance (OPA, SR 832.30), wrongly checked in Fribourg's cantonal index."
+    },
+    {
+      "item": 578,
+      "vote": "legit",
+      "why": "Transitional grandfathering clause maintaining soil-conservation contracts concluded under the repealed 2003 decree (RSF 811.2)."
+    },
+    {
+      "item": 579,
+      "vote": "artefact",
+      "why": "Cites 1961 federal Protected Goods Prices Ordinance (SR 942.301), wrongly checked against Fribourg's cantonal RSF index."
+    },
+    {
+      "item": 580,
+      "vote": "real",
+      "why": "Cites Art. 11 LALMC (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 581,
+      "vote": "real",
+      "why": "Cites Art. 3 LALMC (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 582,
+      "vote": "real",
+      "why": "Cites Art. 24 LALMC (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 583,
+      "vote": "real",
+      "why": "Cites Art. 9 LALMC (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 584,
+      "vote": "real",
+      "why": "Cites Art. 2 LALMC (SGS 142.4), a repealed Valais foreigners coercive measures act absent from the index."
+    },
+    {
+      "item": 585,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 40 of RSF 481.0.11) repealing the 2004 Conservatory Ordinance (481.4.11) on 2026-10-01."
+    },
+    {
+      "item": 586,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 40 of RSF 481.0.11) repealing the 1993 Natural History Museum Regulation on 2026-10-01."
+    },
+    {
+      "item": 587,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 40 of RSF 481.0.11) repealing the 1993 Library Regulation (481.2.11) on 2026-10-01."
+    },
+    {
+      "item": 588,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2004 Conservatory Ordinance (RSF 481.4.11), repealed on 2026-10-01."
+    },
+    {
+      "item": 589,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2004 Conservatory Ordinance (RSF 481.4.11), repealed on 2026-10-01."
+    },
+    {
+      "item": 590,
+      "vote": "real",
+      "why": "States Art. 67 of the 2004 Conservatory Ordinance remains in force, though 481.4.11 was repealed on 2026-10-01."
+    },
+    {
+      "item": 591,
+      "vote": "real",
+      "why": "Declares Arts. 63-67 of the 2004 Conservatory Ordinance (RSF 481.4.11) applicable, repealed on 2026-10-01."
+    },
+    {
+      "item": 592,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2010 civil protection training ordinance (RSF 52.22), repealed on 2026-10-01."
+    },
+    {
+      "item": 593,
+      "vote": "legit",
+      "why": "Transitional coordination provision (Art. 51 LACPP) addressing concurrent NFA amendments to the repealed 1958 LGP (350.000)."
+    },
+    {
+      "item": 594,
+      "vote": "real",
+      "why": "Cites Art. 364a of Graubünden's 1958 Criminal Justice Act (LGP, BR 350.000), repealed on 2011-01-01."
+    },
+    {
+      "item": 595,
+      "vote": "real",
+      "why": "Cites Art. 268 of Graubünden's 1958 Criminal Justice Act (LGP, BR 350.000), repealed on 2011-01-01."
+    },
+    {
+      "item": 596,
+      "vote": "real",
+      "why": "Ingress cites Graubünden's 1970 Fire Police Ordinance (BR 838.100), repealed on 2011-01-01."
+    },
+    {
+      "item": 597,
+      "vote": "real",
+      "why": "Ingress cites Graubünden's repealed 1972 Government Organizational Regulation (BR 170.320), absent from the official index."
+    }
+  ]
+}

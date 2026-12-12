@@ -1,0 +1,530 @@
+{
+ "batch": "b16",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "370.110",
+   "lang": "it",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "articolo 12 dell'ordinanza",
+   "excerpt": "Per spese dopo la conclusione del procedimento vale l'articolo 12 dell'ordinanza sulle spese nelle procedure amministrative.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 376
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "425.080",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "articolo 14 capoverso 2 dell'ordinanza",
+   "excerpt": "…diritto a contributi, i costi per gli esami per l'ottenimento di un certificato linguistico conformemente all'articolo 14 capoverso 2 dell'ordinanza sul liceo sono a carico del Cantone. Le scuole medie superiori private notificano i costi corrispondenti all'…",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 377
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "425.130",
+   "lang": "it",
+   "where": "Art. 15a",
+   "context": "body",
+   "citation": "articolo 30 capoverso 1 dell'ordinanza",
+   "excerpt": "…lusione degli esami finali della maturità professionale, la commissione d'esame scolastica definita secondo l'articolo 30 capoverso 1 dell'ordinanza sul liceo si riunisce su invito della direzione degli esami della scuola media di commercio. Essa procede all…",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 378
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "425.150",
+   "lang": "it",
+   "where": "Art. 18",
+   "context": "body",
+   "citation": "articolo 30 capoverso 1 dell'ordinanza",
+   "excerpt": "…gimento degli esami finali della maturità professionale, la commissione d'esame scolastica definita secondo l'articolo 30 capoverso 1 dell'ordinanza sul liceo si riunisce su invito della direzione degli esami della scuola media di informatica. Essa procede a…",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 379
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "498.210",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 8 cpv. 2 dell'ordinanza",
+   "excerpt": "visti l'art. 47 della legge d'applicazione del Codice di diritto processuale penale svizzero e l'art. 8 cpv. 2 dell'ordinanza sul Parco nazionale svizzero",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 380
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "506.060",
+   "lang": "it",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "articoli 12 – 15 dell'ordinanza",
+   "excerpt": "…ttera a della legge se non sono soddisfatti i requisiti conformemente all'articolo 11 capoverso 1 nonché agli articoli 12 – 15 dell'ordinanza relativa alla legge sanitaria.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 381
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "506.060",
+   "lang": "it",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "articolo 11 capoverso 2 dell'ordinanza",
+   "excerpt": "a) * | non è soddisfatto il requisito conformemente all'articolo 11 capoverso 2 dell'ordinanza relativa alla legge sanitaria.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 382
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "506.060",
+   "lang": "it",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "articoli 20 e 21 dell'ordinanza",
+   "excerpt": "…ente all'articolo 44 capoverso 1 lettera a della legge se non sono soddisfatti i requisiti conformemente agli articoli 20 e 21 dell'ordinanza relativa alla legge sanitaria.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 383
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "507.400",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 39 della legge federale sulle derrate alimentari e gli oggetti d'uso",
+   "excerpt": "ai sensi dell'art. 39 della legge federale sulle derrate alimentari e gli oggetti d'uso del 9 ottobre 1992 e dell'ordinanza federale sull'igiene delle carni del 1° marzo 1995",
+   "resolved_to": {
+    "sr": "817.0",
+    "title": "Legge federale del 9 ottobre 1992 sulle derrate alimentari e gli oggetti d'uso (Legge sulle derrate alimentari, LDerr)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 384
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "544.050",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 2 dell'ordinanza",
+   "excerpt": "visto l'art. 2 dell'ordinanza d'esecuzione della legge d'introduzione alle leggi federali sull'assicurazione per la vecchiaia e per i super…",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 385
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "613.100",
+   "lang": "it",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "articolo 12 dell'ordinanza",
+   "excerpt": "L'assegnazione dei gradi avviene senza influire sull'attribuzione alle classi di funzione conformemente all'articolo 12 dell'ordinanza sul personale.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 386
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "710.150",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 42 cpv. 1 dell'ordinanza",
+   "excerpt": "visto l'art. 42 cpv. 1 dell'ordinanza sulla gestione finanziaria cantonale (OGFC)",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 387
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "820.410",
+   "lang": "it",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "articolo 11 capoverso 1 dell'ordinanza",
+   "excerpt": "…ati mediante bandi di gara per altre misure che si trovano in una fase di sviluppo definita conformemente all'articolo 11 capoverso 1 dell'ordinanza federale sulla protezione del clima.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 388
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "870.300",
+   "lang": "it",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "articolo 12 capoverso 4 dell'ordinanza",
+   "excerpt": "…ieti che verranno emanati dai comuni in base alle presenti norme non richiedono un'approvazione ai sensi dell'articolo 12 capoverso 4 dell'ordinanza di attuazione della legge federale sulla circolazione stradale. Per il terreno non facente parte della rete s…",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 389
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "872.150",
+   "lang": "it",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "articolo 36 dell'ordinanza",
+   "excerpt": "Il Dipartimento svolge la funzione di autorità cantonale di vigilanza conformemente all'articolo 36 dell'ordinanza federale sul trasporto di viaggiatori.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 390
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "915.120",
+   "lang": "it",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "articolo 20 dell'ordinanza sui miglioramenti strutturali.",
+   "excerpt": "…mente dall'ammontare dei sussidi, qualora vengano garantite soltanto le prestazioni del Cantone previste nell'articolo 20 dell'ordinanza sui miglioramenti strutturali.",
+   "resolved_to": {
+    "sr": "913.1",
+    "title": "Ordinanza del 7 dicembre 1998 sui miglioramenti strutturali nell'agricoltura (Ordinanza sui miglioramenti strutturali, OMSt)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 391
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "919.200",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 10 dell'ordinanza",
+   "excerpt": "in virtù dell'art. 36 cpv. 1 della legge sulla conservazione e il promovimento dell'agricoltura e dell'art. 10 dell'ordinanza sull'agricoltura",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 392
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "935.310",
+   "lang": "it",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "articolo 3 dell'ordinanza",
+   "excerpt": "* b) l'indennità per il tempo di viaggio si basa sull'articolo 3 dell'ordinanza federale sulle tasse di verificazione.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 393
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "216.100",
+   "lang": "it",
+   "where": "Art. 46",
+   "context": "body",
+   "citation": "articolo 10a cpv. 4 RRF).",
+   "excerpt": "2Il Consiglio di Stato può derogare a questa disposizione (articolo 10a cpv. 4 RRF).",
+   "resolved_to": {
+    "sr": "211.432.1",
+    "title": "Regolamento del 22 febbraio 1910 per il registro fondiario (RRF)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2012-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 394
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "752.200",
+   "lang": "it",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "art. 16 e 17 LTP).",
+   "excerpt": "…io e a stipulare le convenzioni con le imprese di trasporto interessate allo scopo di realizzare il progetto (art. 16 e 17 LTP).",
+   "resolved_to": {
+    "sr": "742.40",
+    "title": "Legge federale del 4 ottobre 1985 sul trasporto pubblico (LTP)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 395
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "803.600",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 63 del Concordato intercantonale sugli appalti pubblici",
+   "excerpt": "visti l'art. 5, l'art. 9 e l'art. 11 della legge federale sul mercato interno (LMI) del 6 ottobre 1995 e l'art. 63 del Concordato intercantonale sugli appalti pubblici (CIAP) del 15 novembre 2019,",
+   "resolved_to": {
+    "sr": "172.056.4",
+    "title": "Concordato intercantonale del 25 novembre 1994 sugli appalti pubblici (CIAP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 396
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "343.410",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 21 del Concordato concernente le spese di esecuzione delle pene e di altre misure,",
+   "excerpt": "visto l’art. 21 del Concordato concernente le spese di esecuzione delle pene e di altre misure, approvato dal Consiglio federale il 23 giugno 1944;",
+   "resolved_to": {
+    "sr": "342",
+    "title": "Concordato del 23 giugno 1944 concernente le spese di esecuzione delle pene e di altre misure",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 397
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "405.100",
+   "lang": "it",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "art. 4 del Concordato sulla coordinazione scolastica",
+   "excerpt": "1In applicazione dell’art. 4 del Concordato sulla coordinazione scolastica del 29 ottobre 1970, i Cantoni concordatari e la Confederazione partecipano a un monitoraggio sistematico, co…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Concordato del 29 ottobre 1970 sulla coordinazione scolastica",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 398
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "405.100",
+   "lang": "it",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 3 del Concordato sulla coordinazione scolastica",
+   "excerpt": "…validati scientificamente sotto la responsabilità della CDPE. Sono oggetto di una consultazione ai sensi dell’art. 3 del Concordato sulla coordinazione scolastica del 29 ottobre 1970.",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Concordato del 29 ottobre 1970 sulla coordinazione scolastica",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 399
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "405.600",
+   "lang": "it",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "RS 279",
+   "excerpt": "3Le disposizioni del Concordato sull’arbitrato del 27 marzo 1969 (RS 279) trovano applicazione.",
+   "resolved_to": {
+    "sr": "279",
+    "title": "Concordato sull'arbitrato del 27 marzo 1969",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 400
+  }
+ ]
+}

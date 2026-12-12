@@ -1,0 +1,530 @@
+{
+ "batch": "b09",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "414.11.1",
+   "lang": "fr",
+   "where": "Art. 81",
+   "context": "body",
+   "citation": "Ordonnance fédérale du 15 février 1995",
+   "excerpt": "…nt un certificat de maturité suisse ou un certificat de maturité cantonal reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[E] et le Règlement de la Conférence suisse des d…",
+   "resolved_to": {
+    "sr": "413.11",
+    "title": "Ordonnance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale (ORM)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2024-08-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 201
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "510.21.1",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi fédérale du 4 octobre 2002",
+   "excerpt": "vu la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi) [A]",
+   "resolved_to": {
+    "sr": "520.1",
+    "title": "Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 202
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "648.21",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "loi fédérale du 9 octobre 1992",
+   "excerpt": "loi du 28 octobre 2008 modifiant celle du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (RSVM 817.01) ;",
+   "resolved_to": {
+    "sr": "817.0",
+    "title": "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 203
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "721.01",
+   "lang": "fr",
+   "where": "Art. 55",
+   "context": "body",
+   "citation": "RS 721.10",
+   "excerpt": "Loi fédérale du 22.06.1877 sur la police des eaux (RS 721.10)",
+   "resolved_to": {
+    "sr": "721.10",
+    "title": "Loi fédérale du 22 juin 1877 sur la police des eaux",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2013-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 204
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "721.01",
+   "lang": "fr",
+   "where": "Art. 55",
+   "context": "body",
+   "citation": "RS 721.100.1",
+   "excerpt": "Ordonnance du 02.11.1994 sur l'aménagement des cours d'eau (RS 721.100.1)",
+   "resolved_to": {
+    "sr": "721.100.1",
+    "title": "Ordonnance du 2 novembre 1994 sur l'aménagement des cours d'eau (OACE)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2025-08-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 205
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "730.40.5",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance fédérale du 20 avril 1983",
+   "excerpt": "vu l'ordonnance fédérale du 20 avril 1983 concernant les prescriptions de sécurité pour les installations de transport par conduites [C]",
+   "resolved_to": {
+    "sr": "746.2",
+    "title": "Ordonnance du 20 avril 1983 concernant les prescriptions de sécurité pour les installations de transport par conduites",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2007-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 206
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "740.21",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi fédérale du 19 décembre 2008",
+   "excerpt": "vu la loi fédérale du 19 décembre 2008 sur le transport de marchandises par des entreprises de chemin de fer, de transport à câbles ou de navigation…",
+   "resolved_to": {
+    "sr": "742.41",
+    "title": "Loi fédérale du 19 décembre 2008 sur le transport de marchandises par des entreprises de chemin de fer, de transport à câbles ou de navigation (Loi sur le transport de marchandises, LTM)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 207
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "822.11.1",
+   "lang": "fr",
+   "where": "Art. 46",
+   "context": "body",
+   "citation": "RS 819.1",
+   "excerpt": "Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)",
+   "resolved_to": {
+    "sr": "819.1",
+    "title": "Loi fédérale du 19 mars 1976 sur la sécurité d'installations et d'appareils techniques",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 208
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "822.11.1",
+   "lang": "fr",
+   "where": "Art. 46",
+   "context": "body",
+   "citation": "RS 819.1",
+   "excerpt": "Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)",
+   "resolved_to": {
+    "sr": "819.1",
+    "title": "Loi fédérale du 19 mars 1976 sur la sécurité d'installations et d'appareils techniques",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 209
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "822.11.1",
+   "lang": "fr",
+   "where": "Art. 46",
+   "context": "body",
+   "citation": "RS 819.1",
+   "excerpt": "Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)",
+   "resolved_to": {
+    "sr": "819.1",
+    "title": "Loi fédérale du 19 mars 1976 sur la sécurité d'installations et d'appareils techniques",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 210
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.11.1",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "RS 831.203",
+   "excerpt": "Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)",
+   "resolved_to": {
+    "sr": "831.203",
+    "title": "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 211
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.11.1",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "RS 831.203",
+   "excerpt": "Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)",
+   "resolved_to": {
+    "sr": "831.203",
+    "title": "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 212
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "910.21.1",
+   "lang": "fr",
+   "where": "Art. 50",
+   "context": "body",
+   "citation": "RS 910.14",
+   "excerpt": "…n régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l’agriculture (RS 910.14)",
+   "resolved_to": {
+    "sr": "910.14",
+    "title": "Ordonnance du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture (Ordonnance sur la qualité écologique, OQE)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2014-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 213
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "171.2",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "article 100 de la Constitution du canton de Fribourg;",
+   "excerpt": "vu l'article 100 de la Constitution du canton de Fribourg;",
+   "resolved_to": {
+    "sr": "131.219",
+    "title": "Constitution du canton de Fribourg, du 7 mai 1857",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2005-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 214
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.21",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "art. 16, al. 2 de la loi fédérale sur les hautes écoles spécialisées.",
+   "excerpt": "Il sert de base aux conventions passées entre la Confédération et les cantons, telles que stipulées à l’art. 16, al. 2 de la loi fédérale sur les hautes écoles spécialisées. *",
+   "resolved_to": {
+    "sr": "414.71",
+    "title": "Loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 215
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "520.100",
+   "lang": "fr",
+   "where": "Art. 66",
+   "context": "body",
+   "citation": "art. 57 LPCi)",
+   "excerpt": "Dispositions transitoires - Financement (art. 57 LPCi)",
+   "resolved_to": {
+    "sr": "520.1",
+    "title": "Loi fédérale du 17 juin 1994 sur la protection civile (Loi sur la protection civile, LPCi)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 216
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "743.20",
+   "lang": "fr",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "article 1 OTSC.",
+   "excerpt": "…nstallations de transport à câbles ou analogues qui échappent à la régale des transports de personnes selon l'article 1 OTSC.",
+   "resolved_to": {
+    "sr": "743.21",
+    "title": "Ordonnance du 22 mars 1972 sur les téléphériques servant au transport de personnes sans concession fédérale et sur les téléskis (OTSC)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 217
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "article 63 AIMP.",
+   "excerpt": "…eil-exécutif déclare l'adhésion à l'Autorité intercantonale pour les marchés publics (AiMp), conformément à l'article 63 AIMP.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 218
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "article 61, alinéa 2, lettre b AIMP,",
+   "excerpt": "* a) modifications de l’AIMP conformément à l’article 61, alinéa 2, lettre b AIMP,",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 219
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.2",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 51, al. 1 AIMP);",
+   "excerpt": "* d) déléguer la compétence de l'adjudicateur de notifier les décisions (art. 51, al. 1 AIMP);",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 220
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.21",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "article 51, alinéa 4 AIMP",
+   "excerpt": "…é les principales raisons pour lesquelles son offre a été écartée. Les règles de confidentialité définies à l’article 51, alinéa 4 AIMP doivent être observées.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 221
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.21",
+   "lang": "fr",
+   "where": "Art. 7c",
+   "context": "body",
+   "citation": "articles 44 et 45 AIMP.",
+   "excerpt": "…éalisé auprès d'un soumissionnaire n'est pas satisfaisant, l'adjudicateur arrête des mesures conformément aux articles 44 et 45 AIMP.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 222
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "731.21",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 36 AIMP)",
+   "excerpt": "Questions sur les documents d'appel d'offres (art. 36 AIMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 223
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "fr",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "article 45 AIMP.",
+   "excerpt": "* b) prononce les sanctions et édicte les instructions prévues par l'article 45 AIMP.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 224
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "fr",
+   "where": "Art. 19",
+   "context": "body",
+   "citation": "art. 52 AIMP)",
+   "excerpt": "Voies de droit (art. 52 AIMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 225
+  }
+ ]
+}

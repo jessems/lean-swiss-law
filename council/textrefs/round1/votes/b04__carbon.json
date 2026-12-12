@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b04",
+  "votes": [
+    {"item": 76, "vote": "real", "why": "Cites Art. 371a StGB (SR 311.0), repealed on 2023-01-23 when moved to StReG."},
+    {"item": 77, "vote": "real", "why": "Range Art. 87-89 AHVG includes Art. 89, repealed on 2022-01-01."},
+    {"item": 78, "vote": "artefact", "why": "Cites Glarus's cantonal Jagdgesetz on motor vehicle use, not federal JSG (SR 922.0) Art. 7."},
+    {"item": 79, "vote": "real", "why": "Cites Art. 620 ZGB (SR 210), repealed on 1994-01-01 by BGBB."},
+    {"item": 80, "vote": "real", "why": "Cites Art. 72a Abs. 4 and Art. 72c AVIG (SR 837.0), repealed on 2003-07-01."},
+    {"item": 81, "vote": "real", "why": "Range Art. 5-10 VAV (SR 211.432.2) includes Art. 10, repealed on 2024-01-01."},
+    {"item": 82, "vote": "real", "why": "Cites Art. 24a and 24b LSV (SR 814.41), which have been repealed."},
+    {"item": 83, "vote": "real", "why": "Cites Art. 97a LwG (SR 910.1), repealed on 2025-01-01."},
+    {"item": 84, "vote": "real", "why": "Cites Art. 670 OR (SR 220), repealed on 2023-01-01 in corporate law reform."},
+    {"item": 85, "vote": "real", "why": "Cites Art. 102 Abs. 4 DBG (SR 642.11), repealed on 2016-01-01."},
+    {"item": 86, "vote": "real", "why": "Cites Art. 52-55 ArGV 1 (SR 822.111), repealed on 2008-01-01 when moved to ArGV 5."},
+    {"item": 87, "vote": "real", "why": "Cites Art. 64a EpV (SR 818.101.1), which has been repealed."},
+    {"item": 88, "vote": "real", "why": "Cites Art. 60 and 61 EBG (SR 742.101), repealed on 2010-01-01."},
+    {"item": 89, "vote": "real", "why": "Cites Art. 882 ZGB (SR 210), repealed on 2012-01-01."},
+    {"item": 90, "vote": "real", "why": "Cites Art. 369 StGB (SR 311.0), repealed on 2023-01-23 when moved to StReG."},
+    {"item": 91, "vote": "real", "why": "Cites Art. 22 RLG (SR 746.1), repealed on 2021-01-01."},
+    {"item": 92, "vote": "real", "why": "Cites Art. 50 AHVG (SR 831.10), repealed on 2003-01-01."},
+    {"item": 93, "vote": "real", "why": "Cites Art. 111 AVIG (SR 837.0), repealed on 2003-07-01."},
+    {"item": 94, "vote": "real", "why": "Cites Art. 916 ZGB (SR 210), repealed in 1931."},
+    {"item": 95, "vote": "real", "why": "Cites Art. 30 Abs. 2 ZGB (SR 210), repealed on 2013-01-01."},
+    {"item": 96, "vote": "real", "why": "Cites Art. 12 Covid-19-Gesetz (SR 818.102), which is no longer in force."},
+    {"item": 97, "vote": "real", "why": "Ingress cites Art. 84 IVG (SR 831.20), repealed on 1991-01-01."},
+    {"item": 98, "vote": "real", "why": "Leftover reference to Art. 61a Abs. 3 of the 1981 TSchV, absent from current TSchV (SR 455.1)."},
+    {"item": 99, "vote": "real", "why": "Leftover reference to Art. 64c-64i of the 1981 TSchV, absent from current TSchV (SR 455.1)."},
+    {"item": 100, "vote": "real", "why": "Leftover reference to Art. 11 Abs. 3 of the 1981 TSchV, absent from current TSchV (SR 455.1)."}
+  ]
+}

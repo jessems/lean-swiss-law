@@ -1,0 +1,505 @@
+{
+ "batch": "b21",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.0.11",
+   "lang": "de",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "Reglement der Kantons- und Universitätsbibliothek vom 2. März 1993",
+   "how_found": "title",
+   "excerpt": "… * a) Reglement der Kantons- und Universitätsbibliothek vom 2. März 1993; …",
+   "resolved_to": {
+    "number": "481.2.11",
+    "official_title": "Règlement concernant la Bibliothèque cantonale et universitaire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 501
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.0.11",
+   "lang": "de",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "Reglement des Museums für Kunst und Geschichte vom 2. Februar 1993",
+   "how_found": "title",
+   "excerpt": "… * c) Reglement des Museums für Kunst und Geschichte vom 2. Februar 1993; …",
+   "resolved_to": {
+    "number": "481.5.11",
+    "official_title": "Règlement concernant le Musée d'art et d'histoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 502
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.0.11",
+   "lang": "de",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "Reglement des Naturhistorischen Museums vom 2. Februar 1993",
+   "how_found": "title",
+   "excerpt": "… * d) Reglement des Naturhistorischen Museums vom 2. Februar 1993. …",
+   "resolved_to": {
+    "number": "481.6.11",
+    "official_title": "Règlement concernant le Musée d'histoire naturelle"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 503
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.0.11",
+   "lang": "de",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "Verordnung über das Konservatorium vom 7. September 2004",
+   "how_found": "title",
+   "excerpt": "… * b) Verordnung über das Konservatorium vom 7. September 2004; …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 504
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.12",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung vom 7. September 2004",
+   "how_found": "title",
+   "excerpt": "… gestützt auf die Artikel 18 und 37 der Verordnung vom 7. September 2004 über das Konservatorium; …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 505
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung vom 7. September 2004",
+   "how_found": "title",
+   "excerpt": "… gestützt auf die Verordnung vom 7. September 2004 über das Konservatorium; …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 506
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung vom 7. September 2004",
+   "how_found": "title",
+   "excerpt": "… Anzumerken ist, dass Artikel 67 der Verordnung vom 7. September 2004 über das Konservatorium zur Herabsetzung der Gebühren weiterhin in Kraft bleibt. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 507
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Verordnung vom 7. September 2004",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen über die Kurs- und Prüfungsgebühren (Art. 63–67) der Verordnung vom 7. September 2004 über das Konservatorium sind anwendbar. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 508
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "821.0.32",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung vom 9. Februar 2010",
+   "how_found": "title",
+   "excerpt": "… gestützt auf die Verordnung vom 9. Februar 2010 über die Ausbildung und die Übungen der für den Bevölkerungsschutz zuständigen Organe; …",
+   "resolved_to": {
+    "number": "52.22",
+    "official_title": "Ordonnance sur la formation et les exercices des organes de la protection de la population"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 509
+  },
+  {
+   "check": "cantonal",
+   "canton": "LU",
+   "act": "542a",
+   "lang": "de",
+   "where": "§ 53",
+   "context": "body",
+   "citation": "Prüfungsordnung der Fakultät für Kultur- und Sozialwissenschaften vom 26. Januar 2011",
+   "how_found": "title",
+   "excerpt": "… 2016 begonnene Studien werden bis und mit Ende Frühjahrssemester 2026 unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät für Kultur- und Sozialwissenschaften vom 26. Januar 2011, inklusive Änderungen vom 25. April 2012, unter Vorbehalt von Absatz 4quater, weitergeführt und beendet. Ab H …",
+   "resolved_to": {
+    "number": "540f",
+    "official_title": "Studien- und Prüfungsordnung für den Zertifikatsstudiengang Mediation"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-01-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 510
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "651.150",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… März 1990, Artikel 4 Buchstabe b und Artikel 9 des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 511
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "710.52",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… gestützt auf Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 512
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "710.53",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… gestützt auf Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994 …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 513
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "710.54",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… gestützt auf Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 514
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "786.42",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… dnung vom 30. März 1990, Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 515
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "786.47",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… dnung vom 30. März 1990, Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 516
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "786.49",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… dnung vom 30. März 1990, Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 517
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "786.52",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… dnung vom 30. März 1990, Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 518
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "786.57",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… März 1990, Artikel 4 Buchstabe b und Artikel 9 des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 519
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "786.58",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… März 1990, Artikel 4 Buchstabe b und Artikel 9 des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994 , …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 520
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "786.59",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung zum Baugesetz vom 7. Juli 1994",
+   "how_found": "title",
+   "excerpt": "… März 1990, Artikel 4 Buchstabe b und Artikel 9 des Baugesetzes vom 12. Juni 1994 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 1994, …",
+   "resolved_to": {
+    "number": "710.11",
+    "official_title": "Verordnung zum Baugesetz (BauV)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 521
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "832.214",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997",
+   "how_found": "title",
+   "excerpt": "… der Verordnung zum Bundesgesetz über die Krankenversicherung vom 3. April 1996 (VO KVG) und § 6 Absatz 4 der Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997 (VO PV) …",
+   "resolved_to": {
+    "number": "832.213",
+    "official_title": "Reglement über die Parameter der Prämienverbilligung 2013"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2025-12-12",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 522
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "832.214",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997",
+   "how_found": "title",
+   "excerpt": "… Bestimmungen der Verordnung zum Bundesgesetz über die Krankenversicherung vom 3. April 1996 (VO KVG) und der Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997 (VO PV). …",
+   "resolved_to": {
+    "number": "832.213",
+    "official_title": "Reglement über die Parameter der Prämienverbilligung 2013"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2025-12-12",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 523
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "832.215",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997",
+   "how_found": "title",
+   "excerpt": "… Absatz 1 der Verordnung zum Bundesgesetz über die Krankenversicherung vom 3. April 1996 und § 6 Absatz 1 der Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997 (VO PV) …",
+   "resolved_to": {
+    "number": "832.213",
+    "official_title": "Reglement über die Parameter der Prämienverbilligung 2013"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2025-12-12",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 524
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "152.221.121",
+   "lang": "fr",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "ordonnance du 24 janvier 2018",
+   "how_found": "title",
+   "excerpt": "… * l) l’édiction des décisions visées à l’article 8, alinéa 2 de l’ordonnance du 24 janvier 2018 sur les technologies de l’information et de la communication de l’administration cantonale (OTIC). …",
+   "resolved_to": {
+    "number": "152.042",
+    "official_title": "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung (ICTV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 525
+  }
+ ]
+}

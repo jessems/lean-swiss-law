@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "act_status": "in_force",
+   "canton": "BS",
+   "class": "body",
+   "day": "31",
+   "excerpt": "…m Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat bis am 31. Juni des Folgejahrs vorzulegen;",
+   "lang": "de",
+   "month": "6",
+   "number": "561.121",
+   "official_excerpt": "anz und Jahresrechnung sind dem Erziehungsdepartement zur Vorlage an und zur Genehmigung durch den Regierungsrat bis am 31. Juni des Folgejahrs vorzulegen; c) sie prüft die an den Swisslos-Sportfonds gerichte",
+   "official_page": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/561.121",
+   "page": "https://github.com/benjamin-arfa/swiss-law/blob/main/ch/bs/de/561.121.md",
+   "source": "arfa",
+   "verdict": "official",
+   "where": "§ 10",
+   "written": "31. Juni",
+   "year": "0"
+  },
+  {
+   "act_status": "in_force",
+   "canton": "GL",
+   "class": "body",
+   "day": "31",
+   "excerpt": "Das Befahren des Escherkanals mit Kanus ist zwischen dem 15. Juli und dem 31. September gestattet.",
+   "lang": "de",
+   "month": "9",
+   "number": "IV G/5/10",
+   "official_excerpt": "n Ufer der Linth ist vom Ufer aus zulässig. 9 Das Befahren des Escherkanals mit Kanus ist zwischen dem 15. Juli und dem 31. September gestattet. Art. 10 Pflege, Unterhalt und Pflegeplan 1 Das Schutzgebiet ist fach",
+   "official_page": "https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/10",
+   "page": "https://github.com/benjamin-arfa/swiss-law/blob/main/ch/gl/de/IV G/5/10.md",
+   "source": "arfa",
+   "verdict": "official",
+   "where": "Art. 9",
+   "written": "31. September",
+   "year": "0"
+  }
+ ],
+ "verdicts": {
+  "official": 2
+ }
+}

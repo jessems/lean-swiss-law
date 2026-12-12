@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b07",
+  "votes": [
+    {"item": 151, "vote": "real", "why": "Explicitly cites repealed BMV of 24 June 2009 (repealed 2026-03-01)."},
+    {"item": 152, "vote": "real", "why": "Explicitly cites repealed BMV of 24 June 2009 (repealed 2026-03-01)."},
+    {"item": 153, "vote": "real", "why": "Cites Art. 30 LSV, repealed on 2026-04-01."},
+    {"item": 154, "vote": "real", "why": "Cites Art. 30 LSV, repealed on 2026-04-01."},
+    {"item": 155, "vote": "artefact", "why": "Undated citation to Art. 16 BMV in updated 2025/2026 act refers to in-force 2025 BMV, not repealed 2009 BMV."},
+    {"item": 156, "vote": "artefact", "why": "LFP in Bernese ordinance is cantonal Loi sur le pilotage des finances et des prestations, not federal SR 951.31."},
+    {"item": 157, "vote": "artefact", "why": "LFP in Bernese ordinance is cantonal Loi sur le pilotage des finances et des prestations, not federal SR 951.31."},
+    {"item": 158, "vote": "real", "why": "Cites Art. 3 al. 3 OFMO (SR 211.432.27, repealed 2023-01-01)."},
+    {"item": 159, "vote": "real", "why": "Cites Art. 10 OELDA (SR 916.441.22, repealed 2004-07-01)."},
+    {"item": 160, "vote": "real", "why": "Cites Art. 17 al. 3 OELDA (SR 916.441.22, repealed 2004-07-01)."},
+    {"item": 161, "vote": "real", "why": "Cites repealed 1905 federal food law (SR 817.0, repealed 1995) by exact date."},
+    {"item": 162, "vote": "artefact", "why": "LCH in Vaud residents ordinance is cantonal Loi sur le contrôle des habitants, not federal hotel credit law."},
+    {"item": 163, "vote": "artefact", "why": "LCH in Vaud residents ordinance is cantonal Loi sur le contrôle des habitants, not federal hotel credit law."},
+    {"item": 164, "vote": "artefact", "why": "LCH in Vaud residents ordinance is cantonal Loi sur le contrôle des habitants, not federal hotel credit law."},
+    {"item": 165, "vote": "artefact", "why": "Federal act title appears only inside the title of a Vaud cantonal amending law (RSVM 817.01)."},
+    {"item": 166, "vote": "artefact", "why": "Undated citation to RS 412.101.221.73 matches in-force 2021 SEFRI commercial apprenticeship ordinance, not repealed 2011 one."},
+    {"item": 167, "vote": "real", "why": "Cites repealed federal LHES of 6 October 1995 (SR 414.71, repealed 2015)."},
+    {"item": 168, "vote": "real", "why": "Cites repealed 1934 federal Loi sur les garanties politiques (RS 170.21, repealed 2003)."},
+    {"item": 169, "vote": "real", "why": "Cites repealed 1934 federal Loi sur les garanties politiques (RS 170.21, repealed 2003)."},
+    {"item": 170, "vote": "artefact", "why": "Federal act title appears only inside the title of a Vaud cantonal amending law (RSVM 817.01)."},
+    {"item": 171, "vote": "real", "why": "Cites repealed 1877 federal Loi sur la police des eaux (RS 721.10, repealed 2013)."},
+    {"item": 172, "vote": "real", "why": "Explicitly cites repealed 18 May 2005 OChim (RS 813.11, repealed 2015)."},
+    {"item": 173, "vote": "real", "why": "Cites Art. 19 OTD (SR 814.600, repealed 2016)."},
+    {"item": 174, "vote": "legit", "why": "Repealing decree deliberately naming the repealed February 2022 COVID-19 ordinance whose cantonal implementing act it repeals."},
+    {"item": 175, "vote": "real", "why": "Cites repealed 1954 federal explosives accident-prevention ordinance (SR 832.314.11, repealed 1980)."}
+  ]
+}

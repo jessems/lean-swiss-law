@@ -1,0 +1,530 @@
+{
+ "batch": "b15",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.31",
+   "excerpt": "…donnance du 28.06.2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (RS 814.812.31)",
+   "resolved_to": {
+    "sr": "814.812.31",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 351
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.32",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des pesticides en général RS 814.812.32)",
+   "resolved_to": {
+    "sr": "814.812.32",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 352
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.32",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des pesticides en général RS 814.812.32)",
+   "resolved_to": {
+    "sr": "814.812.32",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 353
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.33",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des fumigants (RS 814.812.33)",
+   "resolved_to": {
+    "sr": "814.812.33",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 354
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.33",
+   "excerpt": "Ordonnance du 28.06.2005 relative au permis pour l'emploi des fumigants (RS 814.812.33)",
+   "resolved_to": {
+    "sr": "814.812.33",
+    "title": "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 355
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.34",
+   "excerpt": "…28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (RS 814.812.34)",
+   "resolved_to": {
+    "sr": "814.812.34",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 356
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.34",
+   "excerpt": "…28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (RS 814.812.34)",
+   "resolved_to": {
+    "sr": "814.812.34",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 357
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.35",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (RS 814.812.35)",
+   "resolved_to": {
+    "sr": "814.812.35",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 358
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.35",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (RS 814.812.35)",
+   "resolved_to": {
+    "sr": "814.812.35",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 359
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.36",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (RS 814.812.36)",
+   "resolved_to": {
+    "sr": "814.812.36",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 360
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "RS 814.812.36",
+   "excerpt": "…nnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (RS 814.812.36)",
+   "resolved_to": {
+    "sr": "814.812.36",
+    "title": "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 361
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "article 16 de l'ordonnance sur la maturité professionnelle fédérale",
+   "excerpt": "…cole documente sous forme d'un bulletin de notes les prestations fournies par les apprentis, conformément à l'article 16 de l'ordonnance sur la maturité professionnelle fédérale (OMPr) et à l'article 19 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de com…",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 362
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "fr",
+   "where": "Art. 23",
+   "context": "body",
+   "citation": "article 23 OMPr.",
+   "excerpt": "Le calcul des notes finales des branches MP est fixé par l'article 23 OMPr. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 363
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "fr",
+   "where": "Art. 27",
+   "context": "body",
+   "citation": "article 25 alinéas 3 et 5 OMPr,",
+   "excerpt": "…ionnelle dont la note finale était insuffisante et ses nouvelles notes sont prises en compte conformément à l'article 25 alinéas 3 et 5 OMPr, ou",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 364
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "fr",
+   "where": "Art. 27",
+   "context": "body",
+   "citation": "article 25 alinéas 4 et 5 OMPr",
+   "excerpt": "…ne pas suivre les cours et de ne se présenter qu'aux examens finaux, les modalités de répétition figurant à l'article 25 alinéas 4 et 5 OMPr s'appliquent. *",
+   "resolved_to": {
+    "sr": "412.103.1",
+    "title": "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 365
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "150.300",
+   "lang": "it",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "articolo 7a dell'ordinanza",
+   "excerpt": "La Cancelleria dello Stato è ufficio elettorale del Cantone ai sensi dell'articolo 7a dell'ordinanza del Consiglio Federale sui diritti politici.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 366
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "150.300",
+   "lang": "it",
+   "where": "Art. 19",
+   "context": "body",
+   "citation": "articoli 13 e 14 dell'ordinanza",
+   "excerpt": "…parte della Cancelleria dello Stato fanno stato l'articolo 52 della legge federale sui diritti politici e gli articoli 13 e 14 dell'ordinanza del Consiglio Federale sui diritti politici.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 367
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "170.340",
+   "lang": "it",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "articolo 2 capoverso 1 dell'ordinanza",
+   "excerpt": "…oscimento di consultori di gravidanza privati e per la stipulazione di relative convenzioni conformemente all'articolo 2 capoverso 1 dell'ordinanza d'esecuzione della legge federale sui consultori di gravidanza viene delegata al Dipartimento.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 368
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "170.340",
+   "lang": "it",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "articolo 2 capoverso 4 dell'ordinanza",
+   "excerpt": "…nto, concedendo un termine adeguato, ove i presupposti di riconoscimento non siano più dati conformemente all'articolo 2 capoverso 4 dell'ordinanza d'esecuzione della legge federale sui consultori di gravidanza viene delegata al Dipartimento.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 369
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "170.410",
+   "lang": "it",
+   "where": "Art. 56",
+   "context": "body",
+   "citation": "articolo 60 capoverso 2 dell'ordinanza",
+   "excerpt": "…o al tiraggio del latte per i propri figli nel primo anno di vita, al massimo tuttavia il tempo concesso dall'articolo 60 capoverso 2 dell'ordinanza federale 1 concernente la legge sul lavoro.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 370
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "170.440",
+   "lang": "it",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "articolo 39 dell'ordinanza",
+   "excerpt": "…del versamento dello stipendio. La durata della continuazione del versamento dello stipendio si conforma all'articolo 39 dell'ordinanza sul personale.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 371
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "173.180",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 25 cpv. 4 dell'ordinanza",
+   "excerpt": "visti l'art. 21 cpv. 2 lett. c e l'art. 25 cpv. 4 dell'ordinanza concernente la vigilanza sulla giustizia",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 372
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "173.210",
+   "lang": "it",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "articolo 14 capoverso 2 e capoverso 5 dell'ordinanza",
+   "excerpt": "…tare le spese salariali previste dal preventivo. Sono fatte salve assunzioni a tempo determinato a norma dell'articolo 14 capoverso 2 e capoverso 5 dell'ordinanza sulla gestione finanziaria cantonale.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 373
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "310.200",
+   "lang": "it",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "articolo 17 dell'ordinanza",
+   "excerpt": "L'articolo 17 dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni non si applica ai membri della Commissione d…",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 374
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "350.510",
+   "lang": "it",
+   "where": "Art. 35",
+   "context": "body",
+   "citation": "articolo 33 dell'ordinanza.",
+   "excerpt": "…ra non sia previsto nulla di diverso, per l'esecuzione penale minorile valgono per analogia gli articolo 14 - articolo 33 dell'ordinanza.",
+   "resolved_to": {
+    "sr": "781.01",
+    "title": "Ordinanza del 22 giugno 1970 (OLO-PTT)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1998-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 375
+  }
+ ]
+}

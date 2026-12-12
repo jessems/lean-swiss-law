@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b10",
+  "votes": [
+    {"item": 226, "vote": "artefact", "why": "Cites Art. 12 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 227, "vote": "artefact", "why": "Excerpt explicitly says AIMP 2019; program truncated year and resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 228, "vote": "artefact", "why": "Excerpt explicitly says AIMP 2019; program truncated year and resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 229, "vote": "artefact", "why": "Excerpt explicitly says AIMP 2019; program truncated year and resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 230, "vote": "artefact", "why": "Excerpt explicitly says AIMP 2019; program truncated year and resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 231, "vote": "real", "why": "Cites the 1993 Diploma Recognition Concordat (formerly SR 413.21), no longer published in the SR."},
+    {"item": 232, "vote": "real", "why": "Cites the 1993 Diploma Recognition Concordat (formerly SR 413.21), no longer published in the SR."},
+    {"item": 233, "vote": "real", "why": "Explicitly cites RS 671.1, an intercantonal tax concordat no longer published in the SR."},
+    {"item": 234, "vote": "real", "why": "Explicitly cites RS 671.1, an intercantonal tax concordat no longer published in the SR."},
+    {"item": 235, "vote": "real", "why": "Explicitly cites RS 671.1, an intercantonal tax concordat no longer published in the SR."},
+    {"item": 236, "vote": "real", "why": "Explicitly cites RS 671.1, an intercantonal tax concordat no longer published in the SR."},
+    {"item": 237, "vote": "real", "why": "Explicitly cites RS 671.1, an intercantonal tax concordat no longer published in the SR."},
+    {"item": 238, "vote": "real", "why": "Explicitly cites RS 671.1, an intercantonal tax concordat no longer published in the SR."},
+    {"item": 239, "vote": "artefact", "why": "Cites Art. 22 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 240, "vote": "artefact", "why": "Cites Art. 28 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 241, "vote": "artefact", "why": "Cites Art. 12 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 242, "vote": "artefact", "why": "Cites Art. 12 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 243, "vote": "artefact", "why": "Cites Art. 3 let. e of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 244, "vote": "artefact", "why": "Cites Art. 12, 26 and 27 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 245, "vote": "artefact", "why": "Cites Art. 36 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 246, "vote": "artefact", "why": "Cites Art. 8 al. 2 of AIMP 2019, wrongly resolved to 1994/2001 AIMP (SR 172.056.5)."},
+    {"item": 247, "vote": "real", "why": "Cites the 1970 Schulkonkordat (formerly SR 411.9), which is no longer published in the SR."},
+    {"item": 248, "vote": "legit", "why": "Transitional provision keeping ongoing Art. 63-64 OPD contracts in force until expiry on 2027-12-31."},
+    {"item": 249, "vote": "real", "why": "Cites Art. 101 LIFD (SR 642.11), which has been repealed."},
+    {"item": 250, "vote": "real", "why": "Cites Art. 30 OTV (SR 745.11), which has been repealed."}
+  ]
+}

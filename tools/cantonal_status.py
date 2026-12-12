@@ -1,0 +1,348 @@
+#!/usr/bin/env python3
+"""Official status (in force / abrogated, with date) of cantonal acts, per canton.
+
+    python3 -I tools/cantonal_status.py fetch [--canton be ...] [--limit N]   download (cached, polite)
+    python3 -I tools/cantonal_status.py table                                  -> results/cantons/status/
+
+Why: benjamin-arfa/swiss-law marks repealed acts with `is_active: false` for some acts only, rarely
+with a date, and an act without the flag is treated as in force. The text checks (dates, federal
+references, cantonal references) need the status of the citing act, and the cantonal-reference
+check needs the status and abrogation date of every act a text can cite.
+
+Sources, one per publication system:
+  lexwork  the canton's LexWork portal. One request for the portal's own act index,
+           `/api/<lang>/texts_of_law/lightweight_index?show_abrogated=true` (the list behind the
+           portal's systematic register with "show abrogated texts" ticked: number, title,
+           `abrogated`), then, for each act the index marks abrogated, the act's record
+           `/api/<lang>/texts_of_law/<number>` (the JSON behind the public page), whose
+           `abrogated_dates_str` gives the date ("aufgehoben am 19.01.2010 per 23.01.2010": the
+           date the repeal takes effect, after "per"/"au"/"con effetto", is used). A number the
+           rendering has and the index lacks is recorded as `not_on_portal` (older repeals are
+           dropped from the index).
+  ge-html / vd-akn / ti-html  official material already cached by tools/official_reader.py for the
+           acts the numbering check read: Geneva's page status line ("Texte en vigueur"), Vaud's
+           repeal class in the act markup, Ticino's official index of acts in force. No abrogation
+           date and no list of repealed acts: enough for the status of a citing act, not for the
+           targets of cantonal references.
+Requests: GET only, generic User-Agent, robots.txt of each host read first and obeyed, at most 1
+request per second per host (hosts in parallel), every request logged in
+.cache/official/reqlog.txt, every response cached under .cache/official/raw/<ct>/<lang>/ (the
+same cache as tools/official_reader.py; a cached act is never fetched again).
+
+Outputs (deterministic): results/cantons/status/<CT>.csv (number, official status, abrogation date,
+source, rendering flag, rendering repeal date) and results/cantons/status/summary.json (per canton:
+acts, official in force / abrogated / scheduled / not on portal, and the disagreements with the
+rendering's flag).
+"""
+import argparse
+import csv
+import json
+import re
+import sys
+import threading
+import time
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import cantonal_text as T  # noqa: E402
+
+ARFA = ROOT / ".cache" / "swiss-law-arfa" / "ch"
+OFF = ROOT / ".cache" / "official"
+OUT = ROOT / "results" / "cantons" / "status"
+UA = "lean-swiss-law research client (max 1 req/s)"
+# LexWork portals: the four bilingual cantons and the single-language cantons of tools/portal_fetch.py,
+# and the five read directly by tools/official_reader.py. One language per canton.
+LEXWORK = {"be": ("https://www.belex.sites.be.ch", "de"), "fr": ("https://bdlf.fr.ch", "fr"),
+           "vs": ("https://lex.vs.ch", "fr"), "gr": ("https://www.gr-lex.gr.ch", "de"),
+           "sg": ("https://www.gesetzessammlung.sg.ch", "de"), "ag": ("https://gesetzessammlungen.ag.ch", "de"),
+           "lu": ("https://srl.lu.ch", "de"), "bs": ("https://www.gesetzessammlung.bs.ch", "de"),
+           "bl": ("https://bl.clex.ch", "de"), "zg": ("https://bgs.zg.ch", "de"),
+           "tg": ("https://www.rechtsbuch.tg.ch", "de"), "so": ("https://bgs.so.ch", "de"),
+           "gl": ("https://gesetze.gl.ch", "de"), "ar": ("https://ar.clex.ch", "de"),
+           "ur": ("https://rechtsbuch.ur.ch", "de"), "ow": ("https://gdb.ow.ch", "de"),
+           "nw": ("https://gesetze.nw.ch", "de"), "sh": ("https://rechtsbuch.sh.ch", "de"),
+           "ai": ("https://ai.clex.ch", "de")}
+PAGE_CANTONS = {"GE": "ge-html", "VD": "vd-akn", "TI": "ti-html"}
+NOT_READABLE = {"NE": "the official portal (rsn.ne.ch) did not answer",
+                "ZH": "official consolidated text is published as PDF only",
+                "JU": "official consolidated text is published as PDF only",
+                "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}
+_log = threading.Lock()
+
+
+def rendering_acts(ct, lang):
+    """{number: (is_active flag as written or '', repealed_date or '')} for every rendering file."""
+    out = {}
+    d = ARFA / ct / lang
+    for p in sorted(d.rglob("*.md")) if d.is_dir() else []:
+        head = p.read_text(encoding="utf-8", errors="replace")[:4000]
+        fm = head.split("\n---", 1)[0]
+        m = re.search(r"^systematic_number: '?([^'\n]+)'?", fm, re.M)
+        nr = m.group(1).strip() if m else str(p.relative_to(d).with_suffix(""))
+        act = re.search(r"^is_active: (\w+)", fm, re.M)
+        rep = re.search(r"^repealed_date: '?([0-9-]+)'?", fm, re.M)
+        out[nr] = (act.group(1) if act else "", rep.group(1) if rep else "")
+    return out
+
+
+def raw_path(ct, lang, number):
+    return OFF / "raw" / ct / lang / (re.sub(r"[^A-Za-z0-9._-]", "_", number) + ".json")
+
+
+def log(line):
+    with _log, open(OFF / "reqlog.txt", "a") as f:
+        f.write(line + "\n")
+
+
+def robots(host):
+    p = OFF / "robots" / (urllib.parse.urlparse(host).netloc + ".txt")
+    if not p.exists():
+        p.parent.mkdir(parents=True, exist_ok=True)
+        req = urllib.request.Request(host + "/robots.txt", headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                p.write_bytes(r.read())
+            log(f"{int(time.time())} GET {host}/robots.txt ok")
+        except Exception as e:  # noqa: BLE001
+            p.write_text("")
+            log(f"{int(time.time())} GET {host}/robots.txt error {e}")
+        time.sleep(1.05)
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse(p.read_text(errors="replace").splitlines())
+    return rp
+
+
+def index_path(ct, lang):
+    return OFF / "index" / f"{ct}_{lang}.json"
+
+
+def get(url, last):
+    """GET with the per-host pause; returns (bytes or None, status, time of request)."""
+    wait = 1.05 - (time.time() - last)
+    if wait > 0:
+        time.sleep(wait)
+    t = time.time()
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            data, status = r.read(), "ok"
+    except urllib.error.HTTPError as e:
+        data, status = json.dumps({"http_status": e.code}).encode(), f"http {e.code}"
+    except Exception as e:  # noqa: BLE001 - logged; not cached, so a later run retries
+        data, status = None, f"error {e}"
+    log(f"{int(t)} GET {url} {status}")
+    return data, status, t
+
+
+def put(p, data):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_suffix(".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(p)
+
+
+def portal_index(ct):
+    """[(number, title, abrogated)] from the cached portal index."""
+    host, lang = LEXWORK[ct]
+    p = index_path(ct, lang)
+    if not p.exists():
+        return None
+    d = json.loads(p.read_bytes())
+    out = {}
+    for v in d.values() if isinstance(d, dict) else []:
+        for e in v if isinstance(v, list) else []:
+            nr = (e.get("systematic_number") or "").strip()
+            if nr:
+                out[nr] = (e.get("title") or "", bool(e.get("abrogated")))
+    return out
+
+
+def fetch_canton(ct, limit=None):
+    host, lang = LEXWORK[ct]
+    rp = robots(host)
+    last = 0.0
+    url = f"{host}/api/{lang}/texts_of_law/lightweight_index?show_abrogated=true"
+    if not index_path(ct, lang).exists():
+        if not rp.can_fetch(UA, url):
+            log(f"{int(time.time())} SKIP {url} robots.txt")
+            return
+        data, status, last = get(url, last)
+        if data is None or status != "ok":
+            return
+        put(index_path(ct, lang), data)
+    idx = portal_index(ct)
+    todo = sorted(nr for nr, (_, ab) in idx.items() if ab and not raw_path(ct, lang, nr).exists())
+    if limit is not None:
+        todo = todo[:limit]
+    print(ct, host, len(idx), "acts in the portal index,", sum(ab for _, ab in idx.values()), "abrogated,",
+          len(todo), "records to fetch", flush=True)
+    for nr in todo:
+        url = f"{host}/api/{lang}/texts_of_law/{urllib.parse.quote(nr)}"
+        if not rp.can_fetch(UA, url):
+            log(f"{int(time.time())} SKIP {url} robots.txt")
+            continue
+        data, status, last = get(url, last)
+        if data is not None:
+            put(raw_path(ct, lang, nr), data)
+
+
+def cmd_fetch(args):
+    OFF.mkdir(parents=True, exist_ok=True)
+    cts = args.canton or sorted(LEXWORK)
+    ths = [threading.Thread(target=fetch_canton, args=(ct, args.limit)) for ct in cts]
+    for t in ths:
+        t.start()
+    for t in ths:
+        t.join()
+
+
+DATE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})")
+EFFECT = re.compile(r"(?:\bper|\bau|\bdès le|\bcon effetto (?:dal|al)|\bdal|\bmit Wirkung (?:ab|auf))\s+(\d{1,2}\.\d{1,2}\.\d{4})")
+
+
+def iso(s):
+    """The date the repeal takes effect: the date after "per"/"au"/..., else the last date given."""
+    m = EFFECT.search(s or "")
+    ds = DATE.findall(m.group(1) if m else (s or ""))
+    if not ds:
+        return ""
+    d, mo, y = ds[-1]
+    return f"{y}-{int(mo):02d}-{int(d):02d}"
+
+
+def lexwork_status(ct, lang, nr, idx):
+    """(status, abrogation date ISO or '', note). status: in_force | abrogated | not_on_portal."""
+    if idx is None:
+        return "not_fetched", "", ""
+    if nr not in idx:
+        return "not_on_portal", "", "number not in the portal's index"
+    if not idx[nr][1]:
+        return "in_force", "", ""
+    p = raw_path(ct, lang, nr)
+    if not p.exists():
+        return "abrogated", "", "record not fetched"
+    try:
+        t = (json.loads(p.read_bytes()).get("text_of_law") or {})
+    except ValueError:
+        t = {}
+    s = t.get("abrogated_dates_str") or ""
+    return "abrogated", iso(s), s[:120]
+
+
+def page_status(ct, number, source):
+    """Status of a citing act read from official material already cached (GE, VD, TI):
+    GE   the page's status line ("Texte en vigueur" / "Texte abrogé");
+    VD   repealed acts carry the class `akn-abroge...` in the act's markup (not only in the style sheet);
+    TI   the act is in the official index of acts in force (RLeggi "elenco atti")."""
+    c = ct.lower()
+    lang = {"GE": "fr", "VD": "fr", "TI": "it"}[ct]
+    if source == "ti-html":
+        import official_reader as R
+        listed = {nr for _, nr, _ in R.ti_index()}
+        return ("in_force", "", "in the official index of acts in force") if number in listed else ("not_on_portal", "", "")
+    ext = {"ge-html": ".htm", "vd-akn": ".html"}[source]
+    p = OFF / "raw" / c / lang / (re.sub(r"[^A-Za-z0-9._-]", "_", number) + ext)
+    if not p.exists():
+        return "not_fetched", "", ""
+    raw = p.read_bytes().decode("cp1252" if source == "ge-html" else "utf-8", errors="replace")
+    if source == "ge-html":
+        if re.search(r"Texte\s+abrog", raw[:60000]):
+            return "abrogated", "", "status line: Texte abrogé"
+        if re.search(r"Texte\s+en\s+vigueur", raw[:60000]):
+            return "in_force", "", "status line: Texte en vigueur"
+        return "unreadable", "", "no status line"
+    body = re.sub(r"<style\b.*?</style>", " ", raw, flags=re.S | re.I)
+    if re.search(r"class=\"[^\"]*akn-abroge", body):
+        return "abrogated", "", "act marked akn-abroge"
+    return "in_force", "", "listed; no repeal mark in the act's markup"
+
+
+def cmd_table(args):
+    OUT.mkdir(parents=True, exist_ok=True)
+    summ = {"cantons": {}, "not_readable": NOT_READABLE, "page_cantons": {}}
+    for ct in sorted(LEXWORK):
+        host, lang = LEXWORK[ct]
+        acts = rendering_acts(ct, lang)
+        idx = portal_index(ct)
+        rows, c = [], Counter()
+        for nr in sorted(set(acts) | set(idx or {})):
+            flag, rdate = acts.get(nr, ("", ""))
+            st, date, note = lexwork_status(ct, lang, nr, idx)
+            rend = ("repealed" if flag.lower() == "false" else "in_force") if nr in acts else "not_in_rendering"
+            title = (idx or {}).get(nr, ("", False))[0]
+            rows.append([nr, st, date, "lexwork", f"{host}/app/{lang}/texts_of_law/{nr}", rend, rdate, title, note])
+            c["acts"] += 1
+            c[f"official_{st}"] += 1
+            if nr in acts:
+                c["in_rendering"] += 1
+            if st in ("in_force", "abrogated") and rend != "not_in_rendering":
+                off = "repealed" if st == "abrogated" else "in_force"
+                c["compared"] += 1
+                if off != rend:
+                    c[f"disagree_rendering_{rend}_official_{off}"] += 1
+            if st == "not_on_portal" and rend == "in_force":
+                c["rendering_in_force_not_on_portal"] += 1
+            if st == "abrogated" and not date:
+                c["abrogated_without_date"] += 1
+        with open(OUT / f"{ct.upper()}.csv", "w", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(["number", "official_status", "abrogation_date", "source", "page", "rendering_flag",
+                        "rendering_repealed_date", "title", "note"])
+            w.writerows(rows)
+        summ["cantons"][ct.upper()] = dict(sorted(c.items()))
+    pages = T.official_pages()
+    for CT, src in sorted(PAGE_CANTONS.items()):
+        rows, c = [], Counter()
+        flags = rendering_acts(CT.lower(), {"GE": "fr", "VD": "fr", "TI": "it"}[CT])
+        for ct_, lang, nr, source in T.act_list():
+            if ct_ != CT:
+                continue
+            st, date, note = page_status(CT, nr, source)
+            flag = flags.get(nr, ("", ""))
+            rend = "repealed" if flag[0].lower() == "false" else ("in_force" if nr in flags else "not_in_rendering")
+            rows.append([nr, st, date, source, pages.get((CT, lang, nr), ""), rend, flag[1], "", note])
+            c["acts"] += 1
+            c[f"official_{st}"] += 1
+            if st in ("in_force", "abrogated") and rend != "not_in_rendering":
+                c["compared"] += 1
+                off = "repealed" if st == "abrogated" else "in_force"
+                if off != rend:
+                    c[f"disagree_rendering_{rend}_official_{off}"] += 1
+        with open(OUT / f"{CT}.csv", "w", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(["number", "official_status", "abrogation_date", "source", "page", "rendering_flag",
+                        "rendering_repealed_date", "title", "note"])
+            w.writerows(sorted(rows))
+        summ["page_cantons"][CT] = dict(sorted(c.items()))
+    (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    print(json.dumps(summ, indent=1))
+
+
+def load():
+    """{(CT, number): row dict} from results/cantons/status/*.csv."""
+    out = {}
+    for p in sorted(OUT.glob("*.csv")):
+        with open(p, newline="") as f:
+            for r in csv.DictReader(f):
+                out[(p.stem, r["number"])] = r
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    f = sub.add_parser("fetch")
+    f.add_argument("--canton", nargs="+")
+    f.add_argument("--limit", type=int)
+    sub.add_parser("table")
+    args = ap.parse_args()
+    {"fetch": cmd_fetch, "table": cmd_table}[args.cmd](args)
+
+
+if __name__ == "__main__":
+    main()

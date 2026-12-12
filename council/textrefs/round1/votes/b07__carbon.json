@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b07",
+  "votes": [
+    {"item": 151, "vote": "real", "why": "Explicitly cites SR 0.814.32 (CLRTAP), an in-force treaty outside the corpus."},
+    {"item": 152, "vote": "real", "why": "Cites Art. 35 HKsÜ (SR 0.211.231.011), an in-force international treaty outside the corpus."},
+    {"item": 153, "vote": "real", "why": "Explicitly cites Art. 16 of federal DSG (SR 235.1), outside the local text corpus."},
+    {"item": 154, "vote": "real", "why": "Explicitly cites federal DSG (SR 235.1), in force and outside the local text corpus."},
+    {"item": 155, "vote": "real", "why": "Explicitly cites SR 0.822.713.9 (ILO Convention 29), an in-force treaty outside the corpus."},
+    {"item": 156, "vote": "real", "why": "Explicitly cites SR 0.822.721.1 (ILO Convention 111), an in-force treaty outside the corpus."},
+    {"item": 157, "vote": "real", "why": "Cites Art. 9 of the UN Convention on the Rights of the Child (SR 0.107), outside the corpus."},
+    {"item": 158, "vote": "artefact", "why": "Excerpt cites the new in-force BMV of 13 June 2025; program missed date and resolved to 2009 BMV."},
+    {"item": 159, "vote": "artefact", "why": "Excerpt cites the new in-force BMV of 13 June 2025; program missed date and resolved to 2009 BMV."},
+    {"item": 160, "vote": "real", "why": "Cites Art. 82 and 82a DZV (SR 910.13), repealed on 2026-01-01."},
+    {"item": 161, "vote": "real", "why": "Cites Art. 94-95 VRV (SR 741.11), with Art. 94 repealed on 2026-07-01."},
+    {"item": 162, "vote": "real", "why": "Ingress cites Art. 63 and 64 DZV (SR 910.13), repealed on 2026-01-01."},
+    {"item": 163, "vote": "real", "why": "Ingress cites Art. 74 LwG (SR 910.1), repealed on 2026-01-01."},
+    {"item": 164, "vote": "real", "why": "Ingress cites Art. 61 and 62 DZV (SR 910.13), repealed on 2026-01-01."},
+    {"item": 165, "vote": "real", "why": "Cites Art. 30 LSV (SR 814.41), repealed on 2026-04-01."},
+    {"item": 166, "vote": "real", "why": "Cites Art. 48 KVG (SR 832.10), repealed on 2026-01-01."},
+    {"item": 167, "vote": "real", "why": "Cites Art. 63 and 64 DZV (SR 910.13), repealed on 2026-01-01."},
+    {"item": 168, "vote": "real", "why": "Explicitly cites the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 169, "vote": "real", "why": "Explicitly cites the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 170, "vote": "real", "why": "Cites Art. 141-143 LwG (SR 910.1), with Art. 142-143 repealed on 2026-01-01."},
+    {"item": 171, "vote": "real", "why": "Cites Art. 94 and 95 VRV (SR 741.11), with Art. 94 repealed on 2026-07-01."},
+    {"item": 172, "vote": "real", "why": "Ingress cites Art. 48 KVG (SR 832.10), repealed on 2026-01-01."},
+    {"item": 173, "vote": "real", "why": "Title cites Art. 48 KVG (SR 832.10), repealed on 2026-01-01."},
+    {"item": 174, "vote": "real", "why": "Cites Art. 39 Abs. 1 RPV (SR 700.1), repealed on 2026-01-01."},
+    {"item": 175, "vote": "real", "why": "Cites Art. 30 LSV (SR 814.41), repealed on 2026-04-01."}
+  ]
+}

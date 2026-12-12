@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b11",
+  "votes": [
+    {"item": 251, "vote": "real", "why": "Cites Art. 8 LEaux (SR 814.20), which is repealed."},
+    {"item": 252, "vote": "real", "why": "Cites Art. 30 OPB (SR 814.41), which is repealed."},
+    {"item": 253, "vote": "real", "why": "Cites Art. 48 LAMal (SR 832.10), which is repealed."},
+    {"item": 254, "vote": "real", "why": "Cites Art. 752 ss CO (SR 220), where Art. 752 was repealed by LSFin."},
+    {"item": 255, "vote": "real", "why": "Cites Art. 63 and 64 OPD (SR 910.13), which are repealed."},
+    {"item": 256, "vote": "real", "why": "Cites Art. 371a CP (SR 311.0), repealed on 2023-01-23 when moved to LCJ."},
+    {"item": 257, "vote": "real", "why": "Cites Art. 371a CP (SR 311.0), repealed on 2023-01-23 when moved to LCJ."},
+    {"item": 258, "vote": "real", "why": "Cites Art. 670 CO (SR 220), repealed in the 2023 corporate law reform."},
+    {"item": 259, "vote": "real", "why": "Preamble cites Art. 48 LAMal (SR 832.10), which is repealed."},
+    {"item": 260, "vote": "real", "why": "Cites Art. 463 CC (SR 210), which has been repealed."},
+    {"item": 261, "vote": "real", "why": "Cites Art. 343 CO (SR 220), repealed when CPC entered into force."},
+    {"item": 262, "vote": "real", "why": "Cites Art. 63 al. 4 LAVS (SR 831.10), which has been repealed."},
+    {"item": 263, "vote": "real", "why": "Cites Art. 34 LTAF (SR 173.32), which has been repealed."},
+    {"item": 264, "vote": "real", "why": "Cites Art. 24b LMSI (SR 120), which has been repealed."},
+    {"item": 265, "vote": "real", "why": "Cites Art. 24d LMSI (SR 120), which has been repealed."},
+    {"item": 266, "vote": "real", "why": "Cites Art. 102 LAA (SR 832.20), which has been repealed."},
+    {"item": 267, "vote": "real", "why": "Cites Art. 53 LPP (SR 831.40), repealed and replaced by Art. 52a ff. LPP."},
+    {"item": 268, "vote": "real", "why": "Range Art. 104-110 CC (SR 210) includes Art. 110, repealed by CPC."},
+    {"item": 269, "vote": "real", "why": "Cites Art. 4 al. 6 OEC (SR 211.112.2), repealed on 2024-11-11."},
+    {"item": 270, "vote": "real", "why": "Cites Art. 101 LIFD (SR 642.11), which has been repealed."},
+    {"item": 271, "vote": "real", "why": "Cites Art. 50 LAVS (SR 831.10), which has been repealed."},
+    {"item": 272, "vote": "artefact", "why": "Excerpt cites OPC-AVS/AI (SR 831.301); program truncated at dash and resolved to SR 281.41."},
+    {"item": 273, "vote": "real", "why": "Cites Art. 9 al. 1 let. b LFAIE (SR 211.412.41), which has been repealed."},
+    {"item": 274, "vote": "real", "why": "Cites Art. 22 LITC (SR 746.1), which has been repealed."},
+    {"item": 275, "vote": "legit", "why": "Transitional provision maintaining former Art. 19 LAI special schooling regime until cantonal strategy approval."}
+  ]
+}

@@ -1,0 +1,530 @@
+{
+ "batch": "b02",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "414.472",
+   "lang": "de",
+   "where": "§ 21",
+   "context": "body",
+   "citation": "Artikel 20 der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen",
+   "excerpt": "Form und Inhalt des Maturitätsausweises richten sich nach Artikel 20 der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV).",
+   "resolved_to": {
+    "sr": "413.11",
+    "title": "Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2024-08-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 26
+  },
+  {
+   "check": "federal",
+   "canton": "TG",
+   "act": "746.1",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Art. 4 Abs. 3 der Rohrleitungssicherheitsverordnung",
+   "excerpt": "Im Übrigen wird der Vollzug dem Amt für Umwelt übertragen. Es bezeichnet die gemäss Art. 4 Abs. 3 der Rohrleitungssicherheitsverordnung (RLSV) zuständige Behörde. *",
+   "resolved_to": {
+    "sr": "746.12",
+    "title": "Verordnung vom 4. April 2007 über Sicherheitsvorschriften für Rohrleitungsanlagen (Rohrleitungssicherheitsverordnung, RLSV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2021-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 27
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "70.1611",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "SR 901.3",
+   "excerpt": "….1101) sowie auf die Bundesgesetzgebung zur Förderung der Gesamtwirtschaft im Berggebiet (SR 901.1, SR 901.2, SR 901.3, SR 935.12),",
+   "resolved_to": {
+    "sr": "901.3",
+    "title": "Bundesgesetz vom 21. März 1997 über die Unterstützung des Strukturwandels im ländlichen Raum",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2008-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 28
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "70.1621",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 22 des Bundesgesetzes vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven",
+   "excerpt": "gestützt auf Artikel 22 des Bundesgesetzes vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (SR 823.33) sowie Artikel 51 Absatz 1 und 90 Absatz 2 der Kantonsverfassung (RB 1.1101),",
+   "resolved_to": {
+    "sr": "823.33",
+    "title": "Bundesgesetz vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 29
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.21",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Artikel 16 Absatz 2 des Fachhochschulgesetzes",
+   "excerpt": "Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss Artikel 16 Absatz 2 des Fachhochschulgesetzes des Bundes. *",
+   "resolved_to": {
+    "sr": "414.71",
+    "title": "Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz, FHSG)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 30
+  },
+  {
+   "check": "federal",
+   "canton": "AG",
+   "act": "400.740",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination,",
+   "excerpt": "gestützt auf Artikel 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination, gestützt auf Artikel 3, 4 und 6 der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung vo…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 31
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "439.60-1",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Artikel 2 des Konkordats über die Schulkoordination",
+   "excerpt": "Die Plenarversammlung der EDK entscheidet über den Zeitpunkt der Ausserkraftsetzung von Artikel 2 des Konkordats über die Schulkoordination vom 29. Oktober 1970.",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 32
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "649.11",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Art. 4 des Konkordats über die Schulkoordination",
+   "excerpt": "In Anwendung von Art. 4 des Konkordats über die Schulkoordination vom 29. Oktober 1970 beteiligen sich die Vereinbarungskantone zusammen mit dem Bund an einem systematischen u…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 33
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "419.600",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Art. 4 des Konkordats über die Schulkoordination",
+   "excerpt": "In Anwendung von Art. 4 des Konkordats über die Schulkoordination vom 29. Oktober 1970 beteiligen sich die Vereinbarungskantone zusammen mit dem Bund an einem systematischen u…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 34
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "de",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "Art. 4 Abs. 1 IVöB",
+   "excerpt": "…unstbaus sowie im Bereich Raumplanung und Städtebau erstellt jede Auftraggeberin oder jeder Auftraggeber nach Art. 4 Abs. 1 IVöB eine Vorstudie, sobald der Gesamtwert des von ihr oder ihm zu übernehmenden Projekts 10 Millionen Franken übe…",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 35
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "de",
+   "where": "Art. 19",
+   "context": "body",
+   "citation": "Art. 21 Abs. 1 IVöB).",
+   "excerpt": "Entscheidungen zur ordentlichen freihändigen Vergabe sind nicht anfechtbar (Art. 21 Abs. 1 IVöB).",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 36
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Art. 48 IVöB)",
+   "excerpt": "Sprache (Art. 48 IVöB)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 37
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Art. 12 und 31 IVöB)",
+   "excerpt": "Subunternehmerinnen und Subunternehmer (Art. 12 und 31 IVöB)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 38
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Art. 12 IVöB)",
+   "excerpt": "Einhaltung der Arbeitsbedingungen (Art. 12 IVöB)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 39
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Art. 22 IVöB",
+   "excerpt": "3 Wettbewerbe und Studienaufträge (Art. 22 IVöB 2019 und 11 ÖBG)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 40
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "Artikel 8 Abs. 2 IVöB",
+   "excerpt": "Wettbewerbs- und Studienauftragsverfahren können zur Beschaffung sämtlicher Leistungen im Sinne von Artikel 8 Abs. 2 IVöB 2019 durchgeführt werden.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 41
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 22",
+   "context": "body",
+   "citation": "Art. 48 IVöB",
+   "excerpt": "Veröffentlichungen (Art. 48 IVöB 2019)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 42
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 23",
+   "context": "body",
+   "citation": "Artikel 21 Abs. 2 IVöB",
+   "excerpt": "* b) ein freihändiges Verfahren nach Artikel 21 Abs. 2 IVöB 2019 durchgeführt wird.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 43
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Art. 12, 26 und 27 IVöB",
+   "excerpt": "Teilnahmebedingungen und Eignungskriterien (Art. 12, 26 und 27 IVöB 2019)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 44
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "Art. 12 IVöB",
+   "excerpt": "Einhaltung der Arbeitsbedingungen (Art. 12 IVöB 2019 und 6 ÖBG)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 45
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "Art. 36 IVöB",
+   "excerpt": "Ausschreibungsunterlagen (Art. 36 IVöB 2019)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 46
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "de",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "Art. 35 und 36 IVöB",
+   "excerpt": "Fragen der Anbieterinnen und Anbieter (Art. 35 und 36 IVöB 2019)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 47
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "191.0.11",
+   "lang": "de",
+   "where": "Art. 32",
+   "context": "body",
+   "citation": "Art. 25 KSG).",
+   "excerpt": "…kantonalen Körperschaft abgeschlossenen Vereinbarung über die Verwaltung der Kirchengüter übertragen werden (Art. 25 KSG).",
+   "resolved_to": {
+    "sr": "279",
+    "title": "Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 48
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "191.0.11",
+   "lang": "de",
+   "where": "Art. 89",
+   "context": "body",
+   "citation": "Art. 7 KSG).",
+   "excerpt": "Dieses Statut wird dem Staatsrat und der Diözesanbehörde zur Genehmigung unterbreitet (Art. 7 KSG).",
+   "resolved_to": {
+    "sr": "279",
+    "title": "Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 49
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "IV B/4/5/1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination,",
+   "excerpt": "gestützt auf Artikel 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination, gestützt auf Artikel 3, 4 und 6 der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung vo…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 50
+  }
+ ]
+}

@@ -144,6 +144,164 @@ The precision below is for the cantons read from the rendering; "same in the off
 
 Tools: `tools/consistency_pilot.py` (pilot and artefact filters), `tools/consistency_build.py` (sequences, findings, Lean modules), `tools/check_consistency.py` (guard), `tools/consistency_precision.py` (portal sample, fixed seed), `tools/build_site_consistency.py` (map data).
 
+## Text checks: impossible dates, references to federal acts, references to acts of the same canton
+
+Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,882 act versions as the numbering check, read from the same sources and caches (`tools/cantonal_text.py`: body text and footnotes / editorial notes kept apart). Findings are facts about the text as rendered by the named source; only findings confirmed on, or read from, the official portal are facts about the official text. Precision of the reference checks was judged by AI language models (carbon (gemini-4-carbon), grok (grok-4.7), sonnet (claude-sonnet-5-5)), not by lawyers.
+
+### Official status of the citing acts
+
+`tools/cantonal_status.py`: for 19 LexWork cantons the portal's own act index with repealed acts shown (`/api/<lang>/texts_of_law/lightweight_index?show_abrogated=true`, one request per canton) and the record of each repealed act (`abrogated_dates_str`: the date the repeal takes effect); for GE, VD and TI the official page or index already cached (acts in force only, no dates). GET only, robots.txt read and obeyed per host, at most 1 request per second per host, every response cached in `.cache/official/`. Of 16,498 acts present in both sources, the rendering's flag disagrees with the official status for 46 acts (rendering: in force; official: repealed) and 179 acts (rendering: repealed; official: in force). 45 of the checked act versions are not officially in force: their findings form their own class.
+
+| Canton | Official status read from | Acts in the status table | In force | Repealed (with date) | Not in the official index | Rendering: in force, official: repealed | Rendering: repealed, official: in force | Checked act versions not officially in force |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| AG | LexWork portal index and records | 981 | 463 | 298 | 220 | 0 | 2 | 0 |
+| AI | LexWork portal index and records | 508 | 421 | 73 | 14 | 0 | 3 | 0 |
+| AR | LexWork portal index and records | 450 | 332 | 94 | 24 | 0 | 0 | 0 |
+| BE | LexWork portal index and records | 1,089 | 712 | 124 | 253 | 11 | 2 | 11 |
+| BL | LexWork portal index and records | 1,150 | 860 | 124 | 166 | 4 | 5 | 4 |
+| BS | LexWork portal index and records | 1,539 | 1,066 | 358 | 115 | 2 | 1 | 1 |
+| FR | LexWork portal index and records | 1,602 | 811 | 331 | 460 | 0 | 12 | 0 |
+| GE | official page / official index (in force only, no dates) | 831 | 831 | 0 | 0 | 0 | 8 | 0 |
+| GL | LexWork portal index and records | 732 | 489 | 143 | 100 | 1 | 13 | 1 |
+| GR | LexWork portal index and records | 669 | 419 | 172 | 78 | 0 | 8 | 0 |
+| JU | not read: official consolidated text is published as PDF only | – | – | – | – | – | – | – |
+| LU | LexWork portal index and records | 1,019 | 630 | 177 | 212 | 0 | 9 | 0 |
+| NE | not read: the official portal (rsn.ne.ch) did not answer | – | – | – | – | – | – | – |
+| NW | LexWork portal index and records | 730 | 401 | 36 | 293 | 0 | 1 | 0 |
+| OW | LexWork portal index and records | 873 | 517 | 83 | 273 | 0 | 5 | 0 |
+| SG | LexWork portal index and records | 1,406 | 731 | 347 | 328 | 0 | 2 | 0 |
+| SH | LexWork portal index and records | 621 | 432 | 4 | 185 | 0 | 3 | 0 |
+| SO | LexWork portal index and records | 1,520 | 540 | 951 | 29 | 28 | 0 | 28 |
+| SZ | not read: the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled | – | – | – | – | – | – | – |
+| TG | LexWork portal index and records | 609 | 461 | 59 | 89 | 0 | 4 | 0 |
+| TI | official page / official index (in force only, no dates) | 611 | 611 | 0 | 0 | 0 | 3 | 0 |
+| UR | LexWork portal index and records | 484 | 379 | 0 | 105 | 0 | 4 | 0 |
+| VD | official page / official index (in force only, no dates) | 1,988 | 1,988 | 0 | 0 | 0 | 79 | 0 |
+| VS | LexWork portal index and records | 916 | 693 | 67 | 156 | 0 | 13 | 0 |
+| ZG | LexWork portal index and records | 915 | 690 | 142 | 83 | 0 | 2 | 0 |
+| ZH | not read: official consolidated text is published as PDF only | – | – | – | – | – | – | – |
+
+### Check 1: impossible calendar dates
+
+145,376 dates with a month name read in the cantonal acts; **2** impossible (kernel: `ChLaw/Dates/Basic.lean`, `validDate_iff`, `invalid_spec`; 22,234 theorems including the federal acts); every one was checked on the official portal: 2 of 2 same in the official text. Recall smoke test: the two impossible dates reported by a comparable project (BS 561.121 § 10 "31. Juni", GL IV G/5/10 Art. 9 "31. September") are both found. Federal corpus (separate, never added): 3 impossible dates, all in SR 817.023.41 (one transitional provision, three languages).
+
+- **BS 561.121**, § 10 (de, body): "31. Juni" — same in the official text (portal checked).
+- **GL IV G/5/10**, Art. 9 (de, body): "31. September" — same in the official text (portal checked).
+- **Federal SR 817.023.41**, `disp_u2/para` (de, body): "31. September 2008" — Fedlex XML (official publication).
+- **Federal SR 817.023.41**, `disp_u2/para` (fr, body): "31 septembre 2008" — Fedlex XML (official publication).
+- **Federal SR 817.023.41**, `disp_u1/para` (it, body): "31 settembre 2008" — Fedlex XML (official publication).
+
+### Check 2: references to federal acts
+
+73,809 references, 58,089 resolved, 15,720 unresolved. 1,767 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 4,361 days (10th–90th percentile 922–9,840 days); under 1 year 100, 1–5 years 306, 5–10 years 350, 10 years or more 1,011.
+
+| Canton | Act versions | References | Resolved | Unresolved | Target in force | act no longer in force (Fedlex) | act no longer published in the SR (Fedlex) | provision is a repealed stub | provision absent from the current text | act in force, outside the corpus (treaty, no SR number, no XML) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| AG | 401 | 2,297 | 2,049 | 248 | 1,949 | 18 | 0 | 17 | 13 | 7 | 6 | 39 |
+| AI | 389 | 1,065 | 781 | 284 | 741 | 15 | 0 | 12 | 3 | 2 | 0 | 8 |
+| AR | 266 | 1,696 | 1,402 | 294 | 1,293 | 6 | 0 | 11 | 16 | 2 | 0 | 74 |
+| BE | 1,358 | 7,717 | 5,407 | 2,310 | 5,147 | 33 | 0 | 27 | 6 | 40 | 11 | 143 |
+| BL | 859 | 2,662 | 2,276 | 386 | 2,130 | 36 | 0 | 23 | 15 | 3 | 3 | 66 |
+| BS | 1,065 | 2,305 | 2,022 | 283 | 1,915 | 21 | 0 | 26 | 9 | 7 | 2 | 42 |
+| FR | 1,414 | 5,652 | 3,055 | 2,597 | 2,823 | 51 | 0 | 22 | 16 | 2 | 4 | 137 |
+| GE | 831 | 3,286 | 2,167 | 1,119 | 2,110 | 18 | 0 | 7 | 10 | 5 | 0 | 17 |
+| GL | 470 | 1,825 | 1,381 | 444 | 1,325 | 16 | 0 | 19 | 2 | 2 | 1 | 16 |
+| GR | 722 | 2,920 | 2,043 | 877 | 1,940 | 4 | 0 | 4 | 12 | 1 | 2 | 80 |
+| LU | 583 | 2,629 | 2,275 | 354 | 2,196 | 13 | 0 | 15 | 10 | 1 | 2 | 38 |
+| NE | 793 | 2,620 | 2,110 | 510 | 1,982 | 0 | 0 | 0 | 0 | 0 | 0 | 128 |
+| NW | 377 | 3,312 | 2,883 | 429 | 2,755 | 17 | 0 | 17 | 8 | 9 | 3 | 74 |
+| OW | 390 | 2,605 | 2,193 | 412 | 2,086 | 27 | 0 | 22 | 4 | 8 | 3 | 43 |
+| SG | 719 | 3,926 | 2,918 | 1,008 | 2,781 | 18 | 0 | 14 | 0 | 1 | 0 | 104 |
+| SH | 429 | 2,170 | 1,695 | 475 | 1,550 | 45 | 0 | 29 | 12 | 20 | 2 | 37 |
+| SO | 416 | 3,090 | 2,794 | 296 | 2,657 | 15 | 0 | 31 | 12 | 4 | 7 | 68 |
+| TG | 456 | 1,737 | 1,462 | 275 | 1,407 | 10 | 0 | 9 | 3 | 2 | 3 | 28 |
+| TI | 611 | 2,031 | 1,754 | 277 | 1,712 | 8 | 0 | 17 | 7 | 3 | 1 | 6 |
+| UR | 373 | 1,989 | 1,738 | 251 | 1,624 | 30 | 0 | 13 | 11 | 20 | 0 | 35 |
+| VD | 1,988 | 8,777 | 7,473 | 1,304 | 7,115 | 145 | 0 | 10 | 28 | 31 | 18 | 126 |
+| VS | 1,344 | 5,131 | 4,053 | 1,078 | 3,908 | 30 | 0 | 33 | 21 | 8 | 6 | 47 |
+| ZG | 628 | 2,367 | 2,158 | 209 | 2,054 | 21 | 0 | 20 | 6 | 2 | 0 | 55 |
+
+| Class | Language | In class | Judged | Real | Artefact | Legitimate | Cannot tell | Split | Precision | 95 % interval | Published as |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| act no longer in force (Fedlex) | de | 374 | 30 | 21 | 7 | 2 | 0 | 0 | 70.0 % | 52.1–83.3 % | unverified candidates |
+| act no longer in force (Fedlex) | fr | 212 | 29 | 21 | 5 | 3 | 0 | 1 | 72.4 % | 54.3–85.3 % | unverified candidates |
+| act no longer in force (Fedlex) | it | 11 | 11 | 11 | 0 | 0 | 0 | 0 | 100.0 % | 74.1–100.0 % | findings |
+| act without a Fedlex status | de | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0.0 % | 0.0–43.4 % | unverified candidates |
+| provision is a repealed stub | de | 332 | 30 | 26 | 3 | 1 | 0 | 0 | 86.7 % | 70.3–94.7 % | unverified candidates |
+| provision is a repealed stub | fr | 47 | 30 | 29 | 1 | 0 | 0 | 0 | 96.7 % | 83.3–99.4 % | findings |
+| provision is a repealed stub | it | 19 | 19 | 18 | 1 | 0 | 0 | 0 | 94.7 % | 75.4–99.1 % | findings |
+| provision absent from the current text | de | 150 | 30 | 23 | 7 | 0 | 0 | 0 | 76.7 % | 59.1–88.2 % | unverified candidates |
+| provision absent from the current text | fr | 64 | 29 | 25 | 3 | 1 | 0 | 1 | 86.2 % | 69.4–94.5 % | unverified candidates |
+| provision absent from the current text | it | 10 | 10 | 6 | 3 | 1 | 0 | 0 | 60.0 % | 31.3–83.2 % | unverified candidates |
+| act in force, outside the corpus (treaty, no SR number, no XML) | de | 127 | 30 | 30 | 0 | 0 | 0 | 0 | 100.0 % | 88.6–100.0 % | findings |
+| act in force, outside the corpus (treaty, no SR number, no XML) | fr | 50 | 30 | 27 | 3 | 0 | 0 | 0 | 90.0 % | 74.4–96.5 % | findings |
+| act in force, outside the corpus (treaty, no SR number, no XML) | it | 3 | 3 | 3 | 0 | 0 | 0 | 0 | 100.0 % | 43.8–100.0 % | unverified candidates |
+| repealed less than a year before the snapshot (consolidation lag) | de | 45 | 30 | 25 | 5 | 0 | 0 | 0 | 83.3 % | 66.4–92.7 % | unverified candidates |
+| repealed less than a year before the snapshot (consolidation lag) | fr | 27 | 27 | 18 | 9 | 0 | 0 | 0 | 66.7 % | 47.8–81.4 % | unverified candidates |
+| repealed less than a year before the snapshot (consolidation lag) | it | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 100.0 % | 34.2–100.0 % | unverified candidates |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 96 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | fr | 123 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 4 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | de | 258 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | fr | 144 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | it | 2 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: citing act officially not in force | de | 11 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: citing act's official status unknown | fr | 128 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+
+### Check 3: references to acts of the same canton
+
+72,231 references in 19 cantons, 55,764 resolved, 16,467 unresolved. 2,372 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,527 days (10th–90th percentile 1,074–6,552 days); under 1 year 124, 1–5 years 425, 5–10 years 661, 10 years or more 1,162.
+
+| Canton | Act versions | References | Resolved | Unresolved | Target in force | target act repealed (official index) | target number not in the official index | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| AG | 401 | 1,613 | 1,385 | 228 | 1,269 | 5 | 0 | 0 | 111 |
+| AI | 389 | 404 | 211 | 193 | 207 | 0 | 0 | 0 | 4 |
+| AR | 266 | 1,510 | 1,231 | 279 | 1,071 | 1 | 0 | 0 | 159 |
+| BE | 1,358 | 14,074 | 10,553 | 3,521 | 9,845 | 24 | 0 | 1 | 683 |
+| BL | 859 | 5,390 | 4,185 | 1,205 | 3,914 | 8 | 0 | 0 | 263 |
+| BS | 1,065 | 3,118 | 2,210 | 908 | 2,073 | 5 | 5 | 0 | 127 |
+| FR | 1,414 | 13,018 | 10,080 | 2,938 | 8,982 | 33 | 12 | 4 | 1,049 |
+| GL | 470 | 1,377 | 1,143 | 234 | 1,101 | 3 | 0 | 0 | 39 |
+| GR | 722 | 2,791 | 2,477 | 314 | 2,267 | 4 | 0 | 0 | 206 |
+| LU | 583 | 4,333 | 3,307 | 1,026 | 3,090 | 6 | 0 | 0 | 211 |
+| NW | 377 | 2,417 | 2,023 | 394 | 1,890 | 0 | 0 | 0 | 133 |
+| OW | 390 | 2,024 | 1,530 | 494 | 1,432 | 5 | 0 | 0 | 93 |
+| SG | 719 | 5,223 | 4,205 | 1,018 | 3,736 | 20 | 0 | 0 | 449 |
+| SH | 429 | 1,178 | 713 | 465 | 684 | 0 | 1 | 0 | 28 |
+| SO | 416 | 2,740 | 2,239 | 501 | 1,801 | 7 | 0 | 1 | 430 |
+| TG | 456 | 938 | 808 | 130 | 795 | 0 | 0 | 0 | 13 |
+| UR | 373 | 2,368 | 2,109 | 259 | 2,084 | 0 | 16 | 0 | 9 |
+| VS | 1,344 | 4,960 | 3,066 | 1,894 | 3,045 | 5 | 0 | 0 | 16 |
+| ZG | 628 | 2,755 | 2,289 | 466 | 2,191 | 5 | 0 | 0 | 93 |
+| GE | not checkable: the official source gives the status of acts in force only (no list of repealed acts, no repeal dates) | – | – | – | – | – | – | – | – |
+| JU | not checkable: official consolidated text is published as PDF only | – | – | – | – | – | – | – | – |
+| NE | not checkable: the official portal (rsn.ne.ch) did not answer | – | – | – | – | – | – | – | – |
+| SZ | not checkable: the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled | – | – | – | – | – | – | – | – |
+| TI | not checkable: the official source gives the status of acts in force only (no list of repealed acts, no repeal dates) | – | – | – | – | – | – | – | – |
+| VD | not checkable: the official source gives the status of acts in force only (no list of repealed acts, no repeal dates) | – | – | – | – | – | – | – | – |
+| ZH | not checkable: official consolidated text is published as PDF only | – | – | – | – | – | – | – | – |
+
+| Class | Language | In class | Judged | Real | Artefact | Legitimate | Cannot tell | Split | Precision | 95 % interval | Published as |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| target act repealed (official index) | de | 99 | 30 | 12 | 2 | 16 | 0 | 0 | 40.0 % | 24.6–57.7 % | unverified candidates |
+| target act repealed (official index) | fr | 29 | 29 | 20 | 4 | 5 | 0 | 0 | 69.0 % | 50.8–82.7 % | unverified candidates |
+| target act repealed (official index) | it | 3 | 3 | 2 | 0 | 1 | 0 | 0 | 66.7 % | 20.8–93.9 % | unverified candidates |
+| target number not in the official index | de | 28 | 25 | 19 | 0 | 6 | 0 | 3 | 76.0 % | 56.6–88.5 % | unverified candidates |
+| target number not in the official index | fr | 6 | 6 | 1 | 0 | 5 | 0 | 0 | 16.7 % | 3.0–56.4 % | unverified candidates |
+| repealed less than a year before the snapshot (consolidation lag) | de | 4 | 4 | 2 | 1 | 1 | 0 | 0 | 50.0 % | 15.0–85.0 % | unverified candidates |
+| repealed less than a year before the snapshot (consolidation lag) | fr | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 100.0 % | 34.2–100.0 % | unverified candidates |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 1,095 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | fr | 785 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 52 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | de | 66 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | fr | 32 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | it | 1 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: citing act officially not in force | de | 50 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+
+The tables give the second council round; the first round, on earlier resolver rules, is kept in `council/textrefs/round1/` (its systematic artefacts and the rule changes they led to are in CORRECTIONS.md).
+
+Tools: `tools/cantonal_text.py`, `tools/cantonal_status.py`, `tools/fedlex_meta.py` (titles, short titles and repeal dates of every federal act, cached SPARQL; the federal index files are untouched), `tools/cantonal_dates.py`, `tools/cantonal_fedrefs.py`, `tools/cantonal_canrefs.py`, `tools/council_textrefs.py` (sample, tally; prompt and votes in `council/textrefs/`), `tools/counts_textchecks.py`, `tools/build_site_textchecks.py`, `tools/mutation_test_textchecks.py`.
+
 ## Five findings (each read by the orchestrating model against both renderings and the portal; not checked by a lawyer)
 
 1. **BE 945.1-1 (Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse), Art. 12 para. 3**: **confirmed on the official portal.** The German text has a paragraph number 3 with no text; its paragraph 1 holds two sentences that the French text splits into paragraphs 1 and 2, so the French paragraph 3 ("La dénonciation devient effective …") is the German paragraph 2. Kept apart (the article sits under "7 Schlussbestimmungen", context transitional/final), so it is not in the headline. https://www.belex.sites.be.ch/app/de/texts_of_law/945.1-1 · https://www.belex.sites.be.ch/app/fr/texts_of_law/945.1-1
@@ -172,7 +330,10 @@ See `results/cantons/generator_stats.json` and the build logs (`logs/build-canto
 - Romansh is not kernel-checked (the primary has none). The Romansh comparison is a Python report on one rendering (swisslaw-git; **1** of **284** structured acts with a difference involving Romansh, unverified). On the official portal, the Romansh structure of **12** Graubünden acts (the recall sample) was compared with German and Italian: **0** differences.
 - PDF-derived acts were not checked against the official PDFs (the portal has no structured text for them).
 - Annex documents and old amendment tables are not read by the primary parser; unnumbered paragraphs and headings are not nodes.
-- In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force.
+- In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force. For the text checks the official status was read instead (see above); for NE, ZH, JU and SZ no official status was read.
+- Text checks, residual resolver errors seen by the second council round and not fixed (a third round would be needed): abbreviations of cantonal or intercantonal acts that are also federal short titles and are not in any title line read here ("IKV" for the intercantonal diploma agreement read as the federal Instruktionskorps ordinance; Bern's "LFP", Vaud's "LCH"); an unqualified "Beamtengesetz" in a cantonal act read as the federal one; an ingress detected only when the segment starts with "gestützt auf" / "vu" / "visto"; removal and transitional clauses phrased in other words ("wird aus der Gesetzessammlung entfernt"). German `act_repealed` fell from 93 % (round 1, old rules) to 70 % (round 2): the second sample drew more of these cases after the round-1 artefacts were removed.
+- Council seats: Gemini 4 Carbon was run through the orchestrator (the Gemini CLI on this machine has no credentials); Claude Sonnet 5.5 ran batch 1 of round 1 by CLI and the rest through the orchestrator after the CLI reached its usage limit; Grok 4.7 Build Fast by CLI. The Sonnet seat reported that, where the batch material was thin, it relied on its own knowledge of Swiss law.
+- Text checks: numeric dates ("31.06.2004") are not read; cantonal-to-cantonal references to other cantons are out of scope; references to cantonal acts are checked at act level only (not the cited article); Geneva, Vaud, Ticino and Neuchâtel are not checkable for references to their own acts (no official list of repealed acts with dates was read).
 - No per-directorate data: the primary source has no responsible directorate per act.
 - No portal-confirmation sample of the headline: the headline is empty in all four cantons. Instead every structured-act finding was checked on the portal, plus a random recall sample of acts per canton.
 - Scope was not cut: all four cantons, the Romansh side report and the EN/DE/FR/IT UI strings were done.

@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b09",
+  "votes": [
+    {
+      "item": 201,
+      "vote": "real",
+      "why": "Art. 4 al. 6 OEC (SR 211.112.2) was repealed in November 2024."
+    },
+    {
+      "item": 202,
+      "vote": "real",
+      "why": "Art. 350 LP (SR 281.1, extraordinary moratorium) was repealed in 2014."
+    },
+    {
+      "item": 203,
+      "vote": "real",
+      "why": "Art. 101 LIFD (SR 642.11) is repealed in the consolidated federal act."
+    },
+    {
+      "item": 204,
+      "vote": "real",
+      "why": "Art. 19 OPB (SR 814.41) is repealed in the consolidated noise protection ordinance."
+    },
+    {
+      "item": 205,
+      "vote": "real",
+      "why": "Art. 50 LAVS (SR 831.10) was repealed and replaced by Art. 33 LPGA and Art. 50a LAVS."
+    },
+    {
+      "item": 206,
+      "vote": "artefact",
+      "why": "Text cites OPC-AVS/AI (SR 831.301), where Art. 15 and 17b-17e exist; misresolved to SR 281.41."
+    },
+    {
+      "item": 207,
+      "vote": "real",
+      "why": "Art. 651a CO (SR 220, authorized capital) was repealed in the 2023 company law revision."
+    },
+    {
+      "item": 208,
+      "vote": "real",
+      "why": "Art. 30 al. 2 CC (SR 210) was repealed in the 2013 name law revision."
+    },
+    {
+      "item": 209,
+      "vote": "real",
+      "why": "Art. 9 al. 1 let. b LFAIE (SR 211.412.41) is repealed in the consolidated act."
+    },
+    {
+      "item": 210,
+      "vote": "real",
+      "why": "Art. 20a al. 1 LP (SR 281.1) is repealed in the consolidated debt enforcement act."
+    },
+    {
+      "item": 211,
+      "vote": "real",
+      "why": "Art. 369a CP (SR 311.0) was repealed in January 2023 by the Criminal Records Act."
+    },
+    {
+      "item": 212,
+      "vote": "real",
+      "why": "Art. 371 CP (SR 311.0) was repealed in January 2023 by the Criminal Records Act."
+    },
+    {
+      "item": 213,
+      "vote": "real",
+      "why": "Art. 101 LIFD (SR 642.11) is repealed in the consolidated federal act."
+    },
+    {
+      "item": 214,
+      "vote": "real",
+      "why": "Art. 111 LACI (SR 837.0) is repealed in the consolidated unemployment insurance act."
+    },
+    {
+      "item": 215,
+      "vote": "real",
+      "why": "Art. 7 OTerm (SR 910.91) is repealed in the consolidated agricultural terminology ordinance."
+    },
+    {
+      "item": 216,
+      "vote": "artefact",
+      "why": "In French, 'article 26s LFAIE' means Art. 26 et suivant (like '28ss'); Art. 26 LFAIE is in force."
+    },
+    {
+      "item": 217,
+      "vote": "real",
+      "why": "Art. 86 OAMal (SR 832.102) was repealed into collapsed stub art_86_88 and is absent."
+    },
+    {
+      "item": 218,
+      "vote": "real",
+      "why": "Art. 50e LAVS (SR 831.10) was repealed and moved to Art. 153c LAVS."
+    },
+    {
+      "item": 219,
+      "vote": "real",
+      "why": "Art. 6 LPart (SR 211.231) was repealed in 2022 when new registered partnerships ended."
+    },
+    {
+      "item": 220,
+      "vote": "real",
+      "why": "Art. 53 al. 3 OASA (SR 142.201) does not exist in the current ordinance."
+    },
+    {
+      "item": 221,
+      "vote": "real",
+      "why": "Art. 369 CP (SR 311.0) was repealed in January 2023 and collapsed into a repealed range."
+    },
+    {
+      "item": 222,
+      "vote": "artefact",
+      "why": "Text explicitly cites repealed 1931 LSEE; program resolved via reused RS 142.20 to 2005 LEI."
+    },
+    {
+      "item": 223,
+      "vote": "real",
+      "why": "Text cites Art. 3a let. a LETC (SR 946.51), which does not exist in LETC."
+    },
+    {
+      "item": 224,
+      "vote": "real",
+      "why": "Text cites Art. 3a let. c LETC (SR 946.51), which does not exist in LETC."
+    },
+    {
+      "item": 225,
+      "vote": "real",
+      "why": "Art. 24e LMSI (SR 120) was repealed into collapsed stub art_24_d_24_e."
+    }
+  ]
+}

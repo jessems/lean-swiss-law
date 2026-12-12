@@ -1,0 +1,552 @@
+{
+ "batch": "b03",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "311.21",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 6 des Konkordats über die Schulkoordination",
+   "excerpt": "gibt sich, gestützt auf Art. 6 des Konkordats über die Schulkoordination vom 29. Oktober 1970 und in Anwendung der Grundsätze der Zusammenarbeit in der Innerschweizer Regierungskonfe…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 51
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "311.312",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "SR 279",
+   "excerpt": "Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969 (SR 279) finden Anwendung.",
+   "resolved_to": {
+    "sr": "279",
+    "title": "Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 52
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "211.41",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Art. 4 des Konkordats über die Schulkoordination",
+   "excerpt": "In Anwendung von Art. 4 des Konkordats über die Schulkoordination vom 29. Oktober 1970 beteiligen sich die Vereinbarungskantone zusammen mit dem Bund an einem systematischen u…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 53
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "211.41",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Art. 2 des Konkordats über die Schulkoordination",
+   "excerpt": "Die Plenarversammlung der EDK entscheidet über den Zeitpunkt der Ausserkraftsetzung von Art. 2 des Konkordats über die Schulkoordination vom 29. Oktober 1970.",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 54
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "230.311",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination,",
+   "excerpt": "gestützt auf Art. 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination,",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 55
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "712.11",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "SR 743.22",
+   "excerpt": "* d) Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951 (SR 743.22);",
+   "resolved_to": {
+    "sr": "743.22",
+    "title": "Konkordat vom 15. Oktober 1951 über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 56
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "410.120",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Art. 4 des Konkordats über die Schulkoordination",
+   "excerpt": "In Anwendung von Art. 4 des Konkordats über die Schulkoordination vom 29. Oktober 1970 beteiligen sich die Vereinbarungskantone zusammen mit dem Bund an einem systematischen u…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 57
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "413.001",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination,",
+   "excerpt": "gestützt auf Art. 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über die Schulkoordination, gestützt auf Art. 3, 4 und 6 der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von A…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 58
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "411.214.1",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Artikel 4 des Konkordats über die Schulkoordination",
+   "excerpt": "In Anwendung von Artikel 4 des Konkordats über die Schulkoordination vom 29. Oktober 1970 beteiligen sich die Vereinbarungskantone zusammen mit dem Bund an einem systematischen u…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 59
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "411.214.1",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Artikel 2 des Konkordats über die Schulkoordination",
+   "excerpt": "Die Plenarversammlung der EDK entscheidet über den Zeitpunkt der Ausserkraftsetzung von Artikel 2 des Konkordats über die Schulkoordination vom 29. Oktober 1970.",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Konkordat vom 29. Oktober 1970 über die Schulkoordination",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 60
+  },
+  {
+   "check": "federal",
+   "canton": "SH",
+   "act": "818.301",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "SR 818.32",
+   "excerpt": "in Ausführung des Bundesgesetzes über Tabakprodukte und elektronische Zigaretten vom 1. Oktober 2024 (SR 818.32) und der Verordnung über Tabakprodukte und elektronische Zigaretten vom 1. Oktober 2024 (SR 818.321),",
+   "resolved_to": {
+    "sr": "818.32",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 61
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 2 ff. des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22)",
+   "excerpt": "gestützt auf Artikel 2 ff. des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) und Artikel 90 Absatz 2 der Verfassung des Kantons Uri vom 28. Oktober 1984 (RB 1.1101),",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 62
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "SR 811.22",
+   "excerpt": "…ese Verordnung regelt den Vollzug des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) im Kanton Uri.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 63
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "Artikel 8 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22)",
+   "excerpt": "Der Kanton macht für die Beitragsleistungen Bundesbeiträge nach Artikel 8 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) geltend.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 64
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Artikel 5 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22)",
+   "excerpt": "Der Regierungsrat setzt die Höhe der Beiträge gemäss Artikel 5 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) in einem Reglement fest.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 65
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "SR 811.22",
+   "excerpt": "…etriebe vorsehen, sofern diese nach dem Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) beitragsberechtigt sind.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 66
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "3.2211",
+   "lang": "de",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "SR 837.2",
+   "excerpt": "Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose (SR 837.2)",
+   "resolved_to": {
+    "sr": "837.2",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 67
+  },
+  {
+   "check": "federal",
+   "canton": "AI",
+   "act": "814.300",
+   "lang": "de",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "Art. 22–26 GSchG);",
+   "excerpt": "den Umgang mit wassergefährdenden Flüssigkeiten (Art. 22–26 GSchG);",
+   "resolved_to": {
+    "sr": "814.20",
+    "title": "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)",
+    "eId": "art_26"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_26"
+   ],
+   "resolution_note": null,
+   "item": 68
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "621.111",
+   "lang": "de",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "Art. 19 Abs. 2 StG)",
+   "excerpt": "Bewertung der Naturalbezüge (Art. 19 Abs. 2 StG)",
+   "resolved_to": {
+    "sr": "641.10",
+    "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)",
+    "eId": "art_19/para_2"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2010-07-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_19",
+    "art_19_a"
+   ],
+   "resolution_note": null,
+   "item": 69
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "824.01",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 6 Abs. 7 und Art. 9 der Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer",
+   "excerpt": "…ehmer und flankierende Massnahmen, Art. 360b Abs. 1 des Schweizerischen Obligationenrechts vom 30. März 1911, Art. 6 Abs. 7 und Art. 9 der Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995,",
+   "resolved_to": {
+    "sr": "823.201",
+    "title": "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)",
+    "eId": "art_6/para_7"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2025-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_6"
+   ],
+   "resolution_note": null,
+   "item": 70
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "505.11",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 12 des Bundesgesetzes vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie",
+   "excerpt": "gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984, Art. 12 des Bundesgesetzes vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) und der Verordnung vom 25. November 2020 über Härtefallmassnahmen für Unternehmen im Zusamm…",
+   "resolved_to": {
+    "sr": "818.102",
+    "title": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)",
+    "eId": "art_12"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_12",
+    "art_12_a",
+    "art_12_b"
+   ],
+   "resolution_note": null,
+   "item": 71
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "566.1",
+   "lang": "de",
+   "where": "§ 3",
+   "context": "body",
+   "citation": "Artikel 32 und 34 der Sprengstoffverordnung);",
+   "excerpt": "…Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Artikel 28, 29 und 32 des Sprengstoffgesetzes, Artikel 32 und 34 der Sprengstoffverordnung);",
+   "resolved_to": {
+    "sr": "941.411",
+    "title": "Sprengstoffverordnung vom 27. November 2000 (SprstV)",
+    "eId": "art_34"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2002-03-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_34"
+   ],
+   "resolution_note": null,
+   "item": 72
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "154.200",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 57 und 106 des Bundesgesetzes über die Unfallversicherung",
+   "excerpt": "– Art. 57 und 106 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981,",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)",
+    "eId": "art_106"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_106"
+   ],
+   "resolution_note": null,
+   "item": 73
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "819.179",
+   "lang": "de",
+   "where": "§ 2",
+   "context": "body",
+   "citation": "Art. 11b und 12 des Covid-19-Gesetzes",
+   "excerpt": "…in dieser Verordnung nicht etwas Abweichendes geregelt ist, gelten die bundesrechtlichen Bestimmungen gemäss Art. 11b und 12 des Covid-19-Gesetzes sowie der Covid-19-Härtefallverordnung 2022.",
+   "resolved_to": {
+    "sr": "818.102",
+    "title": "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)",
+    "eId": "art_12"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_12",
+    "art_12_a",
+    "art_12_b"
+   ],
+   "resolution_note": null,
+   "item": 74
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "890.700",
+   "lang": "de",
+   "where": "§ 10",
+   "context": "body",
+   "citation": "Art. 92a des Bundesgesetzes über die Alters- und Hinterlassenenversicherung",
+   "excerpt": "* a) Versichertennummer gemäss Art. 92a des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946;",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)",
+    "eId": "art_92_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2007-12-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_92",
+    "art_92_a"
+   ],
+   "resolution_note": null,
+   "item": 75
+  }
+ ]
+}

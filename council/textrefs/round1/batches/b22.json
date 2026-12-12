@@ -1,0 +1,505 @@
+{
+ "batch": "b22",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "152.221.121",
+   "lang": "fr",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "ordonnance du 8 février 2006",
+   "how_found": "title",
+   "excerpt": "… Les dispositions de l'ordonnance du 8 février 2006 sur les institutions pédagogiques et socio-pédagogiques cantonales de la Direction de la santé, des affaires …",
+   "resolved_to": {
+    "number": "862.61",
+    "official_title": "Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion (PSIV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-05-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 526
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "153.011.1",
+   "lang": "fr",
+   "where": "Art. 226",
+   "context": "body",
+   "citation": "ordonnance du 13 septembre 2006",
+   "how_found": "title",
+   "excerpt": "… L'ordonnance du 13 septembre 2006 concernant le traitement de départ et la progression du traitement après la formation professionnelle de base …",
+   "resolved_to": {
+    "number": "153.011.3",
+    "official_title": "Verordnung über das Anfangsgehalt und den Gehaltsaufstieg nach einer beruflichen Grundausbildung (Einstiegsstufenverordnung, ESV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2017-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 527
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "324.111",
+   "lang": "fr",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "ordonnance du 20 décembre 1995",
+   "how_found": "title",
+   "excerpt": "… 3 | Admettre une personne plus jeune que la limite d'âge dans un salon de jeu (art. 20 de l'ordonnance du 20 décembre 1995 sur les appareils de jeu [OAJ]) | 100 …",
+   "resolved_to": {
+    "number": "935.551",
+    "official_title": "Spielapparateverordnung (SpV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 528
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "410.111",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "arrêté du Grand Conseil du 6 juin 2012",
+   "how_found": "title",
+   "excerpt": "… * a) l’arrêté du Grand Conseil du 6 juin 2012 concernant la circonscription des paroisses réformées évangéliques du canton de Berne (état au 31 décembre 20 …",
+   "resolved_to": {
+    "number": "411.21",
+    "official_title": "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-04-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 529
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "432.211.2",
+   "lang": "fr",
+   "where": "Art. 19",
+   "context": "body",
+   "citation": "ordonnance du 4 mai 2005",
+   "how_found": "title",
+   "excerpt": "… égislation sur l’aide sociale, en particulier les articles 15, 17 à 19, 22, 24, 30, 39, 41, 47, 51 et 53 de l’ordonnance du 4 mai 2005 sur les prestations d’insertion sociale (OPIS) continuent de s’appliquer aux écoles à journée continue, canti …",
+   "resolved_to": {
+    "number": "860.113",
+    "official_title": "Verordnung über die Angebote zur sozialen Integration (ASIV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 530
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "860.22",
+   "lang": "fr",
+   "where": "Art. 133",
+   "context": "body",
+   "citation": "ordonnance du 8 mai 2013",
+   "how_found": "title",
+   "excerpt": "… sures pédago-thérapeutiques, de soutien pédagogique spécialisé et de frais de transport rendues en vertu de l’ordonnance du 8 mai 2013 sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie spécialisée, OPSpéc) sont valables jusq …",
+   "resolved_to": {
+    "number": "432.281",
+    "official_title": "Verordnung über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 531
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "112.8",
+   "lang": "fr",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "loi fribourgeoise du 15 décembre 1967",
+   "how_found": "title",
+   "excerpt": "… du transfert, dans une deuxième étape, la route cantonale (parcelle feuillet no 6) passe en application de la loi fribourgeoise du 15 décembre 1967 sur les routes (LR) de manière extratabulaire et sans compensation financière du canton de Fribourg à la nouv …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 532
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "122.72.82",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 31 août 2017",
+   "how_found": "title",
+   "excerpt": "… L'ordonnance du 31 août 2017 concernant la classification de fonctions subventionnées contient déjà un certain nombre de fonctions subvent …",
+   "resolved_to": {
+    "number": "122.72.821",
+    "official_title": "Ordonnance DSAS–DICS concernant la classification de fonctions subventionnées"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 533
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.421",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement du 2 mars 1993",
+   "how_found": "title",
+   "excerpt": "… Vu l'article 16 du règlement du 2 mars 1993 concernant les Archives de l'Etat (RArch); …",
+   "resolved_to": {
+    "number": "481.1.11",
+    "official_title": "Règlement concernant les Archives de l'Etat"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2019-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 534
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "412.0.17",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement du 10 juillet 1987",
+   "how_found": "title",
+   "excerpt": "… Vu le règlement du 10 juillet 1987 concernant le diplôme d'études commerciales; …",
+   "resolved_to": {
+    "number": "721.2.512",
+    "official_title": "Règlement concernant les surveillants volontaires de la réserve naturelle du Vanil-Noir"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 535
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "412.0.17",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement du 10 juillet 1987",
+   "how_found": "title",
+   "excerpt": "… Vu le règlement du 10 juillet 1987 concernant les examens de baccalauréat; …",
+   "resolved_to": {
+    "number": "721.2.512",
+    "official_title": "Règlement concernant les surveillants volontaires de la réserve naturelle du Vanil-Noir"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 536
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "412.0.42",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement du 10 juillet 1987",
+   "how_found": "title",
+   "excerpt": "… Vu le règlement du 10 juillet 1987 concernant les examens de baccalauréat; …",
+   "resolved_to": {
+    "number": "721.2.512",
+    "official_title": "Règlement concernant les surveillants volontaires de la réserve naturelle du Vanil-Noir"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 537
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "412.0.42",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement du 17 janvier 1989",
+   "how_found": "title",
+   "excerpt": "… Vu le règlement du 17 janvier 1989 concernant le diplôme de culture générale de l'Ecole cantonale de degré diplôme; …",
+   "resolved_to": {
+    "number": "412.4.22",
+    "official_title": "Règlement concernant les examens de certificat de culture générale"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-08-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 538
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "631.62",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi du 27 juin 2006",
+   "how_found": "title",
+   "excerpt": "… Vu les articles 63 et 64 de la loi du 27 juin 2006 concernant le Réseau hospitalier fribourgeois (LRHF); …",
+   "resolved_to": {
+    "number": "822.0.13",
+    "official_title": "Ordonnance relative au versement d'une indemnité pour la reprise, par le Réseau hospitalier fribourgeois, des biens hospitaliers"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 539
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "RSF 818.11",
+   "how_found": "number",
+   "excerpt": "… juin 1973 d'exécution de la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur les toxiques) (RSF 818.11); …",
+   "resolved_to": {
+    "number": "818.11",
+    "official_title": "Arrêté d’exécution de la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur les toxiques)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 540
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 30",
+   "context": "body",
+   "citation": "RSF 903.1",
+   "how_found": "number",
+   "excerpt": "… * 2) Loi du 9 février 2012 sur l'approvisionnement économique du pays (RSF 903.1) …",
+   "resolved_to": {
+    "number": "903.1",
+    "official_title": "Loi sur l'approvisionnement économique du pays"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 541
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "741.62",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi du 15 décembre 1967",
+   "how_found": "title",
+   "excerpt": "… # Décret relatif à l'application de l'article 66 de la loi du 15 décembre 1967 sur les routes (subventions) …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 542
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "810.15",
+   "lang": "fr",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "loi du 15 décembre 1967",
+   "how_found": "title",
+   "excerpt": "… * Annexe 2: Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 15 décembre 1967 sur les routes (art. 6) …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 543
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "814.11",
+   "lang": "fr",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "LR",
+   "how_found": "abbreviation",
+   "excerpt": "… 4 Subventions à l'assainissement des routes existantes (art. 21ss OPB et art. 72c et 72d LR) …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 544
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "821.0.17",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "décret du 12 février 1998",
+   "how_found": "title",
+   "excerpt": "… Vu le décret du 12 février 1998 relatif à la création d'une centrale 144 d'appels d'urgence sanitaire; …",
+   "resolved_to": {
+    "number": "821.0.4",
+    "official_title": "Loi relative à la centrale 144 d’appels d’urgence sanitaire"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2016-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 545
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "823.112",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement du 10 janvier 2006",
+   "how_found": "title",
+   "excerpt": "… Vu le règlement du 10 janvier 2006 sur l'aide et les soins à domicile (RASD); …",
+   "resolved_to": {
+    "number": "823.11",
+    "official_title": "Règlement sur l’aide et les soins à domicile"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 546
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "831.0.51",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 6 octobre 2003",
+   "how_found": "title",
+   "excerpt": "… Vu l'ordonnance du 6 octobre 2003 relative à la constitution du Fonds des taxes sur les loteries; …",
+   "resolved_to": {
+    "number": "958.15",
+    "official_title": "Ordonnance relative à la constitution du Fonds des taxes sur les loteries"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 547
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "841.1.63",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "arrêté du 28 décembre 1954",
+   "how_found": "title",
+   "excerpt": "… Vu l'arrêté du 28 décembre 1954 relatif à la participation des communes au financement des allocations familiales aux travailleurs agricoles …",
+   "resolved_to": {
+    "number": "836.52",
+    "official_title": "Arrêté relatif à la participation des communes au financement des allocations familiales aux travailleurs agricoles et aux paysans de la montagne (régime fédéral)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2008-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 548
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "917.11",
+   "lang": "fr",
+   "where": "Art. 47",
+   "context": "body",
+   "citation": "loi du 7 novembre 2003",
+   "how_found": "title",
+   "excerpt": "… L'article 22 de la loi du 7 novembre 2003 sur la mensuration officielle est applicable aux adaptations. …",
+   "resolved_to": {
+    "number": "214.6.1",
+    "official_title": "Loi sur la mensuration officielle"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2024-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 549
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "419.109",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement concernant le statut du personnel de la Haute école pédagogique du 29 juin 2005",
+   "how_found": "title",
+   "excerpt": "… vu le règlement concernant le statut du personnel de la Haute école pédagogique du 29 juin 2005; …",
+   "resolved_to": {
+    "number": "419.103",
+    "official_title": "Règlement concernant le statut du personnel de la Haute école pédagogique"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 550
+  }
+ ]
+}

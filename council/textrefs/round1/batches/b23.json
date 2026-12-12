@@ -1,0 +1,505 @@
+{
+ "batch": "b23",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "800.10",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "loi sur les établissements et institutions sanitaires du 12 octobre 2006",
+   "how_found": "title",
+   "excerpt": "… Si le canton aliène une infrastructure qui lui a été transférée en application de la loi sur les établissements et institutions sanitaires du 12 octobre 2006, jusqu'au 31 janvier 2057, l'ancien propriétaire a droit au minimum à 50 pour cent du bénéfice. …",
+   "resolved_to": {
+    "number": "172.5",
+    "official_title": "Loi régissant les institutions étatiques de prévoyance"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 551
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "800.15",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "loi régissant les institutions étatiques de prévoyance du 12 octobre 2006",
+   "how_found": "title",
+   "excerpt": "… la CPPEV les contributions de prévoyance correspondantes. Demeurent réservées les mesures transitoires de la loi régissant les institutions étatiques de prévoyance du 12 octobre 2006. …",
+   "resolved_to": {
+    "number": "172.5",
+    "official_title": "Loi régissant les institutions étatiques de prévoyance"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 552
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "800.16",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi sur les établissements et les institutions sanitaires du 12 octobre 2006",
+   "how_found": "title",
+   "excerpt": "… vu la loi sur les établissements et les institutions sanitaires du 12 octobre 2006, en particulier les articles 45 à 51; …",
+   "resolved_to": {
+    "number": "172.5",
+    "official_title": "Loi régissant les institutions étatiques de prévoyance"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 553
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "810.10",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi sur les établissements et institutions sanitaires du 12 octobre 2006",
+   "how_found": "title",
+   "excerpt": "… vu la loi sur les établissements et institutions sanitaires du 12 octobre 2006; …",
+   "resolved_to": {
+    "number": "172.5",
+    "official_title": "Loi régissant les institutions étatiques de prévoyance"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 554
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "152.221.141.1",
+   "lang": "fr",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "DSE",
+   "how_found": "abbreviation",
+   "excerpt": "… DSE, à la secrétaire générale ou au secrétaire général pour ceux visés à l’article 14, alinéa 1, lettre b OO DSE et à la commandante ou au commandant de la POCA pour celui visé à l’article 14, alinéa 1, lettre d OO DSE. * …",
+   "resolved_to": {
+    "number": "430.250.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 555
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "812.11",
+   "lang": "fr",
+   "where": "Art. 141",
+   "context": "body",
+   "citation": "LH",
+   "how_found": "abbreviation",
+   "excerpt": "… a répartition de l’indemnité forfaitaire du canton reçue par un organisme responsable au sens de l’article 29 LH entre les communes affiliées. …",
+   "resolved_to": {
+    "number": "812.11_1973",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 556
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "812.11",
+   "lang": "fr",
+   "where": "Art. 147",
+   "context": "body",
+   "citation": "LH",
+   "how_found": "abbreviation",
+   "excerpt": "… 2 sont applicables par analogie aux communes qui participaient à un organisme responsable selon l’article 30a LH. …",
+   "resolved_to": {
+    "number": "812.11_1973",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 557
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "113.31",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance d'exécution du 5 janvier 1932",
+   "how_found": "title",
+   "excerpt": "… Vu la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et d'autres signes publics et l'ordonnance d'exécution du 5 janvier 1932; …",
+   "resolved_to": {
+    "number": "232.211",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 558
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "122.0.4",
+   "lang": "fr",
+   "where": "Art. 79",
+   "context": "body",
+   "citation": "concordat du 9 novembre 1974",
+   "how_found": "title",
+   "excerpt": "… * a) la modification, par l'article 24, de l'Annexe du concordat du 9 novembre 1974 sur l'entraide judiciaire en matière civile n'entre en vigueur qu'au moment de sa publication dans le Recueil …",
+   "resolved_to": {
+    "number": "274.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 559
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 279.1",
+   "how_found": "number",
+   "excerpt": "… * c) le concordat du 27 mars 1969 sur l'arbitrage (RSF 279.1); …",
+   "resolved_to": {
+    "number": "279.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 560
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 28.2",
+   "how_found": "number",
+   "excerpt": "… ) le concordat du 28 octobre 1971 sur l'entraide judiciaire pour l'exécution des prétentions de droit public (RSF 28.2); …",
+   "resolved_to": {
+    "number": "28.2",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 561
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "RSF 35.1",
+   "how_found": "number",
+   "excerpt": "… le concordat du 5 novembre 1992 sur l'entraide judiciaire et la coopération intercantonale en matière pénale (RSF 35.1). …",
+   "resolved_to": {
+    "number": "35.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 562
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "fr",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "concordat du 5 novembre 1992",
+   "how_found": "title",
+   "excerpt": "… * e) le concordat du 5 novembre 1992 sur l'entraide judiciaire et la coopération intercantonale en matière pénale (RSF 35.1). …",
+   "resolved_to": {
+    "number": "351.71",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 563
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "150.13",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "loi du 2 novembre 2016",
+   "how_found": "title",
+   "excerpt": "… Vu l'annexe 1 au code du 23 mai 1991 de procédure et de juridiction administrative (CPJA), introduite par la loi du 2 novembre 2016 sur le guichet de cyberadministration de l'Etat; …",
+   "resolved_to": {
+    "number": "17.41",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 564
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "190.5",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "RSF 279.1",
+   "how_found": "number",
+   "excerpt": "… Pour le surplus, le concordat intercantonal du 27 mars 1969 sur l'arbitrage (RSF 279.1) est applicable. …",
+   "resolved_to": {
+    "number": "279.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 565
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "412.0.42",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "arrêté du 11 juillet 1972 pour les examens de baccalauréat et par l'arrêté du 17 mai 1976",
+   "how_found": "title",
+   "excerpt": "… upérieur dépendant de la Direction de l'instruction publique et des affaires culturelles ont été fixées par l'arrêté du 11 juillet 1972 pour les examens de baccalauréat et par l'arrêté du 17 mai 1976 pour les examens du diplôme d'enseignement primaire. …",
+   "resolved_to": {
+    "number": "814.832.532.7",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 566
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "412.1.31",
+   "lang": "fr",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "RRM",
+   "how_found": "abbreviation",
+   "excerpt": "… * c) avoir effectué et présenté un travail de maturité (art. 10 RRM). …",
+   "resolved_to": {
+    "number": "410.41",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 567
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "780.11",
+   "lang": "fr",
+   "where": "Art. 115",
+   "context": "body",
+   "citation": "ordonnance du 28 mars 2007",
+   "how_found": "title",
+   "excerpt": "… Les contrôles du respect des règles d'exécution incombent aux organes de police compétents au sens de l'ordonnance du 28 mars 2007 sur le contrôle de la circulation routière. …",
+   "resolved_to": {
+    "number": "741.013",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 568
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "780.11",
+   "lang": "fr",
+   "where": "Art. 81",
+   "context": "body",
+   "citation": "concordat du 15 octobre 1951",
+   "how_found": "title",
+   "excerpt": "… L'autorisation d'exploiter n'est délivrée que si l'installation répond aux conditions posées à l'art. 5 du concordat du 15 octobre 1951 concernant les installations de transport par câbles et skilifts sans concession fédérale. …",
+   "resolved_to": {
+    "number": "743.22",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 569
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "785.1",
+   "lang": "fr",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "ordonnance du 28 mars 2007 sur le contrôle de la circulation routière et les articles 17 à 34 de l'ordonnance du 22 mai 2008",
+   "how_found": "title",
+   "excerpt": "… Les articles 10 à 19 de l'ordonnance du 28 mars 2007 sur le contrôle de la circulation routière et les articles 17 à 34 de l'ordonnance du 22 mai 2008 de l'Office fédéral des routes concernant l'ordonnance sur le contrôle de la circulation routière sont, pour …",
+   "resolved_to": {
+    "number": "741.013.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 570
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "786.12",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 21 janvier 1991",
+   "how_found": "title",
+   "excerpt": "… Vu l'article 5 al. 1 let. fbis de l'ordonnance du 21 janvier 1991 sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale (OROEM); …",
+   "resolved_to": {
+    "number": "922.32",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 571
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "786.12",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 30 septembre 1991",
+   "how_found": "title",
+   "excerpt": "… Vu l'article 5 al. 1 let. fbis de l'ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF); …",
+   "resolved_to": {
+    "number": "510.419",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 572
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "810.23",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 10 décembre 1990",
+   "how_found": "title",
+   "excerpt": "… Vu l'ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD); …",
+   "resolved_to": {
+    "number": "814.600",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 573
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "838.31",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 12 décembre 1983",
+   "how_found": "title",
+   "excerpt": "… Vu l'ordonnance du 12 décembre 1983 concernant les centres de consultation en matière de grossesse; …",
+   "resolved_to": {
+    "number": "857.51",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 574
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "841.1.1",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "règlement du 31 octobre 1947",
+   "how_found": "title",
+   "excerpt": "… Vu le règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS); …",
+   "resolved_to": {
+    "number": "831.101",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 575
+  }
+ ]
+}

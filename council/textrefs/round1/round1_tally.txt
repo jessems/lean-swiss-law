@@ -1,0 +1,27 @@
+canrefs de recent_lt_1y 25 25 15 60.0 40.7 76.6 unverified candidates
+canrefs de target_not_found 123 27 16 59.3 40.7 75.5 unverified candidates
+canrefs de target_repealed 225 27 15 55.6 37.3 72.4 unverified candidates
+canrefs fr recent_lt_1y 8 8 4 50.0 21.5 78.5 unverified candidates
+canrefs fr target_not_found 69 29 7 24.1 12.2 42.1 unverified candidates
+canrefs fr target_repealed 61 30 18 60.0 42.3 75.4 unverified candidates
+canrefs it target_not_found 1 1 1 100.0 20.7 100.0 findings
+canrefs it target_repealed 4 4 3 75.0 30.1 95.4 unverified candidates
+fedrefs de act_no_longer_in_sr 86 30 12 40.0 24.6 57.7 unverified candidates
+fedrefs de act_outside_corpus 152 30 30 100.0 88.6 100.0 findings
+fedrefs de act_repealed 556 30 28 93.3 78.7 98.2 findings
+fedrefs de act_status_unknown 7 7 0 0.0 0.0 35.4 unverified candidates
+fedrefs de article_absent 168 30 23 76.7 59.1 88.2 unverified candidates
+fedrefs de article_repealed 396 30 28 93.3 78.7 98.2 findings
+fedrefs de recent_lt_1y 55 30 28 93.3 78.7 98.2 findings
+fedrefs fr act_no_longer_in_sr 126 30 9 30.0 16.7 47.9 unverified candidates
+fedrefs fr act_outside_corpus 52 30 24 80.0 62.7 90.5 unverified candidates
+fedrefs fr act_repealed 375 29 23 79.3 61.6 90.2 unverified candidates
+fedrefs fr article_absent 86 30 22 73.3 55.6 85.8 unverified candidates
+fedrefs fr article_repealed 64 29 25 86.2 69.4 94.5 unverified candidates
+fedrefs fr recent_lt_1y 28 28 28 100.0 87.9 100.0 findings
+fedrefs it act_no_longer_in_sr 7 7 6 85.7 48.7 97.4 unverified candidates
+fedrefs it act_outside_corpus 4 4 4 100.0 51.0 100.0 findings
+fedrefs it act_repealed 85 30 4 13.3 5.3 29.7 unverified candidates
+fedrefs it article_absent 11 11 6 54.5 28.0 78.7 unverified candidates
+fedrefs it article_repealed 20 20 19 95.0 76.4 99.1 findings
+fedrefs it recent_lt_1y 2 2 2 100.0 34.2 100.0 findings

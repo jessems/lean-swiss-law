@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b03",
+  "votes": [
+    {"item": 51, "vote": "real", "why": "Cites Art. 91 Abs. 4 AsylG, repealed in January 2014."},
+    {"item": 52, "vote": "real", "why": "Range Art. 44-47 GeoIV includes Art. 47 GeoIV, repealed in March 2021."},
+    {"item": 53, "vote": "real", "why": "Cites Art. 24a and 24b LSV, which are repealed."},
+    {"item": 54, "vote": "real", "why": "Cites Art. 12 Covid-19-Gesetz, which is now repealed/expired."},
+    {"item": 55, "vote": "real", "why": "Cites Art. 13 Covid-19-Gesetz, which is now repealed/expired."},
+    {"item": 56, "vote": "real", "why": "Range Art. 77-82 BPR includes Art. 81-82 BPR, repealed in 2007."},
+    {"item": 57, "vote": "real", "why": "Cites Art. 6 USG, repealed in June 2014 (replaced by Art. 10e USG)."},
+    {"item": 58, "vote": "real", "why": "Cites Art. 9 Abs. 1 lit. b BewG, repealed in 1997."},
+    {"item": 59, "vote": "real", "why": "Cites Art. 101 DBG, repealed in January 2021."},
+    {"item": 60, "vote": "real", "why": "Cites Art. 102 Abs. 4 DBG, repealed in January 2016."},
+    {"item": 61, "vote": "real", "why": "Cites Art. 24 Abs. 3 NSG, repealed in January 2000."},
+    {"item": 62, "vote": "real", "why": "Cites Art. 9 USG (UVP), repealed/renumbered to Art. 10a ff. USG in 2007."},
+    {"item": 63, "vote": "real", "why": "Cites Art. 360 StGB (Nacheile), repealed upon introduction of federal StPO."},
+    {"item": 64, "vote": "real", "why": "Cites Art. 12 Covid-19-Gesetz, which is now repealed/expired."},
+    {"item": 65, "vote": "legit", "why": "NFA transitional rule deliberately referencing former IV benefits under old Art. 19 IVG during transition."},
+    {"item": 66, "vote": "real", "why": "Leftover reference from 1981 TSchV; Art. 63a is absent in current 2008 TSchV."},
+    {"item": 67, "vote": "real", "why": "Leftover reference from 1978 TSchG; Art. 15 Abs. 3 is absent in current 2005 TSchG."},
+    {"item": 68, "vote": "real", "why": "Cites former Art. 33 LPG (Zupacht), repealed and absent from current LPG."},
+    {"item": 69, "vote": "real", "why": "Leftover citation to Art. 89bis ZGB, renumbered to Art. 89a ZGB."},
+    {"item": 70, "vote": "artefact", "why": "StG in AR tax ordinance refers to cantonal Steuergesetz, not federal Stempelabgabengesetz SR 641.10."},
+    {"item": 71, "vote": "real", "why": "Cites former Art. 33-35 LPG (Zupacht), repealed and absent from current LPG."},
+    {"item": 72, "vote": "real", "why": "Leftover citation to former Art. 100bis StGB, absent since 2007 StGB revision."},
+    {"item": 73, "vote": "real", "why": "Cites former Art. 33 ff. LPG (Zupacht), repealed and absent from current LPG."},
+    {"item": 74, "vote": "artefact", "why": "Artikel 49.1 KVG means Art. 49 Abs. 1 KVG, which exists and is in force; parsed at wrong level."},
+    {"item": 75, "vote": "real", "why": "Leftover citation to former Art. 37bis StGB (Zuchthaus/Gefängnis), absent since 2007 StGB revision."}
+  ]
+}

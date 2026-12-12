@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b13",
+  "votes": [
+    {"item": 301, "vote": "real", "why": "Leftover reference to Art. 213 al. 1 let. b LIFD (SR 642.11), repealed in 2014."},
+    {"item": 302, "vote": "real", "why": "Leftover reference to Art. 89bis al. 1 CC (SR 210), renumbered to Art. 89a."},
+    {"item": 303, "vote": "real", "why": "Leftover reference to Art. 882 CC (SR 210), repealed in 2012."},
+    {"item": 304, "vote": "real", "why": "Cites Art. 16bis LAPG (SR 834.1), which does not exist in LAPG (maternity is Art. 16b ff.)."},
+    {"item": 305, "vote": "artefact", "why": "Cites Valais's cantonal Loi sur les subventions (RS-VS 616.1), not the federal LSu (SR 616.1)."},
+    {"item": 306, "vote": "real", "why": "Leftover reference to Art. 36 al. 4 LB (SR 952.0), removed in bank insolvency law reforms."},
+    {"item": 307, "vote": "real", "why": "Leftover reference to Art. 8 al. 4 OChP (SR 922.01), absent from current Art. 8."},
+    {"item": 308, "vote": "real", "why": "Explicitly cites the 2020 federal LPD (SR 235.1), in force and outside the local text corpus."},
+    {"item": 309, "vote": "real", "why": "Explicitly cites Art. 13 of the 2020 federal LPD (SR 235.1), outside the local text corpus."},
+    {"item": 310, "vote": "real", "why": "Cites Art. 6 ch. 1 CEDH (SR 0.101), an in-force international treaty outside the corpus."},
+    {"item": 311, "vote": "real", "why": "Cites Annex I Art. 4 ALCP (SR 0.142.112.681), an in-force international treaty outside the corpus."},
+    {"item": 312, "vote": "real", "why": "Explicitly cites Art. 16 al. 1 of the 2020 federal LPD (SR 235.1), outside the local corpus."},
+    {"item": 313, "vote": "real", "why": "Explicitly cites RS 0.632.31 (EFTA Convention), an in-force treaty outside the corpus."},
+    {"item": 314, "vote": "real", "why": "Explicitly cites RS 0.672.934.91 (1966 France-Switzerland tax treaty), outside the corpus."},
+    {"item": 315, "vote": "real", "why": "Explicitly cites federal LPD (RS 235.1), in force and outside the local text corpus."},
+    {"item": 316, "vote": "real", "why": "Cites federal LPD (SR 235.1), in force and outside the local text corpus."},
+    {"item": 317, "vote": "real", "why": "Cites the 1961 Vienna Convention on Diplomatic Relations (SR 0.191.01), outside the corpus."},
+    {"item": 318, "vote": "real", "why": "Explicitly cites RS 0.142.112.681 (ALCP), an in-force treaty outside the corpus."},
+    {"item": 319, "vote": "real", "why": "Explicitly cites RS 0.104 (ICERD), an in-force treaty outside the corpus."},
+    {"item": 320, "vote": "artefact", "why": "Excerpt explicitly cites the repealed 1992 LPD; program resolved reused RS 235.1 to the 2020 LPD."},
+    {"item": 321, "vote": "artefact", "why": "Excerpt explicitly cites the repealed 1992 LPD; program resolved reused RS 235.1 to the 2020 LPD."},
+    {"item": 322, "vote": "real", "why": "Explicitly cites RS 0.142.112.681 (ALCP), an in-force treaty outside the corpus."},
+    {"item": 323, "vote": "real", "why": "Explicitly cites RS 0.142.112.681 (ALCP), an in-force treaty outside the corpus."},
+    {"item": 324, "vote": "real", "why": "Explicitly cites RS 0.632.31 (EFTA Convention), an in-force treaty outside the corpus."},
+    {"item": 325, "vote": "real", "why": "Explicitly cites RS 0.193.414.54 (1924 Switzerland-Italy treaty), outside the corpus."}
+  ]
+}

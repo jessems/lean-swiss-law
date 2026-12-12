@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b12",
+  "votes": [
+    {
+      "item": 276,
+      "vote": "artefact",
+      "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1), where Art. 16 governs promotion, not repealed 2009 OMPr."
+    },
+    {
+      "item": 277,
+      "vote": "artefact",
+      "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1, Art. 15 al. 2), not repealed 2009 OMPr."
+    },
+    {
+      "item": 278,
+      "vote": "artefact",
+      "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1, Art. 21 al. 2), not repealed 2009 OMPr."
+    },
+    {
+      "item": 279,
+      "vote": "artefact",
+      "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1, Art. 23 grading), not repealed 2009 OMPr."
+    },
+    {
+      "item": 280,
+      "vote": "artefact",
+      "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1, Art. 25 exam repetition), not repealed 2009 OMPr."
+    },
+    {
+      "item": 281,
+      "vote": "real",
+      "why": "Cites 2005 OPer-D (RS 814.812.31), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 282,
+      "vote": "real",
+      "why": "Cites 2005 OPer-P (RS 814.812.32), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 283,
+      "vote": "real",
+      "why": "Cites 2005 OPer-Fu (RS 814.812.33), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 284,
+      "vote": "real",
+      "why": "Cites 2005 OPer-AH (RS 814.812.34), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 285,
+      "vote": "real",
+      "why": "Cites 2005 OPer-S (RS 814.812.35), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 286,
+      "vote": "real",
+      "why": "Cites 2005 OPer-Fo (RS 814.812.36), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 287,
+      "vote": "real",
+      "why": "Cites 2005 OPer-D (RS 814.812.31), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 288,
+      "vote": "real",
+      "why": "Cites 2005 OPer-D (RS 814.812.31), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 289,
+      "vote": "real",
+      "why": "Cites 2005 OPer-P (RS 814.812.32), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 290,
+      "vote": "real",
+      "why": "Cites 2005 OPer-P (RS 814.812.32), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 291,
+      "vote": "real",
+      "why": "Cites 2005 OPer-Fu (RS 814.812.33), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 292,
+      "vote": "real",
+      "why": "Cites 2005 OPer-Fu (RS 814.812.33), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 293,
+      "vote": "real",
+      "why": "Cites 2005 OPer-AH (RS 814.812.34), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 294,
+      "vote": "real",
+      "why": "Cites 2005 OPer-AH (RS 814.812.34), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 295,
+      "vote": "real",
+      "why": "Cites 2005 OPer-S (RS 814.812.35), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 296,
+      "vote": "real",
+      "why": "Cites 2005 OPer-S (RS 814.812.35), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 297,
+      "vote": "real",
+      "why": "Cites 2005 OPer-Fo (RS 814.812.36), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 298,
+      "vote": "real",
+      "why": "Cites 2005 OPer-Fo (RS 814.812.36), repealed on 2026-01-01 within one year of the snapshot."
+    },
+    {
+      "item": 299,
+      "vote": "artefact",
+      "why": "Undated OMPr citation refers to in-force 2025 OMPr (SR 412.103.1, Art. 16), not repealed 2009 OMPr."
+    },
+    {
+      "item": 300,
+      "vote": "artefact",
+      "why": "Undated OMPr citation refers to in-force 2025 OMPr (SR 412.103.1, Art. 23), not repealed 2009 OMPr."
+    }
+  ]
+}

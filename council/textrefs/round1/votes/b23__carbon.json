@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b23",
+  "votes": [
+    {
+      "item": 551,
+      "vote": "artefact",
+      "why": "Cites 12 October 2006 Health Institutions Act (SGS 800.1), wrongly resolved to same-date state pension act (172.5)."
+    },
+    {
+      "item": 552,
+      "vote": "real",
+      "why": "Reserves transitional measures of Valais's 2006 State Pension Institutions Act (SGS 172.5), repealed on 2020-01-01."
+    },
+    {
+      "item": 553,
+      "vote": "artefact",
+      "why": "Cites 12 October 2006 Health Institutions Act (SGS 800.1), wrongly resolved to same-date state pension act (172.5)."
+    },
+    {
+      "item": 554,
+      "vote": "artefact",
+      "why": "Cites 12 October 2006 Health Institutions Act (SGS 800.1), wrongly resolved to same-date state pension act (172.5)."
+    },
+    {
+      "item": 555,
+      "vote": "artefact",
+      "why": "'DSE' names Bern's Direction de la sécurité (and in-force OO DSE, 152.221.141), not repealed school ordinance 430.250.1."
+    },
+    {
+      "item": 556,
+      "vote": "legit",
+      "why": "Transitional provision (Art. 141 LSH) settling subsidies of hospital associations formed under the repealed 1973 Hospital Act (LH)."
+    },
+    {
+      "item": 557,
+      "vote": "legit",
+      "why": "Transitional provision (Art. 147 LSH) governing municipalities that participated in bodies under Art. 30a of repealed 1973 LH."
+    },
+    {
+      "item": 558,
+      "vote": "artefact",
+      "why": "Cites the 1932 federal Coat of Arms Ordinance (SR 232.211), wrongly checked against Fribourg's cantonal RSF index."
+    },
+    {
+      "item": 559,
+      "vote": "legit",
+      "why": "Commencement clause setting entry into force of an amendment to the 1974 civil judicial assistance concordat (RSF 274.1)."
+    },
+    {
+      "item": 560,
+      "vote": "legit",
+      "why": "Final repeal/withdrawal list (Art. 171 Loi sur la justice) terminating the 1969 Arbitration Concordat (RSF 279.1)."
+    },
+    {
+      "item": 561,
+      "vote": "legit",
+      "why": "Final repeal/withdrawal list (Art. 171 Loi sur la justice) terminating the 1971 public-law enforcement concordat (RSF 28.2)."
+    },
+    {
+      "item": 562,
+      "vote": "legit",
+      "why": "Final repeal/withdrawal list (Art. 171 Loi sur la justice) terminating the 1992 criminal assistance concordat (RSF 35.1)."
+    },
+    {
+      "item": 563,
+      "vote": "artefact",
+      "why": "Resolved Fribourg's RSF 35.1 concordat citation to its federal SR number (351.71) and looked that up in RSF."
+    },
+    {
+      "item": 564,
+      "vote": "legit",
+      "why": "Historical note in ingress identifying that Annex 1 to the CPJA was introduced by the 2016 e-government act."
+    },
+    {
+      "item": 565,
+      "vote": "real",
+      "why": "Cites the 1969 Arbitration Concordat (RSF 279.1), repealed in 2011 and removed from Fribourg's official index."
+    },
+    {
+      "item": 566,
+      "vote": "artefact",
+      "why": "Cites Fribourg school exam decrees (1972, 1976), wrongly resolved to a federal SR number (814.832.532.7)."
+    },
+    {
+      "item": 567,
+      "vote": "real",
+      "why": "Cites Art. 10 of the repealed 1995 Matura Recognition Regulation (RRM, RSF 410.41), absent from Fribourg's index."
+    },
+    {
+      "item": 568,
+      "vote": "artefact",
+      "why": "Cites the in-force federal Road Traffic Control Ordinance (SR 741.013), wrongly looked up in Fribourg's cantonal index."
+    },
+    {
+      "item": 569,
+      "vote": "artefact",
+      "why": "Resolved the 1951 cableway concordat to its federal SR number (743.22) and looked that up in Fribourg's RSF index."
+    },
+    {
+      "item": 570,
+      "vote": "artefact",
+      "why": "Cites in-force federal OFROU road traffic control ordinance (SR 741.013.1), wrongly looked up in Fribourg's cantonal index."
+    },
+    {
+      "item": 571,
+      "vote": "artefact",
+      "why": "Cites in-force federal Waterbird Reserves Ordinance (OROEM, SR 922.32), wrongly looked up in Fribourg's cantonal index."
+    },
+    {
+      "item": 572,
+      "vote": "artefact",
+      "why": "Cites in-force federal Wildlife Sanctuaries Ordinance (ODF, SR 922.31), wrongly resolved to SR 510.419 in cantonal check."
+    },
+    {
+      "item": 573,
+      "vote": "artefact",
+      "why": "Cites the 1990 federal Technical Ordinance on Waste (OTD, SR 814.600), wrongly treated as a Fribourg cantonal act."
+    },
+    {
+      "item": 574,
+      "vote": "artefact",
+      "why": "Cites in-force federal Pregnancy Counseling Centers Ordinance (SR 857.51), wrongly looked up in Fribourg's cantonal index."
+    },
+    {
+      "item": 575,
+      "vote": "artefact",
+      "why": "Cites in-force federal Old-Age Insurance Regulation (RAVS, SR 831.101), wrongly looked up in Fribourg's cantonal index."
+    }
+  ]
+}

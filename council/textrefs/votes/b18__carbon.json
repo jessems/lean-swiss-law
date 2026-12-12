@@ -1,0 +1,127 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b18",
+  "votes": [
+    {
+      "item": 426,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites 2004 swimming pool hygiene ordinance (821.41.24), repealed on 2019-01-01."
+    },
+    {
+      "item": 427,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites RSF 903.1 (2012 economic supply act), repealed on 2025-07-01."
+    },
+    {
+      "item": 428,
+      "vote": "real",
+      "why": "Decree title still cites the 1967 Fribourg Roads Act (741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 429,
+      "vote": "real",
+      "why": "Cites Art. 66 of the 1967 Fribourg Roads Act (741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 430,
+      "vote": "artefact",
+      "why": "Text cites the in-force federal traffic rules ordinance (OCR, SR 741.11), misresolved to cantonal RSF 741.11."
+    },
+    {
+      "item": 431,
+      "vote": "artefact",
+      "why": "Text cites the in-force federal traffic rules ordinance (OCR, SR 741.11), misresolved to cantonal RSF 741.11."
+    },
+    {
+      "item": 432,
+      "vote": "real",
+      "why": "Cites 1967 Fribourg Roads Act (741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 433,
+      "vote": "real",
+      "why": "Cites repealed Fribourg Roads Act (LR, 741.1), repealed on 2023-01-01 and replaced by LMob."
+    },
+    {
+      "item": 434,
+      "vote": "legit",
+      "why": "Indirect amendment clause ('RSF 741.8: ...') in Art. 105 modifying another act at enactment."
+    },
+    {
+      "item": 435,
+      "vote": "real",
+      "why": "Cites 2003 official cadastral surveying act (214.6.1), repealed on 2024-03-01."
+    },
+    {
+      "item": 436,
+      "vote": "real",
+      "why": "Cites 2012 Valais addictions ordinance (812.10), repealed on 2025-05-01."
+    },
+    {
+      "item": 437,
+      "vote": "artefact",
+      "why": "Text cites 2006 health establishments law (LEIS); program matched same-date state pension institutions law (172.5)."
+    },
+    {
+      "item": 438,
+      "vote": "artefact",
+      "why": "Text cites 2006 health establishments law (LEIS); program matched same-date state pension institutions law (172.5)."
+    },
+    {
+      "item": 439,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Loi sur la justice terminating RSF 274.1 on 2011-01-01."
+    },
+    {
+      "item": 440,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Loi sur la justice terminating RSF 276.1 on 2011-01-01."
+    },
+    {
+      "item": 441,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Loi sur la justice terminating RSF 279.1 on 2011-01-01."
+    },
+    {
+      "item": 442,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Loi sur la justice terminating RSF 28.2 on 2011-01-01."
+    },
+    {
+      "item": 443,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Loi sur la justice terminating RSF 35.1 on 2011-01-01."
+    },
+    {
+      "item": 444,
+      "vote": "real",
+      "why": "Active provision still declares repealed 1969 Arbitration Concordat (RSF 279.1) applicable."
+    },
+    {
+      "item": 445,
+      "vote": "real",
+      "why": "Still states Art. 67 of the 2004 Conservatory Ordinance (481.4.11) remains in force; ordinance repealed 2026-10-01."
+    },
+    {
+      "item": 446,
+      "vote": "real",
+      "why": "Declares Art. 63-67 of the 2004 Conservatory Ordinance (481.4.11) applicable; ordinance repealed 2026-10-01."
+    },
+    {
+      "item": 447,
+      "vote": "legit",
+      "why": "Final transitional coordination clause in the 2010 act that replaced the 1958 Criminal Justice Act."
+    },
+    {
+      "item": 448,
+      "vote": "real",
+      "why": "Cites Art. 364a of the 1958 Graubuenden Criminal Justice Act (LGP, 350.000), repealed on 2011-01-01."
+    },
+    {
+      "item": 449,
+      "vote": "real",
+      "why": "Cites Art. 268 of the 1958 Graubuenden Criminal Justice Act (LGP, 350.000), repealed on 2011-01-01."
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+ "batch": "b16",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "173.8",
+   "lang": "de",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "Reglements über die Gebühren und Entschädigungen, die beim Vollzug des Strassengesetzes erhoben werden vom 29. April 2003",
+   "how_found": "title",
+   "excerpt": "… Der Artikel 1 Absatz 2 des Reglements über die Gebühren und Entschädigungen, die beim Vollzug des Strassengesetzes erhoben werden vom 29. April 2003 wird geändert. …",
+   "resolved_to": {
+    "number": "725.108",
+    "official_title": "Règlement sur les taxes et émoluments perçus en application de la loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2017-04-14",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 376
+  },
+  {
+   "check": "cantonal",
+   "canton": "ZG",
+   "act": "153.766",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965",
+   "how_found": "title",
+   "excerpt": "… e die Erteilung der Bewilligung zur Herausgabe des Materials in Katastrophenfällen (§ 2 Abs. 1 und § 4 Abs. 1 Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965); …",
+   "resolved_to": {
+    "number": "531.912",
+    "official_title": "Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2016-06-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 377
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "190.500",
+   "lang": "de",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "SG 06.10.1829",
+   "how_found": "number",
+   "excerpt": "… SG 06.10.1829 …",
+   "resolved_to": {
+    "number": "06.10.1829",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 378
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "215.999",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "SG 215.900",
+   "how_found": "number",
+   "excerpt": "… GAV für das Gipsergewerbe im Kanton Basel-Stadt (SG 215.900). …",
+   "resolved_to": {
+    "number": "215.900",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 379
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "230.700",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "SG 21.06.1826",
+   "how_found": "number",
+   "excerpt": "… SG 21.06.1826 …",
+   "resolved_to": {
+    "number": "21.06.1826",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 380
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "230.710",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "SG 12.07.1834",
+   "how_found": "number",
+   "excerpt": "… SG 12.07.1834 …",
+   "resolved_to": {
+    "number": "12.07.1834",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 381
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "919.200",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "SG 919.300",
+   "how_found": "number",
+   "excerpt": "… tsbeschluss betreffend Organisation der Genossenschaft der Schweizer Mustermesse in Basel vom 24. April 1947 (SG 919.300) wird aufgehoben. …",
+   "resolved_to": {
+    "number": "919.300",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 382
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "SGF 274.1",
+   "how_found": "number",
+   "excerpt": "… * a) das Konkordat vom 9. November 1974 über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen (SGF 274.1); …",
+   "resolved_to": {
+    "number": "274.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 383
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "SGF 276.1",
+   "how_found": "number",
+   "excerpt": "… * b) das Konkordat vom 10. März 1977 über die Vollstreckung von Zivilurteilen (SGF 276.1); …",
+   "resolved_to": {
+    "number": "276.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 384
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "SGF 279.1",
+   "how_found": "number",
+   "excerpt": "… * c) das Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit (SGF 279.1); …",
+   "resolved_to": {
+    "number": "279.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 385
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "SGF 28.2",
+   "how_found": "number",
+   "excerpt": "… Oktober 1971 über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche (SGF 28.2); …",
+   "resolved_to": {
+    "number": "28.2",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 386
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "SGF 35.1",
+   "how_found": "number",
+   "excerpt": "… das Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen (SGF 35.1). …",
+   "resolved_to": {
+    "number": "35.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 387
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "190.5",
+   "lang": "de",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "SGF 279.1",
+   "how_found": "number",
+   "excerpt": "… Im Übrigen ist das Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit (SGF 279.1) anwendbar. …",
+   "resolved_to": {
+    "number": "279.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 388
+  },
+  {
+   "check": "cantonal",
+   "canton": "SH",
+   "act": "354.113",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "SHR 320.100",
+   "how_found": "number",
+   "excerpt": "… Strafprozessordnung des Kantons Schaffhausen vom 15. Dezember 1986 (SHR 320.100) …",
+   "resolved_to": {
+    "number": "320.100",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 389
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "1.4211",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "RB 3.9222",
+   "how_found": "number",
+   "excerpt": "… Die Strafverfolgung richtet sich nach den Bestimmungen über die kantonale Rechtspflege (RB 2.3221, RB 3.9222). …",
+   "resolved_to": {
+    "number": "3.9222",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 390
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "2.3322",
+   "lang": "de",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "RB 10.44113",
+   "how_found": "number",
+   "excerpt": "… sicherung und Auszahlung von Beiträgen nach Artikel 20 Absatz 2 des Reglements über die Förderung des Sports (RB 10.44113) …",
+   "resolved_to": {
+    "number": "10.44113",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 391
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "20.2521",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "RB 20.2412",
+   "how_found": "number",
+   "excerpt": "… pril 1948 und des dazu gehörenden Reglementes für die Ausgleichskasse des Kantons Uri vom 27. September 1948 (RB 20.2412) sind sinngemäss anzuwenden. …",
+   "resolved_to": {
+    "number": "20.2412",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 392
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "3.2211",
+   "lang": "de",
+   "where": "Art. 255",
+   "context": "body",
+   "citation": "RB 3.9222",
+   "how_found": "number",
+   "excerpt": "… 4 begangen worden, so erstattet es der für die Verfolgung des Steuervergehens zuständigen Behörde (RB 2.3221, RB 3.9222) Anzeige. …",
+   "resolved_to": {
+    "number": "3.9222",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 393
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "3.2402",
+   "lang": "de",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "RB 2.2512",
+   "how_found": "number",
+   "excerpt": "… Die Vorschriften der kantonalen Gebührenverordnung (RB 2.2512) und des Gebührenreglements (RB 3.2521) sind sinngemäss anzuwenden. …",
+   "resolved_to": {
+    "number": "2.2512",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 394
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "3.2512",
+   "lang": "de",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "RB 40.4211",
+   "how_found": "number",
+   "excerpt": "… die Vollziehungsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte (RB 40.4211) …",
+   "resolved_to": {
+    "number": "40.4211",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 395
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "40.1111",
+   "lang": "de",
+   "where": "Art. 45g",
+   "context": "body",
+   "citation": "RB 3.2215",
+   "how_found": "number",
+   "excerpt": "… ändige Amt die Mehrwertabgabe. Das Verfahren und der Rechtsschutz richten sich nach der Schätzungsverordnung (RB 3.2215). …",
+   "resolved_to": {
+    "number": "3.2215",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 396
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "40.2111",
+   "lang": "de",
+   "where": "Art. 51",
+   "context": "body",
+   "citation": "RB 3.9222",
+   "how_found": "number",
+   "excerpt": "… Die Strafverfolgung richtet sich nach der Strafprozessordnung (RB 3.9222). * …",
+   "resolved_to": {
+    "number": "3.9222",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 397
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "40.2211",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RB 30.1211",
+   "how_found": "number",
+   "excerpt": "… Beim Beerensammeln und Fortschaffen an Sonn- und Feiertagen sind die Vorschriften über die Sonntagsheiligung (RB 30.1211) zu beobachten. …",
+   "resolved_to": {
+    "number": "30.1211",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 398
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "40.3111",
+   "lang": "de",
+   "where": "Art. 42",
+   "context": "body",
+   "citation": "RB 3.9222",
+   "how_found": "number",
+   "excerpt": "… gane nötigenfalls Räume durchsuchen und Gegenstände beschlagnahmen. Die Bestimmungen der Strafprozessordnung (RB 3.9222) über die Hausdurchsuchung und die Beschlagnahme sind sinngemäss anzuwenden. …",
+   "resolved_to": {
+    "number": "3.9222",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 399
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "40.4111",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "RB 4105",
+   "how_found": "number",
+   "excerpt": "… Das Konzessionsverfahren richtet sich sinngemäss nach der Gewässernutzungsverordnung (RB 4105). …",
+   "resolved_to": {
+    "number": "4105",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 400
+  }
+ ]
+}

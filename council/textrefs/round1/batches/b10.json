@@ -1,0 +1,537 @@
+{
+ "batch": "b10",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.1",
+   "lang": "fr",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 12 AIMP)",
+   "excerpt": "Système de contrôle (art. 12 AIMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 226
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "art. 22 AIMP",
+   "excerpt": "3 Procédures de concours et mandats d'étude parallèles (art. 22 AIMP 2019 et 11 LCMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 227
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "fr",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "article 8 al. 2 AIMP",
+   "excerpt": "…mandats d'étude parallèles peuvent être organisées pour acquérir tous les types de prestations mentionnés à l'article 8 al. 2 AIMP 2019.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 228
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "fr",
+   "where": "Art. 22",
+   "context": "body",
+   "citation": "art. 48 AIMP",
+   "excerpt": "Publication (art. 48 AIMP 2019)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 229
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.91.11",
+   "lang": "fr",
+   "where": "Art. 22",
+   "context": "body",
+   "citation": "article 21 al. 2 AIMP",
+   "excerpt": "Dans la procédure de gré à gré au sens de l'article 21 al. 2 AIMP 2019, l'adjudicateur publie les adjudications sur la plateforme simap.ch, y compris pour les marchés dont la…",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 230
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "B 5 10.04",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "article 12B de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études,",
+   "excerpt": "b) la décision de retrait du droit d'enseigner pour une durée limitée, conformément à l'article 12B de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993, de la compétence du Conseil d'Etat dans les cas où celui-ci prononce la révocation, et de…",
+   "resolved_to": {
+    "sr": "413.21",
+    "title": "Accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 231
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "400.94.3",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "articles 12 et 12ter de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études",
+   "excerpt": "vu les articles 12 et 12ter de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études (accord 93) [A] et vu l'article 10 de l'ordonnance de la CDS concernant la reconnaissance des diplômes étrang…",
+   "resolved_to": {
+    "sr": "413.21",
+    "title": "Accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 232
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "642.11",
+   "lang": "fr",
+   "where": "Art. 280",
+   "context": "body",
+   "citation": "RS 671.1",
+   "excerpt": "Voir RS 671.1",
+   "resolved_to": {
+    "sr": "671.1",
+    "title": "Concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux du 10 décembre 1948",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 233
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "642.11",
+   "lang": "fr",
+   "where": "Art. 280",
+   "context": "body",
+   "citation": "RS 671.1",
+   "excerpt": "Voir RS 671.1",
+   "resolved_to": {
+    "sr": "671.1",
+    "title": "Concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux du 10 décembre 1948",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 234
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "642.11",
+   "lang": "fr",
+   "where": "Art. 280",
+   "context": "body",
+   "citation": "RS 671.1",
+   "excerpt": "Voir RS 671.1",
+   "resolved_to": {
+    "sr": "671.1",
+    "title": "Concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux du 10 décembre 1948",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 235
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "642.11",
+   "lang": "fr",
+   "where": "Art. 280",
+   "context": "body",
+   "citation": "RS 671.1",
+   "excerpt": "Voir RS 671.1",
+   "resolved_to": {
+    "sr": "671.1",
+    "title": "Concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux du 10 décembre 1948",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 236
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "642.11",
+   "lang": "fr",
+   "where": "Art. 280",
+   "context": "body",
+   "citation": "RS 671.1",
+   "excerpt": "Voir RS 671.1",
+   "resolved_to": {
+    "sr": "671.1",
+    "title": "Concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux du 10 décembre 1948",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 237
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "642.11",
+   "lang": "fr",
+   "where": "Art. 280",
+   "context": "body",
+   "citation": "RS 671.1",
+   "excerpt": "Voir RS 671.1",
+   "resolved_to": {
+    "sr": "671.1",
+    "title": "Concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux du 10 décembre 1948",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 238
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "art. 22 AIMP)",
+   "excerpt": "les types de procédures et les exigences applicables en matière de concours et de mandats d'étude parallèles (art. 22 AIMP) ;",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 239
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "art. 28 AIMP)",
+   "excerpt": "…légation de cette gestion aux associations professionnelles intéressées ainsi que les critères d'inscription (art. 28 AIMP) ;",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 240
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01",
+   "lang": "fr",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "art. 12 AIMP)",
+   "excerpt": "Sous-traitants (art. 12 AIMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 241
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01",
+   "lang": "fr",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "art. 12 AIMP)",
+   "excerpt": "Respect des conditions de travail (art. 12 AIMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 242
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01.1",
+   "lang": "fr",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "article 3, lettre e AIMP",
+   "excerpt": "…gement aux termes duquel il respecte les dispositions relatives à la protection des travailleurs au sens de l'article 3, lettre e AIMP ;",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 243
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01.1",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 12, 26 et 27 AIMP)",
+   "excerpt": "Conditions de participation et critères d'aptitude (art. 12, 26 et 27 AIMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 244
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01.1",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "art. 36 AIMP)",
+   "excerpt": "Documents d'appel d'offres (art. 36 AIMP)",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 245
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "726.01.1",
+   "lang": "fr",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "article 8, alinéa 2 AIMP.",
+   "excerpt": "…mandats d'étude parallèles peuvent être organisées pour acquérir tous les types de prestations mentionnés à l'article 8, alinéa 2 AIMP.",
+   "resolved_to": {
+    "sr": "172.056.5",
+    "title": "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 246
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "411.4",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "article 4 du concordat sur la coordination scolaire",
+   "excerpt": "En application de l’article 4 du concordat sur la coordination scolaire du 29 octobre 1970, les cantons concordataires participent avec la Confédération à un monitorage systématique…",
+   "resolved_to": {
+    "sr": "411.9",
+    "title": "Concordat du 29 octobre 1970 sur la coordination scolaire",
+    "eId": null
+   },
+   "reported": "act_no_longer_in_sr",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 247
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "105.235.1-27",
+   "lang": "fr",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "articles 63 et 64 OPD",
+   "excerpt": "…sise sur le territoire de la commune de Moutier restent membres des programmes du canton de Berne au sens des articles 63 et 64 OPD dans lesquels ils sont intégrés, jusqu’à l’échéance des contrats en cours, soit le 31 décembre 2027.",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)",
+    "eId": "art_63_64"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_63_64"
+   ],
+   "resolution_note": null,
+   "item": 248
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "668.11",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "art. 89, 101, 196 et 197 LIFD);",
+   "excerpt": "…t avec le Département fédéral des finances et les autres cantons le décompte des montants d'impôts encaissés (art. 89, 101, 196 et 197 LIFD);",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 249
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "764.2",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "art. 7 et 30 OTV).",
+   "excerpt": "La présente ordonnance régit l'octroi d'autorisations cantonales de transport de personnes (art. 7 et 30 OTV). *",
+   "resolved_to": {
+    "sr": "745.11",
+    "title": "Ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)",
+    "eId": "art_30"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30",
+    "art_30_a"
+   ],
+   "resolution_note": null,
+   "item": 250
+  }
+ ]
+}

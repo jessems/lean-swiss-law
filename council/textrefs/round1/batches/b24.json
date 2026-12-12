@@ -1,0 +1,445 @@
+{
+ "batch": "b24",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "842.1.15",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du DFI du 28 novembre 2022",
+   "how_found": "title",
+   "excerpt": "… Vu l'ordonnance du DFI du 28 novembre 2022 sur la fixation des taux régionaux de couverture des besoins en prestations médicales ambulatoires par domain …",
+   "resolved_to": {
+    "number": "832.107.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 576
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "866.1.1",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 19 décembre 1983",
+   "how_found": "title",
+   "excerpt": "… Vu la loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA) et l'ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, …",
+   "resolved_to": {
+    "number": "832.30",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 577
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "910.1",
+   "lang": "fr",
+   "where": "Art. 42",
+   "context": "body",
+   "citation": "décret du 26 juin 2003",
+   "how_found": "title",
+   "excerpt": "… Les contrats de conversion conclus en application du décret du 26 juin 2003 sur l'application de méthodes culturales préservant le sol agricole sont maintenus dans les termes convenus. …",
+   "resolved_to": {
+    "number": "811.2",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 578
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "942.11",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance générale du 11 avril 1961",
+   "how_found": "title",
+   "excerpt": "… Vu l'ordonnance générale du 11 avril 1961 sur les marchandises à prix protégés; …",
+   "resolved_to": {
+    "number": "942.301",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 579
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "LALMC",
+   "how_found": "abbreviation",
+   "excerpt": "… L'accueil des détenus doit être effectué dans le respect des droits fondamentaux (art. 11 LALMC). …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 580
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "LALMC",
+   "how_found": "abbreviation",
+   "excerpt": "… Le service de l'état civil et des étrangers (art. 3 LALMC; ci-après: service), en collaboration avec les autres services concernés, est chargé de l'application de la p …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 581
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "LALMC",
+   "how_found": "abbreviation",
+   "excerpt": "… approbation du département. Le règlement tient compte des principes de la détention fixés par la loi (art. 24 LALMC). …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 582
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "LALMC",
+   "how_found": "abbreviation",
+   "excerpt": "… Le comité des visiteurs (art. 9 LALMC) veille à ce que les principes fixés par la loi d'application et l'ordonnance soient respectés et appliqués p …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 583
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "fr",
+   "where": "Art. 42",
+   "context": "body",
+   "citation": "LALMC",
+   "how_found": "abbreviation",
+   "excerpt": "… sont appliquées aussi longtemps qu'il est nécessaire en tenant compte du principe de proportionnalité (art. 2 LALMC). …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 584
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.0.11",
+   "lang": "fr",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "ordonnance du 7 septembre 2004",
+   "how_found": "title",
+   "excerpt": "… * b) ordonnance du 7 septembre 2004 concernant le Conservatoire; …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 585
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.0.11",
+   "lang": "fr",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "règlement du 2 février 1993",
+   "how_found": "title",
+   "excerpt": "… * d) règlement du 2 février 1993 concernant le Musée d'histoire naturelle. …",
+   "resolved_to": {
+    "number": "481.6.11",
+    "official_title": "Règlement concernant le Musée d'histoire naturelle"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 586
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.0.11",
+   "lang": "fr",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "règlement du 2 mars 1993",
+   "how_found": "title",
+   "excerpt": "… * a) règlement du 2 mars 1993 concernant la Bibliothèque cantonale et universitaire; …",
+   "resolved_to": {
+    "number": "481.2.11",
+    "official_title": "Règlement concernant la Bibliothèque cantonale et universitaire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 587
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.12",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 7 septembre 2004",
+   "how_found": "title",
+   "excerpt": "… Vu les articles 18 et 37 de l'ordonnance du 7 septembre 2004 concernant le Conservatoire; …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 588
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 7 septembre 2004",
+   "how_found": "title",
+   "excerpt": "… Vu l'ordonnance du 7 septembre 2004 concernant le Conservatoire; …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 589
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 7 septembre 2004",
+   "how_found": "title",
+   "excerpt": "… Il convient toutefois de rappeler que l'article 67 de l'ordonnance du 7 septembre 2004 concernant le Conservatoire, relatif aux réductions de taxes, demeure en vigueur. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 590
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "fr",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "ordonnance du 7 septembre 2004",
+   "how_found": "title",
+   "excerpt": "… Les dispositions relatives aux taxes de cours et d'examens, consignées dans les articles 63 à 67 de l'ordonnance du 7 septembre 2004 concernant le Conservatoire, sont applicables. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 591
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "821.0.32",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 9 février 2010",
+   "how_found": "title",
+   "excerpt": "… Vu l'ordonnance du 9 février 2010 sur la formation et les exercices des organes de protection de la population; …",
+   "resolved_to": {
+    "number": "52.22",
+    "official_title": "Ordonnance sur la formation et les exercices des organes de la protection de la population"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 592
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "350.500",
+   "lang": "it",
+   "where": "Art. 51",
+   "context": "body",
+   "citation": "legge sulla giustizia penale dell'8 giugno 1958",
+   "how_found": "title",
+   "excerpt": "… Se disposizioni della legge sulla giustizia penale dell'8 giugno 1958 vengono modificate dalla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti t …",
+   "resolved_to": {
+    "number": "350.000",
+    "official_title": "Gesetz über die Strafrechtspflege (StPO)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 593
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "350.510",
+   "lang": "it",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "LGP",
+   "how_found": "abbreviation",
+   "excerpt": "… * n) disposizione della carcerazione di sicurezza (art. 364a LGP). …",
+   "resolved_to": {
+    "number": "350.000",
+    "official_title": "Gesetz über die Strafrechtspflege (StPO)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 594
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "498.200",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "LGP",
+   "how_found": "abbreviation",
+   "excerpt": "… Gli organi di sorveglianza del Parco possono prelevare un deposito di multa ai sensi dell'articolo 268 LGP da persone che contravvengono all'ordinanza. Questo va trasmesso all'autorità competente insieme alla denunci …",
+   "resolved_to": {
+    "number": "350.000",
+    "official_title": "Gesetz über die Strafrechtspflege (StPO)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 595
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "815.500",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "ordinanza sulla polizia del fuoco e i pompieri nel Cantone dei Grigioni del 30 settembre 1970",
+   "how_found": "title",
+   "excerpt": "… ll'8 giugno 1997 (legge cantonale sulla protezione della acque, LCPAc), nonché l'articolo 52 capoverso 2 dell'ordinanza sulla polizia del fuoco e i pompieri nel Cantone dei Grigioni del 30 settembre 1970 * …",
+   "resolved_to": {
+    "number": "838.100",
+    "official_title": "Feuerpolizeiverordnung (FPV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 596
+  },
+  {
+   "check": "cantonal",
+   "canton": "GR",
+   "act": "170.375",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "regolamento organico del Governo del 26 febbraio 1972",
+   "how_found": "title",
+   "excerpt": "… in virtù dell'art. 1 cpv. 1 del regolamento organico del Governo del 26 febbraio 1972 …",
+   "resolved_to": {
+    "number": "170.320",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 597
+  }
+ ]
+}

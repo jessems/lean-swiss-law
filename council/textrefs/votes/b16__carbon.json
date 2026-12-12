@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b16",
+  "votes": [
+    {
+      "item": 376,
+      "vote": "legit",
+      "why": "Explicit amendment clause ('wird geaendert') modifying the 2003 road fees regulation."
+    },
+    {
+      "item": 377,
+      "vote": "real",
+      "why": "Cites 1965 wartime bandages execution ordinance (531.912), repealed on 2016-06-01."
+    },
+    {
+      "item": 378,
+      "vote": "artefact",
+      "why": "'06.10.1829' is an 1829 chronological publication date in BS Sammlung der Gesetze, not a systematic SG number."
+    },
+    {
+      "item": 379,
+      "vote": "real",
+      "why": "Cites SG 215.900 (plastering collective agreement), which is repealed and absent from the official index."
+    },
+    {
+      "item": 380,
+      "vote": "artefact",
+      "why": "'21.06.1826' is an 1826 chronological publication date, not a systematic collection number."
+    },
+    {
+      "item": 381,
+      "vote": "artefact",
+      "why": "'12.07.1834' is an 1834 chronological publication date, not a systematic collection number."
+    },
+    {
+      "item": 382,
+      "vote": "legit",
+      "why": "Explicit repeal clause ('wird aufgehoben') repealing SG 919.300."
+    },
+    {
+      "item": 383,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Justizgesetz terminating SGF 274.1 upon CPC entry into force."
+    },
+    {
+      "item": 384,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Justizgesetz terminating SGF 276.1 upon CPC entry into force."
+    },
+    {
+      "item": 385,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Justizgesetz terminating SGF 279.1 upon CPC entry into force."
+    },
+    {
+      "item": 386,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Justizgesetz terminating SGF 28.2."
+    },
+    {
+      "item": 387,
+      "vote": "legit",
+      "why": "Repeal/withdrawal list in Art. 171 Justizgesetz terminating SGF 35.1 upon CrimPC entry into force."
+    },
+    {
+      "item": 388,
+      "vote": "real",
+      "why": "Active provision still declares repealed 1969 Arbitration Concordat (SGF 279.1) applicable."
+    },
+    {
+      "item": 389,
+      "vote": "real",
+      "why": "Cites repealed 1986 Schaffhausen Criminal Procedure Code (SHR 320.100), dropped from official index."
+    },
+    {
+      "item": 390,
+      "vote": "real",
+      "why": "Cites repealed Uri Criminal Procedure Code (RB 3.9222), no longer in the official index."
+    },
+    {
+      "item": 391,
+      "vote": "real",
+      "why": "Cites RB 10.44113 (sports promotion regulation), which is no longer in Uri's official index."
+    },
+    {
+      "item": 392,
+      "vote": "real",
+      "why": "Cites repealed 1948 compensation fund regulation (RB 20.2412), dropped from Uri's official index."
+    },
+    {
+      "item": 393,
+      "vote": "real",
+      "why": "Cites repealed Uri Criminal Procedure Code (RB 3.9222), dropped from official index."
+    },
+    {
+      "item": 394,
+      "vote": "real",
+      "why": "Cites RB 2.2512 for the cantonal fee ordinance, a number not found in Uri's official index."
+    },
+    {
+      "item": 395,
+      "vote": "real",
+      "why": "Cites RB 40.4211 (old water power execution ordinance), no longer in Uri's official index."
+    },
+    {
+      "item": 396,
+      "vote": "real",
+      "why": "Cites repealed Uri valuation ordinance (RB 3.2215), dropped from official index."
+    },
+    {
+      "item": 397,
+      "vote": "real",
+      "why": "Cites repealed Uri Criminal Procedure Code (RB 3.9222), dropped from official index."
+    },
+    {
+      "item": 398,
+      "vote": "real",
+      "why": "Cites RB 30.1211 (Sunday observance rules), no longer in Uri's official index."
+    },
+    {
+      "item": 399,
+      "vote": "real",
+      "why": "Cites repealed Uri Criminal Procedure Code (RB 3.9222), dropped from official index."
+    },
+    {
+      "item": 400,
+      "vote": "real",
+      "why": "Text cites 'RB 4105' (missing prefix for 40.4105), which does not exist in Uri's official index."
+    }
+  ]
+}

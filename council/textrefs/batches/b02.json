@@ -1,0 +1,566 @@
+{
+ "batch": "b02",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "9.2111",
+   "lang": "de",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "SR 211.112.1",
+   "excerpt": "Der Landrat erlässt Ausführungsbestimmungen (RB 9.3101) zur eidgenössischen Zivilstandsverordnung (SR 211.112.1).",
+   "resolved_to": {
+    "sr": "211.112.1",
+    "title": "Zivilstandsverordnung vom 1. Juni 1953 (ZStV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2005-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 26
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "413.106",
+   "lang": "de",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "Artikel 8 Absatz 1 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis",
+   "excerpt": "Die Ziele und Anforderungen nach Artikel 8 Absatz 1 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) werden in Form von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen (nachfolgend: HKB),…",
+   "resolved_to": {
+    "sr": "412.101.221.73",
+    "title": "Verordnung des SBFI vom 26. September 2011 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 27
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "743.20",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Artikel 1 VLOB",
+   "excerpt": "Einer kantonalen Bewilligung unterliegen sämtliche Seilanlagen, welche gemäss Artikel 1 VLOB vom Personenbeförderungsregal ausgenommen sind.",
+   "resolved_to": {
+    "sr": "743.21",
+    "title": "Verordnung vom 22. März 1972 über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte (VLOB)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 28
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "821.18",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Art. 12ter Abs. 5 Satz 1 IKV",
+   "excerpt": "Die mit der Bearbeitung von Daten im Sinne von Art. 12ter Abs. 5 Satz 1 IKV betrauten Personen erhalten die jeweils erforderlichen Benutzerrechte und Initialpasswörter.",
+   "resolved_to": {
+    "sr": "512.41",
+    "title": "Verordnung vom 21. November 1990 über das Instruktionskorps (IKV)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2002-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 29
+  },
+  {
+   "check": "federal",
+   "canton": "ZG",
+   "act": "933.11",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 24 des Bundesgesetzes betreffend die Fischerei",
+   "excerpt": "in Hinsicht auf Art. 24 des Bundesgesetzes betreffend die Fischerei vom 21. Dezember 1888,",
+   "resolved_to": {
+    "sr": "923.0",
+    "title": "Bundesgesetz betreffend die Fischerei",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "1976-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 30
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "SR 811.22",
+   "excerpt": "…ese Verordnung regelt den Vollzug des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) im Kanton Uri.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 31
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "Artikel 8 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22)",
+   "excerpt": "Der Kanton macht für die Beitragsleistungen Bundesbeiträge nach Artikel 8 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) geltend.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 32
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Artikel 5 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22)",
+   "excerpt": "Der Regierungsrat setzt die Höhe der Beiträge gemäss Artikel 5 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) in einem Reglement fest.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 33
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "20.2237",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "SR 811.22",
+   "excerpt": "…etriebe vorsehen, sofern diese nach dem Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (SR 811.22) beitragsberechtigt sind.",
+   "resolved_to": {
+    "sr": "811.22",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 34
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "3.2211",
+   "lang": "de",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "SR 837.2",
+   "excerpt": "Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose (SR 837.2)",
+   "resolved_to": {
+    "sr": "837.2",
+    "title": "",
+    "eId": null
+   },
+   "reported": "act_status_unknown",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 35
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "921.3",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "Art. 51 LPG)",
+   "excerpt": "Entscheide des Regierungsrates unterliegen der Beschwerde an die Eidgenössische Pachtrekurskommission (Art. 51 LPG)",
+   "resolved_to": {
+    "sr": "221.213.2",
+    "title": "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)",
+    "eId": "art_51"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2007-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_51"
+   ],
+   "resolution_note": null,
+   "item": 36
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "668.11",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Art. 89, 101, 196 und 197 DBG);",
+   "excerpt": "…t mit dem Eidgenössischen Finanzdepartement und den übrigen Kantonen über die eingegangenen Steuerbeträge ab (Art. 89, 101, 196 und 197 DBG);",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 37
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "640.43",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Art. 371a Strafgesetzbuch",
+   "excerpt": "…lmässig in Kontakt mit Schülerinnen und Schülern kommen, bei ihrer Anstellung einen Sonderprivatauszug gemäss Art. 371a Strafgesetzbuch einzuholen.",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_371_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_371_a"
+   ],
+   "resolution_note": null,
+   "item": 38
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "214.320",
+   "lang": "de",
+   "where": "§ 30",
+   "context": "body",
+   "citation": "Art. 25 VAV)",
+   "excerpt": "Nachführung und Grundbuch (Art. 25 VAV)",
+   "resolved_to": {
+    "sr": "211.432.2",
+    "title": "Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)",
+    "eId": "art_25"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_25"
+   ],
+   "resolution_note": null,
+   "item": 39
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "340.500",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Art. 28b BetmG.",
+   "excerpt": "d) * | die Kantonspolizei für das Ordnungsbussenverfahren nach Art. 28b BetmG.",
+   "resolved_to": {
+    "sr": "812.121",
+    "title": "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)",
+    "eId": "art_28_b_28_l"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2020-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_28",
+    "art_28_a",
+    "art_28_b_28_l"
+   ],
+   "resolution_note": null,
+   "item": 40
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "631.1",
+   "lang": "de",
+   "where": "Art. 244",
+   "context": "body",
+   "citation": "Artikel 670 des Obligationenrechts",
+   "excerpt": "…ne auf Beteiligungen, der Erlös aus dem Verkauf von zugehörigen Bezugsrechten sowie Aufwertungsgewinne gemäss Artikel 670 des Obligationenrechts werden bei der Berechnung des Nettoertrages nach Artikel 112 Abs. 1 nicht berücksichtigt, wenn die betreffend…",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+    "eId": "art_670"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_670"
+   ],
+   "resolution_note": null,
+   "item": 41
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "634.1.11",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Art. 102 Abs. 4 DBG).",
+   "excerpt": "…e Steuerverwaltung vertritt den Kanton bei der Eidgenössischen Erlasskommission für die direkte Bundessteuer (Art. 102 Abs. 4 DBG).",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)",
+    "eId": "art_102/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_102"
+   ],
+   "resolution_note": null,
+   "item": 42
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "III F/1/1",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Art. 7 Abs. 3 Jagdgesetz;",
+   "excerpt": "9\\. | Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) | 100.–",
+   "resolved_to": {
+    "sr": "922.0",
+    "title": "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)",
+    "eId": "art_7/para_2_3"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-12-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_7",
+    "art_7_a"
+   ],
+   "resolution_note": null,
+   "item": 43
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "III F/1/1",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Art. 7 Abs. 3 Jagdgesetz;",
+   "excerpt": "10\\. | Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) | 100.–",
+   "resolved_to": {
+    "sr": "922.0",
+    "title": "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)",
+    "eId": "art_7/para_2_3"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-12-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_7",
+    "art_7_a"
+   ],
+   "resolution_note": null,
+   "item": 44
+  },
+  {
+   "check": "federal",
+   "canton": "GL",
+   "act": "VI C/2/1",
+   "lang": "de",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "Art. 89 und 101 DBG);",
+   "excerpt": "* 6) die Erstellung der jährlichen Abrechnungen über die Quellensteuern (Art. 89 und 101 DBG);",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2021-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 45
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "200",
+   "lang": "de",
+   "where": "§ 5",
+   "context": "body",
+   "citation": "Art. 30 Abs. 1 und 2 ZGB),",
+   "excerpt": "* a) Bewilligung der Namensänderung (Art. 30 Abs. 1 und 2 ZGB),",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_30/para_2"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2013-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_30",
+    "art_30_a",
+    "art_30_b"
+   ],
+   "resolution_note": null,
+   "item": 46
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "665",
+   "lang": "de",
+   "where": "§ 7",
+   "context": "body",
+   "citation": "Artikeln 38 und 48 DBG",
+   "excerpt": "c. * | die Sonderveranlagung nach den Artikeln 38 und 48 DBG vorzunehmen.",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)",
+    "eId": "art_43_48"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_43_48"
+   ],
+   "resolution_note": null,
+   "item": 47
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "851",
+   "lang": "de",
+   "where": "§ 39",
+   "context": "body",
+   "citation": "Art. 30 Abs. 2 des Bundesgesetzes betreffend die Arbeit in den Fabriken).",
+   "excerpt": "…setze unterstellten Betrieben und ihren Angestellten und Arbeitern betrifft, der Genehmigung des Bundesrates (Art. 30 Abs. 2 des Bundesgesetzes betreffend die Arbeit in den Fabriken).",
+   "resolved_to": {
+    "sr": "821.41",
+    "title": "Bundesgesetz vom 18. Juni 1914 betreffend die Arbeit in den Fabriken",
+    "eId": "art_30/para_2"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 48
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "865a",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Artikel 86 der Verordnung über die Krankenversicherung",
+   "excerpt": "…über die Krankenversicherung (KVG) vom 18. März 1994 ist die externe Revisionsstelle des Versicherers gemäss Artikel 86 der Verordnung über die Krankenversicherung vom 27. Juni 1995.",
+   "resolved_to": {
+    "sr": "832.102",
+    "title": "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)",
+    "eId": "art_86_88"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2016-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_86_88"
+   ],
+   "resolution_note": null,
+   "item": 49
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "214.2",
+   "lang": "de",
+   "where": "Art. 32",
+   "context": "body",
+   "citation": "Art. 27 VAV",
+   "excerpt": "…r Mängelbehebung unterbreitet die Kantonsgeometerin oder der Kantonsgeometer das Vermessungswerk gestützt auf Art. 27 VAV dem Bund zur Vorprüfung.",
+   "resolved_to": {
+    "sr": "211.432.2",
+    "title": "Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)",
+    "eId": "art_27"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_27"
+   ],
+   "resolution_note": null,
+   "item": 50
+  }
+ ]
+}

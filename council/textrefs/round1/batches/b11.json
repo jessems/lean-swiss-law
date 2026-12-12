@@ -1,0 +1,614 @@
+{
+ "batch": "b11",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "821.2",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "article 8 de la loi fédérale sur la protection des eaux,",
+   "excerpt": "Conformément à l'article 8 de la loi fédérale sur la protection des eaux, il existe un droit récursoire pour les frais des mesures nécessaires permettant d'éviter, de déterminer ou d'…",
+   "resolved_to": {
+    "sr": "814.20",
+    "title": "Loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)",
+    "eId": "art_8"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_8"
+   ],
+   "resolution_note": null,
+   "item": 251
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "824.761",
+   "lang": "fr",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "article 30 OPB.",
+   "excerpt": "…ation du territoire accorde des exceptions pour l’équipement de petites parties de zones à bâtir au sens de l’article 30 OPB. *",
+   "resolved_to": {
+    "sr": "814.41",
+    "title": "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)",
+    "eId": "art_30"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 252
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "842.11",
+   "lang": "fr",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "article 48 LAMal;",
+   "excerpt": "* d) fixe le tarif-cadre au sens de l'article 48 LAMal;",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)",
+    "eId": "art_48"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_48"
+   ],
+   "resolution_note": null,
+   "item": 253
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "873.11",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "articles 752 ss CO",
+   "excerpt": "Les membres du conseil d’administration et de la direction et l’organe de révision répondent en vertu des articles 752 ss CO du dommage qu’ils causent intentionnellement ou par négligence.",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_752"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_752"
+   ],
+   "resolution_note": null,
+   "item": 254
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "910.112",
+   "lang": "fr",
+   "where": "Art. 20a",
+   "context": "body",
+   "citation": "articles 63 et 64 OPD.",
+   "excerpt": "…selon l’OPD; les conditions et le cadre régissant l’octroi des contributions sont régis, au surplus, par les articles 63 et 64 OPD.",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)",
+    "eId": "art_63_64"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_63_64"
+   ],
+   "resolution_note": null,
+   "item": 255
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "122.70.1",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "article 371a du code pénal",
+   "excerpt": "…le candidat ou la candidate retenu‑e doit produire un extrait spécial de son casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Le Conseil d'Etat d…",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_371_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_371_a"
+   ],
+   "resolution_note": null,
+   "item": 256
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "411.0.1",
+   "lang": "fr",
+   "where": "Art. 23",
+   "context": "body",
+   "citation": "article 371a du code pénal",
+   "excerpt": "…quelles doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse , ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période…",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_371_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_371_a"
+   ],
+   "resolution_note": null,
+   "item": 257
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "631.1",
+   "lang": "fr",
+   "where": "Art. 244",
+   "context": "body",
+   "citation": "article 670 du code des obligations",
+   "excerpt": "…produit de la vente des droits de souscription s'y rapportant ainsi que les bénéfices de réévaluation selon l'article 670 du code des obligations n'entrent pas dans le calcul du rendement net au sens de l'article 112 al. 1 si la société de capitaux ou la…",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_670"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_670"
+   ],
+   "resolution_note": null,
+   "item": 258
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "842.1.18",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "article 48 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie",
+   "excerpt": "Vu l'article 48 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal);",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)",
+    "eId": "art_48"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_48"
+   ],
+   "resolution_note": null,
+   "item": 259
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "E 1 05",
+   "lang": "fr",
+   "where": "Art. 242",
+   "context": "body",
+   "citation": "articles 462 et 463 CC.",
+   "excerpt": "…ux que lui confèrent les dispositions pour cause de mort du conjoint prédécédé ou, à défaut de celles-ci, les articles 462 et 463 CC.",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_463_464"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_463_464"
+   ],
+   "resolution_note": null,
+   "item": 260
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "J 1 05.01",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "article 343 du code des obligations,",
+   "excerpt": "5 Les litiges relevant du contrat de travail, au sens de l'article 343 du code des obligations, sont soumis à la juridiction compétente.",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_343"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_343"
+   ],
+   "resolution_note": null,
+   "item": 261
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "J 4 18",
+   "lang": "fr",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "article 63, alinéas 3 et 4, LAVS,",
+   "excerpt": "…mment des autres tâches qui peuvent lui être confiées par les autorités fédérales ou cantonales en vertu de l’article 63, alinéas 3 et 4, LAVS, la caisse a pour attributions principales :",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)",
+    "eId": "art_63/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_63",
+    "art_63_a",
+    "art_63_b"
+   ],
+   "resolution_note": null,
+   "item": 262
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "K 1 15.18",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "article 34 de la loi sur le Tribunal administratif fédéral,",
+   "excerpt": "…ours auprès du Tribunal administratif fédéral dans un délai de 30 jours, dès sa publication, conformément à l'article 34 de la loi sur le Tribunal administratif fédéral, du 17 juin 2005.",
+   "resolved_to": {
+    "sr": "173.32",
+    "title": "Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)",
+    "eId": "art_34"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_34"
+   ],
+   "resolution_note": null,
+   "item": 263
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "120.15",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 24b LMSI)",
+   "excerpt": "ordonner l'interdiction de périmètre (art. 24b LMSI) ;",
+   "resolved_to": {
+    "sr": "120",
+    "title": "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)",
+    "eId": "art_24_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_24",
+    "art_24_a",
+    "art_24_b",
+    "art_24_c",
+    "art_24_d_24_e",
+    "art_24_f",
+    "art_24_g",
+    "art_24_h"
+   ],
+   "resolution_note": null,
+   "item": 264
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "120.15",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 24d LMSI)",
+   "excerpt": "mettre en oeuvre l'obligation de se présenter à la police (art. 24d LMSI) ;",
+   "resolved_to": {
+    "sr": "120",
+    "title": "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)",
+    "eId": "art_24_d_24_e"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_24",
+    "art_24_a",
+    "art_24_b",
+    "art_24_c",
+    "art_24_d_24_e",
+    "art_24_f",
+    "art_24_g",
+    "art_24_h"
+   ],
+   "resolution_note": null,
+   "item": 265
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "172.41.1",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "articles 102 LAA",
+   "excerpt": "…te, sur demande, aux séances de la commission; il fournit les renseignements nécessaires dans les limites des articles 102 LAA et 122 ss OLAA [B] .",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA)",
+    "eId": "art_102"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_102",
+    "art_102_a"
+   ],
+   "resolution_note": null,
+   "item": 266
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "172.45",
+   "lang": "fr",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "art. 53 LPP)",
+   "excerpt": "L'organe de contrôle et l'expert (art. 53 LPP) [A] sont désignés par le Conseil d'Etat, qui supporte les frais de leurs travaux.",
+   "resolved_to": {
+    "sr": "831.40",
+    "title": "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)",
+    "eId": "art_53"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_53",
+    "art_53_a",
+    "art_53_b",
+    "art_53_c",
+    "art_53_d",
+    "art_53_e",
+    "art_53_e_bis",
+    "art_53_f",
+    "art_53_g",
+    "art_53_h",
+    "art_53_i",
+    "art_53_j"
+   ],
+   "resolution_note": null,
+   "item": 267
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "211.02",
+   "lang": "fr",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 104 à 110 CC)",
+   "excerpt": "l'annulation judiciaire d'un mariage (art. 104 à 110 CC) ;",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_110"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_110"
+   ],
+   "resolution_note": null,
+   "item": 268
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "211.11",
+   "lang": "fr",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "art. 4, al. 6 OEC).",
+   "excerpt": "…taires à la fonction d'officier d'état civil, à la formation et à la prise en charge de la formation de base (art. 4, al. 6 OEC).",
+   "resolved_to": {
+    "sr": "211.112.2",
+    "title": "Ordonnance du 28 avril 2004 sur l'état civil (OEC)",
+    "eId": "art_4/para_6"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2024-11-11",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_4"
+   ],
+   "resolution_note": null,
+   "item": 269
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "658.11.1",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "articles 89 et 101 LIFD",
+   "excerpt": "Les décomptes relatifs à l'impôt fédéral direct perçu à la source, au sens des articles 89 et 101 LIFD [A] , sont établis par l'Administration cantonale de l'impôt fédéral direct.",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 270
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "831.11.1",
+   "lang": "fr",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "article 50 LAVS",
+   "excerpt": "…ner une déclaration certifiant qu'il a pris connaissance de l'obligation de garder le secret conformément à l'article 50 LAVS [D] et conformément à la législation sur les fichiers informatiques et la protection des données personnelles…",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)",
+    "eId": "art_50"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_50",
+    "art_50_a",
+    "art_50_b",
+    "art_50_c",
+    "art_50_d_50_g"
+   ],
+   "resolution_note": null,
+   "item": 271
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.053.1",
+   "lang": "fr",
+   "where": "Art. 14a",
+   "context": "body",
+   "citation": "articles 15 et 17b à 17e OPC",
+   "excerpt": "…obligation juridique et sans avoir reçu en échange une contre-prestation équivalente, selon les modalités des articles 15 et 17b à 17e OPC –AVS/AI[F].",
+   "resolved_to": {
+    "sr": "281.41",
+    "title": "Ordonnance du 17 janvier 1923 concernant la saisie et la réalisation de parts de communautés (OPC)",
+    "eId": "art_15"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_15"
+   ],
+   "resolution_note": null,
+   "item": 272
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "211.41",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "art. 9 al. 1 let. b LFAIE);",
+   "excerpt": "…à une personne physique au lieu de son domicile légalement constitué et effectif, tant que celui-ci subsiste (art. 9 al. 1 let. b LFAIE);",
+   "resolved_to": {
+    "sr": "211.412.41",
+    "title": "Loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE)",
+    "eId": "art_9/para_1/lbl_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_9"
+   ],
+   "resolution_note": null,
+   "item": 273
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "746.10",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "art. 22 LITC);",
+   "excerpt": "…), ceux-ci doivent également mettre à l'enquête publique dans les communes intéressées le projet d'exécution (art. 22 LITC);",
+   "resolved_to": {
+    "sr": "746.1",
+    "title": "Loi fédérale du 4 octobre 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (Loi sur les installations de transport par conduites, LITC)",
+    "eId": "art_22"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_22",
+    "art_22_a",
+    "art_22_b"
+   ],
+   "resolution_note": null,
+   "item": 274
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "850.4",
+   "lang": "fr",
+   "where": "Art. 61",
+   "context": "body",
+   "citation": "article 19 LAI)",
+   "excerpt": "…alidité en matière de formation scolaire spéciale (y compris l’éducation pédago-thérapeutique précoce selon l’article 19 LAI) jusqu’à ce que la stratégie cantonale en faveur de la formation scolaire spéciale soit approuvée. *",
+   "resolved_to": {
+    "sr": "831.20",
+    "title": "Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)",
+    "eId": "art_19"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_19"
+   ],
+   "resolution_note": null,
+   "item": 275
+  }
+ ]
+}

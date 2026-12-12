@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b05",
+  "votes": [
+    {"item": 101, "vote": "real", "why": "Cites Art. 33 LPG (SR 221.213.2), which was repealed and is absent as an article."},
+    {"item": 102, "vote": "real", "why": "Leftover reference to Art. 89bis Abs. 6 ZGB (SR 210), later renumbered to Art. 89a."},
+    {"item": 103, "vote": "artefact", "why": "Shorthand 'Artikel 49.1 KVG' refers to Art. 49 Abs. 1 KVG, which exists and is in force."},
+    {"item": 104, "vote": "real", "why": "Leftover reference to Art. 37bis StGB (SR 311.0), removed in the 2007 general part revision."},
+    {"item": 105, "vote": "real", "why": "Leftover reference to Art. 100bis StGB (SR 311.0), removed in the 2007 revision."},
+    {"item": 106, "vote": "real", "why": "Cites Art. 30 Abs. 4 ArG (SR 822.11), which no longer exists in Art. 30."},
+    {"item": 107, "vote": "real", "why": "Leftover reference to Art. 13 Abs. 4 of the 1980 SprstV, absent in current SprstV (SR 941.411)."},
+    {"item": 108, "vote": "artefact", "why": "BBG here is Fribourg's cantonal Berufsbildungsgesetz (SGF 420.1), not federal BBG (SR 412.10)."},
+    {"item": 109, "vote": "artefact", "why": "Misparsed plural 'der Artikel 1 Abs. 3, 5, 6, 9...' as Art. 1 Abs. 9 instead of Art. 9 StFV."},
+    {"item": 110, "vote": "real", "why": "Leftover undated reference to Art. 32quater of the 1874 Constitution, absent in current BV (SR 101)."},
+    {"item": 111, "vote": "artefact", "why": "StG here is Graubünden's cantonal Steuergesetz (BR 720.000), not federal Stempelabgabengesetz (SR 641.10)."},
+    {"item": 112, "vote": "artefact", "why": "StG here is Graubünden's cantonal Steuergesetz (BR 720.000), not federal Stempelabgabengesetz (SR 641.10)."},
+    {"item": 113, "vote": "real", "why": "Leftover reference to Art. 138-142 VZV (SR 741.51), removed when moved to SKV."},
+    {"item": 114, "vote": "artefact", "why": "Luzern notation 'Absatz 4b' means Art. 71 Abs. 4 Bst. b AHVG, which exists and is in force."},
+    {"item": 115, "vote": "artefact", "why": "Luzern notation 'Absatz 3a' means Art. 14 Abs. 3 Bst. a ELG, which exists and is in force."},
+    {"item": 116, "vote": "real", "why": "Leftover reference to Art. 138-142 VZV (SR 741.51), removed when moved to SKV."},
+    {"item": 117, "vote": "real", "why": "Cites Art. 17 Abs. 3 WaV (SR 921.01), which is absent from current Art. 17 WaV."},
+    {"item": 118, "vote": "real", "why": "Leftover reference to Art. 265 Abs. 3 ZGB (SR 210), removed in the 2018 adoption reform."},
+    {"item": 119, "vote": "artefact", "why": "Cites St. Gallen's cantonal Jagdgesetz (1966 Nachtragsgesetz), not the 1986 federal JSG (SR 922.0)."},
+    {"item": 120, "vote": "real", "why": "Leftover reference to Art. 104 Abs. 5 SVG (SR 741.01), absent from current Art. 104 SVG."},
+    {"item": 121, "vote": "real", "why": "Cites Art. 24b KVG, which does not exist in KVG (SR 832.10)."},
+    {"item": 122, "vote": "real", "why": "Leftover reference to Art. 3c Abs. 1 Bst. g of the 1965 ELG, absent in 2006 ELG (SR 831.30)."},
+    {"item": 123, "vote": "real", "why": "Leftover reference to Art. 13 Abs. 4 of the 1980 SprstV, absent in current SR 941.411."},
+    {"item": 124, "vote": "real", "why": "Leftover reference to Art. 54 LPG (SR 221.213.2), which was repealed and is absent."},
+    {"item": 125, "vote": "real", "why": "Leftover reference to Art. 927 Abs. 3 OR (SR 220), absent after the 2021 commercial register reform."}
+  ]
+}

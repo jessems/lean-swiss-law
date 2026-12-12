@@ -1,0 +1,558 @@
+{
+ "batch": "b13",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "172.4",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct.",
+   "excerpt": "…'enfant âgé de plus de 20 ans révolus et donnant droit à la déduction pour personne nécessiteuse au sens de l'article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct.",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_213"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 301
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "178.104",
+   "lang": "fr",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "art. 81 al. 1, 87 al. 1, 89bis al. 1 CC);",
+   "excerpt": "* a) droit des personnes: constitution d'une fondation (art. 81 al. 1, 87 al. 1, 89bis al. 1 CC);",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_89_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_89",
+    "art_89_a",
+    "art_89_b",
+    "art_89_c"
+   ],
+   "resolution_note": null,
+   "item": 302
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "211.1",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 882 CC).",
+   "excerpt": "* c) contrôler le tirage au sort des lettres de rente émises en série (art. 882 CC).",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_882"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 303
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "414.702",
+   "lang": "fr",
+   "where": "Art. 31",
+   "context": "body",
+   "citation": "article 16bis de la loi fédérale sur les allocations pour perte de gain",
+   "excerpt": "L'allocation de maternité prévue à l'article 16bis de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité du 25 septembre 1952 revient à la HES-SO Valais/Wallis pendant que celle-ci…",
+   "resolved_to": {
+    "sr": "834.1",
+    "title": "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)",
+    "eId": "art_16_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_16",
+    "art_16_a",
+    "art_16_b",
+    "art_16_c",
+    "art_16_c_bis",
+    "art_16_d",
+    "art_16_e",
+    "art_16_f",
+    "art_16_g",
+    "art_16_h",
+    "art_16_i",
+    "art_16_j"
+   ],
+   "resolution_note": null,
+   "item": 304
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "501.20",
+   "lang": "fr",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "article 16a de la loi sur les subventions.",
+   "excerpt": "…on Blatten 2030 au moyen du versement d’une subvention, sous la forme d’un mandat de prestations au sens de l’article 16a de la loi sur les subventions.",
+   "resolved_to": {
+    "sr": "616.1",
+    "title": "Loi fédérale du 5 octobre 1990 sur les aides financières et les indemnités (Loi sur les subventions, LSu)",
+    "eId": "art_16_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_16"
+   ],
+   "resolution_note": null,
+   "item": 305
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "620.310",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "articles 29 alinéa 4, 36 alinéa 4 et 37 alinéa 8 de la loi fédérale sur les banques et les caisses d'épargne",
+   "excerpt": "en exécution des articles 29 alinéa 4, 36 alinéa 4 et 37 alinéa 8 de la loi fédérale sur les banques et les caisses d'épargne du 8 novembre 1934;",
+   "resolved_to": {
+    "sr": "952.0",
+    "title": "Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB)",
+    "eId": "art_36/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_36"
+   ],
+   "resolution_note": null,
+   "item": 306
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "922.1",
+   "lang": "fr",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "article 8 alinéas 3 et 4 OChP:",
+   "excerpt": "* c) article 8 alinéas 3 et 4 OChP: lâcher d'animaux.",
+   "resolved_to": {
+    "sr": "922.01",
+    "title": "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)",
+    "eId": "art_8/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_8",
+    "art_8_a",
+    "art_8_b",
+    "art_8_c",
+    "art_8_d"
+   ],
+   "resolution_note": null,
+   "item": 307
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "152.04",
+   "lang": "fr",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "loi fédérale du 25 septembre 2020",
+   "excerpt": "* a) la loi fédérale du 25 septembre 2020 sur la protection des données (LPD) est applicable par analogie;",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 308
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "152.091",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "article 13 de la loi fédérale du 25 septembre 2020 sur la protection des données",
+   "excerpt": "* a) les outils ou prestations TIC au sens de l’article 13 de la loi fédérale du 25 septembre 2020 sur la protection des données (loi sur la protection des données, LPD) sont certifiés en matière de sécurité de l’information et des donnée…",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 309
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "155.21",
+   "lang": "fr",
+   "where": "Art. 36",
+   "context": "body",
+   "citation": "article 6, chiffre 1 CEDH",
+   "excerpt": "Les débats au sens de l’article 6, chiffre 1 CEDH sont publics sous réserve des motifs d’exclusion prévus par la convention.",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 310
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "114.22.16",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 4 ALCP",
+   "excerpt": "…n Etat partie à l'ALCP ou d'un Etat membre de l'AELE, ayant obtenu un droit de demeurer au sens de l'annexe I art. 4 ALCP ou de l'annexe K appendice 1 art. 4 de la Convention instituant l'AELE, paient un émolument de 65 francs au m…",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 311
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "B 6 05.01",
+   "lang": "fr",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "article 16, alinéa 1, de la loi fédérale sur la protection des données,",
+   "excerpt": "…bergée en Suisse ou dans un Etat offrant un niveau de protection adéquat pour les personnes physiques selon l’article 16, alinéa 1, de la loi fédérale sur la protection des données, du 25 septembre 2020;(12)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 312
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "C 1 19",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "RS 0.632.31",
+   "excerpt": "2 RS 0.632.31.",
+   "resolved_to": {
+    "sr": "0.632.31",
+    "title": "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 313
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "E 2 05.50",
+   "lang": "fr",
+   "where": "Art. 42",
+   "context": "body",
+   "citation": "RS 0.672.934.91",
+   "excerpt": "…positions en matière d’impôts sur le revenu et sur la fortune et de prévenir la fraude et l’évasion fiscales (RS 0.672.934.91), les avenants modifiant la convention et les accords bilatéraux y relatifs.(2)",
+   "resolved_to": {
+    "sr": "0.672.934.91",
+    "title": "Convention du 9 septembre 1966 entre la Suisse et la France en vue d'éliminer les doubles impositions en matière d'impôts sur le revenu et sur la fortune et de prévenir la fraude et l'évasion fiscale (avec prot. add.)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 314
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "I 3 16",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "1 La législation de la Confédération sur la protection des données (LPD, RS 235.1 et ordonnances d’exécution) s’applique par analogie à la protection des données.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 315
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "I 3 16",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "articles 27, 30 et 31 LPD",
+   "excerpt": "…nent une autorité indépendante de surveillance de la protection des données. Leurs tâches sont régies par les articles 27, 30 et 31 LPD applicables par analogie. Les autres dispositions de la section 5 de la LPD ne sont pas applicables.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 316
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "133.00.181219.4",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "articles 26 et 29 de la Convention de Vienne sur les relations diplomatiques",
+   "excerpt": "vu les articles 26 et 29 de la Convention de Vienne sur les relations diplomatiques du 18 avril 1961 (0.191.01)",
+   "resolved_to": {
+    "sr": "0.191.01",
+    "title": "Convention de Vienne du 18 avril 1961 sur les relations diplomatiques",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 317
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.11.1",
+   "lang": "fr",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "RS 0.142.112.681",
+   "excerpt": "…part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, RS 0.142.112.681",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 318
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.52",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "RS 0.104",
+   "excerpt": "Convention internationale du 21.12.1965 sur l’élimination de toutes les formes de discrimination raciale (RS 0.104)",
+   "resolved_to": {
+    "sr": "0.104",
+    "title": "Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 319
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "170.21.1",
+   "lang": "fr",
+   "where": "Art. 38",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 320
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "170.21.1",
+   "lang": "fr",
+   "where": "Art. 38",
+   "context": "body",
+   "citation": "RS 235.1",
+   "excerpt": "Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 321
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "400.94.3",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "RS 0.142.112.681",
+   "excerpt": "…part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (RS 0.142.112.681)",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 322
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "416.91",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "RS 0.142.112.681",
+   "excerpt": "…part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (RS 0.142.112.681)",
+   "resolved_to": {
+    "sr": "0.142.112.681",
+    "title": "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 323
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "416.91",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "RS 0.632.31",
+   "excerpt": "Convention du 04.01.1960 instituant l’Association européenne de Libre-Echange (RS 0.632.31)",
+   "resolved_to": {
+    "sr": "0.632.31",
+    "title": "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 324
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "725.91",
+   "lang": "fr",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "RS 0.193.414.54",
+   "excerpt": "Traité de conciliation et de règlement judiciaire du 20.09.1924 entre la Suisse et l'Italie (RS 0.193.414.54)",
+   "resolved_to": {
+    "sr": "0.193.414.54",
+    "title": "Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 325
+  }
+ ]
+}

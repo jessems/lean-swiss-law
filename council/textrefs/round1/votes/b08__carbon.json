@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b08",
+  "votes": [
+    {"item": 176, "vote": "real", "why": "Ingress explicitly cites the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 177, "vote": "real", "why": "Cites Art. 30 LSV (SR 814.41), repealed on 2026-04-01."},
+    {"item": 178, "vote": "real", "why": "Cites Art. 61-64 DZV (SR 910.13), repealed on 2026-01-01."},
+    {"item": 179, "vote": "real", "why": "Cites Art. 30 LSV (SR 814.41), repealed on 2026-04-01."},
+    {"item": 180, "vote": "real", "why": "Ingress explicitly cites the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 181, "vote": "real", "why": "Explicitly cites Art. 17 of the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 182, "vote": "real", "why": "Explicitly cites Art. 21 of the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 183, "vote": "real", "why": "Explicitly cites Art. 27 of the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 184, "vote": "real", "why": "Explicitly cites Art. 26 of the 24 June 2009 BMV (SR 412.103.1), repealed on 2026-03-01."},
+    {"item": 185, "vote": "real", "why": "Cites Art. 30 LSV (SR 814.41), repealed on 2026-04-01."},
+    {"item": 186, "vote": "real", "why": "Cites Art. 30 LSV (SR 814.41), repealed on 2026-04-01."},
+    {"item": 187, "vote": "real", "why": "Cites Art. 94 and 95 VRV (SR 741.11), with Art. 94 repealed on 2026-07-01."},
+    {"item": 188, "vote": "real", "why": "Title cites Art. 49 al. 2 of the 1874 Federal Constitution (SR 101), repealed on 2000-01-01."},
+    {"item": 189, "vote": "real", "why": "Preamble cites the 1978 LFPr (SR 412.10), repealed on 2004-01-01."},
+    {"item": 190, "vote": "real", "why": "Preamble cites the 2003 OFGS (SR 520.112), repealed on 2021-01-01."},
+    {"item": 191, "vote": "real", "why": "Preamble cites the 2011 OCSP (SR 120.4), repealed on 2024-01-01."},
+    {"item": 192, "vote": "real", "why": "Preamble cites the 1986 Osubst (SR 814.013), repealed on 2005-08-01."},
+    {"item": 193, "vote": "real", "why": "Preamble cites the 2005 OAbCV (SR 817.190), repealed on 2017-05-01."},
+    {"item": 194, "vote": "real", "why": "Preamble cites the 1982 LAP (SR 531), repealed on 2017-06-01."},
+    {"item": 195, "vote": "real", "why": "Cites Art. 15 al. 4 of the 1992 LPD (SR 235.1), repealed on 2023-09-01."},
+    {"item": 196, "vote": "real", "why": "Cites Art. 11 of the 1928 Tuberculosis Act (SR 818.102), repealed on 2016-01-01."},
+    {"item": 197, "vote": "real", "why": "Explicitly cites the 2001 OMSI (RS 120.2), repealed on 2010-01-01."},
+    {"item": 198, "vote": "artefact", "why": "LCH here is Vaud's cantonal Loi sur le contrôle des habitants (BLV 142.01), not federal SR 935.12."},
+    {"item": 199, "vote": "artefact", "why": "LCH here is Vaud's cantonal Loi sur le contrôle des habitants (BLV 142.01), not federal SR 935.12."},
+    {"item": 200, "vote": "artefact", "why": "Substring extracted from the title of a cited Vaud cantonal amending act (RSVM 817.01), not a federal reference."}
+  ]
+}

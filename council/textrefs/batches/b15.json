@@ -1,0 +1,505 @@
+{
+ "batch": "b15",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "439.27",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Grossratsbeschluss vom 7. Juni 2000",
+   "how_found": "title",
+   "excerpt": "… e Konkordat über universitäre Koordination vom 9. Dezember 1999 wird auf den 31. Dezember 2018 gekündigt. Der Grossratsbeschluss vom 7. Juni 2000 betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. …",
+   "resolved_to": {
+    "number": "439.25",
+    "official_title": "Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-12-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 351
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "439.27",
+   "lang": "de",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "BSG 439.26",
+   "how_found": "number",
+   "excerpt": "… sammenarbeitsvereinbarung) wird auf den 31. Dezember 2018 aus der Bernischen Systematischen Gesetzessammlung (BSG 439.26) entfernt. …",
+   "resolved_to": {
+    "number": "439.26",
+    "official_title": "Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich (Zusammenarbeitsvereinbarung)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-12-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 352
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "860.22",
+   "lang": "de",
+   "where": "Art. 133",
+   "context": "body",
+   "citation": "Verordnung vom 8. Mai 2013",
+   "how_found": "title",
+   "excerpt": "… Gestützt auf die Verordnung vom 8. Mai 2013 über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV) erlassene Verfügungen betreffend pä …",
+   "resolved_to": {
+    "number": "432.281",
+    "official_title": "Verordnung über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 353
+  },
+  {
+   "check": "cantonal",
+   "canton": "BL",
+   "act": "601.116",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Dienstordnung vom 21. November 1995",
+   "how_found": "title",
+   "excerpt": "… Die Bildungs-, Kultur- und Sportdirektion, gestützt auf § 5 Absatz 5 der Dienstordnung vom 21. November 1995 des Amts für Kultur beschliesst: …",
+   "resolved_to": {
+    "number": "146.71",
+    "official_title": "Dienstordnung des Amts für Kultur (Do AfK)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 354
+  },
+  {
+   "check": "cantonal",
+   "canton": "BL",
+   "act": "930",
+   "lang": "de",
+   "where": "§ 17",
+   "context": "body",
+   "citation": "Verordnung vom 2. Juni 2009",
+   "how_found": "title",
+   "excerpt": "… Das Controlling richtet sich nach der Verordnung vom 2. Juni 2009 über das Controlling der Beteiligungen. …",
+   "resolved_to": {
+    "number": "314.51",
+    "official_title": "Richtlinie zu den Beteiligungen (Public Corporate Governance)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 355
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "300.315",
+   "lang": "de",
+   "where": "§ 8",
+   "context": "body",
+   "citation": "Vereinbarung ersetzt den bisherigen Vertrag betreffend die partnerschaftliche Führung des Krebsregisters beider Basel vom 17. Dezember 1991",
+   "how_found": "title",
+   "excerpt": "… Diese Vereinbarung ersetzt den bisherigen Vertrag betreffend die partnerschaftliche Führung des Krebsregisters beider Basel vom 17. Dezember 1991. …",
+   "resolved_to": {
+    "number": "446.729",
+    "official_title": "Reglement für die Diplomprüfungen an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2009-08-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 356
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "de",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "SGF 818.11",
+   "how_found": "number",
+   "excerpt": "… ehungsbeschluss vom 4. Juni 1973 zum Bundesgesetz vom 21. März 1969 über den Verkehr mit Giften (Giftgesetz) (SGF 818.11); …",
+   "resolved_to": {
+    "number": "818.11",
+    "official_title": "Arrêté d’exécution de la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur les toxiques)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 357
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "de",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "SGF 821.41.24",
+   "how_found": "number",
+   "excerpt": "… * 12) Verordnung vom 29. Juni 2004 über die Hygiene in öffentlichen Schwimm- und Strandbädern (SGF 821.41.24); …",
+   "resolved_to": {
+    "number": "821.41.24",
+    "official_title": "Ordonnance concernant l'hygiène des piscines et des plages de baignade publiques"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2019-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 358
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "de",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "Vollziehungsbeschluss vom 4. Juni 1973",
+   "how_found": "title",
+   "excerpt": "… * 6) Vollziehungsbeschluss vom 4. Juni 1973 zum Bundesgesetz vom 21. März 1969 über den Verkehr mit Giften (Giftgesetz) (SGF 818.11); …",
+   "resolved_to": {
+    "number": "818.11",
+    "official_title": "Arrêté d’exécution de la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur les toxiques)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 359
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "de",
+   "where": "Art. 30",
+   "context": "body",
+   "citation": "SGF 903.1",
+   "how_found": "number",
+   "excerpt": "… * 2) Gesetz vom 9. Februar 2012 über die wirtschaftliche Landesversorgung (SGF 903.1) …",
+   "resolved_to": {
+    "number": "903.1",
+    "official_title": "Loi sur l'approvisionnement économique du pays"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 360
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "841.1.63",
+   "lang": "de",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "Beschluss vom 13. Dezember 1982",
+   "how_found": "title",
+   "excerpt": "… Die Berechnung des Beitrages jeder Gemeinde erfolgt gemäss dem Beschluss vom 13. Dezember 1982 betreffend die Beteiligung der Gemeinden an den finanziellen Lasten der Alters-, Hinterlassenen- und Invalide …",
+   "resolved_to": {
+    "number": "841.1.62",
+    "official_title": "Arrêté fixant la répartition entre les communes des charges financières de l’AVS, de l’AI et des allocations familiales fédérales dans l’agriculture"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2008-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 361
+  },
+  {
+   "check": "cantonal",
+   "canton": "LU",
+   "act": "170",
+   "lang": "de",
+   "where": "§ 75",
+   "context": "body",
+   "citation": "Korporationsreglement nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des Gesetzes über die Korporationsgemeinden vom 9. Oktober 1962",
+   "how_found": "title",
+   "excerpt": "… Solange und soweit die Korporationen ihr Korporationsreglement nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des Gesetzes über die Korporationsgemeinden vom 9. Oktober 1962. Die Bestimmungen über das Bürgerrecht und die Veränderungen im Korporationsbestand treten sofort in Kraft. …",
+   "resolved_to": {
+    "number": "177",
+    "official_title": "Gesetz über die Korporationsgemeinden"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 362
+  },
+  {
+   "check": "cantonal",
+   "canton": "LU",
+   "act": "29",
+   "lang": "de",
+   "where": "§ 14",
+   "context": "body",
+   "citation": "Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998",
+   "how_found": "title",
+   "excerpt": "… Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998 vergeben. …",
+   "resolved_to": {
+    "number": "733",
+    "official_title": "Gesetz über die öffentlichen Beschaffungen (öBG)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 363
+  },
+  {
+   "check": "cantonal",
+   "canton": "LU",
+   "act": "687",
+   "lang": "de",
+   "where": "§ 12",
+   "context": "body",
+   "citation": "Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983",
+   "how_found": "title",
+   "excerpt": "… * c) Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983. …",
+   "resolved_to": {
+    "number": "686",
+    "official_title": "Verordnung über die Gebühren im Schatzungswesen"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 364
+  },
+  {
+   "check": "cantonal",
+   "canton": "LU",
+   "act": "946",
+   "lang": "de",
+   "where": "§ 28",
+   "context": "body",
+   "citation": "Verordnung zum Schutze des Eigentals vom 12. Oktober 1967",
+   "how_found": "title",
+   "excerpt": "… * c) Verordnung zum Schutze des Eigentals vom 12. Oktober 1967, …",
+   "resolved_to": {
+    "number": "714",
+    "official_title": "Verordnung zum Schutze des Eigentals"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-10-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 365
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "414.215",
+   "lang": "de",
+   "where": "Art. 30",
+   "context": "body",
+   "citation": "MAR",
+   "how_found": "abbreviation",
+   "excerpt": "… Das Maturitätszeugnis wird nach den Vorschriften von Art. 27 MAR ausgestellt. * …",
+   "resolved_to": {
+    "number": "414.111",
+    "official_title": "Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-06-09",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 366
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "510.7",
+   "lang": "de",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen des Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969 finden Anwendung. …",
+   "resolved_to": {
+    "number": "240.4",
+    "official_title": "Konkordat über die Schiedsgerichtsbarkeit"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2010-12-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 367
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "140.3",
+   "lang": "de",
+   "where": "Art. 31",
+   "context": "body",
+   "citation": "Gesetz über die Gesetzessammlung und das Amtsblatt vom 21. Dezember 1953",
+   "how_found": "title",
+   "excerpt": "… Die Gesetzessammlung nach dem Gesetz über die Gesetzessammlung und das Amtsblatt vom 21. Dezember 1953, mit Stand bei Vollzugsbeginn dieses Erlasses, wird als Gesetzessammlung nach Art. 9 ff. dieses Erlasses weit …",
+   "resolved_to": {
+    "number": "0.1",
+    "official_title": "Gesetz über die Gesetzessammlung und das Amtsblatt (GGA)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2019-06-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 368
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "230.328",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999",
+   "how_found": "title",
+   "excerpt": "… * 5) Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999; …",
+   "resolved_to": {
+    "number": "230.324",
+    "official_title": "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 369
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "230.334",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999",
+   "how_found": "title",
+   "excerpt": "… gestützt auf Art. 6 Abs. 6 des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999, …",
+   "resolved_to": {
+    "number": "230.324",
+    "official_title": "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 370
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "871.1",
+   "lang": "de",
+   "where": "Art. 49",
+   "context": "body",
+   "citation": "Verordnung über Beiträge aus dem Feuerschutzfonds vom 21. November 2006",
+   "how_found": "title",
+   "excerpt": "… bekämpfung nach Art. 53 Abs. 2 Bst. c des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960 und der Verordnung über Beiträge aus dem Feuerschutzfonds vom 21. November 2006 werden nach Vollzugsbeginn dieses Erlasses weiterhin nach bisherigem Recht ausgerichtet, wenn das für die Bes …",
+   "resolved_to": {
+    "number": "872.3",
+    "official_title": "Verordnung über Beiträge aus dem Feuerschutzfonds"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 371
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "871.1",
+   "lang": "de",
+   "where": "Art. 50",
+   "context": "body",
+   "citation": "Verordnung über Beiträge aus dem Feuerschutzfonds vom 21. November 2006",
+   "how_found": "title",
+   "excerpt": "… s nach Art. 49 dieses Erlasses werden nach Vollzugsbeginn dieses Erlasses weiterhin nach den Bestimmungen der Verordnung über Beiträge aus dem Feuerschutzfonds vom 21. November 2006 ausgerichtet, wenn: …",
+   "resolved_to": {
+    "number": "872.3",
+    "official_title": "Verordnung über Beiträge aus dem Feuerschutzfonds"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 372
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "126.581",
+   "lang": "de",
+   "where": "§ 23",
+   "context": "body",
+   "citation": "Teilliquidationsreglementes der Kantonalen Pensionskasse Solothurn vom 19. März 2007",
+   "how_found": "title",
+   "excerpt": "… sfinanzierung des Fehlbetrages zu leisten, der dem erforderlichen Einkauf gemäss § 8 Absatz 2 Buchstabe b des Teilliquidationsreglementes der Kantonalen Pensionskasse Solothurn vom 19. März 2007 bei einer Auflösung des Anschlussvertrages per 31. Dezember 2014 entspricht. Dabei wird auf die Bilanz gemäss …",
+   "resolved_to": {
+    "number": "126.582.3",
+    "official_title": "Teilliquidationsreglement der Kantonalen Pensionskasse Solothurn"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-12-14",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 373
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "126.583",
+   "lang": "de",
+   "where": "§ 10",
+   "context": "body",
+   "citation": "Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für die Mitglieder des Regierungsrates vom 4. Juli 1990",
+   "how_found": "title",
+   "excerpt": "… maligen Regierungsräte mit Ruhegehaltsbezügen und der bekannten und unbekannten Rentner, welche auf Basis der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für die Mitglieder des Regierungsrates vom 4. Juli 1990 (Ruhegehaltsordnung des Regierungsrates) Anspruch auf eine Rente haben, und Versicherung der Vorgenannten bet …",
+   "resolved_to": {
+    "number": "126.581.1",
+    "official_title": "Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für die Mitglieder des Regierungsrates"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2016-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 374
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "413.111",
+   "lang": "de",
+   "where": "§ 118",
+   "context": "body",
+   "citation": "Verordnung über die Anerkennung von Lehrdiplomen vom 4. Juli 2000",
+   "how_found": "title",
+   "excerpt": "… c) Lehrpersonen, deren Lehrberechtigung nach altem Recht als gleichwertig anerkannt worden ist (also nach der Verordnung über die Anerkennung von Lehrdiplomen vom 4. Juli 2000). …",
+   "resolved_to": {
+    "number": "411.256",
+    "official_title": "Verordnung über die Anerkennung von Lehrdiplomen"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-08-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 375
+  }
+ ]
+}

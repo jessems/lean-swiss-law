@@ -1,0 +1,23 @@
+{
+ "langs": {
+  "de": {
+   "acts": 1784,
+   "dates": 144790,
+   "entries": 143106,
+   "invalid_body": 1
+  },
+  "fr": {
+   "acts": 1784,
+   "dates": 145997,
+   "entries": 144369,
+   "invalid_body": 1
+  },
+  "it": {
+   "acts": 1784,
+   "dates": 145797,
+   "entries": 144048,
+   "invalid_body": 1
+  }
+ },
+ "theorems": 5352
+}

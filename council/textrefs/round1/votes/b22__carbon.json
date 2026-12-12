@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b22",
+  "votes": [
+    {
+      "item": 526,
+      "vote": "real",
+      "why": "Cites Bern's 2006 socio-pedagogical institutions ordinance (BSG 862.61), repealed on 2022-05-01."
+    },
+    {
+      "item": 527,
+      "vote": "legit",
+      "why": "Abrogation clause (Art. 226 OP) repealing Bern's 2006 starting-salary ordinance (BSG 153.011.3)."
+    },
+    {
+      "item": 528,
+      "vote": "real",
+      "why": "Fine schedule cites Art. 20 of Bern's 1995 gaming machine ordinance (BSG 935.551), repealed on 2021-01-01."
+    },
+    {
+      "item": 529,
+      "vote": "legit",
+      "why": "Deliberately cites the 2012 parish circumscription decree as a fixed historical snapshot ('état au 31 décembre 20..')."
+    },
+    {
+      "item": 530,
+      "vote": "legit",
+      "why": "Transitional saving clause ('continuent de s'appliquer') keeping specified articles of the repealed 2005 OPIS applicable."
+    },
+    {
+      "item": 531,
+      "vote": "legit",
+      "why": "Transitional provision maintaining the validity of decisions issued under the repealed 2013 special pedagogy ordinance."
+    },
+    {
+      "item": 532,
+      "vote": "real",
+      "why": "Cites Fribourg's 1967 Roads Act (RSF 741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 533,
+      "vote": "legit",
+      "why": "Preamble recital (history note) describing the prior 2017 subsidized-functions classification ordinance (122.72.821) superseded in 2021."
+    },
+    {
+      "item": 534,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 1993 State Archives Regulation (RSF 481.1.11), repealed on 2019-07-01."
+    },
+    {
+      "item": 535,
+      "vote": "artefact",
+      "why": "Cites 10 July 1987 commercial diploma regulation, wrongly resolved to same-date Vanil-Noir nature reserve regulation."
+    },
+    {
+      "item": 536,
+      "vote": "artefact",
+      "why": "Cites 10 July 1987 baccalaureate exam regulation, wrongly resolved to same-date Vanil-Noir nature reserve regulation."
+    },
+    {
+      "item": 537,
+      "vote": "artefact",
+      "why": "Cites 10 July 1987 baccalaureate exam regulation, wrongly resolved to same-date Vanil-Noir nature reserve regulation."
+    },
+    {
+      "item": 538,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 1989 general-culture diploma/certificate regulation (RSF 412.4.22), repealed on 2025-08-01."
+    },
+    {
+      "item": 539,
+      "vote": "artefact",
+      "why": "Cites the in-force 2006 Fribourg Hospital Network Act (LRHF, RSF 822.0.1), wrongly resolved to repealed ordinance 822.0.13."
+    },
+    {
+      "item": 540,
+      "vote": "real",
+      "why": "Cites RSF 818.11 implementing the former Poisons Act, repealed on 2018-01-01."
+    },
+    {
+      "item": 541,
+      "vote": "real",
+      "why": "Cites Fribourg's 2012 National Economic Supply Act (RSF 903.1), repealed on 2025-07-01."
+    },
+    {
+      "item": 542,
+      "vote": "real",
+      "why": "Decree title cites Art. 66 of Fribourg's 1967 Roads Act (RSF 741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 543,
+      "vote": "real",
+      "why": "Cites Fribourg's 1967 Roads Act (RSF 741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 544,
+      "vote": "real",
+      "why": "Cites Arts. 72c-72d of Fribourg's 1967 Roads Act (LR, RSF 741.1), repealed on 2023-01-01."
+    },
+    {
+      "item": 545,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 1998 emergency call center 144 act (RSF 821.0.4), repealed on 2016-01-01."
+    },
+    {
+      "item": 546,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2006 home care regulation (RASD, RSF 823.11), repealed on 2018-01-01."
+    },
+    {
+      "item": 547,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 2003 Lottery Tax Fund Ordinance (RSF 958.15), repealed on 2021-01-01."
+    },
+    {
+      "item": 548,
+      "vote": "real",
+      "why": "Ingress cites Fribourg's 1954 agricultural family allowances decree (RSF 836.52), repealed on 2008-01-01."
+    },
+    {
+      "item": 549,
+      "vote": "real",
+      "why": "Cites Art. 22 of Fribourg's 2003 Official Cadastral Surveying Act (RSF 214.6.1), repealed on 2024-03-01."
+    },
+    {
+      "item": 550,
+      "vote": "real",
+      "why": "Ingress cites Valais's 2005 HEP staff regulation (SGS 419.103), repealed on 2021-01-01."
+    }
+  ]
+}

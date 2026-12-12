@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b15",
+  "votes": [
+    {
+      "item": 351,
+      "vote": "legit",
+      "why": "Provision explicitly orders removing the 2000 accession decree (BSG 439.25) from the BSG on 2018-12-31."
+    },
+    {
+      "item": 352,
+      "vote": "legit",
+      "why": "Provision explicitly orders removing BSG 439.26 from the systematic collection on 2018-12-31."
+    },
+    {
+      "item": 353,
+      "vote": "legit",
+      "why": "Transitional provision governing decisions previously issued under the repealed 2013 special pedagogy ordinance."
+    },
+    {
+      "item": 354,
+      "vote": "real",
+      "why": "Preamble still cites the 1995 Office of Culture service regulation (146.71), repealed on 2022-01-01."
+    },
+    {
+      "item": 355,
+      "vote": "artefact",
+      "why": "Text cites an ordinance on participation controlling, but program resolved by date to a PCG guideline (314.51)."
+    },
+    {
+      "item": 356,
+      "vote": "artefact",
+      "why": "Text cites 1991 Basel cancer registry contract; program matched same-date University of Basel exam regulation."
+    },
+    {
+      "item": 357,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites SGF 818.11 (poisons execution decree), repealed on 2018-01-01."
+    },
+    {
+      "item": 358,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites SGF 821.41.24 (swimming pool hygiene ordinance), repealed on 2019-01-01."
+    },
+    {
+      "item": 359,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites the 1973 poisons execution decree (818.11), repealed on 2018-01-01."
+    },
+    {
+      "item": 360,
+      "vote": "real",
+      "why": "Cross-reference schedule still cites SGF 903.1 (2012 economic supply act), repealed on 2025-07-01."
+    },
+    {
+      "item": 361,
+      "vote": "real",
+      "why": "Cites 1982 municipal contribution decree (841.1.62), which was repealed on 2008-01-01."
+    },
+    {
+      "item": 362,
+      "vote": "legit",
+      "why": "Transitional rule keeping the repealed 1962 Corporations Act applicable until corporations adapt their regulations."
+    },
+    {
+      "item": 363,
+      "vote": "real",
+      "why": "Cites 1998 public procurement act (733), repealed on 2023-01-01."
+    },
+    {
+      "item": 364,
+      "vote": "legit",
+      "why": "Repeal list in the replacement valuation fees ordinance repealing the 1983 valuation fees ordinance (686)."
+    },
+    {
+      "item": 365,
+      "vote": "legit",
+      "why": "Repeal list entry repealing the 1967 Eigental protection ordinance (714)."
+    },
+    {
+      "item": 366,
+      "vote": "artefact",
+      "why": "Amended text cites Art. 27 of the new in-force MAR; program resolved undated MAR to repealed 1995 MAR."
+    },
+    {
+      "item": 367,
+      "vote": "real",
+      "why": "Cites 1969 Arbitration Concordat (240.4), repealed at the end of 2010."
+    },
+    {
+      "item": 368,
+      "vote": "legit",
+      "why": "Transitional rule continuing the systematic collection established under the repealed 1953 publication act."
+    },
+    {
+      "item": 369,
+      "vote": "real",
+      "why": "Cites 1999 EDK Sekundarstufe I diploma recognition regulation (230.324), repealed on 2020-01-01."
+    },
+    {
+      "item": 370,
+      "vote": "real",
+      "why": "Preamble still cites 1999 EDK diploma recognition regulation (230.324), repealed on 2020-01-01."
+    },
+    {
+      "item": 371,
+      "vote": "legit",
+      "why": "Transitional rule continuing payments under the former 2006 fire protection fund ordinance ('nach bisherigem Recht')."
+    },
+    {
+      "item": 372,
+      "vote": "legit",
+      "why": "Transitional rule continuing payments under the repealed 2006 fire protection fund ordinance."
+    },
+    {
+      "item": 373,
+      "vote": "legit",
+      "why": "Transitional financing rule referencing calculation under the 2007 partial liquidation regulation as of 31.12.2014."
+    },
+    {
+      "item": 374,
+      "vote": "legit",
+      "why": "Grandfathering rule for pensioners entitled to pensions based on the repealed 1990 executive pension ordinance."
+    },
+    {
+      "item": 375,
+      "vote": "legit",
+      "why": "Transitional rule explicitly grandfathering teachers recognized under former law ('nach altem Recht', 2000 ordinance)."
+    }
+  ]
+}

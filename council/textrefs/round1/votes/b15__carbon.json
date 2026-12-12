@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b15",
+  "votes": [
+    {"item": 351, "vote": "real", "why": "Explicitly cites the 2005 OPer-D (RS 814.812.31), repealed on 2026-01-01."},
+    {"item": 352, "vote": "real", "why": "Explicitly cites the 2005 OPer-P (RS 814.812.32), repealed on 2026-01-01."},
+    {"item": 353, "vote": "real", "why": "Explicitly cites the 2005 OPer-P (RS 814.812.32), repealed on 2026-01-01."},
+    {"item": 354, "vote": "real", "why": "Explicitly cites the 2005 OPer-Fu (RS 814.812.33), repealed on 2026-01-01."},
+    {"item": 355, "vote": "real", "why": "Explicitly cites the 2005 OPer-Fu (RS 814.812.33), repealed on 2026-01-01."},
+    {"item": 356, "vote": "real", "why": "Explicitly cites the 2005 OPer-AH (RS 814.812.34), repealed on 2026-01-01."},
+    {"item": 357, "vote": "real", "why": "Explicitly cites the 2005 OPer-AH (RS 814.812.34), repealed on 2026-01-01."},
+    {"item": 358, "vote": "real", "why": "Explicitly cites the 2005 OPer-S (RS 814.812.35), repealed on 2026-01-01."},
+    {"item": 359, "vote": "real", "why": "Explicitly cites the 2005 OPer-S (RS 814.812.35), repealed on 2026-01-01."},
+    {"item": 360, "vote": "real", "why": "Explicitly cites the 2005 OPer-Fo (RS 814.812.36), repealed on 2026-01-01."},
+    {"item": 361, "vote": "real", "why": "Explicitly cites the 2005 OPer-Fo (RS 814.812.36), repealed on 2026-01-01."},
+    {"item": 362, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 363, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 364, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 365, "vote": "artefact", "why": "Undated OMPr refers to the in-force 2025 OMPr (SR 412.103.1); program resolved to repealed 2009 OMPr."},
+    {"item": 366, "vote": "artefact", "why": "Cites federal ODP (SR 161.11); program matched bare word 'ordinanza' to SR 781.01 (1970 OLO-PTT)."},
+    {"item": 367, "vote": "artefact", "why": "Cites federal ODP (SR 161.11); program matched bare word 'ordinanza' to SR 781.01 (1970 OLO-PTT)."},
+    {"item": 368, "vote": "artefact", "why": "Cites cantonal pregnancy-counseling ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 369, "vote": "artefact", "why": "Cites cantonal pregnancy-counseling ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 370, "vote": "artefact", "why": "Cites federal OLL 1 (SR 822.111); program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 371, "vote": "artefact", "why": "Cites Graubünden's cantonal personnel ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 372, "vote": "artefact", "why": "Cites Graubünden's cantonal justice supervision ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 373, "vote": "artefact", "why": "Cites Graubünden's cantonal financial management ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 374, "vote": "artefact", "why": "Cites Graubünden's cantonal auxiliary staff ordinance; program matched bare word 'ordinanza' to SR 781.01."},
+    {"item": 375, "vote": "artefact", "why": "Cites Graubünden's cantonal criminal execution ordinance; program matched bare word 'ordinanza' to SR 781.01."}
+  ]
+}

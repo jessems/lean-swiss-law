@@ -26,6 +26,8 @@ LAYERS = {
     "cantons": ("ChLawCantons", "ChLaw.Cantons.All", "Cantonal: cross-language comparison"),
     "consistency": ("ChLawConsistency", "ChLaw.Consistency.All", "Cantonal: numbering consistency"),
     "fedcons": ("ChLawFedConsistency", "ChLaw.FedConsistency.All", "Federal: numbering consistency and duplicate designations"),
+    "dates": ("ChLawDates", "ChLaw.Dates.All", "Impossible calendar dates (cantonal and federal)"),
+    "refs": ("ChLawRefs", "ChLaw.Refs.All", "Cantonal references (federal and same-canton targets)"),
 }
 COMMON = ["lakefile.toml", "lean-toolchain", "lake-manifest.json", ".github/workflows/verify.yml",
           "tools/ci_verify.py", "tools/ci_build_layer.sh"]
@@ -86,12 +88,13 @@ def stats(layer):
         shared.update(layer_files(o))
     own = [f for f in layer_files(layer) if f not in shared]
     th = {f: len(THEOREM.findall((ROOT / f).read_text(encoding="utf-8"))) for f in own}
-    gen = sum(n for f, n in th.items() if "/C/" in f or f == "ChLaw/Index.lean")
+    gen = sum(n for f, n in th.items()
+              if "/C/" in f or f.startswith("ChLaw/Refs/Cantons/") or f == "ChLaw/Index.lean")
     return {"modules": len(own), "generated_theorems": gen, "theorems": sum(th.values())}
 
 
-# layers whose modules a layer imports (the cantonal layer reuses the federal kernel files)
-BUILDS_ON = {"cantons": ["federal"], "fedcons": ["federal", "consistency"]}
+# layers whose modules a layer imports (the cantonal and refs layers reuse federal kernel/data files)
+BUILDS_ON = {"cantons": ["federal"], "fedcons": ["federal", "consistency"], "refs": ["federal"]}
 
 
 def cmd_summary(d):

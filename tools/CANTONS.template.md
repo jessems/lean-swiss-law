@@ -75,6 +75,42 @@ The precision below is for the cantons read from the rendering; "same in the off
 
 Tools: `tools/consistency_pilot.py` (pilot and artefact filters), `tools/consistency_build.py` (sequences, findings, Lean modules), `tools/check_consistency.py` (guard), `tools/consistency_precision.py` (portal sample, fixed seed), `tools/build_site_consistency.py` (map data).
 
+## Text checks: impossible dates, references to federal acts, references to acts of the same canton
+
+Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same {{tc.act_versions}} act versions as the numbering check, read from the same sources and caches (`tools/cantonal_text.py`: body text and footnotes / editorial notes kept apart). Findings are facts about the text as rendered by the named source; only findings confirmed on, or read from, the official portal are facts about the official text. Precision of the reference checks was judged by AI language models ({{derived.seats}}), not by lawyers.
+
+### Official status of the citing acts
+
+`tools/cantonal_status.py`: for {{derived.st_lexwork}} LexWork cantons the portal's own act index with repealed acts shown (`/api/<lang>/texts_of_law/lightweight_index?show_abrogated=true`, one request per canton) and the record of each repealed act (`abrogated_dates_str`: the date the repeal takes effect); for GE, VD and TI the official page or index already cached (acts in force only, no dates). GET only, robots.txt read and obeyed per host, at most 1 request per second per host, every response cached in `.cache/official/`. Of {{derived.st_compared}} acts present in both sources, the rendering's flag disagrees with the official status for {{derived.st_disagree_inforce}} acts (rendering: in force; official: repealed) and {{derived.st_disagree_repealed}} acts (rendering: repealed; official: in force). {{derived.st_checked_not_in_force}} of the checked act versions are not officially in force: their findings form their own class.
+
+{{> status_table}}
+
+### Check 1: impossible calendar dates
+
+{{tc.dates.total.dates}} dates with a month name read in the cantonal acts; **{{tc.dates.impossible}}** impossible (kernel: `ChLaw/Dates/Basic.lean`, `validDate_iff`, `invalid_spec`; {{tc.lean.dates}} theorems including the federal acts); every one was checked on the official portal: {{tc.dates.portal_same}} of {{tc.dates.portal_judged}} same in the official text. Recall smoke test: the two impossible dates reported by a comparable project (BS 561.121 § 10 "31. Juni", GL IV G/5/10 Art. 9 "31. September") are both found. Federal corpus (separate, never added): {{tc.dates.federal.impossible}} impossible dates, all in SR 817.023.41 (one transitional provision, three languages).
+
+{{> dates_items}}
+
+### Check 2: references to federal acts
+
+{{derived.fr_refs}} references, {{derived.fr_resolved}} resolved, {{derived.fr_unresolved}} unresolved. {{> fedrefs_age}}.
+
+{{> fedrefs_table}}
+
+{{> fedrefs_precision}}
+
+### Check 3: references to acts of the same canton
+
+{{derived.cr_refs}} references in {{derived.cr_cantons}} cantons, {{derived.cr_resolved}} resolved, {{derived.cr_unresolved}} unresolved. {{> canrefs_age}}.
+
+{{> canrefs_table}}
+
+{{> canrefs_precision}}
+
+The tables give the second council round; the first round, on earlier resolver rules, is kept in `council/textrefs/round1/` (its systematic artefacts and the rule changes they led to are in CORRECTIONS.md).
+
+Tools: `tools/cantonal_text.py`, `tools/cantonal_status.py`, `tools/fedlex_meta.py` (titles, short titles and repeal dates of every federal act, cached SPARQL; the federal index files are untouched), `tools/cantonal_dates.py`, `tools/cantonal_fedrefs.py`, `tools/cantonal_canrefs.py`, `tools/council_textrefs.py` (sample, tally; prompt and votes in `council/textrefs/`), `tools/counts_textchecks.py`, `tools/build_site_textchecks.py`, `tools/mutation_test_textchecks.py`.
+
 ## Five findings (each read by the orchestrating model against both renderings and the portal; not checked by a lawyer)
 
 1. **BE 945.1-1 (Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse), Art. 12 para. 3**: **confirmed on the official portal.** The German text has a paragraph number 3 with no text; its paragraph 1 holds two sentences that the French text splits into paragraphs 1 and 2, so the French paragraph 3 ("La dénonciation devient effective …") is the German paragraph 2. Kept apart (the article sits under "7 Schlussbestimmungen", context transitional/final), so it is not in the headline. https://www.belex.sites.be.ch/app/de/texts_of_law/945.1-1 · https://www.belex.sites.be.ch/app/fr/texts_of_law/945.1-1
@@ -103,7 +139,10 @@ See `results/cantons/generator_stats.json` and the build logs (`logs/build-canto
 - Romansh is not kernel-checked (the primary has none). The Romansh comparison is a Python report on one rendering (swisslaw-git; **{{romansh.acts_with_differences}}** of **{{romansh.acts_considered}}** structured acts with a difference involving Romansh, unverified). On the official portal, the Romansh structure of **{{prm.summary.with_structured_text}}** Graubünden acts (the recall sample) was compared with German and Italian: **{{prm.summary.official_rm_diffs}}** differences.
 - PDF-derived acts were not checked against the official PDFs (the portal has no structured text for them).
 - Annex documents and old amendment tables are not read by the primary parser; unnumbered paragraphs and headings are not nodes.
-- In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force.
+- In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force. For the text checks the official status was read instead (see above); for NE, ZH, JU and SZ no official status was read.
+- Text checks, residual resolver errors seen by the second council round and not fixed (a third round would be needed): abbreviations of cantonal or intercantonal acts that are also federal short titles and are not in any title line read here ("IKV" for the intercantonal diploma agreement read as the federal Instruktionskorps ordinance; Bern's "LFP", Vaud's "LCH"); an unqualified "Beamtengesetz" in a cantonal act read as the federal one; an ingress detected only when the segment starts with "gestützt auf" / "vu" / "visto"; removal and transitional clauses phrased in other words ("wird aus der Gesetzessammlung entfernt"). German `act_repealed` fell from 93 % (round 1, old rules) to 70 % (round 2): the second sample drew more of these cases after the round-1 artefacts were removed.
+- Council seats: Gemini 4 Carbon was run through the orchestrator (the Gemini CLI on this machine has no credentials); Claude Sonnet 5.5 ran batch 1 of round 1 by CLI and the rest through the orchestrator after the CLI reached its usage limit; Grok 4.7 Build Fast by CLI. The Sonnet seat reported that, where the batch material was thin, it relied on its own knowledge of Swiss law.
+- Text checks: numeric dates ("31.06.2004") are not read; cantonal-to-cantonal references to other cantons are out of scope; references to cantonal acts are checked at act level only (not the cited article); Geneva, Vaud, Ticino and Neuchâtel are not checkable for references to their own acts (no official list of repealed acts with dates was read).
 - No per-directorate data: the primary source has no responsible directorate per act.
 - No portal-confirmation sample of the headline: the headline is empty in all four cantons. Instead every structured-act finding was checked on the portal, plus a random recall sample of acts per canton.
 - Scope was not cut: all four cantons, the Romansh side report and the EN/DE/FR/IT UI strings were done.

@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b05",
+  "votes": [
+    {"item": 101, "vote": "real", "why": "Cites ILO Convention No. 98 (SR 0.822.719.9), treaty in force outside the read corpus."},
+    {"item": 102, "vote": "real", "why": "Cites ILO Convention No. 105 (SR 0.822.720.5), treaty in force outside the read corpus."},
+    {"item": 103, "vote": "real", "why": "Cites Rotterdam Convention (SR 0.916.21), treaty in force outside the read corpus."},
+    {"item": 104, "vote": "real", "why": "Cites Art. 27, 30 and 31 DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 105, "vote": "real", "why": "Cites Art. 5 FZA (SR 0.142.112.681), treaty in force outside the read corpus."},
+    {"item": 106, "vote": "real", "why": "Cites Art. 40 Abs. 1 HKsÜ (SR 0.211.231.011), treaty in force outside the read corpus."},
+    {"item": 107, "vote": "real", "why": "Cites federal DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 108, "vote": "real", "why": "Cites 1852 railway treaty with Baden (SR 0.742.140.313.61), treaty outside the read corpus."},
+    {"item": 109, "vote": "real", "why": "Cites Art. 8 Datenschutzverordnung (SR 235.11), in force and outside the read corpus."},
+    {"item": 110, "vote": "real", "why": "Cites federal DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 111, "vote": "real", "why": "Cites Art. 6 Ziff. 1 EMRK (SR 0.101), treaty in force outside the read corpus."},
+    {"item": 112, "vote": "real", "why": "Cites Art. 41 DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 113, "vote": "real", "why": "Cites Biodiversity Convention (SR 0.451.43), treaty in force outside the read corpus."},
+    {"item": 114, "vote": "real", "why": "Cites CITES Convention (SR 0.453), treaty in force outside the read corpus."},
+    {"item": 115, "vote": "real", "why": "Cites ILO Convention No. 105 (SR 0.822.720.5), treaty in force outside the read corpus."},
+    {"item": 116, "vote": "real", "why": "Cites ILO Convention No. 111 (SR 0.822.721.1), treaty in force outside the read corpus."},
+    {"item": 117, "vote": "real", "why": "Cites ILO Convention No. 138 (SR 0.822.723.8), treaty in force outside the read corpus."},
+    {"item": 118, "vote": "real", "why": "Cites federal DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 119, "vote": "real", "why": "Cites federal DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 120, "vote": "real", "why": "Cites Art. 16 DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 121, "vote": "real", "why": "Cites LRTAP Convention (SR 0.814.32), treaty in force outside the read corpus."},
+    {"item": 122, "vote": "real", "why": "Cites ILO Convention No. 29 (SR 0.822.713.9), treaty in force outside the read corpus."},
+    {"item": 123, "vote": "real", "why": "Cites ILO Convention No. 98 (SR 0.822.719.9), treaty in force outside the read corpus."},
+    {"item": 124, "vote": "real", "why": "Cites federal DSG (SR 235.1), which is in force and outside the read corpus."},
+    {"item": 125, "vote": "real", "why": "Cites Art. 27, 30 and 31 DSG (SR 235.1), in force and outside the read corpus."}
+  ]
+}

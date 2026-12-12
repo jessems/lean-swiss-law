@@ -1,0 +1,579 @@
+{
+ "batch": "b08",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "822.11.1",
+   "lang": "fr",
+   "where": "Art. 46",
+   "context": "body",
+   "citation": "RS 819.1",
+   "excerpt": "Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)",
+   "resolved_to": {
+    "sr": "819.1",
+    "title": "Loi fédérale du 19 mars 1976 sur la sécurité d'installations et d'appareils techniques",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 176
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "822.11.1",
+   "lang": "fr",
+   "where": "Art. 46",
+   "context": "body",
+   "citation": "RS 819.1",
+   "excerpt": "Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)",
+   "resolved_to": {
+    "sr": "819.1",
+    "title": "Loi fédérale du 19 mars 1976 sur la sécurité d'installations et d'appareils techniques",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2010-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 177
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.11.1",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "RS 831.203",
+   "excerpt": "Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)",
+   "resolved_to": {
+    "sr": "831.203",
+    "title": "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 178
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.11.1",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "RS 831.203",
+   "excerpt": "Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)",
+   "resolved_to": {
+    "sr": "831.203",
+    "title": "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 179
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.11.1",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "RS 831.203",
+   "excerpt": "Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)",
+   "resolved_to": {
+    "sr": "831.203",
+    "title": "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 180
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "850.11.1",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "RS 831.203",
+   "excerpt": "Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)",
+   "resolved_to": {
+    "sr": "831.203",
+    "title": "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 181
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "916.125.2",
+   "lang": "fr",
+   "where": "Art. 59",
+   "context": "body",
+   "citation": "loi fédérale du 9 octobre 1992",
+   "excerpt": "…9 octobre 1992 sur les denrées alimentaires et les objets usuels[K] et à la loi relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels[L].",
+   "resolved_to": {
+    "sr": "817.0",
+    "title": "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2017-05-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 182
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "916.41",
+   "lang": "fr",
+   "where": "Art. 25",
+   "context": "body",
+   "citation": "article 3 de l'OELDA",
+   "excerpt": "Le Conseil d'Etat définit la filière d'élimination des déchets à haut risque au sens de l'article 3 de l'OELDA [T] et désigne les centres collecteurs prévus à l'article 16 alinéa 3 OELDA, ainsi que leur aire d'activité.",
+   "resolved_to": {
+    "sr": "916.441.22",
+    "title": "Ordonnance du 3 février 1993 concernant l'élimination des déchets animaux (OELDA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 183
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "916.41",
+   "lang": "fr",
+   "where": "Art. 27b",
+   "context": "body",
+   "citation": "article 27 de l'OELDA",
+   "excerpt": "…tions d'exploiter aux entreprises d'élimination des déchets animaux et les autres autorisations prévues par l'article 27 de l'OELDA [T] .",
+   "resolved_to": {
+    "sr": "916.441.22",
+    "title": "Ordonnance du 3 février 1993 concernant l'élimination des déchets animaux (OELDA)",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": "2004-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 184
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "935.95",
+   "lang": "fr",
+   "where": "Art. 33",
+   "context": "body",
+   "citation": "RS 173.30",
+   "excerpt": "Loi fédérale du 18.03.2005 concernant la mise en place du Tribunal administratif fédéral (RS 173.30)",
+   "resolved_to": {
+    "sr": "173.30",
+    "title": "Loi fédérale du 18 mars 2005 concernant la mise en place du Tribunal administratif fédéral",
+    "eId": null
+   },
+   "reported": "act_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 185
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "668.11",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "art. 89, 101, 196 et 197 LIFD);",
+   "excerpt": "…t avec le Département fédéral des finances et les autres cantons le décompte des montants d'impôts encaissés (art. 89, 101, 196 et 197 LIFD);",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_101"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_101"
+   ],
+   "resolution_note": null,
+   "item": 186
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "764.2",
+   "lang": "fr",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "art. 7 et 30 OTV).",
+   "excerpt": "La présente ordonnance régit l'octroi d'autorisations cantonales de transport de personnes (art. 7 et 30 OTV). *",
+   "resolved_to": {
+    "sr": "745.11",
+    "title": "Ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)",
+    "eId": "art_30"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30",
+    "art_30_a"
+   ],
+   "resolution_note": null,
+   "item": 187
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "873.11",
+   "lang": "fr",
+   "where": "Art. 52",
+   "context": "body",
+   "citation": "articles 752 ss CO",
+   "excerpt": "Les membres du conseil d’administration et de la direction et l’organe de révision répondent en vertu des articles 752 ss CO du dommage qu’ils causent intentionnellement ou par négligence.",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_752"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_752"
+   ],
+   "resolution_note": null,
+   "item": 188
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "910.112",
+   "lang": "fr",
+   "where": "Art. 20a",
+   "context": "body",
+   "citation": "articles 63 et 64 OPD.",
+   "excerpt": "…selon l’OPD; les conditions et le cadre régissant l’octroi des contributions sont régis, au surplus, par les articles 63 et 64 OPD.",
+   "resolved_to": {
+    "sr": "910.13",
+    "title": "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)",
+    "eId": "art_63_64"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_63_64"
+   ],
+   "resolution_note": null,
+   "item": 189
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "411.0.1",
+   "lang": "fr",
+   "where": "Art. 57",
+   "context": "body",
+   "citation": "article 371a du code pénal",
+   "excerpt": "…ant des contacts réguliers avec des personnes mineures, un extrait spécial du casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent.",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_371_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_371_a"
+   ],
+   "resolution_note": null,
+   "item": 190
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "631.1",
+   "lang": "fr",
+   "where": "Art. 244",
+   "context": "body",
+   "citation": "article 670 du code des obligations",
+   "excerpt": "…produit de la vente des droits de souscription s'y rapportant ainsi que les bénéfices de réévaluation selon l'article 670 du code des obligations n'entrent pas dans le calcul du rendement net au sens de l'article 112 al. 1 si la société de capitaux ou la…",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_670"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_670"
+   ],
+   "resolution_note": null,
+   "item": 191
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "834.1.21",
+   "lang": "fr",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "article 371a du code pénal",
+   "excerpt": "* c) un document attestant qu'un extrait spécial du casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent, est requis de l'ens…",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_371_a"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2023-01-23",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_371_a"
+   ],
+   "resolution_note": null,
+   "item": 192
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "D 3 80.04",
+   "lang": "fr",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "articles 20 et 21, LRPL,",
+   "excerpt": "Dans les cas où la poursuite et le jugement des infractions visées aux articles 20 et 21, LRPL, incombent au canton, le code de procédure pénale suisse, du 5 octobre 2007, et la loi sur l’organisation judi…",
+   "resolved_to": {
+    "sr": "641.81",
+    "title": "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)",
+    "eId": "art_21"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_21"
+   ],
+   "resolution_note": null,
+   "item": 193
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "E 1 05",
+   "lang": "fr",
+   "where": "Art. 242",
+   "context": "body",
+   "citation": "articles 462 et 463 CC.",
+   "excerpt": "…ux que lui confèrent les dispositions pour cause de mort du conjoint prédécédé ou, à défaut de celles-ci, les articles 462 et 463 CC.",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_463_464"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_463_464"
+   ],
+   "resolution_note": null,
+   "item": 194
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "J 1 05.01",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "article 343 du code des obligations,",
+   "excerpt": "5 Les litiges relevant du contrat de travail, au sens de l'article 343 du code des obligations, sont soumis à la juridiction compétente.",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_343"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_343"
+   ],
+   "resolution_note": null,
+   "item": 195
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "K 1 15.18",
+   "lang": "fr",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "article 34 de la loi sur le Tribunal administratif fédéral,",
+   "excerpt": "…ours auprès du Tribunal administratif fédéral dans un délai de 30 jours, dès sa publication, conformément à l'article 34 de la loi sur le Tribunal administratif fédéral, du 17 juin 2005.",
+   "resolved_to": {
+    "sr": "173.32",
+    "title": "Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)",
+    "eId": "art_34"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_34"
+   ],
+   "resolution_note": null,
+   "item": 196
+  },
+  {
+   "check": "federal",
+   "canton": "GE",
+   "act": "L 1 45",
+   "lang": "fr",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "article 683 du code civil",
+   "excerpt": "Les terrains vendus par l’Etat de Genève sont grevés d’un droit de réméré au sens de l’article 683 du code civil suisse, aux termes duquel ceux-ci lui viennent en retour si l’acquéreur n’a pas réalisé un projet de construc…",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_683"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_683"
+   ],
+   "resolution_note": null,
+   "item": 197
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "120.15",
+   "lang": "fr",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 24b LMSI)",
+   "excerpt": "ordonner l'interdiction de périmètre (art. 24b LMSI) ;",
+   "resolved_to": {
+    "sr": "120",
+    "title": "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)",
+    "eId": "art_24_b"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_24",
+    "art_24_a",
+    "art_24_b",
+    "art_24_c",
+    "art_24_d_24_e",
+    "art_24_f",
+    "art_24_g",
+    "art_24_h"
+   ],
+   "resolution_note": null,
+   "item": 198
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "172.45",
+   "lang": "fr",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "art. 53 LPP)",
+   "excerpt": "L'organe de contrôle et l'expert (art. 53 LPP) [A] sont désignés par le Conseil d'Etat, qui supporte les frais de leurs travaux.",
+   "resolved_to": {
+    "sr": "831.40",
+    "title": "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)",
+    "eId": "art_53"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_53",
+    "art_53_a",
+    "art_53_b",
+    "art_53_c",
+    "art_53_d",
+    "art_53_e",
+    "art_53_e_bis",
+    "art_53_f",
+    "art_53_g",
+    "art_53_h",
+    "art_53_i",
+    "art_53_j"
+   ],
+   "resolution_note": null,
+   "item": 199
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "211.02",
+   "lang": "fr",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 104 à 110 CC)",
+   "excerpt": "l'annulation judiciaire d'un mariage (art. 104 à 110 CC) ;",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_110"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_110"
+   ],
+   "resolution_note": null,
+   "item": 200
+  }
+ ]
+}

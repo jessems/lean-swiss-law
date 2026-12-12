@@ -1,0 +1,505 @@
+{
+ "batch": "b19",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "BL",
+   "act": "834",
+   "lang": "de",
+   "where": "§ 19",
+   "context": "body",
+   "citation": "Dekret vom 22. April 2004",
+   "how_found": "title",
+   "excerpt": "… Die Amtsdauer des gemäss Dekret vom 22. April 2004 über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK-Dekret) gewählten Verwaltungs …",
+   "resolved_to": {
+    "number": "834.2",
+    "official_title": "Dekret über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK Dekret)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2015-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 451
+  },
+  {
+   "check": "cantonal",
+   "canton": "BL",
+   "act": "941.14",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Verordnung vom 5. Dezember 1995",
+   "how_found": "title",
+   "excerpt": "… * 9) die Verordnung vom 5. Dezember 1995 über die Pflegeheimliste …",
+   "resolved_to": {
+    "number": "941.13",
+    "official_title": "Verordnung über die Pflegeheimliste"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2024-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 452
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "165.100",
+   "lang": "de",
+   "where": "§ 18",
+   "context": "body",
+   "citation": "Universitätsgesetz vom 14. Januar 1937",
+   "how_found": "title",
+   "excerpt": "… * c) Universitätsgesetz vom 14. Januar 1937. …",
+   "resolved_to": {
+    "number": "440.101",
+    "official_title": "Universitätsgesetz des Kantons Basel-Stadt"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-05-13",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 453
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "411.350",
+   "lang": "de",
+   "where": "§ 16",
+   "context": "body",
+   "citation": "Absenzen- und Disziplinarverordnung",
+   "how_found": "abbreviation",
+   "excerpt": "… k) * | Sie ist Disziplinarinstanz für Schülerinnen und Schüler und verhängt Sanktionen gemäss § 30 der Absenzen- und Disziplinarverordnung. …",
+   "resolved_to": {
+    "number": "420.220",
+    "official_title": "Absenzen- und Disziplinarverordnung der Berufsfachschulen"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-08-18",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 454
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "428.300",
+   "lang": "de",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen des Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969 (SR 279) finden Anwendung. …",
+   "resolved_to": {
+    "number": "222.200",
+    "official_title": "Konkordat über die Schiedsgerichtsbarkeit"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-23",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 455
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "RiE 328.600",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Gesetzes betreffend die öffentliche Zahnpflege vom 8. Dezember 1993",
+   "how_found": "title",
+   "excerpt": "… Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Riehen vom 23. Oktober 1985 und gestützt auf § 3 Abs. 2 des Gesetzes betreffend die öffentliche Zahnpflege vom 8. Dezember 1993, auf Antrag des Gemeinderates, beschliesst folgende Ordnung, wobei Personen- und Funktionsbezeichnungen sowei …",
+   "resolved_to": {
+    "number": "328.200",
+    "official_title": "Gesetz betreffend die öffentliche Zahnpflege"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2012-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 456
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "122.28.56",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Strassengesetz vom 15. Dezember 1967",
+   "how_found": "title",
+   "excerpt": "… gestützt auf das Strassengesetz vom 15. Dezember 1967; …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 457
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "721.1.21",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Beschluss vom 2. Juli 1968",
+   "how_found": "title",
+   "excerpt": "… gestützt auf den Beschluss vom 2. Juli 1968 betreffend den Vollzug des vorgenannten Gesetzes; …",
+   "resolved_to": {
+    "number": "721.0.12",
+    "official_title": "Arrêté fixant l’organisation et les attributions de la Commission cantonale pour la protection de la nature et du paysage"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 458
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "de",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "SGF 821.41.24",
+   "how_found": "number",
+   "excerpt": "… * 12) Verordnung vom 29. Juni 2004 über die Hygiene in öffentlichen Schwimm- und Strandbädern (SGF 821.41.24); …",
+   "resolved_to": {
+    "number": "821.41.24",
+    "official_title": "Ordonnance concernant l'hygiène des piscines et des plages de baignade publiques"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2019-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 459
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "de",
+   "where": "Art. 30",
+   "context": "body",
+   "citation": "SGF 903.1",
+   "how_found": "number",
+   "excerpt": "… * 2) Gesetz vom 9. Februar 2012 über die wirtschaftliche Landesversorgung (SGF 903.1) …",
+   "resolved_to": {
+    "number": "903.1",
+    "official_title": "Loi sur l'approvisionnement économique du pays"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2025-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 460
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "831.0.21",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung vom 6. Oktober 2003",
+   "how_found": "title",
+   "excerpt": "… gestützt auf die Verordnung vom 6. Oktober 2003 über den Fonds der Lotterieabgaben; …",
+   "resolved_to": {
+    "number": "958.15",
+    "official_title": "Ordonnance relative à la constitution du Fonds des taxes sur les loteries"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 461
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "510.1",
+   "lang": "de",
+   "where": "Art. 23c",
+   "context": "body",
+   "citation": "Strafprozessordnung",
+   "how_found": "abbreviation",
+   "excerpt": "… Tatverdacht gegen eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Art. 306 der Strafprozessordnung einzuleiten und, falls die Voraussetzungen nach Art. 307 Abs. 1 der Strafprozessordnung erfüllt sind, die Sta …",
+   "resolved_to": {
+    "number": "320.11",
+    "official_title": "Verordnung über die Strafrechtspflege (Strafprozessordnung)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 462
+  },
+  {
+   "check": "cantonal",
+   "canton": "OW",
+   "act": "510.111",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Strafprozessordnung",
+   "how_found": "abbreviation",
+   "excerpt": "… in Ausführung von Artikel 219 Absatz 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007, …",
+   "resolved_to": {
+    "number": "320.11",
+    "official_title": "Verordnung über die Strafrechtspflege (Strafprozessordnung)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 463
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "230.326",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999",
+   "how_found": "title",
+   "excerpt": "… – Art. 11 des Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999; …",
+   "resolved_to": {
+    "number": "230.323",
+    "official_title": "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 464
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "571.12",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung über die Gewährung von ergänzenden Krediten und Solidarbürgschaften in Folge des Coronavirus vom 4. April 2020",
+   "how_found": "title",
+   "excerpt": "… Abs. 1 dieser Bestimmung wird sachgemäss angewendet auf Kredite nach der Verordnung über die Gewährung von ergänzenden Krediten und Solidarbürgschaften in Folge des Coronavirus vom 4. April 2020. …",
+   "resolved_to": {
+    "number": "571.101",
+    "official_title": "Verordnung über die Gewährung von ergänzenden Krediten und Solidarbürgschaften in Folge des Coronavirus"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-05-21",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 465
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "414.71",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Gesetzes über die Kantonsschule vom 29. August 1909",
+   "how_found": "title",
+   "excerpt": "… gestützt auf § 3 des Gesetzes über die Kantonsschule vom 29. August 1909 und § 24 Absatz 1 des Gesetzes über die Berufsbildung vom 6. Juni 1971 …",
+   "resolved_to": {
+    "number": "414.111",
+    "official_title": "Gesetz über die Kantonsschule Solothurn"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2007-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 466
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "733.11",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Gesetzes über den Bau und Unterhalt der Strassen vom 2. Dezember 1928",
+   "how_found": "title",
+   "excerpt": "… nsverfassung vom 22. Oktober 1887, § 2 des Gesetzes über die Gerichtsorganisation vom 13. März 1977, § 30 des Gesetzes über den Bau und Unterhalt der Strassen vom 2. Dezember 1928, § 86 des Volksschulgesetzes vom 14. September 1969, §§ 241, 246 und 262 Absätze 3 und 4 des Gesetzes über di …",
+   "resolved_to": {
+    "number": "725.111",
+    "official_title": "Gesetz über Bau und Unterhalt der Strassen"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2003-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 467
+  },
+  {
+   "check": "cantonal",
+   "canton": "ZG",
+   "act": "153.766",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965",
+   "how_found": "title",
+   "excerpt": "… e die Erteilung der Bewilligung zur Herausgabe des Materials in Katastrophenfällen (§ 2 Abs. 1 und § 4 Abs. 1 Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965); …",
+   "resolved_to": {
+    "number": "531.912",
+    "official_title": "Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2016-06-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 468
+  },
+  {
+   "check": "cantonal",
+   "canton": "ZG",
+   "act": "212.3",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2005 – 2008 vom 16. Dezember 2004",
+   "how_found": "title",
+   "excerpt": "… Der Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2005 – 2008 vom 16. Dezember 2004 wird wie folgt geändert: …",
+   "resolved_to": {
+    "number": "154.212",
+    "official_title": "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2009 – 2011"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2011-12-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 469
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "154.100",
+   "lang": "de",
+   "where": "§ 5",
+   "context": "body",
+   "citation": "Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März 2010",
+   "how_found": "title",
+   "excerpt": "… * 6) das Appellationsgericht und die diesem zugeordnete kantonale richterliche Behörde nach dem Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März 2010 als einziges und oberes kantonales Gericht in verfassungsrechtlichen, verwaltungsrechtlichen und in gesetzlic …",
+   "resolved_to": {
+    "number": "123.300",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 470
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "190.500",
+   "lang": "de",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "SG 06.10.1829",
+   "how_found": "number",
+   "excerpt": "… SG 06.10.1829 …",
+   "resolved_to": {
+    "number": "06.10.1829",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 471
+  },
+  {
+   "check": "cantonal",
+   "canton": "BS",
+   "act": "230.710",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "SG 12.07.1834",
+   "how_found": "number",
+   "excerpt": "… SG 12.07.1834 …",
+   "resolved_to": {
+    "number": "12.07.1834",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 472
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "Konkordat vom 10. März 1977",
+   "how_found": "title",
+   "excerpt": "… * b) das Konkordat vom 10. März 1977 über die Vollstreckung von Zivilurteilen (SGF 276.1); …",
+   "resolved_to": {
+    "number": "276.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 473
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "Konkordat vom 5. November 1992",
+   "how_found": "title",
+   "excerpt": "… * e) das Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen (SGF 35.1). …",
+   "resolved_to": {
+    "number": "35.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 474
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "SGF 274.1",
+   "how_found": "number",
+   "excerpt": "… * a) das Konkordat vom 9. November 1974 über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen (SGF 274.1); …",
+   "resolved_to": {
+    "number": "274.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 475
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b04",
+  "votes": [
+    {"item": 76, "vote": "real", "why": "Leftover citation to Art. 20 Abs. 4 SprstV; paragraph 4 is absent in current 2000 SprstV."},
+    {"item": 77, "vote": "real", "why": "Cites Art. 73 Abs. 3 LwG, which is absent in current LwG (SR 910.1)."},
+    {"item": 78, "vote": "artefact", "why": "Misparsed plural list 'der Artikel 1 Abs. 3, 5, 6... StFV'; 6 is Art. 6 StFV (in force)."},
+    {"item": 79, "vote": "artefact", "why": "Misparsed plural list 'der Artikel 1 Abs. 3, 5, 6, 9, 10... StFV'; 10 is Art. 10 StFV (in force)."},
+    {"item": 80, "vote": "real", "why": "Leftover citation to Art. 27a VAM from 2001 VAM; absent in current 2018 VAM."},
+    {"item": 81, "vote": "artefact", "why": "StG in Graubünden tax ordinance refers to cantonal Steuergesetz, not federal Stempelabgabengesetz SR 641.10."},
+    {"item": 82, "vote": "artefact", "why": "StG in Graubünden tax ordinance refers to cantonal Steuergesetz, not federal Stempelabgabengesetz SR 641.10."},
+    {"item": 83, "vote": "real", "why": "Cites Art. 138-142 VZV; Art. 142 VZV was repealed/moved and is absent."},
+    {"item": 84, "vote": "real", "why": "Leftover citation to Art. 89bis ZGB, renumbered to Art. 89a ZGB."},
+    {"item": 85, "vote": "artefact", "why": "Lucerne style 'Absatz 3a ELG' means Art. 14 Abs. 3 lit. a ELG, which exists and is in force."},
+    {"item": 86, "vote": "real", "why": "Leftover citation to Art. 52bis Abs. 3 AHVV, renumbered and absent in current AHVV."},
+    {"item": 87, "vote": "real", "why": "Leftover citation from 1910 GBV; Art. 13 Abs. 4 is absent in current 2011 GBV."},
+    {"item": 88, "vote": "real", "why": "Leftover citation from 1910 GBV; Art. 33c is absent in current 2011 GBV."},
+    {"item": 89, "vote": "artefact", "why": "StG in Schaffhausen tax ordinance refers to cantonal Steuergesetz, not federal Stempelabgabengesetz SR 641.10."},
+    {"item": 90, "vote": "real", "why": "Cites Art. 96 Abs. 8 SSV, which is absent in current Signalisationsverordnung."},
+    {"item": 91, "vote": "real", "why": "Cites Art. 10 Abs. 3 WG, absent in current Waffengesetz."},
+    {"item": 92, "vote": "real", "why": "Leftover citation to Art. 57bis SVG, renumbered to Art. 57b SVG."},
+    {"item": 93, "vote": "real", "why": "Cites Art. 104 Abs. 5 SVG, absent in current SVG."},
+    {"item": 94, "vote": "real", "why": "Leftover citation from 1965 ELG; Art. 3c is absent in current 2006 ELG."},
+    {"item": 95, "vote": "real", "why": "Cites former Art. 33 Abs. 2 LPG, repealed and absent from current LPG."},
+    {"item": 96, "vote": "real", "why": "Cites federal Datenschutzgesetz (SR 235.1), which is in force and outside the read corpus."},
+    {"item": 97, "vote": "real", "why": "Cites federal DSG (SR 235.1), in force and outside the read corpus."},
+    {"item": 98, "vote": "real", "why": "Cites Vienna Convention (SR 0.814.02), an international treaty outside the read corpus."},
+    {"item": 99, "vote": "real", "why": "Cites Stockholm Convention (SR 0.814.03), an international treaty outside the read corpus."},
+    {"item": 100, "vote": "real", "why": "Cites Basel Convention (SR 0.814.05), an international treaty outside the read corpus."}
+  ]
+}

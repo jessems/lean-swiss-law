@@ -1,0 +1,733 @@
+number,official_status,abrogation_date,source,page,rendering_flag,rendering_repealed_date,title,note
+I A/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I A/1/1,in_force,,Verfassung des Kantons Glarus,
+I A/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I A/2/1,in_force,,Beschluss über die Landesfarben und das Landeswappen,
+I A/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I A/3/1,in_force,,Gesetz betreffend die Feier der Näfelser Fahrt,
+I C/12/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/12/2,in_force,,"Gesetz über das Kantons- und Gemeindebürgerrecht (Kantonales Bürgerrechtsgesetz, KBüG)",
+I C/12/3,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/12/3,repealed,,Gebührentarif zum Gesetz über das Kantons- und Gemeindebürgerrecht,Ausser Kraft! (aufgehoben am 24.02.2016 per 01.01.2018 - SBE 2017 29)
+I C/12/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/12/4,in_force,,"Verordnung zum Kantonalen Bürgerrechtsgesetz (Kantonale Bürgerrechtsverordnung, KBüV)",
+I C/21/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/21/2,in_force,,"Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG)",
+I C/21/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/21/3,repealed,,Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz,
+I C/23/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/23/1,repealed,,,number not in the portal's index
+I C/23/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/23/2,in_force,,Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz,
+I C/23/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/23/3,in_force,,Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (VO EG AuG/AsylG),
+I C/3/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/3/1,repealed,,,number not in the portal's index
+I C/3/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I C/3/2,in_force,,Verordnung über den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige,
+I D/21/2,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/21/2,repealed,,Vorschriften über die Durchführung der Landsgemeinde,Ausser Kraft! (aufgehoben am 07.05.2017 per 01.01.2018 - SBE 2017 25)
+I D/21/3,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/21/3,repealed,,Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde,Ausser Kraft! (aufgehoben am 21.11.2017 per 01.01.2018 - SBE 2017 26)
+I D/22/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/22/2,in_force,,Gesetz über die politischen Rechte (GPR),
+I D/22/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/22/3,in_force,,Verordnung über die politischen Rechte (VPR),
+I D/22/4,abrogated,2022-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/22/4,repealed,,Verordnung über ausserordentliche Urnenabstimmungen (Urnenabstimmungsverordnung; UAV),Ausser Kraft! (aufgehoben am 21.04.2021 per 01.07.2022 - SBE 2021 10)
+I D/22/5,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/22/5,repealed,,Instruktion über die Durchführung des Verhältniswahlverfahrens (Proporz) bei der Wahl des Landrates,Ausser Kraft! (aufgehoben am 21.11.2017 per 01.01.2018 - SBE 2017 26)
+I D/23/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/23/1,in_force,,Gesetz über die Eidesformeln,
+I D/24/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/24/1,in_force,,Publikationsgesetz (PubG),
+I D/24/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/24/2,in_force,,Publikationsverordnung (PubV),
+I D/24/3,abrogated,2014-08-15,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/24/3,repealed,,Verordnung über die amtlichen Bekanntmachungen und den Inhalt der Gesetzessammlung (Publikationsverordnung),Ausser Kraft! (aufgehoben am 12.08.2014 per 15.08.2014 - SBE 2014 47)
+I D/24/4,abrogated,2014-08-15,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/24/4,repealed,,Beschluss über den Verkaufspreis für die Gesetzessammlung und die Abonnementspreise für das Amtsblatt und die Gesetzessammlung,Ausser Kraft! (aufgehoben am 12.08.2014 per 15.08.2014 - SBE 2014 58)
+I D/24/5,abrogated,2014-08-15,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I D/24/5,repealed,,Beschluss über das Inkrafttreten der Gesetzessammlung und der Artikel 5–10 der Publikationsverordnung,Ausser Kraft! (aufgehoben am 12.08.2014 per 15.08.2014 - SBE 2014 58)
+I E/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I E/1/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann (Kantonales Gleichstellungsgesetz),
+I E/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I E/1/2,in_force,,Verordnung zum kantonalen Gleichstellungsgesetz,
+I F/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I F/1,in_force,,"Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)",
+I F/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/I F/2,in_force,,"Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG)",
+II A/1/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/1/2,repealed,,,number not in the portal's index
+II A/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/2/3,in_force,,Landratsverordnung (LRV),
+II A/3/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/3/2,in_force,,Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungs- und Verwaltungsorganisationsgesetz; RVOG),
+II A/3/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/3/3,in_force,,Verordnung über die Organisation des Regierungsrates und der Verwaltung (Regierungs- und Verwaltungsorganisationsverordnung; RVOV),
+II A/5/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/5/1,in_force,,Gesetz über die kantonale Schatzungskommission,
+II A/6/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/6/1,in_force,,"Gesetz über das Personalwesen (Personalgesetz, PG)",
+II A/6/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/6/2,in_force,,Personalverordnung (PV),
+II A/6/5,abrogated,2013-04-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/6/5,repealed,,Reglement über die Anstellungsbedingungen des Strassenunterhaltspersonals der Baudirektion,Ausser Kraft! (aufgehoben am 19.03.2013 per 01.04.2013 - 2013 10)
+II A/6/6,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/6/6,repealed,,,number not in the portal's index
+II A/6/7,abrogated,2017-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/6/7,repealed,,"Verordnung über die Arbeitszeit der Kantonsangestellten (Arbeitszeitverordnung, AZV)",Ausser Kraft! (aufgehoben am 06.07.2017 per 01.08.2017 - SBE 2017 12)
+II A/6/8,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/6/8,repealed,,,number not in the portal's index
+II A/7/1,abrogated,2023-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/7/1,repealed,,Gesetz über das Archivwesen (Archivgesetz),Ausser Kraft! (aufgehoben am 05.09.2021 per 01.01.2023 - SBE 2022 47)
+II A/7/2,abrogated,2023-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/7/2,repealed,,Verordnung zum Archivgesetz,Ausser Kraft! (aufgehoben am 08.11.2022 per 01.01.2023 - SBE 2022 48)
+II A/7/3,abrogated,2023-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/7/3,repealed,,Richtlinien für die Aktenführung,Ausser Kraft! (aufgehoben am 08.11.2022 per 01.01.2023 - SBE 2022 48)
+II A/8/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II A/8/1,in_force,,"Reglement über die Nutzung des Rathausplatzes (Rathausplatzreglement, RPR)",
+II B/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II B/1/1,in_force,,Beschluss über den Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich,
+II B/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II B/1/2,in_force,,Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung IRV),
+II C/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/1/1,in_force,,"Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals (Lohnverordnung, LohnV)",
+II C/1/2,abrogated,2017-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/1/2,repealed,,Verordnung über den Vollzug der Lohnverordnung,Ausser Kraft! (aufgehoben am 06.07.2017 per 01.08.2017 - SBE 2017 12)
+II C/1/3,abrogated,2017-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/1/3,repealed,,"Verordnung über die Entschädigung von Spesen und Inkonvenienzen (Spesen- und Inkonvenienzenverordnung, SpesenV)",Ausser Kraft! (aufgehoben am 06.07.2017 per 01.08.2017 - SBE 2017 12)
+II C/1/4,abrogated,2014-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/1/4,repealed,,Richtlinie Bewilligung von Nebenbeschäftigungen,Ausser Kraft! (aufgehoben am 20.05.2014 per 01.07.2014 - SBE 2014 19)
+II C/2/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/2/1,repealed,,,number not in the portal's index
+II C/2/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/2/2,repealed,,,number not in the portal's index
+II C/2/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/2/3,repealed,,,number not in the portal's index
+II C/3/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/3/3,repealed,,,number not in the portal's index
+II C/3/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/3/4,repealed,,,number not in the portal's index
+II C/4/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/4/1,repealed,,,number not in the portal's index
+II C/4/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/4/2,repealed,,,number not in the portal's index
+II C/4/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/4/3,in_force,,"Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder (Lehrpersoneneinreihungsverordnung, LPEV)",
+II C/4/5,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/4/5,repealed,,,number not in the portal's index
+II C/5/3,abrogated,2019-04-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/5/3,repealed,,"Verordnung über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte",Ausser Kraft! (aufgehoben am 18.12.2018 per 01.04.2019 - SBE 2018 52)
+II C/5/4,abrogated,2012-12-11,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/5/4,repealed,,Beschluss über die Entschädigung der amtlichen Tierärzte,Ausser Kraft! (aufgehoben am 11.12.2012 per 11.12.2012 - XII/5 Nr. 20)
+II C/6/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/6/1,repealed,,,number not in the portal's index
+II C/6/2,abrogated,2013-04-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II C/6/2,repealed,,"Beschluss über die Entschädigung der Pikettdienstleistenden der Oel-, Chemie- und Strahlenwehr",Ausser Kraft! (aufgehoben am 19.03.2013 per 01.04.2013 - SBE 2013 10)
+II D/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II D/1/1,in_force,,"Verordnung über die Alterssicherung der Regierungsräte, der Gerichtspräsidenten und des Staatsanwaltes",
+II D/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II D/1/2,in_force,,Verordnung über die Alterssicherung der Behördenmitglieder,
+II D/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II D/2/1,in_force,,Stiftungsurkunde für die Glarner Pensionskasse,
+II D/2/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II D/2/2,in_force,,Verordnung über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse,
+II D/3/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II D/3/1,repealed,,,number not in the portal's index
+II D/4/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II D/4/2,repealed,,,number not in the portal's index
+II E/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II E/2,in_force,,Gemeindegesetz (GG),
+II E/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II E/2/1,in_force,,Korporationsverordnung (KorpV),
+II E/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II E/3,repealed,,,number not in the portal's index
+II F/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II F/2,in_force,,Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger (Staatshaftungsgesetz),
+II G/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/1/1,in_force,,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 / 15. März 2001,
+II G/1/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/1/1/1,in_force,,Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019,
+II G/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/1/2,in_force,,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994,
+II G/1/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/1/2/1,in_force,,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 (IVöB),
+II G/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/1/3,in_force,,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse,
+II G/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/1/4,in_force,,Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH),
+II G/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/2/1,in_force,,Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (EG IVöB),
+II G/2/2,abrogated,2024-04-24,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/2/2,repealed,,Submissionsverordnung,Ausser Kraft! (aufgehoben am 24.04.2024 per 24.04.2024 - SBE 2024 07)
+II G/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II G/2/3,in_force,,Verordnung zum Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (V EG IVöB),
+II H/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II H/1,in_force,,Gesetz über die digitale Verwaltung (DVG),
+II H/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II H/2,in_force,,"Verordnung über die Informatik (Informatikverordnung, ITV)",
+II H/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II H/3,in_force,,Verordnung zur Förderung der digitalen Transformation,
+II H/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II H/4,in_force,,"Verordnung über das Behördenportal (Behördenportalverordnung, BehöPV)",
+II H/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/II H/5,in_force,,Verordnung über das elektronische Verwaltungsverfahren (EVRV),
+III A/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/2,in_force,,Gerichtsorganisationsgesetz (GOG),
+III A/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/3,in_force,,Reglement über die Gerichtsverwaltung des Kantons Glarus (Gerichtsverwaltungsreglement),
+III A/3/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/3/2,in_force,,Reglement über die Organisation des Obergerichts des Kantons Glarus (OROG),
+III A/3/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/3/3,in_force,,Reglement über die Organisation des Verwaltungsgerichts des Kantons Glarus (ORVG),
+III A/3/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/3/4,in_force,,Reglement über die Organisation des Kantonsgerichts des Kantons Glarus (ORKG),
+III A/4,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/4,repealed,,Gesetz über den Fristenlauf an Samstagen,Ausser Kraft! (aufgehoben am 04.05.2014 per 01.09.2014 - SBE 2014 41)
+III A/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/5,in_force,,Verordnung zu den Kosten im Zivil- und Strafprozess (Zivil- und Strafprozesskostenverordnung),
+III A/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III A/6,in_force,,Zeugentarif des Kantons Glarus,
+III B/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/1,in_force,,Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB),
+III B/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/2,in_force,,Gesetz über die Freihaltung des Geländes zur Ausübung des Skisportes,
+III B/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/3,in_force,,Beschluss betreffend die Aufbewahrung und Verwaltung der Sparhefte bevormundeter Personen,
+III B/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/4,in_force,,Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland,
+III B/1/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/5,in_force,,Verordnung zum Einführungsgesetz zum Zivilgesetzbuch und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland (VO EG ZGB und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland),
+III B/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/6,in_force,,Verordnung über die Kindes- und Erwachsenenschutzbehörde (VO KESB),
+III B/1/7,abrogated,2012-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/7,repealed,,Vollziehungsverordnung über die Veröffentlichung der Eigentumsübertragungen von Grundstücken,Ausser Kraft! (aufgehoben am 07.12.2011 per 01.01.2012)
+III B/1/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/1/8,in_force,,"Verordnung über die elektronische Überwachung zum Schutz gewaltbetroffener Personen (Electronic Monitoring-Verordnung, EMV)",
+III B/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/2/1,in_force,,Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus (Einführungsgesetz zum Obligationenrecht; EG OR),
+III B/2/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/2/2,repealed,,,number not in the portal's index
+III B/2/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/2/3,repealed,,,number not in the portal's index
+III B/2/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/2/4,in_force,,Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung,
+III B/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/3/1,repealed,,Gesetz über Beurkundung und Beglaubigung (Beurkundungsgesetz),
+III B/3/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/3/2,in_force,,Verordnung über Beurkundung und Beglaubigung mit Gebührentarif,
+III B/3/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/3/3,in_force,,Reglement über die Eignungsprüfung über Beurkundung und Beglaubigung,
+III B/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/4/1,in_force,,Stiftungsverordnung (StiftungsV),
+III B/4/1/1,abrogated,2012-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/4/1/1,repealed,,Gebührentarif für die Aufsicht über Einrichtungen der beruflichen Vorsorge und Stiftungen,Ausser Kraft! (aufgehoben am 03.01.2012 per 01.01.2012)
+III B/4/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/4/2,in_force,,"Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin (IVBSA)",
+III B/4/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/4/2/1,in_force,,"Gebührenreglement der BVG- und Stiftungsaufsicht Tessin, Ostschweiz und Zürich (GebR ATIOZ)",
+III B/4/2/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/4/2/2,in_force,,Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht,
+III B/5/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/5/2,in_force,,Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung (Kantonale Zivilstandsverordnung),
+III B/6/3,abrogated,2012-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/6/3,repealed,,Reglement über die Grundbuchvermessung im Kanton Glarus,Ausser Kraft! (aufgehoben am 21.08.2012 per 01.09.2012)
+III B/6/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/6/4,in_force,,Verordnung über die Führung des Grundbuchs mittels Informatik,
+III B/7/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III B/7/1,in_force,,"Verordnung über die Gebühren im Zivilrecht (Gebührentarif ZGB, GebT ZGB)",
+III C/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/1,in_force,,Einführungsgesetz zur Schweizerischen Zivilprozessordnung (EG ZPO),
+III C/10,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/10,repealed,,,number not in the portal's index
+III C/11,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/11,repealed,2011-01-01,,number not in the portal's index
+III C/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/2,repealed,,,number not in the portal's index
+III C/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/4,repealed,,,number not in the portal's index
+III C/5,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/5,repealed,2011-01-01,,number not in the portal's index
+III C/7,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/7,repealed,,,number not in the portal's index
+III C/8,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III C/8,repealed,,,number not in the portal's index
+III D/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III D/1,in_force,,Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG),
+III D/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III D/1/1,in_force,,Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs,
+III D/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III D/2,repealed,,,number not in the portal's index
+III D/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III D/3,repealed,2011-01-01,,number not in the portal's index
+III E/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III E/1,in_force,,Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Glarus (Einführungsgesetz zum Schweizerischen Strafgesetzbuch; EG StGB),
+III F/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/1,in_force,,Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO),
+III F/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/1/1,in_force,,Kantonale Ordnungsbussenverordnung,
+III F/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/1/2,in_force,,Verordnung zur Ordnungsbussengesetzgebung des Bundes (VOBG),
+III F/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/2,in_force,,Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft,
+III F/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/3,in_force,,Verordnung über das Kantonsgefängnis vom 14. Mai 1996 (Gefängnisverordnung),
+III F/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/4,in_force,,Beschluss über den Beitritt zum Konkordat vom 29. Oktober 2004 der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen,
+III F/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/4/1,in_force,,Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen,
+III F/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/5,in_force,,Verordnung über die Bewährungshilfe (Bewährungshilfeverordnung),
+III F/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/6,in_force,,Verordnung zum Bundesgesetz über die Hilfe an Opfer (Kantonale Opferhilfeverordnung),
+III F/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/7,repealed,,"Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe (VSMO)",
+III F/8,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/8,repealed,,,number not in the portal's index
+III F/9/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/9/1,repealed,,,number not in the portal's index
+III F/9/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III F/9/2,repealed,2011-01-01,,number not in the portal's index
+III G/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III G/1,in_force,,Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz),
+III G/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III G/2,in_force,,Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege (Kostenverordnung),
+III G/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III G/3,in_force,,Beschluss über die Inkraftsetzung des Verwaltungsrechtspflegegesetzes und der damit zusammenhängenden Anpassungen der Kantonsverfassung und von Gesetzen,
+III G/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III G/4,repealed,,,number not in the portal's index
+III H/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III H/1,in_force,,Beschluss betreffend Ausrichtung von Beiträgen an unentgeltliche Rechtsauskunftsstellen,
+III I/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III I/1,in_force,,Anwaltsgesetz des Kantons Glarus,
+III I/2,abrogated,2008-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III I/2,repealed,,Reglement über die Zulassung zum Anwaltsberuf und zur öffentlichen Beurkundung im Kanton Glarus,Ausser Kraft! (aufgehoben am 06.05.2007 per 01.01.2008)
+III I/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III I/3,in_force,,Reglement über die Anwaltsprüfung,
+III I/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III I/4,in_force,,Geschäftsordnung der Anwaltskommission,
+III I/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/III I/5,in_force,,Tarif für die Entschädigung der öffentlichen Verteidigung und der unentgeltlichen Rechtsvertretung,
+IV A/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV A/1/3,in_force,,Genehmigung der Verfassung der Evangelisch-Reformierten Landeskirche,
+IV A/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV A/1/4,in_force,,Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Glarus,
+IV A/1/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV A/1/5,in_force,,Genehmigung der Verfassung der römisch-katholischen Landeskirche,
+IV A/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV A/1/6,in_force,,Verfassung des Verbandes der römisch-katholischen Kirchgemeinden des Kantons Glarus (römisch-katholische Landeskirche),
+IV A/21/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV A/21/1,in_force,,Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus,
+IV A/21/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV A/21/2,in_force,,Geschäftsreglement der Synode,
+IV A/22/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV A/22/1,in_force,,"Vereinbarung zwischen der Diözese Chur und den staatskirchenrechtlichen Organisationen der Bistumskantone Uri, Schwyz, Ob- und Nidwalden, Glarus und Graubünden über die Berufseinführung im Bistum Chur (Berufseinführungsvereinbarung, BEV)",
+IV B/1/10,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/10,repealed,,,number not in the portal's index
+IV B/1/11,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/11,repealed,,,number not in the portal's index
+IV B/1/12/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/12/1,in_force,,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,
+IV B/1/12/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/12/2,in_force,,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,
+IV B/1/13,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/13,in_force,,Kinderbetreuungsgesetz (KiBG),
+IV B/1/14,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/14,in_force,,"Verordnung über die Festsetzung der Pauschalbeiträge für die Kinderbetreuung (Pauschalbeitragsverordnung, PauBV)",
+IV B/1/15,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/15,in_force,,"Verordnung über den Vollzug des Kinderbetreuungsgesetzes (Kinderbetreuungsverordnung, KiBV)",
+IV B/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/3,in_force,,"Gesetz über Schule und Bildung (Bildungsgesetz, BiG)",
+IV B/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/4,repealed,,"Verordnung über die Organisation der kantonalen Schulen (Schulorganisationsverordnung, SOV)",
+IV B/1/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/5,in_force,,"Verordnung über das kantonale Bildungsangebot (Bildungsangebotsverordnung, BAV)",
+IV B/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/6,in_force,,"Verordnung über den privaten Einzelunterricht und die Privatschulen (Privatbeschulungsverordnung, PSchuV)",
+IV B/1/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/7,in_force,,Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik,
+IV B/1/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/8,in_force,,Beitritt des Kantons Glarus zum Konkordat über die Schulkoordination,
+IV B/1/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/1/9,in_force,,"Richtlinien über Bau, Einrichtung und Betrieb der Schülerbibliotheken",
+IV B/11/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/11/1,in_force,,Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit (Schulgesundheits- und -zahnpflegeverordnung; SGZV),
+IV B/11/2,abrogated,2012-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/11/2,repealed,,Beschluss über die Entschädigung der Schulärzte,Ausser Kraft! (aufgehoben am 26.06.2012 per 01.08.2012)
+IV B/11/3,abrogated,2012-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/11/3,repealed,,Verordnung über die Schulzahnpflege,Ausser Kraft! (aufgehoben am 26.06.2012 per 01.08.2012)
+IV B/11/4,abrogated,2012-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/11/4,repealed,,Beschluss über den Schulzahnpflegetarif,Ausser Kraft! (aufgehoben am 26.06.2012 per 01.08.2012)
+IV B/11/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/11/5,in_force,,Weisung zur Schulgesundheitspflege,
+IV B/11/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/11/6,in_force,,Weisung zur Schulzahnpflege,
+IV B/12/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/12/1,repealed,,,number not in the portal's index
+IV B/12/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/12/2,repealed,,,number not in the portal's index
+IV B/12/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/12/3,repealed,,,number not in the portal's index
+IV B/31/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/1,in_force,,"Verordnung über die Volksschule (Volksschulverordnung, VSV)",
+IV B/31/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/2,repealed,,"Verordnung über den Vollzug der Gesetzgebung zur Volksschule (Volksschulvollzugsverordnung, VSVV)",
+IV B/31/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/3,in_force,,"Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule (Promotionsverordnung, PromV)",
+IV B/31/4,abrogated,2021-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/4,repealed,,"Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule (Promotionsverordnung)",Ausser Kraft! (aufgehoben am 23.06.2020 per 01.08.2021 - SBE 2020 25)
+IV B/31/6,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/6,repealed,,,number not in the portal's index
+IV B/31/7,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/7,repealed,,,number not in the portal's index
+IV B/31/8,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/8,repealed,,,number not in the portal's index
+IV B/31/9,abrogated,2019-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/9,repealed,,Verordnung über die Sportschule,Ausser Kraft! (aufgehoben am 11.02.2020 per 01.08.2019 - SBE 2020 03)
+IV B/31/9/1,abrogated,2020-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/31/9/1,repealed,,Schulordnung der Sportschule,Ausser Kraft! (aufgehoben am 12.06.2020 per 01.08.2020 - SBE 2020 28)
+IV B/32/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/32/2,repealed,,,number not in the portal's index
+IV B/32/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/32/3,repealed,,,number not in the portal's index
+IV B/32/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/32/4,repealed,,,number not in the portal's index
+IV B/33/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/33/1,in_force,,Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule (Harmos-Konkordat),
+IV B/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/1,in_force,,"Reglement über die Organisation der Kantonsschule (Organisationsreglement Kantonsschule, KOR)",
+IV B/4/10,abrogated,2020-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/10,repealed,,Verordnung über die Promotion am Gymnasium der Kantonsschule,Ausser Kraft! (aufgehoben am 18.06.2019 per 01.08.2020 - SBE 2019 27)
+IV B/4/11,abrogated,2020-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/11,repealed,,Reglement für die Abschlussprüfung an der Fachmittelschule Glarus,Ausser Kraft! (aufgehoben am 12.06.2020 per 01.08.2020 - SBE 2020 27)
+IV B/4/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/2,in_force,,"Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus (Reglement Gymnasium, RGym)",
+IV B/4/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/3,in_force,,"Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus (Reglement Fachmittelschule, RFMS)",
+IV B/4/4,abrogated,2020-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/4,repealed,,Verordnung über die Aufnahme in die Kantonsschule,Ausser Kraft! (aufgehoben am 18.06.2019 per 01.08.2020 - SBE 2019 27)
+IV B/4/5,abrogated,2020-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/5,repealed,,Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus (Maturitätsprüfungsreglement),Ausser Kraft! (aufgehoben am 12.06.2020 per 01.08.2020 - SBE 2020 26)
+IV B/4/5/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/5/1,in_force,,Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsreglement; MAR),
+IV B/4/5/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/5/2,repealed,,,number not in the portal's index
+IV B/4/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/6,in_force,,"Reglement über den Bildungsgang Sportschule der Kantonsschule Glarus (Sportschulreglement, RSpSch)",
+IV B/4/7,abrogated,2019-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/7,repealed,,Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule (Absenzenverordnung Kantonsschule),Ausser Kraft! (aufgehoben am 18.06.2019 per 01.08.2019 - SBE 2019 27)
+IV B/4/8,abrogated,2019-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/4/8,repealed,,Verordnung über die Promotion an der Fachmittelschule,Ausser Kraft! (aufgehoben am 18.06.2019 per 01.08.2019 - SBE 2019 27)
+IV B/50/1,abrogated,2019-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/50/1,repealed,,Verordnung über das Freiwillige Schulische Zusatzangebot (Brückenangebot),Ausser Kraft! (aufgehoben am 24.10.2018 per 01.08.2019 - SBE 2019 26)
+IV B/51/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG),
+IV B/51/2,abrogated,2019-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/2,repealed,,Verordnung über die Berufsbildung,Ausser Kraft! (aufgehoben am 24.10.2018 per 01.08.2019 - SBE 2019 26)
+IV B/51/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/2/1,in_force,,"Verordnung über die Steuerung und die Aufgaben in der Berufsbildung (Berufsbildungsverordnung, BBV)",
+IV B/51/3,abrogated,2019-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/3,repealed,,Verordnung über die Berufsfachschulen und den Vollzug in der Berufsbildung (Vollzugsverordnung Berufsbildung),Ausser Kraft! (aufgehoben am 18.06.2019 per 01.08.2019 - SBE 2019 27)
+IV B/51/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/4,in_force,,"Schulordnung der Gewerblich-industriellen Berufsfachschule in Ziegelbrücke (Schulordnung GIBGL, SoGIBGL)",
+IV B/51/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/5,in_force,,Schulordnung der Kaufmännischen Berufsfachschule Glarus (Schulordnung KBS Glarus),
+IV B/51/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/6,in_force,,Reglement über die Qualifikationsverfahren in der beruflichen Grundbildung,
+IV B/51/7,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/7,repealed,,Reglement über den Lehrlingsurlaub,Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 24)
+IV B/51/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/8,in_force,,Reglement über die Berufsmaturität,
+IV B/51/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/9,in_force,,"Schulordnung Bildungszentrum Gesundheit und Soziales (Schulordnung BZGS, SOBZGS)",
+IV B/51/9/1,abrogated,2022-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/9/1,repealed,,Schulordnung der Pflegeschule Glarus,Ausser Kraft! (aufgehoben am 30.05.2022 per 01.08.2022 - SBE 2022 22)
+IV B/51/9/2,abrogated,2022-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/9/2,repealed,,Promotionsordnung für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an der Pflegeschule Glarus,Ausser Kraft! (aufgehoben am 30.05.2022 per 01.08.2022 - SBE 2022 22)
+IV B/51/9/3,abrogated,2022-12-06,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/51/9/3,repealed,,Promotionsordnung der Pflegeschule Glarus für den Ausbildungsgang zur Fachangestellten Gesundheit FAGE,Ausser Kraft! (aufgehoben am 06.12.2022 per 06.12.2022 - SBE 2022 56)
+IV B/6/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/6/1,in_force,,"Gesetz über die musikalische Bildung (Musikschulgesetz, MSG)",
+IV B/6/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/6/2,repealed,,"Verordnung zum Gesetz über die musikalische Bildung (Musikschulverordnung, MSV)",
+IV B/7/1,abrogated,2022-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/7/1,in_force,,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Universitätsvereinbarung,Ausser Kraft! (aufgehoben am 27.06.2019 per 01.01.2022 - SBE 2021 24)
+IV B/7/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/7/2,in_force,,"Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV)",
+IV B/7/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/7/3,in_force,,Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat),
+IV B/71/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/71/1,in_force,,Interkantonale Fachhochschulvereinbarung (FHV),
+IV B/71/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/71/2,in_force,,Vereinbarung über die «Ost – Ostschweizer Fachhochschule»,
+IV B/711/1,abrogated,2016-10-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/711/1,repealed,,Beschluss über die Genehmigung der Vereinbarung über die Hochschule Rapperswil,Ausser Kraft! (aufgehoben am 07.06.2016 per 01.10.2016 - SBE 2016 17)
+IV B/711/2,abrogated,2016-10-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/711/2,repealed,2016-10-01,Vereinbarung über die Hochschule Rapperswil,Ausser Kraft! (aufgehoben am 07.06.2016 per 01.10.2016 - SBE 2016 17)
+IV B/711/2/1,abrogated,2016-10-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/711/2/1,repealed,2016-10-01,Verwaltungsvereinbarung über die Folgen des Austritts des Kantons Zürich aus der Vereinbarung über die Hochschule Rapperswil,Ausser Kraft! (aufgehoben am 07.06.2016 per 01.10.2016 - SBE 2016 17)
+IV B/711/3,abrogated,2020-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/711/3,repealed,2020-01-01,Verordnung über Organisation und Verfahren der Rekurskommission des interkantonalen Technikums Rapperswil (Ingenieurschule),Ausser Kraft! (aufgehoben am 15.02.2019 per 01.01.2020 - SBE 2019 42)
+IV B/711/4,abrogated,2020-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV B/711/4,repealed,2020-01-01,Vereinbarung über die Hochschule Rapperswil,Ausser Kraft! (aufgehoben am 15.02.2019 per 01.01.2020 - SBE 2019 42)
+IV C/1/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV C/1/2,repealed,,,number not in the portal's index
+IV C/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV C/1/3,in_force,,Reglement über die Weiterbildung der Lehrpersonen,
+IV C/2/2,abrogated,2026-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV C/2/2,repealed,,Reglement betreffend Beurlaubung von Lehrpersonen,Ausser Kraft! (aufgehoben am 24.06.2026 per 01.08.2026 - SBE 2026 26)
+IV C/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV C/2/3,in_force,,Berufsauftrag für die Lehrpersonen der Volksschule,
+IV C/2/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV C/2/4,in_force,,Verordnung zur Beurteilung und Förderung der Lehrpersonen,
+IV C/2/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV C/2/5,in_force,,Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes,
+IV C/2/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV C/2/6,in_force,,"Verordnung über die Intensivweiterbildung der Lehrpersonen kantonaler Schulen (Intensivweiterbildungsverordnung, IWV)",
+IV D/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV D/1/1,in_force,,Gesetz über die Förderung von Turnen und Sport,
+IV D/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV D/1/2,in_force,,Sportverordnung,
+IV D/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV D/1/3,in_force,,Sportfondsverordnung,
+IV D/1/4,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV D/1/4,repealed,,Reglement über den freiwilligen Schulsport,Ausser Kraft! (aufgehoben am 03.07.2014 per 01.09.2014 - SBE 2014 55)
+IV E/1,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/1,repealed,,Beschluss betreffend die Gründung eines kantonalen Stipendienfonds,Ausser Kraft! (aufgehoben am 04.05.2014 per 01.09.2014 - SBE 2014 38)
+IV E/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/1/1,in_force,,Gesetz über die Ausbildungs- und Schulgeldbeiträge (Stipendiengesetz),
+IV E/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/1/3,in_force,,Verordnung über die Ausbildungs- und Schulgeldbeiträge (Stipendienverordnung),
+IV E/10,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/10,in_force,,Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen,
+IV E/2,abrogated,2012-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/2,repealed,,"Verordnung über Stipendien, Studiendarlehen und Schulgeldbeiträge (Stipendienverordnung)",Ausser Kraft! (aufgehoben am 19.06.2012 per 01.08.2012 - SBE XII/4 236)
+IV E/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/3,in_force,,Joh. Rudolf Marty-Stiftung,
+IV E/4,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/4,repealed,,Beschluss des Landrates vom 18. Mai 1927 über die Aenderung einiger Bestimmungen,Ausser Kraft! (aufgehoben am 25.06.2014 per 01.09.2014 - SBE 2014 49)
+IV E/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/5,in_force,,Verordnung über den Marty’schen Stipendienfonds,
+IV E/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/6,in_force,,Verordnung über den Stipendienfonds Friedrich Streiff-Thiriet,
+IV E/7,abrogated,2012-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/7,repealed,,Reglement über die Ausrichtung von Stipendien und Studiendarlehen (Stipendienreglement),Ausser Kraft! (aufgehoben am 19.06.2012 per 01.08.2012)
+IV E/8,abrogated,2012-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV E/8,repealed,,Verordnung über Beitragsleistungen an Träger ausserkantonaler Schulen und über die Ausrichtung von Schulgeldbeiträgen (Schulgeldverordnung),Ausser Kraft! (aufgehoben am 19.06.2012 per 01.08.2012)
+IV F/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV F/1,in_force,,Gesetz über die Förderung des kulturellen Lebens,
+IV F/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV F/1/1,in_force,,Kulturfondsverordnung,
+IV F/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV F/2,in_force,,Verordnung über die Landesbibliothek,
+IV F/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV F/3,repealed,,,number not in the portal's index
+IV G/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/1/1,in_force,,Gesetz über den Natur- und Heimatschutz,
+IV G/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/1/2,in_force,,Kantonale Natur- und Heimatschutzverordnung,
+IV G/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/1/3,in_force,,Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung,
+IV G/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/1/4,in_force,,Verordnung über den Fonds für Natur- und Landschaftsschutz,
+IV G/1/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/1/7,in_force,,Verordnung über die Naturschutzbewirtschaftungsbeiträge,
+IV G/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/2/1,in_force,,Verordnung über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz,
+IV G/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/3/1,in_force,,Verordnung über den Arten- und Biotopschutz,
+IV G/3/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/3/2,in_force,,"Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz (Kantonales Tierschutz- und Tierseuchengesetz, EG zum TSchG und TSG)",
+IV G/3/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/3/3,in_force,,Verordnung über den Schutz der Pilze,
+IV G/3/4,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/3/4,repealed,,Beschluss über die Schaffung eines kantonalen Heckeninventars,Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 25)
+IV G/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/4/1,in_force,,Verordnung über Ausgrabungen und Funde,
+IV G/5/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/1,in_force,,Beschluss über den Schutz der Torfstichseen und ihrer Umgebung,
+IV G/5/10,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/10,in_force,,Beschluss über den Schutz des Chli Gäsitschachens (Schutzbeschluss Chli Gäsitschachen),
+IV G/5/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/2,in_force,,"Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis",
+IV G/5/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/3,in_force,,Beschluss über den Schutz des Amphibienlaichgebietes «Feldbach» Mollis (Schutzbeschluss Feldbach),
+IV G/5/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/4,in_force,,Beschluss über den Schutz des Auenobjektes «Hinter Klöntal»,
+IV G/5/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/5,in_force,,"Beschluss über den Schutz der «Lochsite», Gemeinde Sool",
+IV G/5/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/6,in_force,,Beschluss über den Schutz des Äschensees in Elm,
+IV G/5/7,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/7,repealed,,"Beschluss über den Schutz des Hochplateaus Mutten, Gemeinde Linthal",Ausser Kraft! (aufgehoben am 28.11.2017 per 01.01.2018 - SBE 2017 27)
+IV G/5/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/8,in_force,,"Beschluss über den Schutz des Rieterwaldes, Mollis",
+IV G/5/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IV G/5/9,in_force,,Beschluss über den Schutz der Landig am Linthkanal (Schutzbeschluss Landig),
+IX A/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX A/2,in_force,,Beschluss über Massnahmen zur wirtschaftlichen Förderung des Kantons Glarus,
+IX A/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX A/4,in_force,,Gesetz über die Standortförderung (Standortförderungsgesetz),
+IX A/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX A/4/1,in_force,,Verordnung zu den Kriterien für die Entwicklung von Flächen und Immobilien (VKEF),
+IX A/5,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX A/5,repealed,,Gesetz über Investitionshilfe für Berggebiete (Investitionshilfegesetz),Ausser Kraft! (aufgehoben am 05.05.2013 per 01.01.2014 - SBE 2013 24)
+IX B/21/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/21/1,in_force,,Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz),
+IX B/21/2,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/21/2,repealed,,Verordnung zum Ruhetagsgesetz (Ruhetagsgesetz),Ausser Kraft! (aufgehoben am 25.06.2014 per 01.09.2014 - SBE 2014 52)
+IX B/21/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/21/3,in_force,,Verordnung über den Vollzug des Ruhetagsgesetzes (Ruhetagsverordnung),
+IX B/22/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/22/1,in_force,,"Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz, GGG)",
+IX B/22/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/22/2,in_force,,"Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbeverordnung, GGV)",
+IX B/22/7,abrogated,2021-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/22/7,repealed,,"Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken",Ausser Kraft! (aufgehoben am 26.01.2021 per 01.01.2021 - SBE 2021 03)
+IX B/22/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/22/8,in_force,,Gebührentarif für Geldspiel- und Unterhaltungsautomaten sowie Spielsalons,
+IX B/23/1,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/23/1,repealed,,Kantonales Einführungsgesetz zum Bundesgesetz über das Filmwesen (Kantonales Filmgesetz),Ausser Kraft! (aufgehoben am 04.03.2014 per 01.01.2014 - SBE 2014 06)
+IX B/23/2,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/23/2,repealed,,Verordnung über Einrichtung und Betrieb von Unternehmen der Filmvorführung (Filmverordnung),Ausser Kraft! (aufgehoben am 04.03.2014 per 01.01.2014 - SBE 2014 06)
+IX B/24/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/24/1,in_force,,Kantonales Geldspielgesetz (KGG),
+IX B/24/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/24/2,in_force,,Verordnung zum Kantonalen Geldspielgesetz (VKGG),
+IX B/24/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/24/3,in_force,,Gesamtschweizerisches Geldspielkonkordat (GSK),
+IX B/24/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/24/4,in_force,,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020),
+IX B/24/5,abrogated,2021-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/24/5,repealed,2021-01-01,Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten,Ausser Kraft! (aufgehoben am 26.01.2021 per 01.01.2021 - SBE 2021 03)
+IX B/25/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/25/1,in_force,,Gesetz über die Handels- und Gewerbetätigkeiten,
+IX B/25/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/25/2,repealed,,Verordnung zum Gesetz über die Handels- und Gewerbetätigkeiten (HGV),
+IX B/25/3,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/25/3,repealed,,Vollziehungsverordnung zum Bundesgesetz über Mass und Gewicht,Ausser Kraft! (aufgehoben am 04.03.2014 per 01.01.2014 - SBE 2014 06)
+IX B/25/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/25/5,in_force,,"Verordnung über den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Vollzugsverordnung zum Waffengesetz)",
+IX B/25/7,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/25/7,repealed,,Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe,Ausser Kraft! (aufgehoben am 25.06.2014 per 01.09.2014 - SBE 2014 53)
+IX B/25/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/25/8,in_force,,Verordnung über den Vollzug des Bundesgesetzes über explosionsgefährliche Stoffe,
+IX B/26/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/26/1,in_force,,Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit,
+IX B/31/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/31/1,in_force,,Gesetz über die Glarner Kantonalbank (Kantonalbankgesetz),
+IX B/31/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/31/2,in_force,,Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank,
+IX B/31/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/31/3,repealed,,,number not in the portal's index
+IX B/31/4,abrogated,2013-04-23,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/31/4,repealed,,Reglement betreffend Entschädigung der Mitglieder des Bankrates der Glarner Kantonalbank (Entschädigungsreglement Glarner Kantonalbank),Ausser Kraft! (aufgehoben am 23.04.2013 per 23.04.2013)
+IX B/32/2,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/32/2,repealed,,Beschluss über die Bezeichnung der kantonalen Depositenstellen,Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 27)
+IX B/42/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/42/1,in_force,,Gesetz über den Bergbau,
+IX B/42/2,abrogated,2014-08-19,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX B/42/2,repealed,,Beschluss über den Beitritt des Kantons Glarus zum Konkordat betreffend die Schürfung und Ausbeutung von Erdöl,Ausser Kraft! (aufgehoben am 19.08.2014 per 19.08.2014 - SBE 2014 43)
+IX C/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX C/1/1,in_force,,"Gesetz zur Entwicklung des Tourismus (Tourismusentwicklungsgesetz, TEG)",
+IX C/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX C/1/2,in_force,,"Verordnung zum Tourismusentwicklungsgesetz (Tourismusentwicklungsverordnung, TEV)",
+IX C/1/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX C/1/3,repealed,,,number not in the portal's index
+IX C/2,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX C/2,repealed,,Beschluss über das Bergführerwesen,Ausser Kraft! (aufgehoben am 04.03.2014 per 01.01.2014 - SBE 2014 06)
+IX D/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/1/1,in_force,,"Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht (EG LwG)",
+IX D/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/1/2,in_force,,Kantonale Landwirtschaftsverordnung (LwVO),
+IX D/1/3,abrogated,2015-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/1/3,repealed,,Verordnung über die Förderung des ökologischen Ausgleichs,Ausser Kraft! (aufgehoben am 16.12.2014 per 01.01.2015 - SBE 2014 69)
+IX D/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/1/4,in_force,,Verordnung über die Erhebung von Gebühren für landwirtschaftliche Beratungen des Kantons Glarus (Gebührenverordnung Landwirtschaft),
+IX D/2/1,abrogated,2014-05-04,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/2/1,repealed,,Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht,Ausser Kraft! (aufgehoben am 04.05.2014 per 04.05.2014 - SBE 2014 30)
+IX D/2/7,abrogated,2014-05-04,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/2/7,repealed,,Einführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht,Ausser Kraft! (aufgehoben am 04.05.2014 per 04.05.2014 - SBE 2014 30)
+IX D/2/8,abrogated,2015-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/2/8,repealed,,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über das bäuerlichen Bodenrecht und des Einführungsgesetzes zum Bundesgesetz über die landwirtschaftlichen Pacht,Ausser Kraft! (aufgehoben am 16.12.2014 per 01.01.2015 - SBE 2014 69)
+IX D/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/3/1,in_force,,Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für Sömmerungsbetriebe (Pachtzins-Verordnung),
+IX D/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/4/1,in_force,,Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen (Strukturverbesserungsverordnung; kant. SVV),
+IX D/5/1,abrogated,2015-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/5/1,repealed,,Verordnung über die landwirtschaftliche Ausbildung und Beratung,Ausser Kraft! (aufgehoben am 16.12.2014 per 01.01.2015 - SBE 2014 69)
+IX D/5/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/5/2,repealed,,,number not in the portal's index
+IX D/5/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/5/3,repealed,,,number not in the portal's index
+IX D/621/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/621/1,in_force,,Verordnung über den Weinbau (Kantonale Weinbauverordnung),
+IX D/621/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/621/2,in_force,,Verordnung über die kontrollierten Ursprungsbezeichnungen für Weine,
+IX D/631/2,abrogated,2016-03-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/631/2,repealed,,Verordnung betreffend die Ausübung des Viehhandels,Ausser Kraft! (aufgehoben am 09.09.2014 per 01.03.2016 - SBE 2016 05)
+IX D/631/3,abrogated,2016-03-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/631/3,repealed,2016-03-01,Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat),Ausser Kraft! (aufgehoben am 09.09.2014 per 01.03.2016 - SBE 2016 05)
+IX D/631/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/631/4,in_force,,Interkantonale Vereinbarung zur Aufhebung des Viehhandelskonkordats (Interkantonale Übereinkunft über den Viehhandel vom 13. September 1943),
+IX D/631/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/631/5,in_force,,Gesetz über die Bienenzucht und Bienenhaltung,
+IX D/631/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/631/6,in_force,,Verordnung über die Bienenzucht und die Bienenhaltung,
+IX D/632/1,abrogated,2015-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/632/1,repealed,,Beschluss betreffend den Vollzug der eidgenössischen Milchqualitätsverordnung,Ausser Kraft! (aufgehoben am 16.12.2014 per 01.01.2015 - SBE 2014 69)
+IX D/633/1,abrogated,2012-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/633/1,repealed,,Beschluss betreffend den Vollzug des Bundesgesetzes vom 1. Juli 1966 über die Bekämpfung von Tierseuchen (Tierseuchengesetz),Ausser Kraft! (aufgehoben am 06.05.2012 per 01.07.2012)
+IX D/633/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/633/2,in_force,,"Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz (Veterinärverordnung, VetV)",
+IX D/633/3,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/633/3,repealed,,Verordnung über die Beseitigung von Tierkörpern,Ausser Kraft! (aufgehoben am 17.09.2013 per 01.01.2014 - SBE 2013 35)
+IX D/633/4,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/633/4,repealed,,Verordnung über die Bezeichnung und Nutzung des Hunderegisters (Hundedatenbank),Ausser Kraft! (aufgehoben am 17.09.2013 per 01.01.2014 - SBE 2013 35)
+IX D/633/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/633/5,in_force,,"Verordnung über die Viehsteuer (Viehsteuerverordnung, ViehStV)",
+IX D/633/6,abrogated,2024-10-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/633/6,repealed,,"Verordnung über die obligatorische Moderhinke-Sanierung (Klauenfäule) der Schafbestände im Kanton Glarus (Moderhinkeverordnung, ModV)",Ausser Kraft! (aufgehoben am 14.11.2023 per 01.10.2024 - SBE 2023 40)
+IX D/633/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/633/8,in_force,,Weisung über die Entsorgungsbeiträge für Nutztierhalter (Entsorgungsbeitragsweisung),
+IX D/7/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX D/7/1,in_force,,Normalarbeitsvertrag Landwirtschaft,
+IX E/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX E/1/1,in_force,,Einführungsgesetz zum Bundesgesetz über den Wald,
+IX E/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX E/1/2,in_force,,Verordnung zum kantonalen Waldgesetz,
+IX E/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX E/1/3,in_force,,"Verordnung zum Schutz vor Naturgefahren (Naturgefahrenverordnung, NGV)",
+IX E/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX E/2/1,in_force,,Beschluss über den Beitritt zur Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM) und über die Gewährung eines Baukredites von 175 500 Franken,
+IX E/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX E/2/3,in_force,,Dienstinstruktion für die Revierförster,
+IX E/2/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/IX E/2/4,in_force,,Verordnung für die forstliche Planung,
+V A/11/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/1,in_force,,Polizeigesetz (PolG),
+V A/11/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/2,in_force,,Polizeiverordnung,
+V A/11/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/3,repealed,,,number not in the portal's index
+V A/11/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/4,in_force,,Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei,
+V A/11/5,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/5,repealed,,,number not in the portal's index
+V A/11/6,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/6,repealed,,,number not in the portal's index
+V A/11/7,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/7,repealed,,,number not in the portal's index
+V A/11/8,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/8,repealed,,,number not in the portal's index
+V A/11/9,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/11/9,repealed,,,number not in the portal's index
+V A/12/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/12/1,in_force,,Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit,
+V A/12/1/1,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/12/1/1,repealed,,Beschluss zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit,Ausser Kraft! (aufgehoben am 03.07.2014 per 01.09.2014 - SBE 2014 57)
+V A/12/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/12/1/2,in_force,,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit,
+V A/12/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/12/2,in_force,,Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
+V A/12/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/12/2/1,in_force,,Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
+V A/12/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/12/3,in_force,,Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat),
+V A/12/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/12/3/1,in_force,,Beitritt zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten,
+V A/2/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V A/2/1,repealed,,,number not in the portal's index
+V C/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/1,in_force,,Gesetz über den Brandschutz und die Feuerwehr (Brandschutzgesetz),
+V C/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/2,in_force,,Verordnung zum Gesetz über den Brandschutz und die Feuerwehr (Brandschutzverordnung),
+V C/1/3,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/3,repealed,,Vollzugsverordnung zum Brandschutzgesetz,Ausser Kraft! (aufgehoben am 05.11.2013 per 01.01.2014 - SBE 2013 42)
+V C/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/4,in_force,,Kantonales Feuerwehrreglement,
+V C/1/5,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/5,repealed,,Tarif für die Verrechnung von Feuerwehreinsatzkosten,Ausser Kraft! (aufgehoben am 05.11.2013 per 01.01.2014 - SBE 2013 42)
+V C/1/6,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/6,repealed,,Reglement über die Besoldung und Entschädigung von Feuerwehrdienstleistenden,Ausser Kraft! (aufgehoben am 05.11.2013 per 01.01.2014 - SBE 2013 42)
+V C/1/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/7,in_force,,Präventionsreglement,
+V C/1/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/1/8,in_force,,Gebührenreglement über den Brandschutz und das Kaminfegerwesen,
+V C/4/1,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/4/1,repealed,,Kaminfegertarif,Ausser Kraft! (aufgehoben am 05.11.2013 per 01.01.2014 - SBE 2013 42)
+V C/4/2,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/4/2,repealed,,Vorschriften für den Kaminfegerdienst,Ausser Kraft! (aufgehoben am 05.11.2013 per 01.01.2014 - SBE 2013 42)
+V C/4/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V C/4/3,in_force,,Kaminfegerreglement,
+V D/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/1,repealed,,,number not in the portal's index
+V D/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/1/1,in_force,,"Gesetz über die Kantonale Sachversicherung Glarus (Sachversicherungsgesetz, SachVG)",
+V D/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/1/2,in_force,,Vollzugsreglement zum Sachversicherungsgesetz,
+V D/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/1/3,in_force,,Prämientarif für die Versicherung im Monopol,
+V D/1/4,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/1/4,repealed,,Geschäftsreglement der kantonalen Sachversicherung (Geschäftsreglement KSV),Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 27)
+V D/1/5,abrogated,2013-08-22,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/1/5,repealed,,Reglement über das Schätzungswesen der Kantonalen (Schätzungsreglement KSV),Ausser Kraft! (aufgehoben am 17.02.2011 per 22.08.2013)
+V D/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/1/6,in_force,,Beschluss über den Beitritt der Kantonalen Sachversicherung zum Schweizerischen Pool für Erdbebenversicherung,
+V D/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/2/1,in_force,,Entschädigungsreglement für den Verwaltungsrat der Glarnersach,
+V D/2/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/2/2,in_force,,"Verordnung über die Aufsicht des Regierungsrates bei der Kantonalen Sachversicherung (Aufsichtsverordnung Glarnersach, VAGL)",
+V D/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V D/2/3,in_force,,Personalreglement Glarnersach,
+V E/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V E/2,in_force,,"Verordnung über das Militärwesen (Militärverordnung, MV)",
+V E/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V E/3,in_force,,Verordnung über den Militärunterstützungsfonds,
+V F/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V F/1,in_force,,Gesetz über den Zivilschutz,
+V F/1/2,abrogated,2014-04-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V F/1/2,repealed,,Reglement über Organisation und Kostentragung der gemeinsamen Anlagen und Einrichtungen des Zivilschutzes,Ausser Kraft! (aufgehoben am 18.03.2014 per 01.04.2014 - SBE 2014 09)
+V F/1/3,abrogated,2014-04-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V F/1/3,repealed,,Reglement über Organisation und Kostentragung der Anlagen und Einrichtungen des Zivilschutz-Sanitätsdienstes,Ausser Kraft! (aufgehoben am 18.03.2014 per 01.04.2014 - SBE 2014 09)
+V F/1/4,abrogated,2014-04-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V F/1/4,repealed,,Reglement über den Bau von Pflichtschutzräumen,Ausser Kraft! (aufgehoben am 18.03.2014 per 01.04.2014 - SBE 2014 09)
+V F/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V F/2,in_force,,"Verordnung zum Gesetz über den Zivilschutz (Zivilschutzverordnung, ZSVO)",
+V G/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V G/1,in_force,,"Gesetz über den Bevölkerungsschutz (Bevölkerungsschutzgesetz, BevG GL)",
+V G/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V G/2,in_force,,"Verordnung zum Gesetz über den Bevölkerungsschutz (Bevölkerungsschutzverordnung, BevV)",
+V H/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V H/1,in_force,,"Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung (Kantonales Landesversorgungsgesetz, LvG)",
+V H/2,abrogated,2013-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V H/2,repealed,,"Gesetz über vorsorgliche Massnahmen bei Störungen der wirtschaftlichen Landesversorgung, bei Katastrophen und kriegerischen Ereignissen (Notrechtsgesetz)",Ausser Kraft! (aufgehoben am 06.05.2012 per 01.09.2013)
+V H/3,abrogated,2013-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V H/3,repealed,,Verordnung über die Notorganisation im Kanton Glarus (Notrechtsverordnung),Ausser Kraft! (aufgehoben am 27.08.2013 per 01.09.2013 - SBE 2020 14)
+V H/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/V H/4,in_force,,"Verordnung zum Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung (Kantonale Landesversorgungsverordnung, LvV)",
+VI A/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/1/2,in_force,,"Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden (Finanzhaushaltgesetz, FHG)",
+VI A/1/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/1/2/1,repealed,,"Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden (Finanzhaushaltverordnung, FHV)",
+VI A/1/2/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/1/2/2,in_force,,"Richtlinie über die Beschaffung der Liquidität und die Anlage des Finanzvermögens (Anlagerichtlinie, ARL)",
+VI A/1/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/1/3,repealed,,,number not in the portal's index
+VI A/1/3/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/1/3/1,repealed,,,number not in the portal's index
+VI A/1/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/1/4,repealed,,,number not in the portal's index
+VI A/1/4/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/1/4/1,repealed,,,number not in the portal's index
+VI A/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI A/2/1,in_force,,"Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden (Finanzausgleichsgesetz, FAG)",
+VI C/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/1,in_force,,Steuergesetz (StG),
+VI C/1/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/1/1,in_force,,"Verordnung über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei den Kantons- und Gemeindesteuern (Kantonale Verordnung über die kalte Progression, KVKP)",
+VI C/1/10,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/10,in_force,,Verordnung über die Durchführung der pauschalen Steueranrechnung,
+VI C/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/2,in_force,,Verordnung zum Steuergesetz (Steuerverordnung; StV),
+VI C/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/3,in_force,,"Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit (Berufskostenverordnung, BKV)",
+VI C/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/4,in_force,,Verordnung über die Bewertung der Grundstücke,
+VI C/1/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/5,in_force,,Verordnung über die Quellensteuer natürlicher und juristischer Personen,
+VI C/1/5/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/5/1,in_force,,Beschluss über Höhe und Verfahren der Bezugsprovision bei der Quellensteuer,
+VI C/1/5/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/5/2,in_force,,Quellensteuertarife,
+VI C/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/6,in_force,,"Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens (Liegenschaftskostenverordnung, KLKV)",
+VI C/1/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/7,in_force,,"Verordnung über den Steuerbezug (Steuerbezugsverordnung, StBV)",
+VI C/1/7/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/7/1,in_force,,"Verordnung über Zinsen, Skonti und Bezugslimiten für die Kantons- und Gemeindesteuern",
+VI C/1/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/8,repealed,,Verordnung über die elektronische Einreichung der Steuererklärung (ETax-Verordnung; ETaxV),
+VI C/1/9,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/1/9,repealed,,Reglement über Beiträge aus dem Ausgleichsfonds für Effizienzverbesserungen,Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 23)
+VI C/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/2/1,in_force,,Verordnung zum Bundesgesetz über die direkte Bundessteuer,
+VI C/2/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/2/2,in_force,,Verordnung zum Bundesgesetz über die Verrechnungssteuer,
+VI C/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/2/3,in_force,,Verordnung über den Vollzug der Rückerstattung des zusätzlichen Steuerrückbehaltes USA,
+VI C/2/4,abrogated,2019-10-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/2/4,repealed,,Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe,Ausser Kraft! (aufgehoben am 28.08.2019 per 01.10.2019 - SBE 2019 28)
+VI C/2/4/1,abrogated,2024-12-10,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/2/4/1,repealed,,Verordnung über den Vollzug der Vorschiften zur Wehrpflichtersatzabgabe,Ausser Kraft! (aufgehoben am 03.12.2024 per 10.12.2024 - SBE 2024 38)
+VI C/4/1,abrogated,2019-05-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/4/1,repealed,,Gebührentarif für die Einwohnerkontrollen,Ausser Kraft! (aufgehoben am 23.04.2019 per 01.05.2019 - SBE 2019 09)
+VI C/4/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/4/2,repealed,,,number not in the portal's index
+VI C/4/6,abrogated,2014-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/4/6,repealed,,Beschluss über die Hundetaxen,Ausser Kraft! (aufgehoben am 17.09.2013 per 01.01.2014 - SBE 2013 35)
+VI C/4/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI C/4/7,in_force,,Verordnung über die Gebühren der Arbeitsmarktbehörde,
+VI D/1,abrogated,2018-11-23,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI D/1,repealed,2018-11-23,"Abkommen über Befreiung von Erbschafts- und Schenkungssteuern bei Vermächtnissen zu öffentlichen, gemeinnützigen, wohltätigen und religiösen Zwecken",Ausser Kraft! (aufgehoben am 13.11.2018 per 23.11.2018 - SBE 2018 37)
+VI D/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI D/2,repealed,,Übersicht über die Gegenrechtsvereinbarungen über die Befreiung von der Erbschafts- und Schenkungssteuer,
+VI D/3,abrogated,2018-11-23,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI D/3,repealed,,Gegenrechtsvereinbarung zwischen den Kantonen Glarus und Wallis über die Befreiung von Erbschafts- und Schenkungssteuern,Ausser Kraft! (aufgehoben am 13.11.2018 per 23.11.2018 - SBE 2018 37)
+VI D/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI D/4,in_force,,Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,
+VI E/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/1/1,in_force,,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung vom 22. November 1973 über den Salzverkauf in der Schweiz,
+VI E/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/1/2,in_force,,Interkantonale Vereinbarung über den Salzverkauf in der Schweiz,
+VI E/211/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/1,in_force,,Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz),
+VI E/211/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/2,in_force,,Verordnung zum kantonalen Jagdgesetz (Jagdverordnung),
+VI E/211/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/3,in_force,,Verordnung über die Verhütung und Vergütung von Wildschäden (Wildschadenverordnung),
+VI E/211/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/4,in_force,,Verordnung über den Vollzug der Jagdgesetzgebung,
+VI E/211/5,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/5,repealed,,Beschluss über die Auszahlung von Prämien für erlegte Füchse und Steinmarder,Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 25)
+VI E/211/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/6,in_force,,Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen,
+VI E/211/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/7,in_force,,"Verordnung über die Gebühren für Dienstleistungen der Jagd- und Fischereibehörden (Gebührenverordnung Jagd und Fischerei, GebVJF)",
+VI E/211/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/8,in_force,,Reglement für die kantonalen Jagd- und Fischereiaufsichtsorgane (JFAOR),
+VI E/211/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/211/9,in_force,,Verordnung über den Einbezug von Jagdberechtigten im Umgang mit Wölfen (VEJW),
+VI E/212/1,abrogated,2013-05-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/212/1,repealed,,Verordnung über die Eignungsprüfung für Jäger,Ausser Kraft! (aufgehoben am 02.04.2013 per 01.05.2013 - SBE 2013 12)
+VI E/212/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/212/2,in_force,,"Verordnung über die Jagdausbildung (Jagdausbildungsverordnung, JAV)",
+VI E/212/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/212/3,in_force,,Verordnung über die Jagdhunde (Jagdhundeverordnung),
+VI E/212/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/212/4,in_force,,"Verordnung über den Nachweis der Treffsicherheit (Treffsicherheitsnachweisverordnung, TsNwV)",
+VI E/22/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/22/1,in_force,,Beschluss über den Schutz von Vögeln,
+VI E/22/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/22/3,in_force,,Bannbezirksgrenzen,
+VI E/22/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/22/4,in_force,,Beschluss über die Schaffung von Schongebieten für Feldhasen,
+VI E/22/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/22/5,in_force,,Beschluss über Schongebiete für Murmeltiere,
+VI E/22/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/22/6,in_force,,Beschluss über die Bannung des Gebietes Bergli–Bitziberg in der Gemeinde Glarus gegen jegliche Jagd,
+VI E/22/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/22/7,repealed,,"Verordnung über die Wildruhezonen (Wildruhezonenverordnung, WrZV)",
+VI E/22/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/22/8,in_force,,Verordnung über das Jagdverbot bei den Fabrikweihern in Niederurnen,
+VI E/31/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/31/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Fischerei (Kantonales Fischereigesetz),
+VI E/31/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/31/2,in_force,,Verordnung über die Fischerei,
+VI E/31/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/31/3,repealed,,Verordnung über den Vollzug der Fischereigesetzgebung,
+VI E/31/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/31/4,in_force,,Verordnung über die Patenttaxen für die Fischerei im Walensee,
+VI E/331/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/331/1,in_force,,"Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee",
+VI E/331/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/331/2,repealed,2011-01-01,,number not in the portal's index
+VI E/331/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/331/3,in_force,,Ausführungsbestimmungen über die Fischerei im Linthkanal,
+VI E/331/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/331/4,in_force,,Ausführungsbestimmungen über die Fischerei im Walensee,
+VI E/331/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/331/5,in_force,,Interkantonale Vereinbarung zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden,
+VI E/332/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI E/332/1,in_force,,Vereinbarung zwischen der Regierung des Kantons Glarus und den Kraftwerken Sernf-Niederenbach AG Schwanden (SN) über die Fischerei im Stausee in der Garichte und im Regulierweiher in der Höfliegg in Engi,
+VI F/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI F/1,in_force,,Beschluss betreffend Beteiligung des Kantons Glarus bei der Schweizerischen Nationalbank,
+VI F/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VI F/2,in_force,,Public Corporate Governance-Richtlinie (PCG-RL),
+VII A/1/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/1/1,repealed,,,number not in the portal's index
+VII A/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/1/2,in_force,,Kantonaler Richtplan 2018,
+VII A/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/1/3,in_force,,Kantonaler Richtplan Glarus 2018 - Text,
+VII A/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/1/4,in_force,,Kantonaler Richtplan Glarus 2018 - Plan,
+VII A/1/5,abrogated,2016-06-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/1/5,repealed,,Kantonaler Richtplan Glarus 2004 - Plan Energie,Ausser Kraft! (aufgehoben am 03.03.2015 per 01.06.2016)
+VII A/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/1/6,in_force,,Fortschreibung Richtplan S3.01 «700 ha Umfang Siedlungsgebiet»,
+VII A/1/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/1/7,in_force,,"Fortschreibung Richtplan E5.01 «Haltengut, Mollis»",
+VII A/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/2/1,in_force,,Einführungsgesetz zum Geoinformationsgesetz (EG Geoinformationsgesetz; EG GeoIG),
+VII A/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/2/3,in_force,,"Verordnung zum Einführungsgesetz zum Geoinformationsgesetz (Kantonale Geoinformationsverordnung, kGeoIV)",
+VII A/2/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/2/4,in_force,,"Verordnung über die Gebühren für Zugang, Abgabe und Nutzung von Geodaten und Geodiensten (Geodatengebührenverordnung, GeoGV)",
+VII A/2/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII A/2/5,in_force,,Kantonale Verordnung über die amtliche Vermessung,
+VII B/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/1/1,in_force,,Raumentwicklungs- und Baugesetz (RBG),
+VII B/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/1/2,in_force,,Bauverordnung,
+VII B/1/3,abrogated,2018-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/1/3,repealed,,Verordnung über die Landumlegung,Ausser Kraft! (aufgehoben am 28.02.2018 per 01.07.2018 - SBE 2018 06)
+VII B/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/1/4,in_force,,"Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung (Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)",
+VII B/1/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/1/5,in_force,,Verordnung über die Gebühren für die Bearbeitung der Baugesuche durch die kantonalen Instanzen,
+VII B/2/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/2/3,in_force,,Beschluss über die Gewährung eines Kredites von 92 Mio. Franken für die Gesamtsanierung des Kantonsspitals,
+VII B/2/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/2/4,in_force,,"Beschluss über die Gewährung eines Kantonsbeitrages von 13,5 Millionen Franken zur Gesamterneuerung des Sportzentrums Glarner Unterland (SGU)",
+VII B/2/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/2/5,in_force,,"Beschluss über die Gewährung eines Kredites von 14,77 Millionen Franken für den Neubau der Mensa und für die Sanierung des Hauptgebäudes der Kantonalen Gewerblichen Berufsschule Ziegelbrücke",
+VII B/2/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/2/9,in_force,,Beschluss über die Erteilung eines Kredites von 9'415'000 Franken an die Braunwald-Standseilbahn AG für Erneuerungsarbeiten,
+VII B/3/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/3/1,repealed,,,number not in the portal's index
+VII B/531/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/531/1,in_force,,Beschluss über Verwertung von Wasserkräften im Kanton Glarus,
+VII B/531/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/531/1/1,in_force,,Kompetenzdelegation für die Konzessionierung neuer oder erweiterter Kleinwasserkraftwerke,
+VII B/531/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/531/2,in_force,,Beschluss betreffend die Wasserkraft des Löntsch,
+VII B/531/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/531/3,in_force,,Beschluss betreffend die Beteiligung des Kantons Glarus beim Erwerb der Kraftwerke Beznau-Löntsch,
+VII B/531/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/531/4,in_force,,Beschluss betreffend die Beteiligung des Landes an der Kraftwerke Linth-Limmern AG,
+VII B/532/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/1,in_force,,Erneuerung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden,
+VII B/532/10,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/10,in_force,,Konzession an die Gemeinde Oberurnen für die Ausnützung der Wasserkraft des Lochbaches,
+VII B/532/11,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/11,in_force,,Konzession an die Gemeinde Elm für die Ausnützung der Wasserkraft des Chüebodenbaches und des Bischofbaches in der Gemeinde Elm durch Zuleitung in das Wasserschloss des Kraftwerkes Güetli,
+VII B/532/12,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/12,in_force,,Erteilung einer Nachkonzession an den Tagwen Näfels für die Ausnützung der Wasserkräfte des Brändbaches (Oberseetal) im Elektrizitätswerk Näfels,
+VII B/532/13,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/13,in_force,,Konzession für die Ausnützung der Wasserkräfte des Niederurner Alpentales im Elektrizitätswerk Niederurnen,
+VII B/532/14,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/14,in_force,,Konzession für die Ausnützung der Wasserkraft der Linth an die Kalkfabrik Netstal AG,
+VII B/532/15,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/15,in_force,,Konzession für die Ausnützung der Wasserkraft des Mühlebaches an die Weseta Kraftwerke AG in Engi,
+VII B/532/16,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/16,in_force,,Konzession zur Ausnützung der Wasserkraft des Löntsch unterhalb des NOK-Kraftwerkes am Löntsch bis zur ehemaligen Wasserfassung des Dorfbaches Netstal,
+VII B/532/17,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/17,in_force,,Konzession für die Ausnützung der Wasserkraft des Ennendaner Dorfbaches in der Bleiche Ennenda,
+VII B/532/18,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/18,repealed,,,number not in the portal's index
+VII B/532/19,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/19,in_force,,Konzession für die Ausnützung der Wasserkraft der Linth in Mitlödi zwischen der Ennetlinthbrücke und dem Linthkrumm (Seidendruckerei),
+VII B/532/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/2,in_force,,Erneuerung der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf zwischen Engi-Vorderdorf und der Au in Schwanden,
+VII B/532/20,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/20,in_force,,Konzession für die Ausnützung der Wasserkraft des Sernf bzw. der Linth zwischen der Au in Schwanden und dem Linthkrumm in Mitlödi (Konzession Doppelpower),
+VII B/532/21,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/21,in_force,,Konzession für die Ausnützung der Wasserkraft des Brummbaches zwischen den Höhenkoten 1450 und 1250 m ü.M. in Braunwald,
+VII B/532/22,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/22,in_force,,Konzession für die Ausnützung der Wasserkraft der Linth zwischen der Einmündung des Brummbaches und der Einmündung der Schüttenrunse,
+VII B/532/23,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/23,in_force,,Konzession für die Ausnützung der Wasserkraft der Linth zwischen der Einmündung des Kraftwerks Legler in Diesbach und der Einmündung der Rufirunse,
+VII B/532/24,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/24,in_force,,Konzession für die Ausnützung der Wasserkraft des Oberdorfbachs unterhalb der Bleiche in Glarus,
+VII B/532/25,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/25,in_force,,Konzession für die Ausnützung der Wasserkraft des Tschudibergbachs und des Brummbachs unterhalb einer Höhe von 1200 m ü.M. bis zur bisherigen Fassung der Spinnerei Linthal am Brummbach und der Quelle auf der Brächalp auf der Höhe von 1227 m ü.M.,
+VII B/532/26,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/26,in_force,,"Konzession für die Ausnützung der Wasserkraft des unteren Mühlebachs unterhalb der Höhe 809,50 Meter über Meer bis zum Ausgleichsbecken der SN Energie in Engi-Vorderdorf",
+VII B/532/27,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/27,in_force,,Erneuerung der Konzession sowie der Nachkonzession für die Ausnützung der Wasserkraft des Luchsingerbachs ab 1104 Meter über Meer bis zur Einmündung in die Linth,
+VII B/532/28,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/28,in_force,,Konzession für die Ausnützung der Wasserkraft des Brummbachs zwischen der Höhe 1268 Meter über Meer und der Höhe 1076 Meter über Meer,
+VII B/532/29,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/29,in_force,,Konzession für die Ausnützung der Wasserkraft des Luchsingerbaches vom Mittelstafel der Bächialp bis zum Brunnenberg,
+VII B/532/3,abrogated,2011-08-21,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/3,repealed,,Übertragung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden und der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf von Engi bis Schwanden,Ausser Kraft! (aufgehoben am 24.06.2009 per 21.08.2011)
+VII B/532/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/4,in_force,,Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches,
+VII B/532/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/5,in_force,,Erteilung einer Nachkonzession zur Ausnützung der Wasserkräfte des Luchsingerbaches (6.2.2013),
+VII B/532/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/6,in_force,,Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth,
+VII B/532/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/7,in_force,,Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth und im Quellgebiet des Sernf,
+VII B/532/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/8,in_force,,Konzession für die Ausnützung der Wasserkräfte des Oberseetales im Elektrizitätswerk Näfels,
+VII B/532/9,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/532/9,repealed,,,number not in the portal's index
+VII B/55/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/55/1,in_force,,"Beschluss über die Genehmigung der Interkantonalen Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk",
+VII B/55/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/55/2,in_force,,"Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk",
+VII B/55/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/55/3,in_force,,Organisationsreglement zum Linthkonkordat,
+VII B/55/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/55/4,in_force,,Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes,
+VII B/55/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/55/5,in_force,,Verordnung über die Benutzung der Strassen des Linthwerkes,
+VII B/6/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/6/1,in_force,,Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee (Walenseegesetz),
+VII B/6/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII B/6/1/1,in_force,,Verordnung zum Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee,
+VII C/11/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/1,in_force,,Strassengesetz,
+VII C/11/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/1/1,in_force,,Verordnung zum Strassengesetz,
+VII C/11/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/2,in_force,,Strassenverzeichnis Kantonsstrassen,
+VII C/11/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/3,in_force,,Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen (Reklameverordnung),
+VII C/11/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/3/1,in_force,,Verordnung über den Vollzug der Reklameverordnung,
+VII C/11/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/4,in_force,,Beschluss über die den Ortsgemeinden zustehenden Anteile an die Unterhaltskosten der Gemeindestrassen,
+VII C/11/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/5,in_force,,Mehrjahres-Strassenbauprogramm; Gewährung von Krediten für die Jahre 2010 bis 2019,
+VII C/11/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/6,in_force,,Verordnung über den Lawinendienst für die Kantonsstrassen (VLK),
+VII C/11/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/8,in_force,,Kantonales Veloweggesetz (KVWG),
+VII C/11/8/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/8/1,in_force,,Verordnung über den Vollzug des kantonalen Veloweggesetzes (VV KVWG),
+VII C/11/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/9,in_force,,Verordnung über die Fuss- und Wanderwege,
+VII C/11/9/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/11/9/1,in_force,,Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege,
+VII C/12/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/12/1,in_force,,Kantonale Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen vom 8. März 1960,
+VII C/13/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/13/1,repealed,,,number not in the portal's index
+VII C/2/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/2/1,repealed,,,number not in the portal's index
+VII C/2/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII C/2/2,repealed,,,number not in the portal's index
+VII D/11/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/11/1,in_force,,Einführungsgesetz zum Bundesgesetz über den Strassenverkehr (EG SVG),
+VII D/11/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/11/2,in_force,,Verordnung über den Strassenverkehr,
+VII D/11/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/11/3,in_force,,Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege,
+VII D/11/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/11/4,in_force,,Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben,
+VII D/11/5,abrogated,2020-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/11/5,repealed,,Beschluss über die Erhebung von Ordnungsbussen durch nichtuniformierte Angestellte der Kantonspolizei,Ausser Kraft! (aufgehoben am 18.02.2020 per 01.01.2020 - SBE 2020 04)
+VII D/11/6,abrogated,2025-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/11/6,repealed,,Verordnung über den kantonalen Lawinenwarndienst,Ausser Kraft! (aufgehoben am 13.05.2025 per 01.07.2025 - SBE 2025 15)
+VII D/11/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/11/7,in_force,,Verordnung über den Vollzug zum Fahrverbot im Klöntal (Vollzugsverordnung Fahrverbot Klöntal),
+VII D/12/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/12/3,in_force,,"Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt (Strassen- und Schifffahrtsgebührenverordnung, StrGebV)",
+VII D/12/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/12/4,in_force,,"Verordnung über das ökologische Rabattsystem der Verkehrssteuern (Verkehrssteuernrabattverordnung, VStRV)",
+VII D/12/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/12/5,in_force,,Verordnung über die Gebühren für die Bewilligung von Veranstaltungen auf öffentlichen Strassen und von Strassensignalisationen,
+VII D/2/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/2/1,repealed,,,number not in the portal's index
+VII D/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/3/1,in_force,,Gesetz über die nicht eidgenössisch konzessionierten Transportanlagen,
+VII D/3/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/3/3,repealed,,,number not in the portal's index
+VII D/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/4/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt (Kantonales Schifffahrtsgesetz),
+VII D/4/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/4/2,in_force,,Verordnung zum Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt und zum Gesetz über die Besteuerung der Wasserfahrzeuge,
+VII D/4/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/4/3,in_force,,"Verordnung über die Melde-, Einwasserungsbewilligungs- und Reinigungspflicht für Schiffe (SMERV)",
+VII D/41/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/41/1,in_force,,Interkantonale Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee,
+VII D/41/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/41/2,in_force,,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee,
+VII D/41/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/41/4,in_force,,Verordnung über die Schifffahrt auf dem Linthkanal,
+VII D/421/2,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/421/2,repealed,,Beschluss des Regierungsrates betreffend Höchstgeschwindigkeit für Motorboote auf dem Klöntalersee,Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 27)
+VII D/43/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/43/1,in_force,,Gesetz über die Besteuerung der Wasserfahrzeuge,
+VII D/43/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/43/2,in_force,,Verordnung zum Gesetz über die Besteuerung der Wasserfahrzeuge,
+VII D/5/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/5/1,in_force,,Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes,
+VII D/6/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/6/1,in_force,,Gesetz über den öffentlichen Verkehr (öVG),
+VII D/6/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/6/1/1,in_force,,Verordnung über den Vollzug des Gesetzes über den öffentlichen Verkehr (VV öVG),
+VII D/6/2,abrogated,2026-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/6/2,repealed,,Beschluss über die Gewährung eines Beitrages von 3'600'000 Franken zur finanziellen Sanierung der Braunwaldbahn AG,Ausser Kraft! (aufgehoben am 04.05.2025 per 01.01.2026 - SBE 2025 21)
+VII D/6/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII D/6/3,in_force,,Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderung,
+VII E/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/1/1,in_force,,Energiegesetz (EnG),
+VII E/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/1/2,in_force,,Verordnung zum Energiegesetz,
+VII E/1/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/1/2/1,in_force,,Verordnung über den Vollzug der Energiegesetzgebung,
+VII E/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/1/3,in_force,,Verordnung über den Energiefonds,
+VII E/1/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/1/3/1,in_force,,"Verordnung über den Vollzug der Verordnung über den Energiefonds (Energiefondsvollzugsverordnung, VV Enf)",
+VII E/1/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/1/4,repealed,,,number not in the portal's index
+VII E/1/5,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/1/5,repealed,,,number not in the portal's index
+VII E/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/2,in_force,,Interkantonale Vereinbarung über den Vollzug der privaten Kontrolle im Energiebereich,
+VII E/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/2/1,in_force,,Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich,
+VII E/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VII E/3,in_force,,Verordnung über Rohrleitungsanlagen,
+VIII A/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/1,in_force,,"Gesetz über das Gesundheitswesen (Gesundheitsgesetz, GesG)",
+VIII A/1/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/2,repealed,,,number not in the portal's index
+VIII A/1/3,abrogated,2023-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/3,repealed,,Verordnung über die ambulante Langzeit- und Gesundheitspflege (Spitexverordnung; SpitexV),Ausser Kraft! (aufgehoben am 22.01.2020 per 01.01.2023 - SBE 2022 54)
+VIII A/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/4,in_force,,Interkantonale Vereinbarung über die hochspezialisierte Medizin (IVHSM),
+VIII A/1/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/5,in_force,,Pflege- und Betreuungsgesetz (PBG),
+VIII A/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/6,in_force,,Pflege- und Betreuungsverordnung (PBV),
+VIII A/1/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/7,in_force,,"Verordnung über die Ausbildungspflicht im Bereich der Pflege (Ausbildungspflichtverordnung, APV)",
+VIII A/1/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/1/8,in_force,,"Kantonale Verordnung für die Förderung der Ausbildung im Bereich der Pflege (Förderverordnung Pflege, FöPV)",
+VIII A/211/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/211/1,in_force,,"Verordnung über das Kantonsspital Glarus (Spitalverordnung, SpitalV)",
+VIII A/211/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/211/2,repealed,,,number not in the portal's index
+VIII A/211/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/211/3,repealed,,,number not in the portal's index
+VIII A/211/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/211/4,repealed,,,number not in the portal's index
+VIII A/212/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/212/1,repealed,,,number not in the portal's index
+VIII A/212/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/212/2,repealed,,,number not in the portal's index
+VIII A/212/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/212/3,repealed,,,number not in the portal's index
+VIII A/212/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/212/4,repealed,,,number not in the portal's index
+VIII A/214/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/214/1,repealed,,,number not in the portal's index
+VIII A/214/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/214/2,repealed,,,number not in the portal's index
+VIII A/214/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/214/3,repealed,,,number not in the portal's index
+VIII A/214/4,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/214/4,repealed,,,number not in the portal's index
+VIII A/214/5,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/214/5,repealed,,,number not in the portal's index
+VIII A/215/1,abrogated,2017-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/215/1,repealed,,Verordnung über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg,Ausser Kraft! (aufgehoben am 20.06.2017 per 01.07.2017 - SBE 2017 10)
+VIII A/22/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/22/2,in_force,,Beschluss über die Gewährung von Beiträgen an die bauliche Sanierung der Höhenklinik Braunwald,
+VIII A/23/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/23/1,repealed,,,number not in the portal's index
+VIII A/23/1/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/23/1/1,repealed,,,number not in the portal's index
+VIII A/23/2,abrogated,2020-12-31,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/23/2,repealed,2020-12-31,Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim),Ausser Kraft! (aufgehoben am 27.09.2017 per 31.12.2020 - SBE 2017 23)
+VIII A/23/3,abrogated,2020-12-31,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/23/3,repealed,,Beschluss über den Beitritt zur Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim),Ausser Kraft! (aufgehoben am 27.09.2017 per 31.12.2020 - SBE 2017 23)
+VIII A/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/1,in_force,,"Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung (Gesundheitsberufeverordnung, GesBV)",
+VIII A/3/10,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/10,in_force,,"Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie (Verordnung Ausland GDK, VO Ausland GDK)",
+VIII A/3/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/2,in_force,,Beitritt zur Interkantonalen Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen,
+VIII A/3/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/3,in_force,,"Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen (Weiterbildungsfinanzierungsvereinbarung, WFV)",
+VIII A/3/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/6,in_force,,Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren zum Register über die Gesundheitsfachpersonen NAREG (NAREG-VO),
+VIII A/3/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/7,in_force,,Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren,
+VIII A/3/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/8,in_force,,Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz,
+VIII A/3/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/3/9,in_force,,Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen,
+VIII A/322/1,abrogated,2025-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/322/1,repealed,,Verordnung über die Entschädigung des Bereitschaftsdienstes für Hausgeburten und die Wochenbettbetreuung nach ambulanter Geburt,Ausser Kraft! (aufgehoben am 01.10.2024 per 01.01.2025 - SBE 2024 29)
+VIII A/322/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/322/2,repealed,,,number not in the portal's index
+VIII A/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/4/1,in_force,,"Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung (Heil- und Betäubungsmittelvollzugsverordnung, HBVV)",
+VIII A/41/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/41/1,repealed,,,number not in the portal's index
+VIII A/42/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/42/1,repealed,,,number not in the portal's index
+VIII A/51/1,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/51/1,repealed,,Verordnung zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften,Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - SBE 2014 48)
+VIII A/51/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/51/2,in_force,,"Verordnung über den Vollzug des eidgenössischen Lebensmittelgesetzes und des eidgenössischen Chemikaliengesetzes (Lebensmittel- und Chemikalienvollzugsverordnung, LCVV)",
+VIII A/51/3,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/51/3,repealed,,"Vereinbarung über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen",Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - SBE 2017 35)
+VIII A/51/4,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/51/4,repealed,,Verordnung über die Gebühren des Kantonschemikers,Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - SBE 2017 35)
+VIII A/52/1,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/52/1,repealed,,"Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände im Bereich des Schlachtens, der Fleischkontrolle sowie der Bestimmungen über das Schlachtgewicht (Fleischkontrollverordnung)",Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - SBE 2017 35)
+VIII A/52/2,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/52/2,repealed,,Gebührenordnung für die Fleischkontrolle,Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - SBE 2017 35)
+VIII A/61/1,abrogated,2019-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/61/1,repealed,,Vollziehungsverordnung zum Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz),Ausser Kraft! (aufgehoben am 06.02.2019 per 01.07.2019 - SBE 2019 25)
+VIII A/61/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/61/2,in_force,,"Verordnung über den Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz-Vollzugsverordnung, VV EpG)",
+VIII A/61/3,abrogated,2021-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/61/3,repealed,,Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus (COVID-19-Verordnung GL),Ausser Kraft! (aufgehoben am 22.12.2020 per 01.01.2021 - SBE 2020 49)
+VIII A/61/4,abrogated,2022-02-22,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/61/4,repealed,,Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (VV Covid-19-Verordnung besondere Lage),Ausser Kraft! (aufgehoben am 22.02.2022 per 22.02.2022 - SBE 2022 07)
+VIII A/61/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/61/5,in_force,,"Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie (Kantonale Härtefallmassnahmenverordnung, KHFMV)",
+VIII A/61/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/61/6,in_force,,"Kantonale Verordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie (Schutzschirm-Verordnung, kSSV)",
+VIII A/62/1,abrogated,2019-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/62/1,repealed,,Vollziehungsgesetz zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose,Ausser Kraft! (aufgehoben am 05.05.2019 per 01.07.2019 - SBE 2019 17)
+VIII A/62/2,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/62/2,repealed,,,number not in the portal's index
+VIII A/63/1,abrogated,2019-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/63/1,repealed,,Verordnung über das Desinfektionswesen,Ausser Kraft! (aufgehoben am 06.02.2019 per 01.07.2019 - SBE 2019 25)
+VIII A/64/1,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/64/1,repealed,,Verordnung über die öffentlichen Bäder (Badewasserverordnung),Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - SBE 2014 48)
+VIII A/7/1,abrogated,2014-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII A/7/1,repealed,,Verordnung über das Bestattungswesen,Ausser Kraft! (aufgehoben am 04.05.2014 per 01.07.2014 - SBE 2014 28)
+VIII B/1/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/1/3,in_force,,"Einführungsgesetz zum Bundesgesetz über den Umweltschutz (Kantonales Umweltschutzgesetz, EG USG)",
+VIII B/1/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/1/4,in_force,,"Verordnung zum Kantonalen Umweltschutzgesetz (Umweltschutzverordnung, USV)",
+VIII B/1/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/1/4/1,in_force,,Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung,
+VIII B/1/4/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/1/4/2,in_force,,"Verordnung über die Meldung und Bekämpfung invasiver gebietsfremder Organismen (Neobiotaverordnung, NBV)",
+VIII B/1/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/1/5,in_force,,Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP),
+VIII B/1/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/1/6,in_force,,Verordnung über die Mindesthöhe von Kaminen,
+VIII B/21/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/21/1,in_force,,"Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Einführungsgesetz zum Gewässerschutzgesetz, EG GSchG)",
+VIII B/21/2,abrogated,2018-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/21/2,repealed,,Verordnung über die Reinhaltung der Wasserversorgungen und Wohnstätten,Ausser Kraft! (aufgehoben am 19.12.2017 per 01.01.2018 - SBE 2014 48)
+VIII B/21/3,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/21/3,repealed,,Verordnung über Tankanlagen,Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 25)
+VIII B/21/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/21/4,in_force,,"Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz (Gewässerschutzverordnung, GSchV)",
+VIII B/21/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/21/5,repealed,,Verordnung über den Gewässerrenaturierungsfonds,
+VIII B/21/5/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/21/5/1,in_force,,"Verordnung über die Beiträge aus dem Gewässerrenaturierungsfonds (Gewässerrenaturierungsfonds-Beitragsverordnung, GRFBV)",
+VIII B/21/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/21/6,in_force,,"Verordnung über die zulässige Düngerbelastung in der Landwirtschaft (Düngerbelastungsverordnung, DBV)",
+VIII B/22/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/22/1/1,in_force,,Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten,
+VIII B/22/1/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/22/1/2,in_force,,Statuten Abwasserverband Glarnerland,
+VIII B/22/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/22/3,repealed,,,number not in the portal's index
+VIII B/22/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/22/4/1,in_force,,Vereinbarung über den Abwasserverband Mühlehorn-Obstalden-Murg,
+VIII B/22/4/2,abrogated,2026-04-28,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/22/4/2,repealed,2006-05-07,Zweckverbandsvereinbarung Abwasserverband Walensee (AMOMF),Ausser Kraft! (aufgehoben am 25.11.2018 per 28.04.2026 - SBE 2026 20)
+VIII B/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/3/1,in_force,,Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet,
+VIII B/3/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/3/2,in_force,,Statuten des Zweckverbandes für die Kehrichtverwertung im Linthgebiet,
+VIII B/3/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/3/3,in_force,,Statuten des Zweckverbandes Abfallentsorgung Glarnerland (ZAG),
+VIII B/3/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/3/4,in_force,,"Verordnung über die Erhebung einer Abgabe auf die Deponierung von Abfällen (Deponieabgabeverordnung, DAV)",
+VIII B/3/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/3/5,in_force,,"Verordnung über die Abgaben für die Nachsorge von Deponien (Nachsorgeverordnung, NaSV)",
+VIII B/4/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/4/2,in_force,,Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Bereich Schalldämmung von Gebäuden,
+VIII B/41/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/41/1,in_force,,Beschluss über die Realisierung von Lärmschutzmassnahmen an Kantonsstrassen; Gewährung von Krediten für die Jahre 1999–2004,
+VIII B/42/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/42/1,repealed,,,number not in the portal's index
+VIII B/6/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII B/6/1,in_force,,"Verordnung über die Öl-, Chemie- und Strahlenwehr",
+VIII C/12/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/12/3,in_force,,Kantonaler Normalarbeitsvertrag Hauswirtschaft (NAV HW),
+VIII C/13/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/13/1,in_force,,Gesetz über die Einigungsstelle,
+VIII C/21/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/21/1,in_force,,"Einführungsgesetz zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten",
+VIII C/21/1/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/21/1/1,in_force,,"Verordnung über den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit",
+VIII C/21/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/21/2,in_force,,Verordnung über die Gebühren des kantonalen Arbeitsinspektorats,
+VIII C/22/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/22/1,in_force,,Verordnung über den Vollzug des Bundesgesetzes über die Heimarbeit,
+VIII C/23/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/23/1,in_force,,Verordnung über den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit,
+VIII C/32/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/32/1,in_force,,Verordnung über den Vollzug des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen,
+VIII C/32/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/32/2,in_force,,Verordnung über den Vollzug der Bundesgesetzgebung über Zulassung und Erwerbstätigkeit ausländischer Arbeitskräfte (VOAA),
+VIII C/33/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/33/1,repealed,,,number not in the portal's index
+VIII C/33/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/33/2,in_force,,Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven,
+VIII C/33/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII C/33/3,in_force,,Verordnung zum Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven,
+VIII D/111/1,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/111/1,repealed,,Gesetz über die Aufhebung der Staatlichen Alters- und Invalidenversicherung für den Kanton Glarus,Ausser Kraft! (aufgehoben am 04.05.2014 per 01.09.2014 - SBE 2014 40)
+VIII D/112/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/112/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung,
+VIII D/112/2,abrogated,2012-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/112/2,repealed,,Vollziehungsverordnung zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung,Ausser Kraft! (aufgehoben am 23.02.2011 per 01.01.2012)
+VIII D/112/4,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/112/4,repealed,,"Reglement über die Verwaltungskostenbeiträge der Arbeitgeber, Selbstständigerwerbenden und Nichterwerbstätigen in der AHV",Ausser Kraft! (aufgehoben am 22.04.2014 per 01.09.2014 - SBE 2014 26)
+VIII D/12/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/12/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung,
+VIII D/13/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/13/1,in_force,,"Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
+VIII D/13/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/13/2,in_force,,"Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (Kantonale Ergänzungsleistungsverordnung, KELV)",
+VIII D/13/3,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/13/3,repealed,,,number not in the portal's index
+VIII D/21/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (EG KVG),
+VIII D/21/1/1,abrogated,2022-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/1/1,repealed,,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung,Ausser Kraft! (aufgehoben am 21.12.2021 per 01.01.2022 - SBE 2021 42)
+VIII D/21/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/2,in_force,,Verordnung über den Vollzug der Prämienverbilligung (Prämienverbilligungsvollzugsverordnung; VV PV),
+VIII D/21/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/3,in_force,,Verordnung über die Prämienverbilligung (Prämienverbilligungsverordnung; PVV),
+VIII D/21/4,abrogated,2012-02-07,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/4,repealed,,Vollzugsverordnung zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung,Ausser Kraft! (aufgehoben am 07.02.2012 per 07.02.2012)
+VIII D/21/5,abrogated,2017-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/5,repealed,,Beschluss über den Vermögensanteil am anrechenbaren Einkommen für die Berechnung der individuellen Prämienverbilligung,Ausser Kraft! (aufgehoben am 21.12.2016 per 01.01.2017 - SBE 2017 01)
+VIII D/21/6,abrogated,2012-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/6,repealed,,Beschluss über den Grenzbetrag für die individuelle Prämienverbilligung für Kinder sowie junge Erwachsene,Ausser Kraft! (aufgehoben am 06.09.2011 per 01.01.2012)
+VIII D/21/7,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/7,in_force,,Ostschweizer Spitalvereinbarung,
+VIII D/21/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/8,in_force,,Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung,
+VIII D/21/9,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/21/9,in_force,,"Kantonale Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte (Kantonale Höchstzahlenverordnung, KHZV)",
+VIII D/22/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/22/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Unfallversicherung (EG UVG),
+VIII D/3/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/3/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Militärversicherung,
+VIII D/5/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/5/1,in_force,,Einführungsgesetz zum Bundesgesetz über Familienzulagen,
+VIII D/5/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/5/2,in_force,,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen (VVO EG FamZG),
+VIII D/5/3,abrogated,2014-09-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/5/3,repealed,,Beschluss über die Höhe der Kinderzulage für Arbeitnehmer,Ausser Kraft! (aufgehoben am 25.06.2014 per 01.09.2014 - SBE 2014 52)
+VIII D/6/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/6/1,in_force,,Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih,
+VIII D/6/2/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/6/2/1,in_force,,Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz,
+VIII D/6/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/6/3,in_force,,Verordnung über die Arbeitslosenkasse des Kantons Glarus,
+VIII D/6/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/6/4,in_force,,Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung,
+VIII D/6/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/6/5,in_force,,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih sowie des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung,
+VIII D/6/6,abrogated,2023-07-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/6/6,repealed,,Verordnung über die Hilfeleistung an ausgesteuerte versicherte Arbeitslose,Ausser Kraft! (aufgehoben am 16.05.2023 per 01.07.2023 - SBE 2023 21)
+VIII D/7/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII D/7/1,in_force,,Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern (GEEL),
+VIII E/21/10,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/10,in_force,,"Verordnung über die Alimentenhilfe (Alimentenhilfeverordnung, ALVO)",
+VIII E/21/10/1,abrogated,2016-01-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/10/1,repealed,,Verordnung über die Gebührenerhebung bei der Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen,Ausser Kraft! (aufgehoben am 24.06.2015 per 01.01.2016 - SBE 2015 36)
+VIII E/21/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/3,in_force,,Gesetz über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG),
+VIII E/21/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/4,in_force,,"Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich (Asyl- und Flüchtlingsverordnung, AFV)",
+VIII E/21/4/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/4/1,in_force,,"Verordnung über die reduzierte Sozialhilfe im Asyl- und Flüchtlingsbereich (Asylsozialhilfeverordnung, AsylSHV)",
+VIII E/21/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/5,in_force,,"Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe (Sozialhilfeverordnung, SHV)",
+VIII E/21/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/6,in_force,,Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung,
+VIII E/21/8,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/8,in_force,,Interkantonale Vereinbarung für soziale Einrichtungen (IVSE),
+VIII E/21/9,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/21/9,repealed,2006-01-01,,number not in the portal's index
+VIII E/22/1,abrogated,2015-08-01,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/22/1,repealed,,Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen,Ausser Kraft! (aufgehoben am 03.05.2015 per 01.08.2015 - SBE 2015 23)
+VIII E/23/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/23/2,in_force,,Verordnung über Beiträge an Bauten und Betriebseinrichtungen für Behinderte,
+VIII E/24/1,not_on_portal,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/24/1,repealed,,,number not in the portal's index
+VIII E/25/1,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/25/1,in_force,,Verordnung über den Rosa-Hefti-Fonds,
+VIII E/25/2,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/25/2,in_force,,Verordnung über den A.-Bremicker-Fonds,
+VIII E/25/3,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/25/3,in_force,,Verordnung über den Fonds zur ergänzenden Unterstützung von Familien,
+VIII E/25/4,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/25/4,in_force,,Verordnung über den Dr.-Emilia-Mercier-Fonds für Gehörlose,
+VIII E/25/5,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/25/5,in_force,,Verordnung über die Beiträge aus dem Fonds für psychisch Kranke,
+VIII E/25/6,in_force,,lexwork,https://gesetze.gl.ch/app/de/texts_of_law/VIII E/25/6,in_force,,Sozialfondsverordnung,

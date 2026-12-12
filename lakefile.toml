@@ -1,6 +1,6 @@
 name = "lean-swiss-law"
 version = "0.1.0"
-defaultTargets = ["ChLaw", "ChLawCantons", "ChLawConsistency", "ChLawFedConsistency"]
+defaultTargets = ["ChLaw", "ChLawCantons", "ChLawConsistency", "ChLawFedConsistency", "ChLawDates", "ChLawRefs"]
 
 [[lean_lib]]
 name = "ChLaw"
@@ -16,3 +16,11 @@ roots = ["ChLaw.Consistency.All"]
 [[lean_lib]]
 name = "ChLawFedConsistency"
 roots = ["ChLaw.FedConsistency.All"]
+
+[[lean_lib]]
+name = "ChLawDates"
+roots = ["ChLaw.Dates.All"]
+
+[[lean_lib]]
+name = "ChLawRefs"
+roots = ["ChLaw.Refs.All"]

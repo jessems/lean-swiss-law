@@ -1,0 +1,505 @@
+{
+ "batch": "b20",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "130.1",
+   "lang": "de",
+   "where": "Art. 171",
+   "context": "body",
+   "citation": "SGF 35.1",
+   "how_found": "number",
+   "excerpt": "… das Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen (SGF 35.1). …",
+   "resolved_to": {
+    "number": "35.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 476
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "551.17",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Strafprozessordnung vom 14. November 1996",
+   "how_found": "title",
+   "excerpt": "… gestützt auf die Artikel 133b und 140 Abs. 3 der Strafprozessordnung vom 14. November 1996; …",
+   "resolved_to": {
+    "number": "32.1",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 477
+  },
+  {
+   "check": "cantonal",
+   "canton": "NW",
+   "act": "265.51",
+   "lang": "de",
+   "where": "§ 4",
+   "context": "body",
+   "citation": "NG 211",
+   "how_found": "number",
+   "excerpt": "… r Entscheide, wie sie im schweizerischen oder kantonalen Zivilrecht erstinstanzlich vorgenommen werden durch (NG 211 und 221) …",
+   "resolved_to": {
+    "number": "211",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 478
+  },
+  {
+   "check": "cantonal",
+   "canton": "NW",
+   "act": "311.311",
+   "lang": "de",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969 * …",
+   "resolved_to": {
+    "number": "262.2",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 479
+  },
+  {
+   "check": "cantonal",
+   "canton": "NW",
+   "act": "317.21",
+   "lang": "de",
+   "where": "Art. 17",
+   "context": "body",
+   "citation": "Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen des Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969 (SR 279) finden Anwendung. …",
+   "resolved_to": {
+    "number": "262.2",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 480
+  },
+  {
+   "check": "cantonal",
+   "canton": "NW",
+   "act": "651.1",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Vollziehungsverordnung vom 21. Oktober 1967",
+   "how_found": "title",
+   "excerpt": "… § 1–4, § 5–29, § 49–52 und der Anhang 2 der Vollziehungsverordnung vom 21. Oktober 1967 zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr; …",
+   "resolved_to": {
+    "number": "651.11",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 481
+  },
+  {
+   "check": "cantonal",
+   "canton": "NW",
+   "act": "826.3",
+   "lang": "de",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "Vollziehungsverordnung vom 3. Dezember 1982",
+   "how_found": "title",
+   "excerpt": "… § 20 sowie Ziffer 18 im Anhang der Vollziehungsverordnung vom 3. Dezember 1982 zum Gesetz über das Veterinärwesen (Kantonale Tierseuchenverordnung). …",
+   "resolved_to": {
+    "number": "826.11",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 482
+  },
+  {
+   "check": "cantonal",
+   "canton": "NW",
+   "act": "912.5",
+   "lang": "de",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen des Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969 finden Anwendung. …",
+   "resolved_to": {
+    "number": "262.2",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 483
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "312.91",
+   "lang": "de",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Das Schiedsgericht konstituiert sich selbst. Das Verfahren richtet sich nach dem Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969. …",
+   "resolved_to": {
+    "number": "961.71",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-01-01",
+   "resolution_note": null,
+   "item": 484
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "811.1",
+   "lang": "de",
+   "where": "Art. 316bis",
+   "context": "body",
+   "citation": "Verordnung über die Änderung des Steuergesetzes vom 22. November 2005",
+   "how_found": "title",
+   "excerpt": "… in der Fassung gemäss II. Nachtrag vom 24. September 2006 sowie Art. 52 dieses Erlasses in der Fassung gemäss Verordnung über die Änderung des Steuergesetzes vom 22. November 2005 werden rückwirkend auf alle rechtskräftigen und noch nicht rechtskräftigen Veranlagungen der Steuerperioden 2 …",
+   "resolved_to": {
+    "number": "811.110",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 485
+  },
+  {
+   "check": "cantonal",
+   "canton": "SG",
+   "act": "841.32",
+   "lang": "de",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "Vereinbarung vom 25. November 1994",
+   "how_found": "title",
+   "excerpt": "… vorliegend geänderten Bestimmungen vom 15. März 2001 nicht übernommen haben, gilt weiterhin die unveränderte Vereinbarung vom 25. November 1994. …",
+   "resolved_to": {
+    "number": "841.31",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed 2011-12-06",
+   "resolution_note": null,
+   "item": 486
+  },
+  {
+   "check": "cantonal",
+   "canton": "TG",
+   "act": "176.31",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Zivilprozessordnung",
+   "how_found": "abbreviation",
+   "excerpt": "… * 2) die Vertretung des Kindes im Sinn von Art. 299 der Schweizerischen Zivilprozessordnung (ZPO) …",
+   "resolved_to": {
+    "number": "271",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 487
+  },
+  {
+   "check": "cantonal",
+   "canton": "TG",
+   "act": "211.431",
+   "lang": "de",
+   "where": "§ 63a",
+   "context": "body",
+   "citation": "Zivilprozessordnung",
+   "how_found": "abbreviation",
+   "excerpt": "… Die vollstreckbare öffentliche Urkunde (Art. 347 der Schweizerischen Zivilprozessordnung, ZPO) bedarf der Beurkundung als Willenserklärung. …",
+   "resolved_to": {
+    "number": "271",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 488
+  },
+  {
+   "check": "cantonal",
+   "canton": "TG",
+   "act": "311.4",
+   "lang": "de",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen des Konkordats über die Schiedsgerichtsbarkeit vom 27. März 1969 finden Anwendung. …",
+   "resolved_to": {
+    "number": "279",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 489
+  },
+  {
+   "check": "cantonal",
+   "canton": "TG",
+   "act": "552.14",
+   "lang": "de",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969",
+   "how_found": "title",
+   "excerpt": "… Im Übrigen werden die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969 sachgemäss angewendet. …",
+   "resolved_to": {
+    "number": "279",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 490
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "3.2117",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "RB 3.211",
+   "how_found": "number",
+   "excerpt": "… gestützt auf Artikel 58 Absatz 1 der Verordnung über den Finanzhaushalt des Kantons Uri (RB 3.211) und Artikel 94 Absatz 1 der Kantonsverfassung (RB 1.1101), …",
+   "resolved_to": {
+    "number": "3.211",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 491
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "40.2111",
+   "lang": "de",
+   "where": "Art. 51",
+   "context": "body",
+   "citation": "RB 3.9222",
+   "how_found": "number",
+   "excerpt": "… Die Strafverfolgung richtet sich nach der Strafprozessordnung (RB 3.9222). * …",
+   "resolved_to": {
+    "number": "3.9222",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 492
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "9.2421",
+   "lang": "de",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "RB 9.2231",
+   "how_found": "number",
+   "excerpt": "… ung sowie des Reglements über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Streitigkeiten (RB 9.2231) massgebend, soweit das SchKG nichts anderes bestimmt. …",
+   "resolved_to": {
+    "number": "9.2231",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 493
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "9.3441",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RB 3.2215",
+   "how_found": "number",
+   "excerpt": "… Schätzung der Grundstücke gemäss Artikel 9 der Verordnung über die steueramtliche Schätzung der Grundstücke (RB 3.2215) ist die Zivilschätzungskommission im Sinne von Artikel 104 EG/ZGB (RB 9.2111). …",
+   "resolved_to": {
+    "number": "3.2215",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 494
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "EGBGZ",
+   "how_found": "abbreviation",
+   "excerpt": "… Die Dienststelle für Zivilstandswesen und Fremdenkontrolle (Art. 3 EGBGZ; nachstehend: Dienststelle) ist, in Zusammenarbeit mit den anderen betreffenden Dienststellen, mit der Anwend …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 495
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "EGBGZ",
+   "how_found": "abbreviation",
+   "excerpt": "… t, das dem Departement zur Genehmigung unterbreitet wird. Das Reglement berücksichtigt die im Gesetz (Art. 24 EGBGZ) enthaltenen Grundsätze. …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 496
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "EGBGZ",
+   "how_found": "abbreviation",
+   "excerpt": "… ion (Art. 31 EGBGZ), mit Hilfe des Betriebspersonals, der Hilfskräfte und der externen Unterstützung (Art. 32 EGBGZ), ist mit der Verwaltung der Haftanstalt (BGZ) betraut. Zu diesem Zweck erstellt sie, in Zusammenarbeit mit d …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 497
+  },
+  {
+   "check": "cantonal",
+   "canton": "VS",
+   "act": "142.400",
+   "lang": "de",
+   "where": "Art. 47",
+   "context": "body",
+   "citation": "EGBGZ",
+   "how_found": "abbreviation",
+   "excerpt": "… Neben dem Recht auf einen Spaziergang (Art. 16 EGBGZ) hat der Inhaftierte, der nicht eine körperliche Arbeit verrichtet, täglich Anspruch auf körperliche Bewegung …",
+   "resolved_to": {
+    "number": "142.4",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 498
+  },
+  {
+   "check": "cantonal",
+   "canton": "ZG",
+   "act": "844.413",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Vollziehungsverordnung zum Gesetz über die Kinderzulagen des Kantons Zug vom 28. März 1983",
+   "how_found": "title",
+   "excerpt": "… zt auf Art. 15 Abs. 2 des Kinderzulagengesetzes des Kantons St. Gallen vom 11. April 1996 und § 18 Abs. 2 der Vollziehungsverordnung zum Gesetz über die Kinderzulagen des Kantons Zug vom 28. März 1983 …",
+   "resolved_to": {
+    "number": "844.411",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 499
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "213.316",
+   "lang": "de",
+   "where": "Art. 86",
+   "context": "body",
+   "citation": "Dekrets vom 8. September 2009",
+   "how_found": "title",
+   "excerpt": "… ember 2011 über die Anpassung von Dekreten an das Gesetz über den Kindes- und Erwachsenenschutz (Änderung des Dekrets vom 8. September 2009 über die Besetzung von Richter- und Staatsanwaltsstellen [BRSD]) tritt am 1. Juli 2012 in Kraft. …",
+   "resolved_to": {
+    "number": "161.11",
+    "official_title": "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen (BRSD)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-05-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 500
+  }
+ ]
+}

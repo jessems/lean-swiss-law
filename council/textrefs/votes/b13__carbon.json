@@ -1,0 +1,132 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b13",
+  "votes": [
+    {
+      "item": 301,
+      "vote": "artefact",
+      "why": "Undated OMPr citation refers to in-force 2025 OMPr (SR 412.103.1, Art. 25), not repealed 2009 OMPr."
+    },
+    {
+      "item": 302,
+      "vote": "artefact",
+      "why": "Undated OMPr citation refers to in-force 2025 OMPr (SR 412.103.1, Art. 25), not repealed 2009 OMPr."
+    },
+    {
+      "item": 303,
+      "vote": "real",
+      "why": "Cites 1992 Foodstuffs Act (SR 817.0), which was repealed on 2017-05-01."
+    },
+    {
+      "item": 304,
+      "vote": "real",
+      "why": "Cites 1992 Foodstuffs Act (SR 817.0), which was repealed on 2017-05-01."
+    },
+    {
+      "item": 305,
+      "vote": "real",
+      "why": "Cites 1877 Water Police Act (SR 721.10), repealed on 2013-01-01."
+    },
+    {
+      "item": 306,
+      "vote": "real",
+      "why": "Cites Art. 10a cpv. 4 RRF (1910 Land Register Regulation, SR 211.432.1), repealed in 2012."
+    },
+    {
+      "item": 307,
+      "vote": "real",
+      "why": "Cites 1995 Universities of Applied Sciences Act (LSUP, SR 414.71), repealed in 2015."
+    },
+    {
+      "item": 308,
+      "vote": "real",
+      "why": "Cites Art. 27 and 29 of 1978 LPDA (SR 455), repealed in 2008 and replaced by LPAn."
+    },
+    {
+      "item": 309,
+      "vote": "real",
+      "why": "Cites urgent federal spatial planning decree of 17 March 1972, long repealed."
+    },
+    {
+      "item": 310,
+      "vote": "real",
+      "why": "Cites 1985 Public Transport Act (LTP, SR 742.40), repealed in 2010 and replaced by LTV."
+    },
+    {
+      "item": 311,
+      "vote": "real",
+      "why": "Cites 1992 Data Protection Act (SR 235.1), repealed on 2023-09-01."
+    },
+    {
+      "item": 312,
+      "vote": "real",
+      "why": "Cites OSDRP-DFI (SR 832.102.2), repealed on 2025-07-01."
+    },
+    {
+      "item": 313,
+      "vote": "real",
+      "why": "Cites 1977 Metrology Act (SR 941.20), repealed on 2013-01-01."
+    },
+    {
+      "item": 314,
+      "vote": "real",
+      "why": "Art. 113 LAINF (SR 832.20) was repealed on 2017-01-01."
+    },
+    {
+      "item": 315,
+      "vote": "artefact",
+      "why": "LIG here is Graubuenden's cantonal tax law (Legge sulle imposte), misresolved to federal Genetic Engineering Act."
+    },
+    {
+      "item": 316,
+      "vote": "real",
+      "why": "Art. 371 CP (SR 311.0) was repealed in January 2023 by the Criminal Records Act."
+    },
+    {
+      "item": 317,
+      "vote": "real",
+      "why": "Art. 74 OSC (SR 211.112.2) was repealed on 2013-07-01."
+    },
+    {
+      "item": 318,
+      "vote": "real",
+      "why": "Art. 107 CP (SR 311.0, community service for contraventions) was repealed in 2018."
+    },
+    {
+      "item": 319,
+      "vote": "real",
+      "why": "Art. 107 CP (SR 311.0) was repealed in the 2018 sanctions reform."
+    },
+    {
+      "item": 320,
+      "vote": "real",
+      "why": "Art. 56 LEspr (SR 711) was repealed in the 2021 expropriation act revision."
+    },
+    {
+      "item": 321,
+      "vote": "real",
+      "why": "Art. 752 CO (SR 220) was repealed on 2020-01-01 by FinSA."
+    },
+    {
+      "item": 322,
+      "vote": "real",
+      "why": "Art. 126 OAC (SR 741.51) was repealed on 2019-01-01."
+    },
+    {
+      "item": 323,
+      "vote": "real",
+      "why": "Art. 752 CO (SR 220) was repealed on 2020-01-01."
+    },
+    {
+      "item": 324,
+      "vote": "real",
+      "why": "Art. 761 CO (SR 220) was repealed on 2001-01-01."
+    },
+    {
+      "item": 325,
+      "vote": "real",
+      "why": "Art. 20 OIAt (SR 814.318.142.1) was repealed on 2022-01-01."
+    }
+  ]
+}

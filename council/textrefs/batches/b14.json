@@ -1,0 +1,569 @@
+{
+ "batch": "b14",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "851.400",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "art. 28-41 LAI);",
+   "excerpt": "b)le decisioni che accordano o rifiutano il diritto ad una rendita (art. 28-41 LAI);",
+   "resolved_to": {
+    "sr": "831.20",
+    "title": "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)",
+    "eId": "art_41"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_41"
+   ],
+   "resolution_note": null,
+   "item": 326
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "851.400",
+   "lang": "it",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 26 cpv. 4 LAI.",
+   "excerpt": "…ione della facoltà di curare gli assicurati o di fornire loro medicamenti o mezzi ausiliari conformemente all’art. 26 cpv. 4 LAI.",
+   "resolved_to": {
+    "sr": "831.20",
+    "title": "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)",
+    "eId": "art_26/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2022-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_26",
+    "art_26_bis"
+   ],
+   "resolution_note": null,
+   "item": 327
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "853.100",
+   "lang": "it",
+   "where": "Art. 43a",
+   "context": "body",
+   "citation": "art. 106-106c LAMal)",
+   "excerpt": "A. Richiedenti la riduzione dei premi (art. 106-106c LAMal)",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)",
+    "eId": "art_106"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2015-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_106",
+    "art_106_a_106_c"
+   ],
+   "resolution_note": null,
+   "item": 328
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "art. 102 LAINF)",
+   "excerpt": "Obbligo del segreto (art. 102 LAINF)",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_102"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_102",
+    "art_102_a"
+   ],
+   "resolution_note": null,
+   "item": 329
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 8",
+   "context": "body",
+   "citation": "articolo 113 LAINF,",
+   "excerpt": "2Le contravvenzioni per negligenza ai sensi dell’articolo 113 LAINF, alla presente legge ed alle sue disposizioni esecutive sono punite con la multa fino a fr. 5000.--. La decisi…",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_113"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2017-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_113"
+   ],
+   "resolution_note": null,
+   "item": 330
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "856.100",
+   "lang": "it",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 63 cpv. 4 LAVS,",
+   "excerpt": "2Conformemente all’art. 63 cpv. 4 LAVS, l’amministrazione della Cassa cantonale di compensazione per gli assegni familiari è affidata alla Cassa cant…",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)",
+    "eId": "art_63/para_4"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2024-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_63",
+    "art_63_a",
+    "art_63_b"
+   ],
+   "resolution_note": null,
+   "item": 331
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "857.100",
+   "lang": "it",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 68-71 della LADI,",
+   "excerpt": "…gli assicurati che fruiscono delle prestazioni per occupazione fuori della regione di domicilio, in base agli art. 68-71 della LADI, tramite un’indennità di trasloco di un importo massimo di 5’000 franchi.",
+   "resolved_to": {
+    "sr": "837.0",
+    "title": "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)",
+    "eId": "art_71"
+   },
+   "reported": "article_repealed",
+   "fedlex_repeal_date": "2003-07-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_71",
+    "art_71_a",
+    "art_71_b",
+    "art_71_c",
+    "art_71_d"
+   ],
+   "resolution_note": null,
+   "item": 332
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "it",
+   "where": "Art. 1b",
+   "context": "body",
+   "citation": "art. 10 cpv. 6 LIG)",
+   "excerpt": "2\\. Fattori fiscali del figlio (art. 10 cpv. 6 LIG)",
+   "resolved_to": {
+    "sr": "814.91",
+    "title": "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)",
+    "eId": "art_10/para_6"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 333
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "it",
+   "where": "Art. 1b",
+   "context": "body",
+   "citation": "articolo 10 capoverso 5 LIG",
+   "excerpt": "…ntribuenti tassati separatamente con autorità parentale congiunta, i fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 LIG vengono assegnati al titolare dell'autorità parentale a cui viene concesso lo sgravio conformemente all'artic…",
+   "resolved_to": {
+    "sr": "814.91",
+    "title": "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)",
+    "eId": "art_10/para_5"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 334
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "820.100",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "art. 41bis della Costituzione del Cantone dei Grigioni",
+   "excerpt": "…sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb) del 7 ottobre 1983, nonché dell'art. 41bis della Costituzione del Cantone dei Grigioni",
+   "resolved_to": {
+    "sr": "131.226",
+    "title": "Costituzione del Cantone dei Grigioni, del 14 settembre 2003",
+    "eId": "art_41_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_41"
+   ],
+   "resolution_note": null,
+   "item": 335
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "177.300",
+   "lang": "it",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "art. 10 cpv. 3 LCP,",
+   "excerpt": "…i funzionari il cui stipendio assicurato aumenta a causa del cambiamento del massimo assicurabile secondo l’ art. 10 cpv. 3 LCP, viene versato alla Cassa pensioni il relativo capitale di copertura, a carico dello Stato per il 62% e del di…",
+   "resolved_to": {
+    "sr": "922.0",
+    "title": "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)",
+    "eId": "art_10/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 336
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "341.110",
+   "lang": "it",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "art. 36 cpv. 3 e 106 cpv. 5 CP).",
+   "excerpt": "…zione dell’importo dell’aliquota giornaliera o della multa o sulla conversione in lavoro di utilità pubblica (art. 36 cpv. 3 e 106 cpv. 5 CP).",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_36/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_36"
+   ],
+   "resolution_note": null,
+   "item": 337
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "710.110",
+   "lang": "it",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "articoli 51-53 LEspr;",
+   "excerpt": "a)dell’anticipata immissione in possesso in virtù degli articoli 51-53 LEspr;",
+   "resolved_to": {
+    "sr": "711",
+    "title": "Legge federale del 20 giugno 1930 sull'espropriazione (LEspr)",
+    "eId": "art_51"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 338
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "801.100",
+   "lang": "it",
+   "where": "Art. 20",
+   "context": "body",
+   "citation": "articolo 321a del Codice penale",
+   "excerpt": "d)la raccolta e la comunicazione di dati statistici, epidemiologici, di morbilità o altri in conformità all’articolo 321a del Codice penale svizzero;",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Codice penale svizzero del 21 dicembre 1937",
+    "eId": "art_321_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_321",
+    "art_321_bis",
+    "art_321_ter"
+   ],
+   "resolution_note": null,
+   "item": 339
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "853.100",
+   "lang": "it",
+   "where": "Art. 43a",
+   "context": "body",
+   "citation": "art. 106-106c LAMal)",
+   "excerpt": "A. Richiedenti la riduzione dei premi (art. 106-106c LAMal)",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)",
+    "eId": "art_106_c"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_106",
+    "art_106_a_106_c"
+   ],
+   "resolution_note": null,
+   "item": 340
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 13",
+   "context": "body",
+   "citation": "articolo 108 cpv. 2 della LAINF.",
+   "excerpt": "…egge entra in vigore con effetto al 1° gennaio 1984, dopo l’approvazione del Consiglio federale ai sensi dell’articolo 108 cpv. 2 della LAINF.",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_108"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 341
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "854.100",
+   "lang": "it",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "art. 105-108 LAINF)",
+   "excerpt": "a) Autorità di ricorso (art. 105-108 LAINF)",
+   "resolved_to": {
+    "sr": "832.20",
+    "title": "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)",
+    "eId": "art_108"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 342
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "120.500",
+   "lang": "it",
+   "where": "",
+   "context": "body",
+   "citation": "articolo 6 capoverso 1 AAD",
+   "excerpt": "…erazione e i Cantoni presentano ai comitati misti un rapporto ai sensi dell’articolo 9 capoverso 1 AAS e dell’articolo 6 capoverso 1 AAD sull’interpretazione e l’applicazione dell’acquis di Schengen e di Dublino da parte delle autorità amministra…",
+   "resolved_to": {
+    "sr": "0.142.392.68",
+    "title": "Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l'esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (con atto finale)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 343
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "163.115",
+   "lang": "it",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "art. 8 CEDU)",
+   "excerpt": "…si tratta può fare valere i diritti istituiti dalla LPDP oppure dal diritto superiore (art. 13 cpv. 2 Cost. e art. 8 CEDU) chiedendo il giudizio della Commissione cantonale per la protezione dei dati (art. 31a cpv. 1 LPDP).",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 344
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "163.115",
+   "lang": "it",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 6 CEDU.",
+   "excerpt": "Il denunciante/ ricorrente ha il diritto di chiedere una seduta pubblica in applicazione dell’art. 6 CEDU.",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 345
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "872.150",
+   "lang": "it",
+   "where": "Art. 2",
+   "context": "body",
+   "citation": "articolo 23 della legge federale sul trasporto di merci da parte di imprese ferroviarie e di navigazione;",
+   "excerpt": "* c) la decisione in merito a controversie conformemente all'articolo 23 della legge federale sul trasporto di merci da parte di imprese ferroviarie e di navigazione;",
+   "resolved_to": {
+    "sr": "742.41",
+    "title": "Legge federale del 25 settembre 2015 sul trasporto di merci da parte di imprese ferroviarie e di navigazione (Legge sul trasporto di merci, LTM)",
+    "eId": null
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 346
+  },
+  {
+   "check": "federal",
+   "canton": "TI",
+   "act": "701.100",
+   "lang": "it",
+   "where": "Art. 70",
+   "context": "body",
+   "citation": "art. 39 cpv. 1 OPT.",
+   "excerpt": "…’insediamento duraturo dev’essere rafforzato in vista dello sviluppo auspicabile del territorio ai sensi dell’art. 39 cpv. 1 OPT.",
+   "resolved_to": {
+    "sr": "700.1",
+    "title": "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)",
+    "eId": "art_39/para_1"
+   },
+   "reported": "recent_lt_1y",
+   "fedlex_repeal_date": "2026-01-01",
+   "target_text": "…",
+   "target_act_articles_with_this_number": [
+    "art_39"
+   ],
+   "resolution_note": null,
+   "item": 347
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "410.111",
+   "lang": "de",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "Grossratsbeschluss vom 6. Juni 2012",
+   "how_found": "title",
+   "excerpt": "… * b) dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern (Stand 31.12.2019), …",
+   "resolved_to": {
+    "number": "411.31",
+    "official_title": "Grossratsbeschluss betreffend die Umschreibung der römisch- katholischen Kirchgemeinden des Kantons Bern"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-04-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 348
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "410.111",
+   "lang": "de",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "Grossratsbeschluss vom 6. Juni 2012",
+   "how_found": "title",
+   "excerpt": "… * a) dem Grossratsbeschluss vom 6. Juni 2012 betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern (Stand 31.12.2019), …",
+   "resolved_to": {
+    "number": "411.21",
+    "official_title": "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-04-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 349
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "439.27",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "BSG 439.25",
+   "how_found": "number",
+   "excerpt": "… ation vom 9. Dezember 1999 wird auf den 31. Dezember 2018 aus der Bernischen Systematischen Gesetzessammlung (BSG 439.25) entfernt. …",
+   "resolved_to": {
+    "number": "439.25",
+    "official_title": "Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-12-31",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 350
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "batch": "b10",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "142.21",
+   "lang": "fr",
+   "where": "Art. 34",
+   "context": "body",
+   "citation": "article 13 de la loi fédérale sur l'assurance-maladie",
+   "excerpt": "…r les demandeurs d'asile auprès d'un ou plusieurs assureurs autorisés à pratiquer dans le canton au sens de l'article 13 de la loi fédérale sur l'assurance-maladie [K] .",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)",
+    "eId": "art_13"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 226
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "173.36",
+   "lang": "fr",
+   "where": "Art. 110",
+   "context": "body",
+   "citation": "article 142, alinéa 2, du Code civil",
+   "excerpt": "Lorsque le juge instructeur est saisi en application de l'article 142, alinéa 2, du Code civil [H] ou de l'article 33 de la loi fédérale sur le partenariat enregistré entre personnes du même sexe [I] , il…",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_142"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 227
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "211.02",
+   "lang": "fr",
+   "where": "Art. 169",
+   "context": "body",
+   "citation": "art. 882, al. 2 CC,",
+   "excerpt": "…des droits réels), le préfet est chargé de contrôler le tirage au sort des lettres de rentes émises en série (art. 882, al. 2 CC, teneur de 1907).",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_882"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 228
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "211.61.3",
+   "lang": "fr",
+   "where": "Art. 5",
+   "context": "body",
+   "citation": "article 111c, alinéa 2 ORF",
+   "excerpt": "En application de l'article 111c, alinéa 2 ORF [B] , les immeubles en copropriété de conjoints ou de partenaires enregistrés, ainsi que les places de statio…",
+   "resolved_to": {
+    "sr": "211.432.1",
+    "title": "Ordonnance du 23 septembre 2011 sur le registre foncier (ORF)",
+    "eId": "art_111_c"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_111"
+   ],
+   "resolution_note": null,
+   "item": 229
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "211.61.3",
+   "lang": "fr",
+   "where": "Art. 7",
+   "context": "body",
+   "citation": "art. 111m ORF",
+   "excerpt": "Les droits d'accès en ligne à la base de données du registre foncier (art. 111m ORF [B] ) sont délivrés par l'inspectorat du registre foncier (ci-après : l'inspectorat) sous forme contractuelle…",
+   "resolved_to": {
+    "sr": "211.432.1",
+    "title": "Ordonnance du 23 septembre 2011 sur le registre foncier (ORF)",
+    "eId": "art_111_m"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_111"
+   ],
+   "resolution_note": null,
+   "item": 230
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "312.11",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "art. 38 CP",
+   "excerpt": "fixer les modalités de l'exécution du travail d'intérêt général (art. 38 CP [D] ) ;",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_38"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 231
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "312.11",
+   "lang": "fr",
+   "where": "Art. 26",
+   "context": "body",
+   "citation": "art. 39 CP)",
+   "excerpt": "…du contrevenant qui ne respecte pas les modalités fixées en vue de l'exécution du travail d'intérêt général (art. 39 CP) ;",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_39"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 232
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "741.01",
+   "lang": "fr",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "articles 95, 96, 97, chiffre 1, alinéas 1 et 3 LCR",
+   "excerpt": "les infractions réprimées par les articles 95, 96, 97, chiffre 1, alinéas 1 et 3 LCR [A] et par l'article 145 OAC [C] ;",
+   "resolved_to": {
+    "sr": "741.01",
+    "title": "Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)",
+    "eId": "art_97/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_97"
+   ],
+   "resolution_note": null,
+   "item": 233
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "813.11.1",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "art. 87, al. 5 OChim",
+   "excerpt": "Tâches issues de l'art. 87, al. 5 OChim",
+   "resolved_to": {
+    "sr": "813.11",
+    "title": "Ordonnance du 5 juin 2015 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)",
+    "eId": "art_87/para_5"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_87"
+   ],
+   "resolution_note": null,
+   "item": 234
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "831.21.1",
+   "lang": "fr",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "article 17, alinéas 4 et 5 OPC",
+   "excerpt": "Conformément à l'article 17, alinéas 4 et 5 OPC – AVS/AI[B], la valeur vénale des immeubles qui ne servent pas d'habitation principale au requérant ou à une…",
+   "resolved_to": {
+    "sr": "281.41",
+    "title": "Ordonnance du 17 janvier 1923 concernant la saisie et la réalisation de parts de communautés (OPC)",
+    "eId": "art_17/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_17"
+   ],
+   "resolution_note": null,
+   "item": 235
+  },
+  {
+   "check": "federal",
+   "canton": "VD",
+   "act": "910.03",
+   "lang": "fr",
+   "where": "Art. 73",
+   "context": "body",
+   "citation": "article 71, alinéa 3 LAgr",
+   "excerpt": "Le département délivre les autorisations au sens de l'article 71, alinéa 3 LAgr [B] .",
+   "resolved_to": {
+    "sr": "910.1",
+    "title": "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)",
+    "eId": "art_71/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_71"
+   ],
+   "resolution_note": null,
+   "item": 236
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "172.4",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct.",
+   "excerpt": "…'enfant âgé de plus de 20 ans révolus et donnant droit à la déduction pour personne nécessiteuse au sens de l'article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct.",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_213"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 237
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "173.101",
+   "lang": "fr",
+   "where": "Art. 28",
+   "context": "body",
+   "citation": "articles 369 CP",
+   "excerpt": "Les dispositions des articles 369 CP et 103 CPP, ainsi que celles de la loi sur l'information du public, la protection des données et l'archivage…",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_369"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_369_a"
+   ],
+   "resolution_note": null,
+   "item": 238
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "178.104",
+   "lang": "fr",
+   "where": "Art. 16",
+   "context": "body",
+   "citation": "art. 647, 650, 651a, 653i, 734, 736 ch. 2, 751, 764 al. 2, 764a al. 2, 780, 781, 782, 788, 821 al. 2, 874 al. 2 CO",
+   "excerpt": "| 1\\. | procès-verbal d'assemblée de sociétés déjà constituées et modification des statuts (art. 647, 650, 651a, 653i, 734, 736 ch. 2, 751, 764 al. 2, 764a al. 2, 780, 781, 782, 788, 821 al. 2, 874 al. 2 CO notamment) | entre 200 francs et 1'200 francs",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)",
+    "eId": "art_764_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_764"
+   ],
+   "resolution_note": null,
+   "item": 239
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "211.1",
+   "lang": "fr",
+   "where": "Art. 112",
+   "context": "body",
+   "citation": "art. 265 al. 3 CC)",
+   "excerpt": "* b) délivrer le consentement à l'adoption de l'enfant sous tutelle (art. 265 al. 3 CC) et statuer sur une requête d'abstraction du consentement d'un parent à l'adoption d'un enfant (art. 265d al.…",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_265/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_265",
+    "art_265_a",
+    "art_265_b",
+    "art_265_c",
+    "art_265_d"
+   ],
+   "resolution_note": null,
+   "item": 240
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "211.1",
+   "lang": "fr",
+   "where": "Art. 9",
+   "context": "body",
+   "citation": "art. 882 CC).",
+   "excerpt": "* c) contrôler le tirage au sort des lettres de rente émises en série (art. 882 CC).",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Code civil suisse du 10 décembre 1907",
+    "eId": "art_882"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 241
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "311.200",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "art. 366 al. 1 et 2 CP);",
+   "excerpt": "…jugements et de toutes les décisions ultérieures soumis à inscription et rendus par les autorités cantonales (art. 366 al. 1 et 2 CP);",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Code pénal suisse du 21 décembre 1937",
+    "eId": "art_366"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 242
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "414.702",
+   "lang": "fr",
+   "where": "Art. 31",
+   "context": "body",
+   "citation": "article 16bis de la loi fédérale sur les allocations pour perte de gain",
+   "excerpt": "L'allocation de maternité prévue à l'article 16bis de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité du 25 septembre 1952 revient à la HES-SO Valais/Wallis pendant que celle-ci…",
+   "resolved_to": {
+    "sr": "834.1",
+    "title": "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)",
+    "eId": "art_16_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_16",
+    "art_16_a",
+    "art_16_b",
+    "art_16_c",
+    "art_16_c_bis",
+    "art_16_d",
+    "art_16_e",
+    "art_16_f",
+    "art_16_g",
+    "art_16_h",
+    "art_16_i",
+    "art_16_j"
+   ],
+   "resolution_note": null,
+   "item": 243
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "414.702",
+   "lang": "fr",
+   "where": "Art. 33",
+   "context": "body",
+   "citation": "article 213 alinéa 1 lettre b de la loi fédérale sur l'impôt fédéral direct",
+   "excerpt": "…'enfant âgé de plus de 20 ans révolus et donnant droit à la déduction pour personne nécessiteuse au sens de l'article 213 alinéa 1 lettre b de la loi fédérale sur l'impôt fédéral direct du 14 décembre 1990.",
+   "resolved_to": {
+    "sr": "642.11",
+    "title": "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)",
+    "eId": "art_213"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 244
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "922.1",
+   "lang": "fr",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "article 8 alinéas 3 et 4 OChP:",
+   "excerpt": "* c) article 8 alinéas 3 et 4 OChP: lâcher d'animaux.",
+   "resolved_to": {
+    "sr": "922.01",
+    "title": "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)",
+    "eId": "art_8/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_8",
+    "art_8_a",
+    "art_8_b",
+    "art_8_c",
+    "art_8_d"
+   ],
+   "resolution_note": null,
+   "item": 245
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "122.30-1",
+   "lang": "fr",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "art. 6 al.1 AAD",
+   "excerpt": "La Confédération et les cantons présentent aux comités mixtes un rapport au sens des art. 9 al. 1 AAS et art. 6 al.1 AAD sur l’interprétation et l’application de l’acquis de Schengen et de Dublin par les autorités administratives…",
+   "resolved_to": {
+    "sr": "0.142.392.68",
+    "title": "Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l'État responsable de l'examen d'une demande d'asile introduite dans un État membre ou en Suisse (avec acte final)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 246
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "152.04",
+   "lang": "fr",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "loi fédérale du 25 septembre 2020",
+   "excerpt": "* a) la loi fédérale du 25 septembre 2020 sur la protection des données (LPD) est applicable par analogie;",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 247
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "155.21",
+   "lang": "fr",
+   "where": "Art. 36",
+   "context": "body",
+   "citation": "article 6, chiffre 1 CEDH",
+   "excerpt": "Les débats au sens de l’article 6, chiffre 1 CEDH sont publics sous réserve des motifs d’exclusion prévus par la convention.",
+   "resolved_to": {
+    "sr": "0.101",
+    "title": "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 248
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "811.111",
+   "lang": "fr",
+   "where": "Art. 75",
+   "context": "body",
+   "citation": "articles 61, 63 et 64 ODiv.",
+   "excerpt": "…in vitro, sont régies par les articles 48 et 49 LPTh ainsi que par les articles 68 et 70 à 73 ODim et par les articles 61, 63 et 64 ODiv. *",
+   "resolved_to": {
+    "sr": "812.219",
+    "title": "Ordonnance du 4 mai 2022 sur les dispositifs médicaux de diagnostic in vitro (ODiv)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 249
+  },
+  {
+   "check": "federal",
+   "canton": "BE",
+   "act": "945.4-1",
+   "lang": "fr",
+   "where": "Art. 45",
+   "context": "body",
+   "citation": "articles 27, 30 et 31 LPD",
+   "excerpt": "…nent une autorité indépendante de surveillance de la protection des données. Leurs tâches sont régies par les articles 27, 30 et 31 LPD applicables par analogie. Les autres dispositions de la section 5 de la LPD ne sont pas applicables.",
+   "resolved_to": {
+    "sr": "235.1",
+    "title": "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)",
+    "eId": null
+   },
+   "reported": "act_outside_corpus",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 250
+  }
+ ]
+}

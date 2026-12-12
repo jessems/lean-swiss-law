@@ -1,0 +1,505 @@
+{
+ "batch": "b17",
+ "items": [
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "50.1138",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "RB 3.3112",
+   "how_found": "number",
+   "excerpt": "… rat, die Sicherheitsdirektion und das Amt zuständig, Arbeiten nach der Submissionsverordnung des Kantons Uri (RB 3.3112) zu vergeben. …",
+   "resolved_to": {
+    "number": "3.3112",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 401
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "60.1111",
+   "lang": "de",
+   "where": "Art. 33",
+   "context": "body",
+   "citation": "RB 3.9222",
+   "how_found": "number",
+   "excerpt": "… r die Verwaltungsrechtspflege (RB 2.2345) und den Bestimmungen der ordentlichen Strafrechtspflege (RB 2.3221, RB 3.9222). …",
+   "resolved_to": {
+    "number": "3.9222",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 402
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "9.2421",
+   "lang": "de",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "RB 9.2231",
+   "how_found": "number",
+   "excerpt": "… ung sowie des Reglements über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Streitigkeiten (RB 9.2231) massgebend, soweit das SchKG nichts anderes bestimmt. …",
+   "resolved_to": {
+    "number": "9.2231",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 403
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "9.3441",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "RB 3.2215",
+   "how_found": "number",
+   "excerpt": "… Schätzung der Grundstücke gemäss Artikel 9 der Verordnung über die steueramtliche Schätzung der Grundstücke (RB 3.2215) ist die Zivilschätzungskommission im Sinne von Artikel 104 EG/ZGB (RB 9.2111). …",
+   "resolved_to": {
+    "number": "3.2215",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 404
+  },
+  {
+   "check": "cantonal",
+   "canton": "UR",
+   "act": "9.3441",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "RB 3.2215",
+   "how_found": "number",
+   "excerpt": "… Das Verfahren richtet sich nach der Verordnung über die steueramtliche Schätzung der Grundstücke (RB 3.2215). Abweichendes Bundesrecht (SR 210, SR 211.412.12) und Absatz 2 bleiben vorbehalten. …",
+   "resolved_to": {
+    "number": "3.2215",
+    "official_title": null
+   },
+   "reported": "target_not_found",
+   "official_repeal_date": null,
+   "rendering_flag_of_target": "repealed",
+   "resolution_note": null,
+   "item": 405
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "213.316",
+   "lang": "de",
+   "where": "Art. 86",
+   "context": "body",
+   "citation": "Dekrets vom 8. September 2009",
+   "how_found": "title",
+   "excerpt": "… ember 2011 über die Anpassung von Dekreten an das Gesetz über den Kindes- und Erwachsenenschutz (Änderung des Dekrets vom 8. September 2009 über die Besetzung von Richter- und Staatsanwaltsstellen [BRSD]) tritt am 1. Juli 2012 in Kraft. …",
+   "resolved_to": {
+    "number": "161.11",
+    "official_title": "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen (BRSD)"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-05-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 406
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Verordnung vom 7. September 2004",
+   "how_found": "title",
+   "excerpt": "… Anzumerken ist, dass Artikel 67 der Verordnung vom 7. September 2004 über das Konservatorium zur Herabsetzung der Gebühren weiterhin in Kraft bleibt. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 407
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "481.4.16",
+   "lang": "de",
+   "where": "Art. 6",
+   "context": "body",
+   "citation": "Verordnung vom 7. September 2004",
+   "how_found": "title",
+   "excerpt": "… Die Bestimmungen über die Kurs- und Prüfungsgebühren (Art. 63–67) der Verordnung vom 7. September 2004 über das Konservatorium sind anwendbar. …",
+   "resolved_to": {
+    "number": "481.4.11",
+    "official_title": "Ordonnance concernant le Conservatoire"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2026-10-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 408
+  },
+  {
+   "check": "cantonal",
+   "canton": "SO",
+   "act": "832.214",
+   "lang": "de",
+   "where": "§ 1",
+   "context": "body",
+   "citation": "Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997",
+   "how_found": "title",
+   "excerpt": "… Bestimmungen der Verordnung zum Bundesgesetz über die Krankenversicherung vom 3. April 1996 (VO KVG) und der Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997 (VO PV). …",
+   "resolved_to": {
+    "number": "832.213",
+    "official_title": "Reglement über die Parameter der Prämienverbilligung 2013"
+   },
+   "reported": "recent_lt_1y",
+   "official_repeal_date": "2025-12-12",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 409
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "152.11",
+   "lang": "fr",
+   "where": "Art. 2a",
+   "context": "body",
+   "citation": "ordonnance du 24 janvier 2018",
+   "how_found": "title",
+   "excerpt": "… ) dont l'utilisation à des fins professionnelles est autorisée par les autorités compétentes conformément à l'ordonnance du 24 janvier 2018 sur les technologies de l'information et de la télécommunication de l'administration cantonale (OTIC). …",
+   "resolved_to": {
+    "number": "152.042",
+    "official_title": "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung (ICTV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 410
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "152.221.121",
+   "lang": "fr",
+   "where": "Art. 11",
+   "context": "body",
+   "citation": "ordonnance du 24 janvier 2018",
+   "how_found": "title",
+   "excerpt": "… * l) l’édiction des décisions visées à l’article 8, alinéa 2 de l’ordonnance du 24 janvier 2018 sur les technologies de l’information et de la communication de l’administration cantonale (OTIC). …",
+   "resolved_to": {
+    "number": "152.042",
+    "official_title": "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung (ICTV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 411
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "153.011.1",
+   "lang": "fr",
+   "where": "Art. 114a",
+   "context": "body",
+   "citation": "ordonnance du 24 janvier 2018",
+   "how_found": "title",
+   "excerpt": "… unication que le canton met à leur disposition ou que les autorités spécialisées qui sont compétentes selon l'ordonnance du 24 janvier 2018 sur les technologies de l’information et de la communication de l’administration cantonale (OTIC) ont autoris …",
+   "resolved_to": {
+    "number": "152.042",
+    "official_title": "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung (ICTV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-03-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 412
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "324.111",
+   "lang": "fr",
+   "where": "Art. 12",
+   "context": "body",
+   "citation": "ordonnance du 20 décembre 1995",
+   "how_found": "title",
+   "excerpt": "… 3 | Admettre une personne plus jeune que la limite d'âge dans un salon de jeu (art. 20 de l'ordonnance du 20 décembre 1995 sur les appareils de jeu [OAJ]) | 100 …",
+   "resolved_to": {
+    "number": "935.551",
+    "official_title": "Spielapparateverordnung (SpV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 413
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "410.111",
+   "lang": "fr",
+   "where": "Art. 21",
+   "context": "body",
+   "citation": "arrêté du Grand Conseil du 6 juin 2012",
+   "how_found": "title",
+   "excerpt": "… * a) l’arrêté du Grand Conseil du 6 juin 2012 concernant la circonscription des paroisses réformées évangéliques du canton de Berne (état au 31 décembre 20 …",
+   "resolved_to": {
+    "number": "411.21",
+    "official_title": "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2020-04-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 414
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "432.211.2",
+   "lang": "fr",
+   "where": "Art. 19",
+   "context": "body",
+   "citation": "ordonnance du 4 mai 2005",
+   "how_found": "title",
+   "excerpt": "… égislation sur l’aide sociale, en particulier les articles 15, 17 à 19, 22, 24, 30, 39, 41, 47, 51 et 53 de l’ordonnance du 4 mai 2005 sur les prestations d’insertion sociale (OPIS) continuent de s’appliquer aux écoles à journée continue, canti …",
+   "resolved_to": {
+    "number": "860.113",
+    "official_title": "Verordnung über die Angebote zur sozialen Integration (ASIV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 415
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "661.733",
+   "lang": "fr",
+   "where": "Art. 40",
+   "context": "body",
+   "citation": "décret du 16 février 1971",
+   "how_found": "title",
+   "excerpt": "… ntervenu après le dépôt d'une demande de remise ou paiement de personnes recevant des prestations en vertu du décret du 16 février 1971 concernant les allocations spéciales en faveur des personnes de condition modeste (décret sur les allocations …",
+   "resolved_to": {
+    "number": "866.1",
+    "official_title": "Dekret über Zuschüsse für minderbemittelte Personen (Zuschussdekret, ZuD)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2016-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 416
+  },
+  {
+   "check": "cantonal",
+   "canton": "BE",
+   "act": "860.22",
+   "lang": "fr",
+   "where": "Art. 133",
+   "context": "body",
+   "citation": "ordonnance du 8 mai 2013",
+   "how_found": "title",
+   "excerpt": "… sures pédago-thérapeutiques, de soutien pédagogique spécialisé et de frais de transport rendues en vertu de l’ordonnance du 8 mai 2013 sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie spécialisée, OPSpéc) sont valables jusq …",
+   "resolved_to": {
+    "number": "432.281",
+    "official_title": "Verordnung über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2022-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 417
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "112.51",
+   "lang": "fr",
+   "where": "Art. 18",
+   "context": "body",
+   "citation": "RSF 141.1.2",
+   "how_found": "number",
+   "excerpt": "… La liste chronologique des fusions, divisions et changements de noms des communes (RSF 141.1.2) est retirée des publications systématiques de la législation. …",
+   "resolved_to": {
+    "number": "141.1.2",
+    "official_title": "Liste chronologique des fusions, divisions et changements de nom des communes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2016-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 418
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "112.8",
+   "lang": "fr",
+   "where": "Art. 14",
+   "context": "body",
+   "citation": "loi fribourgeoise du 15 décembre 1967",
+   "how_found": "title",
+   "excerpt": "… du transfert, dans une deuxième étape, la route cantonale (parcelle feuillet no 6) passe en application de la loi fribourgeoise du 15 décembre 1967 sur les routes (LR) de manière extratabulaire et sans compensation financière du canton de Fribourg à la nouv …",
+   "resolved_to": {
+    "number": "741.1",
+    "official_title": "Loi sur les routes"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2023-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 419
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "122.72.82",
+   "lang": "fr",
+   "where": "",
+   "context": "body",
+   "citation": "ordonnance du 31 août 2017",
+   "how_found": "title",
+   "excerpt": "… L'ordonnance du 31 août 2017 concernant la classification de fonctions subventionnées contient déjà un certain nombre de fonctions subvent …",
+   "resolved_to": {
+    "number": "122.72.821",
+    "official_title": "Ordonnance DSAS–DICS concernant la classification de fonctions subventionnées"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2021-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 420
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "710.11",
+   "lang": "fr",
+   "where": "Art. 86",
+   "context": "body",
+   "citation": "règlement du 28 décembre 1965",
+   "how_found": "title",
+   "excerpt": "… * e) les ascenseurs, les monte-charge et les escaliers mécaniques (règlement du 28 décembre 1965 sur la police du feu et la protection contre les éléments naturels); …",
+   "resolved_to": {
+    "number": "731.0.11",
+    "official_title": "Règlement sur la police du feu et la protection contre les éléments naturels"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-07-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 421
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "RSF 818.11",
+   "how_found": "number",
+   "excerpt": "… juin 1973 d'exécution de la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur les toxiques) (RSF 818.11); …",
+   "resolved_to": {
+    "number": "818.11",
+    "official_title": "Arrêté d’exécution de la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur les toxiques)"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2018-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 422
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "RSF 821.41.24",
+   "how_found": "number",
+   "excerpt": "… * 12) ordonnance du 29 juin 2004 concernant l'hygiène des piscines et des plages de baignade publiques (RSF 821.41.24); …",
+   "resolved_to": {
+    "number": "821.41.24",
+    "official_title": "Ordonnance concernant l'hygiène des piscines et des plages de baignade publiques"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2019-01-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 423
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "RSF 914.10.511",
+   "how_found": "number",
+   "excerpt": "… onnance du 27 décembre 1993 concernant la collecte et la valorisation de déchets comme aliments pour animaux (RSF 914.10.511); …",
+   "resolved_to": {
+    "number": "914.10.511",
+    "official_title": "Ordonnance concernant la collecte et la valorisation de déchets comme aliments pour animaux"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-05-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 424
+  },
+  {
+   "check": "cantonal",
+   "canton": "FR",
+   "act": "725.11",
+   "lang": "fr",
+   "where": "Art. 29",
+   "context": "body",
+   "citation": "ordonnance du 27 décembre 1993",
+   "how_found": "title",
+   "excerpt": "… * 17) ordonnance du 27 décembre 1993 concernant la collecte et la valorisation de déchets comme aliments pour animaux (RSF 914.10.511); …",
+   "resolved_to": {
+    "number": "914.10.511",
+    "official_title": "Ordonnance concernant la collecte et la valorisation de déchets comme aliments pour animaux"
+   },
+   "reported": "target_repealed",
+   "official_repeal_date": "2014-05-01",
+   "rendering_flag_of_target": null,
+   "resolution_note": null,
+   "item": 425
+  }
+ ]
+}

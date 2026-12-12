@@ -1,0 +1,583 @@
+{
+ "batch": "b05",
+ "items": [
+  {
+   "check": "federal",
+   "canton": "AI",
+   "act": "221.310",
+   "lang": "de",
+   "where": "Art. 4",
+   "context": "body",
+   "citation": "Art. 33 LPG)",
+   "excerpt": "Zur Einsprache gegen übermässige Zupacht und Fernpacht ausserhalb des ortsüblichen Bewirtschaftungsbereiches (Art. 33 LPG) sowie gegen den Pachtzins für Grundstücke (Art. 43 LPG) sind berechtigt:",
+   "resolved_to": {
+    "sr": "221.213.2",
+    "title": "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)",
+    "eId": "art_33"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 101
+  },
+  {
+   "check": "federal",
+   "canton": "AR",
+   "act": "211.1",
+   "lang": "de",
+   "where": "Art. 35a",
+   "context": "body",
+   "citation": "Art. 85, 86 und 89bis Abs. 6 ZGB,",
+   "excerpt": "Die kantonale Stiftungsaufsicht ist Umwandlungsbehörde für alle Stiftungen mit Sitz im Kanton (Art. 85, 86 und 89bis Abs. 6 ZGB, Art. 62 Abs. 2 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge).",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_89_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_89",
+    "art_89_a",
+    "art_89_b",
+    "art_89_c"
+   ],
+   "resolution_note": null,
+   "item": 102
+  },
+  {
+   "check": "federal",
+   "canton": "BL",
+   "act": "930.133",
+   "lang": "de",
+   "where": "§ 3",
+   "context": "body",
+   "citation": "Artikel 49.1 KVG",
+   "excerpt": "Als stationäre Behandlung nach Artikel 49.1 KVG gelten Aufenthalte im Spital von mindestens 24 Stunden zur Untersuchung, Behandlung und Pflege. Aufenthalte i…",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)",
+    "eId": "art_49_1"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_49",
+    "art_49_a"
+   ],
+   "resolution_note": null,
+   "item": 103
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "258.600",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 35, 36 und 37bis StGB);",
+   "excerpt": "* b) die Zuchthaus- und Gefängnisstrafen (Art. 35, 36 und 37bis StGB);",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_37_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_37_39"
+   ],
+   "resolution_note": null,
+   "item": 104
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "258.600",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 42, 43, 44 und 100bis StGB;",
+   "excerpt": "* f) die Massnahmen gemäss Art. 42, 43, 44 und 100bis StGB;",
+   "resolved_to": {
+    "sr": "311.0",
+    "title": "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937",
+    "eId": "art_100_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_100"
+   ],
+   "resolution_note": null,
+   "item": 105
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "420.200",
+   "lang": "de",
+   "where": "§ 10",
+   "context": "body",
+   "citation": "Art. 30 Abs. 4 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel",
+   "excerpt": "…er Gesuche um Zulassung von Jugendlichen zur beruflichen Grundbildung vor Erreichung des Mindestalters gemäss Art. 30 Abs. 4 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (ArG) in Verbindung mit Art. 55 der Verordnung 1 zum Arbeitsgesetz (ArGV 1) entscheidet die zuständige Verwal…",
+   "resolved_to": {
+    "sr": "822.11",
+    "title": "Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)",
+    "eId": "art_30/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_30"
+   ],
+   "resolution_note": null,
+   "item": 106
+  },
+  {
+   "check": "federal",
+   "canton": "BS",
+   "act": "568.400",
+   "lang": "de",
+   "where": "§ 2",
+   "context": "body",
+   "citation": "Art. 13 Abs. 4, 17 und 18 der Sprengstoffverordnung),",
+   "excerpt": "…den Entzug von Bewilligungen zum Handel mit Sprengmitteln und Schiesspulver (Art. 10 des Sprengstoffgesetzes, Art. 13 Abs. 4, 17 und 18 der Sprengstoffverordnung),",
+   "resolved_to": {
+    "sr": "941.411",
+    "title": "Sprengstoffverordnung vom 27. November 2000 (SprstV)",
+    "eId": "art_13/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_13"
+   ],
+   "resolution_note": null,
+   "item": 107
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "420.11",
+   "lang": "de",
+   "where": "Art. 64a",
+   "context": "body",
+   "citation": "Artikel 70a BBG",
+   "excerpt": "Mit dem Steuerreform-Fonds (der Fonds) sollen im Rahmen der verfügbaren Mittel die Massnahmen nach Artikel 70a BBG mitfinanziert werden. Es besteht kein Rechtsanspruch auf Unterstützung.",
+   "resolved_to": {
+    "sr": "412.10",
+    "title": "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)",
+    "eId": "art_70_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 108
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "810.14",
+   "lang": "de",
+   "where": "Art. 3",
+   "context": "body",
+   "citation": "Artikel 1 Abs. 3, 5, 6, 9, 10, 11 und 25 StFV.",
+   "excerpt": "Das Amt ist Vollzugsbehörde der Artikel 1 Abs. 3, 5, 6, 9, 10, 11 und 25 StFV.",
+   "resolved_to": {
+    "sr": "814.012",
+    "title": "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)",
+    "eId": "art_1/para_9"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_1"
+   ],
+   "resolution_note": null,
+   "item": 109
+  },
+  {
+   "check": "federal",
+   "canton": "FR",
+   "act": "940.1",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Artikel 31 und 32quater der Bundesverfassung;",
+   "excerpt": "gestützt auf die Artikel 31 und 32quater der Bundesverfassung;",
+   "resolved_to": {
+    "sr": "101",
+    "title": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999",
+    "eId": "art_32_quater"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_32"
+   ],
+   "resolution_note": null,
+   "item": 110
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Art. 8 Abs. 1 lit. a, lit. abis und lit. f StG)",
+   "excerpt": "1\\. Andere steuerbare Werte (Art. 8 Abs. 1 lit. a, lit. abis und lit. f StG) *",
+   "resolved_to": {
+    "sr": "641.10",
+    "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)",
+    "eId": "art_8/para_1/lbl_f"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_8"
+   ],
+   "resolution_note": null,
+   "item": 111
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "720.015",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Artikel 33 Absatz 3 beziehungsweise Artikel 84 Absatz 3 StG",
+   "excerpt": "Gesuche, denen nicht entsprochen wird, hemmen den Lauf der zweijährigen Frist nach Artikel 33 Absatz 3 beziehungsweise Artikel 84 Absatz 3 StG nicht.",
+   "resolved_to": {
+    "sr": "641.10",
+    "title": "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)",
+    "eId": "art_33/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_33"
+   ],
+   "resolution_note": null,
+   "item": 112
+  },
+  {
+   "check": "federal",
+   "canton": "GR",
+   "act": "877.100",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Artikel 138 bis 142 der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr",
+   "excerpt": "…tzgebung festzustellen oder feststellen zu lassen. Artikel 55 des Bundesgesetzes über den Strassenverkehr und Artikel 138 bis 142 der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr sind sinngemäss anwendbar. *",
+   "resolved_to": {
+    "sr": "741.51",
+    "title": "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)",
+    "eId": "art_138"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 113
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "867",
+   "lang": "de",
+   "where": "§ 15",
+   "context": "body",
+   "citation": "Artikel 71 Absatz 4b AHVG",
+   "excerpt": "…nnen und Vertreter haben das Sozialversicherungszentrum zur Abfrage sie betreffender Angaben im Register nach Artikel 71 Absatz 4b AHVG zu ermächtigen. *",
+   "resolved_to": {
+    "sr": "831.10",
+    "title": "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)",
+    "eId": "art_71/para_4_b"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_71",
+    "art_71_a"
+   ],
+   "resolution_note": null,
+   "item": 114
+  },
+  {
+   "check": "federal",
+   "canton": "LU",
+   "act": "881b",
+   "lang": "de",
+   "where": "§ 5",
+   "context": "body",
+   "citation": "Artikel 14 Absatz 3a ELG",
+   "excerpt": "…d der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten abgezogen. Der Mindestbetrag nach Artikel 14 Absatz 3a ELG darf jedoch nicht unterschritten werden.",
+   "resolved_to": {
+    "sr": "831.30",
+    "title": "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)",
+    "eId": "art_14/para_3_a"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_14"
+   ],
+   "resolution_note": null,
+   "item": 115
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "654.11",
+   "lang": "de",
+   "where": "§ 4",
+   "context": "body",
+   "citation": "Art. 138–142 der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr",
+   "excerpt": "…estzustellen oder durch Dritte feststellen zu lassen. Art. 55 des Bundesgesetzes über den Strassenverkehr und Art. 138–142 der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr sind sinngemäss anwendbar.",
+   "resolved_to": {
+    "sr": "741.51",
+    "title": "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)",
+    "eId": "art_142"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 116
+  },
+  {
+   "check": "federal",
+   "canton": "NW",
+   "act": "831.1",
+   "lang": "de",
+   "where": "Art. 22",
+   "context": "body",
+   "citation": "Art. 17 Abs. 3 WaV.",
+   "excerpt": "Der Regierungsrat sorgt für eine integrale Planung gemäss Art. 17 Abs. 3 WaV.",
+   "resolved_to": {
+    "sr": "921.01",
+    "title": "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)",
+    "eId": "art_17/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_17",
+    "art_17_a",
+    "art_17_b"
+   ],
+   "resolution_note": null,
+   "item": 117
+  },
+  {
+   "check": "federal",
+   "canton": "OW",
+   "act": "211.611",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Art. 265 Abs. 3 ZGB);",
+   "excerpt": "Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);",
+   "resolved_to": {
+    "sr": "210",
+    "title": "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907",
+    "eId": "art_265/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_265",
+    "art_265_a",
+    "art_265_b",
+    "art_265_c",
+    "art_265_d"
+   ],
+   "resolution_note": null,
+   "item": 118
+  },
+  {
+   "check": "federal",
+   "canton": "SG",
+   "act": "853.154",
+   "lang": "de",
+   "where": "",
+   "context": "body",
+   "citation": "Art. 10bis Abs. 3 des Jagdgesetzes,",
+   "excerpt": "in Anwendung von Art. 10bis Abs. 3 des Jagdgesetzes, Fassung gemäss Nachtragsgesetz vom 21. März 1966,",
+   "resolved_to": {
+    "sr": "922.0",
+    "title": "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)",
+    "eId": "art_10_bis"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_10"
+   ],
+   "resolution_note": null,
+   "item": 119
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "733.11",
+   "lang": "de",
+   "where": "§ 7",
+   "context": "body",
+   "citation": "Artikel 104 Absatz 5 SVG;",
+   "excerpt": "* q) die Bekanntgabe der Namen von Fahrzeughaltern und ihrer Versicherer nach Artikel 104 Absatz 5 SVG;",
+   "resolved_to": {
+    "sr": "741.01",
+    "title": "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)",
+    "eId": "art_104/para_5"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_104",
+    "art_104_a_104_b",
+    "art_104_c_104_d"
+   ],
+   "resolution_note": null,
+   "item": 120
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "831.3",
+   "lang": "de",
+   "where": "§ 6",
+   "context": "body",
+   "citation": "Artikel 24b KVG",
+   "excerpt": "…Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24b KVG übernimmt, wird vergütet.",
+   "resolved_to": {
+    "sr": "832.10",
+    "title": "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)",
+    "eId": "art_24_b"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_24"
+   ],
+   "resolution_note": null,
+   "item": 121
+  },
+  {
+   "check": "federal",
+   "canton": "SO",
+   "act": "832.214",
+   "lang": "de",
+   "where": "§ 4",
+   "context": "body",
+   "citation": "Art. 3c Abs. 1 Bst. g ELG).",
+   "excerpt": "…mögen, auf das verzichtet worden ist, nach den Bestimmungen des Bundesgesetzes über die Ergänzungsleistungen (Art. 3c Abs. 1 Bst. g ELG).",
+   "resolved_to": {
+    "sr": "831.30",
+    "title": "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)",
+    "eId": "art_3_c"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_3"
+   ],
+   "resolution_note": null,
+   "item": 122
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "30.4111",
+   "lang": "de",
+   "where": "Art. 1",
+   "context": "body",
+   "citation": "Artikel 13 Absatz 4 Sprengstoffverordnung,",
+   "excerpt": "…h Private zu bewilligen, nachdem die Zustimmung der eidgenössischen Kriegsmaterialverwaltung eingeholt wurde (Artikel 13 Absatz 4 Sprengstoffverordnung, SR 941.411)",
+   "resolved_to": {
+    "sr": "941.411",
+    "title": "Sprengstoffverordnung vom 27. November 2000 (SprstV)",
+    "eId": "art_13/para_4"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_13"
+   ],
+   "resolution_note": null,
+   "item": 123
+  },
+  {
+   "check": "federal",
+   "canton": "UR",
+   "act": "60.4111",
+   "lang": "de",
+   "where": "Art. 15",
+   "context": "body",
+   "citation": "Artikel 54 LPG",
+   "excerpt": "Widerhandlungen nach Artikel 54 LPG werden nach den Bestimmungen der Strafrechtspflege (RB 2.3221) verfolgt und beurteilt.",
+   "resolved_to": {
+    "sr": "221.213.2",
+    "title": "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)",
+    "eId": "art_54"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [],
+   "resolution_note": null,
+   "item": 124
+  },
+  {
+   "check": "federal",
+   "canton": "VS",
+   "act": "211.1",
+   "lang": "de",
+   "where": "Art. 10",
+   "context": "body",
+   "citation": "Art. 927 Abs. 3 OR).",
+   "excerpt": "* m) die Ausübung der Aufsicht im Bereich des Handelsregisters (Art. 927 Abs. 3 OR).",
+   "resolved_to": {
+    "sr": "220",
+    "title": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+    "eId": "art_927/para_3"
+   },
+   "reported": "article_absent",
+   "fedlex_repeal_date": null,
+   "target_text": null,
+   "target_act_articles_with_this_number": [
+    "art_927"
+   ],
+   "resolution_note": null,
+   "item": 125
+  }
+ ]
+}
