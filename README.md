@@ -422,6 +422,10 @@ A class is published as findings only at 90 % or more measured precision and wit
 The full report, with what was not done, is [`CANTONS.md`](CANTONS.md). The method and the rules of the parsers are in [`docs/CANTONS_SPEC.md`](docs/CANTONS_SPEC.md).
 <!-- cantons:end -->
 
+## VLRS
+
+[`vlrs/`](vlrs/README.md) gives the 496 German plain-text references of classes `target_repealed` and `target_missing` in [`results/tierb_refs_de.csv.gz`](results/tierb_refs_de.csv.gz) as rows of [VLRS](https://github.com/checkablelaw/vlrs), a draft standard for dated, checkable references in law. Each row adds the day the citing provision took its present words and the day the cited provision ended, read from Fedlex's German versions, with the sha256 of the version read. That dates 209 of them: 157 broke after the citing text was written, 52 before or on that day. The rows are checkable by schema with [Checkable CLI](https://github.com/checkablelaw/checkable-cli): `check law vlrs`. They claim no conformance level and can reach Level 1 only once VLRS has an annex for Fedlex. Like the rest of this repository, they are not an official publication.
+
 ## Credits and licence
 
 - Modelled on lean-dutch-law, and with the method of [lean-us-law](https://github.com/lexifina/lean-us-law) and [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law), which apply the same approach to US and Canadian law. This repository is independent work from the Swiss official sources.
