@@ -1,0 +1,30 @@
+name: VLRS
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      BIN: check-0.1.0-x86_64-unknown-linux-musl
+      WANT: sha256:2d0de0e9646506b34fa6bf6b7183c1275bee3282e7924972732f01e4e81889c0
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download Checkable CLI 0.1.0
+        run: curl -sSfLO "https://github.com/checkablelaw/checkable-cli/releases/download/v0.1.0/$BIN"
+      - name: Stop unless the binary has the pinned fingerprint
+        run: |
+          got="sha256:$(sha256sum "$BIN" | cut -d' ' -f1)"
+          echo "want $WANT"
+          echo "got  $got"
+          [ "$got" = "$WANT" ]
+      - name: Check vlrs/ against VLRS 0.1.0-beta.1
+        run: chmod +x "$BIN" && ./"$BIN" law vlrs
