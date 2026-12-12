@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b07",
+ "votes": [
+  {
+   "item": 121,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 122,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 123,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 124,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 125,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 126,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 127,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 128,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 129,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 130,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 131,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 132,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 133,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 134,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 135,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 136,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 137,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 138,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 139,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  },
+  {
+   "item": 140,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under each §, which is not a separate element."
+  }
+ ]
+}

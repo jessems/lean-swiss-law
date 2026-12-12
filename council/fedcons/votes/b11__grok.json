@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b11",
+ "votes": [
+  {
+   "item": 201,
+   "vote": "artefact",
+   "why": "Stub '3 e 4' already covers paragraph 4."
+  },
+  {
+   "item": 202,
+   "vote": "artefact",
+   "why": "Stub '1 und 2' already covers paragraph 2."
+  },
+  {
+   "item": 203,
+   "vote": "artefact",
+   "why": "Stub '1 et 2' already covers paragraph 2."
+  },
+  {
+   "item": 204,
+   "vote": "artefact",
+   "why": "Stub '1 e 2' already covers paragraph 2."
+  },
+  {
+   "item": 205,
+   "vote": "artefact",
+   "why": "Stub '2 e 3' already covers paragraph 3."
+  },
+  {
+   "item": 206,
+   "vote": "real",
+   "why": "French paragraph numbers are 1 then 22."
+  },
+  {
+   "item": 207,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present as the following designation; the empty num was misread."
+  },
+  {
+   "item": 208,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present as the following designation; the empty num was misread."
+  },
+  {
+   "item": 209,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present in the following table item."
+  },
+  {
+   "item": 210,
+   "vote": "artefact",
+   "why": "Paragraphs 2 and 3 are present as table items before paragraph 4."
+  },
+  {
+   "item": 211,
+   "vote": "artefact",
+   "why": "Paragraphs 3 and 4 are present as table items before paragraph 5."
+  },
+  {
+   "item": 212,
+   "vote": "artefact",
+   "why": "Stub '1 und 2' already covers paragraph 2."
+  },
+  {
+   "item": 213,
+   "vote": "artefact",
+   "why": "Stub '1 et 2' already covers paragraph 2."
+  },
+  {
+   "item": 214,
+   "vote": "artefact",
+   "why": "Stub '1 e 2' already covers paragraph 2."
+  },
+  {
+   "item": 215,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present in the table item before paragraph 3."
+  },
+  {
+   "item": 216,
+   "vote": "real",
+   "why": "French paragraphs run 1 to 4 then 6; paragraph 5 is absent."
+  },
+  {
+   "item": 217,
+   "vote": "real",
+   "why": "Italian paragraphs run 1 to 4 then 6; paragraph 5 is absent."
+  },
+  {
+   "item": 218,
+   "vote": "artefact",
+   "why": "Paragraph 3 is present in the table item before paragraph 4."
+  },
+  {
+   "item": 219,
+   "vote": "artefact",
+   "why": "Paragraph 3 is present in the table item before paragraph 4."
+  },
+  {
+   "item": 220,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present in the table item before paragraph 3."
+  }
+ ]
+}

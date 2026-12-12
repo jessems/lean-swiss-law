@@ -1,0 +1,107 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b13",
+  "votes": [
+    {
+      "item": 241,
+      "vote": "real",
+      "why": "Paragraph 2 is genuinely absent without a stub between paragraphs 1 and 3 in German."
+    },
+    {
+      "item": 242,
+      "vote": "artefact",
+      "why": "Paragraph 3 is present in the repealed range stub '2. und 3.' outside <num>."
+    },
+    {
+      "item": 243,
+      "vote": "artefact",
+      "why": "Paragraph 3 is present in the repealed range stub '2. et 3. Abrogés' outside <num>."
+    },
+    {
+      "item": 244,
+      "vote": "artefact",
+      "why": "Paragraph 3 is present in the repealed range stub '2. e 3.' outside <num>."
+    },
+    {
+      "item": 245,
+      "vote": "artefact",
+      "why": "Paragraph 6 is present in the repealed range stub '5 und 6' outside <num>."
+    },
+    {
+      "item": 246,
+      "vote": "artefact",
+      "why": "Paragraph 6 is present in the repealed range stub '5 e 6' outside <num>."
+    },
+    {
+      "item": 247,
+      "vote": "artefact",
+      "why": "Paragraph 4 is present in the stub '3 et 4' outside <num>."
+    },
+    {
+      "item": 248,
+      "vote": "artefact",
+      "why": "Paragraph 4 is present in the stub '3 e 4' outside <num>."
+    },
+    {
+      "item": 249,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under the unmarked sub-heading 'Übergangsbestimmung' within Art. 107."
+    },
+    {
+      "item": 250,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under the unmarked transitional sub-heading within Art. 107."
+    },
+    {
+      "item": 251,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under the unmarked sub-heading 'Disposizione transitoria' within Art. 107."
+    },
+    {
+      "item": 252,
+      "vote": "real",
+      "why": "Malformed Italian XML merged Art. 180b into art_180_a, giving art_180_a paragraphs 1, 2, 3, 1, 2."
+    },
+    {
+      "item": 253,
+      "vote": "real",
+      "why": "Malformed XML merged Art. 29 into art_28, giving art_28 paragraphs 1, 2, 3, 1, 2."
+    },
+    {
+      "item": 254,
+      "vote": "real",
+      "why": "Malformed XML merged Art. 29 into art_28, giving art_28 paragraphs 1, 2, 3, 1, 2."
+    },
+    {
+      "item": 255,
+      "vote": "real",
+      "why": "Malformed XML merged Art. 29 into art_28, giving art_28 paragraphs 1, 2, 3, 1, 2."
+    },
+    {
+      "item": 256,
+      "vote": "real",
+      "why": "Paragraph 1bis is genuinely placed after paragraph 2 in the published German XML."
+    },
+    {
+      "item": 257,
+      "vote": "cannot",
+      "why": "Excerpt cuts off inside paragraph 4 before the reported '3.' element, so markup cannot be verified."
+    },
+    {
+      "item": 258,
+      "vote": "real",
+      "why": "Published Italian XML has a typo '33' instead of '3' before paragraph 4."
+    },
+    {
+      "item": 259,
+      "vote": "real",
+      "why": "Section heading '8.' is mistagged as a paragraph of art_34_a before paragraph 1 in French XML."
+    },
+    {
+      "item": 260,
+      "vote": "real",
+      "why": "Section heading '8.' is mistagged as a paragraph of art_34_a before paragraph 1 in Italian XML."
+    }
+  ]
+}

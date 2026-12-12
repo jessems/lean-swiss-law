@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b01",
+ "votes": [
+  {
+   "item": 1,
+   "vote": "real",
+   "why": "§ 63 followed by § 70; §§ 64–69 absent, no stubs or ranges."
+  },
+  {
+   "item": 2,
+   "vote": "real",
+   "why": "§ 79 followed by § 84; §§ 80–83 absent from markup."
+  },
+  {
+   "item": 3,
+   "vote": "real",
+   "why": "§ 63 followed by § 70; §§ 64–69 absent, no stubs or ranges."
+  },
+  {
+   "item": 4,
+   "vote": "real",
+   "why": "§ 79 followed by § 84; §§ 80–83 absent from markup."
+  },
+  {
+   "item": 5,
+   "vote": "real",
+   "why": "§ 63 followed by § 70; §§ 64–69 absent, no stubs or ranges."
+  },
+  {
+   "item": 6,
+   "vote": "real",
+   "why": "§ 79 followed by § 84; §§ 80–83 absent from markup."
+  },
+  {
+   "item": 7,
+   "vote": "real",
+   "why": "Art. 5 followed by Art. 7; Art. 6 absent."
+  },
+  {
+   "item": 8,
+   "vote": "real",
+   "why": "Art. 5 followed by Art. 7; Art. 6 absent."
+  },
+  {
+   "item": 9,
+   "vote": "real",
+   "why": "Art. 5 followed by Art. 7; Art. 6 absent."
+  },
+  {
+   "item": 10,
+   "vote": "real",
+   "why": "Italian lists Art. 3 e 4 stub then Art. 9; Art. 5–8 stub missing, unlike de/fr."
+  },
+  {
+   "item": 11,
+   "vote": "real",
+   "why": "Art. 28 followed by Art. 30; Art. 29 absent."
+  },
+  {
+   "item": 12,
+   "vote": "real",
+   "why": "Art. 28 followed by Art. 30; Art. 29 absent."
+  },
+  {
+   "item": 13,
+   "vote": "real",
+   "why": "Art. 28 followed by Art. 30; Art. 29 absent."
+  },
+  {
+   "item": 14,
+   "vote": "real",
+   "why": "Art. 1 followed by Art. 3; Art. 2 absent."
+  },
+  {
+   "item": 15,
+   "vote": "real",
+   "why": "Art. 1 followed by Art. 3; Art. 2 absent."
+  },
+  {
+   "item": 16,
+   "vote": "real",
+   "why": "Art. 1 followed by Art. 3; Art. 2 absent."
+  },
+  {
+   "item": 17,
+   "vote": "real",
+   "why": "French stub literally reads \"71a et 71d\", skipping b and c, unlike de/it ranges."
+  },
+  {
+   "item": 18,
+   "vote": "cannot",
+   "why": "Gap lies beyond 64f; excerpt and window do not show the later suffixes."
+  },
+  {
+   "item": 19,
+   "vote": "real",
+   "why": "Latin suffix series for Art. 39 starts at ter; no bis in window."
+  },
+  {
+   "item": 20,
+   "vote": "real",
+   "why": "Latin suffix series for Art. 39 starts at ter; no bis in window."
+  }
+ ]
+}

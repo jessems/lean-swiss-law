@@ -100,8 +100,9 @@ def fedrefs_cases():
             break
     mod, nm, claim = best
     d = (ROOT / "ChLaw" / "Refs" / "D" / f"{mod}.lean").read_text()
-    imports = re.findall(r"^import (\S+)", d, re.M)
     data = block(d, f"noncomputable def {nm} :")
+    used = sorted(set(re.findall(r"ChLaw\.D\.A_[A-Za-z0-9_]+", data)))
+    imports = ["ChLaw.Refs.Basic"] + used
     claim = claim.replace(f"D.{mod}.{nm}", nm).replace("Index.ix", "ChLaw.Index.ix")
     base = header(imports + ["ChLaw.Index"], "ChLaw ChLaw.Refs") + data + "\n\n" + claim + "\n\nend MutTest\n"
     refs = re.findall(r'⟨("[^"]*"), ("[^"]*"), ("[^"]*"), (\d+), ("[^"]*"), (\d+), ([^⟩]*)⟩', data)
@@ -157,6 +158,12 @@ def main():
     suites.append((f"fedrefs {w}", b, cases))
     w, b, cases = canrefs_cases()
     suites.append((f"canrefs {w}", b, cases))
+    needed = sorted({m for _, base, _ in suites for m in re.findall(r"^import (\S+)", base, re.M)})
+    env = dict(os.environ, PATH=str(Path.home() / ".elan" / "bin") + ":" + os.environ.get("PATH", ""))
+    rb = subprocess.run(["lake", "build"] + needed, cwd=ROOT, capture_output=True, text=True, env=env)
+    if rb.returncode != 0:
+        print(f"FAIL: could not build dependencies ({len(needed)} modules):\n{rb.stdout}\n{rb.stderr}")
+        sys.exit(1)
     for k, (what, base, cases) in enumerate(suites):
         if not check(f"s{k}_baseline", base):
             print(f"FAIL: baseline of {what} does not check (see {M}/s{k}_baseline.log)")
@@ -169,6 +176,10 @@ def main():
                 ok = False
             else:
                 print(f"PASS: {label}: the check fails as required")
+                log = (M / f"s{k}_m{j}.log").read_text()
+                err = next((ln for ln in log.splitlines() if "error" in ln), "")
+                if err:
+                    print(f"  kernel error: {err[:200]}")
     after = {p: hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT / "ChLaw").rglob("*.lean")}
     if before != after:
         print("FAIL: a repository Lean file changed")

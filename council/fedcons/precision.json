@@ -1,0 +1,6211 @@
+{
+ "classes": {
+  "article_gap": {
+   "judged": 16,
+   "population": 16,
+   "population_at_sampling": 16,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 16
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 80.6
+  },
+  "article_suffix_gap": {
+   "judged": 2,
+   "population": 2,
+   "population_at_sampling": 2,
+   "precision": 50.0,
+   "published_as": "unverified candidates",
+   "votes": {
+    "cannot": 1,
+    "real": 1
+   },
+   "wilson_high": 90.5,
+   "wilson_low": 9.5
+  },
+  "article_suffix_start": {
+   "judged": 9,
+   "population": 9,
+   "population_at_sampling": 9,
+   "precision": 66.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "real": 6,
+    "split": 3
+   },
+   "wilson_high": 87.9,
+   "wilson_low": 35.4
+  },
+  "dup_eid": {
+   "judged": 60,
+   "population": 307,
+   "population_at_sampling": 307,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 60
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 94.0
+  },
+  "dup_label": {
+   "judged": 7,
+   "population": 7,
+   "population_at_sampling": 7,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 7
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 64.6
+  },
+  "dup_paragraph": {
+   "judged": 60,
+   "population": 188,
+   "population_at_sampling": 188,
+   "precision": 11.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "legit": 53,
+    "real": 7
+   },
+   "wilson_high": 22.2,
+   "wilson_low": 5.8
+  },
+  "label_gap": {
+   "judged": 9,
+   "population": 9,
+   "population_at_sampling": 9,
+   "precision": 55.6,
+   "published_as": "unverified candidates",
+   "votes": {
+    "legit": 4,
+    "real": 5
+   },
+   "wilson_high": 81.1,
+   "wilson_low": 26.7
+  },
+  "label_order": {
+   "judged": 2,
+   "population": 2,
+   "population_at_sampling": 2,
+   "precision": 100.0,
+   "published_as": "findings",
+   "votes": {
+    "real": 2
+   },
+   "wilson_high": 100.0,
+   "wilson_low": 34.2
+  },
+  "label_start": {
+   "judged": 23,
+   "population": 23,
+   "population_at_sampling": 23,
+   "precision": 8.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "legit": 15,
+    "real": 2,
+    "split": 6
+   },
+   "wilson_high": 26.8,
+   "wilson_low": 2.4
+  },
+  "paragraph_gap": {
+   "judged": 28,
+   "population": 28,
+   "population_at_sampling": 70,
+   "precision": 96.4,
+   "published_as": "findings",
+   "votes": {
+    "artefact": 1,
+    "real": 27
+   },
+   "wilson_high": 99.4,
+   "wilson_low": 82.3
+  },
+  "paragraph_order": {
+   "judged": 57,
+   "population": 57,
+   "population_at_sampling": 57,
+   "precision": 14.0,
+   "published_as": "unverified candidates",
+   "votes": {
+    "cannot": 1,
+    "legit": 48,
+    "real": 8
+   },
+   "wilson_high": 25.3,
+   "wilson_low": 7.3
+  },
+  "paragraph_start": {
+   "judged": 7,
+   "population": 7,
+   "population_at_sampling": 20,
+   "precision": 85.7,
+   "published_as": "unverified candidates",
+   "votes": {
+    "artefact": 1,
+    "real": 6
+   },
+   "wilson_high": 97.4,
+   "wilson_low": 48.7
+  },
+  "paragraph_suffix_start": {
+   "judged": 1,
+   "population": 1,
+   "population_at_sampling": 1,
+   "precision": 0.0,
+   "published_as": "unverified candidates",
+   "votes": {
+    "artefact": 1
+   },
+   "wilson_high": 79.3,
+   "wilson_low": 0.0
+  }
+ },
+ "current_members_not_judged": [
+  [
+   "eli_cc_1952_241_241_245",
+   "de",
+   "dup_eid",
+   "art_9",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1952_241_241_245",
+   "de",
+   "dup_paragraph",
+   "art_9|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_1952_241_241_245",
+   "fr",
+   "dup_eid",
+   "art_9",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1952_241_241_245",
+   "it",
+   "dup_eid",
+   "art_9",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1952_241_241_245",
+   "it",
+   "dup_paragraph",
+   "art_9|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_1955_871_893_899",
+   "fr",
+   "dup_eid",
+   "",
+   "art_86_k",
+   ""
+  ],
+  [
+   "eli_cc_1955_871_893_899",
+   "fr",
+   "dup_eid",
+   "art_86_k",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1955_871_893_899",
+   "it",
+   "dup_eid",
+   "",
+   "art_86_k",
+   ""
+  ],
+  [
+   "eli_cc_1955_871_893_899",
+   "it",
+   "dup_eid",
+   "art_86_k",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1955_871_893_899",
+   "it",
+   "dup_eid",
+   "art_86_k",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "",
+   "art_31",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "",
+   "art_34",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "",
+   "art_35",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "",
+   "art_56",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "",
+   "art_57",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "",
+   "art_60",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "",
+   "art_68",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_31",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_31",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_31",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_34",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_34",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_34",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_35",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_35",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_56",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_57",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_57",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_68",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "art_68",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_1/chap_2/lvl_C",
+   "lvl_V",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_2/chap_1",
+   "lvl_II",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_2/chap_1/lvl_II",
+   "lvl_1",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_2/chap_1/lvl_II",
+   "lvl_2",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_2/chap_1/lvl_II",
+   "lvl_3",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_2/chap_1/lvl_II",
+   "lvl_4",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_2/chap_3",
+   "lvl_II",
+   ""
+  ],
+  [
+   "eli_cc_1966_1585_1641_1624",
+   "it",
+   "dup_eid",
+   "tit_2/chap_3/lvl_II",
+   "lvl_1",
+   ""
+  ],
+  [
+   "eli_cc_1974_11_11_11",
+   "it",
+   "dup_eid",
+   "art_13/para_3",
+   "lbl_c",
+   ""
+  ],
+  [
+   "eli_cc_1974_11_11_11",
+   "it",
+   "dup_eid",
+   "art_13/para_3",
+   "lbl_d",
+   ""
+  ],
+  [
+   "eli_cc_1974_1857_1857_1857",
+   "it",
+   "dup_eid",
+   "tit_3/chap_2/subch_1",
+   "lvl_C",
+   ""
+  ],
+  [
+   "eli_cc_1974_1857_1857_1857",
+   "it",
+   "dup_eid",
+   "tit_3/chap_2/subch_1",
+   "lvl_D",
+   ""
+  ],
+  [
+   "eli_cc_1977_2027_2027_2027",
+   "fr",
+   "dup_eid",
+   "art_45_a/para_2",
+   "lbl_d",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_eid",
+   "art_16",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_eid",
+   "art_16/para_2",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_eid",
+   "art_16/para_2",
+   "lbl_c",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_eid",
+   "art_16/para_2",
+   "lbl_d",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_eid",
+   "art_40_a_bis/para_1",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_eid",
+   "art_40_a_bis/para_1",
+   "lbl_b",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_eid",
+   "art_79",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_paragraph",
+   "art_16|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "de",
+   "dup_paragraph",
+   "art_79|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_1979_337_337_337",
+   "it",
+   "dup_eid",
+   "art_40_a_bis/para_1",
+   "lbl_b",
+   ""
+  ],
+  [
+   "eli_cc_1982_846_846_846",
+   "fr",
+   "dup_eid",
+   "",
+   "art_80_d",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_1157_1173_1041_fga",
+   "fr",
+   "dup_eid",
+   "art_86/para_2",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_1157_1173_1041_fga",
+   "fr",
+   "dup_eid",
+   "art_86/para_2",
+   "lbl_b",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_1157_1173_1041_fga",
+   "fr",
+   "dup_eid",
+   "art_86/para_2",
+   "lbl_c",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "de",
+   "dup_eid",
+   "art_107",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "de",
+   "dup_eid",
+   "art_107",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "de",
+   "dup_paragraph",
+   "art_107|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "fr",
+   "dup_eid",
+   "art_107",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "fr",
+   "dup_eid",
+   "art_107",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "fr",
+   "dup_paragraph",
+   "art_107|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "it",
+   "dup_eid",
+   "art_107",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1985_2_621_625_589_fga",
+   "it",
+   "dup_paragraph",
+   "art_107|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_1988_1166_1166_1166",
+   "fr",
+   "dup_eid",
+   "art_11",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1988_1166_1166_1166",
+   "fr",
+   "dup_paragraph",
+   "art_11|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_1988_1776_1776_1776",
+   "it",
+   "dup_eid",
+   "art_180_a",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1988_1776_1776_1776",
+   "it",
+   "dup_eid",
+   "art_180_a",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_1988_1776_1776_1776",
+   "it",
+   "dup_eid",
+   "chap_12/lvl_IV",
+   "lvl_3",
+   ""
+  ],
+  [
+   "eli_cc_1988_1776_1776_1776",
+   "it",
+   "dup_paragraph",
+   "art_180_a|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_1992_2538_2538_2538",
+   "it",
+   "dup_eid",
+   "art_16/para_1",
+   "lbl_d",
+   ""
+  ],
+  [
+   "eli_cc_1994_1199_1199_1199",
+   "it",
+   "dup_eid",
+   "art_56/para_2",
+   "lbl_d",
+   ""
+  ],
+  [
+   "eli_cc_1995_3853_3853_3853",
+   "it",
+   "dup_eid",
+   "art_10/para_1",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_1997_2972_2972_2972",
+   "fr",
+   "dup_eid",
+   "art_21",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_1997_2972_2972_2972",
+   "fr",
+   "dup_paragraph",
+   "art_21|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_1997_2972_2972_2972",
+   "it",
+   "dup_paragraph",
+   "art_21|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_1999_51",
+   "it",
+   "dup_eid",
+   "art_15",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_2001_487",
+   "it",
+   "dup_eid",
+   "",
+   "art_52_d",
+   ""
+  ],
+  [
+   "eli_cc_2002_596",
+   "fr",
+   "dup_eid",
+   "lvl_3_a",
+   "lvl_3",
+   ""
+  ],
+  [
+   "eli_cc_2003_231",
+   "it",
+   "dup_eid",
+   "art_2",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_2004_108",
+   "it",
+   "dup_eid",
+   "art_41",
+   "para_3_bis",
+   ""
+  ],
+  [
+   "eli_cc_2004_108",
+   "it",
+   "dup_paragraph",
+   "art_41|para",
+   "3bis",
+   ""
+  ],
+  [
+   "eli_cc_2004_626",
+   "it",
+   "dup_eid",
+   "art_14/para",
+   "lbl_e",
+   ""
+  ],
+  [
+   "eli_cc_2004_626",
+   "it",
+   "dup_eid",
+   "art_9",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_2005_556",
+   "fr",
+   "dup_eid",
+   "art_6/para_3",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_2005_556",
+   "it",
+   "dup_eid",
+   "art_1/para_1",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_2005_556",
+   "it",
+   "dup_eid",
+   "art_1/para_1",
+   "lbl_b",
+   ""
+  ],
+  [
+   "eli_cc_2005_556",
+   "it",
+   "dup_eid",
+   "art_6/para_3",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_2005_556",
+   "it",
+   "dup_eid",
+   "art_6/para_3",
+   "lbl_b",
+   ""
+  ],
+  [
+   "eli_cc_2005_735",
+   "it",
+   "dup_eid",
+   "art_54",
+   "para_4",
+   ""
+  ],
+  [
+   "eli_cc_2005_735",
+   "it",
+   "dup_paragraph",
+   "art_54|para",
+   "4",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "de",
+   "dup_eid",
+   "art_28",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "de",
+   "dup_paragraph",
+   "art_28|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "de",
+   "dup_paragraph",
+   "art_28|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "fr",
+   "dup_eid",
+   "art_28",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "fr",
+   "dup_eid",
+   "art_28",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "fr",
+   "dup_paragraph",
+   "art_28|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "it",
+   "dup_eid",
+   "art_28",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "it",
+   "dup_eid",
+   "art_28",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_2006_14_fga",
+   "it",
+   "dup_paragraph",
+   "art_28|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_2006_859",
+   "de",
+   "dup_eid",
+   "",
+   "art_126_z",
+   ""
+  ],
+  [
+   "eli_cc_2006_859",
+   "fr",
+   "dup_eid",
+   "",
+   "art_126_z",
+   ""
+  ],
+  [
+   "eli_cc_2006_859",
+   "it",
+   "dup_eid",
+   "",
+   "art_126_z",
+   ""
+  ],
+  [
+   "eli_cc_2007_249",
+   "de",
+   "dup_eid",
+   "art_112/para_2",
+   "lbl_c",
+   ""
+  ],
+  [
+   "eli_cc_2008_387",
+   "fr",
+   "dup_eid",
+   "art_4/para_1",
+   "lbl_b",
+   ""
+  ],
+  [
+   "eli_cc_2008_387",
+   "fr",
+   "dup_eid",
+   "art_4/para_1",
+   "lbl_d",
+   ""
+  ],
+  [
+   "eli_cc_2009_824",
+   "fr",
+   "dup_eid",
+   "",
+   "art_72_g",
+   ""
+  ],
+  [
+   "eli_cc_2009_824",
+   "it",
+   "dup_eid",
+   "",
+   "art_72_g",
+   ""
+  ],
+  [
+   "eli_cc_2011_220",
+   "fr",
+   "dup_eid",
+   "art_38/para_3",
+   "lbl_a",
+   ""
+  ],
+  [
+   "eli_cc_2011_220",
+   "fr",
+   "dup_eid",
+   "art_38/para_3",
+   "lbl_b",
+   ""
+  ],
+  [
+   "eli_cc_2011_220",
+   "fr",
+   "dup_eid",
+   "art_38/para_3",
+   "lbl_c",
+   ""
+  ],
+  [
+   "eli_cc_2013_765",
+   "fr",
+   "dup_eid",
+   "art_71_a",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_2013_765",
+   "fr",
+   "dup_paragraph",
+   "art_71_a|para",
+   "3",
+   ""
+  ],
+  [
+   "eli_cc_2014_755",
+   "it",
+   "dup_eid",
+   "art_34",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_2014_755",
+   "it",
+   "dup_paragraph",
+   "art_34|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_2017_502",
+   "it",
+   "dup_eid",
+   "art_2/para_1",
+   "lbl_k",
+   ""
+  ],
+  [
+   "eli_cc_2018_615",
+   "de",
+   "dup_eid",
+   "art_7/para_3",
+   "lbl_c",
+   ""
+  ],
+  [
+   "eli_cc_2018_615",
+   "de",
+   "dup_eid",
+   "art_7/para_3",
+   "lbl_d",
+   ""
+  ],
+  [
+   "eli_cc_2018_615",
+   "de",
+   "dup_eid",
+   "art_7/para_3",
+   "lbl_e",
+   ""
+  ],
+  [
+   "eli_cc_2018_615",
+   "de",
+   "dup_eid",
+   "art_7/para_3",
+   "lbl_f",
+   ""
+  ],
+  [
+   "eli_cc_2018_803",
+   "it",
+   "dup_eid",
+   "",
+   "chap_3",
+   ""
+  ],
+  [
+   "eli_cc_2020_778",
+   "it",
+   "dup_eid",
+   "art_4/para",
+   "lbl_5",
+   ""
+  ],
+  [
+   "eli_cc_24_719_735_717",
+   "it",
+   "dup_eid",
+   "art_95_c/para_3",
+   "lbl_c",
+   ""
+  ],
+  [
+   "eli_cc_36_425_433_469",
+   "fr",
+   "dup_eid",
+   "lvl_A/lvl_II/lvl_1/lvl_A",
+   "lvl_A",
+   ""
+  ],
+  [
+   "eli_cc_36_425_433_469",
+   "fr",
+   "dup_eid",
+   "lvl_B/lvl_I/lvl_C/lvl_II",
+   "lvl_2",
+   ""
+  ],
+  [
+   "eli_cc_47_689_701_723",
+   "de",
+   "dup_eid",
+   "chap_IV",
+   "lvl_VI",
+   ""
+  ],
+  [
+   "eli_cc_50_363_375_420",
+   "fr",
+   "dup_eid",
+   "chap_8/lvl_II",
+   "lvl_1",
+   ""
+  ],
+  [
+   "eli_cc_50_363_375_420",
+   "fr",
+   "dup_eid",
+   "chap_8/lvl_II",
+   "lvl_3",
+   ""
+  ],
+  [
+   "eli_cc_50_363_375_420",
+   "fr",
+   "dup_eid",
+   "chap_8/lvl_VI",
+   "lvl_2",
+   ""
+  ],
+  [
+   "eli_cc_50_363_375_420",
+   "fr",
+   "dup_eid",
+   "chap_8/lvl_VI",
+   "lvl_3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_IV",
+   "para_6",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_IV",
+   "para_7",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_IV",
+   "para_9",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_V",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_V",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_VI",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_VI",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_eid",
+   "art_VI",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_paragraph",
+   "art_III|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_paragraph",
+   "art_IV|para",
+   "6",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_paragraph",
+   "art_IV|para",
+   "7",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_paragraph",
+   "art_IV|para",
+   "9",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_paragraph",
+   "art_VI|para",
+   "3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "de",
+   "dup_paragraph",
+   "art_V|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_eid",
+   "art_IV",
+   "para_5",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_eid",
+   "art_IV",
+   "para_7",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_eid",
+   "art_IV",
+   "para_8",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_eid",
+   "art_IV",
+   "para_9",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_eid",
+   "art_VI",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_eid",
+   "art_VI",
+   "para_4",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_III|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_III|para",
+   "2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_IV|para",
+   "5",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_IV|para",
+   "6",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_IV|para",
+   "8",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_IV|para",
+   "9",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_VI|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_VI|para",
+   "3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_VI|para",
+   "4",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_V|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "fr",
+   "dup_paragraph",
+   "art_V|para",
+   "3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_III",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_III",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_IV",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_IV",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_IV",
+   "para_4",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_IV",
+   "para_5",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_IV",
+   "para_6",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_IV",
+   "para_8",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_IV",
+   "para_9",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_V",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_V",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_VI",
+   "para_1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_VI",
+   "para_2",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_VI",
+   "para_3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_eid",
+   "art_VI",
+   "para_4",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_III|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_IV|para",
+   "7",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_IV|para",
+   "8",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_IV|para",
+   "9",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_VI|para",
+   "1",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_VI|para",
+   "3",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_VI|para",
+   "4",
+   ""
+  ],
+  [
+   "eli_cc_55_72_76_129",
+   "it",
+   "dup_paragraph",
+   "art_V|para",
+   "2",
+   ""
+  ]
+ ],
+ "dropped_items_rule_changed": [
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  207,
+  208,
+  212,
+  213,
+  214,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  228,
+  229,
+  230,
+  239,
+  240,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  306,
+  307,
+  308,
+  310,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  322
+ ],
+ "incomplete_items": [],
+ "items": [
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "from_or_value": "63",
+   "item": 1,
+   "key": "|art",
+   "lang": "de",
+   "majority": "real",
+   "sr": "131.218",
+   "to": "70",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "from_or_value": "79",
+   "item": 2,
+   "key": "|art",
+   "lang": "de",
+   "majority": "real",
+   "sr": "131.218",
+   "to": "84",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "from_or_value": "63",
+   "item": 3,
+   "key": "|art",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "131.218",
+   "to": "70",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "from_or_value": "79",
+   "item": 4,
+   "key": "|art",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "131.218",
+   "to": "84",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "from_or_value": "63",
+   "item": 5,
+   "key": "|art",
+   "lang": "it",
+   "majority": "real",
+   "sr": "131.218",
+   "to": "70",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "from_or_value": "79",
+   "item": 6,
+   "key": "|art",
+   "lang": "it",
+   "majority": "real",
+   "sr": "131.218",
+   "to": "84",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2004_108",
+   "class": "article_gap",
+   "from_or_value": "5",
+   "item": 7,
+   "key": "|art",
+   "lang": "de",
+   "majority": "real",
+   "sr": "510.710",
+   "to": "7",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2004_108",
+   "class": "article_gap",
+   "from_or_value": "5",
+   "item": 8,
+   "key": "|art",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "510.710",
+   "to": "7",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2004_108",
+   "class": "article_gap",
+   "from_or_value": "5",
+   "item": 9,
+   "key": "|art",
+   "lang": "it",
+   "majority": "real",
+   "sr": "510.710",
+   "to": "7",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2005_782",
+   "class": "article_gap",
+   "from_or_value": "4",
+   "item": 10,
+   "key": "|art",
+   "lang": "it",
+   "majority": "real",
+   "sr": "211.231",
+   "to": "9",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "article_gap",
+   "from_or_value": "28",
+   "item": 11,
+   "key": "|art",
+   "lang": "de",
+   "majority": "real",
+   "sr": "131.211",
+   "to": "30",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "article_gap",
+   "from_or_value": "28",
+   "item": 12,
+   "key": "|art",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "131.211",
+   "to": "30",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "article_gap",
+   "from_or_value": "28",
+   "item": 13,
+   "key": "|art",
+   "lang": "it",
+   "majority": "real",
+   "sr": "131.211",
+   "to": "30",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2009_755",
+   "class": "article_gap",
+   "from_or_value": "1",
+   "item": 14,
+   "key": "|art",
+   "lang": "de",
+   "majority": "real",
+   "sr": "412.101.221.17",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2009_755",
+   "class": "article_gap",
+   "from_or_value": "1",
+   "item": 15,
+   "key": "|art",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "412.101.221.17",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2009_755",
+   "class": "article_gap",
+   "from_or_value": "1",
+   "item": 16,
+   "key": "|art",
+   "lang": "it",
+   "majority": "real",
+   "sr": "412.101.221.17",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1969_737_757_755",
+   "class": "article_suffix_gap",
+   "from_or_value": "1",
+   "item": 17,
+   "key": "|art 71|let",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "172.021",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2015_298",
+   "class": "article_suffix_gap",
+   "from_or_value": "7",
+   "item": 18,
+   "key": "|art 64|let",
+   "lang": "it",
+   "majority": "cannot",
+   "sr": "818.101.1",
+   "to": "10",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "cannot",
+    "sonnet": "cannot"
+   }
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 19,
+   "key": "|art 39|lat",
+   "lang": "de",
+   "majority": "split",
+   "sr": "831.201",
+   "to": "2",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 20,
+   "key": "|art 39|lat",
+   "lang": "fr",
+   "majority": "split",
+   "sr": "831.201",
+   "to": "2",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 21,
+   "key": "|art 39|lat",
+   "lang": "it",
+   "majority": "split",
+   "sr": "831.201",
+   "to": "2",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 22,
+   "key": "|art 25|let",
+   "lang": "de",
+   "majority": "real",
+   "sr": "221.213.2",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 23,
+   "key": "|art 25|let",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "221.213.2",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1986_926_926_926",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 24,
+   "key": "|art 25|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "221.213.2",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1988_517_517_517",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 25,
+   "key": "|art 10|lat",
+   "lang": "de",
+   "majority": "real",
+   "sr": "922.01",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1988_517_517_517",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 26,
+   "key": "|art 10|lat",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "922.01",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1988_517_517_517",
+   "class": "article_suffix_start",
+   "from_or_value": "0",
+   "item": 27,
+   "key": "|art 10|lat",
+   "lang": "it",
+   "majority": "real",
+   "sr": "922.01",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1955_871_893_899",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 28,
+   "key": "art_86_k",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "232.14",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1966_1585_1641_1624",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 29,
+   "key": "art_56",
+   "lang": "it",
+   "majority": "real",
+   "sr": "642.211",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "dup_eid",
+   "from_or_value": "lbl_a",
+   "item": 30,
+   "key": "art_13/para_3",
+   "lang": "it",
+   "majority": "real",
+   "sr": "641.10",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "dup_eid",
+   "from_or_value": "lbl_b",
+   "item": 31,
+   "key": "art_13/para_3",
+   "lang": "it",
+   "majority": "real",
+   "sr": "641.10",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1979_337_337_337",
+   "class": "dup_eid",
+   "from_or_value": "lbl_b",
+   "item": 32,
+   "key": "art_16/para_2",
+   "lang": "de",
+   "majority": "real",
+   "sr": "747.201.1",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1979_337_337_337",
+   "class": "dup_eid",
+   "from_or_value": "lbl_a",
+   "item": 33,
+   "key": "art_40_a_bis/para_1",
+   "lang": "it",
+   "majority": "real",
+   "sr": "747.201.1",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 34,
+   "key": "art_107",
+   "lang": "it",
+   "majority": "real",
+   "sr": "131.214",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1995_4897_4897_4897",
+   "class": "dup_eid",
+   "from_or_value": "para_1_bis",
+   "item": 35,
+   "key": "art_9",
+   "lang": "de",
+   "majority": "real",
+   "sr": "748.215.1",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1997_2972_2972_2972",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 36,
+   "key": "art_21",
+   "lang": "de",
+   "majority": "real",
+   "sr": "814.018",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1997_2972_2972_2972",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 37,
+   "key": "art_21",
+   "lang": "it",
+   "majority": "real",
+   "sr": "814.018",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2002_596",
+   "class": "dup_eid",
+   "from_or_value": "lvl_3",
+   "item": 38,
+   "key": "lvl_3_a",
+   "lang": "de",
+   "majority": "real",
+   "sr": "741.437",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2002_596",
+   "class": "dup_eid",
+   "from_or_value": "lvl_3",
+   "item": 39,
+   "key": "lvl_3_a",
+   "lang": "it",
+   "majority": "real",
+   "sr": "741.437",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "dup_eid",
+   "from_or_value": "lbl_b",
+   "item": 40,
+   "key": "art_6/para_3",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "748.411",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 41,
+   "key": "art_28",
+   "lang": "de",
+   "majority": "real",
+   "sr": "131.211",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_249",
+   "class": "dup_eid",
+   "from_or_value": "lbl_a",
+   "item": 42,
+   "key": "art_112/para_2",
+   "lang": "de",
+   "majority": "real",
+   "sr": "631.0",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_249",
+   "class": "dup_eid",
+   "from_or_value": "lbl_b",
+   "item": 43,
+   "key": "art_112/para_2",
+   "lang": "de",
+   "majority": "real",
+   "sr": "631.0",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2008_269",
+   "class": "dup_eid",
+   "from_or_value": "sec_5",
+   "item": 44,
+   "key": "",
+   "lang": "it",
+   "majority": "real",
+   "sr": "732.114.5",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "dup_eid",
+   "from_or_value": "lbl_a",
+   "item": 45,
+   "key": "art_4/para_1",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "211.432.261",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "dup_eid",
+   "from_or_value": "lbl_c",
+   "item": 46,
+   "key": "art_4/para_1",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "211.432.261",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2009_824",
+   "class": "dup_eid",
+   "from_or_value": "art_72_g",
+   "item": 47,
+   "key": "",
+   "lang": "de",
+   "majority": "real",
+   "sr": "510.911",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "dup_eid",
+   "from_or_value": "lbl_a",
+   "item": 48,
+   "key": "art_7/para_3",
+   "lang": "de",
+   "majority": "real",
+   "sr": "831.201.74",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "dup_eid",
+   "from_or_value": "lbl_b",
+   "item": 49,
+   "key": "art_7/para_3",
+   "lang": "de",
+   "majority": "real",
+   "sr": "831.201.74",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_47_689_701_723",
+   "class": "dup_eid",
+   "from_or_value": "lvl_I",
+   "item": 50,
+   "key": "chap_VI_a",
+   "lang": "it",
+   "majority": "real",
+   "sr": "711",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "from_or_value": "lvl_2",
+   "item": 51,
+   "key": "chap_8/lvl_II",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "from_or_value": "lvl_1",
+   "item": 52,
+   "key": "chap_8/lvl_VI",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "from_or_value": "lvl_1",
+   "item": 53,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "from_or_value": "lvl_2",
+   "item": 54,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "from_or_value": "lvl_2",
+   "item": 55,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "dup_eid",
+   "from_or_value": "lvl_3",
+   "item": 56,
+   "key": "chap_8/lvl_VII",
+   "lang": "it",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 57,
+   "key": "art_III",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 58,
+   "key": "art_III",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 59,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 60,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_3",
+   "item": 61,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_3",
+   "item": 62,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_3",
+   "item": 63,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_4",
+   "item": 64,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_5",
+   "item": 65,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_5",
+   "item": 66,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_8",
+   "item": 67,
+   "key": "art_IV",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_3",
+   "item": 68,
+   "key": "art_V",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_4",
+   "item": 69,
+   "key": "art_VI",
+   "lang": "de",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 70,
+   "key": "art_III",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 71,
+   "key": "art_III",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 72,
+   "key": "art_IV",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 73,
+   "key": "art_IV",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 74,
+   "key": "art_IV",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 75,
+   "key": "art_IV",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_3",
+   "item": 76,
+   "key": "art_IV",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_4",
+   "item": 77,
+   "key": "art_IV",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_6",
+   "item": 78,
+   "key": "art_IV",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 79,
+   "key": "art_V",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 80,
+   "key": "art_V",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 81,
+   "key": "art_V",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_3",
+   "item": 82,
+   "key": "art_V",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 83,
+   "key": "art_VI",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_3",
+   "item": 84,
+   "key": "art_VI",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_2",
+   "item": 85,
+   "key": "art_IV",
+   "lang": "it",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_7",
+   "item": 86,
+   "key": "art_IV",
+   "lang": "it",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "from_or_value": "para_1",
+   "item": 87,
+   "key": "art_V",
+   "lang": "it",
+   "majority": "real",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1977_2027_2027_2027",
+   "class": "dup_label",
+   "from_or_value": "d",
+   "item": 88,
+   "key": "art_45_a/para_2|let",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "232.141",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1992_2538_2538_2538",
+   "class": "dup_label",
+   "from_or_value": "d",
+   "item": 89,
+   "key": "art_16/para_1|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "921.01",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1994_1199_1199_1199",
+   "class": "dup_label",
+   "from_or_value": "d",
+   "item": 90,
+   "key": "art_56/para_2|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "734.2",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1995_3853_3853_3853",
+   "class": "dup_label",
+   "from_or_value": "a",
+   "item": 91,
+   "key": "art_10/para_1|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "414.131.7",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2004_626",
+   "class": "dup_label",
+   "from_or_value": "e",
+   "item": 92,
+   "key": "art_14/para|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "955.23",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2017_502",
+   "class": "dup_label",
+   "from_or_value": "k",
+   "item": 93,
+   "key": "art_2/para_1|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "814.501",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_24_719_735_717",
+   "class": "dup_label",
+   "from_or_value": "c",
+   "item": 94,
+   "key": "art_95_c/para_3|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "221.229.1",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1952_241_241_245",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 95,
+   "key": "art_9|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "812.121",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "dup_paragraph",
+   "from_or_value": "4",
+   "item": 96,
+   "key": "art_10|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "641.10",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 97,
+   "key": "art_107|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "131.214",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 98,
+   "key": "art_107|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "131.214",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 99,
+   "key": "art_107|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "131.214",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1988_1776_1776_1776",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 100,
+   "key": "art_180_a|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "291",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1995_4897_4897_4897",
+   "class": "dup_paragraph",
+   "from_or_value": "1bis",
+   "item": 101,
+   "key": "art_9|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "748.215.1",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1997_2972_2972_2972",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 102,
+   "key": "art_21|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "814.018",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1999_51",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 103,
+   "key": "art_15|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "916.151",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2003_231",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 104,
+   "key": "art_2|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "823.20",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2004_626",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 105,
+   "key": "art_9|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "955.23",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 106,
+   "key": "art_28|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "131.211",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 107,
+   "key": "art_28|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "131.211",
+   "to": "",
+   "votes": {
+    "carbon": "real",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 108,
+   "key": "art_III|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 109,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 110,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 111,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 112,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 113,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 114,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "4",
+   "item": 115,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "4",
+   "item": 116,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "5",
+   "item": 117,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "5",
+   "item": 118,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "8",
+   "item": 119,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 120,
+   "key": "art_VI|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 121,
+   "key": "art_VI|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "4",
+   "item": 122,
+   "key": "art_VI|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 123,
+   "key": "art_V|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 124,
+   "key": "art_V|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 125,
+   "key": "art_V|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 126,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 127,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 128,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 129,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 130,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 131,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "4",
+   "item": 132,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "7",
+   "item": 133,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 134,
+   "key": "art_VI|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 135,
+   "key": "art_V|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 136,
+   "key": "art_V|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 137,
+   "key": "art_V|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 138,
+   "key": "art_III|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 139,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 140,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 141,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 142,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 143,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 144,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "4",
+   "item": 145,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "4",
+   "item": 146,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "5",
+   "item": 147,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "5",
+   "item": 148,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "6",
+   "item": 149,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 150,
+   "key": "art_VI|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "2",
+   "item": 151,
+   "key": "art_VI|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 152,
+   "key": "art_V|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "1",
+   "item": 153,
+   "key": "art_V|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_paragraph",
+   "from_or_value": "3",
+   "item": 154,
+   "key": "art_V|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1992_2538_2538_2538",
+   "class": "label_gap",
+   "from_or_value": "1",
+   "item": 155,
+   "key": "art_16/para_1|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "921.01",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1994_1199_1199_1199",
+   "class": "label_gap",
+   "from_or_value": "4",
+   "item": 156,
+   "key": "art_56/para_2|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "734.2",
+   "to": "6",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1998_5_5494_4818_4364_fga",
+   "class": "label_gap",
+   "from_or_value": "9",
+   "item": 157,
+   "key": "art_59/para_1|let",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "131.229",
+   "to": "12",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1998_5_5494_4818_4364_fga",
+   "class": "label_gap",
+   "from_or_value": "9",
+   "item": 158,
+   "key": "art_8/para_2|let",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "131.229",
+   "to": "12",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1998_5_5494_4818_4364_fga",
+   "class": "label_gap",
+   "from_or_value": "9",
+   "item": 159,
+   "key": "art_59/para_1|let",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "131.229",
+   "to": "12",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1998_5_5494_4818_4364_fga",
+   "class": "label_gap",
+   "from_or_value": "9",
+   "item": 160,
+   "key": "art_8/para_2|let",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "131.229",
+   "to": "12",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2017_502",
+   "class": "label_gap",
+   "from_or_value": "4",
+   "item": 161,
+   "key": "art_10/para|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "814.501",
+   "to": "6",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2017_502",
+   "class": "label_gap",
+   "from_or_value": "11",
+   "item": 162,
+   "key": "art_2/para_1|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "814.501",
+   "to": "13",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2020_1016",
+   "class": "label_gap",
+   "from_or_value": "4",
+   "item": 163,
+   "key": "art_16/para|let",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "742.101.21",
+   "to": "6",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1977_2027_2027_2027",
+   "class": "label_order",
+   "from_or_value": "5",
+   "item": 164,
+   "key": "art_45_a/para_2|let",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "232.141",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1992_2538_2538_2538",
+   "class": "label_order",
+   "from_or_value": "4",
+   "item": 165,
+   "key": "art_16/para_1|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "921.01",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1991_1184_1184_1184",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 166,
+   "key": "art_22/para_3/list_u2/bull_u1|num",
+   "lang": "de",
+   "majority": "split",
+   "sr": "642.11",
+   "to": "2",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1991_1184_1184_1184",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 167,
+   "key": "art_22/para_3/list_u2/bull_u1|num",
+   "lang": "fr",
+   "majority": "split",
+   "sr": "642.11",
+   "to": "2",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1991_1184_1184_1184",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 168,
+   "key": "art_22/para_3/list_u2/bull_u1|num",
+   "lang": "it",
+   "majority": "split",
+   "sr": "642.11",
+   "to": "2",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1991_1256_1256_1256",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 169,
+   "key": "art_7/para_2/list_u2/bull_u1|num",
+   "lang": "de",
+   "majority": "split",
+   "sr": "642.14",
+   "to": "2",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1991_1256_1256_1256",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 170,
+   "key": "art_7/para_2/list_u2/bull_u1|num",
+   "lang": "fr",
+   "majority": "split",
+   "sr": "642.14",
+   "to": "2",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1991_1256_1256_1256",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 171,
+   "key": "art_7/para_2/list_u2/bull_u1|num",
+   "lang": "it",
+   "majority": "split",
+   "sr": "642.14",
+   "to": "2",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "cannot",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2002_237",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 172,
+   "key": "art_35/para_1|let",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "351.6",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 173,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "412.101.221.87",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 174,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "412.101.221.87",
+   "to": "9",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 175,
+   "key": "art_4/para/lbl_d|num",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "412.101.221.87",
+   "to": "13",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 176,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "412.101.221.87",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 177,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "412.101.221.87",
+   "to": "9",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_816",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 178,
+   "key": "art_4/para/lbl_d|num",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "412.101.221.87",
+   "to": "13",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 179,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "412.101.221.88",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 180,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "412.101.221.88",
+   "to": "9",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 181,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "412.101.221.88",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 182,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "412.101.221.88",
+   "to": "9",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 183,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "412.101.221.88",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_850",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 184,
+   "key": "art_4/para/lbl_c|num",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "412.101.221.88",
+   "to": "9",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2013_4",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 185,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "412.101.221.91",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2013_4",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 186,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "412.101.221.91",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2013_4",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 187,
+   "key": "art_4/para/lbl_b|num",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "412.101.221.91",
+   "to": "5",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_2019_585",
+   "class": "label_start",
+   "from_or_value": "0",
+   "item": 188,
+   "key": "art_4/para_2/lbl_a|let",
+   "lang": "it",
+   "majority": "real",
+   "sr": "412.101.220.60",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1971_37_37_37",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 196,
+   "key": "art_53|para",
+   "lang": "it",
+   "majority": "artefact",
+   "sr": "831.301",
+   "to": "3",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "paragraph_gap",
+   "from_or_value": "3",
+   "item": 197,
+   "key": "art_13|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "641.10",
+   "to": "5",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2004_17",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 206,
+   "key": "art_6|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "414.110.37",
+   "to": "22",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 209,
+   "key": "art_1|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "748.411",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 210,
+   "key": "art_1|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "748.411",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_249",
+   "class": "paragraph_gap",
+   "from_or_value": "2",
+   "item": 211,
+   "key": "art_112|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "631.0",
+   "to": "5",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_538",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 215,
+   "key": "art_14|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "811.112.0",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_71",
+   "class": "paragraph_gap",
+   "from_or_value": "4",
+   "item": 216,
+   "key": "art_12|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "822.41",
+   "to": "6",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_71",
+   "class": "paragraph_gap",
+   "from_or_value": "4",
+   "item": 217,
+   "key": "art_12|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "822.41",
+   "to": "6",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_720",
+   "class": "paragraph_gap",
+   "from_or_value": "2",
+   "item": 218,
+   "key": "art_20|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "748.112.11",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "paragraph_gap",
+   "from_or_value": "2",
+   "item": 219,
+   "key": "art_5|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "211.432.261",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 220,
+   "key": "art_4|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "211.432.261",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2011_364",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 227,
+   "key": "art_21|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "812.121.6",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 231,
+   "key": "art_66|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "958.11",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2018_31",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 232,
+   "key": "art_10|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "780.1",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "paragraph_gap",
+   "from_or_value": "3",
+   "item": 233,
+   "key": "art_7|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "831.201.74",
+   "to": "5",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2018_615",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 234,
+   "key": "art_14|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "831.201.74",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2018_682",
+   "class": "paragraph_gap",
+   "from_or_value": "2",
+   "item": 235,
+   "key": "art_78|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "916.20",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2019_759",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 236,
+   "key": "art_86|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "950.11",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "artefact",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2020_520",
+   "class": "paragraph_gap",
+   "from_or_value": "3",
+   "item": 237,
+   "key": "art_6|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "510.211.3",
+   "to": "43",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2020_520",
+   "class": "paragraph_gap",
+   "from_or_value": "2",
+   "item": 238,
+   "key": "art_7|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "510.211.3",
+   "to": "33",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_40_62_63_63",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 241,
+   "key": "art_2|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "747.11",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "paragraph_order",
+   "from_or_value": "5",
+   "item": 249,
+   "key": "art_107|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "131.214",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "paragraph_order",
+   "from_or_value": "5",
+   "item": 250,
+   "key": "art_107|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "131.214",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "paragraph_order",
+   "from_or_value": "5",
+   "item": 251,
+   "key": "art_107|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "131.214",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1988_1776_1776_1776",
+   "class": "paragraph_order",
+   "from_or_value": "3",
+   "item": 252,
+   "key": "art_180_a|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "291",
+   "to": "1",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "paragraph_order",
+   "from_or_value": "3",
+   "item": 253,
+   "key": "art_28|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "131.211",
+   "to": "1",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "paragraph_order",
+   "from_or_value": "3",
+   "item": 254,
+   "key": "art_28|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "131.211",
+   "to": "1",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "paragraph_order",
+   "from_or_value": "3",
+   "item": 255,
+   "key": "art_28|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "131.211",
+   "to": "1",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2012_393",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 256,
+   "key": "art_5|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "946.32",
+   "to": "1",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2013_765",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 257,
+   "key": "art_71_a|para",
+   "lang": "fr",
+   "majority": "cannot",
+   "sr": "910.13",
+   "to": "3",
+   "votes": {
+    "carbon": "cannot",
+    "grok": "cannot",
+    "sonnet": "cannot"
+   }
+  },
+  {
+   "actid": "eli_cc_2020_520",
+   "class": "paragraph_order",
+   "from_or_value": "33",
+   "item": 258,
+   "key": "art_7|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "510.211.3",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "paragraph_order",
+   "from_or_value": "8",
+   "item": 259,
+   "key": "art_34_a|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "1",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "paragraph_order",
+   "from_or_value": "8",
+   "item": 260,
+   "key": "art_34_a|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "1",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 261,
+   "key": "art_III|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 262,
+   "key": "art_III|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 263,
+   "key": "art_III|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "12",
+   "item": 264,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 265,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 266,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 267,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "5",
+   "item": 268,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "6",
+   "item": 269,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "9",
+   "item": 270,
+   "key": "art_IV|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 271,
+   "key": "art_VI|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "9",
+   "item": 272,
+   "key": "art_VI|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 273,
+   "key": "art_V|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "3",
+   "item": 274,
+   "key": "art_V|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 275,
+   "key": "art_V|para",
+   "lang": "de",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 276,
+   "key": "art_III|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 277,
+   "key": "art_III|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 278,
+   "key": "art_III|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "11",
+   "item": 279,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 280,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 281,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 282,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "5",
+   "item": 283,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "6",
+   "item": 284,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "9",
+   "item": 285,
+   "key": "art_IV|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 286,
+   "key": "art_VI|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "9",
+   "item": 287,
+   "key": "art_VI|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 288,
+   "key": "art_V|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "3",
+   "item": 289,
+   "key": "art_V|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 290,
+   "key": "art_V|para",
+   "lang": "fr",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 291,
+   "key": "art_III|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 292,
+   "key": "art_III|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 293,
+   "key": "art_III|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "12",
+   "item": 294,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 295,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 296,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 297,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "5",
+   "item": 298,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "6",
+   "item": 299,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "9",
+   "item": 300,
+   "key": "art_IV|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 301,
+   "key": "art_VI|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "9",
+   "item": 302,
+   "key": "art_VI|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "2",
+   "item": 303,
+   "key": "art_V|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "3",
+   "item": 304,
+   "key": "art_V|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "from_or_value": "4",
+   "item": 305,
+   "key": "art_V|para",
+   "lang": "it",
+   "majority": "legit",
+   "sr": "742.141.3",
+   "to": "1",
+   "votes": {
+    "carbon": "legit",
+    "grok": "legit",
+    "sonnet": "legit"
+   }
+  },
+  {
+   "actid": "eli_cc_1959_1271_1321_1317",
+   "class": "paragraph_start",
+   "from_or_value": "0",
+   "item": 309,
+   "key": "art_49_d|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "741.31",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1974_1857_1857_1857",
+   "class": "paragraph_start",
+   "from_or_value": "0",
+   "item": 311,
+   "key": "art_31_a|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "313.0",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1976_2423_2423_2423",
+   "class": "paragraph_start",
+   "from_or_value": "0",
+   "item": 312,
+   "key": "art_145|para",
+   "lang": "de",
+   "majority": "artefact",
+   "sr": "741.51",
+   "to": "3",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "actid": "eli_cc_2007_534",
+   "class": "paragraph_start",
+   "from_or_value": "0",
+   "item": 321,
+   "key": "art_11_b|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "221.302.3",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2017_162",
+   "class": "paragraph_start",
+   "from_or_value": "0",
+   "item": 323,
+   "key": "art_1|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "817.022.42",
+   "to": "2",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "paragraph_start",
+   "from_or_value": "0",
+   "item": 324,
+   "key": "art_34_a|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "8",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_50_363_375_420",
+   "class": "paragraph_start",
+   "from_or_value": "0",
+   "item": 325,
+   "key": "art_34_a|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "941.311",
+   "to": "8",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_1994_2386_2386_2386",
+   "class": "paragraph_suffix_start",
+   "from_or_value": "0",
+   "item": 326,
+   "key": "art_2|para 1|lat",
+   "lang": "de",
+   "majority": "artefact",
+   "sr": "831.42",
+   "to": "2",
+   "votes": {
+    "carbon": "artefact",
+    "grok": "artefact",
+    "sonnet": "artefact"
+   }
+  },
+  {
+   "actid": "eli_cc_2002_258_fga",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 327,
+   "key": "art_104|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "131.225",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2010_72",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 328,
+   "key": "art_35|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "173.41",
+   "to": "22",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2011_220",
+   "class": "paragraph_gap",
+   "from_or_value": "3",
+   "item": 329,
+   "key": "art_38|para",
+   "lang": "fr",
+   "majority": "real",
+   "sr": "946.39",
+   "to": "5",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2015_854",
+   "class": "paragraph_gap",
+   "from_or_value": "1",
+   "item": 330,
+   "key": "art_61|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "958.11",
+   "to": "3",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2017_161",
+   "class": "paragraph_gap",
+   "from_or_value": "2",
+   "item": 331,
+   "key": "art_4|para",
+   "lang": "it",
+   "majority": "real",
+   "sr": "817.022.32",
+   "to": "4",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  },
+  {
+   "actid": "eli_cc_2018_305",
+   "class": "paragraph_gap",
+   "from_or_value": "3",
+   "item": 332,
+   "key": "art_19|para",
+   "lang": "de",
+   "majority": "real",
+   "sr": "412.101.220.75",
+   "to": "5",
+   "votes": {
+    "carbon": "real",
+    "grok": "real",
+    "sonnet": "real"
+   }
+  }
+ ],
+ "method": "three blind seats, majority; Wilson 95 %; threshold 90 %",
+ "models": {
+  "carbon": "gemini-4-carbon",
+  "grok": "grok-4.7-build-fast",
+  "sonnet": "claude-sonnet-5-5"
+ },
+ "seed": 20261211
+}

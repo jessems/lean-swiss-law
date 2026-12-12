@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b09",
+ "votes": [
+  {
+   "item": 161,
+   "vote": "real",
+   "why": "Published letters run a, b, c, d, f: e missing."
+  },
+  {
+   "item": 162,
+   "vote": "real",
+   "why": "Published letters run ... j, k, k, m: k repeated, l missing."
+  },
+  {
+   "item": 163,
+   "vote": "real",
+   "why": "Published letters a, b, c, d, f, g: e missing."
+  },
+  {
+   "item": 164,
+   "vote": "real",
+   "why": "Letters a–e followed by a second d: order break in published markup."
+  },
+  {
+   "item": 165,
+   "vote": "real",
+   "why": "Letters a, d, c, d: published designations jump and repeat."
+  },
+  {
+   "item": 166,
+   "vote": "real",
+   "why": "Container holds only item 2.; no item 1. in this element; list starts at 2."
+  },
+  {
+   "item": 167,
+   "vote": "real",
+   "why": "Container holds only item 2.; no item 1. in this element; list starts at 2."
+  },
+  {
+   "item": 168,
+   "vote": "real",
+   "why": "Container holds only item 2.; no item 1. in this element; list starts at 2."
+  },
+  {
+   "item": 169,
+   "vote": "real",
+   "why": "Container holds only item 2.; no item 1. in this element; list starts at 2."
+  },
+  {
+   "item": 170,
+   "vote": "real",
+   "why": "Container holds only item 2.; no item 1. in this element; list starts at 2."
+  },
+  {
+   "item": 171,
+   "vote": "real",
+   "why": "Container holds only item 2.; no item 1. in this element; list starts at 2."
+  },
+  {
+   "item": 172,
+   "vote": "real",
+   "why": "Item a. has no num element (text in paragraph); list element starts at b."
+  },
+  {
+   "item": 173,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  },
+  {
+   "item": 174,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  },
+  {
+   "item": 175,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  },
+  {
+   "item": 176,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  },
+  {
+   "item": 177,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  },
+  {
+   "item": 178,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  },
+  {
+   "item": 179,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  },
+  {
+   "item": 180,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (1–4, 5–8, 9–12…); sub-list start intended."
+  }
+ ]
+}

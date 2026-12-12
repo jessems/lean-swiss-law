@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b09",
+ "votes": [
+  {
+   "item": 161,
+   "vote": "real",
+   "why": "Italian letters skip e between d and f; German and French have e."
+  },
+  {
+   "item": 162,
+   "vote": "real",
+   "why": "Italian runs k, k, m, so l is missing before m."
+  },
+  {
+   "item": 163,
+   "vote": "real",
+   "why": "French letters jump from d to f; letter e is absent."
+  },
+  {
+   "item": 164,
+   "vote": "real",
+   "why": "French list ends e then d, repeating d instead of f."
+  },
+  {
+   "item": 165,
+   "vote": "real",
+   "why": "Italian order is a, d, c, d, so d is followed by c."
+  },
+  {
+   "item": 166,
+   "vote": "cannot",
+   "why": "Excerpt shows only item 2; whether 1 is in the previous list is not shown."
+  },
+  {
+   "item": 167,
+   "vote": "cannot",
+   "why": "Excerpt shows only item 2; whether 1 is in the previous list is not shown."
+  },
+  {
+   "item": 168,
+   "vote": "cannot",
+   "why": "Excerpt shows only item 2; whether 1 is in the previous list is not shown."
+  },
+  {
+   "item": 169,
+   "vote": "cannot",
+   "why": "Excerpt shows only item 2; whether 1 is in the previous list is not shown."
+  },
+  {
+   "item": 170,
+   "vote": "cannot",
+   "why": "Excerpt shows only item 2; whether 1 is in the previous list is not shown."
+  },
+  {
+   "item": 171,
+   "vote": "cannot",
+   "why": "Excerpt shows only item 2; whether 1 is in the previous list is not shown."
+  },
+  {
+   "item": 172,
+   "vote": "real",
+   "why": "French items start at b; the first right has no letter a."
+  },
+  {
+   "item": 173,
+   "vote": "legit",
+   "why": "Competence numbers continue across letters; group b runs 5 to 8."
+  },
+  {
+   "item": 174,
+   "vote": "legit",
+   "why": "Competence numbers continue across letters; group c runs 9 to 12."
+  },
+  {
+   "item": 175,
+   "vote": "legit",
+   "why": "Competence numbers continue across letters; group d runs 13 to 15."
+  },
+  {
+   "item": 176,
+   "vote": "legit",
+   "why": "Competence numbers continue across letters; group b runs 5 to 8."
+  },
+  {
+   "item": 177,
+   "vote": "legit",
+   "why": "Competence numbers continue across letters; group c runs 9 to 12."
+  },
+  {
+   "item": 178,
+   "vote": "legit",
+   "why": "Competence numbers continue across letters; group d runs 13 to 15."
+  },
+  {
+   "item": 179,
+   "vote": "legit",
+   "why": "Numbers continue one series; group b runs 5 to 8."
+  },
+  {
+   "item": 180,
+   "vote": "legit",
+   "why": "Numbers continue one series; group c runs 9 to 11."
+  }
+ ]
+}

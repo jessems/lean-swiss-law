@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b11",
+ "votes": [
+  {
+   "item": 201,
+   "vote": "artefact",
+   "why": "Stub 'e 4' covers 3 and 4; no skip."
+  },
+  {
+   "item": 202,
+   "vote": "artefact",
+   "why": "Stub 'und 2' covers paragraphs 1 and 2; no skip."
+  },
+  {
+   "item": 203,
+   "vote": "artefact",
+   "why": "Stub 'und 2' covers paragraphs 1 and 2; no skip."
+  },
+  {
+   "item": 204,
+   "vote": "artefact",
+   "why": "Stub 'und 2' covers paragraphs 1 and 2; no skip."
+  },
+  {
+   "item": 205,
+   "vote": "artefact",
+   "why": "Stub 'e 3' covers 2 and 3; no skip."
+  },
+  {
+   "item": 206,
+   "vote": "real",
+   "why": "Published paragraphs are 1 then 22; 2–21 skipped."
+  },
+  {
+   "item": 207,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present (second num holds 2); program read it as unnumbered."
+  },
+  {
+   "item": 208,
+   "vote": "artefact",
+   "why": "Paragraph 2 is present (second num holds 2); program read it as unnumbered."
+  },
+  {
+   "item": 209,
+   "vote": "real",
+   "why": "No paragraph 2 element; its text sits as '[tab] 2' item inside para 1."
+  },
+  {
+   "item": 210,
+   "vote": "real",
+   "why": "Paragraphs 2 and 3 embedded as '[tab]' items in para 1; no elements."
+  },
+  {
+   "item": 211,
+   "vote": "real",
+   "why": "No paragraph 3/4 elements; '[tab] 3' text sits inside para 2 items."
+  },
+  {
+   "item": 212,
+   "vote": "artefact",
+   "why": "Stub 'und 2' covers paragraphs 1 and 2; no skip."
+  },
+  {
+   "item": 213,
+   "vote": "artefact",
+   "why": "Stub 'und 2' covers paragraphs 1 and 2; no skip."
+  },
+  {
+   "item": 214,
+   "vote": "artefact",
+   "why": "Stub 'und 2' covers paragraphs 1 and 2; no skip."
+  },
+  {
+   "item": 215,
+   "vote": "real",
+   "why": "Paragraph 2 only as '[tab] 2' item inside para 1; no paragraph element."
+  },
+  {
+   "item": 216,
+   "vote": "real",
+   "why": "French has paragraphs 4 then 6; paragraph 5 element absent."
+  },
+  {
+   "item": 217,
+   "vote": "real",
+   "why": "Italian has paragraphs 4 then 6; paragraph 5 element absent."
+  },
+  {
+   "item": 218,
+   "vote": "real",
+   "why": "Paragraph 3 only as '[tab] 3' item inside para 2; no element."
+  },
+  {
+   "item": 219,
+   "vote": "real",
+   "why": "Paragraph 3 only as '[tab] 3' item inside para 2; no element."
+  },
+  {
+   "item": 220,
+   "vote": "real",
+   "why": "Paragraph 2 only as '[tab] 2' item inside para 1; no element."
+  }
+ ]
+}

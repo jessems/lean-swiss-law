@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b11",
+  "votes": [
+    {"item": 201, "vote": "artefact", "why": "Paragraph 4 is present in the repealed range stub '3 e 4 …'."},
+    {"item": 202, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 und 2 …'."},
+    {"item": 203, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 et 2 ...'."},
+    {"item": 204, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 e 2 …'."},
+    {"item": 205, "vote": "artefact", "why": "Paragraph 3 is present in the repealed range stub '2 e 3 …'."},
+    {"item": 206, "vote": "real", "why": "Published French XML misnumbers the second paragraph as '22' instead of '2'."},
+    {"item": 207, "vote": "artefact", "why": "Paragraph 2 is present as para_ 2 with an empty leading num element before '2'."},
+    {"item": 208, "vote": "artefact", "why": "Paragraph 2 is present as para_ 2 with an empty leading num element before '2'."},
+    {"item": 209, "vote": "real", "why": "Published French XML mis-tags paragraph 2 as item lbl_tab inside para_1, so paragraphs jump 1 to 3."},
+    {"item": 210, "vote": "real", "why": "Published Italian XML mis-tags paragraphs 2 and 3 as item lbl_tab inside para_1, jumping 1 to 4."},
+    {"item": 211, "vote": "real", "why": "Published German XML mis-tags paragraphs 3 and 4 as item lbl_tab inside para_2, jumping 2 to 5."},
+    {"item": 212, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 und 2 …'."},
+    {"item": 213, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 et 2 ...'."},
+    {"item": 214, "vote": "artefact", "why": "Paragraph 2 is present in the repealed range stub '1 e 2 ...'."},
+    {"item": 215, "vote": "real", "why": "Published French XML mis-tags paragraph 2 as item lbl_tab inside para_1, so paragraphs jump 1 to 3."},
+    {"item": 216, "vote": "real", "why": "Paragraph 4 is an active list, not a range, and published French XML lacks a paragraph 5 element."},
+    {"item": 217, "vote": "real", "why": "Paragraph 4 is an active list, not a range, and published Italian XML lacks a paragraph 5 element."},
+    {"item": 218, "vote": "real", "why": "Published Italian XML mis-tags paragraph 3 as item lbl_tab inside para_2, so paragraphs jump 2 to 4."},
+    {"item": 219, "vote": "real", "why": "Published German XML mis-tags paragraph 3 as item lbl_tab inside para_2, so paragraphs jump 2 to 4."},
+    {"item": 220, "vote": "real", "why": "Published French XML mis-tags paragraph 2 as item lbl_tab inside para_1, so paragraphs jump 1 to 3."}
+  ]
+}

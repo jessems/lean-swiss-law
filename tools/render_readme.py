@@ -96,6 +96,66 @@ def findings(c):
     return "\n".join(out)
 
 
+FEDCONS_LABEL = {
+    "article_gap": "article numbers skip", "article_start": "article sequence does not start at 1",
+    "article_order": "article order breaks", "article_suffix_gap": "inserted-article suffixes skip (28a, 28c)",
+    "article_suffix_start": "inserted-article suffixes start late (28b without 28a)",
+    "article_suffix_order": "inserted-article suffixes out of order", "paragraph_gap": "paragraph numbers skip",
+    "paragraph_start": "paragraphs do not start at 1", "paragraph_order": "paragraph order breaks",
+    "paragraph_suffix_gap": "paragraph suffixes skip", "paragraph_suffix_start": "paragraph suffixes start late",
+    "paragraph_suffix_order": "paragraph suffixes out of order", "label_gap": "list letters or numbers skip",
+    "label_start": "a list does not start at a / 1", "label_order": "list order breaks",
+    "label_suffix_gap": "list suffixes skip", "label_suffix_start": "list suffixes start late",
+    "label_suffix_order": "list suffixes out of order", "dup_article": "article designation twice",
+    "dup_paragraph": "paragraph number twice in one article", "dup_label": "list label twice in one list",
+    "dup_eid": "same eId on two elements (same context)",
+    "dup_eid_restart": "same eId where numbering restarts (body and final provisions, annexes)",
+    "dup_eid_generated": "generated eId repeated (lbl_tab, *_uN)"}
+FEDCONS_APART = {"dup_eid_restart", "dup_eid_generated"}
+
+
+def fedcons_table(c):
+    f = c.get("fedcons")
+    if not f:
+        fail("results/fedcons/counts.json is missing")
+    prec = f.get("precision", {})
+    out = ["| Class | Body (de / fr / it) | Not in all three languages | of which already a `missing` difference "
+           "| Other contexts (kept apart) | Judged | Real / artefact / legit / cannot / split | Precision | 95 % interval "
+           "| Published as |", "|---|---:|---:|---:|---:|---:|---|---:|---:|---|"]
+    for k in [x for x in FEDCONS_LABEL if x in f["classes"]]:
+        v = f["classes"][k]
+        if not v["total"]:
+            continue
+        p = prec.get(k)
+        apart = k in FEDCONS_APART
+        if p and p["published_as"] == "findings" and not (p["precision"] or 0) >= PRECISION_THRESHOLD:
+            fail(f"fedcons class {k} is findings at {p['precision']}")
+        bl = v["body_by_lang"]
+        votes = p["votes"] if p else {}
+        out.append("| {} (`{}`) | {} | {} | {} | {} | {} | {} | {} | {} | {} |".format(
+            FEDCONS_LABEL.get(k, k), k,
+            "–" if apart else "{} ({} / {} / {})".format(*(scalar(x, k) for x in (v["body"], bl["de"], bl["fr"], bl["it"]))),
+            "–" if apart else scalar(v["cross"]["one"] + v["cross"]["two"], k),
+            "–" if apart else scalar(v["cross"]["one_with_missing"], k),
+            scalar(v["total"] if apart else v["total"] - v["body"], k),
+            scalar(p["judged"], k) if p else "–",
+            " / ".join(scalar(votes.get(x, 0), k) for x in ("real", "artefact", "legit", "cannot", "split")) if p else "–",
+            pct(p["precision"]) if p else "–",
+            f"{p['wilson_low']}–{p['wilson_high']} %" if p else "–",
+            "kept apart" if apart else "no body finding (other contexts only)" if not v["body"] else
+            ("findings" if p and p["published_as"] == "findings"
+                                        else "unverified candidates" + ("" if p else " (not judged)"))))
+    return "\n".join(out)
+
+
+def fedcons_examples(c):
+    rows = c.get("fedcons", {}).get("examples") or []
+    if not rows:
+        return "No examples have been published yet."
+    return "\n".join(f"- **{r['act']}**, {r['where']} (`{r['class']}`, {r['lang']}): {r['detail']} "
+                     f"*({EXAMPLE_LABEL[r['status']]})*" for r in rows)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--counts", default=os.path.join(ROOT, "results", "counts.json"))
@@ -109,7 +169,14 @@ def main():
     if c.get("snapshot") != snap:
         fail(f"counts.json snapshot {c.get('snapshot')!r} differs from {args.snapshot_file} ({snap!r})")
 
-    partials = {"precision_table": lambda: precision_table(c), "findings": lambda: findings(c)}
+    fc = os.path.join(os.path.dirname(args.counts), "fedcons", "counts.json")
+    if os.path.exists(fc):              # federal numbering layer: {{fedcons.*}} and {{> fedcons_table}}
+        c["fedcons"] = json.load(open(fc, encoding="utf-8"))
+        if c["fedcons"].get("snapshot") != snap:
+            fail("results/fedcons/counts.json snapshot differs from SNAPSHOT")
+
+    partials = {"precision_table": lambda: precision_table(c), "findings": lambda: findings(c),
+                "fedcons_table": lambda: fedcons_table(c), "fedcons_examples": lambda: fedcons_examples(c)}
 
     def fill_partial(m):
         name = m.group(1)

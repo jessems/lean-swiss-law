@@ -1,0 +1,37 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b17",
+ "votes": [
+  {
+   "item": 321,
+   "vote": "real",
+   "why": "French first paragraph has no designation or \"1\" in text; numbered sequence starts at 2."
+  },
+  {
+   "item": 322,
+   "vote": "artefact",
+   "why": "The \"1\" is present at the start of the unnumbered paragraph's text."
+  },
+  {
+   "item": 323,
+   "vote": "real",
+   "why": "French first paragraph carries no designation; numbered sequence starts at 2."
+  },
+  {
+   "item": 324,
+   "vote": "real",
+   "why": "A paragraph numbered \"8.\" with heading text precedes paragraph 1 in the markup."
+  },
+  {
+   "item": 325,
+   "vote": "real",
+   "why": "A paragraph numbered \"8.\" with heading text precedes paragraph 1 in the markup."
+  },
+  {
+   "item": 326,
+   "vote": "artefact",
+   "why": "Paragraph 1bis is present, written inline in the text of paragraph 1."
+  }
+ ]
+}

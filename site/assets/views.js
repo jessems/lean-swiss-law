@@ -2837,6 +2837,15 @@ export async function renderAuthorityView(root, ctx, authId, _params) {
       </footer>
     </div>`;
 
+  // Federal numbering findings of this authority's acts (lazy module with its own strings)
+  {
+    const ids = new Set(["acts_with_findings", "acts_without_findings", "kept_apart_acts", "tierb_acts"]
+      .flatMap((k) => (data[k] || []).map((a) => a.actid)));
+    import("./numbering.js")
+      .then((m) => m.appendAuthorityNumbering(root.querySelector(".container"), ctx, ids))
+      .catch(() => {});
+  }
+
   const hydrateDetails = wireLazyExcerpts(root, ctx);
 
   root.querySelectorAll(".auth-copy-lang-btn").forEach((btn) => {

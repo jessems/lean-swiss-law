@@ -1,6 +1,8 @@
 <!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. -->
 # lean-swiss-law
 
+[![verify](https://github.com/jessems/lean-swiss-law/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/jessems/lean-swiss-law/actions/workflows/verify.yml)
+
 Swiss federal legislation in force, as Lean data: the structure of each federal act in its German, French and Italian versions, and the footnote links between acts. The proof checker then checks the exact list of structural differences between the three language versions of each act, and the status of each footnote link to another act.
 
 **Dashboard:** <https://jessems.github.io/lean-swiss-law/>
@@ -73,6 +75,43 @@ These come from Python pattern matching on the text, not from the markup, and ar
 - **SR 173.41 (PatGG)**, `Art. 35 para. 2` (missing (eId absent in another language)): The German paragraph is numbered '22' (eId art_35/para_22); French and Italian have para_2. *(checked against the three XML files by the orchestrating model, not by a lawyer)*
 - **SR 220 (OR)**, `Art. 1033` (missing (eId absent in another language)): German has two paragraphs (the second with items 1-3); French and Italian have one paragraph with the same content. *(checked against the three XML files by the orchestrating model, not by a lawyer)*
 
+## Numbering and duplicate designations (each language version on its own)
+
+A second check reads each language version of each federal act on its own, against itself: do the article numbers, the suffixes of inserted articles (28a, 28b; 5bis, 5ter), the paragraph numbers and the letters or numbers of lists run without jumps, and does a designation or an eId occur twice in the same context? For each of the **1,761** acts and each of German, French and Italian, one theorem states the exact list (**5,283** theorems, `decide +kernel`). The kernel reuses the functions of the cantonal numbering check unchanged (`ChLaw/Consistency/Basic.lean`: `jumps`, `checkAll`, `jumps_spec`); the only new function, `dups` in [`ChLaw/FedConsistency/Basic.lean`](ChLaw/FedConsistency/Basic.lean), is proved equal to its plain specification for every list (`dups_spec`). Which designations enter a sequence (ranges such as "Art. 37–39" or "Art. 301a à 301d", the different connectors per language, Latin suffixes, stubs) is decided by `tools/fedcons_build.py`, not by the kernel; the rules are in [docs/SPEC.md](docs/SPEC.md) section 8, and every rule changed after the pilot is in [CORRECTIONS.md](CORRECTIONS.md).
+
+A jump is a fact about the published XML, not a judgement on the legislator. It is often editorial practice: a provision dropped without leaving a stub, or a range written differently in one language. None of these numbers is added to any number above.
+
+| Class | Body (de / fr / it) | Not in all three languages | of which already a `missing` difference | Other contexts (kept apart) | Judged | Real / artefact / legit / cannot / split | Precision | 95 % interval | Published as |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---|
+| article numbers skip (`article_gap`) | 16 (5 / 5 / 6) | 1 | 1 | 10 | 16 | 16 / 0 / 0 / 0 / 0 | 100.0 % | 80.6–100.0 % | findings |
+| article sequence does not start at 1 (`article_start`) | 0 (0 / 0 / 0) | 0 | 0 | 47 | – | – | – | – | no body finding (other contexts only) |
+| inserted-article suffixes skip (28a, 28c) (`article_suffix_gap`) | 2 (0 / 1 / 1) | 2 | 0 | 0 | 2 | 1 / 0 / 0 / 1 / 0 | 50.0 % | 9.5–90.5 % | unverified candidates |
+| inserted-article suffixes start late (28b without 28a) (`article_suffix_start`) | 9 (3 / 3 / 3) | 0 | 0 | 0 | 9 | 6 / 0 / 0 / 0 / 3 | 66.7 % | 35.4–87.9 % | unverified candidates |
+| paragraph numbers skip (`paragraph_gap`) | 28 (8 / 6 / 14) | 28 | 25 | 3 | 28 | 27 / 1 / 0 / 0 / 0 | 96.4 % | 82.3–99.4 % | findings |
+| paragraphs do not start at 1 (`paragraph_start`) | 7 (1 / 4 / 2) | 7 | 5 | 13 | 7 | 6 / 1 / 0 / 0 / 0 | 85.7 % | 48.7–97.4 % | unverified candidates |
+| paragraph order breaks (`paragraph_order`) | 57 (18 / 19 / 20) | 9 | 0 | 0 | 57 | 8 / 0 / 48 / 1 / 0 | 14.0 % | 7.3–25.3 % | unverified candidates |
+| paragraph suffixes start late (`paragraph_suffix_start`) | 1 (1 / 0 / 0) | 1 | 0 | 0 | 1 | 0 / 1 / 0 / 0 / 0 | 0.0 % | 0.0–79.3 % | unverified candidates |
+| list letters or numbers skip (`label_gap`) | 9 (2 / 1 / 6) | 9 | 5 | 111 | 9 | 5 / 0 / 4 / 0 / 0 | 55.6 % | 26.7–81.1 % | unverified candidates |
+| a list does not start at a / 1 (`label_start`) | 23 (8 / 9 / 6) | 8 | 1 | 611 | 23 | 2 / 0 / 15 / 0 / 6 | 8.7 % | 2.4–26.8 % | unverified candidates |
+| list order breaks (`label_order`) | 2 (0 / 1 / 1) | 2 | 0 | 70 | 2 | 2 / 0 / 0 / 0 / 0 | 100.0 % | 34.2–100.0 % | findings |
+| list suffixes start late (`label_suffix_start`) | 0 (0 / 0 / 0) | 0 | 0 | 3 | – | – | – | – | no body finding (other contexts only) |
+| paragraph number twice in one article (`dup_paragraph`) | 188 (61 / 60 / 67) | 14 | 0 | 1 | 60 | 7 / 0 / 53 / 0 / 0 | 11.7 % | 5.8–22.2 % | unverified candidates |
+| list label twice in one list (`dup_label`) | 7 (0 / 1 / 6) | 7 | 0 | 2 | 7 | 7 / 0 / 0 / 0 / 0 | 100.0 % | 64.6–100.0 % | findings |
+| same eId on two elements (same context) (`dup_eid`) | 307 (81 / 93 / 133) | 121 | 0 | 3 | 60 | 60 / 0 / 0 / 0 / 0 | 100.0 % | 94.0–100.0 % | findings |
+| same eId where numbering restarts (body and final provisions, annexes) (`dup_eid_restart`) | – | – | – | 48 | – | – | – | – | kept apart |
+| generated eId repeated (lbl_tab, *_uN) (`dup_eid_generated`) | – | – | – | 12,136 | – | – | – | – | kept apart |
+
+- **Body only.** The table counts the body of the acts. Preambles, transitional and final provisions, amending provisions and annexes are counted apart ("other contexts"). Repeated generated eIds (`lbl_tab`, `*_uN`) and eIds repeated where the numbering legitimately restarts (an `art_1` in the body and another in the final provisions) are kept apart and not judged. Not checked at all: article contexts with a designation that is not a plain number (950 articles, for example dotted numbers such as "Art. 13.11a"), 13,460 lists with bullets, placeholders or dotted labels, and 11 paragraph groups with an unreadable number.
+- **Across languages.** A finding that is not in all three language versions of the act is the strongest signal. Where the designation that the gap skips is already listed in the cross-language class `missing` (absent in this language, present in another), the finding refers to that entry and is not a new difference.
+- **Precision.** The same three language models as above (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted blind on a fixed random sample of the body findings of each class (every member when a class has 60 or fewer), seeing the designations in all three languages and an excerpt of the Fedlex XML; seed and votes are in [`council/fedcons/`](council/fedcons/). This is a judgement by AI models, not by lawyers. "Real" means the published markup has the jump or the duplicate as reported. A class is published as findings only at 90 % or more; below that it is published as unverified candidates, with the measured figure.
+- **Files.** [`results/fedcons/findings.csv.gz`](results/fedcons/findings.csv.gz) (every finding, with its context, the languages that have the same finding, the `missing` entry it refers to, and a link to Fedlex), [`results/fedcons/acts.csv`](results/fedcons/acts.csv), [`results/fedcons/counts.json`](results/fedcons/counts.json). On the dashboard: the *Numbering* page.
+
+Examples, read against the three XML files:
+
+- **SR 172.021 (VwVG)**, Art. 71a–71d (repealed stub, eId art_71_a_71_d) (`article_suffix_gap`, fr): The German num reads "Art. 71a–71d" and the Italian "Art. 71a a 71d" (a range); the French reads "Art. 71a et 71d" (a list of two), so the French designations go from 71a to 71d. Only in French. *(checked against the three XML files by the orchestrating model, not by a lawyer)*
+- **SR 131.211 (Constitution of the canton of Zurich)**, Art. 28 → Art. 30 (`article_gap`, de): In all three XML files the text "Art. 29" sits inside the last paragraph of Art. 28 instead of opening an article element; the paragraphs of Art. 29 follow as art_28/para_1 and art_28/para_2, so the article numbers jump from 28 to 30, the paragraphs of Art. 28 restart (3 → 1) and the eIds art_28/para_1 and para_2 occur twice. *(checked against the three XML files by the orchestrating model, not by a lawyer)*
+- **SR 211.231 (PartG)**, Art. 4 → Art. 9 (chapter 2, section 2) (`article_gap`, it): German and French have a repealed stub article "Art. 5–8" (eId art_5_8); in the Italian XML "Art. 5 a 8" is plain text inside section 2, not an article, so the Italian article numbers jump from 4 to 9. Already listed in the class missing (art_5_8 absent in Italian), which the finding refers to. *(checked against the three XML files by the orchestrating model, not by a lawyer)*
+
 ## Acts not in the corpus
 
 **24** acts were left out of the corpus or could not be checked. [`results/skipped.csv`](results/skipped.csv) gives the reason for each. An act is left out when no consolidation applicable on the snapshot date has XML in German, French and Italian, or when its XML contains no structural element with an eId at all (short acts without articles), so there is nothing to compare. International treaties (SR numbers beginning with a zero) are outside the corpus by design. **0** acts whose generated check module failed to build are listed in [`results/quarantine.json`](results/quarantine.json).
@@ -98,6 +137,12 @@ The results describe the law as published on Fedlex at the snapshot date, **2026
 6. **Render.** `tools/render_readme.py` fills this page from `results/counts.json`.
 
 The check modules and the index together contain **7,003** theorems: 1,761 compare the language versions of an act, 5,241 state the link statuses of an act, and the index is checked once. Core Lean only: no Mathlib, no `native_decide`, no axioms of our own; the theorems use at most Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+
+## Continuous verification
+
+Every push and pull request is kernel-checked from a clean checkout on a GitHub-hosted runner by [`.github/workflows/verify.yml`](.github/workflows/verify.yml) (the badge at the top shows the result for `main`). The workflow installs the Lean toolchain pinned in `lean-toolchain` (core Lean only), runs `lake build` for each layer (federal, cantonal, cantonal numbering consistency, federal numbering, impossible dates, cantonal references) so that the kernel re-checks every generated theorem, runs the guards that need no network and no source cache (`check_lean_source.py`, `check_keys.py`, `check_keys_cantons.py`, `check_counts.py`, `check_counts_cantons.py`, `check_consistency.py`, `check_federal_unchanged.py`, `check_fedcons.py`, `check_textchecks.py`, and the unit tests that need no cache), and runs the mutation tests (a wrong fact planted in a copy of a data module must make the build fail). The summary of each run lists, per layer, the modules, the theorems, the result, the build time and the peak memory. When a layer's Lean sources are byte-identical to sources already checked green (for example a commit that only changes the dashboard), the run says so instead of rebuilding; a failed check is never reused as a pass.
+
+**What the green check means:** every claim stated in the Lean files (each exact list of differences, link statuses and numbering jumps) was accepted by the Lean kernel; no proof uses `sorry`, `native_decide` or an axiom of our own; and the published counts and CSV files agree with the claims. **What it does not mean:** it proves the lists against the generated data, not that the parser read the Fedlex XML (or the cantonal sources) correctly. The parser, the generator and the source data are not checked by the kernel, and nothing is fetched from Fedlex in CI; the parser's golden tests need the XML cache and are run locally. It is not a judgement on the law.
 
 ## Reproduce
 

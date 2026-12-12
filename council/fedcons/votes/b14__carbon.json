@@ -1,0 +1,107 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b14",
+  "votes": [
+    {
+      "item": 261,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. III."
+    },
+    {
+      "item": 262,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. III."
+    },
+    {
+      "item": 263,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. III."
+    },
+    {
+      "item": 264,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 265,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 266,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 267,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 268,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 269,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 270,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 271,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. VI."
+    },
+    {
+      "item": 272,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. VI."
+    },
+    {
+      "item": 273,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. V."
+    },
+    {
+      "item": 274,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. V."
+    },
+    {
+      "item": 275,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. V."
+    },
+    {
+      "item": 276,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. III."
+    },
+    {
+      "item": 277,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. III."
+    },
+    {
+      "item": 278,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. III."
+    },
+    {
+      "item": 279,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    },
+    {
+      "item": 280,
+      "vote": "legit",
+      "why": "Paragraph numbering legitimately restarts at 1 under unmarked '§' sub-headings within Art. IV."
+    }
+  ]
+}

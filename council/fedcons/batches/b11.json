@@ -1,0 +1,902 @@
+{
+ "batch": "b11",
+ "items": [
+  {
+   "actid": "eli_cc_1976_725_724_724",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 1bis",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_14",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1976/725_724_724/it#art_14",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_14|para' the program read number position 3 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 201,
+   "key": "art_14|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "747.201",
+   "to": "5",
+   "xml_excerpt_it": "<article art_14> ⟦Art. 14⟧ «Ispezione ufficiale» [footnote: Nuovo termine giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2020 (RU 2019 1749; FF 2016 5811). Di detta mod. é tenuto cont…] \n<paragraph art_14/para_1> ⟦1⟧  Prima di rilasciare la licenza di navigazione, il battello deve essere sottoposto a un ispezione ufficiale.\n<paragraph art_14/para_1_bis> ⟦1bis⟧  Nel caso di battelli per passeggeri, battelli per il trasporto di merci o impianti galleggianti, l’autorità competente valuta i documenti presentati per l’attestato di sicurezza in funzione dei rischi, sulla base di rapporti d’ispezione di periti indipendenti o di propri controlli per campionatura. [footnote: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2020 (RU 2019 1749; FF 2016 5811).] \n<paragraph art_14/para_2> ⟦2⟧  Il Consiglio federale può esentare dall’ispezione individuale i battelli di tipo già esaminato.\n<paragraph art_14/para_3> ⟦3⟧  e 4 … [footnote: Abrogati dal n. I della LF del 17 mar. 2017, con effetto dal 1° gen. 2020 (RU 2019 1749; FF 2016 5811).] \n<paragraph art_14/para_5> ⟦5⟧  Il Consiglio federale emana prescrizioni sull’ispezione dei battelli."
+  },
+  {
+   "actid": "eli_cc_1993_2887_2887_2887",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1993/2887_2887_2887/de#art_1",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_1|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 202,
+   "key": "art_1|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "843.123.3",
+   "to": "3",
+   "xml_excerpt_de": "<article art_1> ⟦Art. 1⟧ «Einkommensgrenzen» \n<paragraph art_1/para_1> ⟦1⟧ und 2 … [footnote: Aufgehoben durch Ziff. II der V vom 25. März 1998, mit Wirkung seit 1. Juli 1998 (AS 1998 1420).] \n<paragraph art_1/para_3> ⟦3⟧ Wird die Einkommensgrenze wegen der Änderung der Bemessungsgrundlagen beim Inkrafttreten des Bundesgesetzes vom 14. Dezember 1990 [footnote: SR 642.11] über die direkte Bundessteuer überschritten, so werden die Zusatzverbilligungen an bisherige Bezügerinnen und Bezüger trotzdem ausgerichtet, sofern:\n<item art_1/para_3/lbl_a> ⟦a.⟧ ohne Zusatzverbilligung der grundverbilligte Mietzins 25 Prozent oder die grundverbilligten Eigentümerlasten 30 Prozent des steuerbaren Einkommens nach direkter Bundessteuer übersteigen; oder\n<item art_1/para_3/lbl_b> ⟦b.⟧ aufgrund der persönlichen Verhältnisse ein Wohnungswechsel nicht zugemutet werden kann. [footnote: Eingefügt durch Ziff. I der V des WBF vom 12. Juni 1997, in Kraft seit 1. Januar 1997 (AS 1998 172).]"
+  },
+  {
+   "actid": "eli_cc_1993_2887_2887_2887",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1993/2887_2887_2887/fr#art_1",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_1|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 203,
+   "key": "art_1|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "843.123.3",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_1> ⟦Art. 1⟧ «Limites de revenu» \n<paragraph art_1/para_1> ⟦1⟧  et 2 ... [footnote: Abrogés par le ch. II de l’O du 25 mars 1998, avec effet au 1er juil. 1998 (RO 1998 1420).] \n<paragraph art_1/para_3> ⟦3⟧ Les abaissements supplémentaires continuent d’être versés aux actuels bénéficiaires dont la limite de revenu est dépassée en raison de la modification de la base de calcul intervenue avec l’entrée en vigueur de la loi fédérale sur l’impôt fédéral direct, dans la mesure où:\n<item art_1/para_3/lbl_a> ⟦a.⟧ en supprimant l’abaissement supplémentaire, le loyer au bénéfice de l’abaissement de base dépasse 25 pour cent du revenu imposable selon l’impôt fédéral direct ou les charges du propriétaire bénéficiant de l’abaissement de base dépassent 30 pour cent dudit revenu; ou\n<item art_1/para_3/lbl_b> ⟦b.⟧ un changement de logement ne peut être accepté pour des motifs d’ordre personnel. [footnote: Introduit par le ch. I de l’O du DEFR du 12 juin 1997, en vigueur depuis le 1er janv. 1997 (RO 1998 172).]"
+  },
+  {
+   "actid": "eli_cc_1993_2887_2887_2887",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_1": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1993/2887_2887_2887/it#art_1",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_1|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 204,
+   "key": "art_1|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "843.123.3",
+   "to": "3",
+   "xml_excerpt_it": "<article art_1> ⟦Art. 1⟧ «Limiti di reddito» \n<paragraph art_1/para_1> ⟦1⟧ e 2 … [footnote: Abrogati dal n. II dell’O del 25 mar. 1997, con effetto dal 1° lug. 1998 (RU 1998 1420).] \n<paragraph art_1/para_3> ⟦3⟧  Se il limite di reddito viene superato in seguito alla modifica della base di calcolo intervenuta al momento dell’entrata in vigore della legge federale sull’imposta federale diretta, le riduzioni suppletive continuano ad essere versate agli attuali beneficiari, nella misura in cui:\n<item art_1/para_3/lbl_a> ⟦a.⟧ la pigione beneficiante di una riduzione di base è superiore, senza la riduzione suppletiva, al 25 per cento del reddito imponibile secondo l’imposta federale diretta oppure gli oneri del proprietario beneficianti della riduzione di base superano del 30 per cento detto reddito; o\n<item art_1/para_3/lbl_b> ⟦b.⟧ un cambiamento dell’abitazione non può essere accettato per motivi di carattere personale. [footnote: Introdotto dal n. I dell’O del DEFR del 12 giu. 1997, in vigore dal 1° gen. 1997 (RU 1998 172).]"
+  },
+  {
+   "actid": "eli_cc_2001_485",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_51_b": [
+      [
+       "paragraph 1",
+       "paragraph 2 und 3 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_51_b": [
+      [
+       "paragraph 1",
+       "paragraph 2 et 3 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_51_b": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_51_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2001/485/it#art_51_b",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_51_b|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 205,
+   "key": "art_51_b|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "172.220.111.31",
+   "to": "4",
+   "xml_excerpt_it": "<article art_51_b> ⟦Art. 51b⟧ [footnote: Introdotto dalla cifra I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5967).] «Rimborso dei costi della custodia di bambini complementare alla famiglia» (art. 75a cpv. 2 OPers)\n<paragraph art_51_b/para_1> ⟦1⟧  L’importo del rimborso dei costi per la custodia di bambini complementare alla famiglia è calcolato in base all’allegato 2. Il rimborso non può superare i costi effettivi. [footnote: Nuovo testo giusta la cifra I dell’O del DFF del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 844).] \n<paragraph art_51_b/para_2> ⟦2⟧  e 3 … [footnote: Abrogati dalla cifra I dell’O del DFF del 18 nov. 2020, con effetto dal 1° ago. 2021 (RU 2020 5399).] \n<paragraph art_51_b/para_4> ⟦4⟧  Il rimborso proporzionale per figlio corrisponde alla somma dei tassi di occupazione delle persone che vivono in un’unione domestica ai sensi dell’articolo 75b lettera a OPers diminuita del 100 per cento. [footnote: Nuovo testo giusta la cifra I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4401).]"
+  },
+  {
+   "actid": "eli_cc_2004_17",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_6": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_6": [
+      [
+       "paragraph 1",
+       "paragraph 22"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_6": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_6",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2004/17/fr#art_6",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_6|para' the program read number position 1 followed by 22 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 206,
+   "key": "art_6|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "414.110.37",
+   "to": "22",
+   "xml_excerpt_fr": "<article art_6> ⟦Art. 6⟧ «Collaborateurs scientifiques» \n<paragraph art_6/para_1> ⟦1⟧  Les collaborateurs scientifiques doivent être titulaires d’un diplôme d’une haute école.\n<paragraph art_6/para_22> ⟦22⟧  Ils travaillent dans la recherche et l’enseignement."
+  },
+  {
+   "actid": "eli_cc_2004_2129_cc",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2004/2129_cc/fr#art_2",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_2|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 207,
+   "key": "art_2|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr,it",
+   "sr": "131.219",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_2> ⟦Art. 2⟧ \n<paragraph art_2/para_1> ⟦1⟧  Le canton comprend le territoire qui lui est garanti par la Confédération.\n<paragraph art_2/para_ 2> ⟦⟧ ⟦2⟧  Sa capitale est la ville de Fribourg, Freiburg en allemand.\n<paragraph art_2/para_3> ⟦3⟧  Ses armoiries sont: «Coupé de sable et d’argent»."
+  },
+  {
+   "actid": "eli_cc_2004_2129_cc",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_2": [
+      [
+       "paragraph 1",
+       "paragraph (no number)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2004/2129_cc/it#art_2",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_2|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 208,
+   "key": "art_2|para",
+   "lang": "it",
+   "same_finding_in_languages": "fr,it",
+   "sr": "131.219",
+   "to": "3",
+   "xml_excerpt_it": "<article art_2> ⟦Art. 2⟧ \n<paragraph art_2/para_1> ⟦1⟧  Il Cantone comprende il territorio che gli è garantito dalla Confederazione.\n<paragraph art_2/para_ 2> ⟦⟧ ⟦2⟧  La capitale è la città di Friburgo (Fribourg in francese e Freiburg in tedesco).\n<paragraph art_2/para_3> ⟦3⟧  Lo stemma è: «Troncato di nero e di argento»."
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_1": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_1": [
+      [
+       "paragraph 1",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_1": [
+      [
+       "paragraph 1",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2005/556/fr#art_1",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_1|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 209,
+   "key": "art_1|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "748.411",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_1> ⟦Art. 1⟧ «Champ d’application» \n<paragraph art_1/para_1> ⟦1⟧  Pour autant que la Convention de Montréal ne soit pas applicable, la présente ordonnance s’applique à tout transport interne ou international de personnes, de bagages ou de marchandises effectué par aéronef:\n<item art_1/para_1/lbl_a> ⟦a.⟧ contre rémunération;\n<item art_1/para_1/lbl_b> ⟦b.⟧ gratuitement par une entreprise de transport aérien titulaire d’une autorisation d’exploitation.\n<item art_1/para_1/lbl_tab> ⟦[tab]⟧ 2 L’al. 1 s’applique également aux transports effectués par la Confédération ou par d’autres personnes juridiques de droit public. Les transports internes effectués par la Confédération ne sont par contre pas couverts par la présente ordonnance.\n<paragraph art_1/para_3> ⟦3⟧  La présente ordonnance ne s’applique pas:\n<item art_1/para_3/lbl_a> ⟦a.⟧ [footnote: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).] aux transports régis par la législation postale, par des conventions postales internationales ou par des arrangements spéciaux conclus entre La Poste Suisse et les transporteurs aériens, à l’exception des transports de marchandises dangereuses selon l’art. 16, y compris la formation dans ce domaine (art. 16b et 16c);\n<item art_1/para_3/lbl_b> ⟦b.⟧ aux planeurs de pente et aux parachutes.\n<paragraph art_1/para_4> ⟦4⟧  Le transport à exécuter par plusieurs transporteurs successifs est censé constituer pour l’application de la présente ordonnance un transport unique lorsqu’il a été envisagé par les parties comme une seule opération, qu’il ait été conclu sous la forme d’un seul contrat ou d’une série de contrats. Il ne perd pas son caractère international par le fait qu’un seul contrat ou une série de contrats doivent être exécutés intégralement sur le territoire d’un même Etat."
+  },
+  {
+   "actid": "eli_cc_2005_556",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_1": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_1": [
+      [
+       "paragraph 1",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_1": [
+      [
+       "paragraph 1",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2005/556/it#art_1",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_1|para' the program read number position 1 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 210,
+   "key": "art_1|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "748.411",
+   "to": "4",
+   "xml_excerpt_it": "<article art_1> ⟦Art. 1⟧ «Campo d’applicazione» \n<paragraph art_1/para_1> ⟦1⟧  Sempre che non si applichi la Convenzione di Montreal, la presente ordinanza si applica ad ogni trasporto interno o internazionale di persone, bagagli o merci effettuato con aeromobile:\n<item art_1/para_1/lbl_a> ⟦a.⟧ a titolo oneroso;\n<item art_1/para_1/lbl_b> ⟦b.⟧ a titolo gratuito da un’impresa di trasporto aereo titolare di un’autorizzazione di esercizio.\n<item art_1/para_1/lbl_tab> ⟦[tab]⟧ 2 Il capoverso 1 si applica anche ai trasporti effettuati dalla Confederazione o da altre persone giuridiche di diritto pubblico. I trasporti interni effettuati dalla Confederazione non rientrano invece sotto la presente ordinanza.\n<item art_1/para_1/lbl_tab> ⟦[tab]⟧ 3 Essa non si applica:\n<item art_1/para_1/lbl_a> ⟦a.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).] ai trasporti disciplinati dalla legislazione sul servizio postale, da accordi internazionali sul servizio postale o da accordi speciali conclusi fra La Posta svizzera e le imprese di trasporto aereo, ad eccezione dei trasporti di merci pericolose di cui all’articolo 16, compresa la formazione in tale ambito (artt. 16b e 16c);\n<item art_1/para_1/lbl_b> ⟦b.⟧ agli alianti da pendio e ai paracaduti. \n<paragraph art_1/para_4> ⟦4⟧  Ai fini della presente ordinanza il trasporto effettuato da più vettori successivi si presume costituire un unico trasporto qualora le parti lo abbiano considerato come un’unica operazione, indipendentemente dal fatto che sia stato stipulato per mezzo di un unico contratto o per mezzo di più contratti. Il suo carattere internazionale non viene meno per il solo fatto che un contratto o più contratti debbano essere eseguiti integralmente sul territorio di un medesimo Stato."
+  },
+  {
+   "actid": "eli_cc_2007_249",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_112": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_112": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_112": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_112",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/249/de#art_112",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_112|para' the program read number position 2 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 211,
+   "key": "art_112|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "631.0",
+   "to": "5",
+   "xml_excerpt_de": "<article art_112> ⟦Art. 112⟧ «Datenbekanntgabe an inländische Behörden» \n<paragraph art_112/para_1> ⟦1⟧  Das BAZG darf den Behörden von Bund, Kantonen und Gemeinden sowie mit öffentlich-rechtlichen Aufgaben des Bundes betrauten Organisationen oder Personen des öffentlichen oder des privaten Rechts (inländische Behörden) Daten sowie Feststellungen, die das Zollpersonal bei der Ausübung seines Dienstes gemacht hat, bekannt geben, sofern dies für den Vollzug der von diesen Behörden anzuwendenden Erlasse notwendig ist.\n<paragraph art_112/para_2> ⟦2⟧  Es dürfen namentlich folgende Daten und Datenverbindungen, einschliesslich besonders schützenswerter Personendaten sowie Daten, die auf einem Profiling, einschliesslich auf einem Profiling mit hohem Risiko, beruhen, bekannt gegeben werden: [footnote: Fassung gemäss Anhang 1 Ziff. II 48 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).] \n<item art_112/para_2/lbl_a> ⟦a.⟧ Angaben über die Identität von Personen;\n<item art_112/para_2/lbl_b> ⟦b.⟧ Angaben über Abgabepflichten;\n<item art_112/para_2/lbl_c> ⟦c.⟧ [footnote: Fassung gemäss Ziff. I 16 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Z…] Angaben über hängige und abgeschlossene Verwaltungs-, Verwaltungsstraf- und Strafverfahren sowie über verwaltungs-, verwaltungsstraf- und strafrechtliche Sanktionen aus dem Zuständigkeitsbereich des BAZG;\n<item art_112/para_2/lbl_d> ⟦d.⟧ Angaben über das Verbringen sowie die Ein- und Ausfuhr von Waren;\n<item art_112/para_2/lbl_e> ⟦e.⟧ Angaben über begangene oder möglicherweise bevorstehende strafbare Handlungen, einschliesslich Widerhandlungen gegen nichtzollrechtliche Erlasse des Bundes;\n<item art_112/para_2/lbl_f> ⟦f.⟧ Angaben über Grenzübertritte;\n<item art_112/para_2/lbl_g> ⟦g.⟧ Angaben über die finanzielle und wirtschaftliche Situation von Personen.\n<item art_112/para_2/lbl_tab> ⟦[tab]⟧ 3 Die Daten nach Absatz 2 Buchstabe g dürfen Dritten bekannt gegeben werden, falls diese im Auftrag des BAZG die Bonität von Schuldnerinnen und Schuldnern überprüfen sollen. Die Dritten haben dem BAZG zuzusichern, dass sie die Daten ausschliesslich im Sinne ihres Auftrags verwenden.\n<item art_112/para_2/lbl_tab> ⟦[tab]⟧ 4 Das BAZG darf die folgenden Daten den nachfolgend genannten Behörden im Abrufverfahren zugänglich machen, s …[cut]"
+  },
+  {
+   "actid": "eli_cc_2007_372",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_15",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/372/de#art_15",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_15|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 212,
+   "key": "art_15|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "814.412.2",
+   "to": "3",
+   "xml_excerpt_de": "<article art_15> ⟦Art. 15⟧ \n<paragraph art_15/para_1> ⟦1⟧  und 2 … [footnote: Aufgehoben durch Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4253).] \n<paragraph art_15/para_3> ⟦3⟧  Das BAFU informiert die Öffentlichkeit regelmässig über den Vollzug dieser Verordnung."
+  },
+  {
+   "actid": "eli_cc_2007_372",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_15",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/372/fr#art_15",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_15|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 213,
+   "key": "art_15|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "814.412.2",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_15> ⟦Art. 15⟧ \n<paragraph art_15/para_1> ⟦1⟧  et 2 ... [footnote: Abrogés par le ch. I de l’O du DETEC du 25 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4253).] \n<paragraph art_15/para_3> ⟦3⟧  L’OFEV informe régulièrement le public de l’exécution de la présente ordonnance."
+  },
+  {
+   "actid": "eli_cc_2007_372",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_15": [
+      [
+       "paragraph 1 (stub)",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_15",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/372/it#art_15",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_15|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 214,
+   "key": "art_15|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "814.412.2",
+   "to": "3",
+   "xml_excerpt_it": "<article art_15> ⟦Art. 15⟧ \n<paragraph art_15/para_1> ⟦1⟧  e 2 ... [footnote: Abrogati dal n. I dell’O del DATEC del 25 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4253).] \n<paragraph art_15/para_3> ⟦3⟧  L’UFAM informa periodicamente il pubblico sull’esecuzione della presente ordinanza."
+  },
+  {
+   "actid": "eli_cc_2007_538",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_14",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/538/fr#art_14",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_14|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 215,
+   "key": "art_14|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "811.112.0",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_14> ⟦Art. 14⟧ «Exercice de la profession pour les titulaires de diplômes et de titres postgrades délivrés par des États non membres de l’UE ou de l’AELE» [footnote: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).] \n<paragraph art_14/para_1> ⟦1⟧  Les personnes visées à l’art. 36, al. 3, LPMéd, titulaires d’un diplôme ou d’un titre postgrade délivré par un État avec lequel la Suisse n’a pas conclu d’accord de reconnaissance mutuelle peuvent exercer leur profession sous leur propre responsabilité professionnelle:\n<item art_14/para_1/lbl_a> ⟦a.⟧ si elles enseignent dans une filière d’études ou de formation postgrade accréditée et exercent leur profession sous leur propre responsabilité professionnelle dans l’hôpital où elles enseignent, ou\n<item art_14/para_1/lbl_b> ⟦b.⟧ si elles exercent leur profession dans une région où il est établi que l’offre de soins médicaux est insuffisante. [footnote: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 49).] \n<item art_14/para_1/lbl_tab> ⟦[tab]⟧ 2 Pour prouver l’équivalence professionnelle et institutionnelle, les personnes mentionnées à l’art. 36, al. 3, LPMéd présentent à l’autorité cantonale de surveillance compétente une attestation d’équivalence de la MEBEKO pour le diplôme ou le titre de formation postgrade.\n<paragraph art_14/para_3> ⟦3⟧  L’autorisation se limite à une activité définie dans un hôpital ou dans un cabinet précis."
+  },
+  {
+   "actid": "eli_cc_2007_71",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_12",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/71/fr#art_12",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_12|para' the program read number position 4 followed by 6 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 216,
+   "key": "art_12|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr,it",
+   "sr": "822.41",
+   "to": "6",
+   "xml_excerpt_fr": "<article art_12> ⟦Art. 12⟧ «Communication des résultats des contrôles» \n<paragraph art_12/para_1> ⟦1⟧  Les autorités fiscales des cantons avisent les caisses cantonales de compensation lorsqu’elles constatent que le revenu d’une activité lucrative salariée n’a fait l’objet d’aucune déclaration. Le Conseil fédéral fixe le montant minimal des revenus qui doivent être annoncés.\n<paragraph art_12/para_2> ⟦2⟧  Les autorités cantonales ou fédérales compétentes en matière d’assurance-chômage ainsi que les autorités cantonales ou fédérales et les organisations privées chargées de l’application de la législation relative aux assurances sociales communiquent les résultats de leurs contrôles aux autorités compétentes en matière d’asile et de droit des étrangers aux conditions suivantes:\n<item art_12/para_2/lbl_a> ⟦a.⟧ [footnote: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).] la personne concernée a perçu un revenu provenant d’une activité lucrative salariée ou indépendante pour laquelle n’ont pas été versées les cotisations à l’AVS, à l’AI, aux APG, à l’AC, ou les allocations familiales;\n<item art_12/para_2/lbl_b> ⟦b.⟧ il n’apparaît pas d’emblée que la situation de séjour de la personne concernée est conforme aux dispositions en vigueur.\n<paragraph art_12/para_3> ⟦3⟧  Les autres autorités désignées à l’art. 11 communiquent les résultats des contrôles exécutés dans le cadre de leurs tâches aux autorités fédérales ou cantonales qui peuvent être concernées, lorsque des indices laissent présumer que le droit des assurances sociales, des étrangers ou de l’impôt à la source a été enfreint lors de l’exercice d’une activité lucrative.\n<paragraph art_12/para_4> ⟦4⟧  Par autorités qui peuvent être concernées, on entend:\n<item art_12/para_4/lbl_a> ⟦a.⟧ [footnote: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).] les caisses de compensation AVS et les caisses d’allocations familiales;\n<item art_12/para_4/lbl_b> ⟦b.⟧ les assureurs en cas d’accidents;\n<item art_12/para_4/lbl_c> ⟦c.⟧ les autorités d’exécution de l’assurance-chômage;\n<item art_12/para_4/lbl_d> ⟦d.⟧ les autorités fiscales cantonales et fédérales;\n<item art_12/para_4/lbl_e> ⟦e.⟧ les autorités compétentes en matière d’asile et de droit des étrangers;\n<item art_12/para_4/lbl_ …[cut]"
+  },
+  {
+   "actid": "eli_cc_2007_71",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 6",
+       "paragraph 7"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_12": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_12",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/71/it#art_12",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_12|para' the program read number position 4 followed by 6 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 217,
+   "key": "art_12|para",
+   "lang": "it",
+   "same_finding_in_languages": "fr,it",
+   "sr": "822.41",
+   "to": "6",
+   "xml_excerpt_it": "<article art_12> ⟦Art. 12⟧ «Comunicazione dei risultati dei controlli» \n<paragraph art_12/para_1> ⟦1⟧  Le autorità fiscali cantonali avvisano le casse cantonali di compensazione se accertano che un reddito proveniente da un’attività lucrativa dipendente non è stato affatto dichiarato. Il Consiglio federale fissa l’importo minimo per il reddito che dev’essere annunciato.\n<paragraph art_12/para_2> ⟦2⟧  Le autorità cantonali e federali competenti in materia d’assicurazione contro la disoccupazione o per l’esecuzione della legislazione in materia di assicurazioni sociali e le organizzazioni private competenti in tali materie comunicano i risultati dei loro controlli alle autorità competenti in materia d’asilo e di stranieri se:\n<item art_12/para_2/lbl_a> ⟦a.⟧ [footnote: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).] la persona scoperta nell’ambito dei controlli ha ottenuto un reddito da un’attività lucrativa dipendente o indipendente sul quale non sono stati pagati i contributi all’AVS, all’AI, alle IPG o all’AD o gli assegni familiari; e\n<item art_12/para_2/lbl_b> ⟦b.⟧ non risulta a priori che il soggiorno della persona scoperta è conforme alle disposizioni vigenti.\n<paragraph art_12/para_3> ⟦3⟧  Le altre autorità di cui all’articolo 11 comunicano alle autorità federali o cantonali eventualmente interessate nel caso specifico i risultati dei controlli effettuati in esecuzione dei loro compiti, qualora sussistano indizi che nell’ambito dell’esercizio di un’attività lucrativa sia stato disatteso il diritto in materia di assicurazioni sociali, stranieri o imposte alla fonte.\n<paragraph art_12/para_4> ⟦4⟧  Per autorità eventualmente interessate nel caso specifico s’intendono:\n<item art_12/para_4/lbl_a> ⟦a.⟧ [footnote: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).] le casse di compensazione AVS e le casse di compensazione per assegni familiari;\n<item art_12/para_4/lbl_b> ⟦b.⟧ gli assicuratori contro gli infortuni;\n<item art_12/para_4/lbl_c> ⟦c.⟧ i servizi incaricati dell’esecuzione dell’assicurazione contro la disoccupazione;\n<item art_12/para_4/lbl_d> ⟦d.⟧ le autorità fiscali cantonali e federali;\n<item art_12/para_4/lbl_e> ⟦e.⟧ le autorità competenti in materia d’asilo e di stranieri;\n<item art_12/para_4/lbl_f> ⟦f.⟧ [footnote: Introdotta  …[cut]"
+  },
+  {
+   "actid": "eli_cc_2007_720",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_20": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_20": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_20": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_20",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2007/720/it#art_20",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_20|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 218,
+   "key": "art_20|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "748.112.11",
+   "to": "4",
+   "xml_excerpt_it": "<article art_20> ⟦Art. 20⟧ «Impresa addetta alla gestione del mantenimento dell’aeronavigabilità» \n<paragraph art_20/para_1> ⟦1⟧  Il trattamento della domanda per l’approvazione del manuale dell’impresa, l’esame dell’impresa e gli oneri aggiuntivi per la sorveglianza dei certificati emessi da Stati terzi sono compresi nell’emolumento. [footnote: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).] Emolumento minimoFr.Emolumento massimoFr. ⟦a.⟧ per il rilascio2000.–50 000.– ⟦b.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).] per l’estensione o la modifica  200.–50 000.– ⟦c.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).] per la vigilanza corrente (per prestazione)  200.–20 000.– ⟦d.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).] per le ispezioni straordinarie  200.–20 000.–\n<paragraph art_20/para_2> ⟦2⟧  Il trattamento della domanda per l’approvazione del manuale per la gestione del mantenimento dell’aeronavigabilità e l’esame dell’impresa sono compresi nell’emolumento.\n<item art_20/para_2/lbl_tab> ⟦[tab]⟧ 3 Per le approvazioni speciali e le autorizzazioni eccezionali, un emolumento è calcolato secondo il tempo impiegato senza quadro tariffario.\n<paragraph art_20/para_4> ⟦4⟧  Per l’approvazione di un’impresa addetta alla gestione del mantenimento dell’aeronavigabilità, per il rilascio di certificati sull’esame dell’aeronavigabilità, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente: [footnote: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).] Emolumento minimoFr.Emolumento massimoFr. ⟦a.⟧ per il rilascio1000.–30 000.– ⟦b.⟧ [footnote: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).] per l’estensione  200.–30 000.–"
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_5": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_5": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_5": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_5",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2008/387/de#art_5",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_5|para' the program read number position 2 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 219,
+   "key": "art_5|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "211.432.261",
+   "to": "4",
+   "xml_excerpt_de": "<article art_5> ⟦Art. 5⟧ «Anerkennungsverfahren» \n<paragraph art_5/para_1> ⟦1⟧  Das Gesuch um Anerkennung des Hochschulabschlusses und der theoretischen Vorbildung wird spätestens mit der Anmeldung zum Staatsexamen schriftlich bei der Geometerkommission eingereicht.\n<paragraph art_5/para_2> ⟦2⟧  Dem Gesuch sind beizulegen:\n<item art_5/para_2/lbl_a> ⟦a.⟧ das Abschlussdiplom einer Hochschule nach Artikel 3;\n<item art_5/para_2/lbl_b> ⟦b.⟧ die Studienausweise, einschliesslich der Ausweise aller bisher bestandenen Prüfungen in einzelnen Fächern nach Artikel 4 Absatz 1;\n<item art_5/para_2/lbl_c> ⟦c.⟧ der schweizerische Maturitätsausweis oder ein gleichwertiger Nachweis der Vorbildung nach Artikel 4 Absatz 2.\n<item art_5/para_2/lbl_tab> ⟦[tab]⟧ 3 Ein schweizerischer Berufsmaturitätsausweis und ein schweizerisches Hochschuldiplom werden als Nachweis der theoretischen Vorbildung nach Artikel 4 Absatz 2 anerkannt.\n<paragraph art_5/para_4> ⟦4⟧  Die Geometerkommission entscheidet:\n<item art_5/para_4/lbl_a> ⟦a.⟧ über die Anerkennung des Hochschulabschlusses;\n<item art_5/para_4/lbl_b> ⟦b.⟧ ob die Voraussetzungen für die Anerkennung der theoretischen Vorbildung in den einzelnen Fächern erfüllt sind oder nicht.\n<paragraph art_5/para_5> ⟦5⟧  Sie eröffnet den Entscheid schriftlich der Gesuchstellerin oder dem Gesuchsteller.\n<paragraph art_5/para_6> ⟦6⟧  Sie kann unvollständige Gesuche zur Ergänzung zurückweisen."
+  },
+  {
+   "actid": "eli_cc_2008_387",
+   "class": "paragraph_gap",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_4": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2008/387/fr#art_4",
+   "finding": "paragraph numbers skip (1, 2, 4): in the sequence 'art_4|para' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 220,
+   "key": "art_4|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "211.432.261",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_4> ⟦Art. 4⟧ «Formation théorique» \n<paragraph art_4/para_1> ⟦1⟧  Le candidat doit justifier d’une formation théorique de niveau académique dans les disciplines suivantes:\n<item art_4/para_1/lbl_a> ⟦a.⟧ bases scientifiques:\n<item art_4/para_1/lbl_a/lbl_1> ⟦1.⟧ mathématiques,\n<item art_4/para_1/lbl_a/lbl_2> ⟦2.⟧ physique;\n<item art_4/para_1/lbl_b> ⟦b.⟧ géomatique:\n<item art_4/para_1/lbl_b/lbl_1> ⟦1.⟧ bases géodésiques,\n<item art_4/para_1/lbl_b/lbl_2> ⟦2.⟧ techniques de mesure et méthodes de traitement géodésiques,\n<item art_4/para_1/lbl_b/lbl_3> ⟦3.⟧ théorie des erreurs et calculs de compensation;\n<item art_4/para_1/lbl_c> ⟦c.⟧ technologie de l’information:\n<item art_4/para_1/lbl_c/lbl_1> ⟦1.⟧ informatique,\n<item art_4/para_1/lbl_c/lbl_2> ⟦2.⟧ systèmes d’information géographique;\n<item art_4/para_1/lbl_d> ⟦d.⟧ mensurations suisses:\n<item art_4/para_1/lbl_d/lbl_1> ⟦1.⟧ mensuration nationale,\n<item art_4/para_1/lbl_d/lbl_2> ⟦2.⟧ mensuration officielle;\n<item art_4/para_1/lbl_e> ⟦e.⟧ gestion du territoire:\n<item art_4/para_1/lbl_e/lbl_1> ⟦1.⟧ aménagement et développement du territoire,\n<item art_4/para_1/lbl_e/lbl_2> ⟦2.⟧ remaniement parcellaire et régime foncier,\n<item art_4/para_1/lbl_e/lbl_3> ⟦3.⟧ évaluation immobilière et foncière;\n<item art_4/para_1/lbl_f> ⟦f.⟧ droit suisse:\n<item art_4/para_1/lbl_f/lbl_1> ⟦1.⟧ droit général,\n<item art_4/para_1/lbl_f/lbl_2> ⟦2.⟧ droit administratif,\n<item art_4/para_1/lbl_f/lbl_3> ⟦3.⟧ droits réels et droit foncier,\n<item art_4/para_1/lbl_f/lbl_4> ⟦4.⟧ droit de la mensuration et de la géoinformation,\n<item art_4/para_1/lbl_f/lbl_5> ⟦5.⟧ droit de la construction, de l’aménagement du territoire et de l’environ-nement; \n<item art_4/para_1/lbl_g> ⟦g.⟧ gestion d’entreprise:\n<item art_4/para_1/lbl_g/lbl_1> ⟦1.⟧ économie d’entreprise,\n<item art_4/para_1/lbl_g/lbl_2> ⟦2.⟧ gestion de projet.\n<item art_4/para_1/lbl_tab> ⟦[tab]⟧ 2 Il doit justifier d’une formation théorique du niveau de la maturité gymnasiale suisse dans les disciplines suivantes:\n<item art_4/para_1/lbl_a> ⟦a.⟧ première langue nationale;\n<item art_4/para_1/lbl_b> ⟦b.⟧ deuxième langue nationale;\n<item art_4/para_1/lbl_c> ⟦c.⟧ géographie de la Suisse;\n<item art_4/para_1/lbl_d> ⟦d.⟧ histoire de la Suisse et instruction civique.\n<paragraph art_4/para_3> ⟦3⟧  La commission des géomètres fixe les conditions de reconnaissance de la formation théorique dans les di …[cut]"
+  }
+ ]
+}

@@ -112,8 +112,10 @@ def main():
     # Lean: theorem totals (from the results files) and a few generated theorems shown verbatim
     fed = json.loads((ROOT / "results" / "counts.json").read_text())["lean"]["theorems"]
     cant = json.loads((ROOT / "results" / "counts_cantons.json").read_text())["lean"]["theorems"]
+    fcp = ROOT / "results" / "fedcons" / "counts.json"
+    fedn = json.loads(fcp.read_text())["theorems"] if fcp.exists() else 0
     out["lean"] = {"federal": fed, "cantonal_comparison": cant, "numbering": summ["theorems"],
-                   "total": fed + cant + summ["theorems"]}
+                   "federal_numbering": fedn, "total": fed + cant + summ["theorems"] + fedn}
     out["lean"]["showcase"] = lean_showcase()
     OUT.write_text(json.dumps(out, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {sum(1 for v in out['cantons'].values() if v['status'] == 'checked')} cantons checked")

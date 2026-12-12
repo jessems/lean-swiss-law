@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b07",
+  "votes": [
+    {"item": 121, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 63, § 64, etc.) within Art. VI."},
+    {"item": 122, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 63, § 64, etc.) within Art. VI."},
+    {"item": 123, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 124, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 125, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 126, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 127, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 128, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 129, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 130, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 131, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 132, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 133, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 134, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 63, § 64, etc.) within Art. VI."},
+    {"item": 135, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 136, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 137, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 138, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 6 ff.) within Art. III."},
+    {"item": 139, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 140, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."}
+  ]
+}

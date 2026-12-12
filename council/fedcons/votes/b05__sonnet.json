@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b05",
+ "votes": [
+  {
+   "item": 81,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_V/para_2 in the markup."
+  },
+  {
+   "item": 82,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_V/para_3 in the markup."
+  },
+  {
+   "item": 83,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_VI/para_1 in the markup."
+  },
+  {
+   "item": 84,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_VI/para_3 in the markup."
+  },
+  {
+   "item": 85,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_2 in the markup."
+  },
+  {
+   "item": 86,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_7 in the markup."
+  },
+  {
+   "item": 87,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_V/para_1 in the markup."
+  },
+  {
+   "item": 88,
+   "vote": "real",
+   "why": "Items a–e then a second item labelled d; should be f."
+  },
+  {
+   "item": 89,
+   "vote": "real",
+   "why": "Italian list reads a, d, c, d; label d repeated, b mislabelled."
+  },
+  {
+   "item": 90,
+   "vote": "real",
+   "why": "Italian list reads a–d, d, f, g; e mislabelled d."
+  },
+  {
+   "item": 91,
+   "vote": "real",
+   "why": "Two items a. (old and amended text) in Italian list."
+  },
+  {
+   "item": 92,
+   "vote": "real",
+   "why": "Two items e. (old and amended text) in Italian list."
+  },
+  {
+   "item": 93,
+   "vote": "real",
+   "why": "Italian list has k twice; second should be l."
+  },
+  {
+   "item": 94,
+   "vote": "real",
+   "why": "Item c. appears twice with identical text in Italian."
+  },
+  {
+   "item": 95,
+   "vote": "real",
+   "why": "Paragraph 2 twice: the repealed \"2a\" stub has its num read as 2."
+  },
+  {
+   "item": 96,
+   "vote": "real",
+   "why": "Italian has stub \"3 e 4\" and also a paragraph 4 afterwards."
+  },
+  {
+   "item": 97,
+   "vote": "legit",
+   "why": "Transitional provision paragraphs 1–2 restart after paragraph 5, unmarked sub-heading inside the article."
+  },
+  {
+   "item": 98,
+   "vote": "legit",
+   "why": "Transitional provision paragraphs 1–2 restart after paragraph 5, unmarked sub-heading inside the article."
+  },
+  {
+   "item": 99,
+   "vote": "legit",
+   "why": "Transitional provision paragraphs 1–2 restart after paragraph 5, unmarked sub-heading inside the article."
+  },
+  {
+   "item": 100,
+   "vote": "legit",
+   "why": "Art. 180b text sits inside art_180_a; its paragraphs 1–2 legitimately restart numbering."
+  }
+ ]
+}

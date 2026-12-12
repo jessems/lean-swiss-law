@@ -1,0 +1,1051 @@
+{
+ "batch": "b16",
+ "items": [
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_VI": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5.",
+       "paragraph 6.",
+       "paragraph 7.",
+       "paragraph 8.",
+       "paragraph 9.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_VI": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5.",
+       "paragraph 6.",
+       "paragraph 7.",
+       "paragraph 8.",
+       "paragraph 9.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_VI": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5.",
+       "paragraph 6.",
+       "paragraph 7.",
+       "paragraph 8.",
+       "paragraph 9.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3."
+      ]
+     ]
+    }
+   },
+   "eid": "art_VI",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_VI",
+   "finding": "paragraph order breaks: in the sequence 'art_VI|para' the program read number position 4 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 301,
+   "key": "art_VI|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "1",
+   "xml_excerpt_it": "<article art_VI> ⟦Art. VI⟧ «Prescrizioni relative al trasporto di merci soggette a dogana ed alla sistemazione dei veicoli per tali trasporti» \n<paragraph art_VI/para_u1>§ 63 Generalità\n<paragraph art_VI/para_1> ⟦1.⟧ Nei veicoli con pareti o pavimento a graticolato non devono essere trasportate che le merci che non possono essere sottratte o sostituite, in tutto od in parte, attraverso i vani delle pareti o del pavimento.In tali veicoli non devono essere trasportati liquidi o merci in grani o di natura farinacea, neanche se rinchiuse in fusti o sacchi.\n<paragraph art_VI/para_2> ⟦2.⟧ I veicoli ed i compartimenti dei veicoli devono potersi chiudere in modo facile e sicuro e tale da impedire che le merci rinchiuse nello spazio riservato al loro carico possano essere sottratte o sostituite senza effrazione e senza che di ciò restino tracce visibili. Le avarie rendono inatti i veicoli all’ulteriore trasporto di merci soggette a dogana quando, attraverso le aperture cagionate dalle avarie, stesse, sia possibile sottrarre merce od introdurvene altra.\n<paragraph art_VI/para_3> ⟦3.⟧ Nei veicoli e nei compartimenti dei veicoli non deve esistere nessun vano nascosto o difficile a scoprirsi, che possa contenere merci o bagagli.\n<paragraph art_VI/para_4> ⟦4.⟧ Nei veicoli divisi in più compartimenti distinti, ciascuno di essi deve essere contrassegnato con una lettera.§ 64 Carri coperti, carri con coperto ribaltabile e carri-serbatoio\n<paragraph art_VI/para_1> ⟦1.⟧ Le pareti laterali, il pavimento, il coperto e tutte le altre parti del compartimento destinato per caricarvi merci o bagagli, devono essere fissate in modo che dall’esterno non possano essere staccate e rimesse a posto senza effrazione e senza che di ciò restino tracce visibili.L’intervallo fra le porte scorrevoli chiuse e le parti fisse dei carri coperti non deve superare 20 mm.\n<paragraph art_VI/para_2> ⟦2.⟧ Le guide superiori ed inferiori delle porte scorrevoli devono essere fissate al carro in maniera che sia impossibile aprire o sollevare le porte chiuse, senza che di ciò restino tracce visibili.\n<paragraph art_VI/para_3> ⟦3.⟧ Le porte scorrevoli devono essere costruite in modo, oppure munite d’un dispositivo di sicurezza tale che, quando sono chiuse, sia impossibile sollevarle o sfilarle dalla rotaia di guida senza che di ciò restino tracce visibili.Detto dispositivo può consentire, ad esempio, in un gan …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_VI": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5.",
+       "paragraph 6.",
+       "paragraph 7.",
+       "paragraph 8.",
+       "paragraph 9.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_VI": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5.",
+       "paragraph 6.",
+       "paragraph 7.",
+       "paragraph 8.",
+       "paragraph 9.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_VI": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5.",
+       "paragraph 6.",
+       "paragraph 7.",
+       "paragraph 8.",
+       "paragraph 9.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3."
+      ]
+     ]
+    }
+   },
+   "eid": "art_VI",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_VI",
+   "finding": "paragraph order breaks: in the sequence 'art_VI|para' the program read number position 9 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "9",
+   "item": 302,
+   "key": "art_VI|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "1",
+   "xml_excerpt_it": "<article art_VI> ⟦Art. VI⟧ «Prescrizioni relative al trasporto di merci soggette a dogana ed alla sistemazione dei veicoli per tali trasporti» \n<paragraph art_VI/para_u1>§ 63 Generalità\n<paragraph art_VI/para_1> ⟦1.⟧ Nei veicoli con pareti o pavimento a graticolato non devono essere trasportate che le merci che non possono essere sottratte o sostituite, in tutto od in parte, attraverso i vani delle pareti o del pavimento.In tali veicoli non devono essere trasportati liquidi o merci in grani o di natura farinacea, neanche se rinchiuse in fusti o sacchi.\n<paragraph art_VI/para_2> ⟦2.⟧ I veicoli ed i compartimenti dei veicoli devono potersi chiudere in modo facile e sicuro e tale da impedire che le merci rinchiuse nello spazio riservato al loro carico possano essere sottratte o sostituite senza effrazione e senza che di ciò restino tracce visibili. Le avarie rendono inatti i veicoli all’ulteriore trasporto di merci soggette a dogana quando, attraverso le aperture cagionate dalle avarie, stesse, sia possibile sottrarre merce od introdurvene altra.\n<paragraph art_VI/para_3> ⟦3.⟧ Nei veicoli e nei compartimenti dei veicoli non deve esistere nessun vano nascosto o difficile a scoprirsi, che possa contenere merci o bagagli.\n<paragraph art_VI/para_4> ⟦4.⟧ Nei veicoli divisi in più compartimenti distinti, ciascuno di essi deve essere contrassegnato con una lettera.§ 64 Carri coperti, carri con coperto ribaltabile e carri-serbatoio\n<paragraph art_VI/para_1> ⟦1.⟧ Le pareti laterali, il pavimento, il coperto e tutte le altre parti del compartimento destinato per caricarvi merci o bagagli, devono essere fissate in modo che dall’esterno non possano essere staccate e rimesse a posto senza effrazione e senza che di ciò restino tracce visibili.L’intervallo fra le porte scorrevoli chiuse e le parti fisse dei carri coperti non deve superare 20 mm.\n<paragraph art_VI/para_2> ⟦2.⟧ Le guide superiori ed inferiori delle porte scorrevoli devono essere fissate al carro in maniera che sia impossibile aprire o sollevare le porte chiuse, senza che di ciò restino tracce visibili.\n<paragraph art_VI/para_3> ⟦3.⟧ Le porte scorrevoli devono essere costruite in modo, oppure munite d’un dispositivo di sicurezza tale che, quando sono chiuse, sia impossibile sollevarle o sfilarle dalla rotaia di guida senza che di ciò restino tracce visibili.Detto dispositivo può consentire, ad esempio, in un gan …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_V",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_V",
+   "finding": "paragraph order breaks: in the sequence 'art_V|para' the program read number position 2 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "2",
+   "item": 303,
+   "key": "art_V|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "1",
+   "xml_excerpt_it": "<article art_V> ⟦Art. V.⟧ «Carico dei carri» \n<paragraph art_V/para_u1>§ 53Il carico deve trovarsi in condizioni tali da non compromettere in nessuna maniera la sicurezza dell’esercizio.§ 54 Gli oggetti caricati sui carri devono essere disposti ed assicurati in modo che non possano spostarsi nemmeno in caso di urti o di scosse, quali si producono normalmente in servizio.§ 55Il carico deve essere ripartito il più uniformemente possibile fra tutte le ruote del carro.§ 56Il carico d’un carro non deve superare il limite di carico. In mancanza dell’iscrizione del limite di carico, è permesso un sovraccarico fino al 5 per cento della portata normale iscritta sul carro.(Circa il peso per asse ed il peso per metro corrente, vedasi § 7).§ 57Il carico dei carri scoperti, quando questi sono in posizione mediana e si, binario in rettifilo, non deve oltrepassare i protili di carico ammessi sulle linee interessate nel trasporto.Per tener conto del passaggio nelle curve, la larghezza dei carichi deve essere ridotta delle quantità indicate nelle tabelle di carico (allegati G, H, J) o in conformità alle speciali prescrizioni di limitazione del carico vigenti sulle linee da percorrere.I profili di carico e le speciali riduzioni di larghezza vigenti sulle diverse linee devono essere portate a conoscenza degli Stati aderenti.§ 58Il carico d’un carro scoperto può oltrepassare la traversa di testa purchè però l’estremità del carico rimanga indietro di almeno 400 mm fino all’altezza di 2000 mm dalla sommità delle rotaie e di almeno 200 mm nella parte al disopra della detta altezza di 2000 mm, rispetto al fronte dei respingenti non compressi.Se il carico oltrepassa la traversa di testa più di quanto è detto qui sopra, si deve aggiungere un carro-scudo.In entrambi i casi, il carico deve lasciare intorno al gancio di trazione, per l’agganciamento dei tenditori, uno spazio libero di almeno 200 mm d’altezza dell’asse del gancio e di almeno 200 mm di larghezza da ciascun lato di tale asse. (Per quanto riguarda gli spazi liberi da lasciare fra il carico, il pavimento e le pareti dei carri-scudo, vedasi § 60).§ 59\n<paragraph art_V/para_1> ⟦1.⟧ Per il carico degli oggetti di grande lunghezza che non possono trovar posto su un solo carro, si devono impiegare di regola due carri con bilico; in tal caso, il carico deve appoggiare soltanto sui bilici.Possono ammettersi altre modalità per il ca …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_V",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_V",
+   "finding": "paragraph order breaks: in the sequence 'art_V|para' the program read number position 3 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "3",
+   "item": 304,
+   "key": "art_V|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "1",
+   "xml_excerpt_it": "<article art_V> ⟦Art. V.⟧ «Carico dei carri» \n<paragraph art_V/para_u1>§ 53Il carico deve trovarsi in condizioni tali da non compromettere in nessuna maniera la sicurezza dell’esercizio.§ 54 Gli oggetti caricati sui carri devono essere disposti ed assicurati in modo che non possano spostarsi nemmeno in caso di urti o di scosse, quali si producono normalmente in servizio.§ 55Il carico deve essere ripartito il più uniformemente possibile fra tutte le ruote del carro.§ 56Il carico d’un carro non deve superare il limite di carico. In mancanza dell’iscrizione del limite di carico, è permesso un sovraccarico fino al 5 per cento della portata normale iscritta sul carro.(Circa il peso per asse ed il peso per metro corrente, vedasi § 7).§ 57Il carico dei carri scoperti, quando questi sono in posizione mediana e si, binario in rettifilo, non deve oltrepassare i protili di carico ammessi sulle linee interessate nel trasporto.Per tener conto del passaggio nelle curve, la larghezza dei carichi deve essere ridotta delle quantità indicate nelle tabelle di carico (allegati G, H, J) o in conformità alle speciali prescrizioni di limitazione del carico vigenti sulle linee da percorrere.I profili di carico e le speciali riduzioni di larghezza vigenti sulle diverse linee devono essere portate a conoscenza degli Stati aderenti.§ 58Il carico d’un carro scoperto può oltrepassare la traversa di testa purchè però l’estremità del carico rimanga indietro di almeno 400 mm fino all’altezza di 2000 mm dalla sommità delle rotaie e di almeno 200 mm nella parte al disopra della detta altezza di 2000 mm, rispetto al fronte dei respingenti non compressi.Se il carico oltrepassa la traversa di testa più di quanto è detto qui sopra, si deve aggiungere un carro-scudo.In entrambi i casi, il carico deve lasciare intorno al gancio di trazione, per l’agganciamento dei tenditori, uno spazio libero di almeno 200 mm d’altezza dell’asse del gancio e di almeno 200 mm di larghezza da ciascun lato di tale asse. (Per quanto riguarda gli spazi liberi da lasciare fra il carico, il pavimento e le pareti dei carri-scudo, vedasi § 60).§ 59\n<paragraph art_V/para_1> ⟦1.⟧ Per il carico degli oggetti di grande lunghezza che non possono trovar posto su un solo carro, si devono impiegare di regola due carri con bilico; in tal caso, il carico deve appoggiare soltanto sui bilici.Possono ammettersi altre modalità per il ca …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "paragraph_order",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_V": [
+      [
+       "paragraph (no number)",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 1.",
+       "paragraph 2.",
+       "paragraph 1.",
+       "paragraph 2."
+      ]
+     ]
+    }
+   },
+   "eid": "art_V",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_V",
+   "finding": "paragraph order breaks: in the sequence 'art_V|para' the program read number position 4 followed by 1 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 305,
+   "key": "art_V|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "1",
+   "xml_excerpt_it": "<article art_V> ⟦Art. V.⟧ «Carico dei carri» \n<paragraph art_V/para_u1>§ 53Il carico deve trovarsi in condizioni tali da non compromettere in nessuna maniera la sicurezza dell’esercizio.§ 54 Gli oggetti caricati sui carri devono essere disposti ed assicurati in modo che non possano spostarsi nemmeno in caso di urti o di scosse, quali si producono normalmente in servizio.§ 55Il carico deve essere ripartito il più uniformemente possibile fra tutte le ruote del carro.§ 56Il carico d’un carro non deve superare il limite di carico. In mancanza dell’iscrizione del limite di carico, è permesso un sovraccarico fino al 5 per cento della portata normale iscritta sul carro.(Circa il peso per asse ed il peso per metro corrente, vedasi § 7).§ 57Il carico dei carri scoperti, quando questi sono in posizione mediana e si, binario in rettifilo, non deve oltrepassare i protili di carico ammessi sulle linee interessate nel trasporto.Per tener conto del passaggio nelle curve, la larghezza dei carichi deve essere ridotta delle quantità indicate nelle tabelle di carico (allegati G, H, J) o in conformità alle speciali prescrizioni di limitazione del carico vigenti sulle linee da percorrere.I profili di carico e le speciali riduzioni di larghezza vigenti sulle diverse linee devono essere portate a conoscenza degli Stati aderenti.§ 58Il carico d’un carro scoperto può oltrepassare la traversa di testa purchè però l’estremità del carico rimanga indietro di almeno 400 mm fino all’altezza di 2000 mm dalla sommità delle rotaie e di almeno 200 mm nella parte al disopra della detta altezza di 2000 mm, rispetto al fronte dei respingenti non compressi.Se il carico oltrepassa la traversa di testa più di quanto è detto qui sopra, si deve aggiungere un carro-scudo.In entrambi i casi, il carico deve lasciare intorno al gancio di trazione, per l’agganciamento dei tenditori, uno spazio libero di almeno 200 mm d’altezza dell’asse del gancio e di almeno 200 mm di larghezza da ciascun lato di tale asse. (Per quanto riguarda gli spazi liberi da lasciare fra il carico, il pavimento e le pareti dei carri-scudo, vedasi § 60).§ 59\n<paragraph art_V/para_1> ⟦1.⟧ Per il carico degli oggetti di grande lunghezza che non possono trovar posto su un solo carro, si devono impiegare di regola due carri con bilico; in tal caso, il carico deve appoggiare soltanto sui bilici.Possono ammettersi altre modalità per il ca …[cut]"
+  },
+  {
+   "actid": "eli_cc_11_529_488_529",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_219/subdiv_u4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/11/529_488_529/de#art_219_subdiv_u4",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_219/subdiv_u4|para' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 306,
+   "key": "art_219/subdiv_u4|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "281.1",
+   "to": "5",
+   "xml_excerpt_de": "«Dritte Klasse» \n<paragraph art_219/subdiv_u4/para_u1>Alle übrigen Forderungen. [footnote: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).] \n<paragraph art_219/subdiv_u4/para_5> ⟦5⟧  Bei den in der ersten und zweiten Klasse gesetzten Fristen werden nicht mitberechnet:\n<item art_219/subdiv_u4/para_5/lbl_1> ⟦1.⟧ die Dauer eines vorausgegangenen Nachlassverfahrens;\n<item art_219/subdiv_u4/para_5/lbl_2> ⟦2.⟧ die Dauer eines Prozesses über die Forderung;\n<item art_219/subdiv_u4/para_5/lbl_3> ⟦3.⟧ bei der konkursamtlichen Liquidation einer Erbschaft die Zeit zwischen dem Todestag und der Anordnung der Liquidation. [footnote: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1). Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft s…]"
+  },
+  {
+   "actid": "eli_cc_11_529_488_529",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_219/subdiv_u4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/11/529_488_529/fr#art_219_subdiv_u4",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_219/subdiv_u4|para' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 307,
+   "key": "art_219/subdiv_u4|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "281.1",
+   "to": "5",
+   "xml_excerpt_fr": "«Troisième classe» \n<paragraph art_219/subdiv_u4/para_u1>Toutes les autres créances. [footnote: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).] \n<paragraph art_219/subdiv_u4/para_5> ⟦5⟧ Dans les délais fixés pour les créances de première et de deuxième classes, ne sont pas comptés:\n<item art_219/subdiv_u4/para_5/lbl_1> ⟦1.⟧ la durée de la procédure concordataire précédant l’ouverture de la faillite;\n<item art_219/subdiv_u4/para_5/lbl_2> ⟦2.⟧ la durée d’un procès relatif à la créance;\n<item art_219/subdiv_u4/para_5/lbl_3> ⟦3.⟧ en cas de liquidation d’une succession par voie de faillite, le temps écoulé entre le jour du décès et la décision de procéder à cette liquidation. [footnote: Introduit par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en v…]"
+  },
+  {
+   "actid": "eli_cc_11_529_488_529",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_219/subdiv_u4": [
+      [
+       "paragraph (no number)",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_219/subdiv_u4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/11/529_488_529/it#art_219_subdiv_u4",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_219/subdiv_u4|para' the program read number position 0 followed by 5 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 308,
+   "key": "art_219/subdiv_u4|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "281.1",
+   "to": "5",
+   "xml_excerpt_it": "«Terza classe» \n<paragraph art_219/subdiv_u4/para_u1>Tutti gli altri crediti. [footnote: Nuovo testo giusta la cifra I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).] \n<paragraph art_219/subdiv_u4/para_5> ⟦5⟧  Non si computano nei termini stabiliti per la prima e seconda classe:\n<item art_219/subdiv_u4/para_5/lbl_1> ⟦1.⟧ la durata della procedura concordataria precedente la dichiarazione di fallimento;\n<item art_219/subdiv_u4/para_5/lbl_2> ⟦2.⟧ la durata di una causa concernente il credito;\n<item art_219/subdiv_u4/para_5/lbl_3> ⟦3.⟧ in caso di liquidazione in via di fallimento di un’eredità, il tempo trascorso tra il giorno della morte e l’ordine di liquidazione. [footnote: Introdotto dalla cifra I della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1). Nuovo testo giusta la cifra I della LF del 21 giu. 2013, i…]"
+  },
+  {
+   "actid": "eli_cc_1959_1271_1321_1317",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_49_d": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_49_d": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_49_d": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_49_d",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1959/1271_1321_1317/fr#art_49_d",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_49_d|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 309,
+   "key": "art_49_d|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "741.31",
+   "to": "2",
+   "xml_excerpt_fr": "<article art_49_d> ⟦Art. 49d⟧ «Mise à disposition des informations» \n<paragraph art_49_d/para_u1> L’organisme d’information fournit aux lésés et aux assurances sociales les informations suivantes concernant le véhicule censé avoir causé l’accident: \n<item art_49_d/para_u1/lbl_a> ⟦a.⟧ le nom et l’adresse de l’assureur en responsabilité civile ainsi que le nom et l’adresse du représentant chargé du règlement des sinistres dans l’État de domicile du lésé, lorsque l’assureur n’y a pas son siège;\n<item art_49_d/para_u1/lbl_b> ⟦b.⟧ le numéro de la police d’assurance et, lorsque celle-ci est échue, la date d’échéance de la couverture d’assurance;\n<item art_49_d/para_u1/lbl_c> ⟦c.⟧ le nom et l’adresse du détenteur, dans la mesure où le lésé fait valoir un intérêt prépondérant;\n<item art_49_d/para_u1/lbl_d> ⟦d.⟧ l’adresse du service désigné par la Confédération ou le canton pour le règlement des sinistres, lorsque le véhicule ayant causé le dommage relève de leur responsabilité civile.\n<paragraph art_49_d/para_2> ⟦2⟧  Les renseignements concernant les véhicules automobiles immatriculés en Suisse sont donnés à condition que l’accident ne remonte pas à plus de sept ans. Si un véhicule automobile est immatriculé à l’étranger, les renseignements le concernant sont donnés dans la mesure où ils sont accessibles auprès de l’organisme d’information de l’État concerné.\n<paragraph art_49_d/para_3> ⟦3⟧  Les renseignements sont fournis en application de l’art. 126 OAC [footnote: RS 741.51] ."
+  },
+  {
+   "actid": "eli_cc_1973_1856_1856_1856",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_132_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_132_a": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_132_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_132_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1973/1856_1856_1856/fr#art_132_a",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_132_a|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 310,
+   "key": "art_132_a|para",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "748.01",
+   "to": "2",
+   "xml_excerpt_fr": "<article art_132_a> ⟦Art. 132a⟧ «Couverture minimale de responsabilité civile envers les passagers» [footnote: Introduit par le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 739).] \n<paragraph art_132_a/para_u1>\n<item art_132_a/para_u1/lbl_tab> ⟦[tab]⟧ 1 La couverture minimale au titre de la responsabilité civile de l’exploitant d’un aéronef envers les passagers est de 250 000 droits de tirage spéciaux par passager. Dans le cadre de l’exploitation non commerciale d’un aéronef dont le poids au décollage est inférieur ou égal à 2700 kg, la couverture minimale peut être inférieure à cette somme, mais elle doit être au minimum de 128 821 droits de tirage spéciaux par passager. [footnote: Nouvelle teneur selon le ch. II de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).] \n<paragraph art_132_a/para_2> ⟦2⟧  En cas d’exploitation non commerciale d’un aéronef sans passager, on peut renoncer à la couverture au titre de la responsabilité civile envers les passagers.\n<paragraph art_132_a/para_3> ⟦3⟧  Les art. 123, 124, al. 1, 126, al. 1 et 4, 128, let. a et c, 129, 131 et 132 s’appliquent par analogie à la responsabilité civile envers les passagers.\n<paragraph art_132_a/para_4> ⟦4⟧  Le présent article ne s’applique pas aux planeurs de pente (art. 132b). [footnote: Introduit par le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 739).]"
+  },
+  {
+   "actid": "eli_cc_1974_1857_1857_1857",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_31_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_31_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_31_a": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_31_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1974/1857_1857_1857/it#art_31_a",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_31_a|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 311,
+   "key": "art_31_a|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "313.0",
+   "to": "2",
+   "xml_excerpt_it": "<article art_31_a> ⟦Art. 31a⟧ [footnote: Introdotto dall’all. n. 2 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).] \n<paragraph art_31_a/para_u1> Salvo che la presente legge disponga altrimenti, le comunicazioni rivestono la forma scritta.\n<paragraph art_31_a/para_2> ⟦2⟧  La notificazione è fatta mediante invio postale raccomandato o in altro modo contro ricevuta.\n<paragraph art_31_a/para_3> ⟦3⟧  La notificazione è considerata avvenuta quando l’invio è preso in consegna dal destinatario oppure da un suo impiegato o da una persona avente almeno 16 anni che vive nella stessa economia domestica. È fatto salvo l’ordine di notificare la comunicazione direttamente al destinatario.\n<paragraph art_31_a/para_4> ⟦4⟧  La notificazione è pure considerata avvenuta:\n<item art_31_a/para_4/lbl_a> ⟦a.⟧ in caso di invio postale raccomandato non ritirato, il settimo giorno dal tentativo di consegna infruttuoso, sempre che il destinatario dovesse aspettarsi una notificazione;\n<item art_31_a/para_4/lbl_b> ⟦b.⟧ in caso di notificazione in mani proprie, quando il destinatario rifiuta la consegna e il latore ne attesta il rifiuto, il giorno del rifiuto."
+  },
+  {
+   "actid": "eli_cc_1976_2423_2423_2423",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_145": [
+      [
+       "paragraph (no number) (stub)",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_145": [
+      [
+       "paragraph 1. (stub)",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_145": [
+      [
+       "paragraph 1. (stub)",
+       "paragraph 3.",
+       "paragraph 4.",
+       "paragraph 5."
+      ]
+     ]
+    }
+   },
+   "eid": "art_145",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_145",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_145|para' the program read number position 0 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 312,
+   "key": "art_145|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "741.51",
+   "to": "3",
+   "xml_excerpt_de": "<article art_145> ⟦Art. 145⟧ «Motorfahrradfahrer» \n<paragraph art_145/para_u1>1.–2. [footnote: Aufgehoben durch Ziff. I der V vom 3. Juli 2002, mit Wirkung seit 1. April 2003 (AS 2002 3259).]   …\n<paragraph art_145/para_3> ⟦3.⟧ Wer ohne den erforderlichen Fahrzeugausweis oder das Kontrollschild ein Motorfahrrad führt,wer ein Motorfahrrad ohne Fahrzeugausweis oder Kontrollschild einem andern überlässt,wer ein Motorfahrrad verwendet, das unrechtmässig mit einem Fahrzeugausweis versehen worden ist,wird mit Busse bestraft.\n<paragraph art_145/para_4> ⟦4.⟧ Wer ein Motorfahrrad führt, für das die vorgeschriebene Haftpflichtversicherung nicht besteht,wer ein Motorfahrrad, für das die vorgeschriebene Haftpflichtversicherung nicht besteht, einer anderen Person zum Gebrauch überlässt,wird mit Busse bestraft.\n<paragraph art_145/para_5> ⟦5.⟧ Der Halter eines Motorfahrrads, der den Halter- oder Fahrzeugwechsel nicht fristgemäss meldet,der Inhaber eines Führerausweises für Motorfahrräder, welcher der Behörde Tatsachen, die eine Änderung oder Ersetzung dieses Dokuments erfordern, nicht fristgerecht meldet,wird mit Busse bestraft. [footnote: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1387).]"
+  },
+  {
+   "actid": "eli_cc_1976_2664_2664_2664",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_3_bis": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_3_bis": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_3_bis": [
+      [
+       "paragraph (no number)",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_3_bis",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1976/2664_2664_2664/it#art_3_bis",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_3_bis|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 313,
+   "key": "art_3_bis|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "831.232.51",
+   "to": "2",
+   "xml_excerpt_it": "<article art_3_bis> ⟦Art. 3bis⟧ [footnote: Introdotto dal n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).] «Rimborso di mezzi ausiliari» \n<paragraph art_3_bis/para_u1>\n<item art_3_bis/para_u1/lbl_tab> ⟦[tab]⟧ 1 Nei casi descritti nell’allegato l’assicurazione può\n<item art_3_bis/para_u1/lbl_a> ⟦a.⟧ versare all’assicurato sussidi unici o periodici per i mezzi ausiliari da lui acquistati;\n<item art_3_bis/para_u1/lbl_b> ⟦b.⟧ versare all’assicurato un importo forfetario per l’acquisto di mezzi ausiliari;\n<item art_3_bis/para_u1/lbl_c> ⟦c.⟧ prendere a carico l’ammontare delle spese di noleggio per i mezzi ausiliari presi in locazione.\n<paragraph art_3_bis/para_2> ⟦2⟧  L’importo dei rimborsi è fissato nell’allegato."
+  },
+  {
+   "actid": "eli_cc_1976_2664_2664_2664",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_6_bis": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_6_bis": [
+      [
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_6_bis": [
+      [
+       "paragraph (no number)",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_6_bis",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1976/2664_2664_2664/it#art_6_bis",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_6_bis|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 314,
+   "key": "art_6_bis|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "831.232.51",
+   "to": "2",
+   "xml_excerpt_it": "<article art_6_bis> ⟦Art. 6bis⟧ [footnote: Introdotto dal n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).] «Uso conforme allo scopo previsto» \n<paragraph art_6_bis/para_u1>\n<item art_6_bis/para_u1/lbl_tab> ⟦[tab]⟧ 1 L’assicurato deve utilizzare i rimborsi giusta l’articolo 3bis capoverso 1 lettere a e b conformemente allo scopo previsto.\n<paragraph art_6_bis/para_2> ⟦2⟧  La consegna di mezzi ausiliari può essere subordinata a condizioni volte ad impedirne l’uso improprio. Se un mezzo ausiliario diventa prematuramente inutilizzabile a causa dell’inadempienza delle condizioni, l’assicurato ha l’obbligo di versare all’assicurazione un indennizzo adeguato."
+  },
+  {
+   "actid": "eli_cc_1979_337_337_337",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_148_g": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_148_g": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_148_g": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 6"
+      ]
+     ]
+    }
+   },
+   "eid": "art_148_g",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1979/337_337_337/it#art_148_g",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_148_g|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 315,
+   "key": "art_148_g|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "747.201.1",
+   "to": "2",
+   "xml_excerpt_it": "<article art_148_g> ⟦Art. 148g⟧ [footnote: Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).] «Immissione in commercio di imbarcazioni sportive, di imbarcazioni sportive parzialmente completate o trasformate e di componenti» \n<paragraph art_148_g/para_u1>\n<item art_148_g/para_u1/lbl_tab> ⟦[tab]⟧ 1 Le imbarcazioni sportive, le imbarcazioni sportive parzialmente completate e quelle sottoposte a una trasformazione rilevante o i loro componenti possono essere immessi in commercio, messi a disposizione sul mercato o messi in servizio soltanto se è stata eseguita una valutazione della conformità secondo l’articolo 148h e gli operatori economici o gli importatori privati coinvolti adempiono i propri obblighi secondo le disposizioni che li concernono della direttiva UE sulle imbarcazioni da diporto [footnote: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.] : \n<item art_148_g/para_u1/lbl_a> ⟦a.⟧ articolo 4 e l’allegato I ivi menzionato;\n<item art_148_g/para_u1/lbl_b> ⟦b.⟧ articoli 7–12; e\n<item art_148_g/para_u1/lbl_c> ⟦c.⟧ articolo 25 e l’allegato IX ivi menzionato.\n<paragraph art_148_g/para_2> ⟦2⟧  L’obbligo di apporre la marcatura CE non viene applicato. Se è già stata apposta conformemente alle prescrizioni dell’UE, la marcatura CE può essere mantenuta. \n<paragraph art_148_g/para_3> ⟦3⟧  D’intesa con la Segreteria di Stato dell’economia, l’UFT determina le norme tecniche atte a concretizzare i requisiti essenziali relativi alla progettazione e alla costruzione di imbarcazioni sportive nonché alle emissioni acustiche per le imbarcazioni sportive, le imbarcazioni sportive parzialmente completate e quelle sottoposte a una trasformazione rilevante o per i loro componenti. Fa pubblicare tali norme tecniche sul Foglio federale con il titolo e l’indirizzo per l’ordinazione. \n<paragraph art_148_g/para_4> ⟦4⟧  Se le imbarcazioni sportive, le imbarcazioni sportive parzialmente completate e quelle sottoposte a una trasformazione rilevante o i loro componenti sono costruiti secondo le norme tecniche di cui al capoverso 3, si presuppone che i requisiti di sicurezza essenziali siano adempiuti. [footnote: Correzione del 12 feb. 2019 (RU 2019 609).] \n<paragraph art_148_g/para_5> ⟦5⟧  Se queste norme non sono applicate o sono applicate soltanto in parte, la persona che immette in commercio l’imbarcazione deve poter …[cut]"
+  },
+  {
+   "actid": "eli_cc_1980_1819_1819_1819",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_12/subdiv_u2": []
+    },
+    "fr": {
+     "children_of_art_12/subdiv_u2": [
+      [
+       "paragraph (no number) (stub)",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_12/subdiv_u2": [
+      [
+       "paragraph (no number) (stub)",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_12/subdiv_u2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1980/1819_1819_1819/it#art_12_subdiv_u2",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_12/subdiv_u2|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 316,
+   "key": "art_12/subdiv_u2|para",
+   "lang": "it",
+   "same_finding_in_languages": "fr,it",
+   "sr": "981",
+   "to": "2",
+   "xml_excerpt_it": "«Art. 99 lett. i» \n<paragraph art_12/subdiv_u2/para_u1>...\n<paragraph art_12/subdiv_u2/para_2> ⟦2⟧  Sono abrogati:\n<item art_12/subdiv_u2/para_2/lbl_a> ⟦a.⟧ Il decreto federale del 21 dicembre 1950 [footnote: [RU 1951 363]] che istituisce una Commissione delle indennità di nazionalizzazione e una Commissione di ricorso;\n<item art_12/subdiv_u2/para_2/lbl_b> ⟦b.⟧ Gli articoli 7 e 8 del decreto federale del 13 giugno 1957 [footnote: RS 983.1] concernente un aiuto straordinario agli Svizzeri all’estero e rimpatriati vittime della guerra dal 1939 al 1945."
+  },
+  {
+   "actid": "eli_cc_1988_1776_1776_1776",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_166": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_166": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_166": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_166",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1988/1776_1776_1776/it#art_166",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_166|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 317,
+   "key": "art_166|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "291",
+   "to": "2",
+   "xml_excerpt_it": "<article art_166> ⟦Art. 166⟧ [footnote: Nuovo testo giusta la cifra I della LF del 16 mar. 2018, in vigore dal 1° gen. 2019 (RU 2018 3263; FF 2017 3531).] \n<paragraph art_166/para_u1>\n<item art_166/para_u1/lbl_tab> ⟦[tab]⟧ 1 Il decreto straniero di fallimento è riconosciuto ad istanza dell’amministrazione straniera del fallimento, del debitore o di un creditore se: \n<item art_166/para_u1/lbl_a> ⟦a.⟧ è esecutivo nello Stato in cui è stato pronunciato;\n<item art_166/para_u1/lbl_b> ⟦b.⟧ non sussiste alcun motivo di rifiuto giusta l’articolo 27; e\n<item art_166/para_u1/lbl_c> ⟦c.⟧ è stato pronunciato:\n<item art_166/para_u1/lbl_c/lbl_1> ⟦1.⟧ nello Stato di domicilio del debitore, o\n<item art_166/para_u1/lbl_c/lbl_2> ⟦2.⟧ nello Stato nel quale era situato il centro degli interessi principali del debitore, a condizione che questi non fosse domiciliato in Svizzera nel momento dell’apertura della procedura straniera.\n<paragraph art_166/para_2> ⟦2⟧  Se il debitore ha una succursale in Svizzera, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale dell’11 aprile 1889 [footnote: RS 281.1] sulla esecuzione e sul fallimento (LEF) sono ammissibili fino alla pubblicazione del riconoscimento secondo l’articolo 169 della presente legge.\n<paragraph art_166/para_3> ⟦3⟧  Se è già stato aperto un procedimento secondo l’articolo 50 capoverso 1 LEF e il termine secondo l’articolo 250 LEF non è ancora scaduto, il procedimento è sospeso dopo il riconoscimento del decreto straniero di fallimento. I crediti già insinuati sono menzionati nella graduatoria della procedura di fallimento ancillare conformemente all’articolo 172. Le spese procedurali accumulate sono riportate nella procedura di fallimento ancillare."
+  },
+  {
+   "actid": "eli_cc_1993_2564_2564_2564",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_41": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_41": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_41": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_41",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1993/2564_2564_2564/de#art_41",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_41|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 318,
+   "key": "art_41|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "822.114",
+   "to": "2",
+   "xml_excerpt_de": "<article art_41> ⟦Art. 41⟧ «Plangenehmigung im koordinierten Bundesverfahren» \n<paragraph art_41/para_u1>1 Das Bundesamt ist die Fachbehörde im koordinierten Bundesverfahren nach den Artikeln 62a–62c des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 [footnote: SR 172.010] (RVOG) für die Beurteilung, ob eine Plangenehmigung nach Artikel 7 oder 8 des Gesetzes erforderlich ist. [footnote: Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).] \n<paragraph art_41/para_2> ⟦2⟧  Die Leitbehörde hat das Bundesamt in jedem ordentlichen Plangenehmigungs-verfahren nach Artikel 62a RVOG zu konsultieren; darüber hinaus ist es zur Mitwirkung beizuziehen, wenn: [footnote: Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).] \n<item art_41/para_2/lbl_a> ⟦a.⟧ im koordinierten Bundesverfahren Bauten und Anlagen nach Artikel 7 oder 8 des Gesetzes errichtet oder umgestaltet werden;\n<item art_41/para_2/lbl_b> ⟦b.⟧ für die Errichtung oder Umgestaltung plangenehmigungs- und betriebsbewilligungspflichtiger Bauten und Anlagen eigens für die Bauphase oder Etappen davon Betriebsstätten oder Anlagen wie z.B. Betonmisch-, Förder- oder Abwasserreinigungsanlagen nötig sind; oder\n<item art_41/para_2/lbl_c> ⟦c.⟧ nach Abschluss des koordinierten Bundesverfahrens in oder auf diesen errichteten Bauten und Anlagen Arbeitnehmer beschäftigt werden.\n<paragraph art_41/para_3> ⟦3⟧  Das Bundesamt nimmt als Fachbehörde zuhanden der Leitbehörde Stellung zum eingereichten Plangenehmigungsgesuch und ist für Planbesprechungen beizuziehen, soweit es um Fragen des Arbeitnehmerschutzes geht. [footnote: Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).] \n<paragraph art_41/para_4> ⟦4⟧  Für die Plangenehmigung im koordinierten Bundesverfahren sind die übrigen Vorschriften des Gesetzes und dieser Verordnung über die Plangenehmigung anwendbar."
+  },
+  {
+   "actid": "eli_cc_2001_523_fga",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_40": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_40": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_40": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_40",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2001/523_fga/de#art_40",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_40|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 319,
+   "key": "art_40|para",
+   "lang": "de",
+   "same_finding_in_languages": "de",
+   "sr": "131.233",
+   "to": "2",
+   "xml_excerpt_de": "<article art_40> ⟦Art. 40⟧ \n<paragraph art_40/para_u1>\n<item art_40/para_u1/lbl_tab> ⟦[tab]⟧ 1 4500 Stimmberechtigte können eine Volksinitiative ergreifen; ihre Unterschriften müssen innert sechs Monaten gesammelt werden. [footnote: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 …] \n<paragraph art_40/para_2> ⟦2⟧ Die Initiative richtet sich an den Grossen Rat. Sie kann die Annahme, die Änderung oder die Aufhebung eines Grossratsbeschlusses verlangen, der nach Artikel 42 Absatz 3 Buchstaben a−c dem fakultativen Referendum untersteht.\n<paragraph art_40/para_3> ⟦3⟧  Die Initiative kann die Form des ausgearbeiteten Entwurfs oder der allgemeinen Anregung haben. Sie muss die Einheit der Materie wahren.\n<paragraph art_40/para_4> ⟦4⟧  Vorbehalten bleiben die Bestimmungen über die Verfassungsrevision."
+  },
+  {
+   "actid": "eli_cc_2005_782",
+   "class": "paragraph_start",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_9_b": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_9_b": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_9_b": [
+      [
+       "paragraph (no number)",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    }
+   },
+   "eid": "art_9_b",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2005/782/it#art_9_b",
+   "finding": "paragraph numbers do not start at 1: in the sequence 'art_9_b|para' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 320,
+   "key": "art_9_b|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "211.231",
+   "to": "2",
+   "xml_excerpt_it": "<article art_9_b> ⟦Art. 9b⟧ [footnote: Introdotto dall’all. n. 3 della LF del 14 giu. 2024 (Misure contro i matrimoni con minorenni), in vigore dal 1° gen. 2025 (RU 2024 590; FF 2…] «Annullabilità assoluta: unione domestica registrata con minorenni» \n<paragraph art_9_b/para_u1>\n<item art_9_b/para_u1/lbl_tab> ⟦[tab]⟧ 1 L’azione di annullamento dell’unione domestica registrata è promossa d’ufficio dall’autorità cantonale competente al domicilio dei partner; la può inoltre proporre qualsiasi interessato. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nulla un’unione domestica registrata ne informano l’autorità competente per promuovere l’azione.\n<paragraph art_9_b/para_2> ⟦2⟧  L’annullamento di un’unione domestica già sciolta non è proponibile d’ufficio; lo può tuttavia proporre qualsiasi interessato.\n<paragraph art_9_b/para_3> ⟦3⟧  L’azione è proponibile in ogni tempo. L’azione di annullamento per minore età di un partner al momento della registrazione dell’unione domestica deve tuttavia essere promossa prima che il partner in questione compia il venticinquesimo anno di età."
+  }
+ ]
+}

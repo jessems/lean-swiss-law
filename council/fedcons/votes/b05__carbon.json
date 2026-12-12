@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b05",
+  "votes": [
+    {"item": 81, "vote": "real", "why": "Four <paragraph> elements in art_V share the identical eId 'art_V/para_2'."},
+    {"item": 82, "vote": "real", "why": "Two <paragraph> elements in art_V share the identical eId 'art_V/para_3'."},
+    {"item": 83, "vote": "real", "why": "Three <paragraph> elements in art_VI share the identical eId 'art_VI/para_1'."},
+    {"item": 84, "vote": "real", "why": "Three <paragraph> elements in art_VI share the identical eId 'art_VI/para_3'."},
+    {"item": 85, "vote": "real", "why": "Eight <paragraph> elements in art_IV share the identical eId 'art_IV/para_2'."},
+    {"item": 86, "vote": "real", "why": "Two <paragraph> elements in art_IV share the identical eId 'art_IV/para_7'."},
+    {"item": 87, "vote": "real", "why": "Four <paragraph> elements in art_V share the identical eId 'art_V/para_1'."},
+    {"item": 88, "vote": "real", "why": "French list has 'd.' twice ('a, b, c, d, e, d' instead of 'f.' as in DE/IT)."},
+    {"item": 89, "vote": "real", "why": "Italian list has 'd.' twice ('a, d, c, d' instead of 'b.' for the second item)."},
+    {"item": 90, "vote": "real", "why": "Italian list has 'd.' twice ('a, b, c, d, d, f, g' instead of 'e.')."},
+    {"item": 91, "vote": "real", "why": "Italian XML retains both old and amended item 'a.' in the same list."},
+    {"item": 92, "vote": "real", "why": "Italian XML retains both old and amended item 'e.' in the same list."},
+    {"item": 93, "vote": "real", "why": "Italian list has 'k.' twice where DE/FR have 'k., l.' before 'm.'."},
+    {"item": 94, "vote": "real", "why": "Item 'c.' is duplicated verbatim twice at the end of art_95_c/para_3 in Italian XML."},
+    {"item": 95, "vote": "real", "why": "Two <paragraph> elements carry <num>2</num> in XML ('a' of stub 2a sits outside <num>)."},
+    {"item": 96, "vote": "real", "why": "Italian XML has both repealed range stub '3 e 4' and unremoved paragraph '4'."},
+    {"item": 97, "vote": "legit", "why": "Paragraph numbering legitimately restarts at 1–2 under the unmarked 'Übergangsbestimmung' sub-heading."},
+    {"item": 98, "vote": "legit", "why": "Paragraph numbering legitimately restarts at 1–2 under the unmarked 'Disposition transitoire' sub-heading."},
+    {"item": 99, "vote": "legit", "why": "Paragraph numbering legitimately restarts at 1–2 under the unmarked 'Disposizione transitoria' sub-heading."},
+    {"item": 100, "vote": "real", "why": "Broken Italian XML merges Art. 180b's paragraphs 1–2 directly into <article art_180_a>."}
+  ]
+}

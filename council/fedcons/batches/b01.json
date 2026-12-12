@@ -1,0 +1,1244 @@
+{
+ "batch": "b01",
+ "items": [
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    }
+   },
+   "eid": "art_70",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1894/2_278_126_278_fga/de#art_70",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 63 followed by 70 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "63",
+   "item": 1,
+   "key": "|art",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.218",
+   "to": "70",
+   "xml_excerpt_de": "<article art_70> ⟦§ 70⟧ \n<paragraph art_70/para_1> ⟦1⟧  Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen. [footnote: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612…] \n<paragraph art_70/para_2> ⟦2⟧  Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der Gemeinde. [footnote: Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612…] \n<paragraph art_70/para_3_6> ⟦3–6⟧  … [footnote: Aufgehoben in der Volksabstimmung vom 30. Nov. 1980, mit Wirkung seit 1. Jan. 1982. Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II …]"
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    }
+   },
+   "eid": "art_84",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1894/2_278_126_278_fga/de#art_84",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 79 followed by 84 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "79",
+   "item": 2,
+   "key": "|art",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.218",
+   "to": "84",
+   "xml_excerpt_de": "<article art_84> ⟦§ 84⟧ [footnote: Angenommen in der Volksabstimmung vom 2. Dez. 1990, in Kraft seit 1. Jan. 1991. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 A…] \n<paragraph art_84/para_1> ⟦1⟧  Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr sind auf dem Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen für den Fall von Katastrophen, kriegerischen Ereignissen oder anderen Notlagen, die wegen ausserordentlicher sachlicher und zeitlicher Dringlichkeit im vorgeschriebenen Verfahren und mit den ordentlichen Mitteln nicht bewältigt werden können.\n<paragraph art_84/para_2> ⟦2⟧  In diesem Gesetz können dem Kantonsrat und dem Regierungsrat vorübergehend Befugnisse eingeräumt werden, die von der Verfassung abweichen. Die in Ausübung dieser Befugnisse getroffenen Anordnungen und Massnahmen sind, sofern sie nicht im ordentlichen Verfahren verlängert werden, a …[cut]"
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    }
+   },
+   "eid": "art_70",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1894/2_278_126_278_fga/fr#art_70",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 63 followed by 70 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "63",
+   "item": 3,
+   "key": "|art",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.218",
+   "to": "70",
+   "xml_excerpt_fr": "<article art_70> ⟦§ 70⟧ \n<paragraph art_70/para_1> ⟦1⟧  La commune municipale comprend toutes les personnes domiciliées dans la commune. [footnote: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 …] \n<paragraph art_70/para_2> ⟦2⟧  Le conseil communal s’occupe conformément à la constitution et à la loi, des affaires de la commune. [footnote: Accepté en votation populaire du 30 nov. 1980, en vigueur depuis le 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 …] \n<paragraph art_70/para_3_6> ⟦3 à 6⟧  … [footnote: Abrogés en votation populaire du 30 nov. 1980, avec effet au 1er janv. 1982. Garantie de l’Ass. féd. du 19 juin 1981 (FF 1981 II 597 art. 1 …]"
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    }
+   },
+   "eid": "art_84",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1894/2_278_126_278_fga/fr#art_84",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 79 followed by 84 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "79",
+   "item": 4,
+   "key": "|art",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.218",
+   "to": "84",
+   "xml_excerpt_fr": "<article art_84> ⟦§ 84⟧ [footnote: Accepté en votation populaire du 2 déc. 1990, en vigueur depuis le 1er janv. 1991. Garantie de l’Ass. féd. du 9 oct. 1992 (FF 1992 VI 142 ar…] \n<paragraph art_84/para_1> ⟦1⟧  En cas de catastrophes, d’événements de guerre ou d’autres situations de nécessité impossibles à maîtriser, vu l’urgence matérielle et temporelle, suivant la procédure habituelle et avec les moyens ordinaires, les mesures nécessaires seront prises par voie législative pour protéger la population et écarter les dangers imminents.\n<paragraph art_84/para_2> ⟦2⟧  Le Grand Conseil et le Conseil d’État pourront être habilités par cette législation à déroger provisoirement à la constitution. Les ordonnances et les mesures prises dans le cadre de ces compétences seront abrogées dès que les conditions prévues à l’al. 1 ne sont plus remplies, à moins qu’elles ne soient prolongées conformémen …[cut]"
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "§ 58",
+      "§ 59",
+      "§ 60  (stub)",
+      "§ 61",
+      "§ 62  (stub)",
+      "§ 63",
+      "§ 70",
+      "§ 71",
+      "§ 72",
+      "§ 73",
+      "§ 74",
+      "§ 75"
+     ]
+    }
+   },
+   "eid": "art_70",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1894/2_278_126_278_fga/it#art_70",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 63 followed by 70 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "63",
+   "item": 5,
+   "key": "|art",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.218",
+   "to": "70",
+   "xml_excerpt_it": "<article art_70> ⟦§ 70⟧ \n<paragraph art_70/para_1> ⟦1⟧  Il Comune politico comprende tutte le persone residenti nel Comune. [footnote: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n.…] \n<paragraph art_70/para_2> ⟦2⟧  Gli affari del Comune politico sono sbrigati dal Municipio, conformemente alla Costituzione e alla legge. [footnote: Accettato nella votazione popolare del 30 nov. 1980, in vigore dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n.…] \n<paragraph art_70/para_3_6> ⟦3 a 6⟧  … [footnote: Abrogati nella votazione popolare del 30 nov. 1980, con effetto dal 1° gen. 1982. Garanzia dell’AF del 19 giu. 1981 (FF 1981 II 598 art. 1 n…]"
+  },
+  {
+   "actid": "eli_cc_1894_2_278_126_278_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "§ 74",
+      "§ 75",
+      "§ 76",
+      "§ 77",
+      "§ 78",
+      "§ 79",
+      "§ 84",
+      "§ 1",
+      "§ 2",
+      "§ 3",
+      "§ 4  (stub)",
+      "§ 5"
+     ]
+    }
+   },
+   "eid": "art_84",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1894/2_278_126_278_fga/it#art_84",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 79 followed by 84 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "79",
+   "item": 6,
+   "key": "|art",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.218",
+   "to": "84",
+   "xml_excerpt_it": "<article art_84> ⟦§ 84⟧ [footnote: Accettato nella votazione popolare del 2 dic. 1990, in vigore dal 1° gen. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 141 art. 1 n. 1…] \n<paragraph art_84/para_1> ⟦1⟧ A tutela della popolazione, provvedimenti di emergenza vanno previsti in via legislativa per parare al pericolo immediato in caso di catastrofi, eventi bellici o altre situazioni estreme cui non si possa far fronte secondo la procedura prescritta e con i mezzi ordinari data la straordinaria urgenza materiale e di tempo.\n<paragraph art_84/para_2> ⟦2⟧ Nella relativa legge, al Gran Consiglio e al Consiglio di Stato possono essere conferiti temporaneamente poteri deroganti alla presente Costituzione. Le disposizioni e i provvedimenti presi nell’esercizio di tali poteri vanno abrogati appena le condizioni di cui al capoverso 1 non siano più adempite, eccetto che non siano prorogati in pr …[cut]"
+  },
+  {
+   "actid": "eli_cc_2004_108",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2004/108/de#art_7",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 5 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 7,
+   "key": "|art",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "510.710",
+   "to": "7",
+   "xml_excerpt_de": "<article art_7> ⟦Art. 7⟧ «Zuständigkeit» \n<paragraph art_7/para_1> ⟦1⟧  Die verantwortlichen Truppenkommandanten oder Truppenkommandantinnen, die Militärpolizei oder die Kader von Verkehrsformationen können auf öffentlichen Strassen, ausgenommen auf Autobahnen und Autostrassen, Verkehrsmassnahmen anordnen, die nicht länger als 8 Tage dauern. [footnote: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).] \n<paragraph art_7/para_2> ⟦2⟧  Die Militärpolizei kann ausserdem Verkehrsmassnahmen anordnen bei Verschiebungen:\n<item art_7/para_2/lbl_a> ⟦a.⟧ auf Autostrassen und Autobahnen;\n<item art_7/para_2/lbl_b> ⟦b.⟧ von Raupenfahrzeugen;\n<item art_7/para_2/lbl_c> ⟦c.⟧ von Ausnahmefahrzeugen bzw. Ausnahmetransporten."
+  },
+  {
+   "actid": "eli_cc_2004_108",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2004/108/fr#art_7",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 5 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 8,
+   "key": "|art",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "510.710",
+   "to": "7",
+   "xml_excerpt_fr": "<article art_7> ⟦Art. 7⟧ «Compétences» \n<paragraph art_7/para_1> ⟦1⟧  Les commandants de troupe responsables, la police militaire ou les cadres des formations de la circulation peuvent ordonner des mesures de circulation sur la voie publique, à l’exception des autoroutes et des semi-autoroutes, qui n’excèdent pas une durée de huit jours. [footnote: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).] \n<paragraph art_7/para_2> ⟦2⟧  La police militaire peut en outre prescrire des mesures de circulation lors de mouvements:\n<item art_7/para_2/lbl_a> ⟦a.⟧ sur les autoroutes et les semi-autoroutes;\n<item art_7/para_2/lbl_b> ⟦b.⟧ de véhicules à chenilles;\n<item art_7/para_2/lbl_c> ⟦c.⟧ de véhicules spéciaux et de transports exceptionnels."
+  },
+  {
+   "actid": "eli_cc_2004_108",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 7",
+      "Art. 8",
+      "Art. 9",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    }
+   },
+   "eid": "art_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2004/108/it#art_7",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 5 followed by 7 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "5",
+   "item": 9,
+   "key": "|art",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "510.710",
+   "to": "7",
+   "xml_excerpt_it": "<article art_7> ⟦Art. 7⟧ «Competenza» \n<paragraph art_7/para_1> ⟦1⟧  I comandanti di truppa responsabili, la polizia militare o i quadri delle formazioni della circolazione possono ordinare provvedimenti di circolazione della durata massima di otto giorni su strade pubbliche, eccettuate le autostrade e le semiautostrade. [footnote: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).] \n<paragraph art_7/para_2> ⟦2⟧  La polizia militare può inoltre ordinare provvedimenti di circolazione in occasione di spostamenti:\n<item art_7/para_2/lbl_a> ⟦a.⟧ su autostrade e semiautostrade;\n<item art_7/para_2/lbl_b> ⟦b.⟧ di veicoli cingolati;\n<item art_7/para_2/lbl_c> ⟦c.⟧ di veicoli e di trasporti speciali."
+  },
+  {
+   "actid": "eli_cc_2005_782",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2  (stub)",
+      "Art. 3 und 4  (stub)",
+      "Art. 5–8  (stub)",
+      "Art. 9",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2  (stub)",
+      "Art. 3 et 4  (stub)",
+      "Art. 5 à 8  (stub)",
+      "Art. 9",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 2  (stub)",
+      "Art. 3 e 4  (stub)",
+      "Art. 9",
+      "Art. 9a",
+      "Art. 9b",
+      "Art. 10",
+      "Art. 11",
+      "Art. 12"
+     ]
+    }
+   },
+   "eid": "art_9",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2005/782/it#art_9",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 4 followed by 9 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "4",
+   "item": 10,
+   "key": "|art",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "211.231",
+   "to": "9",
+   "xml_excerpt_it": "<article art_9> ⟦Art. 9⟧ [footnote: Nuovo testo giusta l’all. n. 3 della LF del 14 giu. 2024 (Misure contro i matrimoni con minorenni), in vigore dal 1° gen. 2025 (RU 2024 590;…] «Annullabilità assoluta: cause generali» \n<paragraph art_9/para>L’unione domestica registrata è dichiarata nulla se:\n<item art_9/para/lbl_a> ⟦a.⟧ al momento della registrazione uno dei partner era già coniugato o vincolato da un’unione domestica registrata e il matrimonio o l’unione domestica registrata contratti in precedenza non sono stati sciolti;\n<item art_9/para/lbl_b> ⟦b.⟧ al momento della registrazione dell’unione domestica uno dei partner non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;\n<item art_9/para/lbl_c> ⟦c.⟧ i partner sono parenti in linea retta oppure fratelli o sorelle germani, consanguinei o uterini;\n<item art_9/para/lbl_d> ⟦d.⟧ uno dei partner non i …[cut]"
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    }
+   },
+   "eid": "art_30",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2006/14_fga/de#art_30",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 28 followed by 30 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "28",
+   "item": 11,
+   "key": "|art",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.211",
+   "to": "30",
+   "xml_excerpt_de": "<article art_30> ⟦Art. 30⟧ \n<paragraph art_30/para_1> ⟦1⟧  Der Kantonsrat kann einer Initiative oder der Vorlage, die er auf Grund einer Volksinitiative ausgearbeitet hat, in der Volksabstimmung einen Gegenvorschlag gegenüberstellen. Dieser muss die gleiche Rechtsform haben wie die Hauptvorlage.\n<paragraph art_30/para_2> ⟦2⟧  Arbeitet der Kantonsrat einen Gegenvorschlag aus, so findet die Volksabstimmung innert 36 Monaten nach Einreichung der Initiative statt."
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    }
+   },
+   "eid": "art_30",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2006/14_fga/fr#art_30",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 28 followed by 30 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "28",
+   "item": 12,
+   "key": "|art",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.211",
+   "to": "30",
+   "xml_excerpt_fr": "<article art_30> ⟦Art. 30⟧ \n<paragraph art_30/para_1> ⟦1⟧  Le Grand Conseil a la possibilité de soumettre au vote du peuple un contre-projet à l’initiative ou au projet qu’il a fait rédiger en réponse à celle-ci. Le contre-projet doit avoir la même forme juridique que le projet principal.\n<paragraph art_30/para_2> ⟦2⟧  Si le Grand Conseil décide de présenter un contre-projet, la votation populaire doit avoir lieu dans les 36 mois qui suivent le dépôt de l’initiative."
+  },
+  {
+   "actid": "eli_cc_2006_14_fga",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 23",
+      "Art. 24",
+      "Art. 25",
+      "Art. 26",
+      "Art. 27",
+      "Art. 28",
+      "Art. 30",
+      "Art. 31",
+      "Art. 32",
+      "Art. 33",
+      "Art. 34",
+      "Art. 35  (stub)"
+     ]
+    }
+   },
+   "eid": "art_30",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2006/14_fga/it#art_30",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 28 followed by 30 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "28",
+   "item": 13,
+   "key": "|art",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.211",
+   "to": "30",
+   "xml_excerpt_it": "<article art_30> ⟦Art. 30⟧ \n<paragraph art_30/para_1> ⟦1⟧  Il Gran Consiglio può sottoporre al voto del Popolo un controprogetto all’iniziativa o al progetto che ha elaborato in seguito alla medesima. Il controprogetto deve rivestire la stessa forma giuridica del progetto principale.\n<paragraph art_30/para_2> ⟦2⟧  Se il Gran Consiglio presenta un controprogetto, la votazione popolare deve avvenire nei 36 mesi dopo il deposito dell’iniziativa."
+  },
+  {
+   "actid": "eli_cc_2009_755",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    }
+   },
+   "eid": "art_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2009/755/de#art_3",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 14,
+   "key": "|art",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.17",
+   "to": "3",
+   "xml_excerpt_de": "<article art_3> ⟦Art. 3⟧ «Handlungskompetenzen» \n<paragraph art_3/para_1> ⟦1⟧  Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4 bis 6 beschrieben.\n<paragraph art_3/para_2> ⟦2⟧  Sie gelten für alle Lernorte."
+  },
+  {
+   "actid": "eli_cc_2009_755",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    }
+   },
+   "eid": "art_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2009/755/fr#art_3",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 15,
+   "key": "|art",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.17",
+   "to": "3",
+   "xml_excerpt_fr": "<article art_3> ⟦Art. 3⟧ «Compétences opérationnelles» \n<paragraph art_3/para_1> ⟦1⟧  Les objectifs et les exigences de la formation professionnelle initiale sont présentés en termes de compétences opérationnelles aux art. 4 à 6.\n<paragraph art_3/para_2> ⟦2⟧  Ils s’appliquent à tous les lieux de formation."
+  },
+  {
+   "actid": "eli_cc_2009_755",
+   "class": "article_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 1",
+      "Art. 3",
+      "Art. 4",
+      "Art. 5",
+      "Art. 6",
+      "Art. 7",
+      "Art. 8"
+     ]
+    }
+   },
+   "eid": "art_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2009/755/it#art_3",
+   "finding": "article numbers skip (Art. 11 → Art. 14): in the sequence '|art' the program read number position 1 followed by 3 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 16,
+   "key": "|art",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "412.101.221.17",
+   "to": "3",
+   "xml_excerpt_it": "<article art_3> ⟦Art. 3⟧ «Competenze operative» \n<paragraph art_3/para_1> ⟦1⟧  Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative agli articoli 4–6.\n<paragraph art_3/para_2> ⟦2⟧  Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione."
+  },
+  {
+   "actid": "eli_cc_1969_737_757_755",
+   "class": "article_suffix_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 65",
+      "Art. 66",
+      "Art. 67",
+      "Art. 68",
+      "Art. 69",
+      "Art. 70  (stub)",
+      "Art. 71",
+      "Art. 71a–71d  (stub)",
+      "Art. 72",
+      "Art. 73",
+      "Art. 74",
+      "Art. 75"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 65",
+      "Art. 66",
+      "Art. 67",
+      "Art. 68",
+      "Art. 69",
+      "Art. 70  (stub)",
+      "Art. 71",
+      "Art. 71a et 71d  (stub)",
+      "Art. 72",
+      "Art. 73",
+      "Art. 74",
+      "Art. 75"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 65",
+      "Art. 66",
+      "Art. 67",
+      "Art. 68",
+      "Art. 69",
+      "Art. 70  (stub)",
+      "Art. 71",
+      "Art. 71a a 71d  (stub)",
+      "Art. 72",
+      "Art. 73",
+      "Art. 74",
+      "Art. 75"
+     ]
+    }
+   },
+   "eid": "art_71",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1969/737_757_755/fr#art_71",
+   "finding": "inserted-article suffixes skip (Art. 28a → 28c, 5bis → 5quater): in the sequence '|art 71|let' the program read number position 1 followed by 4 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "1",
+   "item": 17,
+   "key": "|art 71|let",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "172.021",
+   "to": "4",
+   "xml_excerpt_fr": "<article art_71> ⟦Art. 71⟧ \n<paragraph art_71/para_1> ⟦1⟧  Chacun peut dénoncer en tout temps à l’autorité de surveillance les faits qui appellent dans l’intérêt public une intervention d’office contre une autorité.\n<paragraph art_71/para_2> ⟦2⟧  Le dénonciateur n’a aucun des droits reconnus à la partie."
+  },
+  {
+   "actid": "eli_cc_2015_298",
+   "class": "article_suffix_gap",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 58",
+      "Art. 59",
+      "Art. 60",
+      "Art. 61",
+      "Art. 62",
+      "Art. 63",
+      "Art. 64",
+      "Art. 64a und 64b  (stub)",
+      "Art. 64c  (stub)",
+      "Art. 64d  (stub)",
+      "Art. 64dbis  (stub)",
+      "Art. 64e und 64f  (stub)"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 58",
+      "Art. 59",
+      "Art. 60",
+      "Art. 61",
+      "Art. 62",
+      "Art. 63",
+      "Art. 64",
+      "Art. 64a et 64b  (stub)",
+      "Art. 64c  (stub)",
+      "Art. 64d  (stub)",
+      "Art. 64dbis  (stub)",
+      "Art. 64e et 64f  (stub)"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 58",
+      "Art. 59",
+      "Art. 60",
+      "Art. 61",
+      "Art. 62",
+      "Art. 63",
+      "Art. 64",
+      "Art. 64a e 64b  (stub)",
+      "Art. 64c  (stub)",
+      "Art. 64d  (stub)",
+      "Art. 64dbis  (stub)",
+      "Art. 64e e 64f  (stub)"
+     ]
+    }
+   },
+   "eid": "art_64",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2015/298/it#art_64",
+   "finding": "inserted-article suffixes skip (Art. 28a → 28c, 5bis → 5quater): in the sequence '|art 64|let' the program read number position 7 followed by 10 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "7",
+   "item": 18,
+   "key": "|art 64|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "818.101.1",
+   "to": "10",
+   "xml_excerpt_it": "<article art_64> ⟦Art. 64⟧ «Costi del trasporto e della distribuzione degli agenti terapeutici» \n<paragraph art_64/para_1> ⟦1⟧  La Confederazione si assume i costi della fornitura degli agenti terapeutici di cui all’articolo 60 ai Cantoni. \n<paragraph art_64/para_2> ⟦2⟧  I Cantoni si assumono i costi della distribuzione al loro interno."
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    }
+   },
+   "eid": "art_39",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1961/29_29_29/de#art_39",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 39|lat' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 19,
+   "key": "|art 39|lat",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.201",
+   "to": "2",
+   "xml_excerpt_de": "<article art_39> ⟦Art. 39⟧ [footnote: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).] «Intensivpflegezuschlag» \n<paragraph art_39/para_1> ⟦1⟧  Eine intensive Betreuung im Sinne von Artikel 42ter Absatz 3 IVG liegt bei Minderjährigen vor, wenn diese im Tagesdurchschnitt infolge Beeinträchtigung der Gesundheit zusätzliche Betreuung von mindestens vier Stunden benötigen.\n<paragraph art_39/para_2> ⟦2⟧  Anrechenbar als Betreuung ist der Mehrbedarf an Behandlungs- und Grundpflege im Vergleich zu nicht behinderten Minderjährigen gleichen Alters. Nicht anrechenbar ist der Zeitaufwand für ärztlich verordnete medizinische Massnahmen, welche durch medizinische Hilfspersonen vorgenommen werden, sowie für pädagogisch-therapeutische Massnahmen.\n<paragraph art_39/para_3> ⟦3⟧  Bedarf eine minderjährige Person infolge Beeinträchtigung der Gesundheit zusätzlich e …[cut]"
+  },
+  {
+   "actid": "eli_cc_1961_29_29_29",
+   "class": "article_suffix_start",
+   "designations_per_language": {
+    "de": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    },
+    "fr": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    },
+    "it": {
+     "articles_around": [
+      "Art. 35",
+      "Art. 35bis",
+      "Art. 35ter",
+      "Art. 36",
+      "Art. 37",
+      "Art. 38",
+      "Art. 39",
+      "Art. 39a",
+      "Art. 39b",
+      "Art. 39c",
+      "Art. 39d",
+      "Art. 39e"
+     ]
+    }
+   },
+   "eid": "art_39",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1961/29_29_29/fr#art_39",
+   "finding": "inserted-article suffixes do not start at a / bis: in the sequence '|art 39|lat' the program read number position 0 followed by 2 (0 = the start; letters a=1, b=2, ...; Latin suffixes bis=1, ter=2, ...)",
+   "from_or_value": "0",
+   "item": 20,
+   "key": "|art 39|lat",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "831.201",
+   "to": "2",
+   "xml_excerpt_fr": "<article art_39> ⟦Art. 39⟧ [footnote: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).] «Supplément pour soins intenses» \n<paragraph art_39/para_1> ⟦1⟧  Chez les mineurs, sont réputés soins intenses au sens de l’art. 42ter, al. 3, LAI, les soins qui nécessitent, en raison d’une atteinte à la santé, un surcroît d’aide d’au moins quatre heures en moyenne durant la journée.\n<paragraph art_39/para_2> ⟦2⟧  N’est pris en considération dans le cadre des soins intenses, que le surcroît de temps apporté au traitement et aux soins de base tel qu’il existe par rapport à un mineur du même âge et en bonne santé. N’est pas pris en considération le temps consacré aux mesures médicales ordonnées par un médecin et appliquées par du personnel paramédical ni le temps consacré aux mesures pédagogiques thérapeutiques.\n<paragraph art_39/para_3> ⟦3⟧  Lor …[cut]"
+  }
+ ]
+}

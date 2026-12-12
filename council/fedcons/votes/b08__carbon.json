@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b08",
+  "votes": [
+    {"item": 141, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 142, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 43, § 45, etc.) within Art. IV."},
+    {"item": 143, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 144, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 145, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 146, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 147, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 148, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 149, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 45 ff.) within Art. IV."},
+    {"item": 150, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 63, § 64, etc.) within Art. VI."},
+    {"item": 151, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 63, § 64, etc.) within Art. VI."},
+    {"item": 152, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 153, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 154, "vote": "legit", "why": "Paragraph numbering legitimately restarts under unmarked § sub-headings (§ 59 ff.) within Art. V."},
+    {"item": 155, "vote": "real", "why": "Published Italian XML mislabels the second item 'd.' instead of 'b.', jumping from 'a.' to 'd.'."},
+    {"item": 156, "vote": "real", "why": "Published Italian XML mislabels the fifth item 'd.' instead of 'e.', jumping from 'd.' to 'f.'."},
+    {"item": 157, "vote": "legit", "why": "Ticino Constitution uses the 21-letter Italian alphabet (omitting j and k) and preserves those labels in German."},
+    {"item": 158, "vote": "legit", "why": "Ticino Constitution uses the 21-letter Italian alphabet (omitting j and k) and preserves those labels in German."},
+    {"item": 159, "vote": "legit", "why": "Ticino Constitution uses the traditional 21-letter Italian alphabet where 'l)' directly follows 'i)' without j or k."},
+    {"item": 160, "vote": "legit", "why": "Ticino Constitution uses the traditional 21-letter Italian alphabet where 'l)' directly follows 'i)' without j or k."}
+  ]
+}

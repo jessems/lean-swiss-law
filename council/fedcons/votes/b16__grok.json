@@ -1,0 +1,107 @@
+{
+ "seat": "grok",
+ "model": "grok-4.7-build-fast",
+ "batch": "b16",
+ "votes": [
+  {
+   "item": 301,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 302,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 303,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 304,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 305,
+   "vote": "legit",
+   "why": "Paragraph numbers restart under the next §, an unmarked sub-heading."
+  },
+  {
+   "item": 306,
+   "vote": "legit",
+   "why": "Third-class text is unnumbered; paragraph 5 continues the article."
+  },
+  {
+   "item": 307,
+   "vote": "legit",
+   "why": "Third-class text is unnumbered; paragraph 5 continues the article."
+  },
+  {
+   "item": 308,
+   "vote": "legit",
+   "why": "Third-class text is unnumbered; paragraph 5 continues the article."
+  },
+  {
+   "item": 309,
+   "vote": "real",
+   "why": "Opening paragraph has no number; the next designation is 2."
+  },
+  {
+   "item": 310,
+   "vote": "artefact",
+   "why": "Paragraph 1 is present as inline '1' before paragraph 2."
+  },
+  {
+   "item": 311,
+   "vote": "real",
+   "why": "Opening paragraph has no number; the next designation is 2."
+  },
+  {
+   "item": 312,
+   "vote": "artefact",
+   "why": "Repealed stub '1.–2.' covers paragraphs 1 and 2."
+  },
+  {
+   "item": 313,
+   "vote": "artefact",
+   "why": "Inline '1' designates the opening paragraph, before paragraph 2."
+  },
+  {
+   "item": 314,
+   "vote": "artefact",
+   "why": "Inline '1' designates the opening paragraph, before paragraph 2."
+  },
+  {
+   "item": 315,
+   "vote": "artefact",
+   "why": "Inline '1' designates the opening paragraph, before paragraph 2."
+  },
+  {
+   "item": 316,
+   "vote": "real",
+   "why": "Unnumbered stub '...' is followed by paragraph 2; 1 is absent."
+  },
+  {
+   "item": 317,
+   "vote": "artefact",
+   "why": "Inline '1' designates the opening paragraph, before paragraph 2."
+  },
+  {
+   "item": 318,
+   "vote": "artefact",
+   "why": "Opening text begins with '1'; that paragraph is numbered."
+  },
+  {
+   "item": 319,
+   "vote": "artefact",
+   "why": "Inline '1' designates the opening paragraph, before paragraph 2."
+  },
+  {
+   "item": 320,
+   "vote": "artefact",
+   "why": "Inline '1' designates the opening paragraph, before paragraph 2."
+  }
+ ]
+}

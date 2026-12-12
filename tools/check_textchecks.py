@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Guard: the text-check results agree with the claims the kernel checked (no network, no cache).
+
+    python3 -I tools/check_textchecks.py
+
+Checks:
+  1. ChLaw/Dates/C/*.lean: theorem counts match results/cantons/dates/summary.json,
+     results/dates_federal/summary.json, and results/cantons/textchecks.json; every claimed
+     impossible date matches results/cantons/dates/findings.csv and results/dates_federal/findings.csv.
+  2. ChLaw/Refs/C/[A-Z][A-Z]_*.lean: theorem counts match results/cantons/textchecks.json;
+     every refReport claim (bad tuples + ok count) matches deduplicated resolved rows of
+     results/cantons/fedrefs/refs.csv.gz (status != 6 vs status == 6).
+  3. ChLaw/Refs/C/CR_*.lean and ChLaw/Refs/Cantons/*.lean: theorem counts match
+     results/cantons/textchecks.json; every linkReport claim (bad tuples + ok count) matches
+     deduplicated resolved rows of results/cantons/canrefs/refs.csv.gz (status != 3 vs status == 3).
+  4. Precision rule: no class in fedrefs or canrefs is marked published_as == "findings" below
+     90.0% precision or with population < 10.
+"""
+import csv
+import gzip
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+from leanlit import lex, parse_value  # noqa: E402
+
+DATE_TH = re.compile(r"^theorem (\S+)_ok : invalid D\.(\S+)\.\1 = (\[.*\]) := by decide \+kernel$")
+FED_TH = re.compile(r"^theorem (\S+)_ok : refReport Index\.ix D\.(\S+)\.\1 = (\(\[.*\], \d+\)) := by decide \+kernel$")
+CAN_TH = re.compile(r"^theorem (\S+)_ok : linkReport Cantons\.IX_(\w+)\.ix D\.(\S+)\.\1 = (\(\[.*\], \d+\)) := by decide \+kernel$")
+
+
+def parse_rhs(expr):
+    toks = list(lex(expr))
+    val, end = parse_value(toks)
+    if end != len(toks):
+        raise ValueError(f"trailing tokens in {expr[:80]!r}")
+    return val
+
+
+def tup(v, n):
+    if not (isinstance(v, tuple) and v[0] == "tuple" and len(v[1]) == n):
+        raise ValueError(f"expected {n}-tuple, got {v!r:.80}")
+    return v[1]
+
+
+def check_dates(tc, bad):
+    cant_th, fed_th = 0, 0
+    cant_claims, fed_claims = Counter(), Counter()
+    for p in sorted((ROOT / "ChLaw" / "Dates" / "C").glob("*.lean")):
+        stem = p.stem
+        is_fed = stem.startswith("Fed_")
+        if is_fed:
+            lang = stem.split("_")[1]
+        else:
+            ct, lang = stem.split("_", 1)
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if not line.startswith("theorem "):
+                continue
+            m = DATE_TH.match(line)
+            if not m:
+                bad.append(f"{p.name}: unexpected theorem line: {line[:100]}")
+                continue
+            if m.group(2) != stem:
+                bad.append(f"{p.name}: theorem references D.{m.group(2)} instead of D.{stem}")
+            items = parse_rhs(m.group(3))
+            if is_fed:
+                fed_th += 1
+            else:
+                cant_th += 1
+            for item in items:
+                where, _ctx, d, mo, y = tup(item, 5)
+                if is_fed:
+                    fed_claims[(lang, where, int(d), int(mo), int(y))] += 1
+                else:
+                    cant_claims[(ct, lang, where, int(d), int(mo), int(y))] += 1
+
+    ds = json.loads((ROOT / "results" / "cantons" / "dates" / "summary.json").read_text(encoding="utf-8"))
+    fds = json.loads((ROOT / "results" / "dates_federal" / "summary.json").read_text(encoding="utf-8"))
+    if cant_th != ds["theorems"]:
+        bad.append(f"dates cantonal theorems {cant_th} != summary {ds['theorems']}")
+    if fed_th != fds["theorems"]:
+        bad.append(f"dates federal theorems {fed_th} != summary {fds['theorems']}")
+    if cant_th + fed_th != tc["lean"]["dates"]:
+        bad.append(f"dates total theorems {cant_th + fed_th} != textchecks.json {tc['lean']['dates']}")
+
+    cant_csv = Counter()
+    for r in csv.DictReader(open(ROOT / "results" / "cantons" / "dates" / "findings.csv", encoding="utf-8")):
+        cant_csv[(r["canton"], r["lang"], r["where"], int(r["day"]), int(r["month"]), int(r["year"]))] += 1
+    if cant_claims != cant_csv:
+        bad.append(f"dates cantonal claims {cant_claims} != findings.csv {cant_csv}")
+
+    fed_csv = Counter()
+    for r in csv.DictReader(open(ROOT / "results" / "dates_federal" / "findings.csv", encoding="utf-8")):
+        fed_csv[(r["lang"], r["where"], int(r["day"]), int(r["month"]), int(r["year"]))] += 1
+    if fed_claims != fed_csv:
+        bad.append(f"dates federal claims {fed_claims} != findings.csv {fed_csv}")
+    return cant_th + fed_th, sum(cant_claims.values()), sum(fed_claims.values())
+
+
+def check_fedrefs(tc, bad):
+    n_th = 0
+    ok_total = 0
+    claims = Counter()
+    for p in sorted((ROOT / "ChLaw" / "Refs" / "C").glob("[A-Z][A-Z]_[a-z][a-z].lean")):
+        ct, lang = p.stem.split("_", 1)
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if not line.startswith("theorem "):
+                continue
+            n_th += 1
+            if "_keys :" in line:
+                continue
+            m = FED_TH.match(line)
+            if not m:
+                bad.append(f"{p.name}: unexpected theorem line: {line[:100]}")
+                continue
+            items, ok_n = tup(parse_rhs(m.group(3)), 2)
+            ok_total += int(ok_n)
+            for item in items:
+                st, site, tid, eid = tup(item, 4)
+                claims[(ct, lang, int(st), site, tid, eid)] += 1
+
+    if n_th != tc["lean"]["fedrefs"]:
+        bad.append(f"fedrefs theorems {n_th} != textchecks.json {tc['lean']['fedrefs']}")
+
+    csv_claims = Counter()
+    csv_ok = 0
+    seen = set()
+    with gzip.open(ROOT / "results" / "cantons" / "fedrefs" / "refs.csv.gz", "rt", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["status"] == "":
+                continue
+            k = (r["canton"], r["lang"], r["number"], r["where"], r["target_id"], r["target_eid"])
+            if k in seen:
+                continue
+            seen.add(k)
+            st = int(r["status"])
+            if st == 6:
+                csv_ok += 1
+            else:
+                csv_claims[(r["canton"], r["lang"], st, r["where"], r["target_id"], r["target_eid"])] += 1
+
+    if ok_total != csv_ok:
+        bad.append(f"fedrefs ok count {ok_total} != dedup CSV {csv_ok}")
+    if claims != csv_claims:
+        bad.append(f"fedrefs bad claims {sum(claims.values())} != dedup CSV {sum(csv_claims.values())}; "
+                   f"only_lean={list((claims - csv_claims).items())[:2]}, only_csv={list((csv_claims - claims).items())[:2]}")
+    return n_th, sum(claims.values()), ok_total
+
+
+def check_canrefs(tc, bad):
+    n_th = 0
+    ok_total = 0
+    claims = Counter()
+    for p in sorted((ROOT / "ChLaw" / "Refs" / "Cantons").glob("*.lean")):
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if line.startswith("theorem "):
+                n_th += 1
+    for p in sorted((ROOT / "ChLaw" / "Refs" / "C").glob("CR_*.lean")):
+        _, ct, lang = p.stem.split("_", 2)
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if not line.startswith("theorem "):
+                continue
+            n_th += 1
+            if "_keys :" in line:
+                continue
+            m = CAN_TH.match(line)
+            if not m:
+                bad.append(f"{p.name}: unexpected theorem line: {line[:100]}")
+                continue
+            if m.group(2) != ct or m.group(3) != p.stem:
+                bad.append(f"{p.name}: theorem mismatch IX_{m.group(2)} / D.{m.group(3)}")
+            items, ok_n = tup(parse_rhs(m.group(4)), 2)
+            ok_total += int(ok_n)
+            for item in items:
+                st, site, tgt = tup(item, 3)
+                claims[(ct, lang, int(st), site, tgt)] += 1
+
+    if n_th != tc["lean"]["canrefs"]:
+        bad.append(f"canrefs theorems {n_th} != textchecks.json {tc['lean']['canrefs']}")
+
+    csv_claims = Counter()
+    csv_ok = 0
+    seen = set()
+    with gzip.open(ROOT / "results" / "cantons" / "canrefs" / "refs.csv.gz", "rt", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["status"] == "":
+                continue
+            k = (r["canton"], r["lang"], r["number"], r["where"], r["target"])
+            if k in seen:
+                continue
+            seen.add(k)
+            st = int(r["status"])
+            if st == 3:
+                csv_ok += 1
+            else:
+                csv_claims[(r["canton"], r["lang"], st, r["where"], r["target"])] += 1
+
+    if ok_total != csv_ok:
+        bad.append(f"canrefs ok count {ok_total} != dedup CSV {csv_ok}")
+    if claims != csv_claims:
+        bad.append(f"canrefs bad claims {sum(claims.values())} != dedup CSV {sum(csv_claims.values())}; "
+                   f"only_lean={list((claims - csv_claims).items())[:2]}, only_csv={list((csv_claims - claims).items())[:2]}")
+    return n_th, sum(claims.values()), ok_total
+
+
+def check_precision(tc, bad):
+    thresh = tc.get("threshold", 90.0)
+    for chk in ("fedrefs", "canrefs"):
+        for c in tc[chk]["classes"]:
+            if c["published_as"] == "findings":
+                if c["precision"] is None or c["precision"] < thresh or c["population"] < 10:
+                    bad.append(f"{chk} {c['class']}/{c['lang']} published as findings at precision={c['precision']}, n={c['population']}")
+
+
+def main():
+    tc = json.loads((ROOT / "results" / "cantons" / "textchecks.json").read_text(encoding="utf-8"))
+    bad = []
+    d_th, d_cant, d_fed = check_dates(tc, bad)
+    f_th, f_bad, f_ok = check_fedrefs(tc, bad)
+    c_th, c_bad, c_ok = check_canrefs(tc, bad)
+    check_precision(tc, bad)
+    if bad:
+        print("\n".join(bad[:30]))
+        sys.exit(f"check_textchecks: {len(bad)} problem(s)")
+    print(f"ok: dates {d_th:,} theorems ({d_cant} cantonal, {d_fed} federal impossible); "
+          f"fedrefs {f_th:,} theorems ({f_bad:,} non-ok, {f_ok:,} ok); "
+          f"canrefs {c_th:,} theorems ({c_bad:,} non-ok, {c_ok:,} ok); "
+          f"all claims agree with CSVs and textchecks.json")
+
+
+if __name__ == "__main__":
+    main()

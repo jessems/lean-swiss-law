@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b08",
+ "votes": [
+  {
+   "item": 141,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 142,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 143,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 144,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 145,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 146,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 147,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 148,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 149,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 150,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 151,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 152,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 153,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 154,
+   "vote": "legit",
+   "why": "Paragraphs restart under § sub-headings not marked as separate elements."
+  },
+  {
+   "item": 155,
+   "vote": "real",
+   "why": "Published labels run a, d, c, d: d repeated, b missing."
+  },
+  {
+   "item": 156,
+   "vote": "real",
+   "why": "Published labels a, b, c, d, d, f: second d should be e."
+  },
+  {
+   "item": 157,
+   "vote": "real",
+   "why": "German list goes i) then l); k) skipped in published markup."
+  },
+  {
+   "item": 158,
+   "vote": "real",
+   "why": "German list goes i) then l); k) skipped in published markup."
+  },
+  {
+   "item": 159,
+   "vote": "legit",
+   "why": "Italian alphabet has no j/k: i) then l) is consecutive."
+  },
+  {
+   "item": 160,
+   "vote": "legit",
+   "why": "Italian alphabet has no j/k: i) then l) is consecutive."
+  }
+ ]
+}

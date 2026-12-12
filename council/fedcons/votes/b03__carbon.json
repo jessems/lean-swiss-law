@@ -1,0 +1,27 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b03",
+  "votes": [
+    {"item": 41, "vote": "real", "why": "Two <paragraph> elements inside art_28 share the identical eId 'art_28/para_2'."},
+    {"item": 42, "vote": "real", "why": "Two distinct <item> elements carry the identical eId 'art_112/para_2/lbl_a' in German XML."},
+    {"item": 43, "vote": "real", "why": "Two distinct <item> elements carry the identical eId 'art_112/para_2/lbl_b' in German XML."},
+    {"item": 44, "vote": "real", "why": "Both Sezione 4 and Sezione 5 carry the identical eId 'sec_5' in Italian XML."},
+    {"item": 45, "vote": "real", "why": "Two distinct <item> elements carry the identical eId 'art_4/para_1/lbl_a' in French XML."},
+    {"item": 46, "vote": "real", "why": "Two distinct <item> elements carry the identical eId 'art_4/para_1/lbl_c' in French XML."},
+    {"item": 47, "vote": "real", "why": "Art. 72g and stub Art. 72gsepties–72gundecies both carry the identical eId 'art_72_g'."},
+    {"item": 48, "vote": "real", "why": "Two distinct <item> elements carry the identical eId 'art_7/para_3/lbl_a' in German XML."},
+    {"item": 49, "vote": "real", "why": "Two distinct <item> elements carry the identical eId 'art_7/para_3/lbl_b' in German XML."},
+    {"item": 50, "vote": "real", "why": "Levels 'I. Competenza' and 'II. Procedura' both carry eId 'chap_VI_a/lvl_I' in Italian XML."},
+    {"item": 51, "vote": "real", "why": "Two <level> elements share the identical eId 'chap_8/lvl_II/lvl_2' in French XML."},
+    {"item": 52, "vote": "real", "why": "Multiple <level> elements share the identical eId 'chap_8/lvl_VI/lvl_1' in French XML."},
+    {"item": 53, "vote": "real", "why": "Multiple <level> elements share the identical eId 'chap_8/lvl_VII/lvl_1' in Italian XML."},
+    {"item": 54, "vote": "real", "why": "Multiple <level> elements share the identical eId 'chap_8/lvl_VII/lvl_2' in Italian XML."},
+    {"item": 55, "vote": "real", "why": "Multiple <level> elements share the identical eId 'chap_8/lvl_VII/lvl_2' in Italian XML."},
+    {"item": 56, "vote": "real", "why": "Two <level> elements share the identical eId 'chap_8/lvl_VII/lvl_3' in Italian XML."},
+    {"item": 57, "vote": "real", "why": "Multiple <paragraph> elements in art_III share the identical eId 'art_III/para_1'."},
+    {"item": 58, "vote": "real", "why": "Multiple <paragraph> elements in art_III share the identical eId 'art_III/para_2'."},
+    {"item": 59, "vote": "real", "why": "Multiple <paragraph> elements in art_IV share the identical eId 'art_IV/para_1'."},
+    {"item": 60, "vote": "real", "why": "Multiple <paragraph> elements in art_IV share the identical eId 'art_IV/para_2'."}
+  ]
+}

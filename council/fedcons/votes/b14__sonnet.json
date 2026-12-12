@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b14",
+ "votes": [
+  {
+   "item": 261,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 262,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 263,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 264,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 265,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 266,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 267,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 268,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 269,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 270,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under each § provision embedded in the article."
+  },
+  {
+   "item": 271,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 272,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 273,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 274,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 275,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 276,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 277,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 278,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 279,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  },
+  {
+   "item": 280,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § headings of the reproduced regulation."
+  }
+ ]
+}

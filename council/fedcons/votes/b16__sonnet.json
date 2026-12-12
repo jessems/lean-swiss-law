@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b16",
+ "votes": [
+  {
+   "item": 301,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 302,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 303,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 304,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 305,
+   "vote": "legit",
+   "why": "Paragraphs restart at 1 under unmarked § provisions of the reproduced regulation."
+  },
+  {
+   "item": 306,
+   "vote": "artefact",
+   "why": "Article-wide paragraph 5 follows the class paragraphs; the program split the sequence at the subdivision."
+  },
+  {
+   "item": 307,
+   "vote": "artefact",
+   "why": "Article-wide paragraph 5 follows the class paragraphs; the program split the sequence at the subdivision."
+  },
+  {
+   "item": 308,
+   "vote": "artefact",
+   "why": "Article-wide paragraph 5 follows the class paragraphs; the program split the sequence at the subdivision."
+  },
+  {
+   "item": 309,
+   "vote": "real",
+   "why": "French paragraph 1 has no number and no \"1\" in text; sequence starts at 2."
+  },
+  {
+   "item": 310,
+   "vote": "artefact",
+   "why": "The \"1\" is present as text inside a [tab] item; only the num element is missing."
+  },
+  {
+   "item": 311,
+   "vote": "real",
+   "why": "Italian first paragraph carries no designation at all; the sequence starts at 2."
+  },
+  {
+   "item": 312,
+   "vote": "artefact",
+   "why": "Stub \"1.–2.\" covers paragraphs 1 and 2; sequence continues at 3."
+  },
+  {
+   "item": 313,
+   "vote": "artefact",
+   "why": "The \"1\" appears as text in the [tab] item of the first paragraph."
+  },
+  {
+   "item": 314,
+   "vote": "artefact",
+   "why": "The \"1\" appears as text in the [tab] item of the first paragraph."
+  },
+  {
+   "item": 315,
+   "vote": "artefact",
+   "why": "The \"1\" appears as text in the [tab] item of the first paragraph."
+  },
+  {
+   "item": 316,
+   "vote": "legit",
+   "why": "Quoted amendment text of another act: ellipsis stub then paragraph 2, numbering of the quoted article."
+  },
+  {
+   "item": 317,
+   "vote": "artefact",
+   "why": "The \"1\" appears as text in the [tab] item of the first paragraph."
+  },
+  {
+   "item": 318,
+   "vote": "artefact",
+   "why": "The \"1\" is present at the start of the unnumbered paragraph's text."
+  },
+  {
+   "item": 319,
+   "vote": "artefact",
+   "why": "The \"1\" appears as text in the [tab] item of the first paragraph."
+  },
+  {
+   "item": 320,
+   "vote": "artefact",
+   "why": "The \"1\" appears as text in the [tab] item of the first paragraph."
+  }
+ ]
+}

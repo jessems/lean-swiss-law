@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b04",
+ "votes": [
+  {
+   "item": 61,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_3 in the markup."
+  },
+  {
+   "item": 62,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_3 in the markup."
+  },
+  {
+   "item": 63,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_3 in the markup."
+  },
+  {
+   "item": 64,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_4 in the markup."
+  },
+  {
+   "item": 65,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_5 in the markup."
+  },
+  {
+   "item": 66,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_5 in the markup."
+  },
+  {
+   "item": 67,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_8 in the markup."
+  },
+  {
+   "item": 68,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_V/para_3 in the markup."
+  },
+  {
+   "item": 69,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_VI/para_4 in the markup."
+  },
+  {
+   "item": 70,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_III/para_1 in the markup."
+  },
+  {
+   "item": 71,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_III/para_2 in the markup."
+  },
+  {
+   "item": 72,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_1 in the markup."
+  },
+  {
+   "item": 73,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_1 in the markup."
+  },
+  {
+   "item": 74,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_2 in the markup."
+  },
+  {
+   "item": 75,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_2 in the markup."
+  },
+  {
+   "item": 76,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_3 in the markup."
+  },
+  {
+   "item": 77,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_4 in the markup."
+  },
+  {
+   "item": 78,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_IV/para_6 in the markup."
+  },
+  {
+   "item": 79,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_V/para_1 in the markup."
+  },
+  {
+   "item": 80,
+   "vote": "real",
+   "why": "Several different paragraphs share eId art_V/para_2 in the markup."
+  }
+ ]
+}

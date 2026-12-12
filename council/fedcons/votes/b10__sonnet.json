@@ -1,0 +1,107 @@
+{
+ "seat": "sonnet",
+ "model": "claude-sonnet-5-5",
+ "batch": "b10",
+ "votes": [
+  {
+   "item": 181,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (5–8, 9–11…); sub-list start intended."
+  },
+  {
+   "item": 182,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (5–8, 9–11…); sub-list start intended."
+  },
+  {
+   "item": 183,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (5–8, 9–11…); sub-list start intended."
+  },
+  {
+   "item": 184,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (5–8, 9–11…); sub-list start intended."
+  },
+  {
+   "item": 185,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (5–8, 9–11…); sub-list start intended."
+  },
+  {
+   "item": 186,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (5–8, 9–11…); sub-list start intended."
+  },
+  {
+   "item": 187,
+   "vote": "legit",
+   "why": "Numbering continues across lettered groups (5–8, 9–11…); sub-list start intended."
+  },
+  {
+   "item": 188,
+   "vote": "real",
+   "why": "Item b. is nested under item a.; its container starts at b."
+  },
+  {
+   "item": 189,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 3 und 4' covers 3 and 4; no skip."
+  },
+  {
+   "item": 190,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 3 und 4' covers 3 and 4; no skip."
+  },
+  {
+   "item": 191,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 3 und 4' covers 3 and 4; no skip."
+  },
+  {
+   "item": 192,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 2 und 3' covers 2 and 3; no skip."
+  },
+  {
+   "item": 193,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 1 und 2' covers 1 and 2; no skip."
+  },
+  {
+   "item": 194,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 2 und 3' covers 2 and 3; no skip."
+  },
+  {
+   "item": 195,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 1 und 2' covers 1 and 2; no skip."
+  },
+  {
+   "item": 196,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 1 und 2' covers 1 and 2; no skip."
+  },
+  {
+   "item": 197,
+   "vote": "real",
+   "why": "Italian article has paragraphs 1,2,3,5; no paragraph 4 though de/fr have it."
+  },
+  {
+   "item": 198,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 1 und 2' covers 1 and 2; no skip."
+  },
+  {
+   "item": 199,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 3 und 4' covers 3 and 4; no skip."
+  },
+  {
+   "item": 200,
+   "vote": "artefact",
+   "why": "Stub 'Abs. 3 und 4' covers 3 and 4; no skip."
+  }
+ ]
+}

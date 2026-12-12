@@ -1,0 +1,918 @@
+{
+ "batch": "b05",
+ "items": [
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_V/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_V_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_V/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 81,
+   "key": "art_V",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_V/para_2> ⟦2.⟧ Les wagons munis de traverses pivotantes peuvent être réunis:par l’attelage à vis,par une flèche en fer ou en bois solidement armée de fer,par un wagon de raccord intermédiaire relié aux deux wagons porteurs par les attelages à vis ou par des flèches,par le chargement lui-même, lorsque celui-ci est de nature à pouvoir transmettre les chocs et les efforts de traction.\n---\n<paragraph art_V/para_2> ⟦2.⟧ On peut mettre des chargements accessoires sur les wagons intermédiaires et les wagons de sûreté.Dans ce cas, les espaces minima fixés par le numéro 1 doivent être observés, entre le chargement principal et les autres objets.Les extrémités du chargement doivent se trouver à 350 mm au moins des parois de bout des wagons de sûreté ou des autres objets chargés sur ces derniers.Ces objets doivent être fixés de manière à ne pouvoir se déplacer.\n---\n<paragraph art_V/para_2> ⟦2.⟧ Le chargement doit être arrimé sur les traverses pivotantes, de façon qu’il ne puisse se produire aucun soulèvement et que les efforts de traction et les chocs soient intégralement transmis.Pour le chargement des pièces métalliques, il faut placer, entre le chargement et la traverse pivotante, du bois tendre, sur la largeur de la traverse.§ 62"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_V/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_V_para_3",
+   "finding": "the same eId on two elements in the same context: eId 'art_V/para_3' is used by more than one element",
+   "from_or_value": "para_3",
+   "item": 82,
+   "key": "art_V",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_V/para_3> ⟦3.⟧ Le chargement disposé sur les traverses pivotantes de deux wagons doit dépasser ces traverses d’au moins 300 mm lorsque les wagons sont réunis par les attelages et d’au moins 1000 mm, lorsque le chargement seul les réunit. (Pour les dérogations, voir § 61, no 1.)§ 60\n---\n<paragraph art_V/para_3> ⟦3.⟧ On ne doit employer qu’un seul wagon intermédiaire."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 3
+    },
+    "fr": {
+     "elements_with_this_eid": 3
+    },
+    "it": {
+     "elements_with_this_eid": 3
+    }
+   },
+   "eid": "art_VI/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_VI_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_VI/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 83,
+   "key": "art_VI",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_VI/para_1> ⟦1.⟧ On ne doit transporter dans les véhicules avec parois ou plancher à claire-voie que des marchandises qui ne puissent être enlevées ni échangées, en totalité ou en partie, à travers les claires-voies ménagées dans les parois ou le plancher.Les liquides ou les marchandises en grains et de consistance farineuse ne peuvent pas être transportés dans ces véhicules, même s’ils se trouvent dans des récipients ou dans des sacs.\n---\n<paragraph art_VI/para_1> ⟦1.⟧ Les parois latérales, le plancher, le toit et toutes les parties du compartiment destiné aux marchandises ou aux bagages, doivent être fixés de façon qu’il soit impossible de l’extérieur de les détacher et de les remettre en place sans effraction et sans qu’il en reste des traces visibles.L’espace vide entre les portes roulantes fermées et les parties fixes des wagons couverts ne devra pas dépasser le maximum de 20 mm.\n---\n<paragraph art_VI/para_1> ⟦1.⟧ Pour l’attache des bâches, les wagons doivent être munis d’anneaux fermés et soudés. Les pitons porte-anneaux doivent être espacés de 1150 mm au maximum et être fixés sur le wagon de manière à ne pouvoir être enlevés de l’extérieur, sans effraction et sans qu’il en reste des traces visibles. Les anneaux doivent être disposés de telle sorte que la corde de fermeture empêche, lorsque la bâche est posée, d’ouvrir les portes ou d’enlever les parois mobiles."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 3
+    },
+    "fr": {
+     "elements_with_this_eid": 3
+    },
+    "it": {
+     "elements_with_this_eid": 3
+    }
+   },
+   "eid": "art_VI/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_VI_para_3",
+   "finding": "the same eId on two elements in the same context: eId 'art_VI/para_3' is used by more than one element",
+   "from_or_value": "para_3",
+   "item": 84,
+   "key": "art_VI",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_VI/para_3> ⟦3.⟧ Il ne doit se trouver, dans les véhicules et les compartiments de véhicules, aucun espace caché ou difficile à découvrir, pouvant contenir des marchandises ou des bagages.\n---\n<paragraph art_VI/para_3> ⟦3.⟧ Les portes roulantes doivent être construites de façon qu’il soit impossible, lorsqu’elles sont fermées, de les soulever ou de les enlever hors du rail sans qu’il en reste des traces visibles, ou doivent être munies de dispositifs de sûreté assurant cette condition.Ces dispositifs de sûreté peuvent être constitués, par exemple, par un crochet qui, lorsque la porte est fermée, se trouve engagé dans un piton rivé sur le rail, par un prolongement de la ferrure du cadre de la porte jusque sous la tête du rail ou sous le rail lui-même, ou par une cornière ou un étrier rivé sur le rail. Par exception, on peut admettre un dispositif de sûreté qui permette l’emploi de cadenas, de plombs ou d’autres appareils de fermeture de douane équivalents, pour empêcher le soulèv …[cut]\n---\n<paragraph art_VI/para_3> ⟦3.⟧ Les cordes de fermeture doivent être d’une seule pièce et pourvues aux deux extrémités de pointes métalliques; en arrière de ces pointes, il doit être réservé des œillets permettant, une fois les extrémités de la corde nouées, d’en effectuer la fermeture douanière."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 8
+    },
+    "fr": {
+     "elements_with_this_eid": 8
+    },
+    "it": {
+     "elements_with_this_eid": 8
+    }
+   },
+   "eid": "art_IV/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_IV_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 85,
+   "key": "art_IV",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_IV/para_2> ⟦2.⟧ I veicoli con boccole a lubrificazione periodica costruite in modo da permettere il rifornimento del lubrificante, devono essere trattati come veicoli a lubrificazione ordinaria se il periodo di lubrificazione scade durante la loro permanenza su altre ferrovie.§ 44I veicoli rinviati vuoti devono essere accettati dall’amministrazione proprietaria, qualunque sia il loro stato di manutenzione.B. Difetti autorizzanti il rifiuto§ 45 Sale montate\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Ruota il cui mozzo presenta crettature.\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Boccola avente alette che non fanno presa in tutte le posizioni della boccola con la superficie di guida del parasale."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_IV/para_7",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_IV_para_7",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_7' is used by more than one element",
+   "from_or_value": "para_7",
+   "item": 86,
+   "key": "art_IV",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_IV/para_7> ⟦7.⟧ Ruota il cui bordino ha meno di 20 mm di grossezza, misurata a 10 mm dal circolo di rotolamento (vedasi § 40).Questa prescrizione non si applica alle sale intermedie dei veicoli non a carrelli ed alle sale intermedie dei carrelli.Ruota con bordino tagliente, ossia consumato in modo da presentare uno spigolo vivo.\n---\n<paragraph art_IV/para_7> ⟦7.⟧ Distanza inferiore a 10 mm fra la staffa d’una molla di sospensione e le parti della cassa o del longherone che possono venire a contatto di essa.Tracce recenti di contatti fra la staffa della molla e la cassa od il longherone.Le tracce vecchie di contatti sulla staffa della molla, o fra la molla e le staffe laterali di sicurezza, non costituiscono motivo di rifiuto."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_V/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/it#art_V_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_V/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 87,
+   "key": "art_V",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_V/para_1> ⟦1.⟧ Per il carico degli oggetti di grande lunghezza che non possono trovar posto su un solo carro, si devono impiegare di regola due carri con bilico; in tal caso, il carico deve appoggiare soltanto sui bilici.Possono ammettersi altre modalità per il carico di oggetti molto lunghi (come ad esempio: carico su più carri senza bilico), in seguito ad accordi fra le Amministrazioni ferroviarie interessate nel trasporto.\n---\n<paragraph art_V/para_1> ⟦1.⟧ Quando si fa uso di carri con bilico o di carri-scudo o di carro intermedio, il carico deve trovarsi:ad una distanza verticale di almeno 100 mm dal piano del pavimento di detti carri,a distanze orizzontali dalle pareti laterali dei detti carri almeno eguali ai valori indicati nell’allegato J, quando queste pareti non rimangano almeno 100 mm al disotto del carico.\n---\n<paragraph art_V/para_1> ⟦1.⟧ Quando i carri sono congiunti per mezzo del carico, i perni dei bilici devono essere assicurati contro il pericolo di fuoriuscita.Nel caso di trasporto di legnami, se i carri sono congiunti soltanto per mezzo del carico, ciascun bilico deve essere provvisto di punte aguzze sulla faccia superiore; inoltre, il peso gravante su ciascun bilico deve essere di almeno 7500 kg.Nel caso di trasporto di parti metalliche da costruzione, se i carri sono congiunti soltanto per mezzo del carico, questo deve essere fissato solidamente ai bilici per mezzo di piastre, chiavarde o simili; l’amarraggio del carico fatto soltanto con funi o catene non è sufficiente.Nel trasporto di queste parti metalliche, non è necessario che il carico oltrepassi i bilici delle quantità stabilite …[cut]"
+  },
+  {
+   "actid": "eli_cc_1977_2027_2027_2027",
+   "class": "dup_label",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_45_a/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_45_a/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item d."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_45_a/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f."
+      ]
+     ]
+    }
+   },
+   "eid": "art_45_a/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1977/2027_2027_2027/fr#art_45_a_para_2",
+   "finding": "the same list label twice in one list: designation 'd' occurs more than once in the group 'art_45_a/para_2|let'",
+   "from_or_value": "d",
+   "item": 88,
+   "key": "art_45_a/para_2|let",
+   "lang": "fr",
+   "same_finding_in_languages": "fr",
+   "sr": "232.141",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_45_a/para_2> ⟦2⟧  Par source au sens de l’al. 1 on entend notamment:\n<item art_45_a/para_2/lbl_a> ⟦a.⟧ le pays fournisseur des ressources génétiques au sens des art. 2 et 15 de la Convention du 5 juin 1992 sur la diversité biologique [footnote: RS 0.451.43] ;\n<item art_45_a/para_2/lbl_b> ⟦b.⟧ le système multilatéral au sens de l’art. 10, al. 2, du Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l’alimentation et l’agriculture [footnote: RS 0.910.6] ;\n<item art_45_a/para_2/lbl_c> ⟦c.⟧ les communautés autochtones et locales au sens de l’art. 8, let. j, de la Convention du 5 juin 1992 sur la diversité biologique;\n<item art_45_a/para_2/lbl_d> ⟦d.⟧ le pays d’origine des ressources génétiques au sens de l’art. 2 de la Convention du 5 juin 1992 sur la diversité biologique;\n<item art_45_a/para_2/lbl_e> ⟦e.⟧ les sources ex situ telles que les jardins botaniques ou les banques de gènes;\n<item art_45_a/para_2/lbl_d> ⟦d.⟧ la littérature scientifique."
+  },
+  {
+   "actid": "eli_cc_1992_2538_2538_2538",
+   "class": "dup_label",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_16/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_16/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_16/para_1": [
+      [
+       "item a.",
+       "item d.",
+       "item c.",
+       "item d."
+      ]
+     ]
+    }
+   },
+   "eid": "art_16/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1992/2538_2538_2538/it#art_16_para_1",
+   "finding": "the same list label twice in one list: designation 'd' occurs more than once in the group 'art_16/para_1|let'",
+   "from_or_value": "d",
+   "item": 89,
+   "key": "art_16/para_1|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "921.01",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_16/para_1> ⟦1⟧  L’UFAM elabora i dati di base di interesse nazionale per la protezione dalle catastrofi naturali. A tale scopo: \n<item art_16/para_1/lbl_a> ⟦a.⟧ rileva i dati riguardanti la protezione dalle catastrofi naturali;\n<item art_16/para_1/lbl_d> ⟦d.⟧ tiene un inventario delle misure cofinanziate dalla Confederazione;\n<item art_16/para_1/lbl_c> ⟦c.⟧ analizza gli eventi;\n<item art_16/para_1/lbl_d> ⟦d.⟧ allestisce panoramiche."
+  },
+  {
+   "actid": "eli_cc_1994_1199_1199_1199",
+   "class": "dup_label",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_56/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_56/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_56/para_2": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item d.",
+       "item f.",
+       "item g."
+      ]
+     ]
+    }
+   },
+   "eid": "art_56/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1994/1199_1199_1199/it#art_56_para_2",
+   "finding": "the same list label twice in one list: designation 'd' occurs more than once in the group 'art_56/para_2|let'",
+   "from_or_value": "d",
+   "item": 90,
+   "key": "art_56/para_2|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "734.2",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_56/para_2> ⟦2⟧  Se le condizioni del capoverso 1 non possono essere soddisfatte, il pericolo può essere ridotto, tra l’altro, mediante le seguenti misure:\n<item art_56/para_2/lbl_a> ⟦a.⟧ distribuzione del gradiente di tensione mediante la disposizione dell’impianto di terra;\n<item art_56/para_2/lbl_b> ⟦b.⟧ costituzione di posti isolati oppure isolamento di parti conduttrici con le quali si può entrare in contatto;\n<item art_56/para_2/lbl_c> ⟦c.⟧ barriere;\n<item art_56/para_2/lbl_d> ⟦d.⟧ disinserimento rapido;\n<item art_56/para_2/lbl_d> ⟦d.⟧ impiego di isolatori a spinotto prolungato o di isolatori sui quali è riconoscibile con sicurezza un difetto prodottosi in esercizio;\n<item art_56/para_2/lbl_f> ⟦f.⟧ inserimento di giunti isolanti;\n<item art_56/para_2/lbl_g> ⟦g.⟧ separazione galvanica."
+  },
+  {
+   "actid": "eli_cc_1995_3853_3853_3853",
+   "class": "dup_label",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_10/para_1": [
+      [
+       "item a.",
+       "item abis.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_10/para_1": [
+      [
+       "item a.",
+       "item abis.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_10/para_1": [
+      [
+       "item a.",
+       "item a.",
+       "item abis.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g."
+      ]
+     ]
+    }
+   },
+   "eid": "art_10/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1995/3853_3853_3853/it#art_10_para_1",
+   "finding": "the same list label twice in one list: designation 'a' occurs more than once in the group 'art_10/para_1|let'",
+   "from_or_value": "a",
+   "item": 91,
+   "key": "art_10/para_1|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "414.131.7",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_10/para_1> ⟦1⟧  Devono essere corrisposte tasse amministrative per:\n<item art_10/para_1/lbl_a> ⟦a.⟧ l’iscrizione a un PF quale studente o dottorando;\n<item art_10/para_1/lbl_a> ⟦a.⟧ [footnote: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’8 dic. 2016, in vigore dal 15 feb. 2017 (RU 2017 479).] l’iscrizione a un PF come studente o dottorando o come candidato all’esame di ammissione;\n<item art_10/para_1/lbl_abis> ⟦abis.⟧ [footnote: Introdotta dalla cifra I dell’O del Consiglio dei PF dell’8 dic. 2016, in vigore dal 15 feb. 2017 (RU 2017 479).] la partecipazione al test di idoneità agli studi di bachelor in medicina umana;\n<item art_10/para_1/lbl_b> ⟦b.⟧ gli esami di ammissione di studenti o dottorandi;\n<item art_10/para_1/lbl_c> ⟦c.⟧ il cambiamento del ciclo di studi;\n<item art_10/para_1/lbl_d> ⟦d.⟧ l’inosservanza di un termine prescritto;\n<item art_10/para_1/lbl_e> ⟦e.⟧ la riammissione dopo un’exmatricolazione;\n<item art_10/para_1/lbl_f> ⟦f.⟧ il contributo al Fondo borse di studio;\n<item art_10/para_1/lbl_g> ⟦g.⟧ il disbrigo delle domande di riesame di una decisione."
+  },
+  {
+   "actid": "eli_cc_2004_626",
+   "class": "dup_label",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_14/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item ebis.",
+       "item f."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_14/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item ebis.",
+       "item f."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_14/para": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item e.",
+       "item ebis.",
+       "item f."
+      ]
+     ]
+    }
+   },
+   "eid": "art_14/para",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2004/626/it#art_14_para",
+   "finding": "the same list label twice in one list: designation 'e' occurs more than once in the group 'art_14/para|let'",
+   "from_or_value": "e",
+   "item": 92,
+   "key": "art_14/para|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "955.23",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_14/para>L’Ufficio di comunicazione utilizza il sistema d’informazione per: [footnote: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).] \n<item art_14/para/lbl_a> ⟦a.⟧ adempiere i suoi compiti legali d’informazione e di accertamento;\n<item art_14/para/lbl_b> ⟦b.⟧ [footnote: Nuovo testo giusta l’all. 2 cifra II n. 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).] procedere ad accertamenti in casi di riciclaggio di denaro, di suoi reati preliminari, di criminalità organizzata e di finanziamento del terrorismo;\n<item art_14/para/lbl_c> ⟦c.⟧ [footnote: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] collaborare con le autorità penali federali e cantonali;\n<item art_14/para/lbl_d> ⟦d.⟧ [footnote: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] collaborare con le autorità straniere di cui all’articolo 13;\n<item art_14/para/lbl_e> ⟦e.⟧ [footnote: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] collaborare con la FINMA, la CFCG, l’Autorità intercantonale, l’Ufficio centrale nonché gli organismi di vigilanza e gli organismi di autodisciplina;\n<item art_14/para/lbl_e> ⟦e.⟧ [footnote: Nuovo testo giusta l’all. n. 7 dell’O del 12 giu. 2026 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (…] collaborare con la FINMA, la CFCG, l’Autorità intercantonale, l’Ufficio centrale, l’Ufficio federale di giustizia, quale autorità che tiene il registro per la trasparenza conformemente alla legge del 26 settembre 2025 [footnote: RS 955.3] sulla trasparenza delle persone giuridiche (LTPG), il Dipartimento federale delle finanze, quale autorità di controllo secondo la LTPG, la SECO nonché gli organismi di vigilanza e gli organismi di autodisciplina;\n<item art_14/para/lbl_e_bis> ⟦ebis.⟧ [footnote: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).] collaborare con le altre autorità di cui all’articolo 29 capoverso 2 LRD;\n<item art_14/para/lbl_f> ⟦f.⟧ [footnote: Introdotta dall’all. 2 cifra II n. 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).] elaborare analisi strategiche sulla base di statistiche anon …[cut]"
+  },
+  {
+   "actid": "eli_cc_2017_502",
+   "class": "dup_label",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_2/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i.",
+       "item j.",
+       "item k.",
+       "item l.",
+       "item m.",
+       "item n.",
+       "item o.",
+       "item p.",
+       "item q.",
+       "item r.",
+       "item s.",
+       "item t.",
+       "item u.",
+       "item v."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_2/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i.",
+       "item j.",
+       "item k.",
+       "item l.",
+       "item m.",
+       "item n.",
+       "item o.",
+       "item p.",
+       "item q.",
+       "item r.",
+       "item s.",
+       "item t.",
+       "item u.",
+       "item v."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_2/para_1": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item d.",
+       "item e.",
+       "item f.",
+       "item g.",
+       "item h.",
+       "item i.",
+       "item j.",
+       "item k.",
+       "item k.",
+       "item m.",
+       "item n.",
+       "item o.",
+       "item p.",
+       "item q.",
+       "item r.",
+       "item s.",
+       "item t.",
+       "item u.",
+       "item v."
+      ]
+     ]
+    }
+   },
+   "eid": "art_2/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/2017/502/it#art_2_para_1",
+   "finding": "the same list label twice in one list: designation 'k' occurs more than once in the group 'art_2/para_1|let'",
+   "from_or_value": "k",
+   "item": 93,
+   "key": "art_2/para_1|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "814.501",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_2/para_1> ⟦1⟧  Ai fini della presente ordinanza si intende per:\n<item art_2/para_1/lbl_a> ⟦a.⟧ situazione di esposizione pianificata: una situazione di esposizione che si verifica per il funzionamento pianificato di una sorgente di radiazioni o risulta da attività umane che modificano le vie d’esposizione causando un’esposizione o un’esposizione potenziale dell’essere umano o dell’ambiente;\n<item art_2/para_1/lbl_b> ⟦b.⟧ situazione di esposizione di emergenza: una situazione di esposizione dovuta a un’emergenza secondo l’articolo 132;\n<item art_2/para_1/lbl_c> ⟦c.⟧ situazione di esposizione esistente: una situazione di esposizione già presente quando si deve prendere una decisione sul suo controllo e che non richiede o non richiede più provvedimenti immediati; si tratta in particolare di siti e di oggetti radiologicamente contaminati, di radon, di materiali contenenti radionuclidi presenti in natura nonché di contaminazione a lungo termine in seguito a un’emergenza;\n<item art_2/para_1/lbl_d> ⟦d.⟧ esposizione professionale: l’esposizione dovuta a un’attività professionale: un’esposizione professionale può interessare lavoratori dipendenti e indipendenti, apprendisti e studenti;\n<item art_2/para_1/lbl_e> ⟦e.⟧ esposizione medica: l’esposizione di pazienti o individui asintomatici a scopi diagnostici o terapeutici con l’obiettivo di migliorarne la salute nonché l’esposizione di persone che assistono i pazienti a titolo non professionale e di persone che partecipano a progetti di ricerca sull’essere umano;\n<item art_2/para_1/lbl_f> ⟦f.⟧ esposizione della popolazione: ogni esposizione di persone, escluse le esposizioni professionali e mediche;\n<item art_2/para_1/lbl_g> ⟦g.⟧ periti in radioprotezione: periti secondo l’articolo 16 LRaP che possiedono le conoscenze specialistiche, la formazione e l’esperienza in radioprotezione necessarie per garantire la protezione efficace dell’essere umano e dell’ambiente; i periti sono impiegati per l’attuazione delle prescrizioni imposte dalla legge contenute nelle istruzioni sulla radioprotezione aziendali e per il loro controllo all’interno dell’azienda;\n<item art_2/para_1/lbl_h> ⟦h.⟧ materiali contenenti radionuclidi presenti in natura (NORM [footnote: NORM = Naturally occurring radioactive material] ): materiali con radionuclidi presenti in natura che non contengono sostanze radioattive artificiali; i material …[cut]"
+  },
+  {
+   "actid": "eli_cc_24_719_735_717",
+   "class": "dup_label",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_95_c/para_3": [
+      [
+       "item a.",
+       "item b.",
+       "item c."
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_95_c/para_3": [
+      [
+       "item a.",
+       "item b.",
+       "item c."
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_95_c/para_3": [
+      [
+       "item a.",
+       "item b.",
+       "item c.",
+       "item c."
+      ]
+     ]
+    }
+   },
+   "eid": "art_95_c/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/24/719_735_717/it#art_95_c_para_3",
+   "finding": "the same list label twice in one list: designation 'c' occurs more than once in the group 'art_95_c/para_3|let'",
+   "from_or_value": "c",
+   "item": 94,
+   "key": "art_95_c/para_3|let",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "221.229.1",
+   "to": "",
+   "xml_excerpt_it": "<paragraph art_95_c/para_3> ⟦3⟧  Il capoverso 2 non si applica al caso in cui il danno sia dovuto a colpa lieve di una persona che ha una stretta relazione con l’assicurato. Hanno una stretta relazione con l’assicurato segnatamente le persone che: \n<item art_95_c/para_3/lbl_a> ⟦a.⟧ convivono con lui;\n<item art_95_c/para_3/lbl_b> ⟦b.⟧ hanno con lui un rapporto di lavoro;\n<item art_95_c/para_3/lbl_c> ⟦c.⟧ sono autorizzate ad utilizzare la cosa assicurata.\n<item art_95_c/para_3/lbl_c> ⟦c.⟧ sono autorizzate ad utilizzare la cosa assicurata."
+  },
+  {
+   "actid": "eli_cc_1952_241_241_245",
+   "class": "dup_paragraph",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_9": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_9": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_9": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 2",
+       "paragraph 3 (stub)",
+       "paragraph 4",
+       "paragraph 5"
+      ]
+     ]
+    }
+   },
+   "eid": "art_9",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1952/241_241_245/fr#art_9",
+   "finding": "the same paragraph number twice in one article: designation '2' occurs more than once in the group 'art_9|para'",
+   "from_or_value": "2",
+   "item": 95,
+   "key": "art_9|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "812.121",
+   "to": "",
+   "xml_excerpt_fr": "<article art_9> ⟦Art. 9⟧ \n<paragraph art_9/para_1> ⟦1⟧  Les professionnels de la santé au sens de la législation sur les produits thérapeutiques [footnote: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l'art. 12 a…] qui exercent leur profession à titre d’activité économique privée, sous leur propre responsabilité professionnelle, selon la loi du 23 juin 2006 sur les professions médicales [footnote: RS 811.11] , ou qui exercent leur profession au service de cantons ou de communes sous leur propre responsabilité professionnelle et qui sont titulaires d’une autorisation cantonale correspondante, ainsi que les dirigeants responsables d’une pharmacie publique ou d’une pharmacie d’hôpital peuvent se procurer, détenir, utiliser et remettre des stupéfiants sans autorisation, sous réserve des autorisations exceptionnelles visées à l’art. 8. Les dispositions cantonales réglant la remise directe par les médecins, les médecins-dentistes et les médecins-vétérinaires sont réservées. [footnote: Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).] \n<paragraph art_9/para_2> ⟦2⟧  La compétence visée à l’al. 1 s’étend aux professionnels de la santé et aux étudiants des professions médicales universitaires qui sont autorisés par l’autorité cantonale à remplacer un professionnel de la santé dans une profession médicale universitaire. [footnote: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).] \n<paragraph art_9/para_2> ⟦2⟧ a … [footnote: Introduit par le ch. I de la LF du 18 déc. 1968 (RO 1970 9; FF 1968 I 784). Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er …] \n<paragraph art_9/para_3> ⟦3⟧  … [footnote: Abrogé par le ch. II 1 de la LF du 20 mars 2015, avec effet au 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).] \n<paragraph art_9/para_4> ⟦4⟧  Les cantons peuvent limiter les droits des médecins-dentistes à certains stupéfiants.\n<paragraph art_9/para_5> ⟦5⟧  D’entente avec Swissmedic, les cantons fixent les normes applicables aux établissements hospitaliers étrangers situés en Suisse."
+  },
+  {
+   "actid": "eli_cc_1974_11_11_11",
+   "class": "dup_paragraph",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 3 und 4 (stub)"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 3 et 4 (stub)"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_10": [
+      [
+       "paragraph 1",
+       "paragraph 2 (stub)",
+       "paragraph 3 e 4 (stub)",
+       "paragraph 4"
+      ]
+     ]
+    }
+   },
+   "eid": "art_10",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1974/11_11_11/it#art_10",
+   "finding": "the same paragraph number twice in one article: designation '4' occurs more than once in the group 'art_10|para'",
+   "from_or_value": "4",
+   "item": 96,
+   "key": "art_10|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "641.10",
+   "to": "",
+   "xml_excerpt_it": "<article art_10> ⟦Art. 10⟧ \n<paragraph art_10/para_1> ⟦1⟧  Per i diritti di partecipazione l’obbligo fiscale incombe alla società. [footnote: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).] In caso di trasferimento della maggioranza dei diritti di partecipazione (art. 5 cpv. 2 lett. b) l’alienante è responsabile solidalmente.\n<paragraph art_10/para_2> ⟦2⟧  … [footnote: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).] \n<paragraph art_10/para_3_4> ⟦3 e 4⟧ … [footnote: Introdotti dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogati dall’all. n. 2 della LF del 30 set. 2011 (Rafforzam…] \n<paragraph art_10/para_4> ⟦4⟧  Per i certificati concernenti sottopartecipazioni a crediti da mutui nei confronti di debitori svizzeri l’obbligo fiscale incombe alla persona domiciliata in Svizzera che li emette. [footnote: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).]"
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_paragraph",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_107",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1985/2_621_625_589_fga/de#art_107",
+   "finding": "the same paragraph number twice in one article: designation '2' occurs more than once in the group 'art_107|para'",
+   "from_or_value": "2",
+   "item": 97,
+   "key": "art_107|para",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.214",
+   "to": "",
+   "xml_excerpt_de": "<article art_107> ⟦Art. 107⟧ «Aufgaben» \n<paragraph art_107/para_1> ⟦1⟧  Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeindegesetz. [footnote: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art…] \n<paragraph art_107/para_2> ⟦2⟧  Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde, wie sie sich aus der Verfassung und dem Organisationsstatut ergeben.\n<paragraph art_107/para_3> ⟦3⟧  Die Ortsbürgergemeinden erfüllen die Aufgaben, die ihnen im Ausscheidungsdekret übertragen sind.\n<paragraph art_107/para_4> ⟦4⟧  Die Aufgaben der Korporationsbürgergemeinden richten sich nach dem Recht der Korporationen.\n<paragraph art_107/para_5> ⟦5⟧  Im Rahmen der Verfassung können die verschiedenen Gemeinden vertragliche Vereinbarungen über die Aufgabenteilung treffen. Solche Verträge bedürfen der Genehmigung des Regierungsrats, sofern es sich nicht um gleichartige Gemeinden handelt. [footnote: Zweiter Satz angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl …] Übergangsbestimmung\n<paragraph art_107/para_1> ⟦1⟧  Zweckgebundenes Vermögen ist jener Gemeinde zu übertragen, die die entsprechende Aufgabe inskünftig zu erfüllen hat. Die entsprechenden Verträge sind spätestens fünf Jahre nach dem Inkrafttreten der Verfassung abzuschliessen. Nach Ablauf dieser Frist kann der Regierungsrat Ersatzvornahmen treffen.\n<paragraph art_107/para_2> ⟦2⟧  Die bisherigen Ausscheidungsdekrete werden als vertragliche Vereinbarungen nach Artikel 107 Absatz 4 anerkannt."
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_paragraph",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_107",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1985/2_621_625_589_fga/fr#art_107",
+   "finding": "the same paragraph number twice in one article: designation '1' occurs more than once in the group 'art_107|para'",
+   "from_or_value": "1",
+   "item": 98,
+   "key": "art_107|para",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.214",
+   "to": "",
+   "xml_excerpt_fr": "<article art_107> ⟦Art. 107⟧ «Tâches» \n<paragraph art_107/para_1> ⟦1⟧  Les tâches des communes municipales sont régies par la loi sur les communes. [footnote: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. …] \n<paragraph art_107/para_2> ⟦2⟧  Les paroisses accomplissent les tâches ecclésiastiques d’une commune telles qu’elles résultent de la constitution cantonale et de la constitution ecclésiastique.\n<paragraph art_107/para_3> ⟦3⟧  Les communes bourgeoises se chargent des tâches qui leur sont déléguées par le décret de classification.\n<paragraph art_107/para_4> ⟦4⟧  Les tâches des communes corporatives sont déterminées par le droit des corporations.\n<paragraph art_107/para_5> ⟦5⟧  Dans les limites de la constitution, les différentes communes ont la faculté de conclure des conventions relatives à la répartition des tâches. Ces conventions requièrent l’approbation du Conseil d’État si elles sont conclues entre des communes de différents types. [footnote: Phrase acceptée en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 39…] Disposition transitoire à l’art. 107\n<paragraph art_107/para_1> ⟦1⟧  Tout patrimoine à affectation spéciale doit être transféré à la commune qui, à l’avenir, accomplira les tâches correspondantes. Les conventions en la matière doivent être conclues au plus tard cinq années après l’entrée en vigueur de la constitution. Après l’écoulement de ce délai, le Conseil d’État peut lui-même prendre les mesures de substitution appropriées.\n<paragraph art_107/para_2> ⟦2⟧  Les décrets de classification existants valent comme conventions au sens de l’art. 107, al. 4."
+  },
+  {
+   "actid": "eli_cc_1985_2_621_625_589_fga",
+   "class": "dup_paragraph",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_107": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 4",
+       "paragraph 5",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_107",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1985/2_621_625_589_fga/it#art_107",
+   "finding": "the same paragraph number twice in one article: designation '2' occurs more than once in the group 'art_107|para'",
+   "from_or_value": "2",
+   "item": 99,
+   "key": "art_107|para",
+   "lang": "it",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "131.214",
+   "to": "",
+   "xml_excerpt_it": "<article art_107> ⟦Art. 107⟧ «Compiti» \n<paragraph art_107/para_1> ⟦1⟧  I compiti dei Comuni politici sono retti dalla legge comunale. [footnote: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).] \n<paragraph art_107/para_2> ⟦2⟧  Le parrocchie adempiono i compiti ecclesiastici comunali quali risultano dalla presente Costituzione e dallo Statuto ecclesiastico.\n<paragraph art_107/para_3> ⟦3⟧  I Comuni patriziali adempiono i compiti delegati loro dal decreto istitutivo.\n<paragraph art_107/para_4> ⟦4⟧  I compiti dei Comuni corporativi sono retti dal diritto delle corporazioni.\n<paragraph art_107/para_5> ⟦5⟧  Nei limiti fissati dalla presente Costituzione, i diversi Comuni possono concludere accordi contrattuali relativi alla ripartizione dei compiti. Tali contratti richiedono l’approvazione del Consiglio di Stato, sempre che non si tratti di Comuni dello stesso tipo. [footnote: Per. accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 …] Disposizione transitoria\n<paragraph art_107/para_1> ⟦1⟧  Qualsivoglia patrimonio a destinazione vincolata dev’essere trasferito al Comune che in futuro sarà chiamato ad adempiere il compito corrispondente. I relativi contratti devono essere conclusi il più tardi cinque anni dopo l’entrata in vigore della presente Costituzione. Trascorso infruttuosamente questo termine, il Consiglio di Stato può prendere misure sostitutive.\n<paragraph art_107/para_2> ⟦2⟧  I decreti istitutivi esistenti sono riconosciuti come accordi contrattuali ai sensi dell’articolo 107 capoverso 5."
+  },
+  {
+   "actid": "eli_cc_1988_1776_1776_1776",
+   "class": "dup_paragraph",
+   "designations_per_language": {
+    "de": {
+     "children_of_art_180_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "fr": {
+     "children_of_art_180_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3"
+      ]
+     ]
+    },
+    "it": {
+     "children_of_art_180_a": [
+      [
+       "paragraph 1",
+       "paragraph 2",
+       "paragraph 3",
+       "paragraph 1",
+       "paragraph 2"
+      ]
+     ]
+    }
+   },
+   "eid": "art_180_a",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/1988/1776_1776_1776/it#art_180_a",
+   "finding": "the same paragraph number twice in one article: designation '2' occurs more than once in the group 'art_180_a|para'",
+   "from_or_value": "2",
+   "item": 100,
+   "key": "art_180_a|para",
+   "lang": "it",
+   "same_finding_in_languages": "it",
+   "sr": "291",
+   "to": "",
+   "xml_excerpt_it": "<article art_180_a> ⟦Art. 180a⟧ [footnote: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).] \n<paragraph art_180_a/para_1> ⟦1⟧  Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusa, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui l’instante è venuto a conoscenza del motivo di ricusa o avrebbe potuto venirne a conoscenza usando la dovuta attenzione. \n<paragraph art_180_a/para_2> ⟦2⟧  Entro 30 giorni dal deposito dell’istanza di ricusa, l’instante può chiedere la ricusa al giudice. Questi decide definitivamente.\n<paragraph art_180_a/para_3> ⟦3⟧  Salvo diversa pattuizione delle parti, durante la procedura di ricusa il tribunale arbitrale può continuare il procedimento fino e compresa la pronuncia del lodo, senza escludere l’arbitro ricusato.Art. 180b [footnote: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).] \n<paragraph art_180_a/para_1> ⟦1⟧  Ciascun arbitro può essere destituito per accordo tra le parti.\n<paragraph art_180_a/para_2> ⟦2⟧  Se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, una parte può, salvo diversa pattuizione, chiederne la destituzione al giudice con istanza scritta e motivata. Il giudice decide definitivamente."
+  }
+ ]
+}

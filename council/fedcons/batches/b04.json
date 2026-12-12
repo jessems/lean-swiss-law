@@ -1,0 +1,525 @@
+{
+ "batch": "b04",
+ "items": [
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 6
+    },
+    "fr": {
+     "elements_with_this_eid": 6
+    },
+    "it": {
+     "elements_with_this_eid": 6
+    }
+   },
+   "eid": "art_IV/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_3",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_3' is used by more than one element",
+   "from_or_value": "para_3",
+   "item": 61,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_3> ⟦3.⟧ Speichenrad mit durchgebrochenem Felgenkranz.Anbrüche am Felgenkranz berechtigen nicht zur Zurückweisung.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Achslager mit Holzwollefüllung und Holzspänefüllung als Schmiermittelträger.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Bruch eines Zwischenblattes, wenn die Bruchstelle weniger als ein Viertel der Blattlänge von der Federmitte entfernt ist."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 6
+    },
+    "fr": {
+     "elements_with_this_eid": 6
+    },
+    "it": {
+     "elements_with_this_eid": 6
+    }
+   },
+   "eid": "art_IV/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_3",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_3' is used by more than one element",
+   "from_or_value": "para_3",
+   "item": 62,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_3> ⟦3.⟧ Speichenrad mit durchgebrochenem Felgenkranz.Anbrüche am Felgenkranz berechtigen nicht zur Zurückweisung.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Achslager mit Holzwollefüllung und Holzspänefüllung als Schmiermittelträger.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Bruch eines Zwischenblattes, wenn die Bruchstelle weniger als ein Viertel der Blattlänge von der Federmitte entfernt ist."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 6
+    },
+    "fr": {
+     "elements_with_this_eid": 6
+    },
+    "it": {
+     "elements_with_this_eid": 6
+    }
+   },
+   "eid": "art_IV/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_3",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_3' is used by more than one element",
+   "from_or_value": "para_3",
+   "item": 63,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_3> ⟦3.⟧ Speichenrad mit durchgebrochenem Felgenkranz.Anbrüche am Felgenkranz berechtigen nicht zur Zurückweisung.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Achslager mit Holzwollefüllung und Holzspänefüllung als Schmiermittelträger.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Bruch eines Zwischenblattes, wenn die Bruchstelle weniger als ein Viertel der Blattlänge von der Federmitte entfernt ist."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 6
+    },
+    "fr": {
+     "elements_with_this_eid": 6
+    },
+    "it": {
+     "elements_with_this_eid": 6
+    }
+   },
+   "eid": "art_IV/para_4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_4",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_4' is used by more than one element",
+   "from_or_value": "para_4",
+   "item": 64,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_4> ⟦4.⟧ Rad mit einer durchgebrochenen oder mit mehr als einer angebrochenen Speiche.\n---\n<paragraph art_IV/para_4> ⟦4.⟧ Heissgelaufenes Achslager.§ 47 Tragfedern\n---\n<paragraph art_IV/para_4> ⟦4.⟧ Bruch einer Kegelhaupttragfeder oder Schraubenhaupttragfeder."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_IV/para_5",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_5",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_5' is used by more than one element",
+   "from_or_value": "para_5",
+   "item": 65,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_5> ⟦5.⟧ Rad in einem Stück oder Radscheibe mit einem Riss in Richtung des Halbmessers von mehr als 20 mm oder mit mehr als einem solchen Riss beliebiger Länge.Rad in einem Stück oder Radscheibe mit einem kreisförmig verlaufenden Riss von mindestens ein Zehntel der Länge des Umfanges, längs dem er sich entlang zieht.\n---\n<paragraph art_IV/para_5> ⟦5.⟧ Bruch einer Zusatz-Kegelfeder oder Zusatz-Schraubenfeder, die zur Dämpfung dient, wenn dadurch die Wirkung der Tragfederanordnung wesentlich gestört ist.\n---\n<paragraph art_IV/para_5> ⟦5.⟧ Leer nach der Heimat laufende Wagen mit den unter den Ziffern 1–4 angeführten Schäden dürfen nicht zurückgewiesen werden, wenn die Wagen ohne Gefahr am Schlusse eines Zuges laufen können.§ 49 Zugvorrichtungen"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_IV/para_5",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_5",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_5' is used by more than one element",
+   "from_or_value": "para_5",
+   "item": 66,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_5> ⟦5.⟧ Rad in einem Stück oder Radscheibe mit einem Riss in Richtung des Halbmessers von mehr als 20 mm oder mit mehr als einem solchen Riss beliebiger Länge.Rad in einem Stück oder Radscheibe mit einem kreisförmig verlaufenden Riss von mindestens ein Zehntel der Länge des Umfanges, längs dem er sich entlang zieht.\n---\n<paragraph art_IV/para_5> ⟦5.⟧ Bruch einer Zusatz-Kegelfeder oder Zusatz-Schraubenfeder, die zur Dämpfung dient, wenn dadurch die Wirkung der Tragfederanordnung wesentlich gestört ist.\n---\n<paragraph art_IV/para_5> ⟦5.⟧ Leer nach der Heimat laufende Wagen mit den unter den Ziffern 1–4 angeführten Schäden dürfen nicht zurückgewiesen werden, wenn die Wagen ohne Gefahr am Schlusse eines Zuges laufen können.§ 49 Zugvorrichtungen"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_IV/para_8",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_IV_para_8",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_8' is used by more than one element",
+   "from_or_value": "para_8",
+   "item": 67,
+   "key": "art_IV",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_IV/para_8> ⟦8.⟧ Rad mit Flachstelle auf der Lauffläche von mehr als 3 mm Pfeilhöhe.\n---\n<paragraph art_IV/para_8> ⟦8.⟧ Frische Spuren des Anstreifens der Räder am Wagenkasten oder Langträger."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_V/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_V_para_3",
+   "finding": "the same eId on two elements in the same context: eId 'art_V/para_3' is used by more than one element",
+   "from_or_value": "para_3",
+   "item": 68,
+   "key": "art_V",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_V/para_3> ⟦3.⟧ Bei Verladung auf den Drehschemeln von Schemelwagen muss die Ladung jeden Drehschemel um mindestens 300 mm überragen, jedoch um mindestens 1000 mm, wenn die Wagen nur durch die Ladung verbunden sind (Ausnahme vgl. § 61 Ziff. 1).§ 60\n---\n<paragraph art_V/para_3> ⟦3.⟧ Es darf nur ein Zwischenwagen verwendet werden."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 2
+    },
+    "fr": {
+     "elements_with_this_eid": 2
+    },
+    "it": {
+     "elements_with_this_eid": 2
+    }
+   },
+   "eid": "art_VI/para_4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/de#art_VI_para_4",
+   "finding": "the same eId on two elements in the same context: eId 'art_VI/para_4' is used by more than one element",
+   "from_or_value": "para_4",
+   "item": 69,
+   "key": "art_VI",
+   "lang": "de",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_de": "<paragraph art_VI/para_4> ⟦4.⟧ Bei Wagen mit mehreren voneinander getrennten Abteilungen muss jede Abteilung mit einem Buchstaben bezeichnet sein.§ 64 Gedeckte Wagen, Klappdeckelwagen und Behälterwagen\n---\n<paragraph art_VI/para_4> ⟦4.⟧ Schiebetüren müssen Einfallhaken oder andere gleich gut sichernde Verschlussvorrichtungen haben. Diese Verschlussvorrichtungen dürfen bei verschlossener Tür nicht ohne Anwendung von Gewalt und ohne Hinterlassung sichtbarer Spuren losgemacht werden können."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_III/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_III_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_III/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 70,
+   "key": "art_III",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_III/para_1> ⟦1.⟧ Les dimensions du profil transversal des véhicules doivent répondre aux prescriptions des administrations sur les lignes desquelles ils doivent circuler.Ces prescriptions doivent être communiquées aux États intéressés.\n---\n<paragraph art_III/para_1> ⟦1.⟧ Les manivelles ou les volants de freins à vis doivent être disposés de façon que le serrage s’effectue en tournant la manivelle ou le volant dans le sens des aiguilles d’une montre.\n---\n<paragraph art_III/para_1> ⟦1.⟧ Les voitures, les fourgons à bagages et les wagons-poste, destinés à être incorporés dans les trains de voyageurs, doivent être munis d’un frein continu automatique pouvant fonctionner avec les systèmes de frein en usage sur les lignes empruntées."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_III/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_III_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_III/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 71,
+   "key": "art_III",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_III/para_2> ⟦2.⟧ Les wagons à marchandises qui, sans vérification spéciale de leurs dimensions transversales, peuvent circuler sur toutes les lignes ouvertes au trafic international, exception faite des lignes expressément désignées, doivent satisfaire aux conditions suivantes… [footnote: Fin de la phrase abrogée par l’art. 2 de l’ACF du 15 juin 1956 (RO 1956 791).] \n<blockList art_III/para_2/list_u1>\n<item art_III/para_2/list_u1/lbl_a> ⟦a.⟧ Ils doivent, au repos, dans la position médiane en voie droite, se tenir, dans toutes les parties soumises aux oscillations des ressorts de suspension, à l’intérieur du gabarit représenté à l’annexe A; les parties (boîtes d’essieux, etc.) qui ne sont pas soumises à ces oscillations peuvent dépasser le gabarit vers le bas, de 15 mm mesuré …[cut]\n---\n<paragraph art_III/para_2> ⟦2.⟧ Lorsque les wagons à marchandises à construire avec frein à vis reçoivent une guérite, cette guérite doit être à plate-forme basse, fermée de tous côtés et accessible des deux côtés du wagon.§ 31\n---\n<paragraph art_III/para_2> ⟦2.⟧ Des poignées de frein de secours (signal d’alarme) actionnant le frein continu, doivent être installées dans les voitures à voyageurs de façon que les voyageurs puissent les voir et les atteindre facilement, sans qu’ils aient à franchir une porte.Il n’est pas nécessaire d’en placer sur les plates formes aux extrémités des véhicules, ni dans les cabinets de toilette.Les compartiments de service des fourgons à bagages et des wagons-poste doivent être munis d’une poignée de frein de secours (signal d’alarme).§ 32Les wagons à marchandises à munir du frein continu pour trains de marchandises doivent être munis d’un type de frein pour trains de marchandises admis en trafic international par l’Unité technique.§ 33Des tôles pare-étincelles ou d’autres moyens de prot …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 8
+    },
+    "fr": {
+     "elements_with_this_eid": 8
+    },
+    "it": {
+     "elements_with_this_eid": 8
+    }
+   },
+   "eid": "art_IV/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_IV_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 72,
+   "key": "art_IV",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_IV/para_1> ⟦1.⟧ Les boîtes d’essieux doivent être convenablement pourvues de matières de graissage.Pour les véhicules à graissage périodique, le délai de graissage ne doit pas être dépassé.\n---\n<paragraph art_IV/para_1> ⟦1.⟧ Traces d’un déplacement d’une roue sur l’essieu.Un suintement d’huile entre l’essieu et le moyeu de la roue ne prouve pas d’une façon certaine qu’il y ait décalage; il faut encore que le déplacement soit lui-même constaté.\n---\n<paragraph art_IV/para_1> ⟦1.⟧ Boîte d’essieu avariée de sorte qu’elle ne peut plus contenir la matière lubrifiante.Des ruptures du logement de la rondelle obturatrice, qui n’atteignent pas la partie de la boîte contenant l’huile, ne sont pas motifs de refus."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 8
+    },
+    "fr": {
+     "elements_with_this_eid": 8
+    },
+    "it": {
+     "elements_with_this_eid": 8
+    }
+   },
+   "eid": "art_IV/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_IV_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 73,
+   "key": "art_IV",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_IV/para_1> ⟦1.⟧ Les boîtes d’essieux doivent être convenablement pourvues de matières de graissage.Pour les véhicules à graissage périodique, le délai de graissage ne doit pas être dépassé.\n---\n<paragraph art_IV/para_1> ⟦1.⟧ Traces d’un déplacement d’une roue sur l’essieu.Un suintement d’huile entre l’essieu et le moyeu de la roue ne prouve pas d’une façon certaine qu’il y ait décalage; il faut encore que le déplacement soit lui-même constaté.\n---\n<paragraph art_IV/para_1> ⟦1.⟧ Boîte d’essieu avariée de sorte qu’elle ne peut plus contenir la matière lubrifiante.Des ruptures du logement de la rondelle obturatrice, qui n’atteignent pas la partie de la boîte contenant l’huile, ne sont pas motifs de refus."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 8
+    },
+    "fr": {
+     "elements_with_this_eid": 8
+    },
+    "it": {
+     "elements_with_this_eid": 8
+    }
+   },
+   "eid": "art_IV/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_IV_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 74,
+   "key": "art_IV",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_IV/para_2> ⟦2.⟧ Les véhicules munis de boîtes d’essieux à graissage périodique disposées pour permettre le remplissage, doivent être traités comme des véhicules à graissage ordinaire, lorsque le délai de graissage expire durant le séjour sur d’autres réseaux.§ 44Les véhicules ramenés vides doivent être acceptés par leur administration propriétaire quel que soit leur état d’entretien.B. Défectuosité permettant le refus§ 45 Essieux montés\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Roue dont le moyeu est fendu.\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Boîte d’essieu dont les glissières n’emboîtent pas, dans toutes les positions de la boîte, les surfaces de guidage de la plaque de garde."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 8
+    },
+    "fr": {
+     "elements_with_this_eid": 8
+    },
+    "it": {
+     "elements_with_this_eid": 8
+    }
+   },
+   "eid": "art_IV/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_IV_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 75,
+   "key": "art_IV",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_IV/para_2> ⟦2.⟧ Les véhicules munis de boîtes d’essieux à graissage périodique disposées pour permettre le remplissage, doivent être traités comme des véhicules à graissage ordinaire, lorsque le délai de graissage expire durant le séjour sur d’autres réseaux.§ 44Les véhicules ramenés vides doivent être acceptés par leur administration propriétaire quel que soit leur état d’entretien.B. Défectuosité permettant le refus§ 45 Essieux montés\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Roue dont le moyeu est fendu.\n---\n<paragraph art_IV/para_2> ⟦2.⟧ Boîte d’essieu dont les glissières n’emboîtent pas, dans toutes les positions de la boîte, les surfaces de guidage de la plaque de garde."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 6
+    },
+    "fr": {
+     "elements_with_this_eid": 6
+    },
+    "it": {
+     "elements_with_this_eid": 6
+    }
+   },
+   "eid": "art_IV/para_3",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_IV_para_3",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_3' is used by more than one element",
+   "from_or_value": "para_3",
+   "item": 76,
+   "key": "art_IV",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_IV/para_3> ⟦3.⟧ Roue à rayons dont la jante est cassée de part en part.Des commencements de rupture à la jante ne sont pas motifs de refus.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Boîte d’essieu avec bourrage de fibre et de copeaux de bois maintenant la matière lubrifiante.\n---\n<paragraph art_IV/para_3> ⟦3.⟧ Rupture d’une seule feuille intermédiaire, si l’avarie se trouve à une distance du centre du ressort, inférieure au quart de la longueur de la feuille."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 6
+    },
+    "fr": {
+     "elements_with_this_eid": 6
+    },
+    "it": {
+     "elements_with_this_eid": 6
+    }
+   },
+   "eid": "art_IV/para_4",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_IV_para_4",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_4' is used by more than one element",
+   "from_or_value": "para_4",
+   "item": 77,
+   "key": "art_IV",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_IV/para_4> ⟦4.⟧ Roue ayant un rayon cassé de part en part ou plus d’un rayon fissuré.\n---\n<paragraph art_IV/para_4> ⟦4.⟧ Coussinet ayant fortement chauffé.§ 47 Ressorts de suspension\n---\n<paragraph art_IV/para_4> ⟦4.⟧ Rupture d’un ressort en spirale ou d’un ressort en hélice appartenant à la suspension principale."
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 3
+    },
+    "fr": {
+     "elements_with_this_eid": 3
+    },
+    "it": {
+     "elements_with_this_eid": 3
+    }
+   },
+   "eid": "art_IV/para_6",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_IV_para_6",
+   "finding": "the same eId on two elements in the same context: eId 'art_IV/para_6' is used by more than one element",
+   "from_or_value": "para_6",
+   "item": 78,
+   "key": "art_IV",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_IV/para_6> ⟦6.⟧ Roue fondue d’une seule pièce (voir § 10) présentant une fente.Roue fondue d’une seule pièce présentant des éclats au bord extérieur, quand ils dépassent 10 mm dans le sens de l’axe de la roue.Roue fondue d’une seule pièce dont le boudin cassé est réparé par des morceaux de métal rapportés fixés par soudure autogène.De légères paillettes sur la surface de roulement, ainsi que des défauts sans importance au corps de roue provenant de la fonte, ne sont pas motifs de refus.\n---\n<paragraph art_IV/para_6> ⟦6.⟧ Absence ou rupture d’une pièce nécessaire à la fixation des ressorts. Bride de ressort desserrée.\n---\n<paragraph art_IV/para_6> ⟦6.⟧ Les véhicules se dirigeant vides vers leur réseau d’origine ne peuvent être refusés pour les avaries indiquées aux numéros 1 à 5, que dans les cas où leur circulation ultérieure présente un danger.§ 51 Freins"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_V/para_1",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_V_para_1",
+   "finding": "the same eId on two elements in the same context: eId 'art_V/para_1' is used by more than one element",
+   "from_or_value": "para_1",
+   "item": 79,
+   "key": "art_V",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_V/para_1> ⟦1.⟧ Pour le chargement d’objets de grande longueur qui ne peuvent reposer sur un seul wagon, on doit employer, en règle générale, deux wagons munis de traverses pivotantes; dans ce cas, le chargement ne doit reposer que sur les traverses pivotantes.D’autres modes de chargement d’objets de grande longueur (p. ex: le chargement sur plusieurs wagons non munis de traverses pivotantes) peuvent être admis, après entente préalable, entre les administrations de chemins de fer intéressées au transport.\n---\n<paragraph art_V/para_1> ⟦1.⟧ Lors de l’emploi de wagons munis de traverses pivotantes ou de wagons de sûreté ou d’un wagon intermédiaire, le chargement doit se trouver:à une distance verticale au moins égale à 100 mm au-dessus du plancher desdits wagons;à des distances horizontales des parois latérales desdits wagons au moins égales à celles indiquées à l’annexe J, lorsque ces parois ne sont pas, d’au moins 100 mm, en contrebas du dessous du chargement.\n---\n<paragraph art_V/para_1> ⟦1.⟧ Si les wagons sont réunis par le chargement, les pivots des traverses pivotantes doivent être munis de dispositifs s’opposant à leur arrachement.Pour le transport des bois, si les wagons ne sont réunis que par le chargement, chaque traverse mobile doit être munie de crocs aigus à sa partie supérieure; en outre, la charge reposant sur chaque traverse doit être d’au moins 7500 kg.Les chargements des pièces métalliques destinées à la construction, si les wagons ne sont réunis que par le chargement, doivent être immobilisés sur les traverses pivotantes, au moyen d’éclisses, de vis ou de dispositifs analogues; la fixation du chargement au moyen de câbles ou de chaînes seuls ne suffit pas.Pour le transport de ces pièces métalliques, il n’est pas nécessaire que le ch …[cut]"
+  },
+  {
+   "actid": "eli_cc_55_72_76_129",
+   "class": "dup_eid",
+   "designations_per_language": {
+    "de": {
+     "elements_with_this_eid": 4
+    },
+    "fr": {
+     "elements_with_this_eid": 4
+    },
+    "it": {
+     "elements_with_this_eid": 4
+    }
+   },
+   "eid": "art_V/para_2",
+   "fedlex_link": "https://www.fedlex.admin.ch/eli/cc/55/72_76_129/fr#art_V_para_2",
+   "finding": "the same eId on two elements in the same context: eId 'art_V/para_2' is used by more than one element",
+   "from_or_value": "para_2",
+   "item": 80,
+   "key": "art_V",
+   "lang": "fr",
+   "same_finding_in_languages": "de,fr,it",
+   "sr": "742.141.3",
+   "to": "",
+   "xml_excerpt_fr": "<paragraph art_V/para_2> ⟦2.⟧ Les wagons munis de traverses pivotantes peuvent être réunis:par l’attelage à vis,par une flèche en fer ou en bois solidement armée de fer,par un wagon de raccord intermédiaire relié aux deux wagons porteurs par les attelages à vis ou par des flèches,par le chargement lui-même, lorsque celui-ci est de nature à pouvoir transmettre les chocs et les efforts de traction.\n---\n<paragraph art_V/para_2> ⟦2.⟧ On peut mettre des chargements accessoires sur les wagons intermédiaires et les wagons de sûreté.Dans ce cas, les espaces minima fixés par le numéro 1 doivent être observés, entre le chargement principal et les autres objets.Les extrémités du chargement doivent se trouver à 350 mm au moins des parois de bout des wagons de sûreté ou des autres objets chargés sur ces derniers.Ces objets doivent être fixés de manière à ne pouvoir se déplacer.\n---\n<paragraph art_V/para_2> ⟦2.⟧ Le chargement doit être arrimé sur les traverses pivotantes, de façon qu’il ne puisse se produire aucun soulèvement et que les efforts de traction et les chocs soient intégralement transmis.Pour le chargement des pièces métalliques, il faut placer, entre le chargement et la traverse pivotante, du bois tendre, sur la largeur de la traverse.§ 62"
+  }
+ ]
+}

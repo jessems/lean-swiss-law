@@ -1943,6 +1943,11 @@ def main() -> None:
         [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_textchecks.py")],
         check=True,
     )
+    # Federal numbering and duplicate designations into site/data/fedcons.json
+    subprocess.run(
+        [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_fedcons.py")],
+        check=True,
+    )
 
 
 if __name__ == "__main__":
