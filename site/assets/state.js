@@ -38,6 +38,7 @@ export function parseHash(hashStr) {
   if (segs[0] === "authorities") return { route: "authorities", id: "", params };
   if (segs[0] === "authority" && segs[1]) return { route: "authority", id: decodeURIComponent(segs[1]), params };
   if (segs[0] === "findings") return { route: "findings", id: "", params };
+  if (segs[0] === "federal") return { route: "federal", id: "", params };
   if (segs[0] === "numbering") return { route: "numbering", id: "", params };
   if (segs[0] === "act" && segs[1]) return { route: "act", id: decodeURIComponent(segs[1]), params };
   if (segs[0] === "finding" && segs[1]) return { route: "finding", id: decodeURIComponent(segs[1]), params };
@@ -330,7 +331,9 @@ export function filterKeptApartRows(rows, filters) {
     if (cls && r[2] !== cls) continue;
     if (pair && `${r[3]}-${r[4]}` !== pair) continue;
     if (reason) {
-      if (reason.startsWith("non_body:") || reason === "generated_id" || reason === "dup_conflict") {
+      if (reason === "non_body") {
+        if (!String(r[9] || "").startsWith("non_body:")) continue;
+      } else if (reason.startsWith("non_body:") || reason === "generated_id" || reason === "dup_conflict") {
         if (r[9] !== reason) continue;
       } else if (r[8] !== reason) {
         continue;

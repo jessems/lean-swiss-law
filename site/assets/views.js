@@ -392,7 +392,8 @@ export async function renderHomeView(root, ctx) {
               <div><dd id="hero-stat-cantons">–</dd><dt>${escHtml(t("hero2_stat_cantons"))}</dt></div>
             </dl>
             <div class="hero-v2-ctas">
-              <a class="btn btn-primary" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>
+              <a class="btn btn-primary" href="#/federal">${escHtml(t("hero_cta_federal"))}</a>
+              <a class="btn" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>
               <a class="btn" href="#/method">${escHtml(t("hero_cta_method"))}</a>
               <a class="btn btn-ghost" href="#/cantons">${escHtml(t("hero_cta_cantons"))}</a>
             </div>
@@ -912,6 +913,7 @@ export async function renderFindingsView(root, ctx, params) {
       : `<option value="">${escHtml(t("flt_all"))}</option>
          <option value="generated_id" ${ctxFilter === "generated_id" ? "selected" : ""}>generated_id (body)</option>
          <option value="dup_conflict" ${ctxFilter === "dup_conflict" ? "selected" : ""}>dup_conflict (body)</option>
+         <option value="non_body" ${ctxFilter === "non_body" ? "selected" : ""}>non_body (all)</option>
          <option value="non_body:annex" ${ctxFilter === "non_body:annex" ? "selected" : ""}>annex</option>
          <option value="non_body:transitional_final" ${ctxFilter === "non_body:transitional_final" ? "selected" : ""}>transitional_final</option>
          <option value="non_body:amending" ${ctxFilter === "non_body:amending" ? "selected" : ""}>amending</option>

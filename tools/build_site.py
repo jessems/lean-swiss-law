@@ -51,19 +51,21 @@ REPEAL_RE = re.compile(
 )
 
 DOWNLOAD_FILES = [
-    ("counts.json", "metadata", "dl_counts"),
-    ("acts.csv", "kernel", "dl_acts"),
-    ("faults_structure.csv.gz", "kernel", "dl_faults"),
-    ("links.csv.gz", "kernel", "dl_links"),
-    ("theorems.csv.gz", "kernel", "dl_theorems"),
-    ("skipped.csv", "metadata", "dl_skipped"),
-    ("anomalies.csv", "metadata", "dl_anomalies"),
-    ("tierb_figures.csv.gz", "heuristic", "dl_tierb_figures"),
-    ("tierb_figures_summary.json", "heuristic", "dl_tierb_figures_summary"),
-    ("tierb_refs_summary.json", "heuristic", "dl_tierb_refs_summary"),
-    ("tierb_refs_de.csv.gz", "heuristic", "dl_tierb_refs_de"),
-    ("tierb_refs_fr.csv.gz", "heuristic", "dl_tierb_refs_fr"),
-    ("tierb_refs_it.csv.gz", "heuristic", "dl_tierb_refs_it"),
+    ("counts.json", "counts.json", "metadata", "dl_counts"),
+    ("acts.csv", "acts.csv", "kernel", "dl_acts"),
+    ("faults_structure.csv.gz", "faults_structure.csv.gz", "kernel", "dl_faults"),
+    ("links.csv.gz", "links.csv.gz", "kernel", "dl_links"),
+    ("theorems.csv.gz", "theorems.csv.gz", "kernel", "dl_theorems"),
+    ("fedcons/findings.csv.gz", "fedcons_findings.csv.gz", "kernel", "dl_fedcons_findings"),
+    ("dates_federal/findings.csv", "dates_federal_findings.csv", "kernel", "dl_dates_federal_findings"),
+    ("skipped.csv", "skipped.csv", "metadata", "dl_skipped"),
+    ("anomalies.csv", "anomalies.csv", "metadata", "dl_anomalies"),
+    ("tierb_figures.csv.gz", "tierb_figures.csv.gz", "heuristic", "dl_tierb_figures"),
+    ("tierb_figures_summary.json", "tierb_figures_summary.json", "heuristic", "dl_tierb_figures_summary"),
+    ("tierb_refs_summary.json", "tierb_refs_summary.json", "heuristic", "dl_tierb_refs_summary"),
+    ("tierb_refs_de.csv.gz", "tierb_refs_de.csv.gz", "heuristic", "dl_tierb_refs_de"),
+    ("tierb_refs_fr.csv.gz", "tierb_refs_fr.csv.gz", "heuristic", "dl_tierb_refs_fr"),
+    ("tierb_refs_it.csv.gz", "tierb_refs_it.csv.gz", "heuristic", "dl_tierb_refs_it"),
 ]
 
 # Confirmed examples from MORNING.md / counts.json for the landing page stepper.
@@ -1799,15 +1801,15 @@ def main() -> None:
 
     # 12. Copy downloadable result files into site/data/downloads/
     downloads_meta = []
-    for fname, tier, desc_key in DOWNLOAD_FILES:
-        src = RESULTS / fname
+    for src_rel, dst_name, tier, desc_key in DOWNLOAD_FILES:
+        src = RESULTS / src_rel
         if not src.exists():
             fail(f"Expected download file missing: {src}")
-        dst = SITE_DATA / "downloads" / fname
+        dst = SITE_DATA / "downloads" / dst_name
         shutil.copyfile(src, dst)
         downloads_meta.append(
             {
-                "name": fname,
+                "name": dst_name,
                 "bytes": dst.stat().st_size,
                 "tier": tier,
                 "desc_key": desc_key,
@@ -1946,6 +1948,11 @@ def main() -> None:
     # Federal numbering and duplicate designations into site/data/fedcons.json
     subprocess.run(
         [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_fedcons.py")],
+        check=True,
+    )
+    # Federal findings overview & per-class shards into site/data/federal/
+    subprocess.run(
+        [sys.executable, "-I", str(Path(__file__).resolve().parent / "build_site_federal.py")],
         check=True,
     )
 

@@ -415,6 +415,8 @@ async function routeNow() {
     loadAuthority: (id) => fetchJson(`./data/authorities/${encodeURIComponent(id)}.json`),
     loadReports: () => fetchJson("./data/reports.json").catch(() => ({})),
     loadFedcons: () => fetchJson("./data/fedcons.json"),
+    loadFederalOverview: () => fetchJson("./data/federal/overview.json"),
+    loadFederalList: (id) => fetchJson(`./data/federal/${encodeURIComponent(id)}.json`),
     loadCantonMap: () => fetchJson("./data/canton_map.json"),
     loadCantonSummary: () => fetchJson("./data/cantons/summary.json"),
     loadCantonAuthorities: () => fetchJson("./data/cantons/authorities.json"),
@@ -429,6 +431,9 @@ async function routeNow() {
 
   if (parsed.route === "home") {
     await renderHomeView(main, ctx);
+  } else if (parsed.route === "federal") {
+    const mod = await import("./federal.js");
+    await mod.renderFederalView(main, ctx, parsed.params);
   } else if (parsed.route === "browse") {
     await renderBrowseView(main, ctx, parsed.params);
   } else if (parsed.route === "cantons") {
