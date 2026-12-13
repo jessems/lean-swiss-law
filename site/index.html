@@ -3,10 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>lean-swiss-law — Swiss Federal Law Multilingual Structure Dashboard</title>
-  <meta name="description" content="Kernel-checked structural differences between German, French, and Italian versions of Swiss federal legislation on Fedlex.">
+  <title>Lean Swiss Law · One article. A tenfold gap.</title>
+  <meta name="description" content="Compare Swiss laws in German, French and Italian. See what differs, read the official sources and share a verified citation.">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="./assets/editorial.css">
+  <link rel="preload" href="./assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="One article. A tenfold gap. | Lean Swiss Law">
+  <meta property="og:description" content="The same Swiss forest loan provision says CHF 10,000 in German and Italian and CHF 1,000 in French. Read all three texts.">
+  <meta property="og:image" content="https://jessems.github.io/lean-swiss-law/assets/forest-card.png">
+  <meta property="og:image:alt" content="CHF 10,000 or CHF 1,000? Forest Ordinance, article 63(3).">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip-link" href="#main-content" id="skip-link">Skip to content</a>
@@ -15,23 +23,26 @@
     <div class="header-inner">
       <div class="brand-group">
         <a href="#/" class="brand" id="brand-link">
-          <span class="brand-mark" aria-hidden="true">CH</span>
-          <span class="brand-text">
-            <span class="brand-title">lean-swiss-law</span>
-            <span class="brand-sub" data-i18n="brand_sub">Federal law XML comparison</span>
-          </span>
+          <span class="brand-mark" aria-hidden="true">+</span>
+          <span class="brand-title">Lean Swiss Law</span>
         </a>
         <nav class="main-nav" aria-label="Primary" id="main-nav">
-          <a href="#/" data-route="home" data-i18n="nav_overview">Overview</a>
+          <a href="#/review" data-route="review" data-i18n="nav_review">Correction register</a>
+          <details id="site-menu">
+            <summary data-i18n="nav_explore">Explore</summary>
+            <div>
+              <a href="#/" data-route="home" data-i18n="nav_leads">Story leads</a>
+              <a href="#/explore" data-route="explore" data-i18n="nav_overview">Overview</a>
           <a href="#/federal" data-route="federal" data-i18n="nav_federal">Federal</a>
           <a href="#/browse" data-route="browse" data-i18n="nav_browse">Browse SR</a>
           <a href="#/authorities" data-route="authorities" data-i18n="nav_authorities">Authorities</a>
-          <a href="#/review" data-route="review" data-i18n="nav_review">Correction register</a>
           <a href="#/findings" data-route="findings" data-i18n="nav_findings">Findings</a>
           <a href="#/numbering" data-route="numbering" data-i18n="nav_numbering">Numbering</a>
           <a href="#/cantons" data-route="cantons" data-i18n="nav_cantons">Cantons</a>
-          <a href="#/method" data-route="method" data-i18n="nav_method">Facts &amp; Method</a>
           <a href="#/downloads" data-route="downloads" data-i18n="nav_downloads">Downloads</a>
+            </div>
+          </details>
+          <a class="method-link" href="#/method" data-route="method" data-i18n="nav_method">Facts &amp; Method</a>
         </nav>
       </div>
 
@@ -84,7 +95,7 @@
   <footer class="site-footer" role="contentinfo">
     <div class="container footer-inner">
       <div class="footer-col">
-        <p class="footer-title">lean-swiss-law</p>
+        <p class="footer-title">Lean Swiss Law</p>
         <p class="muted" data-i18n="footer_disclaimer">Independent research project using Fedlex open data (Swiss Federal Chancellery). A finding reports a difference in the published XML between language versions, not a judgement on the law or the legislator. For official texts, consult Fedlex.</p>
       </div>
       <div class="footer-col footer-meta">

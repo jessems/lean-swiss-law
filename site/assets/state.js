@@ -34,6 +34,7 @@ export function parseHash(hashStr) {
   }
   const segs = cleanPath.split("/").filter(Boolean);
   if (segs.length === 0) return { route: "home", id: "", params };
+  if (segs[0] === "explore") return { route: "explore", id: "", params };
   if (segs[0] === "browse") return { route: "browse", id: "", params };
   if (segs[0] === "authorities") return { route: "authorities", id: "", params };
   if (segs[0] === "authority" && segs[1]) return { route: "authority", id: decodeURIComponent(segs[1]), params };

@@ -1,3 +1,4 @@
+import { sources as forestQuotes, pdf, storyId } from "./forestry.js";
 import { escHtml as h, foldText } from "./state.js";
 
 const copy = {
@@ -31,19 +32,24 @@ function link(url, label) {
   return `<a href="${h(url)}" target="_blank" rel="noopener noreferrer">${h(label)} ↗</a>`;
 }
 
-function card(r, versions, s, expanded) {
+function heading(r,lang) {
+  const code = lang==="fr" || lang==="it" ? "RS" : "SR";
+  return code+" "+h(r.sr)+" · "+h(r.eid.replace(/^art_/, "Art. ").replace(/\/para_(\d+)/," ($1)").replaceAll("/"," / ").replaceAll("_"," "));
+}
+
+function card(r, versions, s, expanded, lang) {
   const sources = r.original.map(files => Object.entries(files).map(([l,f]) => link(f.url, l.toUpperCase()+" PDF")).join(" ")).join(" ");
   const prior = (r.prior_review?.pdfs || []).map(u => link(u, u.split("/").at(-3).toUpperCase()+" PDF")).join(" ");
   return `<article class="panel review-item">
     <div class="eyebrow">${s[8+outcomes.indexOf(r.assessment)]} · ${h(r.kind.replaceAll("_"," "))}</div>
-    <h2>SR ${h(r.sr)} · ${h(r.eid.replace(/^art_/, "Art. ").replaceAll("/"," / ").replaceAll("_"," "))}</h2>
+    ${expanded ? "" : `<h2>${heading(r,lang)}</h2>`}
     <p lang="en">${h(r.note)}</p>
     ${r.prior_review ? `<p class="muted" lang="en">${h(r.prior_review.note)}</p>` : ""}
     ${sources || prior ? `<div class="review-actions">${s[18]} · ${sources} ${prior}</div>` : ""}
     ${link(r.consolidated_pdf, s[24]+" IT")}
     ${versions.map(v => `<details ${expanded?"open":""}>
       <summary>${v.role==="scheduled"?s[15]:s[14]} · ${h(v.date)} · ${s[19]}</summary>
-      <div class="review-cols">${["de","fr","it"].map(l => `<div lang="${l}">${link(v.files[l],l.toUpperCase()+" XML")}<p>${h(v.evidence[l])}</p></div>`).join("")}</div>
+      <div class="review-cols">${["de","fr","it"].map(l => `<div lang="${l}">${v.id===storyId ? link(pdf(l,forestQuotes.find(q=>q[0]===l)[4]),l.toUpperCase()+" PDF")+" · " : ""}${link(v.files[l],l.toUpperCase()+" XML")}<p>${h(v.evidence[l])}</p></div>`).join("")}</div>
       <a class="mono" href="#/review?id=${encodeURIComponent(v.id)}">${h(v.id)}</a>
     </details>`).join("")}
   </article>`;
@@ -51,6 +57,17 @@ function card(r, versions, s, expanded) {
 
 export function renderReview(root, {lang,t}, params, rows) {
   const s = copy[lang];
+  const selected = params.id && rows.find(r=>r.versions.some(v=>v.id===params.id));
+  if (selected) {
+    root.innerHTML = `<div class="container review-intro">
+      <a href="#/review">← ${h(t("nav_review"))}</a>
+      <h1>${heading(selected,lang)}</h1>
+      ${card(selected,selected.versions,s,true,lang)}
+      <p class="muted">${s[1]} ${s[23]}.</p>
+      <a href="./data/downloads/corrections.csv" download>CSV ↓</a> · <a href="./data/federal-review.json" download>JSON ↓</a>
+    </div>`;
+    return;
+  }
   const focus = params.id || params.sr;
   root.innerHTML = `<div class="container review-intro">
     <p class="eyebrow">${h(t("nav_review"))} · 2026-12-10</p>
@@ -83,7 +100,7 @@ export function renderReview(root, {lang,t}, params, rows) {
       if (q && focus && search.value===focus) {
         if (params.id ? !versions.some(v=>v.id===params.id) : row.sr!==params.sr) continue;
       } else if (q && !foldText([row.sr,row.eid,row.kind,row.note,...versions.flatMap(v=>[v.id,...Object.values(v.evidence)])].join(" ")).includes(q)) continue;
-      matched.push(card.bind(null,row,versions,s,Boolean(params.id && search.value===params.id)));
+      matched.push(card.bind(null,row,versions,s,false,lang));
     }
     el("count").textContent = s[17]+" · "+matched.length+"   ·   "+(matched.length?page+1:0)+" / "+Math.ceil(matched.length/size);
     el("cards").innerHTML = matched.slice(page*size,(page+1)*size).map(render=>render()).join("");

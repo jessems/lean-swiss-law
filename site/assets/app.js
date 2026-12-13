@@ -385,6 +385,9 @@ async function routeNow() {
 
   const t = createTranslator(uiLang);
 
+  document.body.classList.toggle("front", parsed.route === "home");
+  document.getElementById("site-menu").open = false;
+  document.title = parsed.route === "home" ? t("nav_leads")+" · Lean Swiss Law" : "Lean Swiss Law · "+t("nav_explore");
   // Update active nav link
   const navRoute =
     parsed.route === "authority"
@@ -430,6 +433,10 @@ async function routeNow() {
   if (tip) tip.hidden = true;
 
   if (parsed.route === "home") {
+    const mod = await import("./front.js");
+    if (seq !== renderSeq) return;
+    mod.renderFront(main, ctx);
+  } else if (parsed.route === "explore") {
     await renderHomeView(main, ctx);
   } else if (parsed.route === "federal") {
     const mod = await import("./federal.js");
@@ -518,6 +525,16 @@ async function init() {
     });
   });
 
+  const menu = document.getElementById("site-menu");
+  document.addEventListener("click", e => {
+    if (!menu.contains(e.target) || e.target.closest("a")) menu.open = false;
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && menu.open) {
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    }
+  });
   setupSearch();
   applyLangChrome();
 
