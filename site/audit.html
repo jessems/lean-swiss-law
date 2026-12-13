@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Federal evidence register · Lean Swiss Law</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;background:#f6f7f6;color:#172935;font:16px/1.55 system-ui;padding:32px 4%}
+a{color:#005d75}h1{font:clamp(32px,5vw,52px)/1.1 Georgia;margin:25px 0 12px}
+form,footer,header{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select,button{color:inherit;background:white;border:1px solid #aab8bc;border-radius:5px;padding:10px;font:inherit;max-width:100%}
+input{flex:1;min-width:170px}button{cursor:pointer}button:disabled{opacity:.45}
+article{background:white;border:1px solid #dae1df;border-left:4px solid #177373;padding:18px;margin:14px 0;overflow-wrap:anywhere}
+header{color:#126363;font:600 14px system-ui}h2{font:600 19px system-ui;margin:12px 0}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+small{color:#49616b}footer{justify-content:space-between}summary{cursor:pointer}
+@media(max-width:720px){section{display:block}body{padding:16px}}
+</style>
+<a href="./#/federal">← Federal overview</a>
+<h1>Federal evidence register</h1>
+<a href="./#/review">Open the reviewed shortlist and correction register →</a>
+<p id="scope">Loading evidence…</p>
+<p>Automated signals require review. A change in detection does not establish a legal change. Article notes may concern another paragraph. Dates are relative to the research snapshot.</p>
+<form id="filters">
+<input id="query" type="search" aria-label="Search evidence" placeholder="SR, article, ID or wording">
+<select id="kind" aria-label="Detector"><option value="">All detectors</option></select>
+<select id="role" aria-label="Version"><option value="">All versions</option><option>snapshot</option><option>scheduled</option><option>newer_at_snapshot</option><option>snapshot excerpt</option></select>
+<select id="status" aria-label="Status"><option value="">All statuses</option></select>
+</form>
+<p id="count" aria-live="polite"></p><main></main>
+<footer><button id="prev">Previous</button><a href="data/audit.json">Download evidence and hashes</a><button id="next">Next</button></footer>
+<script type="module">
+const el=id=>document.getElementById(id), main=document.querySelector('main')
+function add(parent,tag,text){
+ const node=document.createElement(tag)
+ node.textContent=text
+ parent.append(node)
+ return node
+}
+function link(parent,url,label){
+ if(/^https:\/\/(?:fedlex\.data\.admin\.ch|www\.fedlex\.admin\.ch)\//.test(url||'')){
+  add(parent,'a',label).href=url
+  parent.append(' · ')
+ }
+}
+async function start(){
+ const response=await fetch('data/audit.json')
+ if(!response.ok) throw Error(response.status)
+ const {items,versions,snapshot}=await response.json()
+ const scanned=versions.filter(v=>v.status==='ok')
+ el('scope').textContent='Snapshot '+snapshot+'. Full-text comparison across '+scanned.filter(v=>v.role==='snapshot').length+' acts and '+scanned.filter(v=>v.role==='scheduled').length+' scheduled versions. Citation and repeal checks use the wider federal dataset.'
+ const ranking=['threshold','quantity','connector','xml_note_split','missing_trilingual','repealed_trilingual','modality','sentence_count']
+ const priority=x=>x.status==='candidate'?(ranking.includes(x.kind)?ranking.indexOf(x.kind):99):-1
+ items.sort((a,b)=>priority(a)-priority(b))
+ for(const k of ['kind','status']){
+  for(const value of [...new Set(items.map(x=>x[k]))].sort())add(el(k),'option',value)
+ }
+ let page=0
+ function render(){
+  const q=el('query').value.trim().toLowerCase()
+  const rows=items.filter(x=>['kind','role','status'].every(k=>!el(k).value||el(k).value===(x[k]||'snapshot'))&&(!q||JSON.stringify(x).toLowerCase().includes(q)))
+  main.replaceChildren()
+  const offset=page*15
+  el('count').textContent=rows.length+' records · Page '+(page+1)+' of '+Math.max(1,Math.ceil(rows.length/15))
+  el('prev').disabled=!page
+  el('next').disabled=offset+15>=rows.length
+  for(const x of rows.slice(offset,offset+15)){
+   const box=add(main,'article','')
+   add(box,'header',[x.kind,x.status,x.role||'snapshot',x.date,x.change].filter(Boolean).join(' · '))
+   add(box,'h2','SR '+x.sr+'  /  '+x.eid)
+   add(box,'p',x.detail)
+   if(x.review){add(box,'p',x.review.note);link(box,x.review.source,'Review source');for(const pdf of x.review.pdfs||[])link(box,pdf,pdf.split('/').at(-3).toUpperCase()+' PDF')}
+   const cols=add(box,'section','')
+   for(const lang of ['de','fr','it']){
+    const col=add(cols,'div','')
+    add(col,'strong',lang.toUpperCase())
+    add(col,'p',x.evidence[lang]||'No aligned excerpt')
+   }
+   link(box,x.cons,'Consolidation')
+   const version=versions.find(v=>v.cons===x.cons)
+   if(version)for(const [lang,url] of Object.entries(version.files))link(box,url,lang.toUpperCase()+' XML')
+   link(box,x.prior,'Previous version')
+   link(box,x.first_observed,'Earliest consecutive signal')
+   link(box,x.absent_in_next,'Signal absent in next version')
+   for(const url of x.article_notes||[])link(box,url,'Article note')
+   add(box,'small',x.id)
+  }
+ }
+ el('filters').onsubmit=e=>e.preventDefault()
+ el('filters').oninput=()=>{page=0;render()}
+ for(const [id,n] of [['prev',-1],['next',1]])el(id).onclick=()=>{page+=n;render();el('filters').scrollIntoView()}
+ render()
+}
+start().catch(e=>el('scope').textContent='Could not load the register. '+e.message)
+</script>
+</html>

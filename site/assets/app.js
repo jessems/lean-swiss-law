@@ -457,6 +457,10 @@ async function routeNow() {
     } else {
       await renderAuthorityView(main, ctx, parsed.id, parsed.params);
     }
+  } else if (parsed.route === "review") {
+    const [mod, rows] = await Promise.all([import("./review.js"), fetchJson("./data/federal-review.json")]);
+    if (seq !== renderSeq) return;
+    mod.renderReview(main, ctx, parsed.params, rows);
   } else if (parsed.route === "findings") {
     await renderFindingsView(main, ctx, parsed.params);
   } else if (parsed.route === "act") {

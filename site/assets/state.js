@@ -37,6 +37,7 @@ export function parseHash(hashStr) {
   if (segs[0] === "browse") return { route: "browse", id: "", params };
   if (segs[0] === "authorities") return { route: "authorities", id: "", params };
   if (segs[0] === "authority" && segs[1]) return { route: "authority", id: decodeURIComponent(segs[1]), params };
+  if (segs[0] === "review") return { route: "review", id: "", params };
   if (segs[0] === "findings") return { route: "findings", id: "", params };
   if (segs[0] === "federal") return { route: "federal", id: "", params };
   if (segs[0] === "numbering") return { route: "numbering", id: "", params };

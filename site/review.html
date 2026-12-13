@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Federal correction register · Lean Swiss Law</title>
+<style>
+body{max-width:1130px;margin:3em auto;padding:0 5%;font:16px/1.55 system-ui;background:#f4f6f5;color:#1c3240}
+h1{font:clamp(32px,5vw,50px) Georgia;margin:12px 0}h2{font-size:19px;margin:6px 0}a{color:#00605c}
+input,select,button{padding:10px;border:1px solid #a4b8b7;border-radius:6px;background:white;font:inherit;max-width:100%;box-sizing:border-box}
+section{display:flex;gap:9px;flex-wrap:wrap}input{flex:1;min-width:200px}button,summary{cursor:pointer}
+article{background:white;border:1px solid #dae2e0;border-left:4px solid #13736b;padding:20px;margin-bottom:15px;overflow-wrap:anywhere}
+article[data-rank="1"]{border-left-color:#b14926}small{color:#416268;font-weight:600}p{max-width:82ch}details{padding-top:9px}aside{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}summary{color:#00605c}
+@media(max-width:720px){aside{display:block}}
+</style>
+<small>LEAN SWISS LAW &nbsp; / &nbsp; 10 DECEMBER 2026 SNAPSHOT</small>
+<a href="./#/review">Open in Lean Swiss Law →</a>
+<h1>Federal correction register</h1>
+<p>AI review of 393 alerts across 324 groups. The shortlist contains 42 signals affecting 41 provisions. These are candidates for legal review. Some entries cover cantonal constitutions in the federal collection.</p>
+<p>Original publications are linked where checked. “Scheduled” means after the snapshot. Negation and citation alerts are outside this review.</p>
+<section>
+<select id="assessment" aria-label="Review outcome"><option value="discrepancy">Plausible discrepancies</option><option value="uncertain">Needs context</option><option value="artifact">Extraction issues</option><option value="equivalent">Likely equivalent</option><option value="">All outcomes</option></select>
+<select id="role" aria-label="Version"><option value="">All versions</option><option value="snapshot">Snapshot</option><option value="scheduled">Scheduled</option></select>
+<input type="search" id="query" placeholder="Search SR, article, ID or wording" aria-label="Search evidence">
+</section>
+<p id="count" aria-live="polite">Loading…</p><main></main>
+<section><button id="prev">Previous</button><button id="next">Next</button></section>
+<script type="module">
+const el=id=>document.getElementById(id), main=document.querySelector('main')
+function add(p,t,s=''){const n=document.createElement(t);n.textContent=s;p.append(n);return n}
+function link(p,url,label){
+ if(!url?.startsWith('https://fedlex.data.admin.ch/'))return
+ add(p,'a',label).href=url;p.append('   ')
+}
+async function start(){
+ const data=await (await fetch('data/federal-review.json')).json()
+ let page=0
+ function render(){
+  const q=el('query').value.trim().toLowerCase(),role=el('role').value,a=el('assessment').value
+  const rows=data.filter(r=>(!a||a===r.assessment)&&r.versions.some(v=>!role||role===v.role)&&(!q||JSON.stringify(r).toLowerCase().includes(q)))
+  const offset=page*12
+  el('count').textContent=rows.length+' groups · Page '+(page+1)+' of '+Math.max(1,Math.ceil(rows.length/12))
+  main.replaceChildren()
+  for(const r of rows.slice(offset,offset+12)){
+   const b=add(main,'article');b.dataset.rank=r.priority[0]
+   add(b,'small',r.priority+'   /   '+r.kind.replaceAll('_',' ')+'   /   '+r.assessment)
+   add(b,'h2','SR '+r.sr+'   /   '+r.eid)
+   add(b,'p',r.note)
+   if(r.prior_review)add(b,'p',r.prior_review.note)
+   for(const files of r.original){
+    const p=add(b,'div','Original publication · ')
+    for(const [l,f] of Object.entries(files))link(p,f.url,l.toUpperCase()+' PDF')
+   }
+   for(const url of r.prior_review?.pdfs||[])link(b,url,'Source '+url.split('/').at(-3).toUpperCase()+' PDF')
+   link(b,r.consolidated_pdf,'Consolidated IT PDF')
+   for(const v of r.versions.filter(x=>!role||x.role===role)){
+    const d=add(b,'details')
+    add(d,'summary',v.role+' · '+v.date+' · '+v.id+' · View texts')
+    const cols=add(d,'aside')
+    for(const [l,s] of Object.entries(v.evidence)){
+     const col=add(cols,'div')
+     link(col,v.files[l],l.toUpperCase()+' XML')
+     add(col,'p',s)
+    }
+   }
+  }
+  el('prev').disabled=!page;el('next').disabled=offset+12>=rows.length
+ }
+ for(const k of ['assessment','role','query'])el(k).oninput=()=>{page=0;render()}
+ for(const [k,n] of [['prev',-1],['next',1]])el(k).onclick=()=>{page+=n;render();el('assessment').scrollIntoView()}
+ render()
+}
+start().catch(e=>el('count').textContent=e.message)
+</script>
+</html>

@@ -1,5 +1,6 @@
 // All dashboard page renderers and reusable 3-column provision comparison component.
 
+import { reviewHighlights } from "./review.js";
 import {
   authorityAbbr,
   authorityName,
@@ -392,7 +393,8 @@ export async function renderHomeView(root, ctx) {
               <div><dd id="hero-stat-cantons">–</dd><dt>${escHtml(t("hero2_stat_cantons"))}</dt></div>
             </dl>
             <div class="hero-v2-ctas">
-              <a class="btn btn-primary" href="#/federal">${escHtml(t("hero_cta_federal"))}</a>
+              <a class="btn btn-primary" href="#/review">${escHtml(t("nav_review"))} →</a>
+              <a class="btn" href="#/federal">${escHtml(t("hero_cta_federal"))}</a>
               <a class="btn" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>
               <a class="btn" href="#/method">${escHtml(t("hero_cta_method"))}</a>
               <a class="btn btn-ghost" href="#/cantons">${escHtml(t("hero_cta_cantons"))}</a>
@@ -404,6 +406,7 @@ export async function renderHomeView(root, ctx) {
         </div>
       </section>
 
+      ${reviewHighlights(ctx)}
       <section class="hero-v2 one-law" aria-labelledby="one-law-title">
         <div class="hero-v2-copy">
           <p class="eyebrow">${escHtml(t("landing_eyebrow"))}</p>
@@ -922,6 +925,7 @@ export async function renderFindingsView(root, ctx, params) {
   root.innerHTML = `
     <div class="container">
       <h1>${escHtml(t("findings_title"))}</h1>
+      <a class="btn" href="#/review">${escHtml(t("nav_review"))} →</a>
       <p class="muted">${escHtml(t("findings_sub"))}</p>
 
       <div class="tab-bar" role="tablist">
@@ -1290,6 +1294,7 @@ export async function renderActView(root, ctx, actid) {
             <h1>${escHtml(mainTitle)}</h1>
           </div>
           <div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
+            <a class="btn btn-sm" href="#/review?sr=${encodeURIComponent(act.sr)}">${escHtml(t("nav_review"))}</a>
             <button type="button" class="btn btn-sm" id="act-print-btn">${escHtml(t("act_print"))}</button>
           </div>
         </div>
@@ -1777,6 +1782,8 @@ export function renderDownloadsView(root, ctx) {
   root.innerHTML = `
     <div class="container">
       <h1>${escHtml(t("downloads_title"))}</h1>
+      <a class="btn" download href="./data/downloads/corrections.csv">${escHtml(t("nav_review"))} · CSV ↓</a>
+      <a class="btn" download href="./data/federal-review.json">JSON ↓</a>
       <p class="muted">${escHtml(t("downloads_sub", { snapshot: summary.snapshot }))}</p>
 
       <section class="panel">

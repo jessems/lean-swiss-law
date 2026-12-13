@@ -2739,3 +2739,17 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
   }
 }
 
+
+.review-intro { margin-block: 1.5rem; }
+.review-cols { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.review-example { display:grid; align-content:start; gap:.45rem; padding:1rem; background:var(--surface-alt); color:var(--ink); border-radius:var(--radius); text-decoration:none; }
+.review-example strong { color:var(--accent); }
+.review-example:hover strong { text-decoration:underline; }
+.review-actions { display:flex; align-items:center; flex-wrap:wrap; gap:.8rem; margin-block:1rem; }
+.review-actions input { flex:1; min-width:10rem; }
+.review-actions :is(select,input) { padding:.65rem; max-width:100%; color:var(--ink); background:var(--surface); border:1px solid var(--border-strong); border-radius:var(--radius); }
+.review-item { overflow-wrap:anywhere; margin-bottom:1rem; }
+.review-item h2 { margin-block:.5rem; font-size:1.18rem; }
+.review-item details { border-top:1px solid var(--border); margin-top:1rem; padding-top:.8rem; }
+.review-item summary { cursor:pointer; font-weight:600; color:var(--accent); margin-bottom:.5rem; }
+@media(max-width:760px) { .review-cols { grid-template-columns:1fr; } }

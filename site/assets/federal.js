@@ -22,6 +22,7 @@ const S = {
     hub_authorities: "By responsible office",
     hub_browse: "Browse SR 1–9",
     hub_downloads: "All downloads",
+    hub_audit: "Audit page",
     print_btn: "Print overview",
 
     visual_title: "Federal classes at a glance (three separate bands)",
@@ -147,6 +148,7 @@ const S = {
     hub_authorities: "Nach zuständigem Amt",
     hub_browse: "SR 1–9 durchblättern",
     hub_downloads: "Alle Downloads",
+    hub_audit: "Audit-Seite",
     print_btn: "Übersicht drucken",
 
     visual_title: "Klassen im Bundesrecht auf einen Blick (drei getrennte Gruppen)",
@@ -272,6 +274,7 @@ const S = {
     hub_authorities: "Par office compétent",
     hub_browse: "Parcourir RS 1–9",
     hub_downloads: "Téléchargements",
+    hub_audit: "Page d’audit",
     print_btn: "Imprimer l'aperçu",
 
     visual_title: "Toutes les classes fédérales en un coup d'œil (trois bandes séparées)",
@@ -397,6 +400,7 @@ const S = {
     hub_authorities: "Per ufficio competente",
     hub_browse: "Sfoglia RS 1–9",
     hub_downloads: "Download",
+    hub_audit: "Pagina di audit",
     print_btn: "Stampa panoramica",
 
     visual_title: "Tutte le classi federali a colpo d'occhio (tre fasce separate)",
@@ -1715,7 +1719,7 @@ function setupInlineLists(root, overview, ctx, t, lang, initialList) {
         );
       } else if (id === "tierb_figures") {
         triggerCsv(
-          "federal_tierb_figures_sample.csv",
+          "federal_tierb_figures.csv",
           ["sr", "actid", "eid", "diff_class", "odd_lang", "diff_types", "figures_de", "figures_fr", "figures_it", "fedlex_de"],
           rows.map((r) => [r[1], r[0], r[2], r[3], r[4], r[5], r[6], r[7], r[8], fedlexUrl(r[9], "de", r[2])])
         );
@@ -1858,11 +1862,13 @@ export async function renderFederalView(root, ctx, params = {}) {
           })
         )}</p>
         <div class="fed-hub-bar no-print">
+          <a class="btn btn-sm btn-primary" href="#/review">${escHtml(ctx.t("nav_review"))} →</a>
           <a class="btn btn-sm btn-primary" href="#/findings">${escHtml(t("hub_findings"))}</a>
           <a class="btn btn-sm" href="#/numbering">${escHtml(t("hub_numbering"))}</a>
           <a class="btn btn-sm" href="#/authorities">${escHtml(t("hub_authorities"))}</a>
           <a class="btn btn-sm" href="#/browse">${escHtml(t("hub_browse"))}</a>
           <a class="btn btn-sm" href="#/downloads">${escHtml(t("hub_downloads"))}</a>
+          <a class="btn btn-sm" href="./audit.html" id="fed-audit-link">${escHtml(t("hub_audit"))}</a>
           <button type="button" class="btn btn-sm" id="fed-print-btn">${escHtml(t("print_btn"))}</button>
         </div>
       </section>
