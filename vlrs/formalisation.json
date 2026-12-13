@@ -36,6 +36,11 @@
   "prover": "none (Fedlex version lookups)",
   "results": "results/",
   "licence": {
-    "data": "CC0-1.0"
+    "data": "CC0-1.0",
+    "columns": {
+      "their_class": "MIT",
+      "their_ctx": "MIT",
+      "their_reason": "MIT"
+    }
   }
 }

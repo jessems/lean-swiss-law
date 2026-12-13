@@ -26,7 +26,7 @@ They come from a recheck of `results/tierb_refs_de.csv.gz` at `4a90f95`, run wit
 - Every row carries `not_authentic`: only the AS is binding, by Art. 15 PublG. Fedlex states no hash, so the sha256 names the bytes read.
 - The rows carry no statute text, only Fedlex's dates and addresses, unchanged, in columns of their own. As Art. 49 para. 1 let. c PublV asks: Dies ist keine amtliche Veröffentlichung. Massgebend ist allein die Veröffentlichung durch die Bundeskanzlei.
 - `controls/seeded.jsonl` and `results/references.jsonl` are empty: `check law` reads both and fails when one is missing, and this run has no seeded controls.
-- `formalisation.json` claims no conformance level: VLRS has no annex for Fedlex yet. The rows are under CC0 1.0.
+- `formalisation.json` claims no conformance level: VLRS has no annex for Fedlex yet. The rows are under CC0 1.0, except `their_class`, `their_ctx` and `their_reason`, which copy your CSV and stay under this repository's MIT licence.
 
 ## Check it
 
