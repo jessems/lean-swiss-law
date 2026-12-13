@@ -21,7 +21,7 @@
       "register": "fedlex",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint",
       "retrieved": "2026-12-11",
-      "note": "Each row names the XML of the source act on D it read, and the sha256 of its bytes."
+      "note": "A row whose citing act the run read names that act's XML on D and the sha256 of its bytes: 433 of 496 rows."
     },
     {
       "name": "The reader",
