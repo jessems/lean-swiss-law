@@ -1,15 +1,15 @@
 # The German reference faults as VLRS rows
 
-`results/faults.jsonl` gives the 496 German plain-text references of `results/tierb_refs_de.csv.gz` in class `target_repealed` (321) or `target_missing` (175) one row each, with the columns of [VLRS 0.1.0-beta.1](https://github.com/checkablelaw/vlrs), core section 10.2. Where Fedlex decides, a row's kind follows Fedlex: `refToInactive` when the target ended, `danglingRef` when no version prints it. That differs from your class in 47 rows: 29 `target_missing` references name a provision that Fedlex shows ended, and 18 `target_repealed` ones name a provision that no version Fedlex holds prints. Where Fedlex doesn't decide, a `target_repealed` reference is a `refToInactive` row and a `target_missing` one a `danglingRef` row. Each row adds what the CSV doesn't state: the day the citing provision took the words it has now (S, `source_in_force_from`) and the day the cited provision ended (`target_ended_on`). The 442 rows whose citing act the run read also name the German XML of that act on D, with the sha256 of its bytes (`source_rendition`, `source_fingerprint`). The other 54 stop before that read: 52 targets the run can't parse and 2 acts not in your list.
+`results/faults.jsonl` gives the 496 German plain-text references of `results/tierb_refs_de.csv.gz` in class `target_repealed` (321) or `target_missing` (175) one row each, with the columns of [VLRS 0.1.0-beta.1](https://github.com/checkablelaw/vlrs), core section 10.2. Where Fedlex decides, a row's kind follows Fedlex: `refToInactive` when the target ended, `danglingRef` when no version prints it. That differs from your class in 43 rows: 29 `target_missing` references name a provision that Fedlex shows ended, and 14 `target_repealed` ones name a provision that no version Fedlex holds prints. Where Fedlex doesn't decide, a `target_repealed` reference is a `refToInactive` row and a `target_missing` one a `danglingRef` row. Each row adds what the CSV doesn't state: the day the citing provision took the words it has now (S, `source_in_force_from`) and the day the cited provision ended (`target_ended_on`). The 442 rows whose citing act the run read also name the German XML of that act on D, with the sha256 of its bytes (`source_rendition`, `source_fingerprint`). The other 54 stop before that read: 52 targets the run can't parse and 2 acts not in your list.
 
 | Result | `target_repealed` | `target_missing` | All |
 |---|---:|---:|---:|
-| Ended after S: it worked when written and broke later | 133 | 24 | 157 |
+| Ended after S: it worked when written and broke later | 149 | 24 | 173 |
 | Ended before S | 30 | 2 | 32 |
 | Ended on S | 17 | 3 | 20 |
-| Dangling: no version Fedlex holds prints it | 18 | 31 | 49 |
+| Dangling: no version Fedlex holds prints it | 14 | 31 | 45 |
 | Printed on D: Fedlex prints the target today | 32 | 0 | 32 |
-| Undetermined | 91 | 115 | 206 |
+| Undetermined | 79 | 115 | 194 |
 | All | 321 | 175 | 496 |
 
 ## Where the rows come from
@@ -22,7 +22,7 @@ They come from a recheck of `results/tierb_refs_de.csv.gz` at `4a90f95`, run wit
 - Every result is mechanical: a program computed it from Fedlex's versions and notes. Your README marks these references as unverified candidates, and nobody has reviewed the rows either, so they make no precision claim.
 - Fedlex's versions often start after the citing text took its words. Where they do, S comes from elsewhere, and the explanation says where: from an amendment note on the citing unit in 111 rows, from one on the heading above it in 38, and in 131, where no note dates a change to the unit, from the act's own entry into force.
 - The 32 'printed on D' rows have no `resolution`. For 31 of them the target is a range of articles, and a range counts as printed when any article in it is printed, so these rows don't show that your finding is wrong.
-- The 206 undetermined rows have no `resolution` either, and `run_case` says why. For 104, Fedlex's first version of the cited act comes after S (`undetermined_because` `source_before_coverage`). For 52, the run can't parse the target, mostly ranges with letter suffixes or combined eIds such as `art_75_77`. For 47, the citing text sits outside any article, such as an annex. For 2, the cited act isn't in your list. For 1, the notes give no date for S.
+- The 194 undetermined rows have no `resolution` either, and `run_case` says why. For 92, Fedlex's first version of the cited act comes after S (`undetermined_because` `source_before_coverage`). For 52, the run can't parse the target, mostly ranges with letter suffixes or combined eIds such as `art_75_77`. For 47, the citing text sits outside any article, such as an annex. For 2, the cited act isn't in your list. For 1, the notes give no date for S.
 - Every row carries `not_authentic`: only the AS is binding, by Art. 15 PublG. Fedlex states no hash, so the sha256 names the bytes read.
 - The rows carry no statute text, only Fedlex's dates and addresses, unchanged, in columns of their own. As Art. 49 para. 1 let. c PublV asks: Dies ist keine amtliche Veröffentlichung. Massgebend ist allein die Veröffentlichung durch die Bundeskanzlei.
 - `controls/seeded.jsonl` and `results/references.jsonl` are empty: `check law` reads both and fails when one is missing, and this run has no seeded controls.
