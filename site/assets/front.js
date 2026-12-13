@@ -125,7 +125,8 @@ export function renderFront(root,ctx) {
      const a=atlasText(lang);
      teaser.innerHTML=`<div><div class="rubric">${a("intro")}</div>
        <h2>${a("teaser")}</h2><p>${a("teaserText")}</p>
-       <a class="press-btn" href="#/map">${a("open")} →</a></div>
+       <div class="actions"><a class="press-btn" href="#/map">${a("open")} →</a>
+       <a class="press-btn subtle" href="#/coverage">${h(t("nav_coverage"))} →</a></div></div>
        <figure><a href="#/map" aria-label="${a('open')}">${mod.geography({index,geo,lakes,s:a,lang,mini:true})}</a>
        <figcaption>${a("parsed")} · ${mod.geoSource(geo)}</figcaption></figure>`;
      teaser.hidden=false;

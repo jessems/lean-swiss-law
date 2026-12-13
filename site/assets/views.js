@@ -393,6 +393,7 @@ export async function renderHomeView(root, ctx) {
               <div><dd id="hero-stat-cantons">–</dd><dt>${escHtml(t("hero2_stat_cantons"))}</dt></div>
             </dl>
             <div class="hero-v2-ctas">
+              <a class="btn" href="#/coverage">${escHtml(t("nav_coverage"))} →</a>
               <a class="btn btn-primary" href="#/review">${escHtml(t("nav_review"))} →</a>
               <a class="btn" href="#/federal">${escHtml(t("hero_cta_federal"))}</a>
               <a class="btn" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>

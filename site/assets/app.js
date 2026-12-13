@@ -385,6 +385,7 @@ async function routeNow() {
 
   const t = createTranslator(uiLang);
 
+  document.body.classList.toggle("law-coverage", parsed.route === "coverage");
   document.body.classList.toggle("law-map", parsed.route === "map");
   document.body.classList.toggle("front", parsed.route === "home");
   document.getElementById("site-menu").open = false;
@@ -439,6 +440,24 @@ async function routeNow() {
     const mod = await import("./front.js");
     if (seq !== renderSeq) return;
     mod.renderFront(main, ctx);
+  } else if (parsed.route === "coverage") {
+    document.title = t("nav_coverage") + " · Lean Swiss Law";
+    main.innerHTML = `<div class="container loading-state" role="status">${escHtml(t("loading"))}</div>`;
+    try {
+      const [mod, data] = await Promise.all([import("./coverage.js"), fetchJson("./data/coverage.json")]);
+      if (seq !== renderSeq) return;
+      mod.renderCoverage(main, ctx, parsed.params, data);
+    } catch (err) {
+      if (seq !== renderSeq) return;
+      console.error(err);
+      const message = {
+        en: "Could not load coverage data.", de: "Die Prüfdaten konnten nicht geladen werden.",
+        fr: "Impossible de charger les données de couverture.", it: "Impossibile caricare i dati di copertura.",
+      }[uiLang];
+      main.innerHTML = `<div class="container"><p role="alert">${message}</p>
+        <button class="btn">${escHtml(t("nav_coverage"))} ↻</button> · <a href="#/map">${escHtml(t("nav_map"))}</a></div>`;
+      main.querySelector("button").onclick = routeNow;
+    }
   } else if (parsed.route === "map") {
     document.title = t("nav_map")+" · Lean Swiss Law";
     main.innerHTML = `<div class="container loading-state">${escHtml(t("canton_map_loading"))}</div>`;

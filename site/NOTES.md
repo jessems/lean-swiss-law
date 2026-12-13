@@ -180,3 +180,33 @@ node --experimental-default-type=module --test tests/atlas.test.mjs
 ```
 
 The builder verifies the recorded portal excerpts for the two cantonal dates and checks the inventory joins. If the set of date findings or the geography changes, review the map annotation positions in `site/assets/atlasGeo.js` and refresh `site/assets/atlas-card.png` alongside the map.
+
+## Coverage overview
+
+[Coverage](https://jessems.github.io/lean-swiss-law/coverage/) joins the inventory to the recorded test runs. The number of known records is a count of distinct jurisdiction–act number pairs in these sources. It includes catalogue entries whose current status is unknown. It is unsuitable as an estimate of how many laws are in force in Switzerland.
+
+- Federal law uses the domestic SR 1–9 plan. The two records with earlier XML retain that warning. An empty structural tree can still have XML and text checks. The unavailable SR 432.303.2 entry links the planned 2010 abstract and a [related Fedlex edition](https://www.fedlex.admin.ch/eli/cc/2015/869/it).
+- The 19 independent canton registers use their in-force numbers. The map measures numbering coverage. The coverage tiles measure at least one check, which also includes comparisons that ran without a numbering parse. Unmatched tested records remain searchable outside the register counts.
+- For GE, NE, TI and VD, the tile gives the count of acts with runs. For JU, SZ and ZH it gives only the count of numbered catalogue records. No percentage is calculated for these seven cantons. An unmatched catalogue entry gets no positive run evidence, no language claim and no inferred legal status.
+- For a record with no run, “file listed” means the rendering inventory contains the number. It says nothing about parseability. “No matching file” means that inventory lacks the number, or that the federal plan lacked trilingual XML. “Catalogue only” refers to supplementary metadata.
+- Each test row counts a checked act once even across multiple languages. The signals column uses the unit described by that row's disclosure. Only the date check groups its language occurrences as one impossible date per affected act in this edition. The correction register covers a separate review that also considered scheduled versions. Its total must stay separate.
+
+### Inputs and reproducibility
+
+After rebuilding the atlas, run the following from the project root. These commands need no private cache, network connection or third-party packages.
+
+```sh
+python3 -I tools/build_site_coverage.py
+python3 -I tools/build_site_coverage.py --check
+node --experimental-default-type=module --test tests/atlas.test.mjs tests/coverage.test.mjs
+```
+
+The [JSON file](data/coverage.json) declares the row columns and test order. Each test cell is a non-negative signal count if the check ran. The three reserved values are –1 for a missing run, –2 for a test outside the collection's scope, and –3 for an act without tagged footnote links. The downloadable CSV spells out these values as `not_run`, `outside_scope` and `no_input`. The export contains every filtered result across pages. Import act numbers as text to preserve zeros.
+
+The builder checks the federal plan, date and reference logs, theorem list and published finding counts. Both cantonal reference scans iterate `cantonal_text.act_list()`, the same inputs as the numbering checker. The builder reconciles their per-language totals and checks coverage against the date and comparison records.
+
+Three small input files preserve evidence beyond the atlas.
+
+* `data/coverage/wording_coverage.csv` records snapshot consolidations, aligned parts, five types of wording alerts and the separate negation filter. The scan import verifies the review identifiers, includes only snapshot counts, and treats zero alignments as missing comparisons. Refresh it with `python3 -I tools/build_site_coverage.py --import-scan PATH/TO/register.json` after updating the review register.
+* `data/coverage/skipped_titles.json` preserves metadata for skipped acts. Titles for 23 entries come from `parse_akn.parse_bytes` on the German, French and Italian files named in the federal plan. The remaining title comes from the Fedlex metadata query for the planned abstract. The builder checks every identifier against the plan.
+* `data/coverage/coverage_catalogues.csv.gz` retains titles, identifiers, language, source and links only. The [second reader's index](https://github.com/jonashertner/swisslaw-git/blob/0a064cfad1954d929c88bc08009d1b77ce0ae0d7/index.csv) supplies cantonal rows marked in force for GE, JU, NE, VD and ZH. [Ticino's index](https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/elenco-atti/) supplies the numbers and titles captured on 13 December 2026. The builder checks the official page matches for GE, VD and TI. The [primary archive](https://github.com/benjamin-arfa/swiss-law/tree/c5f9137565b8520591492145a1c83c5fd6f1982b) supplies NE 766.402 and the numbered entries of the SZ catalogue. Those 578 SZ records have a corresponding archived file. The source includes historical texts. Four unnumbered entries were excluded. No request was made to the Schwyz portal.

@@ -25,6 +25,7 @@ function panel(selected, index, lang, s, t) {
   const catalog = catalogs[selected]
     ? `<a href="${catalogs[selected]}" target="_blank" rel="noopener noreferrer">${s("official")} ↗</a>`
     : "";
+  const coverage = `<a href="${h(buildHash("coverage", {scope:selected || "CH"}))}">${t("nav_coverage")} →</a>`;
   const intro = `<div class="at-identity">
     <div class="rubric">${c ? selected + " · " + s("cantonal") : "CH · " + ch.snapshot}</div>
     ${c ? `<button data-select="" class="at-text">← ${s("federal")}</button>` : ""}</div>
@@ -35,7 +36,7 @@ function panel(selected, index, lang, s, t) {
       `
     <div class="at-unavailable"><i class="at-tone-na"></i> ${s("noParse")}</div>
     <p>${s(c.scope)}</p><p>${s("absent")}</p>
-    <div class="at-actions">${catalog}<button class="at-text" data-jump="compare">${s("index")} ↓</button></div>`
+    <div class="at-actions">${catalog}${coverage}<button class="at-text" data-jump="compare">${s("index")} ↓</button></div>`
     );
   const stats = (key, n, filter = key, label = s(key)) => {
     const tag = filter && n ? "button" : "div";
@@ -70,7 +71,7 @@ function panel(selected, index, lang, s, t) {
       ${stats("published", ch.published)}
       <a href="#/review" class="at-stat"><span>${s("provisions")}</span><b>${num(ch.review)}</b><span>↗</span></a>
     </div>${dateNote}
-    <div class="at-actions">${action}<a href="#/federal">${t("nav_federal")} ↗</a></div>`
+    <div class="at-actions">${action}${coverage}<a href="#/federal">${t("nav_federal")} ↗</a></div>`
     );
   const indexed = c.scope === "index";
   return (
@@ -94,7 +95,7 @@ function panel(selected, index, lang, s, t) {
       ${Object.keys(c.confirmed).length ? stats("confirmed", Object.keys(c.confirmed).length) : ""}
       ${stats("targets", c.targets)}
     </div>${dateNote}
-    <div class="at-actions">${action}${catalog}${c.compared ? `<a href="#/canton/${selected}">${s("comparison")} ↗</a>` : ""}</div>`
+    <div class="at-actions">${action}${coverage}${catalog}${c.compared ? `<a href="#/canton/${selected}">${s("comparison")} ↗</a>` : ""}</div>`
   );
 }
 
@@ -120,7 +121,7 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
   root.innerHTML = `<div class="container atlas">
     <header class="at-heading"><div><h1>${title} <em>${accent}</em></h1>
       <p>${s("subtitle")}</p></div>
-      <div class="at-jumps"><button data-jump="subjects">${s("subject")} ↓</button>
+      <div class="at-jumps"><a href="#/coverage">${h(t("nav_coverage"))} →</a><button data-jump="subjects">${s("subject")} ↓</button>
       <button data-jump="compare">${s("index")} ↓</button>
       <button data-copy><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path d="M8 5H5a5 5 0 0 0 0 10h3m4 0h3a5 5 0 0 0 0-10h-3M5 10h10" fill="none" stroke="currentColor" stroke-width="1.7"/></svg> ${s("copy")}</button>
       <input hidden readonly aria-label="${s("copy")}"></div></header>
