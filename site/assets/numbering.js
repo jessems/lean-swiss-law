@@ -186,7 +186,7 @@ function tr(lang) {
   return (k, vars = {}) => String(d[k] ?? S.en[k] ?? k).replace(/\{(\w+)\}/g, (_, v) => (v in vars ? vars[v] : `{${v}}`));
 }
 
-function clsLabel(c, lang) {
+export function clsLabel(c, lang) {
   return (CLASS_LABEL[lang] || CLASS_LABEL.en)[c] || c;
 }
 
@@ -195,7 +195,7 @@ function fmtPct(v, lang) {
   return new Intl.NumberFormat(loc, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(v) + " %";
 }
 
-function whereText(f) {
+export function whereText(f) {
   if (f.b !== "") return `${f.key} · ${f.a} → ${f.b}`;
   return f.cls.startsWith("dup_eid") ? f.eid : `${f.key} · ${f.a}`;
 }

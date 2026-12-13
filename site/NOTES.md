@@ -139,3 +139,44 @@ Open `http://127.0.0.1:8000/lean-swiss-law/`.
    - Hover/focus tooltip; click or Enter selects a canton, zooms to it (animated `viewBox`, static under `prefers-reduced-motion`) and fills the side panel with its numbers from `cantons/summary.json` and links (canton page, authority page, official portal). Zoom buttons, Ctrl/⌘ + wheel, drag to pan when zoomed, Escape resets. "Show as table" gives the same content as a table.
    - Official languages per canton are a constant in the module (cantonal constitutions).
    - `tools/build_canton_map.py` now projects the cantons with the same bounding box as `tools/build_map.py` (union of language regions and lakes), so both layers overlay exactly. The previous bottom-of-page canton map section was replaced by this one; the Cantons page keeps its own map.
+
+## Law map
+
+The main navigation and the homepage lead to [the law map](https://jessems.github.io/lean-swiss-law/map/). The earlier language-region and zoomable maps remain under Explore → Overview.
+
+- `#/map` shows the whole collection. For example, `#/map?canton=BE&layer=coverage` opens Bern with the coverage layer active. `#/map?canton=GL&list=GL&filter=dates` opens the Glarus evidence. The copy button uses `map/index.html` for a dedicated link preview and restores the selected language, layer and canton.
+- The countrywide collection appears by SR subject. Every square is an act, including acts skipped during structural comparison. The highlighted category forms a subset of parsed acts. Review leads can include scheduled versions. The language, numbering and review categories may overlap.
+- Selecting a canton highlights the federal acts it cites. A link requires an `ok` result and a match on both the target SR number and the Fedlex act identifier. A repeated citation counts once per target act. The list gives one example of the citing act. The figures include all checked versions, including sources whose official status was unknown or later found to be repealed.
+- The map uses the Swiss Federal Statistical Office’s [ThemaKart 2026](https://www.bfs.admin.ch/asset/de/36390072) boundaries and lakes. Colour represents the selected cantonal measure. The red date annotations refer to the entire canton. The marker is placed at its map label, with no implication about a town or enforcement location.
+
+### Counting rules
+
+The geographic unit is the canton and the record key is its act number. The table and [CSV](data/atlas/cantons.csv) use the same definitions. Empty cells mean the measure is unavailable.
+
+| Field | Meaning |
+| --- | --- |
+| scope | `index` for an independent portal index, `subset` for status on the acts read, `unverified` for a third-party copy, `pdf` or `blocked` where the pipeline could not read structured text |
+| listed | Act numbers marked in force in the independent index |
+| matched | Listed act numbers also read for numbering checks. Coverage is matched divided by listed |
+| parsed | Distinct act numbers read for numbering checks, including any found subsequently to have been repealed |
+| versions | Individual act and language combinations in those checks |
+| gaps | Acts with at least one detected article-numbering jump |
+| official | Acts with a jump found in or confirmed against the official text. A jump can be intentional |
+| dates | Distinct acts with an impossible date also present in the portal excerpt |
+| compared | Acts from the separate multilingual comparison, which includes some PDFs |
+| refs | Acts with at least one main-text citation alert for a repealed act, a repealed article or a missing article. Local targets require an independent status index. Check the context before interpreting an alert |
+| targets | Distinct matching federal acts cited from this canton |
+
+The four multilingual corpora include different inputs from the numbering checks. An act can therefore have a language comparison even if it lacks a numbering parse. The official gap layer excludes unverified readings. References, dates and language comparisons measure different phenomena and should be inspected separately.
+
+### Refresh and verify
+
+After updating the dashboard and review data, run these commands from the repository root with Python 3 and Node 22. The builder reads the checked-in sources and results offline. Commit the generated `site/data/atlas/` files with the source changes.
+
+```sh
+python3 -I tools/build_site_atlas.py
+python3 -I tools/build_site_atlas.py --check
+node --experimental-default-type=module --test tests/atlas.test.mjs
+```
+
+The builder verifies the recorded portal excerpts for the two cantonal dates and checks the inventory joins. If the set of date findings or the geography changes, review the map annotation positions in `site/assets/atlasGeo.js` and refresh `site/assets/atlas-card.png` alongside the map.

@@ -68,7 +68,8 @@ const related = [["152.31","15", "CH-f5d86969bbdccb"], ["412.101.221.90","12","C
 const arrow = '<span aria-hidden="true">↗</span>';
 const icon = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5L15.4 6.5M8.6 13.5l6.8 4"/></svg>';
 
-export function renderFront(root,{lang,t}) {
+export function renderFront(root,ctx) {
+ const {lang,t}=ctx;
  const s=copy[lang], evidence="#/review?id="+storyId;
  const card="./assets/forest-card"+(lang==="en"?"":"-"+lang)+".png";
  const collection=lang==="it"||lang==="fr"?"RS":"SR";
@@ -101,6 +102,7 @@ export function renderFront(root,{lang,t}) {
        <div class="rubric">${label}</div><h3>${title}</h3><p>${desc}</p>
        <div class="story-ref">${collection} ${related[i][0]} · Art. ${related[i][1]} ${arrow}</div></a>`).join("")}</div>
    </section>
+   <section id="map-teaser" hidden></section>
    <section class="brief"><div><div class="rubric">${s.press} · ${collection} 921.01</div><h2>${s.caveat}</h2><p>${s.ask}</p><a href="#/authority/federal-chancellery-publication">${s.contact} →</a></div>
     <div><div class="rubric">${h(t("nav_method"))}</div><p>${s.about}</p><a href="#/explore">${h(t("nav_overview"))} →</a> &nbsp; <a href="./data/downloads/corrections.csv" download>${s.data} ↓</a></div></section>
    <dialog id="share-kit" aria-labelledby="share-title"><form method="dialog"><button aria-label="${s.close}">×</button></form>
@@ -113,6 +115,31 @@ export function renderFront(root,{lang,t}) {
      <p role="status">${s.tip}</p><textarea readonly hidden aria-label="${s.copy}"></textarea>
    </dialog>
  </div>`;
+ const teaser=root.querySelector("#map-teaser");
+ const showMap=async()=>{
+   try {
+     const [mod, geo, lakes, index, {atlasText}] = await Promise.all([
+       import("./atlasGeo.js"), ctx.loadCantonMap(), ctx.loadLanguageMap(), ctx.loadAtlas(), import("./atlasText.js")
+     ]);
+     if (!teaser.isConnected) return;
+     const a=atlasText(lang);
+     teaser.innerHTML=`<div><div class="rubric">${a("intro")}</div>
+       <h2>${a("teaser")}</h2><p>${a("teaserText")}</p>
+       <a class="press-btn" href="#/map">${a("open")} →</a></div>
+       <figure><a href="#/map" aria-label="${a('open')}">${mod.geography({index,geo,lakes,s:a,lang,mini:true})}</a>
+       <figcaption>${a("parsed")} · ${mod.geoSource(geo)}</figcaption></figure>`;
+     teaser.hidden=false;
+   } catch { /* The main navigation always links to the atlas. */ }
+ };
+ if ('IntersectionObserver' in window) {
+   const observer = new IntersectionObserver(items=>{
+     if (!teaser.isConnected || items.some(item=>item.isIntersecting)) {
+       observer.disconnect();
+       if (teaser.isConnected) showMap();
+     }
+   }, {rootMargin:'350px'});
+   observer.observe(root.querySelector('.stories'));
+ } else showMap();
  const dialog=root.querySelector("dialog"), status=dialog.querySelector("[role=status]");
  root.querySelector("#share-story").onclick=()=>dialog.showModal();
  dialog.onclick=e=>{if(e.target===dialog)dialog.close()};

@@ -385,6 +385,7 @@ async function routeNow() {
 
   const t = createTranslator(uiLang);
 
+  document.body.classList.toggle("law-map", parsed.route === "map");
   document.body.classList.toggle("front", parsed.route === "home");
   document.getElementById("site-menu").open = false;
   document.title = parsed.route === "home" ? t("nav_leads")+" · Lean Swiss Law" : "Lean Swiss Law · "+t("nav_explore");
@@ -408,6 +409,8 @@ async function routeNow() {
     lang: uiLang,
     t,
     navigate,
+    loadAtlas: (part = "index") => fetchJson(`./data/atlas/${encodeURIComponent(part)}.json`),
+    loadActIndex: () => fetchJson("./data/search_index.json"),
     loadCorpusMap: () => fetchJson("./data/corpus_map.json"),
     loadLanguageMap: () => fetchJson("./data/language_map.json"),
     loadChapter: (ch) => fetchJson(`./data/chapters/sr_${encodeURIComponent(ch)}.json`),
@@ -436,6 +439,23 @@ async function routeNow() {
     const mod = await import("./front.js");
     if (seq !== renderSeq) return;
     mod.renderFront(main, ctx);
+  } else if (parsed.route === "map") {
+    document.title = t("nav_map")+" · Lean Swiss Law";
+    main.innerHTML = `<div class="container loading-state">${escHtml(t("canton_map_loading"))}</div>`;
+    try {
+      const [mod, index, geo, lakes] = await Promise.all([
+        import("./atlas.js"), ctx.loadAtlas(), ctx.loadCantonMap(), ctx.loadLanguageMap()
+      ]);
+      if (seq !== renderSeq) return;
+      mod.renderAtlas(main, ctx, parsed.params, { index, geo, lakes });
+    } catch (err) {
+      if (seq !== renderSeq) return;
+      console.error(err);
+      main.innerHTML = `<div class="container"><p>${escHtml(t("canton_map_error"))}</p>
+        <button class="btn">${escHtml(t("nav_map"))} ↻</button> · <a href="#/federal">${escHtml(t("nav_federal"))}</a>
+        · <a href="#/cantons">${escHtml(t("nav_cantons"))}</a></div>`;
+      main.querySelector("button").onclick = routeNow;
+    }
   } else if (parsed.route === "explore") {
     await renderHomeView(main, ctx);
   } else if (parsed.route === "federal") {
