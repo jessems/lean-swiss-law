@@ -444,9 +444,13 @@ async function routeNow() {
     document.title = t("nav_coverage") + " · Lean Swiss Law";
     main.innerHTML = `<div class="container loading-state" role="status">${escHtml(t("loading"))}</div>`;
     try {
-      const [mod, data] = await Promise.all([import("./coverage.js"), fetchJson("./data/coverage.json")]);
+      const [mod, data, structure] = await Promise.all([
+        import("./coverage.js"),
+        fetchJson("./data/coverage.json"),
+        fetchJson("./data/structure.json").catch(() => null),
+      ]);
       if (seq !== renderSeq) return;
-      mod.renderCoverage(main, ctx, parsed.params, data);
+      mod.renderCoverage(main, ctx, parsed.params, data, structure);
     } catch (err) {
       if (seq !== renderSeq) return;
       console.error(err);

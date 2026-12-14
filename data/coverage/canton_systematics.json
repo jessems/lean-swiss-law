@@ -1,0 +1,1929 @@
+{
+ "AG": {
+  "abbr": "SAR",
+  "name": {
+   "de": "Systematische Sammlung des Aargauischen Rechts"
+  },
+  "source": "https://gesetzessammlungen.ag.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '110.000' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staatsrechtliche Grundlagen – Organisation"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht – Strafrecht – Rechtspflege"
+    },
+    "domain": "2",
+    "mixed": true
+   },
+   "3": {
+    "label": {
+     "de": "Gesundheit"
+    },
+    "domain": "8"
+   },
+   "4": {
+    "label": {
+     "de": "Erziehung – Wissenschaft – Kultur"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Gesamtverteidigung – Polizei – Feuerwehr"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen – Steuern – Staatliche Monopole"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft – Verkehr"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "AG does NOT use 'Staat – Volk – Behörden': official division 1 is 'Staatsrechtliche Grundlagen – Organisation'; division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "AI": {
+  "abbr": "GS",
+  "name": {
+   "de": "Gesetzessammlung des Kantons Appenzell Innerrhoden"
+  },
+  "source": "https://ai.clex.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '101.000' -> '1'); the official systematic numbers of the divisions are 100, 200, ... 900 (given as 'number')",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat - Volk - Behörden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Privatrecht"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Bildung und Kultur"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Sicherheit"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raumplanungs- und Baurecht"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit - Umwelt - Arbeit - Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Wirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "AR": {
+  "abbr": "bGS",
+  "name": {
+   "de": "Bereinigte Gesetzessammlung des Kantons Appenzell Ausserrhoden"
+  },
+  "source": "https://ar.clex.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '111.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat, Volk, Behörden und Gemeinden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht, Zivilrechtspflege, Vollstreckung"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht, Strafrechtspflege, Strafvollzug"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Erziehung, Kultur"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Landesverteidigung, Polizei"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen, Regalien"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Bauwesen, öffentliche Werke, Energie und Verkehr"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit, Arbeit, soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "BE": {
+  "abbr": "BSG",
+  "name": {
+   "de": "Bernische Systematische Gesetzessammlung",
+   "fr": "Recueil systématique des lois bernoises"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/de/entities/4/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit (number '101.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat, Volk, Behörden",
+     "fr": "État, peuple, autorités"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht, Zivilrechtspflege, Vollstreckung",
+     "fr": "Droit privé, procédure civile, exécution"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht, Strafrechtspflege, Strafvollzug",
+     "fr": "Droit pénal, procédure pénale, exécution"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Kirche, Kultur, Ausbildung und Wissenschaft",
+     "fr": "Église, culture, éducation et sciences"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Landesverteidigung, Polizei",
+     "fr": "Défense nationale, police"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen, Regalien",
+     "fr": "Finances, régales"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Bauwesen, öffentliche Werke, Energie und Verkehr",
+     "fr": "Constructions, travaux publics, énergie, transports et communications"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit, Arbeit, soziale Sicherheit",
+     "fr": "Santé, travail, sécurité sociale"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft",
+     "fr": "Économie"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "official portal (belex.sites.be.ch) unreachable from this network (TCP timeout); titles read from LexFind; division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "BL": {
+  "abbr": "SGS",
+  "name": {
+   "de": "Systematische Gesetzessammlung des Kantons Basel-Landschaft"
+  },
+  "source": "https://bl.clex.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '100.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat, Volk, Behörden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Rechtspflege, Vollzugserlasse zu ZGB, OR"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Finanzen"
+    },
+    "domain": "6"
+   },
+   "4": {
+    "label": {
+     "de": "Bau, Werke, Verkehr, Energie"
+    },
+    "domain": "7"
+   },
+   "5": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   },
+   "6": {
+    "label": {
+     "de": "Kultur, Bildung, Ausbildung"
+    },
+    "domain": "4"
+   },
+   "7": {
+    "label": {
+     "de": "Öffentliche Sicherheit, Umweltschutz"
+    },
+    "domain": "5",
+    "mixed": true
+   },
+   "8": {
+    "label": {
+     "de": "Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Gesundheit"
+    },
+    "domain": "8"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "BS": {
+  "abbr": "SG",
+  "name": {
+   "de": "Systematische Gesetzessammlung des Kantons Basel-Stadt"
+  },
+  "source": "https://www.gesetzessammlung.bs.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "letter prefix if the number starts with letters (municipal collections: 'BaB 111.100' -> 'BaB'; prefixes BaB, BeB, BeE, RiB, RiE), otherwise first digit ('111.100' -> '1')",
+  "rule": "digit",
+  "prefixes": [
+   "BaB",
+   "BeB",
+   "BeE",
+   "RiB",
+   "RiE"
+  ],
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staatsrechtliche Grundlagen · Organisation"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht · Strafrecht · Rechtspflege"
+    },
+    "domain": "2",
+    "mixed": true
+   },
+   "3": {
+    "label": {
+     "de": "Gesundheit"
+    },
+    "domain": "8"
+   },
+   "4": {
+    "label": {
+     "de": "Erziehung Wissenschafts- und Kulturpflege"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Polizei · Militär · Feuerwehr"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen · Staatliche Liegenschaften und Materiallagerplätze · Monopole"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raum- und Bauordnung · Energie · Umweltschutz"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Arbeit · Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Wirtschaft und Verkehr"
+    },
+    "domain": "9"
+   },
+   "BaB": {
+    "label": {
+     "de": "Bürgergemeinde Basel"
+    },
+    "domain": ""
+   },
+   "BeB": {
+    "label": {
+     "de": "Bürgergemeinde Bettingen"
+    },
+    "domain": ""
+   },
+   "BeE": {
+    "label": {
+     "de": "Einwohnergemeinde Bettingen"
+    },
+    "domain": ""
+   },
+   "RiB": {
+    "label": {
+     "de": "Bürgergemeinde Riehen"
+    },
+    "domain": ""
+   },
+   "RiE": {
+    "label": {
+     "de": "Einwohnergemeinde Riehen"
+    },
+    "domain": ""
+   }
+  },
+  "note": "BaB = Bürgergemeinde Basel, BeB = Bürgergemeinde Bettingen, BeE = Einwohnergemeinde Bettingen, RiB = Bürgergemeinde Riehen, RiE = Einwohnergemeinde Riehen (municipal law in the cantonal collection); division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "FR": {
+  "abbr": "SGF",
+  "name": {
+   "de": "Systematische Gesetzessammlung des Kantons Freiburg",
+   "fr": "Recueil systématique de la législation fribourgeoise"
+  },
+  "source": "https://bdlf.fr.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '10.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat - volk - behörden",
+     "fr": "État - peuple - autorités"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Privatrecht - zivilprozess - zwangsvollstreckung",
+     "fr": "Droit privé - procédure civile - exécution forcée"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht - strafprozess - strafvollzug",
+     "fr": "Droit pénal - procédure pénale - exécution"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Bildung - kultur - sport",
+     "fr": "Formation - culture - sport"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Landesverteidigung - polizei",
+     "fr": "Défense nationale - police"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen",
+     "fr": "Finances"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raumordnung - energie - verkehr",
+     "fr": "Aménagement - énergie - transports"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Umweltschutz - gesundheit - sozialwesen",
+     "fr": "Environnement - santé - affaires sociales"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Wirtschaft",
+     "fr": "Économie"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "GE": {
+  "abbr": "RSG",
+  "name": {
+   "fr": "Recueil systématique de la législation genevoise"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/fr/entities/8/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first letter ('A 1 01' -> 'A')",
+  "rule": "letter",
+  "divisions": {
+   "A": {
+    "label": {
+     "fr": "Structure cantonale et principes fondamentaux"
+    },
+    "domain": "1"
+   },
+   "B": {
+    "label": {
+     "fr": "Organisation du canton"
+    },
+    "domain": "1"
+   },
+   "C": {
+    "label": {
+     "fr": "Instruction publique, culture"
+    },
+    "domain": "4"
+   },
+   "D": {
+    "label": {
+     "fr": "Finances et contributions"
+    },
+    "domain": "6"
+   },
+   "E": {
+    "label": {
+     "fr": "Droit civil et droit pénal, organisation judiciaire et procédure"
+    },
+    "domain": "2"
+   },
+   "F": {
+    "label": {
+     "fr": "Police"
+    },
+    "domain": "5"
+   },
+   "G": {
+    "label": {
+     "fr": "Militaire, protection civile et défense générale"
+    },
+    "domain": "5"
+   },
+   "H": {
+    "label": {
+     "fr": "Transports et communications"
+    },
+    "domain": "7"
+   },
+   "I": {
+    "label": {
+     "fr": "Commerce, industrie, arts et métiers, logement"
+    },
+    "domain": "9"
+   },
+   "J": {
+    "label": {
+     "fr": "Législation sociale"
+    },
+    "domain": "8"
+   },
+   "K": {
+    "label": {
+     "fr": "Santé"
+    },
+    "domain": "8"
+   },
+   "L": {
+    "label": {
+     "fr": "Domaine public et travaux"
+    },
+    "domain": "7"
+   },
+   "M": {
+    "label": {
+     "fr": "Agriculture, forêts, chasse et pêche"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "GL": {
+  "abbr": "GS",
+  "name": {
+   "de": "Systematische Gesetzessammlung des Kantons Glarus"
+  },
+  "source": "https://gesetze.gl.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "roman volume = token before the first space ('I A/1/1' -> 'I', 'VIII E/25/5' -> 'VIII')",
+  "rule": "roman",
+  "divisions": {
+   "I": {
+    "label": {
+     "de": "Verfassung und Rechte des Volkes"
+    },
+    "domain": "1"
+   },
+   "II": {
+    "label": {
+     "de": "Organisation des Kantons und der Gemeinden"
+    },
+    "domain": "1"
+   },
+   "III": {
+    "label": {
+     "de": "Gerichtswesen – Zivilrecht – Strafrecht"
+    },
+    "domain": "2"
+   },
+   "IV": {
+    "label": {
+     "de": "Kirche – Schule – Kultur"
+    },
+    "domain": "4"
+   },
+   "V": {
+    "label": {
+     "de": "Schutz und Abwehr"
+    },
+    "domain": "5"
+   },
+   "VI": {
+    "label": {
+     "de": "Finanzen – Regalien"
+    },
+    "domain": "6"
+   },
+   "VII": {
+    "label": {
+     "de": "Raumplanung – Bauwesen – Öffentliche Werke – Verkehr – Energie"
+    },
+    "domain": "7"
+   },
+   "VIII": {
+    "label": {
+     "de": "Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "IX": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "GR": {
+  "abbr": "BR",
+  "name": {
+   "de": "Bündner Rechtsbuch",
+   "it": "Codice retico"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/de/entities/10/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit (number '110.100' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Grundlagen, Bürgerrecht, Organisation",
+     "it": "Norme fondamentali, cittadinanza, organizzazione"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht, Vollstreckung",
+     "it": "Diritto civile, esecuzione"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Rechtspflege",
+     "it": "Rimedi giuridici"
+    },
+    "domain": "2",
+    "mixed": true
+   },
+   "4": {
+    "label": {
+     "de": "Kirche, Erziehung, Berufsbildung, Kultur, Naturschutz",
+     "it": "Chiesa, educazione, formazione professionale, cultura, protezione della natura"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Gesundheit, Arbeit, Sozialrecht",
+     "it": "Igiene, lavoro, diritto sociale"
+    },
+    "domain": "8"
+   },
+   "6": {
+    "label": {
+     "de": "Polizei, Militär, Bevölkerungsschutz, Zivilschutz",
+     "it": "Polizia, militare, protezione della popolazione, protezione civile"
+    },
+    "domain": "5"
+   },
+   "7": {
+    "label": {
+     "de": "Finanzwesen, Regalien",
+     "it": "Finanze, regalie"
+    },
+    "domain": "6"
+   },
+   "8": {
+    "label": {
+     "de": "Planung, Bau, Wasserwirtschaft, Gewässerschutz, Umweltschutz, Gebäude- und Elementarschadenversicherung, Schätzungen, Verkehr",
+     "it": "Pianificazione, costruzioni, economia idrica, protezione delle acque, protezione dell'ambiente, assicurazione fabbricati e dei danni causati dalla natura, stime, trasporti"
+    },
+    "domain": "7"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft",
+     "it": "Economia pubblica"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "official portal (gr-lex.gr.ch) unreachable from this network (TCP timeout); titles read from LexFind; division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "JU": {
+  "abbr": "RSJU",
+  "name": {
+   "fr": "Recueil systématique du droit jurassien"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/fr/entities/11/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit (number '101' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "fr": "État, peuple, autorités"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "fr": "Droit privé, procédure civile, exécution"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "fr": "Droit pénal, procédure pénale, exécution"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "fr": "Éducation, science, culture, Église"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "fr": "Défense nationale, police"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "fr": "Finances, régales"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "fr": "Constructions, travaux publics, énergie, transports et communications"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "fr": "Santé, travail, sécurité sociale"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "fr": "Économie"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "rsju.jura.ch API blocked (WAF); titles read from LexFind; division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "LU": {
+  "abbr": "SRL",
+  "name": {
+   "de": "Systematische Rechtssammlung des Kantons Luzern"
+  },
+  "source": "https://srl.lu.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "range of the integer part of the SRL number (letter suffix stripped: '195a' -> 195): 1-199 -> '1', 200-259 -> '2', 260-299 -> '3', 300-399 -> '4', 400-599 -> '5', 600-699 -> '6', 700-799 -> '7', 800-899 -> '8', 900-999 -> '9' (Band number; ranges inferred from all in-force acts on srl.lu.ch, see 'range' and 'observed')",
+  "rule": "range",
+  "ranges": [
+   [
+    1,
+    199,
+    "1"
+   ],
+   [
+    200,
+    259,
+    "2"
+   ],
+   [
+    260,
+    299,
+    "3"
+   ],
+   [
+    300,
+    399,
+    "4"
+   ],
+   [
+    400,
+    599,
+    "5"
+   ],
+   [
+    600,
+    699,
+    "6"
+   ],
+   [
+    700,
+    799,
+    "7"
+   ],
+   [
+    800,
+    899,
+    "8"
+   ],
+   [
+    900,
+    999,
+    "9"
+   ]
+  ],
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Grundlagen und Organisation von Kanton und Gemeinden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Organisation Zivil- und Strafrechtspflege"
+    },
+    "domain": "2",
+    "mixed": true
+   },
+   "4": {
+    "label": {
+     "de": "Strafrecht; Polizei, Militär, Zivilschutz"
+    },
+    "domain": "3",
+    "mixed": true
+   },
+   "5": {
+    "label": {
+     "de": "Bildung und Kultur"
+    },
+    "domain": "4"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Umwelt, Bauwesen, öffentliche Werke, Verkehr"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit, Arbeit, soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "NE": {
+  "abbr": "RSN",
+  "name": {
+   "fr": "Recueil systématique de la législation neuchâteloise"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/fr/entities/13/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit (number '101' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "fr": "État – Peuple – Autorités"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "fr": "Droit privé – Procédure civile – Exécution"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "fr": "Droit pénal – Procédure pénale – Exécution"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "fr": "Enseignement – Science – Culture – Environnement"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "fr": "Défense générale – Police"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "fr": "Finances"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "fr": "Travaux publics – Énergie – Transports et communications"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "fr": "Santé – Travail – Sécurité sociale – Dommages dus aux éléments"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "fr": "Économie"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "NW": {
+  "abbr": "NG",
+  "name": {
+   "de": "Nidwaldner Gesetzessammlung"
+  },
+  "source": "https://gesetze.nw.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '111.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat - Volk - Behörden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht - Strafrecht - Rechtspflege - Vollzug"
+    },
+    "domain": "2",
+    "mixed": true
+   },
+   "3": {
+    "label": {
+     "de": "Bildung - Kultur"
+    },
+    "domain": "4"
+   },
+   "4": {
+    "label": {
+     "de": "Militär - Zivilschutz"
+    },
+    "domain": "5"
+   },
+   "5": {
+    "label": {
+     "de": "Finanzen"
+    },
+    "domain": "6"
+   },
+   "6": {
+    "label": {
+     "de": "Bau - Strassen - Wasser - Energie - Verkehr"
+    },
+    "domain": "7"
+   },
+   "7": {
+    "label": {
+     "de": "Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "8": {
+    "label": {
+     "de": "Wirtschaft"
+    },
+    "domain": "9"
+   },
+   "9": {
+    "label": {
+     "de": "Polizei"
+    },
+    "domain": "5"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "OW": {
+  "abbr": "GDB",
+  "name": {
+   "de": "Gesetzessammlung des Kantons Obwalden (Gesetzesdatenbank)"
+  },
+  "source": "https://gdb.ow.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '101.0' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Grundlagen und organisation"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht, vollstreckung"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Erziehung, bildung, kultur"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Sicherheit, bevölkerungsschutz"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen, regalien, staatliche unternehmungen"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raum- und bauordnung, öffentliche werke, energie, verkehr, umweltschutz"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit, arbeit, soziale sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "SG": {
+  "abbr": "sGS",
+  "name": {
+   "de": "Systematische Gesetzessammlung des Kantons St.Gallen"
+  },
+  "source": "https://www.gesetzessammlung.sg.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '111.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Grundlagen und Organisation von Kanton und Gemeinden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Erziehung, Bildung, Kultur"
+    },
+    "domain": "4"
+   },
+   "3": {
+    "label": {
+     "de": "Gesundheitspflege, Sozialversicherung, Fürsorge"
+    },
+    "domain": "8"
+   },
+   "4": {
+    "label": {
+     "de": "Landesverteidigung, öffentliche Sicherheit und Ordnung"
+    },
+    "domain": "5"
+   },
+   "5": {
+    "label": {
+     "de": "Arbeit und Gewerbe"
+    },
+    "domain": "9",
+    "mixed": true
+   },
+   "6": {
+    "label": {
+     "de": "Landwirtschaft, Tierhaltung, Waldwirtschaft, Umweltschutz"
+    },
+    "domain": "9"
+   },
+   "7": {
+    "label": {
+     "de": "Verkehr, öffentliches Baurecht, Energie, Gewässernutzung und -schutz"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Öffentliche Finanzen, Regalien, staatliche Unternehmungen, Feuerschutz"
+    },
+    "domain": "6"
+   },
+   "9": {
+    "label": {
+     "de": "Zivilrecht, Strafrecht, Rechtspflege"
+    },
+    "domain": "2",
+    "mixed": true
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "SH": {
+  "abbr": "SHR",
+  "name": {
+   "de": "Schaffhauser Rechtsbuch"
+  },
+  "source": "https://rechtsbuch.sh.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '101.000' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat - Volk - Behörden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Privatrecht - Zivilrechtspflege - Vollstreckung"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht - Strafrechtspflege - Strafvollzug - Opferhilfe"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Erziehung - Kultur - Natur- und Heimatschutz"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Gesamtverteidigung - Wehrdienste"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Wirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "SO": {
+  "abbr": "BGS",
+  "name": {
+   "de": "Bereinigte Gesetzessammlung des Kantons Solothurn"
+  },
+  "source": "https://bgs.so.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '111.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Grundlagen, Organisation, Gemeinden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht, Zivilprozessrecht, Vollstreckung"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht, Strafprozessordnung, Strafvollzug"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Schule, Kirche, Kultur"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Polizei, Militär, Zivilschutz"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen, Regalien"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Bauwesen, öffentliche Werke, Verkehr"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit, Arbeit, Sozialrecht"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "SZ": {
+  "abbr": "SRSZ",
+  "name": {
+   "de": "Systematische Gesetzsammlung des Kantons Schwyz"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/de/entities/19/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit (number '100.000' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "0": {
+    "label": {
+     "de": "Register"
+    },
+    "domain": ""
+   },
+   "1": {
+    "label": {
+     "de": "Grundlagen und Organisation, öffentliche Abgaben"
+    },
+    "domain": "1",
+    "mixed": true
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht, Strafrecht, Rechtspflege"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Volkswirtschaft, Sozialgesetzgebung"
+    },
+    "domain": "9",
+    "mixed": true
+   },
+   "4": {
+    "label": {
+     "de": "Planungs- und Baurecht, Strassen, Wege, Gewässer"
+    },
+    "domain": "7"
+   },
+   "5": {
+    "label": {
+     "de": "Verteidigung, Bevölkerungsschutz, Sicherheit und Gesundheit"
+    },
+    "domain": "5",
+    "mixed": true
+   },
+   "6": {
+    "label": {
+     "de": "Erziehung, Bildung, Kultur"
+    },
+    "domain": "4"
+   },
+   "7": {
+    "label": {
+     "de": "Umwelt- und Tierschutz, Jagd und Fischerei, Verkehr"
+    },
+    "domain": "7"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "TG": {
+  "abbr": "RB",
+  "name": {
+   "de": "Thurgauer Rechtsbuch"
+  },
+  "source": "https://www.rechtsbuch.tg.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '101' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat - Volk - Behörden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Privatrecht - Zivilrechtspflege - Vollstreckung"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht - Strafrechtspflege - Strafvollzug"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Schule - Wissenschaft - Kultur"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Militärwesen - Zivilschutz - Polizeiwesen"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Bauwesen - Öffentliche Werke - Energie - Verkehr"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit - Arbeit - Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "TI": {
+  "abbr": "RL",
+  "name": {
+   "it": "Raccolta delle leggi del Cantone Ticino"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/it/entities/21/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit ('101.000' -> '1'); 'A' holds acts abrogated under the numbering before July 2018 (LexFind only; their numbers start with 'A')",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "it": "Stato - popolo - autorità"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "it": "Diritto civile"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "it": "Diritto penale"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "it": "Scuola - cultura - sport - natura"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "it": "Sicurezza"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "it": "Finanze"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "it": "Edilizia - beni pubblici - energia - trasporti"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "it": "Sanità - ambiente - lavoro - sicurezza sociale"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "it": "Economia"
+    },
+    "domain": "9"
+   },
+   "A": {
+    "label": {
+     "it": "Atti abrogati della numerazione prima del luglio 2018"
+    },
+    "domain": ""
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "UR": {
+  "abbr": "RB",
+  "name": {
+   "de": "Urner Rechtsbuch"
+  },
+  "source": "https://rechtsbuch.ur.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "integer part before the first '.' ('1.1101' -> '1', '10.1111' -> '10', '20.1101' -> '20'); divisions are 1, 2, 3, 9, 10, 20, 30, 40, 50, 60, 70",
+  "rule": "int",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat - Volk"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Politische Rechte - Behörden"
+    },
+    "domain": "1"
+   },
+   "3": {
+    "label": {
+     "de": "Allgemeine Funktionen im Gemeinwesen"
+    },
+    "domain": "1"
+   },
+   "9": {
+    "label": {
+     "de": "Privatrecht - Zivilprozess - Vollstreckung"
+    },
+    "domain": "2"
+   },
+   "10": {
+    "label": {
+     "de": "Schule - Wissenschaft - Kultur"
+    },
+    "domain": "4"
+   },
+   "20": {
+    "label": {
+     "de": "Arbeit - Soziale Sicherheit - Sozialhilfe"
+    },
+    "domain": "8"
+   },
+   "30": {
+    "label": {
+     "de": "Polizeiliche Aufgaben"
+    },
+    "domain": "5"
+   },
+   "40": {
+    "label": {
+     "de": "Pflege der Umwelt - Nutzung der Natur"
+    },
+    "domain": "8"
+   },
+   "50": {
+    "label": {
+     "de": "Verkehr - Transport"
+    },
+    "domain": "7"
+   },
+   "60": {
+    "label": {
+     "de": "Landwirtschaft"
+    },
+    "domain": "9"
+   },
+   "70": {
+    "label": {
+     "de": "Handel - Gewerbe - Industrie"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "VD": {
+  "abbr": "RSV",
+  "name": {
+   "fr": "Recueil systématique de la législation vaudoise"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/fr/entities/23/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit (number '101.00.050923.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "fr": "État - peuple - autorités"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "fr": "Droit privé - procédure civile - exécution"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "fr": "Droit pénal - procédure pénale - exécution"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "fr": "Ecole - science - culture"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "fr": "Défense generale - protection de la population"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "fr": "Finances"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "fr": "Travaux publics - énergie - transports - communications"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "fr": "Santé - travail - sécurité sociale"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "fr": "Économie - coopération technique"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (not separately verified)"
+ },
+ "VS": {
+  "abbr": "SGS",
+  "name": {
+   "de": "Systematische Gesetzessammlung des Kantons Wallis",
+   "fr": "Recueil systématique des lois valaisannes"
+  },
+  "source": "https://lex.vs.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "first digit (number '101.1' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat, Volk, Behörden",
+     "fr": "Etat, peuple, autorités"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Privatrecht, Zivilrechtspflege",
+     "fr": "Droit privé, Procédure civile"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrechtspflege - Strafvollzug",
+     "fr": "Procédure pénale, exécution"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Schule - Wissenschaft - Kultur",
+     "fr": "Ecole - Science - Culture"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Sicherheit",
+     "fr": "Sécurité"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen und Steuern",
+     "fr": "Finances et impôts"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Öffentliche Werke, Energie, Verkehr",
+     "fr": "Travaux, énergie, transports"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit, Soziale Sicherheit",
+     "fr": "Santé, sécurité sociale"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Wirtschaft",
+     "fr": "Economie"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "ZG": {
+  "abbr": "BGS",
+  "name": {
+   "de": "Bereinigte Gesetzessammlung des Kantons Zug"
+  },
+  "source": "https://bgs.zg.ch/api/de/systematic_categories",
+  "verified": true,
+  "rule_note": "if the part before the first '.' has 4 digits, its first two digits ('1021.001' -> '10', Verpflichtungskredite); otherwise first digit ('111.1' -> '1'); '0' (Notrecht) from LexFind only",
+  "rule": "digit",
+  "long": 2,
+  "divisions": {
+   "0": {
+    "label": {
+     "de": "Notrecht"
+    },
+    "domain": ""
+   },
+   "1": {
+    "label": {
+     "de": "Grundlagen, Organisation, Gemeinden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Zivilrecht, Zivilprozess, Vollstreckung"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht, Strafprozess, Strafvollzug"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Schule, Kultur, Natur- und Heimatschutz, Kirche"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Polizei, Militär, Zivilschutz, Notorganisation"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raumplanung, Bauwesen, Gewässer, Energie, Verkehr"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit, Arbeit, soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft, Landwirtschaft, Forst, Gewerbe, Handel, Industrie"
+    },
+    "domain": "9"
+   },
+   "10": {
+    "label": {
+     "de": "Verpflichtungskredite"
+    },
+    "domain": "6"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (abbreviation confirmed in portal settings API)"
+ },
+ "ZH": {
+  "abbr": "LS",
+  "name": {
+   "de": "Zürcher Loseblattsammlung"
+  },
+  "source": "https://www.lexfind.ch/api/frontend/v1/de/entities/26/systematics?active_only=false",
+  "verified": true,
+  "rule_note": "first digit (number '101' -> its first character)",
+  "rule": "digit",
+  "divisions": {
+   "1": {
+    "label": {
+     "de": "Staat – Volk – Behörden"
+    },
+    "domain": "1"
+   },
+   "2": {
+    "label": {
+     "de": "Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch"
+    },
+    "domain": "2"
+   },
+   "3": {
+    "label": {
+     "de": "Strafrecht – Strafvollzug – Opferhilfe"
+    },
+    "domain": "3"
+   },
+   "4": {
+    "label": {
+     "de": "Bildung – Dokumentation – Kultur"
+    },
+    "domain": "4"
+   },
+   "5": {
+    "label": {
+     "de": "Militär – Bevölkerungsschutz – Polizei – Tierschutz"
+    },
+    "domain": "5"
+   },
+   "6": {
+    "label": {
+     "de": "Finanzen – Steuern"
+    },
+    "domain": "6"
+   },
+   "7": {
+    "label": {
+     "de": "Raumplanung – Baurecht – Umwelt – Energie – Verkehr"
+    },
+    "domain": "7"
+   },
+   "8": {
+    "label": {
+     "de": "Gesundheit – Arbeit – Soziale Sicherheit"
+    },
+    "domain": "8"
+   },
+   "9": {
+    "label": {
+     "de": "Volkswirtschaft"
+    },
+    "domain": "9"
+   }
+  },
+  "note": "division titles verified; collection full names from general knowledge (not separately verified)"
+ }
+}

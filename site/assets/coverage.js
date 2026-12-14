@@ -15,6 +15,7 @@ import {
   selectRecords,
   exportRows,
 } from "./coverageModel.js";
+import { structureSection, wireStructure } from "./coverageStructure.js";
 
 const mapForAct = (r) =>
   buildHash("map", {
@@ -310,16 +311,24 @@ function recordList(rows, model, filters, s, num, lang, t) {
     }`;
 }
 
+// The structure section sits between the headline figures and the canton tiles.
+function splitOverview(html) {
+  const at = html.indexOf('<section class="cv-geography">');
+  return at < 0 ? [html, ""] : [html.slice(0, at), html.slice(at)];
+}
+
 function jump(node) {
   node.focus({ preventScroll: true });
   node.scrollIntoView({ block: "start" });
 }
 
-export function renderCoverage(root, { lang, t }, params, data) {
+export function renderCoverage(root, { lang, t }, params, data, structure = null) {
   const s = coverageText(lang);
   const num = (n) => fmtNum(n, lang);
   const model = unpack(data, lang);
   const filters = initialFilters(model, params);
+  const shape = structureSection(model, structure, lang);
+  let node = params.node || "";
   const scopeLabel = (key) =>
     ({
       CH: s("federal"),
@@ -349,8 +358,11 @@ export function renderCoverage(root, { lang, t }, params, data) {
   const resultsLegend = ["clean", "signals", "missing", "na", "noInput"]
     .map((key, i) => `<span><b class="${key}">${["✓", "#", "○", "–", "∅"][i]}</b> ${s(key)}</span>`)
     .join("");
+  const [head, rest] = splitOverview(overview(data, model, s, num, t, lang));
   root.innerHTML = `<div class="container coverage">
-    ${overview(data, model, s, num, t, lang)}
+    ${head}
+    ${shape.html}
+    ${rest}
     <section id="cv-tests" tabindex="-1">
       <div class="cv-line cv-section-head"><h2>${s("tests")}</h2><label>${s("scope")} <select data-group>${scopeOptions}</select></label></div>
       <div id="cv-matrix"></div>
@@ -407,6 +419,7 @@ export function renderCoverage(root, { lang, t }, params, data) {
       q,
       page: page === 1 ? "" : page,
       act,
+      node,
       lang: params.lang ? lang : "",
     });
     if (hash !== location.hash) {
@@ -528,9 +541,25 @@ export function renderCoverage(root, { lang, t }, params, data) {
       }
     }
   });
+  wireStructure(box, shape.tree, lang, shape.t, {
+    focus: node || "root",
+    onFocus: (id) => {
+      node = id;
+      syncURL();
+    },
+    onAct: (key) => {
+      const r = model.lookup.get(key);
+      if (!r) return;
+      change({ scope: r.code, test: "", show: "all", q: "", act: key }, true);
+      const line = $(`[data-act="${CSS.escape(key)}"]`);
+      if (line) jump(line);
+    },
+  });
   renderMatrix();
   renderList();
-  if (
+  if (node && !filters.act && !filters.q && !filters.test && filters.show === "all" && filters.page === 1 && filters.scope === "all")
+    requestAnimationFrame(() => box.isConnected && $("#st-map").scrollIntoView({ block: "start" }));
+  else if (
     filters.act ||
     filters.q ||
     filters.test ||

@@ -1,0 +1,470 @@
+{
+"1": {
+"de": "Staat - Volk - Behörden",
+"rm": "Stadi - Pievel - Autoritads",
+"en": "State - People - Authorities",
+"it": "Stato - Popolo - Autorità",
+"fr": "État - Peuple - Autorités"
+},
+"10": {
+"de": "Bundesverfassung",
+"fr": "Constitution fédérale",
+"rm": "Constituziun federala",
+"it": "Costituzione federale",
+"en": "Federal Constitution"
+},
+"11": {
+"it": "Stemma. Sede della Confederazione. Festa nazionale",
+"de": "Wappen. Bundessitz. Bundesfeiertag",
+"fr": "Armoiries. Siège de la Confédération. Fête nationale"
+},
+"12": {
+"en": "Security of the Confederation",
+"rm": "Segirezza da la Confederaziun",
+"de": "Sicherheit der Eidgenossenschaft",
+"it": "Sicurezza della Confederazione",
+"fr": "Sécurité de la Confédération"
+},
+"13": {
+"de": "Bund und Kantone",
+"it": "Confederazione e Cantoni",
+"rm": "Confederaziun e chantuns",
+"fr": "Confédération et Cantons"
+},
+"14": {
+"de": "Bürgerrecht. Niederlassung. Aufenthalt",
+"en": "Citizenship, residence, permanent residence",
+"it": "Cittadinanza. Domicilio. Dimora",
+"rm": "Dretg da burgais. Domicil. Dimora",
+"fr": "Droit de cité. Établissement. Séjour"
+},
+"15": {
+"it": "Diritti fondamentali",
+"rm": "Dretgs fundamentals",
+"fr": "Droits fondamentaux",
+"en": "Fundamental rights",
+"de": "Grundrechte"
+},
+"16": {
+"it": "Diritti politici",
+"rm": "Dretgs politics",
+"fr": "Droits politiques",
+"en": "Political rights",
+"de": "Politische Rechte"
+},
+"17": {
+"rm": "Autoritads federalas",
+"it": "Autorità federali",
+"fr": "Autorités fédérales",
+"de": "Bundesbehörden",
+"en": "Federal authorities"
+},
+"18": {
+"de": "Staat und Kirche",
+"it": "Stato e Chiesa",
+"fr": "État et église"
+},
+"19": {
+"fr": "Affaires étrangères",
+"it": "Affari esteri",
+"de": "Auswärtige Angelegenheiten",
+"en": "Foreign affairs"
+},
+"2": {
+"it": "Diritto privato - Procedura civile - Esecuzione",
+"rm": "Dretg privat - Giurisdicziun civila - Execuziun",
+"fr": "Droit privé - Procédure civile - Exécution",
+"de": "Privatrecht - Zivilrechtspflege - Vollstreckung",
+"en": "Private law - Administration of civil justice - Enforcement"
+},
+"21": {
+"en": "Civil Code",
+"fr": "Code civil",
+"it": "Codice civile",
+"rm": "Cudesch civil",
+"de": "Zivilgesetzbuch"
+},
+"22": {
+"fr": "Code des obligations",
+"en": "Code of Obligations",
+"it": "Codice delle obbligazioni",
+"rm": "Dretg d’obligaziuns",
+"de": "Obligationenrecht"
+},
+"23": {
+"de": "Geistiges Eigentum und Datenschutz",
+"en": "Intellectual property and data protection",
+"rm": "Proprietad intellectuala e protecziun da datas",
+"it": "Proprietà intellettuale e protezione dei dati",
+"fr": "Propriété intellectuelle et protection des données"
+},
+"24": {
+"en": " Unfair Competition",
+"it": "Concorrenza sleale",
+"fr": "Concurrence déloyale",
+"de": "Unlauterer Wettbewerb"
+},
+"25": {
+"it": "Cartelli",
+"en": "Cartels",
+"fr": "Cartels",
+"de": "Kartelle"
+},
+"27": {
+"en": "Civil procedure",
+"rm": "Giurisdicziun civila",
+"it": "Procedura civile",
+"fr": "Procédure civile",
+"de": "Zivilrechtspflege"
+},
+"28": {
+"it": "Esecuzione e fallimento",
+"fr": "Poursuite pour dettes et faillite",
+"de": "Schuldbetreibung und Konkurs",
+"rm": "Scussiun e concurs",
+"en": "Enforcement and bankruptcy"
+},
+"29": {
+"it": "Diritto internazionale privato",
+"fr": "Droit international privé",
+"de": "Internationales Privatrecht",
+"en": "Private International Law"
+},
+"3": {
+"en": "Criminal law - Administration of criminal justice - Execution of sentences",
+"it": "Diritto penale - Procedura penale - Esecuzione",
+"rm": "Dretg penal - Giurisdicziun penala - Execuziun",
+"fr": "Droit pénal - Procédure pénale - Exécution",
+"de": "Strafrecht - Strafrechtspflege - Strafvollzug"
+},
+"31": {
+"de": "Bürgerliches Strafrecht",
+"it": "Diritto penale svizzero",
+"rm": "Dretg penal ordinari",
+"fr": "Droit pénal ordinaire",
+"en": "Ordinary criminal law"
+},
+"32": {
+"it": "Diritto penale militare",
+"fr": "Droit pénal militaire",
+"de": "Militärstrafrecht"
+},
+"33": {
+"it": "Casellario giudiziale",
+"fr": "Casier judiciaire",
+"de": "Strafregister"
+},
+"34": {
+"it": "Esecuzione delle pene",
+"fr": "Exécution des peines",
+"de": "Strafvollzug"
+},
+"35": {
+"it": "Assistenza giudiziaria. Estradizione",
+"fr": "Entraide judiciaire. Extradition",
+"en": "Mutual legal assistance, extradition",
+"de": "Rechtshilfe. Auslieferung"
+},
+"36": {
+"fr": "Coordination et prestation de service de la police",
+"it": "Coordinamento e prestazioni di servizio della polizia",
+"en": "Police coordination and services",
+"de": "Polizeikoordination und Dienstleistungen",
+"rm": "Coordinaziun e prestaziuns da servetsch da la polizia"
+},
+"37": {
+"it": "Persone che hanno aiutato i profughi al tempo del nazionalsocialismo",
+"fr": "Personnes ayant aidé des fugitifs à l'époque du nazisme",
+"de": "Flüchtlingshelferinnen und -helfer zur Zeit des Nationalsozialismus",
+"en": "Persons who assisted refugees at the time of the Nazi regime"
+},
+"4": {
+"en": "Education - Science - Culture",
+"de": "Schule - Wissenschaft - Kultur",
+"rm": "Scola - Scienza - Cultura",
+"it": "Scuola - Scienza - Cultura",
+"fr": "École - Science - Culture"
+},
+"41": {
+"en": "Schools",
+"de": "Schule",
+"rm": "Scola",
+"it": "Scuola",
+"fr": "École"
+},
+"42": {
+"en": "Science and research",
+"fr": "Science et recherche",
+"rm": "Scienza e perscrutaziun",
+"it": "Scienza e ricerca",
+"de": "Wissenschaft und Forschung"
+},
+"43": {
+"en": "Documentation",
+"fr": "Documentation",
+"it": "Documentazione",
+"de": "Dokumentation"
+},
+"44": {
+"en": "Language. Art. Culture",
+"fr": "Langues. Arts. Culture",
+"rm": "Lingua. Art. Cultura",
+"it": "Lingue. Arti. Cultura",
+"de": "Sprache. Kunst. Kultur"
+},
+"45": {
+"en": "Protecting nature, the landscape and animals",
+"fr": "Protection de la nature, du paysage et des animaux",
+"de": "Schutz von Natur, Landschaft und Tieren",
+"it": "Protezione della natura, del paesaggio e degli animali",
+"rm": "Protecziun da la natira, da la cuntrada e dals animals"
+},
+"46": {
+"it": "Protezione dei beni culturali in caso di conflitto armato",
+"de": "Schutz der Kulturgüter bei bewaffneten Konflikten",
+"fr": "Protection des biens culturels en cas de conflit armé"
+},
+"5": {
+"rm": "Defensiun naziunala",
+"it": "Difesa nazionale in generale",
+"fr": "Défense nationale",
+"de": "Landesverteidigung",
+"en": "National defence"
+},
+"50": {
+"it": "Difesa nazionale in generale",
+"fr": "Défense nationale en général",
+"de": "Landesverteidigung in Allgemein"
+},
+"51": {
+"rm": "Defensiun militara",
+"it": "Difesa militare",
+"fr": "Défense militaire",
+"en": "Military defence",
+"de": "Militärische Verteidigung"
+},
+"52": {
+"de": "Bevölkerungs- und Zivilschutz",
+"fr": "Protection de la population et protection civile",
+"rm": "Protecziun da la populaziun e protecziun civila",
+"it": "Protezione della popolazione e protezione civile"
+},
+"53": {
+"fr": "Approvisionnement économique",
+"it": "Approvvigionamento economico",
+"en": "National economic supply",
+"de": "Wirtschaftliche Landesversorgung"
+},
+"6": {
+"en": "Finance",
+"fr": "Finances",
+"rm": "Finanzas",
+"it": "Finanze",
+"de": "Finanzen"
+},
+"61": {
+"it": "Ordinamento generale",
+"fr": "Organisation générale",
+"de": "Organisation im Allgemeinen"
+},
+"62": {
+"it": "Monete. Banca nazionale svizzera",
+"fr": "Monnaie. Banque nationale suisse",
+"de": "Münzwesen. Schweizerische Nationalbank"
+},
+"63": {
+"en": "Customs",
+"it": "Dogane",
+"fr": "Douanes",
+"de": "Zollwesen"
+},
+"64": {
+"it": "Imposte",
+"fr": "Impôts",
+"de": "Steuern",
+"en": "Taxation"
+},
+"65": {
+"en": "Exchange of information on tax matters",
+"de": "Informationsaustausch in Steuersachen",
+"it": "Scambio di informazioni in materia fiscale",
+"fr": "Échange de renseignements en matière fiscale"
+},
+"66": {
+"it": "Tassa d'esenzione dall'obbligo militare",
+"fr": "Taxe d'exemption de l'obligation de servir",
+"de": "Wehrpflichtersatz"
+},
+"67": {
+"de": "Ausschluss von Steuerabkommen. Doppelbesteuerung",
+"it": "Divieto di convenzioni fiscali. Doppia imposizione",
+"en": "Exclusion of tax agreements. Double taxation",
+"rm": "Exclusiun da cunvegnas da taglia. Imposiziun dubla da taglia",
+"fr": "Interdiction des arrangements fiscaux. Double imposition"
+},
+"68": {
+"de": "Alkoholmonopol",
+"fr": "Monopole de l'alcool",
+"it": "Monopolio dell'alcole"
+},
+"69": {
+"it": "Regalìa cantonale del sale",
+"fr": "Régale cantonale du sel",
+"de": "Salzregal"
+},
+"7": {
+"rm": "Ovras publicas - Energia - Traffic",
+"en": "Public works - Energy - Transport",
+"de": "Öffentliche Werke - Energie - Verkehr",
+"fr": "Travaux publics - Énergie - Transports et communications",
+"it": "Lavori pubblici - Energia - Trasporti e comunicazioni"
+},
+"70": {
+"de": "Landes-, Regional- und Ortsplanung",
+"en": "National, regional and local planning",
+"rm": "Planisaziun naziunala, regiunala e communala",
+"fr": "Aménagement national, régional et local du territoire",
+"it": "Sistemazione nazionale, regionale e locale del territorio"
+},
+"71": {
+"de": "Enteignung",
+"it": "Espropriazione",
+"fr": "Expropriation"
+},
+"72": {
+"it": "Lavori pubblici",
+"rm": "Ovras publicas",
+"en": "Public works",
+"fr": "Travaux publics",
+"de": "Öffentliche Werke"
+},
+"73": {
+"it": "Energia",
+"rm": "Energia",
+"de": "Energie",
+"en": "Energy",
+"fr": "Énergie"
+},
+"74": {
+"rm": "Traffic",
+"en": "Transport",
+"fr": "Transports",
+"de": "Verkehr",
+"it": "Trasporti"
+},
+"78": {
+"en": "Post and telecommunications",
+"de": "Post- und Fernmeldeverkehr",
+"it": "Poste e telecomunicazioni",
+"fr": "Postes et télécommunications",
+"rm": "Traffic da posta e da telecommunicaziun"
+},
+"8": {
+"de": "Gesundheit - Arbeit - Soziale Sicherheit",
+"en": "Health - Employment - Social security",
+"rm": "Sanadad - Lavur - Segirezza sociala",
+"it": "Sanità - Lavoro - Sicurezza sociale",
+"fr": "Santé - Travail - Sécurité sociale"
+},
+"81": {
+"de": "Gesundheit",
+"en": "Health",
+"rm": "Sanadad",
+"it": "Sanità",
+"fr": "Santé"
+},
+"82": {
+"de": "Arbeit",
+"it": "Lavoro",
+"fr": "Travail"
+},
+"83": {
+"rm": "Assicuranza sociala",
+"it": "Assicurazione sociale",
+"fr": "Assurance sociale",
+"en": "Social insurance",
+"de": "Sozialversicherung"
+},
+"84": {
+"it": "Condizioni d'abitazione",
+"fr": "Habitat",
+"de": "Wohnverhältnisse"
+},
+"85": {
+"fr": "Assistance",
+"it": "Assistenza",
+"de": "Fürsorge"
+},
+"86": {
+"fr": "Protection de la famille",
+"it": "Protezione della famiglia",
+"de": "Schutz der Familie"
+},
+"9": {
+"it": "Economia - Cooperazione tecnica",
+"rm": "Economia - Cooperaziun tecnica",
+"en": "Economy - Technical cooperation",
+"de": "Wirtschaft - Technische Zusammenarbeit",
+"fr": "Économie - Coopération technique"
+},
+"90": {
+"it": "Politica regionale",
+"fr": "Politique régionale",
+"de": "Regionalpolitik"
+},
+"91": {
+"it": "Agricoltura",
+"rm": "Agricultura",
+"en": "Agriculture",
+"fr": "Agriculture",
+"de": "Landwirtschaft"
+},
+"92": {
+"it": "Foreste. Caccia. Pesca",
+"en": "Forestry. Hunting. Fishing",
+"de": "Forstwesen. Jagd. Fischerei",
+"fr": "Forêts. Chasse. Pêche",
+"rm": "Selvicultura. Chatscha. Pestga"
+},
+"93": {
+"it": "Industria",
+"rm": "Industria e mastergn",
+"fr": "Industrie",
+"de": "Industrie und Gewerbe",
+"en": "Industry and commerce"
+},
+"94": {
+"fr": "Commerce",
+"it": "Commercio",
+"de": "Handel",
+"en": "Trade"
+},
+"95": {
+"en": "Credit",
+"it": "Credito",
+"rm": "Credits",
+"fr": "Crédit",
+"de": "Kredit"
+},
+"96": {
+"it": "Assicurazione",
+"fr": "Assurance",
+"de": "Versicherung"
+},
+"97": {
+"it": "Cooperazione economica e tecnica internazionale",
+"rm": "Cooperaziun economica e tecnica internaziunala",
+"de": "Internationale wirtschaftliche und technische Zusammenarbeit",
+"fr": "Coopération économique et technique internationale"
+},
+"98": {
+"de": "Entschädigung schweizerischer Interessen",
+"fr": "Indemnisation des intérêts suisses",
+"it": "Risarcimento d'interessi svizzeri"
+},
+"99": {
+"it": "Statistica economica",
+"fr": "Statistique économique",
+"de": "Wirtschaftsstatistik"
+}
+}
