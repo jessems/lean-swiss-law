@@ -1,4 +1,4 @@
-// Federal findings overview & hub (#/federal).
+// Federal findings overview & hub (#/findings?view=classes).
 // Lists every federal class in three disjoint bands (never summed across), with a hand-written
 // SVG bar visual, lazy-loaded lists for classes without another site view, one worked example
 // per published class, and a "by act" + authorities entry point.
@@ -517,7 +517,7 @@ const S = {
 };
 
 // Class names & one-sentence explanations (+ kept-apart rationale for Band 3) in EN/DE/FR/IT.
-// Consistent with #/findings (missing, repealed_live) and #/numbering (exact CLASS_LABEL wording).
+// Consistent with #/findings (missing, repealed_live) and #/findings?view=numbering (exact CLASS_LABEL wording).
 const CLASS_INFO = {
   en: {
     missing: {
@@ -1862,12 +1862,12 @@ export async function renderFederalView(root, ctx, params = {}) {
           })
         )}</p>
         <div class="fed-hub-bar no-print">
-          <a class="btn btn-sm btn-primary" href="#/review">${escHtml(ctx.t("nav_review"))} →</a>
-          <a class="btn btn-sm btn-primary" href="#/findings">${escHtml(t("hub_findings"))}</a>
-          <a class="btn btn-sm" href="#/numbering">${escHtml(t("hub_numbering"))}</a>
-          <a class="btn btn-sm" href="#/authorities">${escHtml(t("hub_authorities"))}</a>
-          <a class="btn btn-sm" href="#/browse">${escHtml(t("hub_browse"))}</a>
-          <a class="btn btn-sm" href="#/downloads">${escHtml(t("hub_downloads"))}</a>
+          <a class="btn btn-sm btn-primary" href="#/findings?view=reviewed">${escHtml(ctx.t("nav_review"))} →</a>
+          <a class="btn btn-sm btn-primary" href="#/findings?view=candidates">${escHtml(t("hub_findings"))}</a>
+          <a class="btn btn-sm" href="#/findings?view=numbering">${escHtml(t("hub_numbering"))}</a>
+          <a class="btn btn-sm" href="#/findings?view=offices">${escHtml(t("hub_authorities"))}</a>
+          <a class="btn btn-sm" href="#/explore?focus=structure">${escHtml(t("hub_browse"))}</a>
+          <a class="btn btn-sm" href="#/method?view=downloads">${escHtml(t("hub_downloads"))}</a>
           <a class="btn btn-sm" href="./audit.html" id="fed-audit-link">${escHtml(t("hub_audit"))}</a>
           <button type="button" class="btn btn-sm" id="fed-print-btn">${escHtml(t("print_btn"))}</button>
         </div>
@@ -1876,7 +1876,7 @@ export async function renderFederalView(root, ctx, params = {}) {
       <div class="callout callout-warn fed-notice" role="note">
         <p style="margin:0">${escHtml(t("notice", { models: modelsStr }))}</p>
         <p class="muted" style="margin:0.4rem 0 0;font-size:0.86rem">
-          ${escHtml(t("scope_note"))} <a href="#/cantons">${escHtml(t("scope_cantons"))} →</a>
+          ${escHtml(t("scope_note"))} <a href="#/explore?focus=map">${escHtml(t("scope_cantons"))} →</a>
         </p>
       </div>
 
@@ -1967,7 +1967,7 @@ export async function renderFederalView(root, ctx, params = {}) {
             <p class="muted" style="margin:0.25rem 0 0;font-size:0.88rem">${escHtml(t("byact_auth_body"))}</p>
           </div>
           <div class="fed-auth-btns">
-            <a class="btn btn-primary btn-sm" href="#/authorities">${escHtml(t("byact_auth_btn"))}</a>
+            <a class="btn btn-primary btn-sm" href="#/findings?view=offices">${escHtml(t("byact_auth_btn"))}</a>
             <a class="btn btn-sm" href="#/authority/federal-chancellery-publication">${escHtml(
               t("byact_chanc_btn")
             )}</a>

@@ -217,7 +217,7 @@ export function mountActs({ container, ctx, index, s, setURL, params }) {
         const ids = ch.reviewIds[r.number];
         ids.forEach((id, i) =>
           links.push(
-            link("#/review?id=" + encodeURIComponent(id), s("review") + (ids.length > 1 ? " " + (i + 1) : "")),
+            link("#/findings?view=reviewed&id=" + encodeURIComponent(id), s("review") + (ids.length > 1 ? " " + (i + 1) : "")),
           ),
         );
       }

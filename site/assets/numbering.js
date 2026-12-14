@@ -1,4 +1,4 @@
-// Federal numbering and duplicate designations (#/numbering): each language version of each federal
+// Federal numbering and duplicate designations (#/findings?view=numbering): each language version of each federal
 // act checked against itself. Data: ./data/fedcons.json (tools/build_site_fedcons.py). Own EN/DE/FR/IT
 // strings; numbers only from the data file.
 
@@ -361,7 +361,7 @@ export async function appendAuthorityNumbering(mount, ctx, actids) {
         <td><span class="badge ${badge}" title="${escHtml(pub)}">${escHtml(clsLabel(f.cls, lang))}</span></td><td class="mono" style="font-size:0.8rem">${escHtml(whereText(f))}</td>
         <td class="mono">${escHtml(f.langs.toUpperCase())}</td><td><a href="${escHtml(f.link)}" target="_blank" rel="noopener noreferrer">↗</a></td></tr>`;
     }).join("")}</tbody></table></div>` : `<p class="muted">${escHtml(a.none)}</p>`}
-    <p style="margin-bottom:0"><a href="#/numbering">${escHtml(a.all)} →</a></p>`;
+    <p style="margin-bottom:0"><a href="#/findings?view=numbering">${escHtml(a.all)} →</a></p>`;
   const footer = mount.querySelector("footer");
   if (footer) mount.insertBefore(sec, footer);
   else mount.appendChild(sec);

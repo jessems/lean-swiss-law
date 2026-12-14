@@ -70,7 +70,7 @@ const icon = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke
 
 export function renderFront(root,ctx) {
  const {lang,t}=ctx;
- const s=copy[lang], evidence="#/review?id="+storyId;
+ const s=copy[lang], evidence="#/findings?view=reviewed&id="+storyId;
  const card="./assets/forest-card"+(lang==="en"?"":"-"+lang)+".png";
  const collection=lang==="it"||lang==="fr"?"RS":"SR";
  document.title=s.title+" "+s.accent+" · Lean Swiss Law";
@@ -97,8 +97,8 @@ export function renderFront(root,ctx) {
      </figure>
    </article>
    <section class="stories">
-     <div class="section-head"><h2>${s.more}</h2><a href="#/review">${s.all} →</a></div>
-     <div class="story-grid">${s.cards.map(([label,title,desc],i)=>`<a href="#/review?id=${related[i][2]}">
+     <div class="section-head"><h2>${s.more}</h2><a href="#/findings?view=reviewed">${s.all} →</a></div>
+     <div class="story-grid">${s.cards.map(([label,title,desc],i)=>`<a href="#/findings?view=reviewed&id=${related[i][2]}">
        <div class="rubric">${label}</div><h3>${title}</h3><p>${desc}</p>
        <div class="story-ref">${collection} ${related[i][0]} · Art. ${related[i][1]} ${arrow}</div></a>`).join("")}</div>
    </section>
@@ -125,9 +125,9 @@ export function renderFront(root,ctx) {
      const a=atlasText(lang);
      teaser.innerHTML=`<div><div class="rubric">${a("intro")}</div>
        <h2>${a("teaser")}</h2><p>${a("teaserText")}</p>
-       <div class="actions"><a class="press-btn" href="#/map">${a("open")} →</a>
-       <a class="press-btn subtle" href="#/coverage">${h(t("nav_coverage"))} →</a></div></div>
-       <figure><a href="#/map" aria-label="${a('open')}">${mod.geography({index,geo,lakes,s:a,lang,mini:true})}</a>
+       <div class="actions"><a class="press-btn" href="#/explore?focus=map">${a("open")} →</a>
+       <a class="press-btn subtle" href="#/explore">${h(t("nav_coverage"))} →</a></div></div>
+       <figure><a href="#/explore?focus=map" aria-label="${a('open')}">${mod.geography({index,geo,lakes,s:a,lang,mini:true})}</a>
        <figcaption>${a("parsed")} · ${mod.geoSource(geo)}</figcaption></figure>`;
      teaser.hidden=false;
    } catch { /* The main navigation always links to the atlas. */ }

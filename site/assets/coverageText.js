@@ -182,6 +182,7 @@ const labels = {
     "Il rilevamento usa la voce del 2010. Fedlex elenca anche un’edizione del 2015 con lo stesso numero. Entrambe non sono state controllate."],
   noDate:["No date error detected", "Kein Datumsfehler gefunden", "Aucune erreur de date détectée", "Nessun errore di data rilevato"],
   page:["Page", "Seite", "Page", "Pagina"],
+  structureJump:["How it’s organised", "Gliederung", "Organisation", "Organizzazione"],
   example:["Example", "Beispiel", "Exemple", "Esempio"],
   showExample:["Show this act in the list", "Erlass in der Liste zeigen", "Afficher l’acte dans la liste", "Mostra l’atto nell’elenco"],
   datesEx:[

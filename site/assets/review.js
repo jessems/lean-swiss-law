@@ -17,10 +17,10 @@ const featured = [
 export function reviewHighlights({ lang, t }) {
   const s = copy[lang];
   return `<section class="panel review-intro">
-    <div class="panel-header"><h2>${s[0]}</h2><a class="btn" href="#/review">${h(t("nav_review"))} →</a></div>
+    <div class="panel-header"><h2>${s[0]}</h2><a class="btn" href="#/findings?view=reviewed">${h(t("nav_review"))} →</a></div>
     <p class="muted">${s[1]}</p>
     <div class="review-cols">${featured.map(([sr, art, id], i) => `
-      <a class="review-example" href="#/review?id=${id}">
+      <a class="review-example" href="#/findings?view=reviewed&id=${id}">
         <span class="eyebrow">SR ${sr} · Art. ${art}</span><strong>${s[2+2*i]} ↗</strong>
         <span>${s[3+2*i]}</span>
       </a>`).join("")}</div></section>`;
@@ -37,6 +37,7 @@ function heading(r,lang) {
   return code+" "+h(r.sr)+" · "+h(r.eid.replace(/^art_/, "Art. ").replace(/\/para_(\d+)/," ($1)").replaceAll("/"," / ").replaceAll("_"," "));
 }
 
+let actLink = () => "";
 function card(r, versions, s, expanded, lang) {
   const sources = r.original.map(files => Object.entries(files).map(([l,f]) => link(f.url, l.toUpperCase()+" PDF")).join(" ")).join(" ");
   const prior = (r.prior_review?.pdfs || []).map(u => link(u, u.split("/").at(-3).toUpperCase()+" PDF")).join(" ");
@@ -46,21 +47,22 @@ function card(r, versions, s, expanded, lang) {
     <p lang="en">${h(r.note)}</p>
     ${r.prior_review ? `<p class="muted" lang="en">${h(r.prior_review.note)}</p>` : ""}
     ${sources || prior ? `<div class="review-actions">${s[18]} · ${sources} ${prior}</div>` : ""}
-    ${link(r.consolidated_pdf, s[24]+" IT")}
+    ${link(r.consolidated_pdf, s[24]+" IT")} ${actLink(r.sr)}
     ${versions.map(v => `<details ${expanded?"open":""}>
       <summary>${v.role==="scheduled"?s[15]:s[14]} · ${h(v.date)} · ${s[19]}</summary>
       <div class="review-cols">${["de","fr","it"].map(l => `<div lang="${l}">${v.id===storyId ? link(pdf(l,forestQuotes.find(q=>q[0]===l)[4]),l.toUpperCase()+" PDF")+" · " : ""}${link(v.files[l],l.toUpperCase()+" XML")}<p>${h(v.evidence[l])}</p></div>`).join("")}</div>
-      <a class="mono" href="#/review?id=${encodeURIComponent(v.id)}">${h(v.id)}</a>
+      <a class="mono" href="#/findings?view=reviewed&id=${encodeURIComponent(v.id)}">${h(v.id)}</a>
     </details>`).join("")}
   </article>`;
 }
 
-export function renderReview(root, {lang,t}, params, rows) {
+export function renderReview(root, {lang,t}, params, rows, actBySr = new Map()) {
+  actLink = sr => actBySr.has(sr) ? `<a class="btn btn-sm" href="#/act/${encodeURIComponent(actBySr.get(sr))}">${h(t("open_act"))} →</a>` : "";
   const s = copy[lang];
   const selected = params.id && rows.find(r=>r.versions.some(v=>v.id===params.id));
   if (selected) {
     root.innerHTML = `<div class="container review-intro">
-      <a href="#/review">← ${h(t("nav_review"))}</a>
+      <a href="#/findings?view=reviewed">← ${h(t("nav_review"))}</a>
       <h1>${heading(selected,lang)}</h1>
       ${card(selected,selected.versions,s,true,lang)}
       <p class="muted">${s[1]} ${s[23]}.</p>
@@ -74,8 +76,8 @@ export function renderReview(root, {lang,t}, params, rows) {
     <h1>${s[0]}</h1><p>${s[1]} ${s[23]}.</p>
     <div class="review-actions"><a class="btn btn-sm" download href="./data/downloads/corrections.csv">CSV ↓</a>
       <a class="btn btn-sm" download href="./data/federal-review.json">JSON ↓</a>
-      <a href="#/findings">${h(t("nav_findings"))} →</a>
-      ${focus?`<a href="#/review">${s[22]} →</a>`:""}</div>
+      <a href="#/findings?view=candidates">${h(t("nav_findings"))} →</a>
+      ${focus?`<a href="#/findings?view=reviewed">${s[22]} →</a>`:""}</div>
     <div class="review-actions">
       <select id="review-outcome" aria-label="${s[12]}">${outcomes.map((k,i)=>`<option value="${k}">${s[i+8]}</option>`).join("")}</select>
       <select id="review-role" aria-label="${s[13]}"><option value="">${s[13]}</option><option value="snapshot">${s[14]}</option><option value="scheduled">${s[15]}</option></select>

@@ -1,10 +1,11 @@
-// Cantonal layer views: Cantons overview (#/cantons), Canton detail (#/canton/<ct>),
+// Cantonal layer views: Cantons overview (#/explore?focus=map), Canton detail (#/canton/<ct>),
 // Cantonal act detail (#/cact/<ct>/<number>), Cantonal finding detail (#/cfinding/<ct>/<number>/<fid>),
 // reusable 2-column side-by-side comparison, and Method page cantonal section.
 
 import { escHtml, foldText, toCsv } from "./state.js";
 import { LANG_NAMES, cantonName, fmtNum } from "./i18n.js";
 import { renderCantonMap } from "./charts.js";
+import { mountActChecks } from "./actChecks.js";
 
 const VALID_CANTONS = new Set(["BE", "FR", "VS", "GR"]);
 
@@ -206,7 +207,7 @@ export function renderBiColumnComparison(finding, languages, portal, t, uiLang) 
 }
 
 // ---------------------------------------------------------------------------
-// 1. Cantons Overview Page (#/cantons)
+// 1. Cantons Overview Page (#/explore?focus=map)
 // ---------------------------------------------------------------------------
 export async function renderCantonsView(root, ctx) {
   const { t, lang, loadCantonMap, loadCantonSummary } = ctx;
@@ -309,7 +310,7 @@ export async function renderCantonDetailView(root, ctx, ctCode) {
   const { t, lang, loadCantonSummary, loadCantonActs } = ctx;
   const ct = String(ctCode || "").toUpperCase();
   if (!VALID_CANTONS.has(ct)) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/cantons">${escHtml(t("canton_back"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/explore?focus=map">${escHtml(t("canton_back"))}</a></div>`;
     return;
   }
 
@@ -320,7 +321,7 @@ export async function renderCantonDetailView(root, ctx, ctCode) {
   try {
     [cs, actsData] = await Promise.all([loadCantonSummary(), loadCantonActs(ct.toLowerCase())]);
   } catch (err) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p><a class="btn" href="#/cantons">${escHtml(t("canton_back"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p><a class="btn" href="#/explore?focus=map">${escHtml(t("canton_back"))}</a></div>`;
     return;
   }
 
@@ -539,7 +540,7 @@ export async function renderCantonDetailView(root, ctx, ctCode) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="#/cantons">${escHtml(t("canton_back"))}</a>
+        <a href="#/explore?focus=map">${escHtml(t("canton_back"))}</a>
         <span>/</span>
         <span>${escHtml(cname)} (${escHtml(ct)})</span>
       </nav>
@@ -853,7 +854,7 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
   const { t, lang, loadCantonSummary, loadCantonActs, loadCantonActFindings } = ctx;
   const ct = String(ctCode || "").toUpperCase();
   if (!VALID_CANTONS.has(ct)) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/cantons">${escHtml(t("canton_back"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/explore?focus=map">${escHtml(t("canton_back"))}</a></div>`;
     return;
   }
 
@@ -864,7 +865,7 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
   try {
     [cs, actsData] = await Promise.all([loadCantonSummary(), loadCantonActs(ct.toLowerCase())]);
   } catch (err) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p><a class="btn" href="#/cantons">${escHtml(t("canton_back"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p><a class="btn" href="#/explore?focus=map">${escHtml(t("canton_back"))}</a></div>`;
     return;
   }
 
@@ -982,7 +983,7 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="#/cantons">${escHtml(t("canton_back"))}</a>
+        <a href="#/explore?focus=map">${escHtml(t("canton_back"))}</a>
         <span>/</span>
         <a href="#/canton/${encodeURIComponent(ct.toLowerCase())}">${escHtml(cname)} (${escHtml(ct)})</a>
         <span>/</span>
@@ -1058,9 +1059,11 @@ export async function renderCantonActView(root, ctx, ctCode, number) {
                 : ""
             }`
       }
+      <section class="section-block act-checks" id="act-checks" aria-live="polite"></section>
     </div>`;
 
   root.querySelector("#cact-print-btn").addEventListener("click", () => window.print());
+  mountActChecks(root.querySelector("#act-checks"), ctx, ct, act.number);
 }
 
 // ---------------------------------------------------------------------------
@@ -1071,7 +1074,7 @@ export async function renderCantonFindingView(root, ctx, ctCode, number, fid) {
   const ct = String(ctCode || "").toUpperCase();
   const slug = slugifyNumber(number);
   if (!VALID_CANTONS.has(ct) || !slug || !fid) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/cantons">${escHtml(t("canton_back"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/explore?focus=map">${escHtml(t("canton_back"))}</a></div>`;
     return;
   }
 
@@ -1111,7 +1114,7 @@ export async function renderCantonFindingView(root, ctx, ctCode, number, fid) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="#/cantons">${escHtml(t("canton_back"))}</a>
+        <a href="#/explore?focus=map">${escHtml(t("canton_back"))}</a>
         <span>/</span>
         <a href="#/canton/${encodeURIComponent(ct.toLowerCase())}">${escHtml(cname)} (${escHtml(ct)})</a>
         <span>/</span>
@@ -1287,7 +1290,7 @@ export function renderMethodCantonSection(mount, cs, t, lang) {
 }
 
 // ---------------------------------------------------------------------------
-// 6. Cantonal Authority Pages (#/authority/canton-<ct> & section on #/authorities)
+// 6. Cantonal Authority Pages (#/authority/canton-<ct> & section on #/findings?view=offices)
 // ---------------------------------------------------------------------------
 const UI_LANGS = ["de", "fr", "it", "en"];
 
@@ -1424,7 +1427,7 @@ export async function renderCantonAuthorityView(root, ctx, authId, _params) {
   const ct = rawId.startsWith("canton-") ? rawId.slice("canton-".length).toUpperCase() : "";
 
   if (!VALID_CANTONS.has(ct)) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/findings?view=offices">${escHtml(t("auth_back_index"))}</a></div>`;
     return;
   }
 
@@ -1436,14 +1439,14 @@ export async function renderCantonAuthorityView(root, ctx, authId, _params) {
   try {
     [authData, cs, reports] = await Promise.all([loadCantonAuthorities(), loadCantonSummary(), loadReports()]);
   } catch (err) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p class="muted">${escHtml(err.message)}</p><a class="btn" href="#/findings?view=offices">${escHtml(t("auth_back_index"))}</a></div>`;
     return;
   }
 
   const entry = authData && authData.cantons && authData.cantons[ct];
   const info = cs && cs.cantons && cs.cantons[ct];
   if (!entry || !info) {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/findings?view=offices">${escHtml(t("auth_back_index"))}</a></div>`;
     return;
   }
 
@@ -1723,7 +1726,7 @@ export async function renderCantonAuthorityView(root, ctx, authId, _params) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
-        <a href="#/authorities">${escHtml(t("auth_back_index"))}</a>
+        <a href="#/findings?view=offices">${escHtml(t("auth_back_index"))}</a>
         <span>/</span>
         <span>${escHtml(displayTitle)}</span>
       </nav>

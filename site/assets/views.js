@@ -1,6 +1,7 @@
 // All dashboard page renderers and reusable 3-column provision comparison component.
 
 import { reviewHighlights } from "./review.js";
+import { mountActChecks } from "./actChecks.js";
 import {
   authorityAbbr,
   authorityName,
@@ -393,12 +394,12 @@ export async function renderHomeView(root, ctx) {
               <div><dd id="hero-stat-cantons">–</dd><dt>${escHtml(t("hero2_stat_cantons"))}</dt></div>
             </dl>
             <div class="hero-v2-ctas">
-              <a class="btn" href="#/coverage">${escHtml(t("nav_coverage"))} →</a>
-              <a class="btn btn-primary" href="#/review">${escHtml(t("nav_review"))} →</a>
-              <a class="btn" href="#/federal">${escHtml(t("hero_cta_federal"))}</a>
-              <a class="btn" href="#/findings">${escHtml(t("hero_cta_findings"))}</a>
+              <a class="btn" href="#/explore">${escHtml(t("nav_coverage"))} →</a>
+              <a class="btn btn-primary" href="#/findings?view=reviewed">${escHtml(t("nav_review"))} →</a>
+              <a class="btn" href="#/findings?view=classes">${escHtml(t("hero_cta_federal"))}</a>
+              <a class="btn" href="#/findings?view=candidates">${escHtml(t("hero_cta_findings"))}</a>
               <a class="btn" href="#/method">${escHtml(t("hero_cta_method"))}</a>
-              <a class="btn btn-ghost" href="#/cantons">${escHtml(t("hero_cta_cantons"))}</a>
+              <a class="btn btn-ghost" href="#/explore?focus=map">${escHtml(t("hero_cta_cantons"))}</a>
             </div>
           </div>
           <div class="hero-map-stage" id="explore-map">
@@ -581,10 +582,10 @@ export async function renderHomeView(root, ctx) {
   // Render synchronous charts from summary.json
   renderFunnelChart(root.querySelector("#chart-funnel"), summary, t, lang);
   renderLanguageMatrix(root.querySelector("#chart-matrix"), summary, t, lang, (cls, pair) => {
-    navigate(buildHash("/findings", { class: cls, pair }));
+    navigate(buildHash("/findings", { view: "candidates", class: cls, pair }));
   });
   renderChapterBarChart(root.querySelector("#chart-chapters"), summary, t, lang, (ch) => {
-    navigate(buildHash("/browse", { ch }));
+    navigate(buildHash("/explore", { focus: "structure", node: "CH|" + ch }));
   });
   renderContextChart(root.querySelector("#chart-context"), summary, t, lang);
   renderPrecisionChart(root.querySelector("#chart-precision"), summary, t, lang);
@@ -692,7 +693,7 @@ export async function renderHomeView(root, ctx) {
 }
 
 // ---------------------------------------------------------------------------
-// 2. Browse by SR Chapter View (#/browse)
+// 2. Browse by SR Chapter View (#/explore?focus=structure)
 // ---------------------------------------------------------------------------
 export async function renderBrowseView(root, ctx, params) {
   const { summary, t, lang, navigate, loadChapter } = ctx;
@@ -888,7 +889,7 @@ export async function renderFindingsView(root, ctx, params) {
       ...patch,
     };
     if (merged.scope === "headline") merged.scope = "";
-    navigate(buildHash("/findings", merged));
+    navigate(buildHash("/findings", { view: "candidates", ...merged }));
   }
 
   const pairs = ["de-fr", "de-it", "fr-de", "fr-it", "it-de", "it-fr"];
@@ -926,7 +927,7 @@ export async function renderFindingsView(root, ctx, params) {
   root.innerHTML = `
     <div class="container">
       <h1>${escHtml(t("findings_title"))}</h1>
-      <a class="btn" href="#/review">${escHtml(t("nav_review"))} →</a>
+      <a class="btn" href="#/findings?view=reviewed">${escHtml(t("nav_review"))} →</a>
       <p class="muted">${escHtml(t("findings_sub"))}</p>
 
       <div class="tab-bar" role="tablist">
@@ -1001,7 +1002,7 @@ export async function renderFindingsView(root, ctx, params) {
   root.querySelectorAll(".tab-btn").forEach((b) => {
     b.addEventListener("click", () => {
       const nextScope = b.dataset.scope;
-      navigate(buildHash("/findings", nextScope === "kept_apart" ? { scope: "kept_apart", sr1: "1", auth } : { auth }));
+      navigate(buildHash("/findings", nextScope === "kept_apart" ? { view: "candidates", scope: "kept_apart", sr1: "1", auth } : { view: "candidates", auth }));
     });
   });
 
@@ -1018,7 +1019,7 @@ export async function renderFindingsView(root, ctx, params) {
     qTimer = setTimeout(() => updateFilters({ q: e.target.value.trim() }), 220);
   });
   root.querySelector("#f-reset").addEventListener("click", () => {
-    navigate(buildHash("/findings", scope === "kept_apart" ? { scope: "kept_apart", sr1: sr1 || "1" } : {}));
+    navigate(buildHash("/findings", scope === "kept_apart" ? { view: "candidates", scope: "kept_apart", sr1: sr1 || "1" } : { view: "candidates" }));
   });
   root.querySelector("#f-copy-link").addEventListener("click", (e) => {
     copyText(window.location.href, e.currentTarget, t("copied"));
@@ -1045,7 +1046,7 @@ export async function renderFindingsView(root, ctx, params) {
 
     function sHref(k) {
       const nd = sortKey === k && sortDir === "asc" ? "desc" : "asc";
-      return buildHash("/findings", { class: cls, pair, odd, sr1, ctx: ctxFilter, auth, q, sort: k, dir: nd });
+      return buildHash("/findings", { view: "candidates", class: cls, pair, odd, sr1, ctx: ctxFilter, auth, q, sort: k, dir: nd });
     }
     function sArr(k) {
       return sortKey === k ? (sortDir === "asc" ? " ▲" : " ▼") : "";
@@ -1281,9 +1282,9 @@ export async function renderActView(root, ctx, actid) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="#/browse?ch=${act.sr1}">${escHtml(t("act_back_browse"))}</a>
+        <a href="#/explore?focus=structure&node=CH|${act.sr1}">${escHtml(t("act_back_browse"))}</a>
         <span>/</span>
-        <a href="#/browse?ch=${act.sr1}">SR ${act.sr1}</a>
+        <a href="#/explore?focus=structure&node=CH|${act.sr1}">SR ${act.sr1}</a>
         <span>/</span>
         <span class="mono">SR ${escHtml(act.sr)}</span>
       </nav>
@@ -1295,7 +1296,7 @@ export async function renderActView(root, ctx, actid) {
             <h1>${escHtml(mainTitle)}</h1>
           </div>
           <div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
-            <a class="btn btn-sm" href="#/review?sr=${encodeURIComponent(act.sr)}">${escHtml(t("nav_review"))}</a>
+            <a class="btn btn-sm" href="#/findings?view=reviewed&sr=${encodeURIComponent(act.sr)}">${escHtml(t("nav_review"))}</a>
             <button type="button" class="btn btn-sm" id="act-print-btn">${escHtml(t("act_print"))}</button>
           </div>
         </div>
@@ -1354,6 +1355,8 @@ export async function renderActView(root, ctx, actid) {
           </div>
         </div>
       </div>
+
+      <section class="section-block act-checks" id="act-checks" aria-live="polite"></section>
 
       <section class="section-block">
         <h2>${escHtml(t("act_hl_section"))} <span class="badge badge-kernel">${fmtNum(act.counts.hl_pairs, lang)} pairs / ${fmtNum(act.counts.hl_unique, lang)} provisions</span></h2>
@@ -1427,6 +1430,7 @@ export async function renderActView(root, ctx, actid) {
     </div>`;
 
   root.querySelector("#act-print-btn").addEventListener("click", () => window.print());
+  mountActChecks(root.querySelector("#act-checks"), ctx, "CH", act.sr);
   const kaCsvBtn = root.querySelector("#act-ka-csv");
   if (kaCsvBtn) {
     kaCsvBtn.addEventListener("click", () => {
@@ -1485,7 +1489,7 @@ export async function renderFindingView(root, ctx, fid) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="#/browse?ch=${act.sr1}">SR ${act.sr1}</a>
+        <a href="#/explore?focus=structure&node=CH|${act.sr1}">SR ${act.sr1}</a>
         <span>/</span>
         <a href="#/act/${encodeURIComponent(act.actid)}">SR ${escHtml(act.sr)}</a>
         <span>/</span>
@@ -1745,7 +1749,7 @@ export function renderMethodView(root, ctx) {
 }
 
 // ---------------------------------------------------------------------------
-// 7. Downloads View (#/downloads)
+// 7. Downloads View (#/method?view=downloads)
 // ---------------------------------------------------------------------------
 export function renderDownloadsView(root, ctx) {
   const { summary, t, lang } = ctx;
@@ -1801,7 +1805,7 @@ export function renderDownloadsView(root, ctx) {
 }
 
 // ---------------------------------------------------------------------------
-// 8. Authorities Index View (#/authorities)
+// 8. Authorities Index View (#/findings?view=offices)
 // ---------------------------------------------------------------------------
 const UI_LANGS = ["de", "fr", "it", "en"];
 
@@ -2305,7 +2309,7 @@ async function renderChancelleryOverview(root, ctx, data, reports) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
-        <a href="#/authorities">${escHtml(t("auth_back_index"))}</a>
+        <a href="#/findings?view=offices">${escHtml(t("auth_back_index"))}</a>
         <span>/</span>
         <span>${escHtml(t("auth_chanc_title"))}</span>
       </nav>
@@ -2364,7 +2368,7 @@ async function renderChancelleryOverview(root, ctx, data, reports) {
       <div class="toolbar no-print">
         <input id="chanc-filter" type="search" placeholder="${escHtml(t("auth_chanc_filter_placeholder"))}" style="min-width:16rem;max-width:26rem;flex:1">
         <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
-          <a class="btn btn-sm" href="#/findings">${escHtml(t("findings_title"))}</a>
+          <a class="btn btn-sm" href="#/findings?view=candidates">${escHtml(t("findings_title"))}</a>
         </div>
       </div>
 
@@ -2391,7 +2395,7 @@ async function renderChancelleryOverview(root, ctx, data, reports) {
               acts: fmtNum(c.acts_checked, lang),
               ...tbPrec,
             })
-          )} <a href="#/downloads">${escHtml(t("nav_downloads"))}</a></p>
+          )} <a href="#/method?view=downloads">${escHtml(t("nav_downloads"))}</a></p>
         </details>
       </section>
 
@@ -2497,7 +2501,7 @@ export async function renderAuthorityView(root, ctx, authId, _params) {
   try {
     [data, reports] = await Promise.all([loadAuthority(authId), loadReports()]);
   } catch {
-    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/authorities">${escHtml(t("auth_back_index"))}</a></div>`;
+    root.innerHTML = `<div class="container panel"><h1>${escHtml(t("not_found_title"))}</h1><p>${escHtml(t("not_found_body"))}</p><a class="btn" href="#/findings?view=offices">${escHtml(t("auth_back_index"))}</a></div>`;
     return;
   }
 
@@ -2693,7 +2697,7 @@ export async function renderAuthorityView(root, ctx, authId, _params) {
   root.innerHTML = `
     <div class="container">
       <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
-        <a href="#/authorities">${escHtml(t("auth_back_index"))}</a>
+        <a href="#/findings?view=offices">${escHtml(t("auth_back_index"))}</a>
         <span>/</span>
         <span>${escHtml(displayName)}</span>
       </nav>
@@ -2763,7 +2767,7 @@ export async function renderAuthorityView(root, ctx, authId, _params) {
               ? `<div style="display:flex;gap:0.4rem;flex-wrap:wrap" class="no-print">
                    <button type="button" class="btn btn-sm" id="auth-expand-all">${escHtml(t("auth_expand_all"))}</button>
                    <button type="button" class="btn btn-sm" id="auth-collapse-all">${escHtml(t("auth_collapse_all"))}</button>
-                   <a class="btn btn-sm" href="${buildHash("/findings", { auth: data.id })}">${escHtml(t("findings_title"))}</a>
+                   <a class="btn btn-sm" href="${buildHash("/findings", { view: "candidates", auth: data.id })}">${escHtml(t("findings_title"))}</a>
                  </div>`
               : ""
           }

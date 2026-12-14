@@ -33,14 +33,14 @@ const exampleTip = (test, s) =>
   `<span class="cv-exwrap"><button type="button" class="cv-ex" aria-expanded="false" aria-controls="cv-tip-${test}" data-tip="${test}">${s("example")}</button><span class="cv-tip" id="cv-tip-${test}" role="note"><b>${s("example")}</b> ${s(test + "Ex")}${exampleAct[test] ? ` <button type="button" data-example="${test}">${s("showExample")} ↓</button>` : ""}</span></span>`;
 
 const mapForAct = (r) =>
-  buildHash("map", {
+  buildHash("explore", {
     canton: r.code === "CH" ? "" : r.code,
     list: r.code,
     filter: "all",
     q: r.number,
     exact: "1",
   });
-const lookupMap = (code) => buildHash("map", { canton: code !== "CH" ? code : "" });
+const lookupMap = (code) => buildHash("explore", { canton: code !== "CH" ? code : "", focus: "map" });
 const ext = (url, label) => `<a href="${h(url)}" target="_blank" rel="noopener noreferrer">${h(label)} ↗</a>`;
 const link = (url, label) => `<a href="${h(url)}">${h(label)} →</a>`;
 const option = (value, label, active) =>
@@ -118,7 +118,7 @@ function overview(data, model, s, num, t, lang) {
     <button data-list="all" data-show="none"><b>${num(count.none)}</b> ${s("none")} ↓</button>
   </div>
     </div>
-    <div class="cv-actions"><a href="#/map">${t("nav_map")} →</a><button data-jump="cv-tests">${s("goTests")} ↓</button>
+    <div class="cv-actions"><button data-jump="cv-structure">${s("structureJump")} ↓</button><button data-jump="cv-atlas">${t("nav_map")} ↓</button><button data-jump="cv-tests">${s("goTests")} ↓</button>
     <button class="press-btn" data-jump="cv-records">${s("go")} ↓</button></div>
   </header>
   <section class="cv-top">
@@ -128,13 +128,13 @@ function overview(data, model, s, num, t, lang) {
       <div class="cv-error-head"><strong>${num(errors.length)}</strong><h2>${s("verified")}</h2></div>
       <p>${s("dateNote")}</p>
       <div class="cv-cases">${errors.map((r) => `<a href="${h(mapForAct(r))}"><span>${h(r.code)} · ${h(r.number)}</span><b>${h(r.extra.date)} →</b></a>`).join("")}</div>
-      <div class="cv-foot"><a href="#/review">${num(data.review)} · ${s("reviewRegister")} →</a><br>${s("reviewedNote")}</div>
+      <div class="cv-foot"><a href="#/findings?view=reviewed">${num(data.review)} · ${s("reviewRegister")} →</a><br>${s("reviewedNote")}</div>
     </article>
   </section>
   <section class="cv-geography">
     <div class="cv-line"><h2>${s("tileTitle")}</h2><p>${s("tileHelp")}</p></div>
     <div class="cv-tiles">${tiles}</div>
-    <div class="cv-key">
+    <!--tiles-end--><div class="cv-key">
       <button data-jurisdiction="indexed"><i class="cv-dot complete"></i>${indexed} · ${s("registers")}</button>
       <button data-list="other" data-show="checked"><i class="cv-dot partial"></i>${num(withoutIndex)} ${s("cantonsNote")}</button>
       <span><i class="cv-dot none"></i>${missing.join(", ")} · ${s("catalogue")}</span>
@@ -251,7 +251,7 @@ function details(r, model, s, num, lang, t) {
     );
   if (extra.related) links.push(ext(extra.related + "/" + sourceLang, "Fedlex · 2015"));
   if (extra.id) links.push(link("#/act/" + encodeURIComponent(extra.id), t("open_act")));
-  if (extra.review) links.push(link(buildHash("review", { sr: r.number }), t("nav_review")));
+  if (extra.review) links.push(link(buildHash("findings", { view: "reviewed", sr: r.number }), t("nav_review")));
   if (!federal && r.checks[1] >= 0)
     links.push(link("#/cact/" + r.code + "/" + encodeURIComponent(r.number), s("comparison")));
   if (extra.confirmed)
@@ -337,7 +337,7 @@ function jump(node) {
   node.scrollIntoView({ block: "start" });
 }
 
-export function renderCoverage(root, { lang, t }, params, data, structure = null) {
+export function renderCoverage(root, { lang, t }, params, data, structure = null, opts = {}) {
   const s = coverageText(lang);
   const num = (n) => fmtNum(n, lang);
   const model = unpack(data, lang);
@@ -374,10 +374,15 @@ export function renderCoverage(root, { lang, t }, params, data, structure = null
     .map((key, i) => `<span><b class="${key}">${["✓", "#", "○", "–", "∅"][i]}</b> ${s(key)}</span>`)
     .join("");
   const [head, rest] = splitOverview(overview(data, model, s, num, t, lang));
+  // In Explore the cantonal map replaces the canton tiles; their legend stays below the map.
+  const tail = opts.embedAtlas
+    ? rest.replace(/<section class="cv-geography">[\s\S]*?<!--tiles-end-->/, '<section class="cv-geography cv-geo-key">')
+    : rest;
   root.innerHTML = `<div class="container coverage">
     ${head}
     ${shape.html}
-    ${rest}
+    ${opts.embedAtlas ? '<section id="cv-atlas" class="cv-atlas" tabindex="-1"></section>' : ""}
+    ${tail}
     <section id="cv-tests" tabindex="-1">
       <div class="cv-line cv-section-head"><h2>${s("tests")}</h2><label>${s("scope")} <select data-group>${scopeOptions}</select></label></div>
       <div id="cv-matrix"></div>
@@ -411,7 +416,7 @@ export function renderCoverage(root, { lang, t }, params, data, structure = null
         ${ext("https://github.com/benjamin-arfa/swiss-law/tree/c5f9137565b8520591492145a1c83c5fd6f1982b", "benjamin-arfa/swiss-law · MIT")}
         ${ext("https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/elenco-atti/", "Ticino")}
       </div>
-      <div class="cv-actions">${link("#/method", t("nav_method"))} ${link("#/map", t("nav_map"))} ${link("#/downloads", t("nav_downloads"))}
+      <div class="cv-actions">${link("#/method", t("nav_method"))} ${link("#/method?view=downloads", t("nav_downloads"))}
         <a href="./data/coverage.json" download>JSON ↓</a></div>
     </section>
   </div>`;
@@ -427,6 +432,20 @@ export function renderCoverage(root, { lang, t }, params, data, structure = null
     show = $("#cv-show");
   function syncURL() {
     const { scope, test, show, q, page, act } = filters;
+    if (opts.url) {
+      opts.url.set({
+        scope: scope === "all" ? "" : scope,
+        test,
+        show: show === "all" ? "" : show,
+        search: q,
+        page: page === 1 ? "" : page,
+        act,
+        node,
+      });
+      $("#cv-url").hidden = true;
+      $("[data-copy]").textContent = t("copy_link");
+      return;
+    }
     const hash = buildHash("coverage", {
       scope: scope === "all" ? "" : scope,
       test,
@@ -500,7 +519,7 @@ export function renderCoverage(root, { lang, t }, params, data, structure = null
   show.onchange = () => change({ show: show.value });
   box.addEventListener("click", async (e) => {
     const button = e.target.closest("button");
-    if (!button) return;
+    if (!button || button.closest(".atlas")) return;
     const d = button.dataset;
     if (d.tip) {
       const open = button.getAttribute("aria-expanded") !== "true";
@@ -600,4 +619,12 @@ export function renderCoverage(root, { lang, t }, params, data, structure = null
           (filters.q || filters.test || filters.show !== "all" || filters.page > 1 ? recordPage : testPage),
       );
     });
+  return {
+    // A canton chosen on the map scopes the checks table and the act list.
+    focusScope(code) {
+      const scope = code && model.groupsByScope[code] ? code : "all";
+      if (scope === filters.scope) return;
+      change({ scope, test: "", show: "all", q: "" }, true);
+    },
+  };
 }

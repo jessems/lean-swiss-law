@@ -616,7 +616,7 @@ export function renderChapterBarChart(mount, summary, t, lang, onSelectChapter) 
     const tRows = chaps
       .map(
         (c) => `<tr>
-        <td><a href="#/browse?ch=${c.sr1}"><strong>SR ${c.sr1}</strong> · ${escHtml(srChapterName(c.sr1, lang))}</a></td>
+        <td><a href="#/explore?focus=structure&node=CH|${c.sr1}"><strong>SR ${c.sr1}</strong> · ${escHtml(srChapterName(c.sr1, lang))}</a></td>
         <td class="num">${escHtml(fmtNum(c.acts, lang))}</td>
         <td class="num">${escHtml(fmtNum(c.headline_missing, lang))}</td>
         <td class="num">${escHtml(fmtNum(c.headline_repealed_live, lang))}</td>
@@ -1127,7 +1127,7 @@ export function renderCantonMap(mount, mapData, cantonSummary, t, lang, opts = {
         <p class="chart-sub">${escHtml(t("canton_map_sub"))}</p>
       </div>
       <div class="chart-actions">
-        ${showOverviewLink ? `<a class="btn btn-sm btn-primary" href="#/cantons">${escHtml(t("canton_map_open_page"))}</a>` : ""}
+        ${showOverviewLink ? `<a class="btn btn-sm btn-primary" href="#/explore?focus=map">${escHtml(t("canton_map_open_page"))}</a>` : ""}
         <button type="button" class="btn btn-sm js-toggle" aria-pressed="false">${escHtml(t("show_as_table"))}</button>
       </div>
     </div>

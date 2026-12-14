@@ -17,7 +17,7 @@ const catalogs = {
   NE: "https://rsn.ne.ch/DATA/program/books/rsne/toc.htm",
 };
 
-function panel(selected, index, lang, s, t) {
+function panel(selected, index, lang, s, t, embedded) {
   const ch = index.federal,
     c = index.cantons[selected];
   const num = (n) => fmtNum(n, lang);
@@ -25,7 +25,9 @@ function panel(selected, index, lang, s, t) {
   const catalog = catalogs[selected]
     ? `<a href="${catalogs[selected]}" target="_blank" rel="noopener noreferrer">${s("official")} ↗</a>`
     : "";
-  const coverage = `<a href="${h(buildHash("coverage", {scope:selected || "CH"}))}">${t("nav_coverage")} →</a>`;
+  const coverage = embedded
+    ? `<button class="at-text" data-jump="cv-tests">${t("nav_coverage")} ↓</button>`
+    : `<a href="${h(buildHash("explore", { scope: selected || "CH" }))}">${t("nav_coverage")} →</a>`;
   const intro = `<div class="at-identity">
     <div class="rubric">${c ? selected + " · " + s("cantonal") : "CH · " + ch.snapshot}</div>
     ${c ? `<button data-select="" class="at-text">← ${s("federal")}</button>` : ""}</div>
@@ -69,9 +71,9 @@ function panel(selected, index, lang, s, t) {
       ${stats("xml", ch.xml, null)}
       ${stats("skipped", ch.listed - ch.parsed)}
       ${stats("published", ch.published)}
-      <a href="#/review" class="at-stat"><span>${s("provisions")}</span><b>${num(ch.review)}</b><span>↗</span></a>
+      <a href="#/findings?view=reviewed" class="at-stat"><span>${s("provisions")}</span><b>${num(ch.review)}</b><span>↗</span></a>
     </div>${dateNote}
-    <div class="at-actions">${action}${coverage}<a href="#/federal">${t("nav_federal")} ↗</a></div>`
+    <div class="at-actions">${action}${coverage}<a href="#/findings?view=classes">${t("nav_federal")} ↗</a></div>`
     );
   const indexed = c.scope === "index";
   return (
@@ -99,7 +101,10 @@ function panel(selected, index, lang, s, t) {
   );
 }
 
-export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
+// opts.embedded renders the map, canton panel and comparison inside Explore, which owns the
+// page heading, the subject structure and the URL (opts.url.set merges keys into one hash).
+export function renderAtlas(root, ctx, params, { index, geo, lakes }, opts = {}) {
+  const embedded = !!opts.embedded;
   const { lang, t } = ctx,
     s = atlasText(lang),
     data = index.cantons;
@@ -118,13 +123,13 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
     .sort(byName)
     .map((code) => `<option value="${code}">${code} · ${h(name(code))}</option>`)
     .join("");
-  root.innerHTML = `<div class="container atlas">
-    <header class="at-heading"><div><h1>${title} <em>${accent}</em></h1>
+  root.innerHTML = `<div class="${embedded ? "atlas at-embedded" : "container atlas"}">
+    ${embedded ? "" : `<header class="at-heading"><div><h1>${title} <em>${accent}</em></h1>
       <p>${s("subtitle")}</p></div>
-      <div class="at-jumps"><a href="#/coverage">${h(t("nav_coverage"))} →</a><button data-jump="subjects">${s("subject")} ↓</button>
+      <div class="at-jumps"><a href="#/explore">${h(t("nav_coverage"))} →</a><button data-jump="subjects">${s("subject")} ↓</button>
       <button data-jump="compare">${s("index")} ↓</button>
       <button data-copy><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path d="M8 5H5a5 5 0 0 0 0 10h3m4 0h3a5 5 0 0 0 0-10h-3M5 10h10" fill="none" stroke="currentColor" stroke-width="1.7"/></svg> ${s("copy")}</button>
-      <input hidden readonly aria-label="${s("copy")}"></div></header>
+      <input hidden readonly aria-label="${s("copy")}"></div></header>`}
     <section class="at-hero" id="at-map">
       <div class="at-plot">
         <div class="at-kicker"><h2>${s("cantonal")}</h2>
@@ -140,7 +145,7 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
     </section>
     <div class="at-map-note"><span>* NE · ${s("unverified")}</span>
       <span>${geoSource(geo)} · <button class="at-text" data-jump="compare">${t("show_as_table")} ↓</button></span></div>
-    <section class="at-section" id="at-subjects"></section>
+    <section class="at-section" id="at-subjects"${embedded ? " hidden" : ""}></section>
     <section class="at-section" id="at-compare">
       <div class="at-title"><h2>${s("index")}</h2>
         <div class="at-options"><label>${s("sort")} <select id="at-sort">
@@ -150,14 +155,14 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
       <p>${s("limits")}</p>
       <div id="at-table"></div>
     </section>
-    <section class="at-notes"><h2>${s("notes")}</h2>
+    ${embedded ? "" : `<section class="at-notes"><h2>${s("notes")}</h2>
       <div><h3>${s("federal")} · ${index.federal.snapshot}</h3><p>${s("sources")}</p>
       <a href="#/method">${t("nav_method")} →</a></div>
       <div><h3>${s("cantonal")} · ${index.sourceDate}</h3>
       <p>${s("comparedHelp")} ${s("caution")}</p>
       <a href="https://github.com/jessems/lean-swiss-law/blob/main/CANTONS.md" target="_blank" rel="noopener noreferrer">${s("source")} ↗</a>
       · ${geoSource(geo)}</div>
-    </section>
+    </section>`}
     <dialog class="at-dialog" aria-labelledby="at-dialog-title"></dialog>
     </div>`;
   const el = (key) => root.querySelector("#at-" + key);
@@ -168,8 +173,13 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
   const select = el("select");
   const listState = {};
   const setURL = (state = {}) => {
-    container.querySelector(".at-jumps input").hidden = true;
+    const copyField = container.querySelector(".at-jumps input");
+    if (copyField) copyField.hidden = true;
     Object.assign(listState, state);
+    if (opts.url) {
+      opts.url.set({ layer: layer === "parsed" ? "" : layer, canton: selected, sort: sort === "parsed" ? "" : sort, ...listState });
+      return;
+    }
     try {
       history.replaceState(
         null,
@@ -198,7 +208,7 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
   }
   function inspect() {
     select.value = selected;
-    el("inspect").innerHTML = panel(selected, index, lang, s, t);
+    el("inspect").innerHTML = panel(selected, index, lang, s, t, embedded);
     container
       .querySelectorAll("[data-row]")
       .forEach((row) => row.classList.toggle("at-chosen", row.dataset.row === selected));
@@ -237,7 +247,7 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
         .join("")}</tbody></table></div>`;
   }
   const jump = (key) => {
-    const section = el(key);
+    const section = el(key) || document.getElementById(key);
     section.tabIndex = -1;
     section.focus({ preventScroll: true });
     section.scrollIntoView({ block: "start" });
@@ -249,6 +259,7 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }) {
     drawMap();
     inspect();
     acts.refresh(selected);
+    opts.onSelect?.(selected);
     if (origin === "table") {
       if (matchMedia("(max-width:850px)").matches) {
         select.focus({ preventScroll: true });

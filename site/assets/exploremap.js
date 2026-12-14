@@ -471,7 +471,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
         <p>${escHtml(t("xmap_single_body", { lang: ls.map(langLabel).join(", ") }))}</p>
         <p class="muted">${escHtml(t("xmap_single_federal"))}</p>
         ${NOT_IN_SECOND_READER.includes(id) ? `<p class="muted xmap-note">${escHtml(t("xmap_not_in_second"))}</p>` : ""}
-        <div class="xmap-links"><a class="btn btn-sm" href="#/browse">${escHtml(t("xmap_browse_federal"))}</a></div>`;
+        <div class="xmap-links"><a class="btn btn-sm" href="#/explore?focus=structure">${escHtml(t("xmap_browse_federal"))}</a></div>`;
     }
     panel.innerHTML = head + body;
     panel.querySelector(".xmap-close").addEventListener("click", reset);

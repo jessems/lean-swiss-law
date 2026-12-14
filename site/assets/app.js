@@ -369,12 +369,95 @@ function setupSearch() {
 // ---------------------------------------------------------------------------
 // Router
 // ---------------------------------------------------------------------------
+// Four hubs: Story leads (#/), Explore, Findings, Method & data. Older pages redirect
+// to the matching hub view so cited links keep working.
+const HUB_TEXT = {
+  findings: ["Findings", "Befunde", "Constats", "Risultati"],
+  method: ["Method & data", "Methode & Daten", "Méthode & données", "Metodo & dati"],
+  findings_reviewed: ["Reviewed register", "Geprüftes Register", "Registre examiné", "Registro esaminato"],
+  findings_candidates: ["Language structure", "Struktur im Sprachvergleich", "Structure entre langues", "Struttura tra lingue"],
+  findings_numbering: ["Numbering", "Nummerierung", "Numérotation", "Numerazione"],
+  findings_classes: ["All classes", "Alle Klassen", "Toutes les classes", "Tutte le classi"],
+  findings_offices: ["By responsible office", "Nach zuständigem Amt", "Par office responsable", "Per ufficio competente"],
+  method_method: ["Facts & method", "Fakten & Methode", "Faits & méthode", "Fatti & metodo"],
+  method_proof: ["How it’s proved", "Wie es bewiesen wird", "Comment c’est prouvé", "Come è dimostrato"],
+  method_downloads: ["Downloads", "Downloads", "Téléchargements", "Download"],
+};
+const hubText = (key) => HUB_TEXT[key][Math.max(0, ["en", "de", "fr", "it"].indexOf(uiLang))];
+const HUBS = {
+  findings: ["reviewed", "candidates", "numbering", "classes", "offices"],
+  method: ["method", "proof", "downloads"],
+};
+// Findings explorer links carry these filters without a view.
+const CANDIDATE_KEYS = ["class", "pair", "odd", "sr1", "ctx", "auth", "q", "sort", "dir", "scope"];
+
+function legacyHash(parsed) {
+  const p = { ...parsed.params };
+  switch (parsed.route) {
+    case "coverage":
+      if ("q" in p) {
+        p.search = p.q;
+        delete p.q;
+      }
+      return buildHash("/explore", p);
+    case "map":
+    case "cantons":
+      return buildHash("/explore", { ...p, focus: p.focus || "map" });
+    case "browse": {
+      const node = p.ch ? "CH|" + p.ch + (p.sub ? "|" + p.sub : "") : "CH";
+      return buildHash("/explore", { node, focus: "structure", lang: p.lang });
+    }
+    case "review":
+      return buildHash("/findings", { ...p, view: "reviewed" });
+    case "federal":
+      return buildHash("/findings", { ...p, view: "classes" });
+    case "numbering":
+      return buildHash("/findings", { ...p, view: "numbering" });
+    case "authorities":
+      return buildHash("/findings", { ...p, view: "offices" });
+    case "downloads":
+      return buildHash("/method", { ...p, view: "downloads" });
+    default:
+      return "";
+  }
+}
+
+function hubView(route, params) {
+  const views = HUBS[route];
+  if (views.includes(params.view)) return params.view;
+  if (route === "findings" && CANDIDATE_KEYS.some((k) => params[k])) return "candidates";
+  return views[0];
+}
+
+function hubShell(main, route, active, params) {
+  const views = HUBS[route];
+  const keep = params.lang ? { lang: params.lang } : {};
+  main.innerHTML = `<div class="hub-bar"><nav class="container hub-tabs" aria-label="${escHtml(hubText(route))}">
+    <span class="hub-name">${escHtml(hubText(route))}</span>
+    ${views
+      .map(
+        (v, i) =>
+          `<a href="${buildHash("/" + route, { ...keep, view: i ? v : "" })}"${v === active ? ' aria-current="page"' : ""}>${escHtml(hubText(route + "_" + v))}</a>`,
+      )
+      .join("")}</nav></div><div class="hub-body"></div>`;
+  return main.querySelector(".hub-body");
+}
+
 async function routeNow() {
   const seq = ++renderSeq;
-  const main = document.getElementById("main-content");
-  if (!main || !summary) return;
+  const host = document.getElementById("main-content");
+  if (!host || !summary) return;
 
-  const parsed = parseHash(window.location.hash);
+  let parsed = parseHash(window.location.hash);
+  const legacy = legacyHash(parsed);
+  if (legacy) {
+    try {
+      history.replaceState(null, "", legacy);
+    } catch {
+      /* File viewer with no history API */
+    }
+    parsed = parseHash(legacy);
+  }
 
   // Respect explicit ?lang=de|fr|it|en in URL (e.g. emailed authority links)
   const urlLang = (parsed.params.lang || "").toLowerCase();
@@ -385,17 +468,16 @@ async function routeNow() {
 
   const t = createTranslator(uiLang);
 
-  document.body.classList.toggle("law-coverage", parsed.route === "coverage");
-  document.body.classList.toggle("law-map", parsed.route === "map");
+  document.body.classList.toggle("law-coverage", parsed.route === "explore");
+  document.body.classList.toggle("law-map", parsed.route === "explore");
   document.body.classList.toggle("front", parsed.route === "home");
-  document.getElementById("site-menu").open = false;
   document.title = parsed.route === "home" ? t("nav_leads")+" · Lean Swiss Law" : "Lean Swiss Law · "+t("nav_explore");
   // Update active nav link
   const navRoute =
-    parsed.route === "authority"
-      ? "authorities"
-      : parsed.route === "canton" || parsed.route === "cact" || parsed.route === "cfinding"
-      ? "cantons"
+    parsed.route === "authority" || parsed.route === "finding" || parsed.route === "cfinding"
+      ? "findings"
+      : parsed.route === "canton" || parsed.route === "cact" || parsed.route === "act"
+      ? "explore"
       : parsed.route;
   document.querySelectorAll("#main-nav a").forEach((a) => {
     const active = a.dataset.route === navRoute;
@@ -413,6 +495,7 @@ async function routeNow() {
     loadAtlas: (part = "index") => fetchJson(`./data/atlas/${encodeURIComponent(part)}.json`),
     loadActIndex: () => fetchJson("./data/search_index.json"),
     loadCorpusMap: () => fetchJson("./data/corpus_map.json"),
+    loadActChecks: (code) => fetchJson(`./data/act_checks/${encodeURIComponent(code)}.json`),
     loadLanguageMap: () => fetchJson("./data/language_map.json"),
     loadChapter: (ch) => fetchJson(`./data/chapters/sr_${encodeURIComponent(ch)}.json`),
     loadHeadlineFindings: () => fetchJson("./data/findings_headline.json"),
@@ -432,6 +515,12 @@ async function routeNow() {
       fetchJson(`./data/cantons/findings/${encodeURIComponent(ct)}/${encodeURIComponent(slug)}.json`),
   };
 
+  // Each route renders into a fresh element. A slower, superseded render keeps writing
+  // into its own detached element instead of overwriting the page now on screen.
+  const main = document.createElement("div");
+  main.className = "route-view";
+  host.replaceChildren(main);
+
   // Hide any lingering corpus map tooltip on route change
   const tip = document.getElementById("corpus-map-tooltip");
   if (tip) tip.hidden = true;
@@ -440,17 +529,50 @@ async function routeNow() {
     const mod = await import("./front.js");
     if (seq !== renderSeq) return;
     mod.renderFront(main, ctx);
-  } else if (parsed.route === "coverage") {
-    document.title = t("nav_coverage") + " · Lean Swiss Law";
+  } else if (parsed.route === "explore") {
+    document.title = t("nav_explore") + " · Lean Swiss Law";
     main.innerHTML = `<div class="container loading-state" role="status">${escHtml(t("loading"))}</div>`;
     try {
-      const [mod, data, structure] = await Promise.all([
+      const [cov, atlasMod, data, structure, index, geo, lakes] = await Promise.all([
         import("./coverage.js"),
+        import("./atlas.js"),
         fetchJson("./data/coverage.json"),
         fetchJson("./data/structure.json").catch(() => null),
+        ctx.loadAtlas(),
+        ctx.loadCantonMap(),
+        ctx.loadLanguageMap(),
       ]);
       if (seq !== renderSeq) return;
-      mod.renderCoverage(main, ctx, parsed.params, data, structure);
+      // Both parts write into one shared URL state.
+      const state = { ...parsed.params };
+      const focus = state.focus;
+      delete state.focus;
+      const url = {
+        set(partial) {
+          Object.assign(state, partial);
+          try {
+            history.replaceState(null, "", buildHash("/explore", state));
+          } catch {
+            /* File viewer with no history API */
+          }
+        },
+      };
+      url.set({});
+      const api = cov.renderCoverage(main, ctx, { ...parsed.params, q: parsed.params.search || "" }, data, structure, {
+        url,
+        embedAtlas: true,
+      });
+      atlasMod.renderAtlas(main.querySelector("#cv-atlas"), ctx, parsed.params, { index, geo, lakes }, {
+        embedded: true,
+        url,
+        onSelect: (code) => api.focusScope(code),
+      });
+      if (parsed.params.canton && !parsed.params.scope) api.focusScope(parsed.params.canton);
+      if (focus === "map" || focus === "structure")
+        requestAnimationFrame(() =>
+          main.querySelector(focus === "map" ? "#cv-atlas" : "#cv-structure")?.scrollIntoView({ block: "start" }),
+        );
+      if (focus) return; // keep the scroll position set above
     } catch (err) {
       if (seq !== renderSeq) return;
       console.error(err);
@@ -459,36 +581,9 @@ async function routeNow() {
         fr: "Impossible de charger les données de couverture.", it: "Impossibile caricare i dati di copertura.",
       }[uiLang];
       main.innerHTML = `<div class="container"><p role="alert">${message}</p>
-        <button class="btn">${escHtml(t("nav_coverage"))} ↻</button> · <a href="#/map">${escHtml(t("nav_map"))}</a></div>`;
+        <button class="btn">${escHtml(t("nav_explore"))} ↻</button></div>`;
       main.querySelector("button").onclick = routeNow;
     }
-  } else if (parsed.route === "map") {
-    document.title = t("nav_map")+" · Lean Swiss Law";
-    main.innerHTML = `<div class="container loading-state">${escHtml(t("canton_map_loading"))}</div>`;
-    try {
-      const [mod, index, geo, lakes] = await Promise.all([
-        import("./atlas.js"), ctx.loadAtlas(), ctx.loadCantonMap(), ctx.loadLanguageMap()
-      ]);
-      if (seq !== renderSeq) return;
-      mod.renderAtlas(main, ctx, parsed.params, { index, geo, lakes });
-    } catch (err) {
-      if (seq !== renderSeq) return;
-      console.error(err);
-      main.innerHTML = `<div class="container"><p>${escHtml(t("canton_map_error"))}</p>
-        <button class="btn">${escHtml(t("nav_map"))} ↻</button> · <a href="#/federal">${escHtml(t("nav_federal"))}</a>
-        · <a href="#/cantons">${escHtml(t("nav_cantons"))}</a></div>`;
-      main.querySelector("button").onclick = routeNow;
-    }
-  } else if (parsed.route === "explore") {
-    await renderHomeView(main, ctx);
-  } else if (parsed.route === "federal") {
-    const mod = await import("./federal.js");
-    await mod.renderFederalView(main, ctx, parsed.params);
-  } else if (parsed.route === "browse") {
-    await renderBrowseView(main, ctx, parsed.params);
-  } else if (parsed.route === "cantons") {
-    const mod = await loadCantonsModule();
-    await mod.renderCantonsView(main, ctx);
   } else if (parsed.route === "canton") {
     const mod = await loadCantonsModule();
     await mod.renderCantonDetailView(main, ctx, parsed.id);
@@ -498,8 +593,6 @@ async function routeNow() {
   } else if (parsed.route === "cfinding") {
     const mod = await loadCantonsModule();
     await mod.renderCantonFindingView(main, ctx, parsed.canton, parsed.number, parsed.id);
-  } else if (parsed.route === "authorities") {
-    await renderAuthoritiesView(main, ctx, parsed.params);
   } else if (parsed.route === "authority") {
     if (String(parsed.id || "").toLowerCase().startsWith("canton-")) {
       const mod = await loadCantonsModule();
@@ -507,23 +600,40 @@ async function routeNow() {
     } else {
       await renderAuthorityView(main, ctx, parsed.id, parsed.params);
     }
-  } else if (parsed.route === "review") {
-    const [mod, rows] = await Promise.all([import("./review.js"), fetchJson("./data/federal-review.json")]);
-    if (seq !== renderSeq) return;
-    mod.renderReview(main, ctx, parsed.params, rows);
   } else if (parsed.route === "findings") {
-    await renderFindingsView(main, ctx, parsed.params);
+    const view = hubView("findings", parsed.params);
+    document.title = hubText("findings") + " · " + hubText("findings_" + view) + " · Lean Swiss Law";
+    const body = hubShell(main, "findings", view, parsed.params);
+    if (view === "reviewed") {
+      const [mod, rows, index] = await Promise.all([
+        import("./review.js"),
+        fetchJson("./data/federal-review.json"),
+        ctx.loadActIndex().catch(() => ({ rows: [] })),
+      ]);
+      if (seq !== renderSeq) return;
+      const actBySr = new Map(index.rows.map((r) => [r[1], r[0]]));
+      mod.renderReview(body, ctx, parsed.params, rows, actBySr);
+    } else if (view === "candidates") await renderFindingsView(body, ctx, parsed.params);
+    else if (view === "numbering") {
+      const mod = await import("./numbering.js");
+      await mod.renderNumberingView(body, ctx, parsed.params);
+    } else if (view === "classes") {
+      const mod = await import("./federal.js");
+      await mod.renderFederalView(body, ctx, parsed.params);
+    } else await renderAuthoritiesView(body, ctx, parsed.params);
   } else if (parsed.route === "act") {
     await renderActView(main, ctx, parsed.id);
   } else if (parsed.route === "finding") {
     await renderFindingView(main, ctx, parsed.id);
-  } else if (parsed.route === "numbering") {
-    const mod = await import("./numbering.js");
-    await mod.renderNumberingView(main, ctx, parsed.params);
   } else if (parsed.route === "method") {
-    renderMethodView(main, ctx);
-  } else if (parsed.route === "downloads") {
-    renderDownloadsView(main, ctx);
+    const view = hubView("method", parsed.params);
+    document.title = hubText("method") + " · Lean Swiss Law";
+    const body = hubShell(main, "method", view, parsed.params);
+    if (view === "proof") {
+      body.classList.add("hub-proof");
+      await renderHomeView(body, ctx);
+    } else if (view === "downloads") renderDownloadsView(body, ctx);
+    else renderMethodView(body, ctx);
   } else {
     await renderHomeView(main, ctx);
   }
@@ -568,16 +678,6 @@ async function init() {
     });
   });
 
-  const menu = document.getElementById("site-menu");
-  document.addEventListener("click", e => {
-    if (!menu.contains(e.target) || e.target.closest("a")) menu.open = false;
-  });
-  document.addEventListener("keydown", e => {
-    if (e.key === "Escape" && menu.open) {
-      menu.open = false;
-      menu.querySelector("summary").focus();
-    }
-  });
   setupSearch();
   applyLangChrome();
 

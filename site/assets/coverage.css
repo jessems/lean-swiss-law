@@ -25,17 +25,17 @@
   --ochre:#f3b74d;--track:#40413d;--shade:#81817a;--alarm:#3c2924;
 }
 .coverage [hidden]{display:none!important}
-.coverage :is(h1,h2,h3,h4,p,dl,dd){margin:0}
-.coverage :is(h1,h2,h3){font:500 33px/1.07 var(--book);letter-spacing:-.04em;text-wrap:balance}
-.coverage p,.cv-foot{color:var(--ink-muted);font-size:13px;line-height:1.5}
+.coverage :is(h1,h2,h3,h4,p,dl,dd):where(:not(.atlas *)){margin:0}
+.coverage :is(h1,h2,h3):where(:not(.atlas *)){font:500 33px/1.07 var(--book);letter-spacing:-.04em;text-wrap:balance}
+.coverage p:where(:not(.atlas *)),.cv-foot{color:var(--ink-muted);font-size:13px;line-height:1.5}
 .coverage :is(button,select,summary){cursor:pointer}
-.coverage button:not(.press-btn){border:0;background:none;text-align:inherit;color:inherit;font:inherit;padding:0}
+.coverage button:not(.press-btn):where(:not(.atlas *)){border:0;background:none;text-align:inherit;color:inherit;font:inherit;padding:0}
 .coverage button:disabled{cursor:default;opacity:.48}
 .coverage :is(button,summary,select,input,a):focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .coverage :is(section,.cv-act-line){scroll-margin-top:128px}
 .coverage section:focus{outline:0}
-.coverage a,.cv-actions button:not(.press-btn){font-weight:600;text-decoration:none;color:var(--accent)}
-.coverage a:hover,.cv-actions button:not(.press-btn):hover,.cv-key button:hover,.cv-shortcuts button:hover,.cv-list-info button:hover{text-decoration:underline;text-underline-offset:3px}
+.coverage a:where(:not(.atlas *)),.cv-actions button:not(.press-btn){font-weight:600;text-decoration:none;color:var(--accent)}
+.coverage a:where(:not(.atlas *)):hover,.cv-actions button:not(.press-btn):hover,.cv-key button:hover,.cv-shortcuts button:hover,.cv-list-info button:hover{text-decoration:underline;text-underline-offset:3px}
 .coverage .cv-actions,.cv-header,.cv-line,.cv-list-info,.cv-pages,.cv-legend,.cv-shortcuts,.cv-key,.cv-error-head{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap}
 .cv-header,.cv-line,.cv-list-info{justify-content:space-between}
 .cv-line{align-items:baseline}
