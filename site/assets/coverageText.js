@@ -182,6 +182,53 @@ const labels = {
     "Il rilevamento usa la voce del 2010. Fedlex elenca anche un’edizione del 2015 con lo stesso numero. Entrambe non sono state controllate."],
   noDate:["No date error detected", "Kein Datumsfehler gefunden", "Aucune erreur de date détectée", "Nessun errore di data rilevato"],
   page:["Page", "Seite", "Page", "Pagina"],
+  example:["Example", "Beispiel", "Exemple", "Esempio"],
+  showExample:["Show this act in the list", "Erlass in der Liste zeigen", "Afficher l’acte dans la liste", "Mostra l’atto nell’elenco"],
+  datesEx:[
+    "SR 817.023.41 (FDHA ordinance on objects for human contact), closing provisions: “bis zum 31. September 2008”. September has 30 days. The French and Italian texts repeat the date.",
+    "SR 817.023.41 (EDI-Verordnung über Gegenstände für den Humankontakt), Schlussbestimmungen: «bis zum 31. September 2008». Der September hat 30 Tage. Der französische und der italienische Text wiederholen das Datum.",
+    "RS 817.023.41 (ordonnance du DFI sur les objets destinés au contact humain), dispositions finales : « jusqu’au 31 septembre 2008 ». Septembre compte 30 jours. Les textes allemand et italien reprennent la date.",
+    "RS 817.023.41 (ordinanza del DFI sugli oggetti destinati al contatto umano), disposizioni finali: «sino al 31 settembre 2008». Settembre ha 30 giorni. I testi tedesco e francese riportano la stessa data."],
+  structureEx:[
+    "Code of Obligations (SR 220), Art. 1033: the German text has paragraphs 1 and 2, the French text one unnumbered paragraph.",
+    "Obligationenrecht (SR 220), Art. 1033: Der deutsche Text hat die Absätze 1 und 2, der französische einen einzigen Absatz ohne Nummer.",
+    "Code des obligations (RS 220), art. 1033 : le texte allemand a deux alinéas numérotés, le texte français un seul alinéa sans numéro.",
+    "Codice delle obbligazioni (RS 220), art. 1033: il testo tedesco ha i capoversi 1 e 2, quello francese un solo capoverso non numerato."],
+  numberingEx:[
+    "Constitution of the Canton of Zurich as published in the federal collection (SR 131.211): the articles jump from 28 to 30 in all three languages. A gap can be deliberate, for example after a repeal.",
+    "Verfassung des Kantons Zürich in der Bundessammlung (SR 131.211): Die Artikel springen in allen drei Sprachen von 28 auf 30. Eine Lücke kann gewollt sein, etwa nach einer Aufhebung.",
+    "Constitution du canton de Zurich publiée dans le recueil fédéral (RS 131.211) : les articles passent de 28 à 30 dans les trois langues. Un saut peut être voulu, par exemple après une abrogation.",
+    "Costituzione del Cantone di Zurigo pubblicata nella raccolta federale (RS 131.211): gli articoli passano da 28 a 30 in tutte e tre le lingue. Un salto può essere voluto, ad esempio dopo un’abrogazione."],
+  referencesEx:[
+    "National Day ordinance (SR 116), Art. 5 cites “Artikel 116bis” of the Federal Constitution. The current constitution has no such article; the number comes from the 1874 constitution. Unreviewed candidate.",
+    "Bundesfeiertagsverordnung (SR 116), Art. 5 verweist auf «Artikel 116bis» der Bundesverfassung. Die geltende Verfassung kennt diesen Artikel nicht; die Nummer stammt aus der Verfassung von 1874. Ungeprüfter Kandidat.",
+    "Ordonnance sur la fête nationale (RS 116), art. 5 renvoie à l’« article 116bis » de la Constitution. La Constitution actuelle n’a pas cet article ; le numéro vient de la Constitution de 1874. Candidat non examiné.",
+    "Ordinanza sulla festa nazionale (RS 116), art. 5 rinvia all’«articolo 116bis» della Costituzione. La Costituzione vigente non ha questo articolo; il numero risale alla Costituzione del 1874. Candidato non esaminato."],
+  localEx:[
+    "Bern, BSG 152.11 (Executive Council organisation ordinance), Art. 2a cites the ICT ordinance of 24 January 2018 (BSG 152.042), which the Bern register lists as repealed. Unreviewed candidate.",
+    "Bern, BSG 152.11 (Organisationsverordnung RR), Art. 2a nennt die ICT-Verordnung vom 24. Januar 2018 (BSG 152.042), die das bernische Verzeichnis als aufgehoben führt. Ungeprüfter Kandidat.",
+    "Berne, RSB 152.11 (ordonnance d’organisation du Conseil-exécutif), art. 2a cite l’OTIC du 24 janvier 2018 (RSB 152.042), que le répertoire bernois indique comme abrogée. Candidat non examiné.",
+    "Berna, BSG 152.11 (ordinanza sull’organizzazione del Consiglio di Stato), art. 2a cita l’ordinanza TIC del 24 gennaio 2018 (BSG 152.042), abrogata secondo l’indice bernese. Candidato non esaminato."],
+  linksEx:[
+    "No signals in this snapshot. Not counted: Federal Constitution Art. 197 no. 3 links to a repealed 1960 act. Transitional provisions may cite old law on purpose, so historical targets are excluded.",
+    "In diesem Stand keine Hinweise. Nicht gezählt: BV Art. 197 Ziff. 3 verlinkt einen aufgehobenen Erlass von 1960. Übergangsbestimmungen dürfen altes Recht nennen, daher sind historische Ziele ausgenommen.",
+    "Aucune alerte dans ce relevé. Non compté : Cst. art. 197, ch. 3 renvoie à un acte abrogé de 1960. Les dispositions transitoires peuvent citer l’ancien droit, les cibles historiques sont donc exclues.",
+    "Nessuna segnalazione in questo rilevamento. Non contato: Cost. art. 197 n. 3 rinvia a un atto abrogato del 1960. Le disposizioni transitorie possono citare il diritto anteriore, quindi le destinazioni storiche sono escluse."],
+  figuresEx:[
+    "Federal Constitution, Art. 131 para. 3: the German and Italian texts give “10%”; no matching figure was extracted from the French. Differences in how figures are written cause most of these signals.",
+    "Bundesverfassung, Art. 131 Abs. 3: Der deutsche und der italienische Text nennen «10%», im französischen wurde keine entsprechende Zahl erkannt. Meist lösen unterschiedliche Schreibweisen solche Hinweise aus.",
+    "Constitution fédérale, art. 131, al. 3 : les textes allemand et italien indiquent « 10% », aucun chiffre correspondant n’a été extrait du français. Les différences de graphie causent la plupart de ces alertes.",
+    "Costituzione federale, art. 131 cpv. 3: i testi tedesco e italiano indicano «10%», nel francese non è stata estratta alcuna cifra corrispondente. Le differenze di grafia causano la maggior parte di queste segnalazioni."],
+  wordingEx:[
+    "Forest Ordinance (SR 921.01), Art. 63 para. 3: no loans below CHF 10,000 in German and Italian, but below CHF 1,000 in French. Reviewed and confirmed as a discrepancy.",
+    "Waldverordnung (SR 921.01), Art. 63 Abs. 3: keine Darlehen «unter 10 000 Franken» im deutschen und italienischen Text, im französischen unter 1000 Franken. Geprüft und als Abweichung bestätigt.",
+    "Ordonnance sur les forêts (RS 921.01), art. 63, al. 3 : pas de prêt « inférieur à 1000 francs » en français, contre 10 000 francs en allemand et en italien. Examiné et confirmé comme divergence.",
+    "Ordinanza sulle foreste (RS 921.01), art. 63 cpv. 3: nessun mutuo «inferiore a franchi 10.000» in italiano e tedesco, ma inferiore a 1000 franchi in francese. Esaminato e confermato come divergenza."],
+  negationEx:[
+    "Federal Constitution: 31 signals across 859 aligned provisions. A typical trigger is a negative construction in one language (“ne … que”) and a positive one in another (“nur”). These are often equivalent and have not been reviewed.",
+    "Bundesverfassung: 31 Hinweise bei 859 zugeordneten Bestimmungen. Typischer Auslöser ist eine verneinte Form in einer Sprache («ne … que») und eine bejahte in der anderen («nur»). Oft gleichwertig, bisher ungeprüft.",
+    "Constitution fédérale : 31 alertes pour 859 dispositions alignées. Déclencheur typique : une tournure négative dans une langue (« ne … que ») et positive dans l’autre (« nur »). Souvent équivalent, non examiné.",
+    "Costituzione federale: 31 segnalazioni su 859 disposizioni allineate. Causa tipica: una forma negativa in una lingua («ne … que») e positiva nell’altra («nur»). Spesso equivalenti, non ancora esaminate."],
 };
 export function coverageText(lang) {
   const i = ["en","de","fr","it"].indexOf(lang);

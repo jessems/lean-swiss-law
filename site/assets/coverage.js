@@ -17,6 +17,21 @@ import {
 } from "./coverageModel.js";
 import { structureSection, wireStructure } from "./coverageStructure.js";
 
+// One sourced case per check, shown in the tooltip and the expanded help.
+const exampleAct = {
+  dates: "CH/817.023.41",
+  structure: "CH/220",
+  numbering: "CH/131.211",
+  references: "CH/116",
+  local: "BE/152.11",
+  links: "CH/101",
+  figures: "CH/101",
+  wording: "CH/921.01",
+  negation: "CH/101",
+};
+const exampleTip = (test, s) =>
+  `<span class="cv-exwrap"><button type="button" class="cv-ex" aria-expanded="false" aria-controls="cv-tip-${test}" data-tip="${test}">${s("example")}</button><span class="cv-tip" id="cv-tip-${test}" role="note"><b>${s("example")}</b> ${s(test + "Ex")}${exampleAct[test] ? ` <button type="button" data-example="${test}">${s("showExample")} ↓</button>` : ""}</span></span>`;
+
 const mapForAct = (r) =>
   buildHash("map", {
     canton: r.code === "CH" ? "" : r.code,
@@ -159,10 +174,10 @@ function testsView(rows, model, s, num, t, scope) {
           ? `<button data-test="${test}" data-show="${view}" aria-label="${h(s(test) + " · " + s(label) + " · " + val)}">${val}</button>`
           : `<span>${val}</span>`;
       };
-      const rowLabel = `<details><summary>${s(test)}${test === "negation" ? ` <small>${s("unreviewed")}</small>` : ""}</summary><p>${s(test + "Help")}</p>
+      const rowLabel = `<details><summary>${s(test)}${test === "negation" ? ` <small>${s("unreviewed")}</small>` : ""}</summary><p>${s(test + "Help")}</p><p class="cv-ex-inline"><b>${s("example")}:</b> ${s(test + "Ex")}</p>
       ${counts.noInput ? `<div>${metric("noInput", counts.noInput)} · ${s("noInput")}</div>` : ""}</details>`;
       return `<tr class="${eligible ? "" : "cv-inactive"} ${test === "dates" ? "cv-calendar" : ""}">
-      <th scope="row">${rowLabel}</th><td class="cv-proportion">${chart(
+      <th scope="row">${rowLabel}${exampleTip(test, s)}</th><td class="cv-proportion">${chart(
         [
           ["complete", counts.ran],
           ["none", counts.missing],
@@ -487,7 +502,18 @@ export function renderCoverage(root, { lang, t }, params, data, structure = null
     const button = e.target.closest("button");
     if (!button) return;
     const d = button.dataset;
-    if (d.jump) jump($("#" + d.jump));
+    if (d.tip) {
+      const open = button.getAttribute("aria-expanded") !== "true";
+      $$("[data-tip]").forEach((el) => el.setAttribute("aria-expanded", "false"));
+      button.setAttribute("aria-expanded", String(open));
+    } else if (d.example) {
+      const key = exampleAct[d.example],
+        r = model.lookup.get(key);
+      if (!r) return;
+      change({ scope: r.code, test: d.example, show: "all", q: r.number, act: key }, true);
+      const line = $(`[data-act="${CSS.escape(key)}"]`);
+      if (line) jump(line);
+    } else if (d.jump) jump($("#" + d.jump));
     else if (d.list) {
       change({ scope: d.list, test: "", show: d.show, q: "" }, true);
       jump(recordPage);
