@@ -36,7 +36,8 @@ def load():
            "prm": j("results/cantons/portal_romansh.json"),
            "cons": j("results/cantons/consistency/summary.json"),
            "consprec": j("results/cantons/consistency/precision.json"),
-           "tc": j("results/cantons/textchecks.json")}
+           "tc": j("results/cantons/textchecks.json"),
+           "textonly": j("results/cantons/textonly/dates_summary.json")}
     snap = (ROOT / "SNAPSHOT_CANTONS").read_text().splitlines()
     src["snapshot"] = {"primary_commit": re.search(r"benjamin-arfa/swiss-law main ([0-9a-f]{40})", "\n".join(snap)).group(1),
                        "primary_date": re.search(r"\(commit (\d{4}-\d\d-\d\d)", "\n".join(snap)).group(1),
@@ -57,6 +58,13 @@ def load():
         "cons_versions": src["cons"].get("theorems"),
         "cons_not_checkable": len(src["cons"].get("not_checkable", {})),
     }
+    to = src["textonly"]
+    if to:  # date check on text read from PDFs (acts with no structured text)
+        f = ROOT / "results" / "cantons" / "textonly" / "dates_findings.csv"
+        src["derived"].update({
+            "to_cantons": len({k.split("/")[0] for k in to["cantons"]}),
+            "to_impossible": max(len(f.read_text(encoding="utf-8").splitlines()) - 1, 0) if f.exists() else 0,
+        })
     tc = src["tc"]
     if tc:
         st = tc["status"]
