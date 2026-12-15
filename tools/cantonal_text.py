@@ -17,7 +17,11 @@ Sources (column `source` of acts.csv):
   pdf-copy      benjamin-arfa/swiss-law text extracted from a PDF (LexFind), for acts without a structured
                 rendering: Jura, Schwyz and the PDF-only acts of the other cantons (text checks only,
                 results/cantons/textonly/acts.csv)
-  zh-pdf        official Zurich PDF, as text (.cache/official/raw/zh/de/<number>.txt, pdftotext -layout)
+  zh-pdf        official Zurich PDF, as text (.cache/official/raw/zh/de/<number>.txt, tools/zh_pdf.py)
+  ju-pdf        official Jura PDF, as text (.cache/official/raw/ju/fr/<number>.txt, pdftotext -layout;
+                catalogue-only acts, tools/catalogue_official.py)
+  ne-html       official Neuchâtel HTML (.cache/official/raw/ne/fr/<number>.htm, cp1252, the Geneva
+                reader; catalogue-only acts, tools/catalogue_official.py)
 
 Each act becomes a list of segments (where, kind, text):
   where  the provision the text belongs to, as printed ("§ 10", "Art. 9"; "" before the first
@@ -72,7 +76,7 @@ def act_list():
 
 
 TEXTONLY = ROOT / "results" / "cantons" / "textonly" / "acts.csv"
-TEXTONLY_SOURCES = {"pdf-copy", "zh-pdf"}
+TEXTONLY_SOURCES = {"pdf-copy", "zh-pdf", "ju-pdf", "ne-html"}
 
 
 def textonly_list():
@@ -418,6 +422,12 @@ def read_act(ct, lang, number, source):
     if source == "ti-html":
         p = OFF / "raw" / "ti" / "it" / f"{safe(number)}.html"
         return ti_segments(p.read_text(encoding="utf-8", errors="replace")) if p.exists() else None
+    if source == "ju-pdf":
+        p = OFF / "raw" / "ju" / "fr" / f"{safe(number)}.txt"
+        return pdf_segments(p.read_text(encoding="utf-8", errors="replace"), number, margin_headings=True) if p.exists() else None
+    if source == "ne-html":
+        p = OFF / "raw" / "ne" / "fr" / f"{safe(number)}.htm"
+        return ge_segments(p.read_bytes().decode("cp1252", errors="replace")) if p.exists() else None
     if source == "ge-html":
         p = OFF / "raw" / "ge" / "fr" / f"{safe(number)}.htm"
         return ge_segments(p.read_bytes().decode("cp1252", errors="replace")) if p.exists() else None
@@ -429,10 +439,11 @@ def read_act(ct, lang, number, source):
 
 SOURCE_LABEL = {"arfa": "benjamin-arfa/swiss-law rendering", "ne-rendering": "benjamin-arfa/swiss-law rendering (portal unreachable)",
                 "pdf-copy": "benjamin-arfa/swiss-law text extracted from a PDF (LexFind copy)",
-                "zh-pdf": "official portal (ZHLex PDF)",
+                "zh-pdf": "official portal (ZHLex PDF)", "ju-pdf": "official portal (RSJU PDF)",
+                "ne-html": "official portal (rsn.ne.ch)",
                 "lexwork": "official portal (LexWork)", "ti-html": "official portal (Raccolta delle leggi)",
                 "ge-html": "official portal (silgeneve.ch)", "vd-akn": "official portal (BLV)"}
-OFFICIAL = {"lexwork", "ti-html", "ge-html", "vd-akn", "zh-pdf"}
+OFFICIAL = {"lexwork", "ti-html", "ge-html", "vd-akn", "zh-pdf", "ju-pdf", "ne-html"}
 
 
 def main():

@@ -353,7 +353,8 @@ def add_catalogues(collections):
 
 
 def add_textonly(collections):
-    """The date check on text extracted from PDFs (results/cantons/textonly, tools/textonly_acts.py).
+    """The date check on text extracted from PDFs, and on the official HTML of a few catalogue-only
+    Neuchâtel acts (results/cantons/textonly, tools/textonly_acts.py).
 
     It fills the dates cell of the listed act, adds the language read and marks the row's text as
     `pdfText` when nothing else had read it. Numbering and the reference checks stay as they were:
@@ -381,7 +382,7 @@ def add_textonly(collections):
         checks[0] = found if checks[0] < 0 else checks[0] + found
         row[2] = " ".join(sorted(set(row[2].split()) | {lang}))
         if row[3] != "read":
-            row[3] = "pdfText"
+            row[3] = "read" if a["source"] == "ne-html" else "pdfText"  # official HTML is not PDF text
         if len(row) < 9:
             row.append({})
         extra = row[8]

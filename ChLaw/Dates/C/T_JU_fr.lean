@@ -107,6 +107,7 @@ theorem x_172_61_ok : invalid D.T_JU_fr.x_172_61 = [] := by decide +kernel
 theorem x_172_91_ok : invalid D.T_JU_fr.x_172_91 = [] := by decide +kernel
 theorem x_173_11_ok : invalid D.T_JU_fr.x_173_11 = [] := by decide +kernel
 theorem x_173_111_ok : invalid D.T_JU_fr.x_173_111 = [] := by decide +kernel
+theorem x_173_111_1_ok : invalid D.T_JU_fr.x_173_111_1 = [] := by decide +kernel
 theorem x_173_111_2_ok : invalid D.T_JU_fr.x_173_111_2 = [] := by decide +kernel
 theorem x_173_113_2_ok : invalid D.T_JU_fr.x_173_113_2 = [] := by decide +kernel
 theorem x_173_113_3_ok : invalid D.T_JU_fr.x_173_113_3 = [] := by decide +kernel
@@ -119,6 +120,7 @@ theorem x_173_411_11_ok : invalid D.T_JU_fr.x_173_411_11 = [] := by decide +kern
 theorem x_173_411_2_ok : invalid D.T_JU_fr.x_173_411_2 = [] := by decide +kernel
 theorem x_173_411_21_ok : invalid D.T_JU_fr.x_173_411_21 = [] := by decide +kernel
 theorem x_173_413_201_ok : invalid D.T_JU_fr.x_173_413_201 = [] := by decide +kernel
+theorem x_173_413_202_ok : invalid D.T_JU_fr.x_173_413_202 = [] := by decide +kernel
 theorem x_173_413_203_ok : invalid D.T_JU_fr.x_173_413_203 = [] := by decide +kernel
 theorem x_173_413_204_ok : invalid D.T_JU_fr.x_173_413_204 = [] := by decide +kernel
 theorem x_173_441_ok : invalid D.T_JU_fr.x_173_441 = [] := by decide +kernel
@@ -237,6 +239,8 @@ theorem x_281_1_ok : invalid D.T_JU_fr.x_281_1 = [] := by decide +kernel
 theorem x_282_311_ok : invalid D.T_JU_fr.x_282_311 = [] := by decide +kernel
 theorem x_283_11_ok : invalid D.T_JU_fr.x_283_11 = [] := by decide +kernel
 theorem x_284_11_ok : invalid D.T_JU_fr.x_284_11 = [] := by decide +kernel
+theorem x_311_ok : invalid D.T_JU_fr.x_311 = [] := by decide +kernel
+theorem x_311_1_ok : invalid D.T_JU_fr.x_311_1 = [] := by decide +kernel
 theorem x_312_5_ok : invalid D.T_JU_fr.x_312_5 = [] := by decide +kernel
 theorem x_312_51_ok : invalid D.T_JU_fr.x_312_51 = [] := by decide +kernel
 theorem x_321_1_ok : invalid D.T_JU_fr.x_321_1 = [] := by decide +kernel
@@ -286,6 +290,7 @@ theorem x_410_210_15_ok : invalid D.T_JU_fr.x_410_210_15 = [] := by decide +kern
 theorem x_410_252_1_ok : invalid D.T_JU_fr.x_410_252_1 = [] := by decide +kernel
 theorem x_410_252_2_ok : invalid D.T_JU_fr.x_410_252_2 = [] := by decide +kernel
 theorem x_410_252_3_ok : invalid D.T_JU_fr.x_410_252_3 = [] := by decide +kernel
+theorem x_410_252_4_ok : invalid D.T_JU_fr.x_410_252_4 = [] := by decide +kernel
 theorem x_410_254_2_ok : invalid D.T_JU_fr.x_410_254_2 = [] := by decide +kernel
 theorem x_410_316_ok : invalid D.T_JU_fr.x_410_316 = [] := by decide +kernel
 theorem x_410_316_1_ok : invalid D.T_JU_fr.x_410_316_1 = [] := by decide +kernel
@@ -385,6 +390,7 @@ theorem x_445_2_ok : invalid D.T_JU_fr.x_445_2 = [] := by decide +kernel
 theorem x_445_3_ok : invalid D.T_JU_fr.x_445_3 = [] := by decide +kernel
 theorem x_445_4_ok : invalid D.T_JU_fr.x_445_4 = [] := by decide +kernel
 theorem x_445_41_ok : invalid D.T_JU_fr.x_445_41 = [] := by decide +kernel
+theorem x_445_42_ok : invalid D.T_JU_fr.x_445_42 = [] := by decide +kernel
 theorem x_451_ok : invalid D.T_JU_fr.x_451 = [] := by decide +kernel
 theorem x_451_11_ok : invalid D.T_JU_fr.x_451_11 = [] := by decide +kernel
 theorem x_451_311_ok : invalid D.T_JU_fr.x_451_311 = [] := by decide +kernel
@@ -592,6 +598,8 @@ theorem x_810_411_1_ok : invalid D.T_JU_fr.x_810_411_1 = [] := by decide +kernel
 theorem x_810_411_2_ok : invalid D.T_JU_fr.x_810_411_2 = [] := by decide +kernel
 theorem x_810_511_1_ok : invalid D.T_JU_fr.x_810_511_1 = [] := by decide +kernel
 theorem x_810_512_ok : invalid D.T_JU_fr.x_810_512 = [] := by decide +kernel
+theorem x_810_91_ok : invalid D.T_JU_fr.x_810_91 = [] := by decide +kernel
+theorem x_810_92_ok : invalid D.T_JU_fr.x_810_92 = [] := by decide +kernel
 theorem x_810_98_ok : invalid D.T_JU_fr.x_810_98 = [] := by decide +kernel
 theorem x_811_111_ok : invalid D.T_JU_fr.x_811_111 = [] := by decide +kernel
 theorem x_811_211_ok : invalid D.T_JU_fr.x_811_211 = [] := by decide +kernel
@@ -709,6 +717,7 @@ theorem x_857_1_ok : invalid D.T_JU_fr.x_857_1 = [] := by decide +kernel
 theorem x_859_11_ok : invalid D.T_JU_fr.x_859_11 = [] := by decide +kernel
 theorem x_871_1_ok : invalid D.T_JU_fr.x_871_1 = [] := by decide +kernel
 theorem x_871_11_ok : invalid D.T_JU_fr.x_871_11 = [] := by decide +kernel
+theorem x_871_111_ok : invalid D.T_JU_fr.x_871_111 = [] := by decide +kernel
 theorem x_871_112_ok : invalid D.T_JU_fr.x_871_112 = [] := by decide +kernel
 theorem x_873_11_ok : invalid D.T_JU_fr.x_873_11 = [] := by decide +kernel
 theorem x_873_112_1_ok : invalid D.T_JU_fr.x_873_112_1 = [] := by decide +kernel
