@@ -221,3 +221,26 @@ python3 -I tools/build_site_consistency.py        # also run by tools/build_site
 python3 -I tools/official_reader.py fetch --canton ur ow nw sh ai ti ge vd
 python3 -I tools/official_reader.py read --canton ur ow nw sh ai ti ge vd ne
 python3 -I tools/consistency_build.py            # rerun to include them
+
+### Text-only layer: dates in acts published as PDF (all cantons)
+
+The numbering check reads structured renderings only, so acts whose benjamin-arfa/swiss-law file is
+text extracted from a PDF were not checked at all: Jura, Schwyz, most of Zurich, and the PDF-only acts
+of the other cantons. The date check reads words, not numbering sequences, and runs on that text
+(`pdf_segments` in `tools/cantonal_text.py` removes page furniture, side headings and footnote calls,
+and joins words hyphenated across lines). Numbering and the two reference checks do not run on it.
+
+```sh
+# Zurich acts whose rendering is the ZHLex page only: the official PDF (GET only, max 1 req/s,
+# pdftotext -layout; URL, size and SHA-256 in results/cantons/textonly/zh_pdf.csv)
+python3 -I tools/zh_pdf.py fetch
+python3 -I tools/textonly_acts.py                 # results/cantons/textonly/acts.csv
+python3 -I tools/cantonal_dates.py textonly       # ChLaw/Dates/{D,C}/T_<CT>_<lang>.lean, results/cantons/textonly/dates_*
+LEAN_NUM_THREADS=3 lake build ChLawDates
+python3 -I tools/check_textchecks.py
+python3 -I tools/build_site_coverage.py           # fills the dates cell of those acts on the dashboard
+```
+
+Schwyz is read from the LexFind copy in benjamin-arfa/swiss-law only: www.sz.ch's robots.txt asks AI
+crawlers not to fetch it, and no request is made to it. Findings from a copy are facts about that copy
+until confirmed in the official text. `tools/cantonal_dates.py all` runs the text-only layer as well.

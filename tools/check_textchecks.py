@@ -4,7 +4,8 @@
     python3 -I tools/check_textchecks.py
 
 Checks:
-  1. ChLaw/Dates/C/*.lean: theorem counts match results/cantons/dates/summary.json,
+  1. ChLaw/Dates/C/*.lean: theorem counts match results/cantons/dates/summary.json (the text-only
+     layer, T_*.lean, matches results/cantons/textonly/dates_{summary.json, findings.csv}),
      results/dates_federal/summary.json, and results/cantons/textchecks.json; every claimed
      impossible date matches results/cantons/dates/findings.csv and results/dates_federal/findings.csv.
   2. ChLaw/Refs/C/[A-Z][A-Z]_*.lean: theorem counts match results/cantons/textchecks.json;
@@ -48,15 +49,16 @@ def tup(v, n):
 
 
 def check_dates(tc, bad):
-    cant_th, fed_th = 0, 0
-    cant_claims, fed_claims = Counter(), Counter()
+    cant_th, fed_th, text_th = 0, 0, 0
+    cant_claims, fed_claims, text_claims = Counter(), Counter(), Counter()
     for p in sorted((ROOT / "ChLaw" / "Dates" / "C").glob("*.lean")):
         stem = p.stem
         is_fed = stem.startswith("Fed_")
+        is_text = stem.startswith("T_")
         if is_fed:
             lang = stem.split("_")[1]
         else:
-            ct, lang = stem.split("_", 1)
+            ct, lang = stem.removeprefix("T_").split("_", 1)
         for line in p.read_text(encoding="utf-8").splitlines():
             if not line.startswith("theorem "):
                 continue
@@ -69,12 +71,16 @@ def check_dates(tc, bad):
             items = parse_rhs(m.group(3))
             if is_fed:
                 fed_th += 1
+            elif is_text:
+                text_th += 1
             else:
                 cant_th += 1
             for item in items:
                 where, _ctx, d, mo, y = tup(item, 5)
                 if is_fed:
                     fed_claims[(lang, where, int(d), int(mo), int(y))] += 1
+                elif is_text:
+                    text_claims[(ct, lang, where, int(d), int(mo), int(y))] += 1
                 else:
                     cant_claims[(ct, lang, where, int(d), int(mo), int(y))] += 1
 
@@ -92,6 +98,18 @@ def check_dates(tc, bad):
         cant_csv[(r["canton"], r["lang"], r["where"], int(r["day"]), int(r["month"]), int(r["year"]))] += 1
     if cant_claims != cant_csv:
         bad.append(f"dates cantonal claims {cant_claims} != findings.csv {cant_csv}")
+
+    # text-only layer (PDF text, modules T_<CT>_<lang>): its own summary and findings
+    tdir = ROOT / "results" / "cantons" / "textonly"
+    if text_th or (tdir / "dates_summary.json").exists():
+        tds = json.loads((tdir / "dates_summary.json").read_text(encoding="utf-8"))
+        if text_th != tds["theorems"]:
+            bad.append(f"dates text-only theorems {text_th} != summary {tds['theorems']}")
+        text_csv = Counter()
+        for r in csv.DictReader(open(tdir / "dates_findings.csv", encoding="utf-8")):
+            text_csv[(r["canton"], r["lang"], r["where"], int(r["day"]), int(r["month"]), int(r["year"]))] += 1
+        if text_claims != text_csv:
+            bad.append(f"dates text-only claims {text_claims} != dates_findings.csv {text_csv}")
 
     fed_csv = Counter()
     for r in csv.DictReader(open(ROOT / "results" / "dates_federal" / "findings.csv", encoding="utf-8")):

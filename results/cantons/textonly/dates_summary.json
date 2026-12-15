@@ -1,0 +1,217 @@
+{
+ "cantons": {
+  "AG/de": {
+   "acts": 60,
+   "acts_status_in_force": 60,
+   "dates": 403,
+   "entries": 366,
+   "entries_body": 232,
+   "entries_note": 37,
+   "entries_title": 97
+  },
+  "AI/de": {
+   "acts": 7,
+   "acts_status_in_force": 7,
+   "dates": 142,
+   "entries": 109,
+   "entries_body": 59,
+   "entries_note": 46,
+   "entries_title": 4
+  },
+  "AR/de": {
+   "acts": 60,
+   "acts_status_in_force": 60,
+   "dates": 473,
+   "entries": 439,
+   "entries_body": 261,
+   "entries_note": 1,
+   "entries_title": 177
+  },
+  "BS/de": {
+   "acts": 2,
+   "acts_status_abrogated": 1,
+   "acts_status_in_force": 1,
+   "dates": 1104,
+   "entries": 703,
+   "entries_body": 604,
+   "entries_note": 10,
+   "entries_title": 89
+  },
+  "FR/de": {
+   "acts": 92,
+   "acts_status_in_force": 91,
+   "acts_status_not_on_portal": 1,
+   "dates": 534,
+   "entries": 490,
+   "entries_body": 236,
+   "entries_note": 21,
+   "entries_title": 233
+  },
+  "FR/fr": {
+   "acts": 92,
+   "acts_status_in_force": 91,
+   "acts_status_not_on_portal": 1,
+   "dates": 573,
+   "entries": 525,
+   "entries_body": 251,
+   "entries_note": 21,
+   "entries_title": 253
+  },
+  "GE/fr": {
+   "acts": 31,
+   "acts_status_unknown": 31,
+   "dates": 172,
+   "entries": 144,
+   "entries_body": 68,
+   "entries_note": 14,
+   "entries_title": 62
+  },
+  "GR/de": {
+   "acts": 50,
+   "acts_status_in_force": 50,
+   "dates": 452,
+   "entries": 390,
+   "entries_body": 179,
+   "entries_note": 99,
+   "entries_title": 112
+  },
+  "GR/it": {
+   "acts": 50,
+   "acts_status_in_force": 50,
+   "dates": 453,
+   "entries": 391,
+   "entries_body": 170,
+   "entries_note": 104,
+   "entries_title": 117
+  },
+  "JU/fr": {
+   "acts": 846,
+   "acts_status_unknown": 846,
+   "dates": 9970,
+   "entries": 9460,
+   "entries_body": 3295,
+   "entries_note": 3739,
+   "entries_title": 2426
+  },
+  "LU/de": {
+   "acts": 38,
+   "acts_status_in_force": 38,
+   "dates": 558,
+   "entries": 501,
+   "entries_body": 398,
+   "entries_note": 9,
+   "entries_title": 94
+  },
+  "NE/fr": {
+   "acts": 15,
+   "acts_status_unknown": 15,
+   "dates": 80,
+   "entries": 70,
+   "entries_body": 38,
+   "entries_note": 5,
+   "entries_title": 27
+  },
+  "NW/de": {
+   "acts": 2,
+   "acts_status_in_force": 2,
+   "dates": 28,
+   "entries": 15,
+   "entries_body": 7,
+   "entries_note": 5,
+   "entries_title": 3
+  },
+  "OW/de": {
+   "acts": 121,
+   "acts_status_in_force": 121,
+   "dates": 1174,
+   "entries": 999,
+   "entries_body": 509,
+   "entries_note": 23,
+   "entries_title": 467
+  },
+  "SG/de": {
+   "acts": 10,
+   "acts_status_in_force": 10,
+   "dates": 399,
+   "entries": 360,
+   "entries_body": 132,
+   "entries_note": 75,
+   "entries_title": 153
+  },
+  "SO/de": {
+   "acts": 136,
+   "acts_status_in_force": 136,
+   "dates": 940,
+   "entries": 761,
+   "entries_body": 518,
+   "entries_note": 10,
+   "entries_title": 233
+  },
+  "SZ/de": {
+   "acts": 426,
+   "acts_status_unknown": 426,
+   "dates": 10548,
+   "entries": 6824,
+   "entries_body": 2624,
+   "entries_note": 3014,
+   "entries_title": 1186
+  },
+  "TG/de": {
+   "acts": 1,
+   "acts_status_in_force": 1,
+   "dates": 12,
+   "entries": 9,
+   "entries_body": 8,
+   "entries_title": 1
+  },
+  "TI/it": {
+   "acts": 12,
+   "acts_status_unknown": 12,
+   "dates": 72,
+   "entries": 67,
+   "entries_body": 32,
+   "entries_note": 19,
+   "entries_title": 16
+  },
+  "VD/fr": {
+   "acts": 11,
+   "acts_status_unknown": 11,
+   "dates": 60,
+   "entries": 56,
+   "entries_body": 13,
+   "entries_note": 17,
+   "entries_title": 26
+  },
+  "ZG/de": {
+   "acts": 55,
+   "acts_status_in_force": 55,
+   "dates": 160,
+   "entries": 148,
+   "entries_body": 70,
+   "entries_note": 5,
+   "entries_title": 73
+  },
+  "ZH/de": {
+   "acts": 907,
+   "acts_status_unknown": 907,
+   "dates": 12287,
+   "entries": 11319,
+   "entries_body": 3827,
+   "entries_note": 4991,
+   "entries_title": 2501
+  }
+ },
+ "theorems": 3024,
+ "total": {
+  "acts": 3024,
+  "acts_status_abrogated": 1,
+  "acts_status_in_force": 773,
+  "acts_status_not_on_portal": 2,
+  "acts_status_unknown": 2248,
+  "dates": 40594,
+  "entries": 34146,
+  "entries_body": 13531,
+  "entries_note": 12265,
+  "entries_title": 8350
+ }
+}

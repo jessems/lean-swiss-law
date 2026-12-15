@@ -174,6 +174,8 @@ const labels = {
   empty_html:["No comparable structure in the German HTML", "Keine vergleichbare Struktur im deutschen HTML", "Structure allemande en HTML inexploitable", "Struttura non confrontabile nell’HTML tedesco"],
   unaligned:["No articles aligned for the wording tests", "Keine zugeordneten Artikel für den Textvergleich", "Aucun article aligné pour comparer le texte", "Nessun articolo allineato per il confronto del testo"],
   noLocal:["No independent repeal index", "Kein unabhängiges Aufhebungsverzeichnis", "Pas d’index indépendant des abrogations", "Nessun indice indipendente delle abrogazioni"],
+  pdfText:["Text read from a PDF", "Text aus PDF gelesen", "Texte lu dans un PDF", "Testo letto da un PDF"],
+  pdfTextHelp:["Only the date check ran: this text was extracted from a PDF, and the numbering and reference checks need a structured text.", "Nur die Datumsprüfung lief: Der Text stammt aus einem PDF, die Nummerierungs- und Verweisprüfungen brauchen strukturierten Text.", "Seul le contrôle des dates a été fait : ce texte est extrait d’un PDF, et les contrôles de numérotation et de renvois exigent un texte structuré.", "È stato eseguito solo il controllo delle date: il testo è estratto da un PDF e i controlli di numerazione e rinvii richiedono testo strutturato."],
   noParseRun:["No numbering run recorded", "Keine Nummerierungsprüfung erfasst", "Aucun contrôle de numérotation recensé", "Nessun controllo di numerazione censito"],
   noComparisonRun:["No language comparison recorded", "Kein Sprachvergleich erfasst", "Aucune comparaison linguistique recensée", "Nessun confronto linguistico censito"],
   editionNote:["This snapshot uses the 2010 record. Fedlex also lists a 2015 edition under this number. Neither edition was tested here.",

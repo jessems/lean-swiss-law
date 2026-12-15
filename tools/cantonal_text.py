@@ -14,6 +14,10 @@ Sources (column `source` of acts.csv):
   ti-html       official Ticino HTML (.cache/official/raw/ti/it/<number>.html)
   ge-html       official Geneva HTML (.cache/official/raw/ge/fr/<number>.htm, cp1252)
   vd-akn        official Vaud Akoma Ntoso HTML (.cache/official/raw/vd/fr/<number>.html)
+  pdf-copy      benjamin-arfa/swiss-law text extracted from a PDF (LexFind), for acts without a structured
+                rendering: Jura, Schwyz and the PDF-only acts of the other cantons (text checks only,
+                results/cantons/textonly/acts.csv)
+  zh-pdf        official Zurich PDF, as text (.cache/official/raw/zh/de/<number>.txt, pdftotext -layout)
 
 Each act becomes a list of segments (where, kind, text):
   where  the provision the text belongs to, as printed ("§ 10", "Art. 9"; "" before the first
@@ -65,6 +69,25 @@ def act_list():
     """[(CT, lang, number, source)] in the order of acts.csv (sorted)."""
     with open(ACTS, newline="") as f:
         return [(r["canton"], r["lang"], r["number"], r["source"]) for r in csv.DictReader(f)]
+
+
+TEXTONLY = ROOT / "results" / "cantons" / "textonly" / "acts.csv"
+TEXTONLY_SOURCES = {"pdf-copy", "zh-pdf"}
+
+
+def textonly_list():
+    """[(CT, lang, number, source)] read for the text checks only (tools/textonly_acts.py)."""
+    if not TEXTONLY.exists():
+        return []
+    with open(TEXTONLY, newline="") as f:
+        return [(r["canton"], r["lang"], r["number"], r["source"]) for r in csv.DictReader(f) if r["status"] == "read"]
+
+
+def textonly_pages():
+    if not TEXTONLY.exists():
+        return {}
+    with open(TEXTONLY, newline="") as f:
+        return {(r["canton"], r["lang"], r["number"]): r["page"] for r in csv.DictReader(f)}
 
 
 def official_pages():
@@ -238,9 +261,149 @@ def vd_segments(x):
     return segs
 
 
+# Text extracted from a PDF (pdf-copy, zh-pdf): page headers and footers, a left margin of side headings
+# (Jura), footnote calls printed as "1)" glued to the word or year before them, "1 er" for "1er", words
+# hyphenated across lines, and endnotes after the last provision.
+# page furniture: Schwyz footer, Zurich footer "1. 7. 25 - 129 3" (version date, issue, page), page numbers
+PDF_PAGE = re.compile(r"^(?:SRSZ\s+\d{1,2}\.\d{1,2}\.\d{4}\s+\d{1,4}|(?:\d{1,2}\.\s?){0,2}\d{2}\s+-\s+\d{1,4}(?:\s+\d{1,4})?|\d{1,4}|[0-9][0-9A-Za-z.\-]{0,24}(?:\s+\d{1,4})?|"
+                      r"(?:Seite|Page|Pagina)\s+\d+(?:\s*(?:von|de|di|/)\s*\d+)?)$")
+PDF_MARGIN = re.compile(r"^(\S[^\n]{0,38}?)\s{3,}(\S.*)$")
+PDF_NOTE = re.compile(r"^(\d{1,3})(?:\)|\s)\s*\S")
+PDF_YEAR_CALL = re.compile(r"\b((?:1[89]|20)\d\d)\d{1,3}\)")
+PDF_CALL = re.compile(r"(?<=[A-Za-zÀ-ÿ’'».,;:])\d{1,3}\)")
+PDF_ER = re.compile(r"\b(1)\s+(er|re)\b")
+
+
+def pdf_clean(s):
+    s = PDF_YEAR_CALL.sub(r"\1", s)
+    s = PDF_CALL.sub("", s)
+    s = PDF_ER.sub(r"\1\2", s)
+    return clean(s)
+
+
+def pdf_where(t, prev):
+    """where_of for a PDF line: "Art. 419)" is article 4 with footnote call 19 (the split that
+    continues the article sequence is taken)."""
+    m = re.match(r"^(§§?|Art\.|Article)\s*(\d+)\)", t)
+    if m:
+        digits, last = m.group(2), int(re.sub(r"\D", "", prev) or 0)
+        cands = [int(digits[:k]) for k in range(1, len(digits))]
+        best = min(cands, key=lambda n: (n < last, abs(n - last - 1)), default=None)
+        if best is not None:
+            return f"{'Art.' if m.group(1) != '§' else '§'} {best}"
+    return where_of(pdf_clean(t))
+
+
+def pdf_segments(text, number="", margin_headings=False):
+    lines = text.splitlines()
+    if lines and lines[0].strip() == "---":
+        try:
+            lines = lines[lines.index("---", 1) + 1:]
+        except ValueError:
+            pass
+    rows = []  # (indent, text) without page furniture
+    for raw in lines:
+        line = raw.rstrip().replace("\f", "")
+        t = line.strip()
+        if not t:
+            rows.append((0, ""))
+        elif t != number and not PDF_PAGE.match(t):
+            rows.append((len(line) - len(line.lstrip()), t))
+    filled = [(i, t) for i, t in rows if t]
+    # Jura (most acts): side headings at the left edge, body in a column indented by 15 to 30,
+    # footnotes per page. Other collections can have as many indented lines (tables, centred titles)
+    # with the body at the left edge, so the layout is only looked for where it is known to occur.
+    column = margin_headings and sum(15 <= i <= 30 and len(t) >= 40 for i, t in filled) >= 0.15 * max(len(filled), 1)
+    if not column:  # running heads and page numbers far to the right
+        rows = [(i, t) for i, t in rows if not (t and i >= 40 and len(t) <= 45)]
+    note_at = None
+    if not column:  # endnotes (Zurich, Schwyz): footnote 1 after the last provision heading
+        last = max((k for k, (_, t) in enumerate(rows) if t and DESIG.match(t)), default=-1)
+        for k in range(last + 1, len(rows)):
+            if rows[k][0] <= 6 and re.match(r"^1\s+\S", rows[k][1]):
+                note_at = k
+                break
+    segs, where, buf, state = [], "", [], ["body", ""]
+
+    def flush():
+        if buf:
+            t = pdf_clean(" ".join(buf))
+            if t:
+                segs.append((state[1] if state[0] == "note" else where, state[0], t))
+        buf.clear()
+
+    def add(t):
+        if buf and buf[-1].endswith("-") and t[:1].islower():
+            buf[-1] = buf[-1][:-1] + t  # hyphenated across lines
+        else:
+            buf.append(t)
+
+    for k, (indent, t) in enumerate(rows):
+        if not t:
+            if state[0] == "body":
+                flush()
+            continue
+        if column:
+            m = PDF_NOTE.match(t) if indent < 15 and re.match(r"^\d{1,3}\)", t) else None
+            if m:
+                flush()
+                state[:] = ["note", f"[{m.group(1)}]"]
+                add(t)
+                continue
+            if indent < 15:
+                if state[0] == "note":
+                    add(t)
+                    continue
+                mm = PDF_MARGIN.match(t)
+                if not mm or DESIG.match(t):
+                    if DESIG.match(t):
+                        mm = None
+                    else:
+                        continue  # a side heading alone on its line
+                t = mm.group(2) if mm else t
+            if state[0] == "note":
+                flush()
+                state[:] = ["body", ""]
+        elif note_at is None or k < note_at:
+            # footnotes printed per page as "1) ..." (continuation lines indented)
+            m = re.match(r"^(\d{1,3})\)\s", t) if indent <= 6 else None
+            if m:
+                flush()
+                state[:] = ["note", f"[{m.group(1)}]"]
+                add(t)
+                continue
+            if state[0] == "note":
+                if 1 <= indent <= 8:
+                    add(t)
+                    continue
+                flush()
+                state[:] = ["body", ""]
+        if not column and note_at is not None and k >= note_at:
+            m = PDF_NOTE.match(t) if indent <= 6 else None
+            if m or state[0] != "note":
+                flush()
+                state[:] = ["note", f"[{m.group(1)}]" if m else "notes"]
+            add(t)
+            continue
+        # "§§ 3 und 7 der ..." at a line start continues a sentence that cites paragraphs
+        w = pdf_where(t, where) if len(t) < 400 and not t.startswith("§§") else None
+        if w is not None:
+            flush()
+            where = w
+        add(t)
+    flush()
+    return segs
+
+
 def read_act(ct, lang, number, source):
     """Segments of one act, or None when the cached text is missing."""
     c = ct.lower()
+    if source == "pdf-copy":
+        p = ARFA / c / lang / f"{number}.md"
+        return pdf_segments(p.read_text(encoding="utf-8", errors="replace"), number, margin_headings=c == "ju") if p.exists() else None
+    if source == "zh-pdf":
+        p = OFF / "raw" / "zh" / "de" / f"{safe(number)}.txt"
+        return pdf_segments(p.read_text(encoding="utf-8", errors="replace"), number) if p.exists() else None
     if source in ("arfa", "ne-rendering"):
         p = ARFA / c / lang / f"{number}.md"
         return md_segments(p.read_text(encoding="utf-8", errors="replace")) if p.exists() else None
@@ -265,9 +428,11 @@ def read_act(ct, lang, number, source):
 
 
 SOURCE_LABEL = {"arfa": "benjamin-arfa/swiss-law rendering", "ne-rendering": "benjamin-arfa/swiss-law rendering (portal unreachable)",
+                "pdf-copy": "benjamin-arfa/swiss-law text extracted from a PDF (LexFind copy)",
+                "zh-pdf": "official portal (ZHLex PDF)",
                 "lexwork": "official portal (LexWork)", "ti-html": "official portal (Raccolta delle leggi)",
                 "ge-html": "official portal (silgeneve.ch)", "vd-akn": "official portal (BLV)"}
-OFFICIAL = {"lexwork", "ti-html", "ge-html", "vd-akn"}
+OFFICIAL = {"lexwork", "ti-html", "ge-html", "vd-akn", "zh-pdf"}
 
 
 def main():

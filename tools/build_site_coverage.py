@@ -352,10 +352,50 @@ def add_catalogues(collections):
         items["rows"].sort(key=sort_key)
 
 
+def add_textonly(collections):
+    """The date check on text extracted from PDFs (results/cantons/textonly, tools/textonly_acts.py).
+
+    It fills the dates cell of the listed act, adds the language read and marks the row's text as
+    `pdfText` when nothing else had read it. Numbering and the reference checks stay as they were:
+    they did not run on this text. Acts the collection does not list are counted, not added.
+    """
+    base = RESULTS / "cantons/textonly"
+    if not (base / "acts.csv").exists():
+        return {}
+    invalid = {(r["canton"], r["number"], r["lang"]): int(r["invalid"]) for r in records(base / "dates_acts.csv.gz")}
+    first = {}
+    for r in records(base / "dates_findings.csv"):
+        first.setdefault((r["canton"], r["number"]), (r["written"], r["where"]))
+    rows_by = {code: {row[0]: row for row in group["rows"]} for code, group in collections.items()}
+    unmatched = Counter()
+    for a in records(base / "acts.csv"):
+        if a["status"] != "read":
+            continue
+        code, number, lang = a["canton"], a["number"], a["lang"]
+        row = rows_by.get(code, {}).get(number)
+        if row is None:
+            unmatched[code] += 1
+            continue
+        found = invalid[code, number, lang]
+        checks = row[7]
+        checks[0] = found if checks[0] < 0 else checks[0] + found
+        row[2] = " ".join(sorted(set(row[2].split()) | {lang}))
+        if row[3] != "read":
+            row[3] = "pdfText"
+        if len(row) < 9:
+            row.append({})
+        extra = row[8]
+        extra["pdfText"] = a["source"]
+        if (code, number) in first and "date" not in extra:
+            extra["date"], extra["where"] = first[code, number]
+    return dict(unmatched)
+
+
 def build():
     index = load(SITE / "atlas/index.json")
     collections = {"CH": federal(index), **dict(cantons(index))}
     add_catalogues(collections)
+    unmatched = add_textonly(collections)
     for group in collections.values():
         assert len({r[0] for r in group["rows"]}) == len(group["rows"])
         assert all(r[1] and r[6].startswith("https://") for r in group["rows"])
@@ -377,6 +417,7 @@ def build():
             "extra",
         ],
         "collections": collections,
+        "textonlyUnlisted": unmatched,
     }
 
 

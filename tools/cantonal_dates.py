@@ -4,6 +4,8 @@
     python3 -I tools/cantonal_dates.py pilot     3 acts per canton (fixed seed): every date, with context
     python3 -I tools/cantonal_dates.py sample    fixed-seed sample of acts, all extracted dates listed
     python3 -I tools/cantonal_dates.py all       every act of the numbering check -> Lean + results
+    python3 -I tools/cantonal_dates.py textonly  the text-only layer alone (results/cantons/textonly/acts.csv,
+                                                 PDF text; modules T_<CT>_<lang>); `all` runs it too
     python3 -I tools/cantonal_dates.py federal   the federal corpus (separate modules and results)
     python3 -I tools/cantonal_dates.py portal    check each cantonal finding against the official text
 
@@ -44,6 +46,7 @@ import cantonal_text as T  # noqa: E402
 
 LEAN = ROOT / "ChLaw" / "Dates"
 RES = ROOT / "results" / "cantons" / "dates"
+RES_T = ROOT / "results" / "cantons" / "textonly"
 FED = ROOT / "results" / "dates_federal"
 SEED = 20261211
 
@@ -208,10 +211,10 @@ FIND_COLS = ["canton", "lang", "number", "where", "class", "written", "day", "mo
              "source", "page", "excerpt"]
 
 
-def cantonal(acts, write=True, show=False):
+def cantonal(acts, write=True, show=False, prefix=""):
     import cantonal_status as S
     status = S.load()
-    pages = T.official_pages()
+    pages = {**T.textonly_pages(), **T.official_pages()}
     by_mod = defaultdict(list)
     for a in acts:
         by_mod[(a[0], a[1])].append(a)
@@ -246,9 +249,10 @@ def cantonal(acts, write=True, show=False):
             items.append((ident(number), f"{CT} {number}", entries, bad))
             act_rows.append([CT, lang, number, len(occ), len(entries), len(bad), st, source])
         if write and items:
-            mod = f"{CT}_{lang}"
+            mod = f"{prefix}{CT}_{lang}"
             mods.append(mod)
-            write_modules(mod, f"Dates in the acts of {CT} ({lang}) read by the numbering check.", items)
+            what = "read for the text checks only (text extracted from PDFs)" if prefix else "read by the numbering check"
+            write_modules(mod, f"Dates in the acts of {CT} ({lang}) {what}.", items)
         summ["cantons"][f"{CT}/{lang}"] = dict(sorted(c.items()))
     return finds, act_rows, summ, mods
 
@@ -266,11 +270,39 @@ def write_csv(path, cols, rows, gz=False):
         path.write_text(buf.getvalue())
 
 
+def lean_mods(prefix):
+    return sorted(p.stem for p in (LEAN / "D").glob(f"{prefix}*.lean")) if (LEAN / "D").is_dir() else []
+
+
+def cmd_textonly():
+    """The text-only layer (results/cantons/textonly/acts.csv): modules T_<CT>_<lang> and
+    results/cantons/textonly/dates_{findings.csv, acts.csv.gz, summary.json}. Run by `all` too; on its own it
+    leaves the numbering corpus's modules and results as they are."""
+    for p in (LEAN / "D").glob("T_*.lean"):
+        p.unlink()
+        (LEAN / "C" / p.name).unlink(missing_ok=True)
+    finds, act_rows, summ, mods = cantonal(T.textonly_list(), prefix="T_")
+    finds.sort()
+    act_rows.sort()
+    write_csv(RES_T / "dates_findings.csv", FIND_COLS, finds)
+    write_csv(RES_T / "dates_acts.csv.gz", ["canton", "lang", "number", "dates", "distinct", "invalid", "act_status", "source"],
+              act_rows, gz=True)
+    tot = Counter()
+    for v in summ["cantons"].values():
+        tot.update(v)
+    summ["total"] = dict(sorted(tot.items()))
+    summ["theorems"] = len(act_rows)
+    (RES_T / "dates_summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    print("textonly", json.dumps(summ["total"], indent=1))
+    return mods
+
+
 def cmd_all():
     acts = T.act_list()
     finds, act_rows, summ, mods = cantonal(acts)
-    fed_mods = sorted(p.stem for p in (LEAN / "D").glob("Fed_*.lean")) if (LEAN / "D").is_dir() else []
-    write_all_lean(mods + fed_mods)
+    tmods = cmd_textonly()
+    fed_mods = lean_mods("Fed_")
+    write_all_lean(mods + tmods + fed_mods)
     finds.sort()
     act_rows.sort()
     write_csv(RES / "findings.csv", FIND_COLS, finds)
@@ -351,8 +383,8 @@ def cmd_federal():
     write_csv(FED / "findings.csv", ["corpus", "lang", "sr", "actid", "where", "class", "written", "day", "month", "year", "page", "excerpt"], finds)
     summ["theorems"] = sum(v["acts"] for v in summ["langs"].values())
     (FED / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
-    cant = sorted(p.stem for p in (LEAN / "D").glob("*.lean") if not p.stem.startswith("Fed_"))
-    write_all_lean(cant + mods)
+    cant = sorted(p.stem for p in (LEAN / "D").glob("*.lean") if not p.stem.startswith(("Fed_", "T_")))
+    write_all_lean(cant + lean_mods("T_") + mods)
 
 
 def main():
@@ -363,6 +395,10 @@ def main():
         cmd_pilot(per=12, label="sample")
     elif cmd == "all":
         cmd_all()
+    elif cmd == "textonly":
+        mods = cmd_textonly()
+        cant = sorted(p.stem for p in (LEAN / "D").glob("*.lean") if not p.stem.startswith(("Fed_", "T_")))
+        write_all_lean(cant + mods + lean_mods("Fed_"))
     elif cmd == "federal":
         cmd_federal()
     elif cmd == "portal":

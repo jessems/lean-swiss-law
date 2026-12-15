@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Cantonal acts read for the text checks only (no numbering check): results/cantons/textonly/acts.csv.
+
+    python3 -I tools/textonly_acts.py            write the list
+    python3 -I tools/textonly_acts.py --check    fail if the list on disk differs
+
+The numbering check (tools/consistency_build.py) reads structured renderings only. Acts whose
+benjamin-arfa/swiss-law file is text extracted from a PDF were skipped by every cantonal check:
+all of Jura and Schwyz, most of Zurich, and the PDF-only acts of the other cantons. Their text is
+good enough for checks that read words and dates, not for numbering sequences (page breaks, side
+headings and footnote calls move numbers around). This list makes them available to
+tools/cantonal_dates.py as a separate layer:
+
+  pdf-copy   the arfa file, when it is not a structured rendering (consistency_pilot.structured)
+             and the act is not in the numbering check for that language. Source: LexFind's text
+             of the canton's PDF. Schwyz is read from this copy only: www.sz.ch's robots.txt asks AI
+             crawlers not to fetch it, and no request is made to it.
+  zh-pdf     Zurich acts whose arfa file is the ZHLex page only: the official PDF, fetched by
+             tools/zh_pdf.py (results/cantons/textonly/zh_pdf.csv).
+
+Acts marked `is_active: false` are left out. An act with less than 200 characters of body text is
+listed with status `empty` and not read.
+"""
+import csv
+import io
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import cantonal_text as T  # noqa: E402
+import consistency_pilot as CP  # noqa: E402
+import parse_md_arfa as P  # noqa: E402
+
+ARFA = ROOT / ".cache" / "swiss-law-arfa" / "ch"
+OUT = ROOT / "results" / "cantons" / "textonly" / "acts.csv"
+ZH_LOG = ROOT / "results" / "cantons" / "textonly" / "zh_pdf.csv"
+NUMBERING = ROOT / "results" / "cantons" / "consistency" / "acts.csv"
+CANTONS = ["AG", "AI", "AR", "BE", "BL", "BS", "FR", "GE", "GL", "GR", "JU", "LU", "NE", "NW", "OW",
+           "SG", "SH", "SO", "SZ", "TG", "TI", "UR", "VD", "VS", "ZG", "ZH"]
+COLS = ["canton", "lang", "number", "source", "status", "chars", "page"]
+MIN_CHARS = 200
+
+
+def build():
+    with open(NUMBERING, newline="") as f:
+        numbering = {(r["canton"], r["lang"], r["number"]) for r in csv.DictReader(f)}
+    zh = {}
+    if ZH_LOG.exists():
+        with open(ZH_LOG, newline="") as f:
+            zh = {r["number"]: r for r in csv.DictReader(f) if r["status"] == "ok"}
+    rows = []
+    for CT in CANTONS:
+        for lang in ("de", "fr", "it"):
+            d = ARFA / CT.lower() / lang
+            if not d.is_dir():
+                continue
+            for p in sorted(d.glob("*.md")):
+                number = p.stem
+                if (CT, lang, number) in numbering:
+                    continue
+                text = p.read_text(encoding="utf-8", errors="replace")
+                fm, _, _ = P.split_front_matter(text)
+                if str(fm.get("is_active")).lower() == "false":
+                    continue
+                if CT == "ZH" and number in zh:
+                    source, page = "zh-pdf", zh[number]["url"]
+                elif CP.structured(fm, text) or "Aufhebungsdatum" in text:
+                    continue  # structured rendering (numbering check) or a ZHLex page without text
+                else:
+                    source = "pdf-copy"
+                    page = f"https://github.com/benjamin-arfa/swiss-law/blob/main/ch/{CT.lower()}/{lang}/{number}.md"
+                segs = T.read_act(CT, lang, number, source) or []
+                chars = sum(len(t) for _, k, t in segs if k == "body")
+                rows.append([CT, lang, number, source, "read" if chars >= MIN_CHARS else "empty", chars, page])
+    rows.sort(key=lambda r: (r[0], r[1], r[2]))
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(COLS)
+    w.writerows(rows)
+    return buf.getvalue()
+
+
+def main():
+    text = build()
+    if "--check" in sys.argv:
+        if not OUT.exists() or OUT.read_text() != text:
+            raise SystemExit(f"{OUT.relative_to(ROOT)} is stale: run python3 -I tools/textonly_acts.py")
+        print("textonly acts.csv is current")
+        return
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(text)
+    rows = list(csv.DictReader(io.StringIO(text)))
+    by = {}
+    for r in rows:
+        by.setdefault((r["canton"], r["source"], r["status"]), 0)
+        by[(r["canton"], r["source"], r["status"])] += 1
+    for k in sorted(by):
+        print(*k, by[k])
+    print(len(rows), "acts")
+
+
+if __name__ == "__main__":
+    main()
