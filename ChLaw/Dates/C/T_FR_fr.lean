@@ -43,6 +43,7 @@ theorem x_431_0_18_ok : invalid D.T_FR_fr.x_431_0_18 = [] := by decide +kernel
 theorem x_431_0_32_ok : invalid D.T_FR_fr.x_431_0_32 = [] := by decide +kernel
 theorem x_431_5_6_ok : invalid D.T_FR_fr.x_431_5_6 = [] := by decide +kernel
 theorem x_432_0_3_ok : invalid D.T_FR_fr.x_432_0_3 = [] := by decide +kernel
+theorem x_432_10_ok : invalid D.T_FR_fr.x_432_10 = [] := by decide +kernel
 theorem x_432_11_1_ok : invalid D.T_FR_fr.x_432_11_1 = [] := by decide +kernel
 theorem x_432_11_2_ok : invalid D.T_FR_fr.x_432_11_2 = [] := by decide +kernel
 theorem x_432_12_10_ok : invalid D.T_FR_fr.x_432_12_10 = [] := by decide +kernel

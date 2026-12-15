@@ -382,7 +382,7 @@ def add_textonly(collections):
         checks[0] = found if checks[0] < 0 else checks[0] + found
         row[2] = " ".join(sorted(set(row[2].split()) | {lang}))
         if row[3] != "read":
-            row[3] = "read" if a["source"] == "ne-html" else "pdfText"  # official HTML is not PDF text
+            row[3] = "pdfText" if a["source"] in ("pdf-copy", "zh-pdf", "ju-pdf", "lexwork-pdf") else "read"  # official HTML/JSON is not PDF text
         if len(row) < 9:
             row.append({})
         extra = row[8]

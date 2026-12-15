@@ -46,6 +46,7 @@ import ChLaw.Dates.C.T_SO_de
 import ChLaw.Dates.C.T_SZ_de
 import ChLaw.Dates.C.T_TG_de
 import ChLaw.Dates.C.T_TI_it
+import ChLaw.Dates.C.T_UR_de
 import ChLaw.Dates.C.T_VD_fr
 import ChLaw.Dates.C.T_ZG_de
 import ChLaw.Dates.C.T_ZH_de

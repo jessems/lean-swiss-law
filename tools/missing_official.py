@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Official texts of catalogue-only acts in Jura, Neuchâtel, Geneva and Vaud (text-only layer).
+"""Official texts of acts the arfa snapshot lacks (text-only layer).
 
-    python3 -I tools/catalogue_official.py fetch    GET each act's official page or file (cached)
-    python3 -I tools/catalogue_official.py list     print the acts without fetching
+    python3 -I tools/missing_official.py fetch    GET each act's official page or file (cached)
+    python3 -I tools/missing_official.py list     print the acts without fetching
 
-These acts are listed in the coverage catalogue (data/coverage/coverage_catalogues.csv.gz, from the
+Catalogue-only acts in Jura, Neuchâtel, Geneva and Vaud are listed in the coverage catalogue (data/coverage/coverage_catalogues.csv.gz, from the
 second reader's index) but have no benjamin-arfa/swiss-law file, or one marked `is_active: false`,
 and are not in the numbering check. The official site decides whether each is read:
 
@@ -18,8 +18,15 @@ and are not in the numbering check. The official site decides whether each is re
   VD  BLV API: the current version, read only when its status is in force (EN_VIGUEUR), as in
       tools/official_reader.py: .cache/official/raw/vd/fr/<number>.html (source `vd-akn`).
 
+Acts that a LexWork canton's official index lists in force while the snapshot has no file for them
+(results/cantons/status/<CT>.csv: official_status in_force, rendering_flag not_in_rendering) and
+that are not in the numbering check are read through the portal's API (/api/<lang>/texts_of_law/
+<number>; robots.txt only excludes quick_search): .cache/official/raw/<ct>/<lang>/<number>.json
+(source `lexwork`, the reader of the numbering check); an act published there as PDF only is read
+from that PDF (`pdftotext -layout`, .cache/official/raw/<ct>/<lang>/<number>.txt, source `lexwork-pdf`).
+
 GET only, generic User-Agent, at most 1 request per second per host. The URL, size and SHA-256 of
-each file read are recorded in results/cantons/textonly/catalogue_official.csv; PDFs are not kept.
+each file read are recorded in results/cantons/textonly/missing_official.csv; PDFs are not kept.
 """
 import csv
 import gzip
@@ -39,13 +46,14 @@ ARFA = ROOT / ".cache" / "swiss-law-arfa" / "ch"
 OFF = ROOT / ".cache" / "official" / "raw"
 CATALOGUE = ROOT / "data" / "coverage" / "coverage_catalogues.csv.gz"
 NUMBERING = ROOT / "results" / "cantons" / "consistency" / "acts.csv"
-LOG = ROOT / "results" / "cantons" / "textonly" / "catalogue_official.csv"
+LOG = ROOT / "results" / "cantons" / "textonly" / "missing_official.csv"
 UA = "lean-swiss-law research client (max 1 req/s)"
 VD_BASE = "https://prestations.vd.ch/pub/blv-publication/"
+STATUS = ROOT / "results" / "cantons" / "status"
 SOURCE = {"JU": "ju-pdf", "NE": "ne-html", "GE": "ge-html", "VD": "vd-akn"}
 SUFFIX = {"JU": ".txt", "NE": ".htm", "GE": ".htm", "VD": ".html"}
 DELAY = {"GE": 5.1}
-COLS = ["canton", "number", "source", "url", "bytes", "sha256", "status"]
+COLS = ["canton", "lang", "number", "source", "url", "bytes", "sha256", "status"]
 _last = {}
 
 
@@ -53,12 +61,12 @@ def safe(number):
     return re.sub(r"[^A-Za-z0-9._-]", "_", number)
 
 
-def raw_path(ct, number):
-    return OFF / ct.lower() / "fr" / (safe(number) + SUFFIX[ct])
+def raw_path(ct, lang, number, source):
+    return OFF / ct.lower() / lang / (safe(number) + {"lexwork": ".json", "lexwork-pdf": ".txt"}.get(source, SUFFIX.get(ct, "")))
 
 
 def acts():
-    """[(canton, number, official page)] for the catalogue-only acts described above."""
+    """[(canton, lang, number, source, official page)] for the acts described above."""
     with open(NUMBERING, newline="") as f:
         numbering = {(r["canton"], r["lang"], r["number"]) for r in csv.DictReader(f)}
     out = []
@@ -70,7 +78,17 @@ def acts():
             p = ARFA / ct.lower() / r["language"] / f"{r['number']}.md"
             if p.exists() and not re.search(r"^is_active:\s*false", p.read_text(encoding="utf-8", errors="replace"), re.M):
                 continue
-            out.append((ct, r["number"], r["page"]))
+            out.append((ct, r["language"], r["number"], SOURCE[ct], r["page"]))
+    for f in sorted(STATUS.glob("*.csv")):
+        with open(f, newline="") as fh:
+            for r in csv.DictReader(fh):
+                m = re.match(r"(https://[^/]+)/app/(de|fr|it)/texts_of_law/", r["page"])
+                if (r["source"] != "lexwork" or r["official_status"] != "in_force"
+                        or r["rendering_flag"] != "not_in_rendering" or not m):
+                    continue
+                if any((f.stem, lang, r["number"]) in numbering for lang in ("de", "fr", "it")):
+                    continue
+                out.append((f.stem, m.group(2), r["number"], "lexwork", r["page"]))
     return sorted(out)
 
 
@@ -101,12 +119,15 @@ def fetch_ju(number, page):
     data = get(url, "application/pdf")
     if not data.startswith(b"%PDF"):
         return None, url, "not a PDF"
+    return (data, pdf_text(data)), url, "ok"
+
+
+def pdf_text(data):
     with tempfile.TemporaryDirectory() as tmp:
         pdf = Path(tmp) / "a.pdf"
         pdf.write_bytes(data)
         subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", str(pdf), str(pdf.with_suffix(".txt"))], check=True)
-        text = pdf.with_suffix(".txt").read_text(encoding="utf-8")
-    return (data, text.encode("utf-8")), url, "ok"
+        return pdf.with_suffix(".txt").read_bytes()
 
 
 def fetch_vd(number, page):
@@ -122,6 +143,25 @@ def fetch_vd(number, page):
     return (data, data), url, "ok"
 
 
+def fetch_lexwork(number, page):
+    m = re.match(r"(https://[^/]+)/app/(de|fr|it)/texts_of_law/", page)
+    url = f"{m.group(1)}/api/{m.group(2)}/texts_of_law/{urllib.parse.quote(number)}"
+    data = get(url, "application/json")
+    tol = json.loads(data).get("text_of_law") or {}
+    if tol.get("abrogated"):
+        return None, url, "abrogated"
+    sv = tol.get("selected_version") or {}
+    if sv.get("xhtml_tol"):
+        return (data, data), url, "ok"
+    pdf = sv.get("pdf_link_tol")
+    if not pdf or pdf == "None":  # published without text or PDF
+        return None, url, "no text"
+    raw = get(pdf, "application/pdf")
+    if not raw.startswith(b"%PDF"):
+        return None, pdf, "not a PDF"
+    return (raw, pdf_text(raw)), pdf, "pdf"
+
+
 def fetch_page(number, page):
     data = get(page, "text/html")
     return (data, data), page, "ok"
@@ -131,23 +171,30 @@ def fetch():
     done = {}
     if LOG.exists():
         with open(LOG, newline="") as f:
-            done = {(r["canton"], r["number"]): r for r in csv.DictReader(f)}
-    for ct, number, page in acts():
-        p = raw_path(ct, number)
-        if (ct, number) in done and done[ct, number]["status"] == "ok" and p.exists():
+            done = {(r["canton"], r.get("lang") or "fr", r["number"]): {"lang": "fr", **r} for r in csv.DictReader(f)}
+    for ct, lang, number, source, page in acts():
+        p = raw_path(ct, lang, number, source)
+        prev = done.get((ct, lang, number), {})
+        if prev.get("status") == "ok" and raw_path(ct, lang, number, prev["source"]).exists():
             continue
+        if prev.get("status") and prev["status"] != "ok" and not prev["status"].startswith("error"):
+            continue  # the official site already said repealed, not in force or no text
+        fetcher = fetch_lexwork if source == "lexwork" else {"JU": fetch_ju, "VD": fetch_vd}.get(ct, fetch_page)
         try:
-            res, url, status = {"JU": fetch_ju, "VD": fetch_vd}.get(ct, fetch_page)(number, page)
+            res, url, status = fetcher(number, page)
         except Exception as e:  # noqa: BLE001 - recorded, not retried
             res, url, status = None, page, f"error: {e}"
-        row = {"canton": ct, "number": number, "source": SOURCE[ct], "url": url, "bytes": "", "sha256": "", "status": status}
+        if status == "pdf":  # a LexWork act published as PDF only
+            source, status = "lexwork-pdf", "ok"
+            p = raw_path(ct, lang, number, source)
+        row = {"canton": ct, "lang": lang, "number": number, "source": source, "url": url, "bytes": "", "sha256": "", "status": status}
         if res:
             original, text = res
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_bytes(text)
             row.update(bytes=len(original), sha256=hashlib.sha256(original).hexdigest())
-        done[ct, number] = row
-        print(status, ct, number, flush=True)
+        done[ct, lang, number] = row
+        print(status, ct, lang, number, flush=True)
     LOG.parent.mkdir(parents=True, exist_ok=True)
     with open(LOG, "w", newline="") as f:
         w = csv.DictWriter(f, COLS, lineterminator="\n")

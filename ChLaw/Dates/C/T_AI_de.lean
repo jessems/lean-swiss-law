@@ -14,5 +14,27 @@ theorem x_175_240_ok : invalid D.T_AI_de.x_175_240 = [] := by decide +kernel
 theorem x_175_250_ok : invalid D.T_AI_de.x_175_250 = [] := by decide +kernel
 theorem x_351_910_ok : invalid D.T_AI_de.x_351_910 = [] := by decide +kernel
 theorem x_351_911_ok : invalid D.T_AI_de.x_351_911 = [] := by decide +kernel
+theorem x_600_000_ok : invalid D.T_AI_de.x_600_000 = [] := by decide +kernel
+theorem x_600_010_ok : invalid D.T_AI_de.x_600_010 = [] := by decide +kernel
+theorem x_700_000_ok : invalid D.T_AI_de.x_700_000 = [] := by decide +kernel
+theorem x_700_010_ok : invalid D.T_AI_de.x_700_010 = [] := by decide +kernel
+theorem x_700_011_ok : invalid D.T_AI_de.x_700_011 = [] := by decide +kernel
+theorem x_700_012_ok : invalid D.T_AI_de.x_700_012 = [] := by decide +kernel
+theorem x_700_014_ok : invalid D.T_AI_de.x_700_014 = [] := by decide +kernel
+theorem x_700_015_ok : invalid D.T_AI_de.x_700_015 = [] := by decide +kernel
+theorem x_700_016_ok : invalid D.T_AI_de.x_700_016 = [] := by decide +kernel
+theorem x_700_910_ok : invalid D.T_AI_de.x_700_910 = [] := by decide +kernel
+theorem x_700_911_ok : invalid D.T_AI_de.x_700_911 = [] := by decide +kernel
+theorem x_800_000_ok : invalid D.T_AI_de.x_800_000 = [] := by decide +kernel
+theorem x_800_010_ok : invalid D.T_AI_de.x_800_010 = [] := by decide +kernel
+theorem x_800_011_ok : invalid D.T_AI_de.x_800_011 = [] := by decide +kernel
+theorem x_900_000_ok : invalid D.T_AI_de.x_900_000 = [] := by decide +kernel
+theorem x_900_010_ok : invalid D.T_AI_de.x_900_010 = [] := by decide +kernel
+theorem x_900_011_ok : invalid D.T_AI_de.x_900_011 = [] := by decide +kernel
+theorem x_900_012_ok : invalid D.T_AI_de.x_900_012 = [] := by decide +kernel
+theorem x_900_020_ok : invalid D.T_AI_de.x_900_020 = [] := by decide +kernel
+theorem x_900_300_ok : invalid D.T_AI_de.x_900_300 = [] := by decide +kernel
+theorem x_916_610_ok : invalid D.T_AI_de.x_916_610 = [] := by decide +kernel
+theorem x_916_611_ok : invalid D.T_AI_de.x_916_611 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_AI_de

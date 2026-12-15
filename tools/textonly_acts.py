@@ -18,9 +18,9 @@ tools/cantonal_dates.py as a separate layer:
   zh-pdf     Zurich acts whose arfa file is the ZHLex page only, or that are missing from arfa or
              marked inactive there while the official page gives no repeal date: the official PDF,
              fetched by tools/zh_pdf.py (results/cantons/textonly/zh_pdf.csv).
-  ju-pdf,    Jura and Neuchâtel acts listed only in the coverage catalogue, read from the official
-  ne-html    site when it shows them in force (tools/catalogue_official.py,
-             results/cantons/textonly/catalogue_official.csv).
+  ju-pdf,    acts the snapshot lacks, read from the official site when it shows them in force:
+  ne-html,   catalogue-only Jura and Neuchâtel acts, and acts a LexWork canton's index lists in
+  lexwork    force (tools/missing_official.py, results/cantons/textonly/missing_official.csv).
 
 Acts marked `is_active: false` are left out. An act with less than 200 characters of body text is
 listed with status `empty` and not read.
@@ -39,7 +39,7 @@ import parse_md_arfa as P  # noqa: E402
 ARFA = ROOT / ".cache" / "swiss-law-arfa" / "ch"
 OUT = ROOT / "results" / "cantons" / "textonly" / "acts.csv"
 ZH_LOG = ROOT / "results" / "cantons" / "textonly" / "zh_pdf.csv"
-CAT_LOG = ROOT / "results" / "cantons" / "textonly" / "catalogue_official.csv"
+CAT_LOG = ROOT / "results" / "cantons" / "textonly" / "missing_official.csv"
 NUMBERING = ROOT / "results" / "cantons" / "consistency" / "acts.csv"
 CANTONS = ["AG", "AI", "AR", "BE", "BL", "BS", "FR", "GE", "GL", "GR", "JU", "LU", "NE", "NW", "OW",
            "SG", "SH", "SO", "SZ", "TG", "TI", "UR", "VD", "VS", "ZG", "ZH"]
@@ -84,15 +84,15 @@ def build():
             segs = T.read_act("ZH", "de", number, "zh-pdf") or []
             chars = sum(len(t) for _, k, t in segs if k == "body")
             rows.append(["ZH", "de", number, "zh-pdf", "read" if chars >= MIN_CHARS else "empty", chars, zh[number]["url"]])
-    if CAT_LOG.exists():  # catalogue-only acts read from the official site (JU, NE)
+    if CAT_LOG.exists():  # acts the snapshot lacks, read from the official site (JU, NE, LexWork cantons)
         with open(CAT_LOG, newline="") as f:
             for r in csv.DictReader(f):
-                key = (r["canton"], "fr", r["number"])
+                key = (r["canton"], r["lang"], r["number"])
                 if r["status"] != "ok" or key in listed or key in numbering:
                     continue
-                segs = T.read_act(r["canton"], "fr", r["number"], r["source"]) or []
+                segs = T.read_act(*key, r["source"]) or []
                 chars = sum(len(t) for _, k, t in segs if k == "body")
-                rows.append([r["canton"], "fr", r["number"], r["source"], "read" if chars >= MIN_CHARS else "empty", chars, r["url"]])
+                rows.append([*key, r["source"], "read" if chars >= MIN_CHARS else "empty", chars, r["url"]])
     rows.sort(key=lambda r: (r[0], r[1], r[2]))
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")

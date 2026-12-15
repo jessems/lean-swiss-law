@@ -245,10 +245,12 @@ Schwyz is read from the LexFind copy in benjamin-arfa/swiss-law only: www.sz.ch'
 crawlers not to fetch it, and no request is made to it. Findings from a copy are facts about that copy
 until confirmed in the official text. `tools/cantonal_dates.py all` runs the text-only layer as well.
 
-Catalogue-only acts of Jura and Neuchâtel (listed by the second reader's index, absent from the
-arfa snapshot or marked inactive there) are read from the official site when it shows them in force
-(Jura: the RSJU page says "Texte en vigueur actuellement"; Vaud: BLV status EN_VIGUEUR; Geneva and
-Neuchâtel: the page exists). GET only, at most 1 request per second, Geneva 5 s apart:
+Acts the arfa snapshot lacks are read from the official site when it shows them in force:
+catalogue-only acts of Jura, Neuchâtel, Geneva and Vaud (listed by the second reader's index, absent
+from the snapshot or marked inactive there; Jura: the RSJU page says "Texte en vigueur actuellement";
+Vaud: BLV status EN_VIGUEUR; Geneva and Neuchâtel: the page exists), and acts a LexWork canton's
+official index lists in force without a snapshot file (the portal API; an act published there as
+PDF only is read from that PDF). GET only, at most 1 request per second, Geneva 5 s apart:
 
-    python3 -I tools/catalogue_official.py fetch   # -> results/cantons/textonly/catalogue_official.csv
+    python3 -I tools/missing_official.py fetch   # -> results/cantons/textonly/missing_official.csv
     python3 -I tools/textonly_acts.py && python3 -I tools/cantonal_dates.py textonly
