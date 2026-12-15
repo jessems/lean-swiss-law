@@ -15,8 +15,9 @@ tools/cantonal_dates.py as a separate layer:
              and the act is not in the numbering check for that language. Source: LexFind's text
              of the canton's PDF. Schwyz is read from this copy only: www.sz.ch's robots.txt asks AI
              crawlers not to fetch it, and no request is made to it.
-  zh-pdf     Zurich acts whose arfa file is the ZHLex page only: the official PDF, fetched by
-             tools/zh_pdf.py (results/cantons/textonly/zh_pdf.csv).
+  zh-pdf     Zurich acts whose arfa file is the ZHLex page only, or that are missing from arfa or
+             marked inactive there while the official page gives no repeal date: the official PDF,
+             fetched by tools/zh_pdf.py (results/cantons/textonly/zh_pdf.csv).
 
 Acts marked `is_active: false` are left out. An act with less than 200 characters of body text is
 listed with status `empty` and not read.
@@ -61,10 +62,10 @@ def build():
                     continue
                 text = p.read_text(encoding="utf-8", errors="replace")
                 fm, _, _ = P.split_front_matter(text)
-                if str(fm.get("is_active")).lower() == "false":
-                    continue
-                if CT == "ZH" and number in zh:
+                if CT == "ZH" and number in zh:  # the official page says it is not repealed
                     source, page = "zh-pdf", zh[number]["url"]
+                elif str(fm.get("is_active")).lower() == "false":
+                    continue
                 elif CP.structured(fm, text) or "Aufhebungsdatum" in text:
                     continue  # structured rendering (numbering check) or a ZHLex page without text
                 else:
@@ -73,6 +74,12 @@ def build():
                 segs = T.read_act(CT, lang, number, source) or []
                 chars = sum(len(t) for _, k, t in segs if k == "body")
                 rows.append([CT, lang, number, source, "read" if chars >= MIN_CHARS else "empty", chars, page])
+    listed = {(r[0], r[1], r[2]) for r in rows}
+    for number in sorted(zh):  # Zurich acts with no arfa file at all
+        if ("ZH", "de", number) not in listed and ("ZH", "de", number) not in numbering:
+            segs = T.read_act("ZH", "de", number, "zh-pdf") or []
+            chars = sum(len(t) for _, k, t in segs if k == "body")
+            rows.append(["ZH", "de", number, "zh-pdf", "read" if chars >= MIN_CHARS else "empty", chars, zh[number]["url"]])
     rows.sort(key=lambda r: (r[0], r[1], r[2]))
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")

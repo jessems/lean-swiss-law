@@ -10,11 +10,16 @@ It is fetched from www.notes.zh.ch (no robots.txt there; www.zh.ch's robots.txt 
 with a page that redirects to the PDF by script, which is followed: two requests per act),
 GET only, generic User-Agent, at most 1 request per second, and converted with `pdftotext -bbox-layout`
 and `bbox_text` (side headings dropped) to .cache/official/raw/zh/de/<number>.txt, which tools/cantonal_text.py reads as source `zh-pdf`.
+Zurich acts listed in the coverage catalogue (data/coverage/coverage_catalogues.csv.gz) that have
+no arfa file, or whose arfa file is marked `is_active: false`, are decided by the official ZHLex page
+itself: it is fetched once (cached in .cache/official/raw/zh/pages/), and the act is read only when
+its "Aufhebungsdatum" is "-" (not repealed); a repealed act is recorded with status `repealed <date>`.
 The PDF itself is not kept; its URL, size and SHA-256 are recorded in
 results/cantons/textonly/zh_pdf.csv so that the text can be traced to the exact file.
 """
 import collections
 import csv
+import gzip
 import html
 import hashlib
 import re
@@ -33,6 +38,10 @@ LOG = ROOT / "results" / "cantons" / "textonly" / "zh_pdf.csv"
 UA = "lean-swiss-law research client (max 1 req/s)"
 LINK = re.compile(r"\[ *Download ([^\]]*?) PDF *\]\(<(https://www\.notes\.zh\.ch/[^>]+)>\)")
 REPEAL = re.compile(r"Aufhebungsdatum\s*\n\s*(\S+)")
+PAGES = ROOT / ".cache" / "official" / "raw" / "zh" / "pages"
+CATALOGUE = ROOT / "data" / "coverage" / "coverage_catalogues.csv.gz"
+PAGE_PDF = re.compile(r'href="(https://www\.notes\.zh\.ch/appl/zhlex_r\.nsf/OpenAttachment[^"]+?\.pdf)"')
+PAGE_REPEAL = re.compile(r"Aufhebungsdatum\s+(\S+)")
 
 
 WORD = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>')
@@ -99,6 +108,29 @@ def acts():
     return out
 
 
+def catalogue():
+    """[(number, page)] for catalogue acts with no arfa file or an arfa file marked inactive."""
+    out = []
+    with gzip.open(CATALOGUE, "rt", newline="", encoding="utf8") as f:
+        for r in csv.DictReader(f):
+            if r["canton"] != "ZH" or "zhlex-ls" not in r["page"]:
+                continue
+            p = ARFA / f"{r['number']}.md"
+            if p.exists() and not re.search(r"^is_active:\s*false", p.read_text(encoding="utf-8", errors="replace"), re.M):
+                continue
+            out.append((r["number"], r["page"]))
+    return sorted(out)
+
+
+def page_info(number):
+    """(repeal date or "-", PDF link or None) from the cached official page."""
+    text = (PAGES / f"{safe(number)}.html").read_text(encoding="utf-8", errors="replace")
+    plain = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text))
+    rep = PAGE_REPEAL.search(plain)
+    link = PAGE_PDF.search(text)
+    return (rep.group(1) if rep else None), (html.unescape(link.group(1)) if link else None)
+
+
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/pdf"})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -113,7 +145,27 @@ def fetch():
         with open(LOG, newline="") as f:
             done = {r["number"]: r for r in csv.DictReader(f)}
     last = 0.0
-    for number, url in acts():
+    PAGES.mkdir(parents=True, exist_ok=True)
+    todo = acts()
+    for number, page in catalogue():
+        cached = PAGES / f"{safe(number)}.html"
+        if not cached.exists():
+            time.sleep(max(0.0, 1.0 - (time.time() - last)))
+            last = time.time()
+            try:
+                cached.write_bytes(get(page))
+            except Exception as e:  # noqa: BLE001
+                print("FAIL page", number, e, flush=True)
+                done[number] = {"number": number, "url": page, "bytes": "", "sha256": "", "status": f"error: {e}"}
+                continue
+        rep, link = page_info(number)
+        if rep != "-" or not link:
+            done[number] = {"number": number, "url": page, "bytes": "", "sha256": "",
+                            "status": f"repealed {rep}" if rep and rep != "-" else "no PDF on the page"}
+            print(done[number]["status"], number, flush=True)
+            continue
+        todo.append((number, link))
+    for number, url in todo:
         txt = OUT / f"{safe(number)}.txt"
         if number in done and done[number]["url"] == url and done[number]["status"] == "ok" and txt.exists():
             continue
@@ -156,7 +208,7 @@ def main():
     if cmd == "list":
         for number, url in acts():
             print(number, url)
-        print(len(acts()), "acts")
+        print(len(acts()), "acts;", len(catalogue()), "catalogue acts decided by their official page")
     elif cmd == "fetch":
         fetch()
     else:

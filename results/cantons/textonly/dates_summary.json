@@ -192,26 +192,26 @@
    "entries_title": 73
   },
   "ZH/de": {
-   "acts": 907,
-   "acts_status_unknown": 907,
-   "dates": 12287,
-   "entries": 11319,
-   "entries_body": 3827,
-   "entries_note": 4991,
-   "entries_title": 2501
+   "acts": 943,
+   "acts_status_unknown": 943,
+   "dates": 12868,
+   "entries": 11883,
+   "entries_body": 3893,
+   "entries_note": 5364,
+   "entries_title": 2626
   }
  },
- "theorems": 3024,
+ "theorems": 3060,
  "total": {
-  "acts": 3024,
+  "acts": 3060,
   "acts_status_abrogated": 1,
   "acts_status_in_force": 773,
   "acts_status_not_on_portal": 2,
-  "acts_status_unknown": 2248,
-  "dates": 40594,
-  "entries": 34146,
-  "entries_body": 13531,
-  "entries_note": 12265,
-  "entries_title": 8350
+  "acts_status_unknown": 2284,
+  "dates": 41175,
+  "entries": 34710,
+  "entries_body": 13597,
+  "entries_note": 12638,
+  "entries_title": 8475
  }
 }
