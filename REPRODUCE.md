@@ -254,3 +254,10 @@ PDF only is read from that PDF). GET only, at most 1 request per second, Geneva 
 
     python3 -I tools/missing_official.py fetch   # -> results/cantons/textonly/missing_official.csv
     python3 -I tools/textonly_acts.py && python3 -I tools/cantonal_dates.py textonly
+
+Neuchâtel numbering findings checked on the official portal (rsn.ne.ch answers again; robots.txt
+allows /DATA/). GET only, 1 request per second, every page cached:
+
+    python3 -I tools/official_reader.py fetch --canton ne    # .cache/official/raw/ne/fr/<number>.htm
+    python3 -I tools/ne_portal.py                            # results/cantons/consistency/ne_portal.json
+    python3 -I tools/build_site_consistency.py && python3 -I tools/build_site_atlas.py

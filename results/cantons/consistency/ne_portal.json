@@ -1,0 +1,2285 @@
+{
+ "acts": 793,
+ "acts_same_findings": 699,
+ "acts_unclear": 0,
+ "artefact": 141,
+ "confirmed": 90,
+ "findings": 231,
+ "items": [
+  {
+   "from": 2,
+   "kind": "article_gap",
+   "number": "101",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/101.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 8,
+   "kind": "article_gap",
+   "number": "120",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/120.htm",
+   "to": 24,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 25,
+   "kind": "article_order",
+   "number": "120",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/120.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "132.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/132.0.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_42/para_2"
+  },
+  {
+   "from": 9,
+   "kind": "article_gap",
+   "number": "132.020",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/132.020.htm",
+   "to": 11,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 9,
+   "kind": "article_order",
+   "number": "132.020",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/132.020.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_order",
+   "number": "132.021",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/132.021.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_2"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_order",
+   "number": "132.021",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/132.021.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_3"
+  },
+  {
+   "from": 4,
+   "kind": "label_gap",
+   "number": "150.51",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/150.51.htm",
+   "to": 9,
+   "verdict": "confirmed",
+   "where": "art_5/para_2"
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "150.6",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/150.6.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_2/para_2"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "151.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/151.10.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_277"
+  },
+  {
+   "from": 4,
+   "kind": "article_gap",
+   "number": "151.107",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/151.107.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 13,
+   "kind": "article_gap",
+   "number": "152.100.003",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.003.htm",
+   "to": 16,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 20,
+   "kind": "article_gap",
+   "number": "152.100.003",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.003.htm",
+   "to": 22,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "152.100.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.01.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_8/para_2"
+  },
+  {
+   "from": 4,
+   "kind": "article_gap",
+   "number": "152.100.03",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.03.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "152.100.03",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.03.htm",
+   "to": 5,
+   "verdict": "artefact",
+   "where": "art_2/para_2"
+  },
+  {
+   "from": 5,
+   "kind": "label_gap",
+   "number": "152.100.03",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.03.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": "art_2/para_2"
+  },
+  {
+   "from": 5,
+   "kind": "label_order",
+   "number": "152.100.04",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.04.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_2/para_2"
+  },
+  {
+   "from": 6,
+   "kind": "article_order",
+   "number": "152.100.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.30.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 6,
+   "kind": "article_order",
+   "number": "152.100.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.30.htm",
+   "to": 3,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "152.100.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.30.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_2"
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "152.100.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.30.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": "art_2"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_gap",
+   "number": "152.100.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.30.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": "art_6"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "152.100.5",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.5.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_7"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "152.150.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.150.10.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_1g"
+  },
+  {
+   "from": 19,
+   "kind": "article_order",
+   "number": "152.150.20",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.150.20.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "152.510",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.510.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_80/para_3"
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "152.511",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.511.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_8/para_1"
+  },
+  {
+   "from": 16,
+   "kind": "article_gap",
+   "number": "152.511.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.511.10.htm",
+   "to": 19,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "152.513",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.513.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_10/para_1"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "152.513",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.513.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_63/para_2"
+  },
+  {
+   "from": 4,
+   "kind": "article_gap",
+   "number": "152.513.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.513.1.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 12,
+   "kind": "article_gap",
+   "number": "152.550",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.550.htm",
+   "to": 14,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 16,
+   "kind": "article_gap",
+   "number": "152.550",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.550.htm",
+   "to": 31,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 32,
+   "kind": "article_gap",
+   "number": "152.550",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.550.htm",
+   "to": 45,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 4,
+   "kind": "article_order",
+   "number": "152.550",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.550.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 66,
+   "kind": "article_order",
+   "number": "152.550",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.550.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_order",
+   "number": "152.550",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.550.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_7"
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "161.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/161.1.htm",
+   "to": 4,
+   "verdict": "confirmed",
+   "where": "art_63"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "161.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/161.1.htm",
+   "to": 3,
+   "verdict": "artefact",
+   "where": "art_65"
+  },
+  {
+   "from": 4,
+   "kind": "paragraph_gap",
+   "number": "162.105",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/162.105.htm",
+   "to": 6,
+   "verdict": "confirmed",
+   "where": "art_8"
+  },
+  {
+   "from": 102,
+   "kind": "article_gap",
+   "number": "166.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/166.10.htm",
+   "to": 105,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "label_order",
+   "number": "166.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/166.10.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_4/para_2"
+  },
+  {
+   "from": 41,
+   "kind": "article_gap",
+   "number": "171.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/171.1.htm",
+   "to": 49,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 56,
+   "kind": "article_gap",
+   "number": "171.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/171.1.htm",
+   "to": 60,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 20,
+   "kind": "article_gap",
+   "number": "171.16",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/171.16.htm",
+   "to": 22,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 32,
+   "kind": "article_order",
+   "number": "171.16",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/171.16.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 21,
+   "kind": "article_gap",
+   "number": "211.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/211.1.htm",
+   "to": 24,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "211.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/211.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_104a"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "211.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/211.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_62"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "211.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/211.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_63"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "211.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/211.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_67"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "211.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/211.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_69"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "213.221.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/213.221.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_3"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "215.131",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/215.131.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_1"
+  },
+  {
+   "from": 11,
+   "kind": "article_gap",
+   "number": "215.411",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/215.411.htm",
+   "to": 14,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 12,
+   "kind": "article_gap",
+   "number": "251.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/251.1.htm",
+   "to": 24,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_order",
+   "number": "261.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/261.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_2"
+  },
+  {
+   "from": 66,
+   "kind": "article_gap",
+   "number": "312.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/312.0.htm",
+   "to": 69,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 15,
+   "kind": "article_gap",
+   "number": "322.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/322.0.htm",
+   "to": 25,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "322.00",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/322.00.htm",
+   "to": 5,
+   "verdict": "artefact",
+   "where": "art_9"
+  },
+  {
+   "from": 5,
+   "kind": "paragraph_gap",
+   "number": "322.00",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/322.00.htm",
+   "to": 12,
+   "verdict": "artefact",
+   "where": "art_9"
+  },
+  {
+   "from": 12,
+   "kind": "paragraph_gap",
+   "number": "322.00",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/322.00.htm",
+   "to": 59,
+   "verdict": "artefact",
+   "where": "art_9"
+  },
+  {
+   "from": 12,
+   "kind": "article_gap",
+   "number": "323.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/323.0.htm",
+   "to": 15,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "351.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/351.0.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_27"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "400.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/400.1.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_3"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "400.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/400.1.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_7"
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "410.101",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.101.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_43/para_2"
+  },
+  {
+   "from": 9,
+   "kind": "article_gap",
+   "number": "410.131",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.131.htm",
+   "to": 15,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 25,
+   "kind": "article_gap",
+   "number": "410.131",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.131.htm",
+   "to": 35,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 36,
+   "kind": "article_gap",
+   "number": "410.131",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.131.htm",
+   "to": 39,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 13,
+   "kind": "article_order",
+   "number": "410.192.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.192.0.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "414.110",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": "art_84/para_2"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "414.110",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": "art_84/para_3"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "414.110.07",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.07.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_5"
+  },
+  {
+   "from": 25,
+   "kind": "article_gap",
+   "number": "414.110.14",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.14.htm",
+   "to": 27,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 29,
+   "kind": "article_gap",
+   "number": "414.110.15",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.15.htm",
+   "to": 31,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "label_gap",
+   "number": "414.110.171",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.171.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_27/para_2"
+  },
+  {
+   "from": 5,
+   "kind": "label_gap",
+   "number": "414.110.171",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.171.htm",
+   "to": 8,
+   "verdict": "confirmed",
+   "where": "art_27/para_2"
+  },
+  {
+   "from": 36,
+   "kind": "article_gap",
+   "number": "414.111",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.111.htm",
+   "to": 75,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 5,
+   "kind": "label_gap",
+   "number": "414.111",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.111.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": "art_20/para_2"
+  },
+  {
+   "from": 4,
+   "kind": "paragraph_gap",
+   "number": "414.111",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.111.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": "art_17"
+  },
+  {
+   "from": 1,
+   "kind": "label_order",
+   "number": "414.111.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.111.0.htm",
+   "to": 1,
+   "verdict": "artefact",
+   "where": "art_35"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "416.100",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.100.htm",
+   "to": 3,
+   "verdict": "artefact",
+   "where": "art_100"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "416.612",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.612.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_13"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_gap",
+   "number": "416.612",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.612.htm",
+   "to": 5,
+   "verdict": "artefact",
+   "where": "art_15"
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "416.612",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.612.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": "art_20"
+  },
+  {
+   "from": 2,
+   "kind": "article_gap",
+   "number": "416.634",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.634.htm",
+   "to": 4,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "416.634",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.634.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_53"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "416.642",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.642.htm",
+   "to": 5,
+   "verdict": "artefact",
+   "where": "art_17/para_1"
+  },
+  {
+   "from": 6,
+   "kind": "article_gap",
+   "number": "416.67",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.67.htm",
+   "to": 8,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 4,
+   "kind": "article_order",
+   "number": "416.67",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/416.67.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_order",
+   "number": "418.110",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/418.110.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_61"
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "461.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.10.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_39/para_2"
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "461.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.10.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_46/para_2"
+  },
+  {
+   "from": 10,
+   "kind": "article_gap",
+   "number": "461.102",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.102.htm",
+   "to": 15,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 15,
+   "kind": "article_order",
+   "number": "461.102",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.102.htm",
+   "to": 9,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 36,
+   "kind": "article_order",
+   "number": "461.13",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.13.htm",
+   "to": 24,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 14,
+   "kind": "article_order",
+   "number": "461.303",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.303.htm",
+   "to": 3,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "article_gap",
+   "number": "521.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/521.10.htm",
+   "to": 24,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 29,
+   "kind": "article_gap",
+   "number": "521.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/521.10.htm",
+   "to": 32,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 4,
+   "kind": "label_gap",
+   "number": "561.13",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/561.13.htm",
+   "to": 6,
+   "verdict": "confirmed",
+   "where": "art_19/para_1"
+  },
+  {
+   "from": 5,
+   "kind": "article_order",
+   "number": "561.6",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/561.6.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 16,
+   "kind": "article_gap",
+   "number": "565.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/565.1.htm",
+   "to": 19,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "568.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/568.10.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_31"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "601.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/601.0.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_42"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "601.71",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/601.71.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_5"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_gap",
+   "number": "601.710",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/601.710.htm",
+   "to": 5,
+   "verdict": "artefact",
+   "where": "art_5"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "601.80",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/601.80.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_3b/para_2"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "621",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/621.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_4"
+  },
+  {
+   "from": 143,
+   "kind": "article_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 146,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 149,
+   "kind": "article_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 152,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 158,
+   "kind": "article_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 161,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 161,
+   "kind": "article_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 164,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 5,
+   "kind": "label_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 8,
+   "verdict": "confirmed",
+   "where": "art_87b/para_4"
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_30/para_4"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_232"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_42"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_gap",
+   "number": "631.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.0.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_86"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "631.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.01.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_36d/para_2"
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_order",
+   "number": "631.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.01.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_22"
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "631.011",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.011.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_3/para_2"
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "631.011",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.011.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_5/para_3"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "631.022",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/631.022.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_17"
+  },
+  {
+   "from": 3,
+   "kind": "article_gap",
+   "number": "633.414",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/633.414.htm",
+   "to": 5,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "article_gap",
+   "number": "637.20",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/637.20.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 79,
+   "kind": "article_order",
+   "number": "701.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.0.htm",
+   "to": 11,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 143,
+   "kind": "article_order",
+   "number": "701.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.0.htm",
+   "to": 11,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "701.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.0.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_92/para_4"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "701.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.0.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_103"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "701.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.0.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_16"
+  },
+  {
+   "from": 24,
+   "kind": "article_gap",
+   "number": "701.02",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.02.htm",
+   "to": 28,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 28,
+   "kind": "article_gap",
+   "number": "701.02",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.02.htm",
+   "to": 30,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 31,
+   "kind": "article_gap",
+   "number": "701.02",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.02.htm",
+   "to": 33,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 34,
+   "kind": "article_gap",
+   "number": "701.02",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.02.htm",
+   "to": 36,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 81,
+   "kind": "article_order",
+   "number": "701.02",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.02.htm",
+   "to": 14,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 39,
+   "kind": "article_gap",
+   "number": "720.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.0.htm",
+   "to": 41,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 59,
+   "kind": "article_gap",
+   "number": "720.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.0.htm",
+   "to": 65,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "720.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.0.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_39"
+  },
+  {
+   "from": 95,
+   "kind": "article_order",
+   "number": "720.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.1.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "720.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.1.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_37b"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "720.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.10.htm",
+   "to": 6,
+   "verdict": "confirmed",
+   "where": "art_10/para_2"
+  },
+  {
+   "from": 7,
+   "kind": "paragraph_order",
+   "number": "720.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.10.htm",
+   "to": 7,
+   "verdict": "confirmed",
+   "where": "art_11"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "720.11",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.11.htm",
+   "to": 6,
+   "verdict": "confirmed",
+   "where": "art_10/para_2"
+  },
+  {
+   "from": 7,
+   "kind": "paragraph_order",
+   "number": "720.11",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.11.htm",
+   "to": 7,
+   "verdict": "confirmed",
+   "where": "art_11"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "720.12",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.12.htm",
+   "to": 6,
+   "verdict": "confirmed",
+   "where": "art_10/para_2"
+  },
+  {
+   "from": 7,
+   "kind": "paragraph_order",
+   "number": "720.12",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/720.12.htm",
+   "to": 7,
+   "verdict": "confirmed",
+   "where": "art_11"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_order",
+   "number": "721.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/721.0.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_4"
+  },
+  {
+   "from": 93,
+   "kind": "article_order",
+   "number": "735.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/735.10.htm",
+   "to": 25,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 44,
+   "kind": "article_order",
+   "number": "735.100",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/735.100.htm",
+   "to": 3,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 4,
+   "kind": "article_gap",
+   "number": "735.17",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/735.17.htm",
+   "to": 13,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "735.17",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/735.17.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_4"
+  },
+  {
+   "from": 9,
+   "kind": "article_gap",
+   "number": "751.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/751.01.htm",
+   "to": 11,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "label_order",
+   "number": "751.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/751.01.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": "art_21/para_1"
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "761.400",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/761.400.htm",
+   "to": 4,
+   "verdict": "confirmed",
+   "where": "art_19"
+  },
+  {
+   "from": 9,
+   "kind": "label_gap",
+   "number": "761.43",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/761.43.htm",
+   "to": 11,
+   "verdict": "artefact",
+   "where": "art_1"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "761.43",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/761.43.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_3"
+  },
+  {
+   "from": 14,
+   "kind": "article_gap",
+   "number": "766.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/766.10.htm",
+   "to": 18,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 133,
+   "kind": "article_order",
+   "number": "800.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.1.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 5,
+   "kind": "label_gap",
+   "number": "800.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.1.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": "art_41/para_2"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_order",
+   "number": "800.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.1.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_46b"
+  },
+  {
+   "from": 7,
+   "kind": "article_gap",
+   "number": "800.100",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.100.htm",
+   "to": 10,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "800.100.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.100.01.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_20a/para_2"
+  },
+  {
+   "from": 4,
+   "kind": "label_gap",
+   "number": "800.100.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.100.01.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": "art_32a/para_2"
+  },
+  {
+   "from": 5,
+   "kind": "label_gap",
+   "number": "800.100.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.100.01.htm",
+   "to": 7,
+   "verdict": "artefact",
+   "where": "art_35e/para_1"
+  },
+  {
+   "from": 3,
+   "kind": "label_gap",
+   "number": "800.100.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.100.01.htm",
+   "to": 6,
+   "verdict": "artefact",
+   "where": "art_41e/para_3"
+  },
+  {
+   "from": 3,
+   "kind": "label_order",
+   "number": "800.100.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.100.01.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_57g/para_1"
+  },
+  {
+   "from": 45,
+   "kind": "article_gap",
+   "number": "800.101",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.101.htm",
+   "to": 48,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 53,
+   "kind": "article_gap",
+   "number": "800.101",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.101.htm",
+   "to": 56,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 9,
+   "kind": "label_gap",
+   "number": "800.20",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.20.htm",
+   "to": 11,
+   "verdict": "artefact",
+   "where": "art_8/para_3"
+  },
+  {
+   "from": 29,
+   "kind": "article_gap",
+   "number": "800.4",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.4.htm",
+   "to": 33,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 33,
+   "kind": "article_gap",
+   "number": "800.4",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.4.htm",
+   "to": 56,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 56,
+   "kind": "article_gap",
+   "number": "800.4",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.4.htm",
+   "to": 90,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 90,
+   "kind": "article_gap",
+   "number": "800.4",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.4.htm",
+   "to": 105,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 105,
+   "kind": "article_order",
+   "number": "800.4",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.4.htm",
+   "to": 33,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "800.4",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.4.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_29"
+  },
+  {
+   "from": 5,
+   "kind": "label_gap",
+   "number": "800.5",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.5.htm",
+   "to": 7,
+   "verdict": "confirmed",
+   "where": "art_16/para_3"
+  },
+  {
+   "from": 5,
+   "kind": "paragraph_order",
+   "number": "800.5",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.5.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_36"
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "801.103",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/801.103.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_13/para_2"
+  },
+  {
+   "from": 1,
+   "kind": "label_gap",
+   "number": "801.103",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/801.103.htm",
+   "to": 3,
+   "verdict": "artefact",
+   "where": "art_32/para_2"
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_gap",
+   "number": "801.103",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/801.103.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_14"
+  },
+  {
+   "from": 32,
+   "kind": "article_order",
+   "number": "804.8",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/804.8.htm",
+   "to": 9,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "804.8",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/804.8.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_26"
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "805.100",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/805.100.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_26/para_5"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "805.100",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/805.100.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_47"
+  },
+  {
+   "from": 38,
+   "kind": "article_order",
+   "number": "805.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/805.30.htm",
+   "to": 22,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "805.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/805.30.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_16a"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_gap",
+   "number": "805.71",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/805.71.htm",
+   "to": 5,
+   "verdict": "confirmed",
+   "where": "art_5"
+  },
+  {
+   "from": 52,
+   "kind": "article_gap",
+   "number": "813.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/813.10.htm",
+   "to": 55,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "article_gap",
+   "number": "813.100.01",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/813.100.01.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_order",
+   "number": "820.223",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/820.223.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_10"
+  },
+  {
+   "from": 20,
+   "kind": "article_gap",
+   "number": "821.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.10.htm",
+   "to": 23,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 5,
+   "kind": "article_gap",
+   "number": "821.101",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.101.htm",
+   "to": 9,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "821.102",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.102.htm",
+   "to": 3,
+   "verdict": "artefact",
+   "where": "art_13"
+  },
+  {
+   "from": 2,
+   "kind": "paragraph_order",
+   "number": "821.102.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.102.10.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_1"
+  },
+  {
+   "from": 11,
+   "kind": "article_gap",
+   "number": "821.105",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.105.htm",
+   "to": 14,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 25,
+   "kind": "article_gap",
+   "number": "821.107",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.107.htm",
+   "to": 27,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 9,
+   "kind": "article_gap",
+   "number": "821.121.2",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.121.2.htm",
+   "to": 11,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "831.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/831.0.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_15a/para_4"
+  },
+  {
+   "from": 13,
+   "kind": "article_gap",
+   "number": "831.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/831.30.htm",
+   "to": 15,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 15,
+   "kind": "article_order",
+   "number": "831.30",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/831.30.htm",
+   "to": 12,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 56,
+   "kind": "article_gap",
+   "number": "831.40",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/831.40.htm",
+   "to": 58,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 17,
+   "kind": "article_gap",
+   "number": "832.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/832.0.htm",
+   "to": 19,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "832.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/832.0.htm",
+   "to": 2,
+   "verdict": "artefact",
+   "where": "art_38"
+  },
+  {
+   "from": 4,
+   "kind": "paragraph_gap",
+   "number": "832.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/832.0.htm",
+   "to": 11,
+   "verdict": "artefact",
+   "where": "art_38"
+  },
+  {
+   "from": 4,
+   "kind": "label_gap",
+   "number": "832.300",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/832.300.htm",
+   "to": 6,
+   "verdict": "confirmed",
+   "where": "art_24/para_1"
+  },
+  {
+   "from": 3,
+   "kind": "label_order",
+   "number": "832.300",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/832.300.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_36/para_2"
+  },
+  {
+   "from": 11,
+   "kind": "article_gap",
+   "number": "841.101",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/841.101.htm",
+   "to": 14,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 35,
+   "kind": "article_gap",
+   "number": "861.100",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/861.100.htm",
+   "to": 37,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "863.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/863.10.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_94"
+  },
+  {
+   "from": 41,
+   "kind": "article_order",
+   "number": "910.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/910.1.htm",
+   "to": 11,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 60,
+   "kind": "article_order",
+   "number": "910.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/910.1.htm",
+   "to": 16,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 38,
+   "kind": "article_gap",
+   "number": "910.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/910.10.htm",
+   "to": 41,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 62,
+   "kind": "article_order",
+   "number": "910.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/910.10.htm",
+   "to": 52,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "913.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/913.1.htm",
+   "to": 4,
+   "verdict": "confirmed",
+   "where": "art_1/para_1"
+  },
+  {
+   "from": 52,
+   "kind": "article_gap",
+   "number": "913.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/913.10.htm",
+   "to": 56,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_gap",
+   "number": "916.120.6",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.120.6.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_8"
+  },
+  {
+   "from": 12,
+   "kind": "article_order",
+   "number": "916.322.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.322.1.htm",
+   "to": 1,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "label_gap",
+   "number": "923.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/923.10.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_28/para_1"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_order",
+   "number": "923.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/923.10.htm",
+   "to": 3,
+   "verdict": "confirmed",
+   "where": "art_36"
+  },
+  {
+   "from": 23,
+   "kind": "article_gap",
+   "number": "933.515",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.515.htm",
+   "to": 25,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 23,
+   "kind": "article_order",
+   "number": "933.515",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.515.htm",
+   "to": 21,
+   "verdict": "confirmed",
+   "where": ""
+  },
+  {
+   "from": 15,
+   "kind": "article_gap",
+   "number": "933.52",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.52.htm",
+   "to": 26,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 27,
+   "kind": "article_gap",
+   "number": "933.52",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.52.htm",
+   "to": 29,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 15,
+   "kind": "article_gap",
+   "number": "933.53",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.53.htm",
+   "to": 59,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "941.010",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/941.010.htm",
+   "to": 2,
+   "verdict": "confirmed",
+   "where": "art_62"
+  },
+  {
+   "from": 2,
+   "kind": "article_gap",
+   "number": "941.2",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/941.2.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 18,
+   "kind": "article_gap",
+   "number": "941.2",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/941.2.htm",
+   "to": 42,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 42,
+   "kind": "article_order",
+   "number": "941.2",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/941.2.htm",
+   "to": 17,
+   "verdict": "artefact",
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_gap",
+   "number": "961.1",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/961.1.htm",
+   "to": 4,
+   "verdict": "artefact",
+   "where": "art_11/para_1"
+  }
+ ],
+ "kinds": {
+  "article_gap": {
+   "artefact": 70,
+   "confirmed": 6,
+   "official_only": 8,
+   "rendering": 76,
+   "unclear": 0
+  },
+  "article_order": {
+   "artefact": 22,
+   "confirmed": 9,
+   "official_only": 3,
+   "rendering": 31,
+   "unclear": 0
+  },
+  "label_gap": {
+   "artefact": 19,
+   "confirmed": 19,
+   "official_only": 0,
+   "rendering": 38,
+   "unclear": 0
+  },
+  "label_order": {
+   "artefact": 1,
+   "confirmed": 14,
+   "official_only": 1,
+   "rendering": 15,
+   "unclear": 0
+  },
+  "paragraph_gap": {
+   "artefact": 29,
+   "confirmed": 27,
+   "official_only": 4,
+   "rendering": 56,
+   "unclear": 0
+  },
+  "paragraph_order": {
+   "artefact": 0,
+   "confirmed": 15,
+   "official_only": 2,
+   "rendering": 15,
+   "unclear": 0
+  }
+ },
+ "official_only": 18,
+ "official_only_items": [
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "152.150.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.150.10.htm",
+   "to": 2,
+   "where": "art_1"
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "152.511.2",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.511.2.htm",
+   "to": 2,
+   "where": "art_15"
+  },
+  {
+   "from": 1,
+   "kind": "paragraph_order",
+   "number": "152.550",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.550.htm",
+   "to": 1,
+   "where": "art_5"
+  },
+  {
+   "from": 20,
+   "kind": "article_gap",
+   "number": "312.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/312.0.htm",
+   "to": 22,
+   "where": ""
+  },
+  {
+   "from": 74,
+   "kind": "article_gap",
+   "number": "312.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/312.0.htm",
+   "to": 211,
+   "where": ""
+  },
+  {
+   "from": 211,
+   "kind": "article_order",
+   "number": "312.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/312.0.htm",
+   "to": 22,
+   "where": ""
+  },
+  {
+   "from": 17,
+   "kind": "article_gap",
+   "number": "400.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/400.10.htm",
+   "to": 19,
+   "where": ""
+  },
+  {
+   "from": 13,
+   "kind": "article_order",
+   "number": "410.192.0",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.192.0.htm",
+   "to": 1,
+   "where": ""
+  },
+  {
+   "from": 31,
+   "kind": "article_order",
+   "number": "568.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/568.10.htm",
+   "to": 9,
+   "where": ""
+  },
+  {
+   "from": 0,
+   "kind": "paragraph_gap",
+   "number": "601.72",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/601.72.htm",
+   "to": 2,
+   "where": "art_9"
+  },
+  {
+   "from": 22,
+   "kind": "article_gap",
+   "number": "701.02",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.02.htm",
+   "to": 38,
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "article_gap",
+   "number": "731.202",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/731.202.htm",
+   "to": 4,
+   "where": ""
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_gap",
+   "number": "740.10",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/740.10.htm",
+   "to": 5,
+   "where": "art_97"
+  },
+  {
+   "from": 3,
+   "kind": "paragraph_order",
+   "number": "821.102",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.102.htm",
+   "to": 3,
+   "where": "art_13"
+  },
+  {
+   "from": 5,
+   "kind": "article_gap",
+   "number": "831.40",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/831.40.htm",
+   "to": 7,
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "article_gap",
+   "number": "841.101",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/841.101.htm",
+   "to": 10,
+   "where": ""
+  },
+  {
+   "from": 1,
+   "kind": "article_gap",
+   "number": "841.110",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/841.110.htm",
+   "to": 15,
+   "where": ""
+  },
+  {
+   "from": 2,
+   "kind": "label_order",
+   "number": "922.106",
+   "page": "https://rsn.ne.ch/DATA/program/books/rsne/htm/922.106.htm",
+   "to": 2,
+   "where": "art_1/para_2"
+  }
+ ],
+ "precision": 39.0,
+ "source": "rsn.ne.ch (official HTML), read with tools/official_reader.py ne_html_keys",
+ "unclear": 0,
+ "wilson_high": 45.4,
+ "wilson_low": 32.9
+}

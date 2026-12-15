@@ -37,7 +37,8 @@ def load():
            "cons": j("results/cantons/consistency/summary.json"),
            "consprec": j("results/cantons/consistency/precision.json"),
            "tc": j("results/cantons/textchecks.json"),
-           "textonly": j("results/cantons/textonly/dates_summary.json")}
+           "textonly": j("results/cantons/textonly/dates_summary.json"),
+           "neportal": {k: v for k, v in j("results/cantons/consistency/ne_portal.json").items() if not k.endswith("items")}}
     snap = (ROOT / "SNAPSHOT_CANTONS").read_text().splitlines()
     src["snapshot"] = {"primary_commit": re.search(r"benjamin-arfa/swiss-law main ([0-9a-f]{40})", "\n".join(snap)).group(1),
                        "primary_date": re.search(r"\(commit (\d{4}-\d\d-\d\d)", "\n".join(snap)).group(1),

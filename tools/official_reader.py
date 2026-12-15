@@ -124,6 +124,26 @@ def ge_fetch():
             p.write_bytes(data)
 
 
+NE_HOST = "https://rsn.ne.ch/DATA/program/books/rsne/htm/"  # robots.txt: Disallow /, Allow /DATA/
+
+
+def ne_fetch():
+    """Official Neuchâtel pages (rsn.ne.ch, cp1252 HTML) of the acts in force in the snapshot."""
+    last = 0.0
+    for nr in acts_in_force("ne", "fr"):
+        p = OFF / "raw" / "ne" / "fr" / (re.sub(r"[^A-Za-z0-9._-]", "_", nr) + ".htm")
+        if p.exists():
+            continue
+        wait = 1.05 - (time.time() - last)
+        if wait > 0:
+            time.sleep(wait)
+        last = time.time()
+        data = http_get(NE_HOST + urllib.parse.quote(nr) + ".htm", "text/html")
+        if data:
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(data)
+
+
 GE_ART = re.compile(r"^Art\.?\s*(\d+)\s*([A-Z](?![a-zé])|bis|ter|quater|quinquies|sexies)?(?:\s*[–−-]\s*(\d+)[A-Z]?)?\b")
 GE_LET = re.compile(r"^([a-z]|\d{1,2})\)\s")
 
@@ -302,6 +322,52 @@ def ne_keys(t):
     return keys
 
 
+NEH_ART = re.compile(r"^(Article premier|Art\.?\s*(\d+)\s*(bis|ter|quater|quinquies|sexies|[a-z](?![a-zà-ÿ]))?"  # "Art 40" (no period) occurs in the official text
+                     r"(?:\s*(?:à|et|[–−-])\s*(?:Art\.\s*)?(\d+)\s*[a-z]*)?)")  # "Art. 24 à Art. 28", "Art. 5 et Art. 6"
+NEH_LET = re.compile(r"^([a-z]|\d{1,2})[).]\s")
+
+
+def ne_html_keys(t):
+    """Official Neuchâtel HTML (rsn.ne.ch, Word export): article headings in bold or anchored
+    LVMPART_n ("<b>Art.</b> <b>3</b>" may be split), paragraph numbers as <sup>, list items "a) ..."
+    in any paragraph class (xRetrait*, MsoNormal); the footnote list at the end is left out."""
+    import html as H
+    keys, art, para = [], None, None
+    t = t.split("mso-element:footnote-list")[0]  # the footnotes at the end of the page
+    for cls, inner in re.findall(r"<p\s+class=\"?([A-Za-z0-9]+)\"?[^>]*>(.*?)</p>", t, re.S):
+        inner = re.sub(r"<a\s+href=\"#_ftn\d+\".*?</a>", "", inner, flags=re.S)  # footnote calls
+        inner = re.sub(r"<sup[^>]*>(.*?)</sup>", lambda m: (lambda d: " \x01" + d + " " if re.fullmatch(r"\d{1,2}[a-z]*", d) else m.group(0))(
+            re.sub(r"<[^>]+>|&nbsp;|\s", "", m.group(1))), inner, flags=re.S)  # paragraph numbers, also "<sup><span>2</span></sup>"
+        # a paragraph number set as raised small text instead of <sup>
+        inner = re.sub(r"<span[^>]*(?:top:-\d|font-size:[67](?:\.\d)?pt)[^>]*>\s*(\d{1,2}[a-z]?)\s*</span>",
+                       lambda m: " \x01" + m.group(1) + " ", inner)
+        text = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br[^>]*>", " ", inner)))).strip()
+        if not text:
+            continue
+        if cls in ("xTitre", "xNomChapitre", "xMarginale", "xSection", "xChapitre"):
+            para = None
+            continue
+        bold = re.match(r"\s*(?:<a[^>]*>\s*)?<b\b", inner) or 'name="LVMPART_' in inner
+        m = NEH_ART.match(text) if bold else None
+        if m:
+            art = "art_1" if m.group(1) == "Article premier" else (
+                "art_" + m.group(2) + (m.group(3) or "") + (("-" + m.group(4)) if m.group(4) else ""))
+            keys.append(art)
+            para = None
+            text = text[m.end():].strip()
+        if art is None:
+            continue
+        for n in re.findall(r"\x01(\d{1,2}[a-z]*)", text if text.startswith("\x01") else ""):
+            para = f"{art}/para_{n}"
+            keys.append(para)
+            break
+        if not text.startswith("\x01"):
+            mm = NEH_LET.match(text.strip())
+            if mm:
+                keys.append(f"{para or art}/let_{mm.group(1)}")
+    return keys
+
+
 TI_ART = re.compile(r"^Art\.\s*(\d+)\s*(bis|ter|quater|quinquies|sexies|septies|octies|[a-z])?\s*(?:[–−-]\s*(\d+)\s*[a-z]*)?\s*$")
 TI_LET = re.compile(r"^([a-z]|\d{1,2})\)\s*")
 
@@ -398,6 +464,11 @@ def cmd_fetch(args):
             continue
         if ct == "ge":
             th = threading.Thread(target=ge_fetch)
+            th.start()
+            threads.append(th)
+            continue
+        if ct == "ne":
+            th = threading.Thread(target=ne_fetch)
             th.start()
             threads.append(th)
             continue

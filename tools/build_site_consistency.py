@@ -6,7 +6,8 @@
 One entry per canton (all 26): checked or not checkable (with the reason), per language the acts
 checked and findings per kind, the acts with an article-numbering gap and their rate per 100 acts
 (the map value), and the article-gap findings themselves with their portal verdict where sampled.
-Numbers come only from results/cantons/consistency/{summary.json,findings.csv.gz,precision.json}.
+Numbers come only from results/cantons/consistency/{summary.json,findings.csv.gz,precision.json,
+ne_portal.json} (the last: Neuchâtel's findings checked on the official portal, tools/ne_portal.py).
 Classes are published as findings only at >= 90 % measured precision; the others are
 "unverified candidates". Deterministic.
 """
@@ -71,6 +72,11 @@ def main():
     prec = json.loads((RES / "precision.json").read_text())
     verdict = {(i["canton"], i["lang"], i["number"], i["kind"], i["where"], i["from"], i["to"]): i["verdict"]
                for i in prec["items"]}
+    nep = RES / "ne_portal.json"  # Neuchâtel: every finding of the rendering checked on rsn.ne.ch
+    ne_verdict = {}
+    if nep.exists():
+        ne_verdict = {(i["number"], i["kind"], i["where"], str(i["from"]), str(i["to"])): (i["verdict"], i["page"])
+                      for i in json.loads(nep.read_text())["items"]}
     kinds = {}
     for k, v in prec["kinds"].items():
         kinds[k] = dict(v, published_as="findings" if (v["precision"] or 0) >= THRESHOLD and v["population"] >= 10
@@ -85,7 +91,8 @@ def main():
                 v = verdict.get(key, "not_sampled")
                 page = pf.page_url(r["canton"], r["lang"], r["number"]) if r["canton"] in pf.HOSTS else ""
             elif src == "ne-rendering":
-                v, page = "portal_unreachable", ""
+                nv, page = ne_verdict.get((r["number"], r["kind"], r["where"], r["from"], r["to"]), ("unclear", ""))
+                v = {"confirmed": "official", "artefact": "rendering"}.get(nv, "portal_unreachable")
             else:
                 v, page = "read_from_official", r.get("page", "")
             gaps[r["canton"]].append({"lang": r["lang"], "number": r["number"], "from": int(r["from"]),
