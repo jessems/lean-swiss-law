@@ -68,7 +68,7 @@ LEXWORK = {"be": ("https://www.belex.sites.be.ch", "de"), "fr": ("https://bdlf.f
            "nw": ("https://gesetze.nw.ch", "de"), "sh": ("https://rechtsbuch.sh.ch", "de"),
            "ai": ("https://ai.clex.ch", "de")}
 PAGE_CANTONS = {"GE": "ge-html", "VD": "vd-akn", "TI": "ti-html"}
-NOT_READABLE = {"NE": "the official portal (rsn.ne.ch) did not answer",
+NOT_READABLE = {"NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
                 "ZH": "official consolidated text is published as PDF only",
                 "JU": "official consolidated text is published as PDF only",
                 "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}

@@ -10,7 +10,8 @@ Checks:
      impossible date matches results/cantons/dates/findings.csv and results/dates_federal/findings.csv.
   2. ChLaw/Refs/C/[A-Z][A-Z]_*.lean: theorem counts match results/cantons/textchecks.json;
      every refReport claim (bad tuples + ok count) matches deduplicated resolved rows of
-     results/cantons/fedrefs/refs.csv.gz (status != 6 vs status == 6).
+     results/cantons/fedrefs/refs.csv.gz (status != 6 vs status == 6). The text-only layer,
+     ChLaw/Refs/C/T_*.lean, matches results/cantons/textonly/fedrefs_{refs.csv.gz, summary.json}.
   3. ChLaw/Refs/C/CR_*.lean and ChLaw/Refs/Cantons/*.lean: theorem counts match
      results/cantons/textchecks.json; every linkReport claim (bad tuples + ok count) matches
      deduplicated resolved rows of results/cantons/canrefs/refs.csv.gz (status != 3 vs status == 3).
@@ -119,12 +120,13 @@ def check_dates(tc, bad):
     return cant_th + fed_th, sum(cant_claims.values()), sum(fed_claims.values())
 
 
-def check_fedrefs(tc, bad):
+def fedrefs_claims(pattern, refs_csv, label, bad):
+    """(theorems, claims, ok) of the modules matching `pattern`, compared with `refs_csv`."""
     n_th = 0
     ok_total = 0
     claims = Counter()
-    for p in sorted((ROOT / "ChLaw" / "Refs" / "C").glob("[A-Z][A-Z]_[a-z][a-z].lean")):
-        ct, lang = p.stem.split("_", 1)
+    for p in sorted((ROOT / "ChLaw" / "Refs" / "C").glob(pattern)):
+        ct, lang = p.stem.removeprefix("T_").split("_", 1)
         for line in p.read_text(encoding="utf-8").splitlines():
             if not line.startswith("theorem "):
                 continue
@@ -141,13 +143,10 @@ def check_fedrefs(tc, bad):
                 st, site, tid, eid = tup(item, 4)
                 claims[(ct, lang, int(st), site, tid, eid)] += 1
 
-    if n_th != tc["lean"]["fedrefs"]:
-        bad.append(f"fedrefs theorems {n_th} != textchecks.json {tc['lean']['fedrefs']}")
-
     csv_claims = Counter()
     csv_ok = 0
     seen = set()
-    with gzip.open(ROOT / "results" / "cantons" / "fedrefs" / "refs.csv.gz", "rt", encoding="utf-8") as f:
+    with gzip.open(refs_csv, "rt", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["status"] == "":
                 continue
@@ -162,10 +161,26 @@ def check_fedrefs(tc, bad):
                 csv_claims[(r["canton"], r["lang"], st, r["where"], r["target_id"], r["target_eid"])] += 1
 
     if ok_total != csv_ok:
-        bad.append(f"fedrefs ok count {ok_total} != dedup CSV {csv_ok}")
+        bad.append(f"{label} ok count {ok_total} != dedup CSV {csv_ok}")
     if claims != csv_claims:
-        bad.append(f"fedrefs bad claims {sum(claims.values())} != dedup CSV {sum(csv_claims.values())}; "
+        bad.append(f"{label} bad claims {sum(claims.values())} != dedup CSV {sum(csv_claims.values())}; "
                    f"only_lean={list((claims - csv_claims).items())[:2]}, only_csv={list((csv_claims - claims).items())[:2]}")
+    return n_th, claims, ok_total
+
+
+def check_fedrefs(tc, bad):
+    n_th, claims, ok_total = fedrefs_claims("[A-Z][A-Z]_[a-z][a-z].lean", ROOT / "results" / "cantons" / "fedrefs" / "refs.csv.gz",
+                                            "fedrefs", bad)
+    if n_th != tc["lean"]["fedrefs"]:
+        bad.append(f"fedrefs theorems {n_th} != textchecks.json {tc['lean']['fedrefs']}")
+    # text-only layer (modules T_<CT>_<lang>): its own refs and summary; two theorems per act
+    tdir = ROOT / "results" / "cantons" / "textonly"
+    t_th, t_claims, t_ok = fedrefs_claims("T_[A-Z][A-Z]_[a-z][a-z].lean", tdir / "fedrefs_refs.csv.gz", "fedrefs text-only", bad) \
+        if (tdir / "fedrefs_summary.json").exists() else (0, Counter(), 0)
+    if t_th or (tdir / "fedrefs_summary.json").exists():
+        acts = json.loads((tdir / "fedrefs_summary.json").read_text(encoding="utf-8"))["total"].get("acts", 0)
+        if t_th != 2 * acts:
+            bad.append(f"fedrefs text-only theorems {t_th} != 2 x summary acts {acts}")
     return n_th, sum(claims.values()), ok_total
 
 

@@ -10,7 +10,6 @@ open ChLaw.Dates
 theorem x_104_ok : invalid D.T_NE_fr.x_104 = [] := by decide +kernel
 theorem x_108_ok : invalid D.T_NE_fr.x_108 = [] := by decide +kernel
 theorem x_150_315_ok : invalid D.T_NE_fr.x_150_315 = [] := by decide +kernel
-theorem x_150_33_ok : invalid D.T_NE_fr.x_150_33 = [] := by decide +kernel
 theorem x_150_50_ok : invalid D.T_NE_fr.x_150_50 = [] := by decide +kernel
 theorem x_152_511_105_ok : invalid D.T_NE_fr.x_152_511_105 = [] := by decide +kernel
 theorem x_161_3_ok : invalid D.T_NE_fr.x_161_3 = [] := by decide +kernel
@@ -34,6 +33,5 @@ theorem x_633_413_ok : invalid D.T_NE_fr.x_633_413 = [] := by decide +kernel
 theorem x_701_021_ok : invalid D.T_NE_fr.x_701_021 = [] := by decide +kernel
 theorem x_701_06_ok : invalid D.T_NE_fr.x_701_06 = [] := by decide +kernel
 theorem x_861_105_ok : invalid D.T_NE_fr.x_861_105 = [] := by decide +kernel
-theorem x_916_120_9_ok : invalid D.T_NE_fr.x_916_120_9 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_NE_fr

@@ -1,0 +1,239 @@
+{
+ "age_days": {
+  "1_5y": 57,
+  "5_10y": 52,
+  "ge_10y": 199,
+  "lt_1y": 11,
+  "median": 5732,
+  "n": 319,
+  "p10": 1074,
+  "p25": 2261,
+  "p75": 9109,
+  "p90": 15318
+ },
+ "cantons": {
+  "AG/de": {
+   "acts": 60,
+   "class_act_outside_corpus": 1,
+   "class_article_repealed": 1,
+   "class_in_repeal_amend_or_transition_clause": 2,
+   "class_note_act_outside_corpus": 2,
+   "class_ok": 66,
+   "class_unresolved": 11,
+   "refs_act": 35,
+   "refs_article": 48
+  },
+  "AI/de": {
+   "acts": 29,
+   "class_ok": 22,
+   "class_unresolved": 4,
+   "refs_act": 1,
+   "refs_article": 25
+  },
+  "AR/de": {
+   "acts": 66,
+   "class_act_outside_corpus": 1,
+   "class_act_repealed": 13,
+   "class_article_repealed": 1,
+   "class_in_preamble": 1,
+   "class_in_repeal_amend_or_transition_clause": 1,
+   "class_ok": 124,
+   "class_unresolved": 69,
+   "refs_act": 81,
+   "refs_article": 129
+  },
+  "BS/de": {
+   "acts": 2,
+   "class_ok": 6,
+   "class_unresolved": 3,
+   "refs_act": 7,
+   "refs_article": 2
+  },
+  "FR/de": {
+   "acts": 92,
+   "class_act_no_longer_in_sr": 1,
+   "class_act_outside_corpus": 3,
+   "class_act_repealed": 3,
+   "class_article_repealed": 1,
+   "class_citing_not_in_force": 1,
+   "class_in_preamble": 3,
+   "class_in_repeal_amend_or_transition_clause": 2,
+   "class_ok": 142,
+   "class_unresolved": 67,
+   "refs_act": 94,
+   "refs_article": 129
+  },
+  "FR/fr": {
+   "acts": 93,
+   "class_act_outside_corpus": 3,
+   "class_act_repealed": 4,
+   "class_article_repealed": 1,
+   "class_citing_not_in_force": 2,
+   "class_in_preamble": 1,
+   "class_ok": 111,
+   "class_unresolved": 110,
+   "refs_act": 99,
+   "refs_article": 133
+  },
+  "GE/fr": {
+   "acts": 31,
+   "class_citing_status_unknown": 1,
+   "class_ok": 13,
+   "class_unresolved": 3,
+   "refs_act": 2,
+   "refs_article": 15
+  },
+  "GR/de": {
+   "acts": 50,
+   "class_act_outside_corpus": 2,
+   "class_act_repealed": 1,
+   "class_article_repealed": 1,
+   "class_note_act_outside_corpus": 4,
+   "class_ok": 120,
+   "class_unresolved": 42,
+   "refs_act": 77,
+   "refs_article": 93
+  },
+  "GR/it": {
+   "acts": 50,
+   "class_act_outside_corpus": 2,
+   "class_act_repealed": 1,
+   "class_in_repeal_amend_or_transition_clause": 1,
+   "class_note_act_outside_corpus": 4,
+   "class_ok": 119,
+   "class_unresolved": 57,
+   "refs_act": 79,
+   "refs_article": 105
+  },
+  "JU/fr": {
+   "acts": 855,
+   "class_citing_status_unknown": 205,
+   "class_ok": 2005,
+   "class_unresolved": 1095,
+   "refs_act": 1435,
+   "refs_article": 1870
+  },
+  "LU/de": {
+   "acts": 38,
+   "class_act_outside_corpus": 4,
+   "class_act_repealed": 5,
+   "class_article_absent": 1,
+   "class_article_repealed": 1,
+   "class_ok": 102,
+   "class_unresolved": 30,
+   "refs_act": 74,
+   "refs_article": 69
+  },
+  "NE/fr": {
+   "acts": 26,
+   "class_ok": 35,
+   "class_unresolved": 16,
+   "refs_act": 19,
+   "refs_article": 32
+  },
+  "NW/de": {
+   "acts": 23,
+   "class_ok": 53,
+   "class_unresolved": 12,
+   "refs_act": 32,
+   "refs_article": 33
+  },
+  "OW/de": {
+   "acts": 121,
+   "class_act_outside_corpus": 2,
+   "class_act_repealed": 5,
+   "class_article_absent": 2,
+   "class_in_preamble": 5,
+   "class_in_repeal_amend_or_transition_clause": 2,
+   "class_ok": 174,
+   "class_unresolved": 69,
+   "refs_act": 126,
+   "refs_article": 133
+  },
+  "SG/de": {
+   "acts": 10,
+   "class_act_repealed": 1,
+   "class_in_repeal_amend_or_transition_clause": 4,
+   "class_ok": 249,
+   "class_unresolved": 84,
+   "refs_act": 123,
+   "refs_article": 215
+  },
+  "SO/de": {
+   "acts": 150,
+   "class_act_outside_corpus": 1,
+   "class_act_repealed": 8,
+   "class_ok": 111,
+   "class_unresolved": 29,
+   "refs_act": 42,
+   "refs_article": 107
+  },
+  "SZ/de": {
+   "acts": 426,
+   "class_citing_status_unknown": 105,
+   "class_ok": 2191,
+   "class_unresolved": 263,
+   "refs_act": 676,
+   "refs_article": 1883
+  },
+  "TG/de": {
+   "acts": 1
+  },
+  "TI/it": {
+   "acts": 12,
+   "class_ok": 5,
+   "class_unresolved": 5,
+   "refs_act": 6,
+   "refs_article": 4
+  },
+  "UR/de": {
+   "acts": 2,
+   "class_ok": 7,
+   "class_unresolved": 2,
+   "refs_act": 4,
+   "refs_article": 5
+  },
+  "VD/fr": {
+   "acts": 11,
+   "class_citing_status_unknown": 4,
+   "class_ok": 8,
+   "class_unresolved": 17,
+   "refs_act": 22,
+   "refs_article": 7
+  },
+  "ZG/de": {
+   "acts": 55,
+   "class_in_repeal_amend_or_transition_clause": 1,
+   "class_ok": 44,
+   "class_unresolved": 17,
+   "refs_act": 21,
+   "refs_article": 41
+  },
+  "ZH/de": {
+   "acts": 943,
+   "class_citing_status_unknown": 73,
+   "class_ok": 1812,
+   "class_unresolved": 446,
+   "refs_act": 1053,
+   "refs_article": 1278
+  }
+ },
+ "snapshot": "2026-12-10",
+ "total": {
+  "acts": 3146,
+  "class_act_no_longer_in_sr": 1,
+  "class_act_outside_corpus": 19,
+  "class_act_repealed": 41,
+  "class_article_absent": 3,
+  "class_article_repealed": 6,
+  "class_citing_not_in_force": 3,
+  "class_citing_status_unknown": 388,
+  "class_in_preamble": 10,
+  "class_in_repeal_amend_or_transition_clause": 13,
+  "class_note_act_outside_corpus": 10,
+  "class_ok": 7519,
+  "class_unresolved": 2451,
+  "refs_act": 4108,
+  "refs_article": 6356
+ }
+}

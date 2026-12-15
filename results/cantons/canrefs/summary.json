@@ -327,7 +327,7 @@
  "not_checkable": {
   "GE": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
   "JU": "official consolidated text is published as PDF only",
-  "NE": "the official portal (rsn.ne.ch) did not answer",
+  "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
   "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
   "TI": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
   "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",

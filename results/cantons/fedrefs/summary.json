@@ -1,11 +1,11 @@
 {
  "age_days": {
   "1_5y": 306,
-  "5_10y": 350,
-  "ge_10y": 1011,
+  "5_10y": 351,
+  "ge_10y": 1015,
   "lt_1y": 100,
   "median": 4361,
-  "n": 1767,
+  "n": 1772,
   "p10": 922,
   "p25": 2169,
   "p75": 7648,
@@ -243,12 +243,12 @@
    "refs_article": 1657
   },
   "NE/fr": {
-   "acts": 793,
-   "class_citing_status_unknown": 128,
-   "class_ok": 1982,
-   "class_unresolved": 510,
-   "refs_act": 1146,
-   "refs_article": 1474
+   "acts": 795,
+   "class_citing_status_unknown": 127,
+   "class_ok": 2176,
+   "class_unresolved": 667,
+   "refs_act": 1154,
+   "refs_article": 1816
   },
   "NW/de": {
    "acts": 377,
@@ -449,14 +449,14 @@
  },
  "snapshot": "2026-12-10",
  "total": {
-  "acts": 16882,
+  "acts": 16884,
   "class_act_outside_corpus": 180,
   "class_act_repealed": 597,
   "class_act_status_unknown": 5,
   "class_article_absent": 224,
   "class_article_repealed": 398,
   "class_citing_not_in_force": 11,
-  "class_citing_status_unknown": 128,
+  "class_citing_status_unknown": 127,
   "class_in_preamble": 404,
   "class_in_repeal_amend_or_transition_clause": 223,
   "class_note_act_no_longer_in_sr": 6,
@@ -465,10 +465,10 @@
   "class_note_act_status_unknown": 76,
   "class_note_in_repeal_amend_or_transition_clause": 18,
   "class_note_recent_lt_1y": 11,
-  "class_ok": 55200,
+  "class_ok": 55394,
   "class_recent_lt_1y": 74,
-  "class_unresolved": 15720,
-  "refs_act": 27173,
-  "refs_article": 46636
+  "class_unresolved": 15877,
+  "refs_act": 27181,
+  "refs_article": 46978
  }
 }

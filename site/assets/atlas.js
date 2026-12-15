@@ -90,9 +90,9 @@ function panel(selected, index, lang, s, t, embedded) {
             (c.parsed > c.matched ? stats("extra", c.parsed - c.matched) : "")
           : ""
       }
-      ${c.scope === "unverified" ? stats("rawGaps", c.gaps, "rawGaps") : stats("portalGaps", c.official, "gaps")}
-      ${c.scope !== "unverified" && c.official < c.gaps ? stats("rawGaps", c.gaps) : ""}
-      ${c.scope === "unverified" ? "" : stats("refs", c.refs)}
+      ${stats("portalGaps", c.official, "gaps")}
+      ${c.official < c.gaps ? stats("rawGaps", c.gaps) : ""}
+      ${stats("refs", c.refs)}
       ${c.compared ? stats("compared", c.compared) : ""}
       ${Object.keys(c.confirmed).length ? stats("confirmed", Object.keys(c.confirmed).length) : ""}
       ${stats("targets", c.targets)}
@@ -143,7 +143,7 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }, opts = {})
         <div id="at-inspect" aria-live="polite"></div>
       </aside>
     </section>
-    <div class="at-map-note"><span>* NE · ${s("unverified")}</span>
+    <div class="at-map-note"><span></span>
       <span>${geoSource(geo)} · <button class="at-text" data-jump="compare">${t("show_as_table")} ↓</button></span></div>
     <section class="at-section" id="at-subjects"${embedded ? " hidden" : ""}></section>
     <section class="at-section" id="at-compare">
@@ -241,7 +241,7 @@ export function renderAtlas(root, ctx, params, { index, geo, lakes }, opts = {})
       <tbody>${ordered
         .map(
           (code) => `<tr data-row="${code}" class="${selected === code ? "at-chosen" : ""}">
-        <th scope="row"><button data-select="${code}"><b>${code}</b>${h(name(code))}${code === "NE" ? "*" : ""}</button></th>
+        <th scope="row"><button data-select="${code}"><b>${code}</b>${h(name(code))}</button></th>
         ${columns.map((k) => cell(data[code], k)).join("")}</tr>`,
         )
         .join("")}</tbody></table></div>`;

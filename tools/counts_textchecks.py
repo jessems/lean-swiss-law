@@ -183,7 +183,9 @@ def main():
 
     out["fedrefs"] = refs_block("fedrefs", FED_MAIN, FED_APART)
     out["canrefs"] = refs_block("canrefs", CAN_MAIN, CAN_APART)
-    out["lean"] = {"dates": theorems("ChLaw/Dates/C/*.lean"), "fedrefs": theorems("ChLaw/Refs/C/[A-Z][A-Z]_[a-z][a-z].lean"),
+    # the text-only layer (T_*) is counted on its own (results/cantons/textonly)
+    out["lean"] = {"dates": theorems("ChLaw/Dates/C/[A-Z][A-Z]_*.lean") + theorems("ChLaw/Dates/C/Fed_*.lean"),
+                   "fedrefs": theorems("ChLaw/Refs/C/[A-Z][A-Z]_[a-z][a-z].lean"),
                    "canrefs": theorems("ChLaw/Refs/C/CR_*.lean") + theorems("ChLaw/Refs/Cantons/*.lean")}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     print("wrote", OUT.relative_to(ROOT))

@@ -6,6 +6,7 @@
     python3 -I tools/cantonal_dates.py all       every act of the numbering check -> Lean + results
     python3 -I tools/cantonal_dates.py textonly  the text-only layer alone (results/cantons/textonly/acts.csv,
                                                  PDF text; modules T_<CT>_<lang>); `all` runs it too
+    python3 -I tools/cantonal_dates.py only NE_fr ...  redo some cantons/languages, merge into the results
     python3 -I tools/cantonal_dates.py federal   the federal corpus (separate modules and results)
     python3 -I tools/cantonal_dates.py portal    check each cantonal finding against the official text
 
@@ -316,6 +317,33 @@ def cmd_all():
     print(json.dumps(summ["total"], indent=1))
 
 
+def cmd_only(keys):
+    """Redo the numbering corpus's dates for some cantons and languages (keys like NE_fr) and merge
+    them into results/cantons/dates: for a machine that has the texts of these cantons only."""
+    acts = [a for a in T.act_list() if f"{a[0]}_{a[1]}" in keys]
+    finds, act_rows, summ, mods = cantonal(acts)
+    done = {tuple(k.split("_")) for k in keys}
+    with open(RES / "findings.csv", newline="") as f:
+        old_f = [[int(v) if k in ("day", "month", "year") else v for k, v in r.items()]
+                 for r in csv.DictReader(f) if (r["canton"], r["lang"]) not in done]
+    with gzip.open(RES / "acts.csv.gz", "rt", newline="") as f:
+        old_a = [[r["canton"], r["lang"], r["number"], int(r["dates"]), int(r["distinct"]), int(r["invalid"]), r["act_status"],
+                  r["source"]] for r in csv.DictReader(f) if (r["canton"], r["lang"]) not in done]
+    old_s = json.loads((RES / "summary.json").read_text())
+    write_csv(RES / "findings.csv", FIND_COLS, sorted(old_f + finds))
+    rows = sorted(old_a + act_rows)
+    write_csv(RES / "acts.csv.gz", ["canton", "lang", "number", "dates", "distinct", "invalid", "act_status", "source"], rows, gz=True)
+    cantons = {k: v for k, v in old_s["cantons"].items() if tuple(k.split("/")) not in done} | summ["cantons"]
+    tot = Counter()
+    for v in cantons.values():
+        tot.update(v)
+    out = {"cantons": dict(sorted(cantons.items())), "total": dict(sorted(tot.items())), "theorems": len(rows)}
+    (RES / "summary.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    cant = sorted(p.stem for p in (LEAN / "D").glob("*.lean") if not p.stem.startswith(("Fed_", "T_")))
+    write_all_lean(cant + lean_mods("T_") + lean_mods("Fed_"))
+    print({k: summ["cantons"][k] for k in sorted(summ["cantons"])})
+
+
 def cmd_pilot(per=3, label="pilot"):
     rng = random.Random(SEED)
     acts = T.act_list()
@@ -399,6 +427,8 @@ def main():
         mods = cmd_textonly()
         cant = sorted(p.stem for p in (LEAN / "D").glob("*.lean") if not p.stem.startswith(("Fed_", "T_")))
         write_all_lean(cant + mods + lean_mods("Fed_"))
+    elif cmd == "only":
+        cmd_only(set(sys.argv[2:]))
     elif cmd == "federal":
         cmd_federal()
     elif cmd == "portal":

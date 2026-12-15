@@ -9,7 +9,7 @@ versions, read from the same source and the same cache, so no request is made he
 
 Sources (column `source` of acts.csv):
   arfa          benjamin-arfa/swiss-law Markdown (.cache/swiss-law-arfa/ch/<ct>/<lang>/<number>.md)
-  ne-rendering  the same, for Neuchâtel (the portal did not answer)
+  ne-rendering  the same, for Neuchâtel (earlier runs, while rsn.ne.ch did not answer; now ne-html)
   lexwork       official LexWork JSON (.cache/official/raw/<ct>/<lang>/<number>.json), `xhtml_tol`
   ti-html       official Ticino HTML (.cache/official/raw/ti/it/<number>.html)
   ge-html       official Geneva HTML (.cache/official/raw/ge/fr/<number>.htm, cp1252)
@@ -22,8 +22,8 @@ Sources (column `source` of acts.csv):
                 catalogue-only acts, tools/missing_official.py)
   lexwork-pdf   official LexWork PDF of an act published without text, as text (.cache/official/raw/
                 <ct>/<lang>/<number>.txt, pdftotext -layout; tools/missing_official.py)
-  ne-html       official Neuchâtel HTML (.cache/official/raw/ne/fr/<number>.htm, cp1252, the Geneva
-                reader; catalogue-only acts, tools/missing_official.py)
+  ne-html       official Neuchâtel HTML (.cache/official/raw/ne/fr/<number>.htm, cp1252; the numbering
+                check's Neuchâtel acts, and catalogue-only acts from tools/missing_official.py)
 
 Each act becomes a list of segments (where, kind, text):
   where  the provision the text belongs to, as printed ("§ 10", "Art. 9"; "" before the first
@@ -249,6 +249,28 @@ def ge_segments(x):
     return segs
 
 
+def ne_segments(x):
+    """Official Neuchâtel HTML (rsn.ne.ch, Word export): footnotes in MsoFootnote* paragraphs, article
+    headings bold or anchored LVMPART_n at the start of a paragraph ("<b>Art</b><b>. 4</b>" joined)."""
+    segs, where = [], ""
+    for cls, inner in re.findall(r"<p\s+class=\"?([A-Za-z0-9]+)\"?[^>]*>(.*?)</p>", x, re.S):
+        t = clean(" ".join(html_lines(inner)))
+        if not t:
+            continue
+        if cls.startswith("MsoFootnote"):
+            segs.append(("notes", "note", t))
+            continue
+        if re.match(r"\s*(?:<a[^>]*>\s*)?<b\b", inner) or 'name="LVMPART_' in inner:
+            # as official_reader.ne_html_keys: no footnote calls, "</b>" ends a word ("<b>Art. 11</b><b>1</b>")
+            h = re.sub(r"<a href=\"?#_ftn\d+[^>]*>.*?</a>", "", inner, flags=re.S)
+            h = clean(" ".join(html_lines(re.sub(r"</b>", " ", h))))
+            w = where_of(re.sub(r"^Art\s+\.", "Art.", re.sub(r"^Art\s*(?=\d)", "Art. ", h)))
+            if w:
+                where = w
+        segs.append((where, "body", t))
+    return segs
+
+
 def vd_segments(x):
     notes = []
 
@@ -432,7 +454,7 @@ def read_act(ct, lang, number, source):
         return pdf_segments(p.read_text(encoding="utf-8", errors="replace"), number) if p.exists() else None
     if source == "ne-html":
         p = OFF / "raw" / "ne" / "fr" / f"{safe(number)}.htm"
-        return ge_segments(p.read_bytes().decode("cp1252", errors="replace")) if p.exists() else None
+        return ne_segments(p.read_bytes().decode("cp1252", errors="replace")) if p.exists() else None
     if source == "ge-html":
         p = OFF / "raw" / "ge" / "fr" / f"{safe(number)}.htm"
         return ge_segments(p.read_bytes().decode("cp1252", errors="replace")) if p.exists() else None

@@ -103,13 +103,13 @@
    "entries_title": 94
   },
   "NE/fr": {
-   "acts": 28,
-   "acts_status_unknown": 28,
-   "dates": 205,
-   "entries": 160,
-   "entries_body": 76,
-   "entries_note": 5,
-   "entries_title": 79
+   "acts": 26,
+   "acts_status_unknown": 26,
+   "dates": 164,
+   "entries": 144,
+   "entries_body": 58,
+   "entries_note": 21,
+   "entries_title": 65
   },
   "NW/de": {
    "acts": 23,
@@ -209,17 +209,17 @@
    "entries_title": 2626
   }
  },
- "theorems": 3148,
+ "theorems": 3146,
  "total": {
-  "acts": 3148,
+  "acts": 3146,
   "acts_status_abrogated": 1,
   "acts_status_in_force": 839,
   "acts_status_not_on_portal": 2,
-  "acts_status_unknown": 2306,
-  "dates": 42399,
-  "entries": 35636,
-  "entries_body": 14261,
-  "entries_note": 12690,
-  "entries_title": 8685
+  "acts_status_unknown": 2304,
+  "dates": 42358,
+  "entries": 35620,
+  "entries_body": 14243,
+  "entries_note": 12706,
+  "entries_title": 8671
  }
 }

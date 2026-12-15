@@ -341,11 +341,16 @@ def ne_html_keys(t):
         # a paragraph number set as raised small text instead of <sup>
         inner = re.sub(r"<span[^>]*(?:top:-\d|font-size:[67](?:\.\d)?pt)[^>]*>\s*(\d{1,2}[a-z]?)\s*</span>",
                        lambda m: " \x01" + m.group(1) + " ", inner)
-        text = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br[^>]*>", " ", inner)))).strip()
+        # tags join without a space ("<i>b</i>)"), except a line break or the end of a bold run
+        # ("<b>Art. 21</b><b>1</b>" is article 21, paragraph 1)
+        text = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br[^>]*>|</b>", " ", inner)))).strip()
+        text = re.sub(r"^Art\s+\.", "Art.", text)  # "<b>Art</b><b>. 4</b>"
         if not text:
             continue
-        if cls in ("xTitre", "xNomChapitre", "xMarginale", "xSection", "xChapitre"):
-            para = None
+        if "Citation" in cls:
+            continue  # text quoted by an amending provision: another act's articles and lists
+        if cls.startswith(("xTitre", "xNom", "xMarginale", "xSection", "xChapitre", "xEdition", "xDateAdoption")):
+            para = None  # headings, side headings ("b) procédure"), title block
             continue
         bold = re.match(r"\s*(?:<a[^>]*>\s*)?<b\b", inner) or 'name="LVMPART_' in inner
         m = NEH_ART.match(text) if bold else None
@@ -559,21 +564,23 @@ def cmd_read(args):
     out_dir.mkdir(parents=True, exist_ok=True)
     for ct in args.canton:
         if ct == "ne":
+            # the official page (ne_fetch) of each act in force in the snapshot; the rendering was the
+            # source while rsn.ne.ch did not answer (tools/ne_portal.py measured its findings)
             acts, skipped = [], defaultdict(int)
             for nr in acts_in_force("ne", "fr"):
-                p = ARFA / "ne" / "fr" / f"{nr}.md"
+                p = OFF / "raw" / "ne" / "fr" / (re.sub(r"[^A-Za-z0-9._-]", "_", nr) + ".htm")
                 if not p.exists():
-                    skipped["no_file"] += 1
+                    skipped["not_fetched"] += 1
                     continue
-                keys = ne_keys(p.read_text(encoding="utf-8", errors="replace"))
+                keys = ne_html_keys(p.read_bytes().decode("cp1252", errors="replace"))
                 if not keys:
                     skipped["no_articles"] += 1
                     continue
                 arts, paras, lets = sequences_from_keys(keys)
-                acts.append({"number": nr, "version": None, "page": f"https://rsn.ne.ch/DATA/program/books/rsne/htm/{nr}.htm",
+                acts.append({"number": nr, "version": None, "page": NE_HOST + nr + ".htm",
                              "arts": arts, "paras": paras, "lets": lets})
-            doc = {"canton": "NE", "lang": "fr", "reader": "ne-rendering", "host": "",
-                   "note": "read from benjamin-arfa/swiss-law (rsn.ne.ch did not answer); not checked against the portal",
+            doc = {"canton": "NE", "lang": "fr", "reader": "ne-html", "host": "https://rsn.ne.ch",
+                   "note": "official HTML (rsn.ne.ch); acts in force as listed in benjamin-arfa/swiss-law",
                    "acts": acts, "skipped": dict(sorted(skipped.items()))}
             (out_dir / "NE_fr.json").write_text(json.dumps(doc, ensure_ascii=False, sort_keys=True) + "\n")
             print("ne", len(acts), "acts read;", dict(skipped))

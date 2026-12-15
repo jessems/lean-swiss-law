@@ -15,6 +15,7 @@ import gzip
 import io
 import json
 import re
+import urllib.parse
 from collections import defaultdict
 from pathlib import Path
 
@@ -22,6 +23,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site/data"
 CT = ROOT / "results/cantons"
 OUT = SITE / "atlas"
+
+
+NE_PAGE = "https://rsn.ne.ch/DATA/program/books/rsne/htm/"  # the official page read by tools/official_reader.py
 
 
 def load(name):
@@ -150,9 +154,9 @@ def build():
         assert len(parsed) == c["acts_checked"]
         assert sum(map(len, parsed.values())) == t[code]["dates"]["acts"]
         direct = c["source"] in ("ge-html", "ti-html", "vd-akn")
-        scope = "subset" if direct else "unverified" if c["source"] == "ne-rendering" else "index"
+        scope = "subset" if direct else "nostatus" if c["source"] == "ne-html" else "index"
         status = {}
-        if scope != "unverified":
+        if scope != "nostatus":
             status = {r["number"]: r for r in rows(f"status/{code}.csv")}
             assert parsed.keys() <= status.keys()
             if scope == "index":
@@ -193,9 +197,8 @@ def build():
             if r.get("page"):
                 assert r["page"].startswith("https://")
                 item["url"] = r["page"]
-            if scope == "unverified":
-                primary = cross["sources"]["primary"]
-                item["url"] = f"{primary['url']}/blob/{primary['commit']}/ch/ne/fr/{n}.md"
+            if scope == "nostatus":
+                item["url"] = NE_PAGE + urllib.parse.quote(n) + ".htm"
             if r.get("title"):
                 item["title"] = r["title"]
             if n in compared:
@@ -222,11 +225,11 @@ def build():
             "matched": matched if scope == "index" else None,
             "versions": sum(map(len, parsed.values())),
             "gaps": len(gaps),
-            "official": len(official) if status else None,
+            "official": len(official) if status or scope == "nostatus" else None,
             "dates": dates,
             "compared": len(compared) or None,
             "confirmed": confirmed,
-            "refs": len(alerts[code]) if status else None,
+            "refs": len(alerts[code]) if status or scope == "nostatus" else None,
             "targets": len(targets[code]),
             "source": c["source"],
         }

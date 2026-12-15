@@ -35,6 +35,7 @@ TESTS = [
 ]
 WORDING = {"quantity", "threshold", "connector", "modality", "sentence_count"}
 MISSING, OUTSIDE, NO_INPUT = -1, -2, -3
+ALERTS = {"act_repealed", "article_repealed", "article_absent"}  # as tools/build_site_atlas.py (`alerts`)
 
 
 def load(path):
@@ -356,14 +357,25 @@ def add_textonly(collections):
     """The date check on text extracted from PDFs, and on the official HTML of a few catalogue-only
     Neuchâtel acts (results/cantons/textonly, tools/textonly_acts.py).
 
-    It fills the dates cell of the listed act, adds the language read and marks the row's text as
-    `pdfText` when nothing else had read it. Numbering and the reference checks stay as they were:
-    they did not run on this text. Acts the collection does not list are counted, not added.
+    It fills the dates cell of the listed act and, from the federal-reference check on the same text
+    (fedrefs_*), its references cell: the references to a repealed federal act or article or to an
+    absent article, as for the acts of the numbering check. It adds the language read and marks the
+    row's text as `pdfText` when nothing else had read it. Numbering and the references to the
+    canton's own acts stay as they were: they did not run on this text. Acts the collection does not
+    list are counted, not added.
     """
     base = RESULTS / "cantons/textonly"
     if not (base / "acts.csv").exists():
         return {}
     invalid = {(r["canton"], r["number"], r["lang"]): int(r["invalid"]) for r in records(base / "dates_acts.csv.gz")}
+    refs = Counter()
+    fed_run = (base / "fedrefs_summary.json").exists()
+    if fed_run:
+        fed_acts = load(base / "fedrefs_summary.json")["total"]["acts"]
+        assert fed_acts == len(invalid), (fed_acts, len(invalid))
+        for r in records(base / "fedrefs_findings.csv"):
+            if r["class"] in ALERTS:
+                refs[r["canton"], r["number"], r["lang"]] += 1
     first = {}
     for r in records(base / "dates_findings.csv"):
         first.setdefault((r["canton"], r["number"]), (r["written"], r["where"]))
@@ -380,6 +392,9 @@ def add_textonly(collections):
         found = invalid[code, number, lang]
         checks = row[7]
         checks[0] = found if checks[0] < 0 else checks[0] + found
+        if fed_run:
+            k = TESTS.index("references")
+            checks[k] = refs[code, number, lang] + max(checks[k], 0)
         row[2] = " ".join(sorted(set(row[2].split()) | {lang}))
         if row[3] != "read":
             row[3] = "pdfText" if a["source"] in ("pdf-copy", "zh-pdf", "ju-pdf", "lexwork-pdf") else "read"  # official HTML/JSON is not PDF text

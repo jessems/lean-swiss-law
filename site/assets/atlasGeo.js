@@ -16,8 +16,7 @@ const breaks = {
 export function metric(c, layer) {
   if (c.parsed == null) return null;
   if (layer === "coverage") return c.listed ? (c.matched * 100) / c.listed : null;
-  if (layer === "gaps") return c.scope === "unverified" ? null : c.official;
-  if (layer === "refs" && c.scope === "unverified") return null;
+  if (layer === "gaps") return c.official;
   if (layer === "compared") return c.compared ?? 0;
   return c[layer];
 }
@@ -109,7 +108,7 @@ export function geography({ geo, lakes, index, lang, s, layer = "parsed", select
     } else if (!mini) {
       marks.push(`<g class="at-label${leaders[id] ? " at-out" : ""}" data-ct="${id}" aria-hidden="true">
         ${leaders[id] ? `<path d="M${lx} ${ly}L${x - 11} ${y}"/>` : ""}
-        <text x="${x}" y="${y + 3.4}" class="at-tone-${level} ${level >= 3 && !leaders[id] ? "at-white" : ""}">${id}${c.scope === "unverified" ? "*" : ""}</text></g>`);
+        <text x="${x}" y="${y + 3.4}" class="at-tone-${level} ${level >= 3 && !leaders[id] ? "at-white" : ""}">${id}</text></g>`);
     }
   }
   return `<svg class="at-geo" viewBox="0 0 ${geo.width} ${geo.height}" role="${mini ? "img" : "group"}" aria-label="${s("cantonal")} · ${s(layer)}">

@@ -1,5 +1,5 @@
 {
- "act_versions": 16882,
+ "act_versions": 16884,
  "canrefs": {
   "age_days": {
    "1_5y": 425,
@@ -618,7 +618,7 @@
   "not_checkable": {
    "GE": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
    "JU": "official consolidated text is published as PDF only",
-   "NE": "the official portal (rsn.ne.ch) did not answer",
+   "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
    "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
    "TI": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
    "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
@@ -793,9 +793,9 @@
     "items": []
    },
    "NE": {
-    "acts": 793,
+    "acts": 795,
     "confirmed": 0,
-    "dates": 21952,
+    "dates": 21328,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
@@ -926,17 +926,17 @@
   "portal_same": 2,
   "precision": 100.0,
   "published_as": "findings (each checked on the official portal)",
-  "theorems_cantonal": 16882,
+  "theorems_cantonal": 16884,
   "total": {
-   "acts": 16882,
+   "acts": 16884,
    "acts_status_abrogated": 45,
    "acts_status_in_force": 16044,
-   "acts_status_unknown": 793,
-   "dates": 145376,
-   "entries": 126024,
-   "entries_body": 48467,
-   "entries_note": 12771,
-   "entries_title": 64786,
+   "acts_status_unknown": 795,
+   "dates": 144752,
+   "entries": 125867,
+   "entries_body": 44749,
+   "entries_note": 15828,
+   "entries_title": 65290,
    "invalid_body": 2
   },
   "wilson_high": 100.0,
@@ -945,11 +945,11 @@
  "fedrefs": {
   "age_days": {
    "1_5y": 306,
-   "5_10y": 350,
-   "ge_10y": 1011,
+   "5_10y": 351,
+   "ge_10y": 1015,
    "lt_1y": 100,
    "median": 4361,
-   "n": 1767,
+   "n": 1772,
    "p10": 922,
    "p25": 2169,
    "p75": 7648,
@@ -1160,14 +1160,14 @@
     "resolved": 2275
    },
    "NE": {
-    "acts": 793,
+    "acts": 795,
     "classes": {
-     "citing_status_unknown": 128,
-     "ok": 1982,
-     "unresolved": 510
+     "citing_status_unknown": 127,
+     "ok": 2176,
+     "unresolved": 667
     },
-    "references": 2620,
-    "resolved": 2110
+    "references": 2970,
+    "resolved": 2303
    },
    "NW": {
     "acts": 377,
@@ -1749,7 +1749,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 128,
+    "population": 127,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -1781,7 +1781,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 6372,
+    "population": 6529,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -1829,7 +1829,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 16471,
+    "population": 16665,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -1866,14 +1866,14 @@
   },
   "snapshot": "2026-12-10",
   "total": {
-   "acts": 16882,
+   "acts": 16884,
    "class_act_outside_corpus": 180,
    "class_act_repealed": 597,
    "class_act_status_unknown": 5,
    "class_article_absent": 224,
    "class_article_repealed": 398,
    "class_citing_not_in_force": 11,
-   "class_citing_status_unknown": 128,
+   "class_citing_status_unknown": 127,
    "class_in_preamble": 404,
    "class_in_repeal_amend_or_transition_clause": 223,
    "class_note_act_no_longer_in_sr": 6,
@@ -1882,17 +1882,17 @@
    "class_note_act_status_unknown": 76,
    "class_note_in_repeal_amend_or_transition_clause": 18,
    "class_note_recent_lt_1y": 11,
-   "class_ok": 55200,
+   "class_ok": 55394,
    "class_recent_lt_1y": 74,
-   "class_unresolved": 15720,
-   "refs_act": 27173,
-   "refs_article": 46636
+   "class_unresolved": 15877,
+   "refs_act": 27181,
+   "refs_article": 46978
   }
  },
  "lean": {
   "canrefs": 25337,
-  "dates": 22234,
-  "fedrefs": 33764
+  "dates": 22236,
+  "fedrefs": 33768
  },
  "status": {
   "AG": {
@@ -2043,7 +2043,7 @@
    "table_acts": 1019
   },
   "NE": {
-   "reason": "the official portal (rsn.ne.ch) did not answer",
+   "reason": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
    "source": "none"
   },
   "NW": {

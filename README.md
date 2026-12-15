@@ -196,7 +196,7 @@ Three language models (Claude Sonnet 5.5, Gemini 4 Carbon, Grok 4.7 Fast) voted 
 
 ### Numbering consistency (all cantons, one language at a time)
 
-A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **16,882** act versions in **23** cantons were checked. Where the third-party rendering has no structured text, the act is read directly from the canton's official portal: one reader per publication system (`tools/official_reader.py`), with GET requests only, robots.txt respected (including Geneva's 5-second crawl delay), at most 1 request per second per host, and every response cached. **3** cantons cannot be checked. Zurich and Jura publish their consolidated texts only as PDF. Schwyz's website asks AI crawlers not to fetch it, so it was not crawled. Neuchâtel was read from the rendering because rsn.ne.ch did not answer; the portal answers now, and the 231 distinct findings of the rendering were checked against the official pages of all 793 acts (`tools/ne_portal.py`, every finding, not a sample): 90 show the same jump in the official text and 141 do not (39.0 %, 95 % interval 32.9–45.4 %). The rendering drops grouped repealed articles ("Art. 17 à Art. 18"), articles printed without a period ("Art 40") and an article set in a table (constitution, Art. 3), and reads articles quoted in amending provisions as its own. The official text has 18 jumps the rendering misses. The Neuchâtel theorems still state the rendering's sequences.
+A second check works for every canton, including those with one official language: each act is compared with itself. Do its article numbers, paragraph numbers and list letters run without gaps? For each act version the kernel proves the exact list of jumps in these sequences (`ChLaw/Consistency/Basic.lean`: `jumps`, `check`, `jumps_spec`). **16,884** act versions in **23** cantons were checked. Where the third-party rendering has no structured text, the act is read directly from the canton's official portal: one reader per publication system (`tools/official_reader.py`), with GET requests only, robots.txt respected (including Geneva's 5-second crawl delay), at most 1 request per second per host, and every response cached. **3** cantons cannot be checked. Zurich and Jura publish their consolidated texts only as PDF. Schwyz's website asks AI crawlers not to fetch it, so it was not crawled. Neuchâtel is read from the official pages of rsn.ne.ch (`ne-html`); the list of its acts comes from the rendering, because the portal publishes no status index. Neuchâtel was first read from the rendering, when rsn.ne.ch did not answer. Comparing the two readings of all 795 acts (`tools/ne_portal.py`, every finding, not a sample), 45 of the rendering's 231 distinct findings show the same jump in the official text and 186 do not (19.5 %, 95 % interval 14.9–25.1 %). The rendering drops grouped repealed articles ("Art. 17 à Art. 18"), articles printed without a period ("Art 40") and an article set in a table (constitution, Art. 3), and reads articles quoted in amending provisions as its own. The official text has 16 jumps the rendering misses. The Neuchâtel theorems state the official sequences.
 
 | Canton | Read from | Acts checked | Acts with an article-numbering gap |
 |---|---|---:|---:|
@@ -212,7 +212,7 @@ A second check works for every canton, including those with one official languag
 | GR | benjamin-arfa/swiss-law rendering (portal-checked sample) | 361 | 0 |
 | JU | not checkable: official consolidated text is published as PDF only | – | – |
 | LU | benjamin-arfa/swiss-law rendering (portal-checked sample) | 583 | 0 |
-| NE | benjamin-arfa/swiss-law only (portal unreachable): unverified | 793 | 56 |
+| NE | official portal (rsn.ne.ch) | 795 | 14 |
 | NW | official portal (LexWork) | 377 | 0 |
 | OW | official portal (LexWork) | 390 | 1 |
 | SG | benjamin-arfa/swiss-law rendering (portal-checked sample) | 719 | 3 |
@@ -238,7 +238,7 @@ The precision below is for the cantons read from the rendering; "same in the off
 
 ### Text checks: impossible dates and references (one language at a time)
 
-Three more checks read the text of the same 16,882 act versions as the numbering check, from the same sources and caches. Each finding is a fact about the text as rendered by the named source; only a finding confirmed on the canton's official portal (or read from it) is called a fact about the official text. Precision of the reference checks was judged by AI language models (carbon (gemini-4-carbon), grok (grok-4.7), sonnet (claude-sonnet-5-5)), not by lawyers.
+Three more checks read the text of the same 16,884 act versions as the numbering check, from the same sources and caches. Each finding is a fact about the text as rendered by the named source; only a finding confirmed on the canton's official portal (or read from it) is called a fact about the official text. Precision of the reference checks was judged by AI language models (carbon (gemini-4-carbon), grok (grok-4.7), sonnet (claude-sonnet-5-5)), not by lawyers.
 
 **Official status of the citing acts.** benjamin-arfa/swiss-law marks repealed acts only partly (`is_active`, rarely with a date). The official status (in force, or repealed with its date) was read for 22 cantons: for 19 cantons from the LexWork portal's own index of acts with repealed acts shown (one request per canton) and the record of each repealed act (its repeal date); for Geneva, Vaud and Ticino from the official page or index already read (status of acts in force only, no dates). Of 16,498 acts present in both, the rendering lists 46 as in force that the official source lists as repealed, and 179 as repealed that it lists as in force. 45 of the checked act versions are not in force according to the official source (or were not found in its index); findings in them are kept in a class of their own and never counted with the others.
 
@@ -256,7 +256,7 @@ Three more checks read the text of the same 16,882 act versions as the numbering
 | GR | LexWork portal index and records | 669 | 419 | 172 | 78 | 0 | 8 | 0 |
 | JU | not read: official consolidated text is published as PDF only | – | – | – | – | – | – | – |
 | LU | LexWork portal index and records | 1,019 | 630 | 177 | 212 | 0 | 9 | 0 |
-| NE | not read: the official portal (rsn.ne.ch) did not answer | – | – | – | – | – | – | – |
+| NE | not read: the official portal (rsn.ne.ch) publishes no index of its acts with their status | – | – | – | – | – | – | – |
 | NW | LexWork portal index and records | 730 | 401 | 36 | 293 | 0 | 1 | 0 |
 | OW | LexWork portal index and records | 873 | 517 | 83 | 273 | 0 | 5 | 0 |
 | SG | LexWork portal index and records | 1,406 | 731 | 347 | 328 | 0 | 2 | 0 |
@@ -271,7 +271,7 @@ Three more checks read the text of the same 16,882 act versions as the numbering
 | ZG | LexWork portal index and records | 915 | 690 | 142 | 83 | 0 | 2 | 0 |
 | ZH | not read: official consolidated text is published as PDF only | – | – | – | – | – | – | – |
 
-**Check 1: impossible calendar dates.** Every date written with a month name ("31. Juni 2004", "1er mars", "29 febbraio 1900") is read as day, month and year; the kernel decides whether it exists (`ChLaw/Dates/Basic.lean`: `validDate`, Gregorian leap years, specified for all inputs by `validDate_iff`; `invalid_spec`), and for each act version a theorem states the exact list of impossible dates (22,234 theorems, federal acts included). Dates in footnotes and editorial notes, and dates inside the cited title of another act, are separate classes. 145,376 dates were read in the cantonal acts; **2** do not exist, and 2 of 2 are the same in the official text (100.0 %, 95 % interval 34.2–100.0 %; published as findings (each checked on the official portal)). The same check on the federal corpus (1,784 acts in three languages, 436,584 dates) finds 3 impossible dates, reported separately and never added to a cantonal number. Acts with no structured text are read from the text extracted from their PDFs (text-only layer: Jura, Schwyz, most of Zurich and PDF-only acts in 21 cantons; Schwyz from the LexFind copy, as the canton's website asks AI crawlers not to fetch it): 3,148 acts, 42,399 dates, **0** impossible (3,148 theorems, `ChLaw/Dates/C/T_*.lean`), kept apart from the numbers above. Only the date check runs on this text.
+**Check 1: impossible calendar dates.** Every date written with a month name ("31. Juni 2004", "1er mars", "29 febbraio 1900") is read as day, month and year; the kernel decides whether it exists (`ChLaw/Dates/Basic.lean`: `validDate`, Gregorian leap years, specified for all inputs by `validDate_iff`; `invalid_spec`), and for each act version a theorem states the exact list of impossible dates (22,236 theorems, federal acts included). Dates in footnotes and editorial notes, and dates inside the cited title of another act, are separate classes. 144,752 dates were read in the cantonal acts; **2** do not exist, and 2 of 2 are the same in the official text (100.0 %, 95 % interval 34.2–100.0 %; published as findings (each checked on the official portal)). The same check on the federal corpus (1,784 acts in three languages, 436,584 dates) finds 3 impossible dates, reported separately and never added to a cantonal number. Acts with no structured text are read from the text extracted from their PDFs (text-only layer: Jura, Schwyz, most of Zurich and PDF-only acts in 21 cantons; Schwyz from the LexFind copy, as the canton's website asks AI crawlers not to fetch it): 3,146 acts, 42,358 dates, **0** impossible (3,146 theorems, `ChLaw/Dates/C/T_*.lean`), kept apart from the numbers above. The date check and Check 2 run on this text; the numbering check and Check 3 need a structured text.
 
 - **BS 561.121**, § 10 (de, body): "31. Juni" — same in the official text (portal checked).
 - **GL IV G/5/10**, Art. 9 (de, body): "31. September" — same in the official text (portal checked).
@@ -292,7 +292,7 @@ Three more checks read the text of the same 16,882 act versions as the numbering
 | GL | 470 | 1,627 | 1 | 1 |
 | GR | 722 | 3,152 | 0 | 0 |
 | LU | 583 | 5,114 | 0 | 0 |
-| NE | 793 | 21,952 | 0 | 0 |
+| NE | 795 | 21,328 | 0 | 0 |
 | NW | 377 | 2,033 | 0 | 0 |
 | OW | 390 | 5,290 | 0 | 0 |
 | SG | 719 | 7,358 | 0 | 0 |
@@ -305,7 +305,7 @@ Three more checks read the text of the same 16,882 act versions as the numbering
 | VS | 1,344 | 8,241 | 0 | 0 |
 | ZG | 628 | 4,130 | 0 | 0 |
 
-**Check 2: references to federal acts.** Citations such as "Art. 682 Abs. 3 ZGB", "art. 41 al. 1 let. a LAVS", "Bundesgesetz vom 20. Dezember 1946 über die AHV" or "SR 832.10" are found with the federal Tier B grammar and resolved against the whole Fedlex index, repealed acts included (titles, short titles and repeal dates from Fedlex). A name, abbreviation or SR number shared by several federal acts is decided by a date written after it, else by the act in force; one that is also the abbreviation, name or collection number of an act of the citing canton is left unresolved. For each act version the kernel proves the exact list of references whose target act is not in force or outside the corpus, or whose cited provision is absent or a repealed stub in the current federal text (`ChLaw/Refs/Basic.lean`: `refStatus`, `refReport`; `refStatus_eq_spec` for all inputs; the federal index and trees are those of the federal layer). 73,809 references were found, 58,089 resolved (55,200 to a provision or act in force) and 15,720 left unresolved. Age of breakage (snapshot 2026-12-10): 1,767 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 4,361 days (10th–90th percentile 922–9,840 days); under 1 year 100, 1–5 years 306, 5–10 years 350, 10 years or more 1,011.
+**Check 2: references to federal acts.** Citations such as "Art. 682 Abs. 3 ZGB", "art. 41 al. 1 let. a LAVS", "Bundesgesetz vom 20. Dezember 1946 über die AHV" or "SR 832.10" are found with the federal Tier B grammar and resolved against the whole Fedlex index, repealed acts included (titles, short titles and repeal dates from Fedlex). A name, abbreviation or SR number shared by several federal acts is decided by a date written after it, else by the act in force; one that is also the abbreviation, name or collection number of an act of the citing canton is left unresolved. For each act version the kernel proves the exact list of references whose target act is not in force or outside the corpus, or whose cited provision is absent or a repealed stub in the current federal text (`ChLaw/Refs/Basic.lean`: `refStatus`, `refReport`; `refStatus_eq_spec` for all inputs; the federal index and trees are those of the federal layer). 74,159 references were found, 58,282 resolved (55,394 to a provision or act in force) and 15,877 left unresolved. Age of breakage (snapshot 2026-12-10): 1,772 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 4,361 days (10th–90th percentile 922–9,840 days); under 1 year 100, 1–5 years 306, 5–10 years 351, 10 years or more 1,015. On the text-only layer (kept apart, not judged by the council): 10,464 references, 7,519 to a provision or act in force, 2,451 unresolved, **50** to a repealed federal act or article or an absent article in an act in force (6,292 theorems, `ChLaw/Refs/C/T_*.lean`).
 
 | Canton | Act versions | References | Resolved | Unresolved | Target in force | act no longer in force (Fedlex) | act no longer published in the SR (Fedlex) | provision is a repealed stub | provision absent from the current text | act in force, outside the corpus (treaty, no SR number, no XML) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -320,7 +320,7 @@ Three more checks read the text of the same 16,882 act versions as the numbering
 | GL | 470 | 1,825 | 1,381 | 444 | 1,325 | 16 | 0 | 19 | 2 | 2 | 1 | 16 |
 | GR | 722 | 2,920 | 2,043 | 877 | 1,940 | 4 | 0 | 4 | 12 | 1 | 2 | 80 |
 | LU | 583 | 2,629 | 2,275 | 354 | 2,196 | 13 | 0 | 15 | 10 | 1 | 2 | 38 |
-| NE | 793 | 2,620 | 2,110 | 510 | 1,982 | 0 | 0 | 0 | 0 | 0 | 0 | 128 |
+| NE | 795 | 2,970 | 2,303 | 667 | 2,176 | 0 | 0 | 0 | 0 | 0 | 0 | 127 |
 | NW | 377 | 3,312 | 2,883 | 429 | 2,755 | 17 | 0 | 17 | 8 | 9 | 3 | 74 |
 | OW | 390 | 2,605 | 2,193 | 412 | 2,086 | 27 | 0 | 22 | 4 | 8 | 3 | 43 |
 | SG | 719 | 3,926 | 2,918 | 1,008 | 2,781 | 18 | 0 | 14 | 0 | 1 | 0 | 104 |
@@ -358,7 +358,7 @@ Three more checks read the text of the same 16,882 act versions as the numbering
 | kept apart: in the act's ingress (the law it was enacted under) | fr | 144 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in the act's ingress (the law it was enacted under) | it | 2 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: citing act officially not in force | de | 11 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
-| kept apart: citing act's official status unknown | fr | 128 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: citing act's official status unknown | fr | 127 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 
 **Check 3: references to acts of the same canton.** References by collection number ("BSG 661.11", "SG 371.100", "SRL Nr. 2"), by dated title ("Gesetz vom 18. Mai 2011 über ...", resolved by the enactment date and the words of the title) and by abbreviation after an article ("§ 5 EG ZGB") are resolved against the canton's official index; the kernel checks each against that index with the federal link-status function (`linkStatus`, `linkReport`; per canton an index module with `indexOk` proved). 19 cantons were checked; 7 are not checkable (see the table). 72,231 references were found, 55,764 resolved (51,477 to an act in force) and 16,467 left unresolved. Age of breakage: 2,372 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,527 days (10th–90th percentile 1,074–6,552 days); under 1 year 124, 1–5 years 425, 5–10 years 661, 10 years or more 1,162.
 
@@ -385,7 +385,7 @@ Three more checks read the text of the same 16,882 act versions as the numbering
 | ZG | 628 | 2,755 | 2,289 | 466 | 2,191 | 5 | 0 | 0 | 93 |
 | GE | not checkable: the official source gives the status of acts in force only (no list of repealed acts, no repeal dates) | – | – | – | – | – | – | – | – |
 | JU | not checkable: official consolidated text is published as PDF only | – | – | – | – | – | – | – | – |
-| NE | not checkable: the official portal (rsn.ne.ch) did not answer | – | – | – | – | – | – | – | – |
+| NE | not checkable: the official portal (rsn.ne.ch) publishes no index of its acts with their status | – | – | – | – | – | – | – | – |
 | SZ | not checkable: the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled | – | – | – | – | – | – | – | – |
 | TI | not checkable: the official source gives the status of acts in force only (no list of repealed acts, no repeal dates) | – | – | – | – | – | – | – | – |
 | VD | not checkable: the official source gives the status of acts in force only (no list of repealed acts, no repeal dates) | – | – | – | – | – | – | – | – |

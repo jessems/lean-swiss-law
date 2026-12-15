@@ -75,8 +75,8 @@
    "article_gap": 6,
    "article_order": 3,
    "articles": 21817,
-   "label_gap": 21,
-   "paragraph_gap": 91,
+   "label_gap": 31,
+   "paragraph_gap": 81,
    "skipped_no_articles": 29,
    "skipped_not_fetched": 5
   },
@@ -112,16 +112,15 @@
    "pdf_derived_skipped": 38
   },
   "NE/fr": {
-   "acts": 793,
-   "acts_with_findings": 134,
-   "article_gap": 81,
-   "article_order": 31,
-   "articles": 18908,
-   "label_gap": 38,
-   "label_order": 15,
-   "paragraph_gap": 56,
-   "paragraph_order": 15,
-   "skipped_no_articles": 17
+   "acts": 795,
+   "acts_with_findings": 55,
+   "article_gap": 14,
+   "article_order": 12,
+   "articles": 18697,
+   "label_gap": 11,
+   "label_order": 1,
+   "paragraph_gap": 23,
+   "skipped_no_articles": 15
   },
   "NW/de": {
    "acts": 377,
@@ -181,10 +180,9 @@
    "article_gap": 9,
    "article_order": 14,
    "articles": 15818,
-   "label_gap": 8,
-   "label_order": 15,
-   "paragraph_gap": 39,
-   "paragraph_order": 11,
+   "label_gap": 14,
+   "label_order": 26,
+   "paragraph_gap": 33,
    "skipped_no_articles": 12
   },
   "UR/de": {
@@ -253,7 +251,7 @@
   "GR/de": "arfa",
   "GR/it": "arfa",
   "LU/de": "arfa",
-  "NE/fr": "ne-rendering",
+  "NE/fr": "ne-html",
   "NW/de": "lexwork",
   "OW/de": "lexwork",
   "SG/de": "arfa",
@@ -267,6 +265,6 @@
   "VS/fr": "arfa",
   "ZG/de": "arfa"
  },
- "theorems": 16882,
- "total_findings": 785
+ "theorems": 16884,
+ "total_findings": 610
 }

@@ -177,7 +177,7 @@
  },
  "not_readable": {
   "JU": "official consolidated text is published as PDF only",
-  "NE": "the official portal (rsn.ne.ch) did not answer",
+  "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
   "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
   "ZH": "official consolidated text is published as PDF only"
  },

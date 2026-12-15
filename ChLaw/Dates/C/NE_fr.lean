@@ -38,6 +38,7 @@ theorem x_150_20_ok : invalid D.NE_fr.x_150_20 = [] := by decide +kernel
 theorem x_150_22_ok : invalid D.NE_fr.x_150_22 = [] := by decide +kernel
 theorem x_150_30_ok : invalid D.NE_fr.x_150_30 = [] := by decide +kernel
 theorem x_150_32_ok : invalid D.NE_fr.x_150_32 = [] := by decide +kernel
+theorem x_150_33_ok : invalid D.NE_fr.x_150_33 = [] := by decide +kernel
 theorem x_150_40_ok : invalid D.NE_fr.x_150_40 = [] := by decide +kernel
 theorem x_150_401_ok : invalid D.NE_fr.x_150_401 = [] := by decide +kernel
 theorem x_150_401_2_ok : invalid D.NE_fr.x_150_401_2 = [] := by decide +kernel
@@ -737,6 +738,7 @@ theorem x_916_120_0_ok : invalid D.NE_fr.x_916_120_0 = [] := by decide +kernel
 theorem x_916_120_6_ok : invalid D.NE_fr.x_916_120_6 = [] := by decide +kernel
 theorem x_916_120_7_ok : invalid D.NE_fr.x_916_120_7 = [] := by decide +kernel
 theorem x_916_120_8_ok : invalid D.NE_fr.x_916_120_8 = [] := by decide +kernel
+theorem x_916_120_9_ok : invalid D.NE_fr.x_916_120_9 = [] := by decide +kernel
 theorem x_916_201_ok : invalid D.NE_fr.x_916_201 = [] := by decide +kernel
 theorem x_916_310_0_ok : invalid D.NE_fr.x_916_310_0 = [] := by decide +kernel
 theorem x_916_322_1_ok : invalid D.NE_fr.x_916_322_1 = [] := by decide +kernel

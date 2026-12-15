@@ -6,7 +6,7 @@
 
 Only cantons whose official status source is readable with repealed acts and dates (the LexWork
 portals, tools/cantonal_status.py) are checked. Geneva, Vaud and Ticino give the status of acts in
-force only (no list of repealed acts, no dates), Neuchâtel's portal did not answer, and Zurich, Jura
+force only (no list of repealed acts, no dates), Neuchâtel's portal publishes no status index, and Zurich, Jura
 and Schwyz are not read at all: these are listed as not checkable.
 
 What is a reference (decided here, not by the kernel):
@@ -60,7 +60,7 @@ NOT_CHECKABLE = {
     "GE": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
     "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
     "TI": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
-    "NE": "the official portal (rsn.ne.ch) did not answer",
+    "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
     "ZH": "official consolidated text is published as PDF only",
     "JU": "official consolidated text is published as PDF only",
     "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}

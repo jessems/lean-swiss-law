@@ -255,9 +255,18 @@ PDF only is read from that PDF). GET only, at most 1 request per second, Geneva 
     python3 -I tools/missing_official.py fetch   # -> results/cantons/textonly/missing_official.csv
     python3 -I tools/textonly_acts.py && python3 -I tools/cantonal_dates.py textonly
 
-Neuchâtel numbering findings checked on the official portal (rsn.ne.ch answers again; robots.txt
-allows /DATA/). GET only, 1 request per second, every page cached:
+Neuchâtel read from the official portal (rsn.ne.ch answers again; robots.txt allows /DATA/). GET only,
+1 request per second, every page cached. The numbering, dates and federal references of NE are redone
+alone and merged into the other cantons' results; `ne_portal.py` records how far the earlier rendering
+reading agrees with the official one:
 
     python3 -I tools/official_reader.py fetch --canton ne    # .cache/official/raw/ne/fr/<number>.htm
+    python3 -I tools/official_reader.py read --canton ne     # .cache/official/sequences/NE_fr.json
+    python3 -I tools/consistency_build.py
+    python3 -I tools/cantonal_dates.py only NE_fr
+    python3 -I tools/cantonal_fedrefs.py only NE_fr
     python3 -I tools/ne_portal.py                            # results/cantons/consistency/ne_portal.json
     python3 -I tools/build_site_consistency.py && python3 -I tools/build_site_atlas.py
+
+Without the other cantons' raw official pages, `python3 -I tools/sequences_from_lean.py` rebuilds
+.cache/official/sequences/ from the committed ChLaw/Consistency/D modules (byte-identical rebuild).

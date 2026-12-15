@@ -30,9 +30,9 @@ theorem x_132_0_ok : refReport Index.ix D.NE_fr.x_132_0 = ([], 5) := by decide +
 theorem x_132_01_keys : fkeysOk D.NE_fr.x_132_01 = true := by decide +kernel
 theorem x_132_01_ok : refReport Index.ix D.NE_fr.x_132_01 = ([], 3) := by decide +kernel
 theorem x_132_02_keys : fkeysOk D.NE_fr.x_132_02 = true := by decide +kernel
-theorem x_132_02_ok : refReport Index.ix D.NE_fr.x_132_02 = ([(1, "Art. 4", "eli/cc/49/279_279_293", ""), (1, "Art. 9", "eli/cc/49/279_279_293", ""), (1, "Art. 11", "eli/cc/49/279_279_293", ""), (1, "Art. 16", "eli/cc/49/279_279_293", "")], 2) := by decide +kernel
+theorem x_132_02_ok : refReport Index.ix D.NE_fr.x_132_02 = ([(1, "Art. 4", "eli/cc/49/279_279_293", ""), (1, "Art. 7", "eli/cc/49/279_279_293", ""), (1, "Art. 8", "eli/cc/49/279_279_293", ""), (1, "Art. 10", "eli/cc/49/279_279_293", ""), (1, "Art. 11", "eli/cc/49/279_279_293", ""), (1, "Art. 13", "eli/cc/49/279_279_293", ""), (1, "Art. 14", "eli/cc/49/279_279_293", ""), (1, "Art. 19", "eli/cc/49/279_279_293", "")], 2) := by decide +kernel
 theorem x_132_020_keys : fkeysOk D.NE_fr.x_132_020 = true := by decide +kernel
-theorem x_132_020_ok : refReport Index.ix D.NE_fr.x_132_020 = ([(1, "", "eli/cc/49/279_279_293", ""), (1, "", "eli/cc/1980/1718_1718_1718", ""), (1, "", "eli/cc/1994/1634_1634_1634", ""), (1, "Art. 3", "eli/cc/49/279_279_293", ""), (1, "Art. 39", "eli/cc/49/279_279_293", "")], 0) := by decide +kernel
+theorem x_132_020_ok : refReport Index.ix D.NE_fr.x_132_020 = ([(1, "", "eli/cc/49/279_279_293", ""), (1, "", "eli/cc/1980/1718_1718_1718", ""), (1, "", "eli/cc/1994/1634_1634_1634", ""), (1, "Art. 3", "eli/cc/49/279_279_293", ""), (1, "Art. 43", "eli/cc/49/279_279_293", "")], 0) := by decide +kernel
 theorem x_132_021_keys : fkeysOk D.NE_fr.x_132_021 = true := by decide +kernel
 theorem x_132_021_ok : refReport Index.ix D.NE_fr.x_132_021 = ([], 2) := by decide +kernel
 theorem x_132_025_keys : fkeysOk D.NE_fr.x_132_025 = true := by decide +kernel
@@ -48,15 +48,15 @@ theorem x_132_041_ok : refReport Index.ix D.NE_fr.x_132_041 = ([], 0) := by deci
 theorem x_132_07_keys : fkeysOk D.NE_fr.x_132_07 = true := by decide +kernel
 theorem x_132_07_ok : refReport Index.ix D.NE_fr.x_132_07 = ([], 3) := by decide +kernel
 theorem x_132_09_keys : fkeysOk D.NE_fr.x_132_09 = true := by decide +kernel
-theorem x_132_09_ok : refReport Index.ix D.NE_fr.x_132_09 = ([(4, "Art. 2", "eli/cc/1995/1328_1328_1328", "art_13"), (4, "Art. 40", "eli/cc/1995/1328_1328_1328", "art_13")], 8) := by decide +kernel
+theorem x_132_09_ok : refReport Index.ix D.NE_fr.x_132_09 = ([(4, "Art. 5", "eli/cc/1995/1328_1328_1328", "art_13")], 9) := by decide +kernel
 theorem x_132_092_keys : fkeysOk D.NE_fr.x_132_092 = true := by decide +kernel
-theorem x_132_092_ok : refReport Index.ix D.NE_fr.x_132_092 = ([(4, "", "eli/cc/1995/1328_1328_1328", "art_13")], 5) := by decide +kernel
+theorem x_132_092_ok : refReport Index.ix D.NE_fr.x_132_092 = ([], 4) := by decide +kernel
 theorem x_133_2_keys : fkeysOk D.NE_fr.x_133_2 = true := by decide +kernel
 theorem x_133_2_ok : refReport Index.ix D.NE_fr.x_133_2 = ([], 4) := by decide +kernel
 theorem x_141_keys : fkeysOk D.NE_fr.x_141 = true := by decide +kernel
 theorem x_141_ok : refReport Index.ix D.NE_fr.x_141 = ([], 3) := by decide +kernel
 theorem x_141_01_keys : fkeysOk D.NE_fr.x_141_01 = true := by decide +kernel
-theorem x_141_01_ok : refReport Index.ix D.NE_fr.x_141_01 = ([], 0) := by decide +kernel
+theorem x_141_01_ok : refReport Index.ix D.NE_fr.x_141_01 = ([(2, "notes", "eli/cc/2022/336", "")], 0) := by decide +kernel
 theorem x_141_02_keys : fkeysOk D.NE_fr.x_141_02 = true := by decide +kernel
 theorem x_141_02_ok : refReport Index.ix D.NE_fr.x_141_02 = ([], 2) := by decide +kernel
 theorem x_141_03_keys : fkeysOk D.NE_fr.x_141_03 = true := by decide +kernel
@@ -71,10 +71,12 @@ theorem x_150_30_keys : fkeysOk D.NE_fr.x_150_30 = true := by decide +kernel
 theorem x_150_30_ok : refReport Index.ix D.NE_fr.x_150_30 = ([], 0) := by decide +kernel
 theorem x_150_32_keys : fkeysOk D.NE_fr.x_150_32 = true := by decide +kernel
 theorem x_150_32_ok : refReport Index.ix D.NE_fr.x_150_32 = ([], 0) := by decide +kernel
+theorem x_150_33_keys : fkeysOk D.NE_fr.x_150_33 = true := by decide +kernel
+theorem x_150_33_ok : refReport Index.ix D.NE_fr.x_150_33 = ([], 0) := by decide +kernel
 theorem x_150_40_keys : fkeysOk D.NE_fr.x_150_40 = true := by decide +kernel
 theorem x_150_40_ok : refReport Index.ix D.NE_fr.x_150_40 = ([], 0) := by decide +kernel
 theorem x_150_401_keys : fkeysOk D.NE_fr.x_150_401 = true := by decide +kernel
-theorem x_150_401_ok : refReport Index.ix D.NE_fr.x_150_401 = ([(2, "Art. 26", "eli/cc/1973/348_347_349", "")], 0) := by decide +kernel
+theorem x_150_401_ok : refReport Index.ix D.NE_fr.x_150_401 = ([(2, "notes", "eli/cc/1973/348_347_349", "")], 0) := by decide +kernel
 theorem x_150_401_2_keys : fkeysOk D.NE_fr.x_150_401_2 = true := by decide +kernel
 theorem x_150_401_2_ok : refReport Index.ix D.NE_fr.x_150_401_2 = ([], 0) := by decide +kernel
 theorem x_150_5_keys : fkeysOk D.NE_fr.x_150_5 = true := by decide +kernel
@@ -88,7 +90,7 @@ theorem x_150_6_ok : refReport Index.ix D.NE_fr.x_150_6 = ([], 1) := by decide +
 theorem x_150_60_keys : fkeysOk D.NE_fr.x_150_60 = true := by decide +kernel
 theorem x_150_60_ok : refReport Index.ix D.NE_fr.x_150_60 = ([], 0) := by decide +kernel
 theorem x_151_10_keys : fkeysOk D.NE_fr.x_151_10 = true := by decide +kernel
-theorem x_151_10_ok : refReport Index.ix D.NE_fr.x_151_10 = ([], 1) := by decide +kernel
+theorem x_151_10_ok : refReport Index.ix D.NE_fr.x_151_10 = ([], 5) := by decide +kernel
 theorem x_151_104_keys : fkeysOk D.NE_fr.x_151_104 = true := by decide +kernel
 theorem x_151_104_ok : refReport Index.ix D.NE_fr.x_151_104 = ([], 0) := by decide +kernel
 theorem x_151_105_keys : fkeysOk D.NE_fr.x_151_105 = true := by decide +kernel
@@ -152,17 +154,17 @@ theorem x_152_112_ok : refReport Index.ix D.NE_fr.x_152_112 = ([], 0) := by deci
 theorem x_152_113_keys : fkeysOk D.NE_fr.x_152_113 = true := by decide +kernel
 theorem x_152_113_ok : refReport Index.ix D.NE_fr.x_152_113 = ([], 0) := by decide +kernel
 theorem x_152_130_keys : fkeysOk D.NE_fr.x_152_130 = true := by decide +kernel
-theorem x_152_130_ok : refReport Index.ix D.NE_fr.x_152_130 = ([], 3) := by decide +kernel
+theorem x_152_130_ok : refReport Index.ix D.NE_fr.x_152_130 = ([], 11) := by decide +kernel
 theorem x_152_150_keys : fkeysOk D.NE_fr.x_152_150 = true := by decide +kernel
 theorem x_152_150_ok : refReport Index.ix D.NE_fr.x_152_150 = ([], 0) := by decide +kernel
 theorem x_152_150_10_keys : fkeysOk D.NE_fr.x_152_150_10 = true := by decide +kernel
 theorem x_152_150_10_ok : refReport Index.ix D.NE_fr.x_152_150_10 = ([], 0) := by decide +kernel
 theorem x_152_150_20_keys : fkeysOk D.NE_fr.x_152_150_20 = true := by decide +kernel
-theorem x_152_150_20_ok : refReport Index.ix D.NE_fr.x_152_150_20 = ([], 4) := by decide +kernel
+theorem x_152_150_20_ok : refReport Index.ix D.NE_fr.x_152_150_20 = ([], 0) := by decide +kernel
 theorem x_152_323_0_keys : fkeysOk D.NE_fr.x_152_323_0 = true := by decide +kernel
 theorem x_152_323_0_ok : refReport Index.ix D.NE_fr.x_152_323_0 = ([], 0) := by decide +kernel
 theorem x_152_510_keys : fkeysOk D.NE_fr.x_152_510 = true := by decide +kernel
-theorem x_152_510_ok : refReport Index.ix D.NE_fr.x_152_510 = ([], 8) := by decide +kernel
+theorem x_152_510_ok : refReport Index.ix D.NE_fr.x_152_510 = ([], 10) := by decide +kernel
 theorem x_152_511_keys : fkeysOk D.NE_fr.x_152_511 = true := by decide +kernel
 theorem x_152_511_ok : refReport Index.ix D.NE_fr.x_152_511 = ([], 5) := by decide +kernel
 theorem x_152_511_10_keys : fkeysOk D.NE_fr.x_152_511_10 = true := by decide +kernel
@@ -196,7 +198,7 @@ theorem x_152_512_ok : refReport Index.ix D.NE_fr.x_152_512 = ([], 0) := by deci
 theorem x_152_512_05_keys : fkeysOk D.NE_fr.x_152_512_05 = true := by decide +kernel
 theorem x_152_512_05_ok : refReport Index.ix D.NE_fr.x_152_512_05 = ([], 2) := by decide +kernel
 theorem x_152_513_keys : fkeysOk D.NE_fr.x_152_513 = true := by decide +kernel
-theorem x_152_513_ok : refReport Index.ix D.NE_fr.x_152_513 = ([], 4) := by decide +kernel
+theorem x_152_513_ok : refReport Index.ix D.NE_fr.x_152_513 = ([(1, "notes", "eli/cc/2014/0501_cc", "")], 4) := by decide +kernel
 theorem x_152_513_1_keys : fkeysOk D.NE_fr.x_152_513_1 = true := by decide +kernel
 theorem x_152_513_1_ok : refReport Index.ix D.NE_fr.x_152_513_1 = ([], 0) := by decide +kernel
 theorem x_152_550_keys : fkeysOk D.NE_fr.x_152_550 = true := by decide +kernel
@@ -212,9 +214,9 @@ theorem x_161_12_ok : refReport Index.ix D.NE_fr.x_161_12 = ([], 0) := by decide
 theorem x_161_13_keys : fkeysOk D.NE_fr.x_161_13 = true := by decide +kernel
 theorem x_161_13_ok : refReport Index.ix D.NE_fr.x_161_13 = ([], 0) := by decide +kernel
 theorem x_161_2_keys : fkeysOk D.NE_fr.x_161_2 = true := by decide +kernel
-theorem x_161_2_ok : refReport Index.ix D.NE_fr.x_161_2 = ([], 13) := by decide +kernel
+theorem x_161_2_ok : refReport Index.ix D.NE_fr.x_161_2 = ([], 18) := by decide +kernel
 theorem x_161_30_keys : fkeysOk D.NE_fr.x_161_30 = true := by decide +kernel
-theorem x_161_30_ok : refReport Index.ix D.NE_fr.x_161_30 = ([(1, "Art. 33", "eli/cc/2014/0501_cc", "")], 6) := by decide +kernel
+theorem x_161_30_ok : refReport Index.ix D.NE_fr.x_161_30 = ([(1, "notes", "eli/cc/2014/0501_cc", "")], 7) := by decide +kernel
 theorem x_162_104_keys : fkeysOk D.NE_fr.x_162_104 = true := by decide +kernel
 theorem x_162_104_ok : refReport Index.ix D.NE_fr.x_162_104 = ([], 3) := by decide +kernel
 theorem x_162_105_keys : fkeysOk D.NE_fr.x_162_105 = true := by decide +kernel
@@ -224,9 +226,9 @@ theorem x_162_7_ok : refReport Index.ix D.NE_fr.x_162_7 = ([], 2) := by decide +
 theorem x_162_70_keys : fkeysOk D.NE_fr.x_162_70 = true := by decide +kernel
 theorem x_162_70_ok : refReport Index.ix D.NE_fr.x_162_70 = ([], 0) := by decide +kernel
 theorem x_164_1_keys : fkeysOk D.NE_fr.x_164_1 = true := by decide +kernel
-theorem x_164_1_ok : refReport Index.ix D.NE_fr.x_164_1 = ([], 6) := by decide +kernel
+theorem x_164_1_ok : refReport Index.ix D.NE_fr.x_164_1 = ([], 17) := by decide +kernel
 theorem x_165_10_keys : fkeysOk D.NE_fr.x_165_10 = true := by decide +kernel
-theorem x_165_10_ok : refReport Index.ix D.NE_fr.x_165_10 = ([], 12) := by decide +kernel
+theorem x_165_10_ok : refReport Index.ix D.NE_fr.x_165_10 = ([], 14) := by decide +kernel
 theorem x_165_101_keys : fkeysOk D.NE_fr.x_165_101 = true := by decide +kernel
 theorem x_165_101_ok : refReport Index.ix D.NE_fr.x_165_101 = ([], 3) := by decide +kernel
 theorem x_165_105_keys : fkeysOk D.NE_fr.x_165_105 = true := by decide +kernel
@@ -234,7 +236,7 @@ theorem x_165_105_ok : refReport Index.ix D.NE_fr.x_165_105 = ([], 0) := by deci
 theorem x_165_106_keys : fkeysOk D.NE_fr.x_165_106 = true := by decide +kernel
 theorem x_165_106_ok : refReport Index.ix D.NE_fr.x_165_106 = ([], 0) := by decide +kernel
 theorem x_166_10_keys : fkeysOk D.NE_fr.x_166_10 = true := by decide +kernel
-theorem x_166_10_ok : refReport Index.ix D.NE_fr.x_166_10 = ([(1, "Art. 106", "eli/cc/2011/680", "")], 6) := by decide +kernel
+theorem x_166_10_ok : refReport Index.ix D.NE_fr.x_166_10 = ([(1, "notes", "eli/cc/2011/680", "")], 7) := by decide +kernel
 theorem x_166_101_keys : fkeysOk D.NE_fr.x_166_101 = true := by decide +kernel
 theorem x_166_101_ok : refReport Index.ix D.NE_fr.x_166_101 = ([], 2) := by decide +kernel
 theorem x_166_101_1_keys : fkeysOk D.NE_fr.x_166_101_1 = true := by decide +kernel
@@ -258,53 +260,53 @@ theorem x_172_410_ok : refReport Index.ix D.NE_fr.x_172_410 = ([], 0) := by deci
 theorem x_181_10_keys : fkeysOk D.NE_fr.x_181_10 = true := by decide +kernel
 theorem x_181_10_ok : refReport Index.ix D.NE_fr.x_181_10 = ([], 0) := by decide +kernel
 theorem x_211_1_keys : fkeysOk D.NE_fr.x_211_1 = true := by decide +kernel
-theorem x_211_1_ok : refReport Index.ix D.NE_fr.x_211_1 = ([], 40) := by decide +kernel
+theorem x_211_1_ok : refReport Index.ix D.NE_fr.x_211_1 = ([], 45) := by decide +kernel
 theorem x_212_115_keys : fkeysOk D.NE_fr.x_212_115 = true := by decide +kernel
 theorem x_212_115_ok : refReport Index.ix D.NE_fr.x_212_115 = ([], 3) := by decide +kernel
 theorem x_212_120_keys : fkeysOk D.NE_fr.x_212_120 = true := by decide +kernel
-theorem x_212_120_ok : refReport Index.ix D.NE_fr.x_212_120 = ([(1, "Art. 28", "eli/cc/1953/797_815_645", "")], 3) := by decide +kernel
+theorem x_212_120_ok : refReport Index.ix D.NE_fr.x_212_120 = ([(1, "notes", "eli/cc/1953/797_815_645", "")], 4) := by decide +kernel
 theorem x_212_120_02_keys : fkeysOk D.NE_fr.x_212_120_02 = true := by decide +kernel
 theorem x_212_120_02_ok : refReport Index.ix D.NE_fr.x_212_120_02 = ([], 0) := by decide +kernel
 theorem x_212_120_10_keys : fkeysOk D.NE_fr.x_212_120_10 = true := by decide +kernel
-theorem x_212_120_10_ok : refReport Index.ix D.NE_fr.x_212_120_10 = ([(1, "Art. 32", "eli/cc/1953/797_815_645", "")], 1) := by decide +kernel
+theorem x_212_120_10_ok : refReport Index.ix D.NE_fr.x_212_120_10 = ([(1, "notes", "eli/cc/1953/797_815_645", "")], 1) := by decide +kernel
 theorem x_212_120_100_keys : fkeysOk D.NE_fr.x_212_120_100 = true := by decide +kernel
 theorem x_212_120_100_ok : refReport Index.ix D.NE_fr.x_212_120_100 = ([], 0) := by decide +kernel
 theorem x_213_15_keys : fkeysOk D.NE_fr.x_213_15 = true := by decide +kernel
-theorem x_213_15_ok : refReport Index.ix D.NE_fr.x_213_15 = ([], 2) := by decide +kernel
+theorem x_213_15_ok : refReport Index.ix D.NE_fr.x_213_15 = ([], 3) := by decide +kernel
 theorem x_213_211_keys : fkeysOk D.NE_fr.x_213_211 = true := by decide +kernel
 theorem x_213_211_ok : refReport Index.ix D.NE_fr.x_213_211 = ([], 2) := by decide +kernel
 theorem x_213_221_keys : fkeysOk D.NE_fr.x_213_221 = true := by decide +kernel
-theorem x_213_221_ok : refReport Index.ix D.NE_fr.x_213_221 = ([], 15) := by decide +kernel
+theorem x_213_221_ok : refReport Index.ix D.NE_fr.x_213_221 = ([], 21) := by decide +kernel
 theorem x_213_221_1_keys : fkeysOk D.NE_fr.x_213_221_1 = true := by decide +kernel
 theorem x_213_221_1_ok : refReport Index.ix D.NE_fr.x_213_221_1 = ([], 0) := by decide +kernel
 theorem x_213_31_keys : fkeysOk D.NE_fr.x_213_31 = true := by decide +kernel
 theorem x_213_31_ok : refReport Index.ix D.NE_fr.x_213_31 = ([], 8) := by decide +kernel
 theorem x_213_32_keys : fkeysOk D.NE_fr.x_213_32 = true := by decide +kernel
-theorem x_213_32_ok : refReport Index.ix D.NE_fr.x_213_32 = ([], 8) := by decide +kernel
+theorem x_213_32_ok : refReport Index.ix D.NE_fr.x_213_32 = ([(4, "Art. 12", "eli/cc/24/233_245_233", "art_265/para_3")], 51) := by decide +kernel
 theorem x_214_10_keys : fkeysOk D.NE_fr.x_214_10 = true := by decide +kernel
 theorem x_214_10_ok : refReport Index.ix D.NE_fr.x_214_10 = ([], 21) := by decide +kernel
 theorem x_214_101_keys : fkeysOk D.NE_fr.x_214_101 = true := by decide +kernel
 theorem x_214_101_ok : refReport Index.ix D.NE_fr.x_214_101 = ([], 0) := by decide +kernel
 theorem x_215_111_keys : fkeysOk D.NE_fr.x_215_111 = true := by decide +kernel
-theorem x_215_111_ok : refReport Index.ix D.NE_fr.x_215_111 = ([(1, "Art. 14", "eli/cc/1953/1109_1132_1172", "")], 1) := by decide +kernel
+theorem x_215_111_ok : refReport Index.ix D.NE_fr.x_215_111 = ([(1, "notes", "eli/cc/1953/1109_1132_1172", "")], 1) := by decide +kernel
 theorem x_215_111_1_keys : fkeysOk D.NE_fr.x_215_111_1 = true := by decide +kernel
 theorem x_215_111_1_ok : refReport Index.ix D.NE_fr.x_215_111_1 = ([], 1) := by decide +kernel
 theorem x_215_131_keys : fkeysOk D.NE_fr.x_215_131 = true := by decide +kernel
 theorem x_215_131_ok : refReport Index.ix D.NE_fr.x_215_131 = ([], 5) := by decide +kernel
 theorem x_215_131_1_keys : fkeysOk D.NE_fr.x_215_131_1 = true := by decide +kernel
-theorem x_215_131_1_ok : refReport Index.ix D.NE_fr.x_215_131_1 = ([], 2) := by decide +kernel
+theorem x_215_131_1_ok : refReport Index.ix D.NE_fr.x_215_131_1 = ([], 3) := by decide +kernel
 theorem x_215_211_keys : fkeysOk D.NE_fr.x_215_211 = true := by decide +kernel
 theorem x_215_211_ok : refReport Index.ix D.NE_fr.x_215_211 = ([], 0) := by decide +kernel
 theorem x_215_32_keys : fkeysOk D.NE_fr.x_215_32 = true := by decide +kernel
 theorem x_215_32_ok : refReport Index.ix D.NE_fr.x_215_32 = ([], 2) := by decide +kernel
 theorem x_215_411_keys : fkeysOk D.NE_fr.x_215_411 = true := by decide +kernel
-theorem x_215_411_ok : refReport Index.ix D.NE_fr.x_215_411 = ([(4, "Art. 55", "eli/cc/2011/667", "art_33_b"), (4, "Art. 55", "eli/cc/2011/667", "art_33_c"), (5, "Art. 113", "eli/cc/24/233_245_233", "art_744")], 27) := by decide +kernel
+theorem x_215_411_ok : refReport Index.ix D.NE_fr.x_215_411 = ([], 5) := by decide +kernel
 theorem x_215_411_6_keys : fkeysOk D.NE_fr.x_215_411_6 = true := by decide +kernel
 theorem x_215_411_6_ok : refReport Index.ix D.NE_fr.x_215_411_6 = ([], 7) := by decide +kernel
 theorem x_215_411_60_keys : fkeysOk D.NE_fr.x_215_411_60 = true := by decide +kernel
-theorem x_215_411_60_ok : refReport Index.ix D.NE_fr.x_215_411_60 = ([], 11) := by decide +kernel
+theorem x_215_411_60_ok : refReport Index.ix D.NE_fr.x_215_411_60 = ([], 12) := by decide +kernel
 theorem x_215_411_8_keys : fkeysOk D.NE_fr.x_215_411_8 = true := by decide +kernel
-theorem x_215_411_8_ok : refReport Index.ix D.NE_fr.x_215_411_8 = ([], 2) := by decide +kernel
+theorem x_215_411_8_ok : refReport Index.ix D.NE_fr.x_215_411_8 = ([], 3) := by decide +kernel
 theorem x_215_420_keys : fkeysOk D.NE_fr.x_215_420 = true := by decide +kernel
 theorem x_215_420_ok : refReport Index.ix D.NE_fr.x_215_420 = ([], 3) := by decide +kernel
 theorem x_215_421_keys : fkeysOk D.NE_fr.x_215_421 = true := by decide +kernel
@@ -316,9 +318,9 @@ theorem x_223_10_ok : refReport Index.ix D.NE_fr.x_223_10 = ([], 1) := by decide
 theorem x_224_1_keys : fkeysOk D.NE_fr.x_224_1 = true := by decide +kernel
 theorem x_224_1_ok : refReport Index.ix D.NE_fr.x_224_1 = ([], 8) := by decide +kernel
 theorem x_224_2_keys : fkeysOk D.NE_fr.x_224_2 = true := by decide +kernel
-theorem x_224_2_ok : refReport Index.ix D.NE_fr.x_224_2 = ([], 3) := by decide +kernel
+theorem x_224_2_ok : refReport Index.ix D.NE_fr.x_224_2 = ([], 4) := by decide +kernel
 theorem x_224_3_keys : fkeysOk D.NE_fr.x_224_3 = true := by decide +kernel
-theorem x_224_3_ok : refReport Index.ix D.NE_fr.x_224_3 = ([(4, "Art. 10", "eli/cc/1986/926_926_926", "art_33")], 1) := by decide +kernel
+theorem x_224_3_ok : refReport Index.ix D.NE_fr.x_224_3 = ([(4, "Art. 11", "eli/cc/1986/926_926_926", "art_33")], 1) := by decide +kernel
 theorem x_224_30_keys : fkeysOk D.NE_fr.x_224_30 = true := by decide +kernel
 theorem x_224_30_ok : refReport Index.ix D.NE_fr.x_224_30 = ([], 0) := by decide +kernel
 theorem x_224_4_keys : fkeysOk D.NE_fr.x_224_4 = true := by decide +kernel
@@ -348,47 +350,47 @@ theorem x_263_11_ok : refReport Index.ix D.NE_fr.x_263_11 = ([], 3) := by decide
 theorem x_312_0_keys : fkeysOk D.NE_fr.x_312_0 = true := by decide +kernel
 theorem x_312_0_ok : refReport Index.ix D.NE_fr.x_312_0 = ([], 3) := by decide +kernel
 theorem x_322_0_keys : fkeysOk D.NE_fr.x_322_0 = true := by decide +kernel
-theorem x_322_0_ok : refReport Index.ix D.NE_fr.x_322_0 = ([], 46) := by decide +kernel
+theorem x_322_0_ok : refReport Index.ix D.NE_fr.x_322_0 = ([], 48) := by decide +kernel
 theorem x_322_00_keys : fkeysOk D.NE_fr.x_322_00 = true := by decide +kernel
-theorem x_322_00_ok : refReport Index.ix D.NE_fr.x_322_00 = ([(1, "", "eli/cc/2013/2096_cc", ""), (1, "notes", "eli/cc/1972/734_742_666", "")], 4) := by decide +kernel
+theorem x_322_00_ok : refReport Index.ix D.NE_fr.x_322_00 = ([(1, "Art. 9", "eli/cc/2013/2096_cc", ""), (1, "Art. 9", "eli/cc/1959/931_961_953", ""), (1, "notes", "eli/cc/1972/734_742_666", "")], 25) := by decide +kernel
 theorem x_322_002_keys : fkeysOk D.NE_fr.x_322_002 = true := by decide +kernel
 theorem x_322_002_ok : refReport Index.ix D.NE_fr.x_322_002 = ([], 0) := by decide +kernel
 theorem x_322_003_keys : fkeysOk D.NE_fr.x_322_003 = true := by decide +kernel
 theorem x_322_003_ok : refReport Index.ix D.NE_fr.x_322_003 = ([], 8) := by decide +kernel
 theorem x_322_01_keys : fkeysOk D.NE_fr.x_322_01 = true := by decide +kernel
-theorem x_322_01_ok : refReport Index.ix D.NE_fr.x_322_01 = ([], 5) := by decide +kernel
+theorem x_322_01_ok : refReport Index.ix D.NE_fr.x_322_01 = ([], 6) := by decide +kernel
 theorem x_322_04_keys : fkeysOk D.NE_fr.x_322_04 = true := by decide +kernel
 theorem x_322_04_ok : refReport Index.ix D.NE_fr.x_322_04 = ([], 2) := by decide +kernel
 theorem x_322_040_keys : fkeysOk D.NE_fr.x_322_040 = true := by decide +kernel
 theorem x_322_040_ok : refReport Index.ix D.NE_fr.x_322_040 = ([], 6) := by decide +kernel
 theorem x_322_05_keys : fkeysOk D.NE_fr.x_322_05 = true := by decide +kernel
-theorem x_322_05_ok : refReport Index.ix D.NE_fr.x_322_05 = ([(2, "Art. 11", "eli/cc/2018/168", "")], 0) := by decide +kernel
+theorem x_322_05_ok : refReport Index.ix D.NE_fr.x_322_05 = ([(2, "notes", "eli/cc/2018/168", "")], 0) := by decide +kernel
 theorem x_323_0_keys : fkeysOk D.NE_fr.x_323_0 = true := by decide +kernel
 theorem x_323_0_ok : refReport Index.ix D.NE_fr.x_323_0 = ([], 5) := by decide +kernel
 theorem x_323_1_keys : fkeysOk D.NE_fr.x_323_1 = true := by decide +kernel
-theorem x_323_1_ok : refReport Index.ix D.NE_fr.x_323_1 = ([(4, "", "eli/cc/2006/551", "art_6")], 6) := by decide +kernel
+theorem x_323_1_ok : refReport Index.ix D.NE_fr.x_323_1 = ([], 16) := by decide +kernel
 theorem x_323_11_keys : fkeysOk D.NE_fr.x_323_11 = true := by decide +kernel
 theorem x_323_11_ok : refReport Index.ix D.NE_fr.x_323_11 = ([], 12) := by decide +kernel
 theorem x_340_keys : fkeysOk D.NE_fr.x_340 = true := by decide +kernel
 theorem x_340_ok : refReport Index.ix D.NE_fr.x_340 = ([], 0) := by decide +kernel
 theorem x_351_0_keys : fkeysOk D.NE_fr.x_351_0 = true := by decide +kernel
-theorem x_351_0_ok : refReport Index.ix D.NE_fr.x_351_0 = ([], 2) := by decide +kernel
+theorem x_351_0_ok : refReport Index.ix D.NE_fr.x_351_0 = ([], 107) := by decide +kernel
 theorem x_351_01_keys : fkeysOk D.NE_fr.x_351_01 = true := by decide +kernel
 theorem x_351_01_ok : refReport Index.ix D.NE_fr.x_351_01 = ([], 4) := by decide +kernel
 theorem x_354_2_keys : fkeysOk D.NE_fr.x_354_2 = true := by decide +kernel
 theorem x_354_2_ok : refReport Index.ix D.NE_fr.x_354_2 = ([], 6) := by decide +kernel
 theorem x_354_21_keys : fkeysOk D.NE_fr.x_354_21 = true := by decide +kernel
-theorem x_354_21_ok : refReport Index.ix D.NE_fr.x_354_21 = ([], 36) := by decide +kernel
+theorem x_354_21_ok : refReport Index.ix D.NE_fr.x_354_21 = ([], 37) := by decide +kernel
 theorem x_354_22_keys : fkeysOk D.NE_fr.x_354_22 = true := by decide +kernel
-theorem x_354_22_ok : refReport Index.ix D.NE_fr.x_354_22 = ([], 13) := by decide +kernel
+theorem x_354_22_ok : refReport Index.ix D.NE_fr.x_354_22 = ([], 12) := by decide +kernel
 theorem x_354_23_keys : fkeysOk D.NE_fr.x_354_23 = true := by decide +kernel
 theorem x_354_23_ok : refReport Index.ix D.NE_fr.x_354_23 = ([], 14) := by decide +kernel
 theorem x_354_24_keys : fkeysOk D.NE_fr.x_354_24 = true := by decide +kernel
-theorem x_354_24_ok : refReport Index.ix D.NE_fr.x_354_24 = ([(5, "", "eli/cc/54/757_781_799", "art_79")], 9) := by decide +kernel
+theorem x_354_24_ok : refReport Index.ix D.NE_fr.x_354_24 = ([(5, "", "eli/cc/54/757_781_799", "art_79")], 11) := by decide +kernel
 theorem x_400_1_keys : fkeysOk D.NE_fr.x_400_1 = true := by decide +kernel
 theorem x_400_1_ok : refReport Index.ix D.NE_fr.x_400_1 = ([], 5) := by decide +kernel
 theorem x_400_10_keys : fkeysOk D.NE_fr.x_400_10 = true := by decide +kernel
-theorem x_400_10_ok : refReport Index.ix D.NE_fr.x_400_10 = ([(2, "Art. 76", "eli/cc/1998/2055_2055_2055", "")], 4) := by decide +kernel
+theorem x_400_10_ok : refReport Index.ix D.NE_fr.x_400_10 = ([(2, "notes", "eli/cc/1998/2055_2055_2055", "")], 4) := by decide +kernel
 theorem x_410_10_keys : fkeysOk D.NE_fr.x_410_10 = true := by decide +kernel
 theorem x_410_10_ok : refReport Index.ix D.NE_fr.x_410_10 = ([], 1) := by decide +kernel
 theorem x_410_101_keys : fkeysOk D.NE_fr.x_410_101 = true := by decide +kernel
@@ -416,7 +418,7 @@ theorem x_410_131_5_ok : refReport Index.ix D.NE_fr.x_410_131_5 = ([], 1) := by 
 theorem x_410_131_6_keys : fkeysOk D.NE_fr.x_410_131_6 = true := by decide +kernel
 theorem x_410_131_6_ok : refReport Index.ix D.NE_fr.x_410_131_6 = ([], 1) := by decide +kernel
 theorem x_410_132_keys : fkeysOk D.NE_fr.x_410_132 = true := by decide +kernel
-theorem x_410_132_ok : refReport Index.ix D.NE_fr.x_410_132 = ([], 3) := by decide +kernel
+theorem x_410_132_ok : refReport Index.ix D.NE_fr.x_410_132 = ([], 4) := by decide +kernel
 theorem x_410_181_keys : fkeysOk D.NE_fr.x_410_181 = true := by decide +kernel
 theorem x_410_181_ok : refReport Index.ix D.NE_fr.x_410_181 = ([], 0) := by decide +kernel
 theorem x_410_190_keys : fkeysOk D.NE_fr.x_410_190 = true := by decide +kernel
@@ -466,7 +468,7 @@ theorem x_410_810_ok : refReport Index.ix D.NE_fr.x_410_810 = ([], 2) := by deci
 theorem x_410_810_3_keys : fkeysOk D.NE_fr.x_410_810_3 = true := by decide +kernel
 theorem x_410_810_3_ok : refReport Index.ix D.NE_fr.x_410_810_3 = ([], 2) := by decide +kernel
 theorem x_410_82_keys : fkeysOk D.NE_fr.x_410_82 = true := by decide +kernel
-theorem x_410_82_ok : refReport Index.ix D.NE_fr.x_410_82 = ([(2, "Art. 18", "eli/cc/1998/2055_2055_2055", "")], 4) := by decide +kernel
+theorem x_410_82_ok : refReport Index.ix D.NE_fr.x_410_82 = ([(2, "notes", "eli/cc/1998/2055_2055_2055", "")], 4) := by decide +kernel
 theorem x_410_831_keys : fkeysOk D.NE_fr.x_410_831 = true := by decide +kernel
 theorem x_410_831_ok : refReport Index.ix D.NE_fr.x_410_831 = ([], 0) := by decide +kernel
 theorem x_410_840_keys : fkeysOk D.NE_fr.x_410_840 = true := by decide +kernel
@@ -490,7 +492,7 @@ theorem x_414_10_ok : refReport Index.ix D.NE_fr.x_414_10 = ([], 2) := by decide
 theorem x_414_11_keys : fkeysOk D.NE_fr.x_414_11 = true := by decide +kernel
 theorem x_414_11_ok : refReport Index.ix D.NE_fr.x_414_11 = ([], 0) := by decide +kernel
 theorem x_414_110_keys : fkeysOk D.NE_fr.x_414_110 = true := by decide +kernel
-theorem x_414_110_ok : refReport Index.ix D.NE_fr.x_414_110 = ([], 14) := by decide +kernel
+theorem x_414_110_ok : refReport Index.ix D.NE_fr.x_414_110 = ([], 19) := by decide +kernel
 theorem x_414_110_01_keys : fkeysOk D.NE_fr.x_414_110_01 = true := by decide +kernel
 theorem x_414_110_01_ok : refReport Index.ix D.NE_fr.x_414_110_01 = ([], 0) := by decide +kernel
 theorem x_414_110_02_keys : fkeysOk D.NE_fr.x_414_110_02 = true := by decide +kernel
@@ -516,7 +518,7 @@ theorem x_414_110_171_ok : refReport Index.ix D.NE_fr.x_414_110_171 = ([], 1) :=
 theorem x_414_110_2_keys : fkeysOk D.NE_fr.x_414_110_2 = true := by decide +kernel
 theorem x_414_110_2_ok : refReport Index.ix D.NE_fr.x_414_110_2 = ([], 1) := by decide +kernel
 theorem x_414_110_21_keys : fkeysOk D.NE_fr.x_414_110_21 = true := by decide +kernel
-theorem x_414_110_21_ok : refReport Index.ix D.NE_fr.x_414_110_21 = ([], 1) := by decide +kernel
+theorem x_414_110_21_ok : refReport Index.ix D.NE_fr.x_414_110_21 = ([], 2) := by decide +kernel
 theorem x_414_111_keys : fkeysOk D.NE_fr.x_414_111 = true := by decide +kernel
 theorem x_414_111_ok : refReport Index.ix D.NE_fr.x_414_111 = ([], 6) := by decide +kernel
 theorem x_414_111_0_keys : fkeysOk D.NE_fr.x_414_111_0 = true := by decide +kernel
@@ -534,7 +536,7 @@ theorem x_414_112_0_ok : refReport Index.ix D.NE_fr.x_414_112_0 = ([], 1) := by 
 theorem x_414_195_keys : fkeysOk D.NE_fr.x_414_195 = true := by decide +kernel
 theorem x_414_195_ok : refReport Index.ix D.NE_fr.x_414_195 = ([], 1) := by decide +kernel
 theorem x_414_210_keys : fkeysOk D.NE_fr.x_414_210 = true := by decide +kernel
-theorem x_414_210_ok : refReport Index.ix D.NE_fr.x_414_210 = ([], 4) := by decide +kernel
+theorem x_414_210_ok : refReport Index.ix D.NE_fr.x_414_210 = ([], 5) := by decide +kernel
 theorem x_414_212_keys : fkeysOk D.NE_fr.x_414_212 = true := by decide +kernel
 theorem x_414_212_ok : refReport Index.ix D.NE_fr.x_414_212 = ([], 2) := by decide +kernel
 theorem x_414_231_0_keys : fkeysOk D.NE_fr.x_414_231_0 = true := by decide +kernel
@@ -548,7 +550,7 @@ theorem x_414_321_3_ok : refReport Index.ix D.NE_fr.x_414_321_3 = ([], 1) := by 
 theorem x_414_680_keys : fkeysOk D.NE_fr.x_414_680 = true := by decide +kernel
 theorem x_414_680_ok : refReport Index.ix D.NE_fr.x_414_680 = ([], 1) := by decide +kernel
 theorem x_415_11_keys : fkeysOk D.NE_fr.x_415_11 = true := by decide +kernel
-theorem x_415_11_ok : refReport Index.ix D.NE_fr.x_415_11 = ([(1, "", "eli/cc/1996/2588_2588_2588", "")], 6) := by decide +kernel
+theorem x_415_11_ok : refReport Index.ix D.NE_fr.x_415_11 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", ""), (4, "Art. 12ter", "eli/cc/63/837_843_843", "art_50_e")], 6) := by decide +kernel
 theorem x_415_516_keys : fkeysOk D.NE_fr.x_415_516 = true := by decide +kernel
 theorem x_415_516_ok : refReport Index.ix D.NE_fr.x_415_516 = ([], 0) := by decide +kernel
 theorem x_416_100_keys : fkeysOk D.NE_fr.x_416_100 = true := by decide +kernel
@@ -568,7 +570,7 @@ theorem x_416_192_ok : refReport Index.ix D.NE_fr.x_416_192 = ([], 0) := by deci
 theorem x_416_612_keys : fkeysOk D.NE_fr.x_416_612 = true := by decide +kernel
 theorem x_416_612_ok : refReport Index.ix D.NE_fr.x_416_612 = ([], 4) := by decide +kernel
 theorem x_416_613_keys : fkeysOk D.NE_fr.x_416_613 = true := by decide +kernel
-theorem x_416_613_ok : refReport Index.ix D.NE_fr.x_416_613 = ([], 10) := by decide +kernel
+theorem x_416_613_ok : refReport Index.ix D.NE_fr.x_416_613 = ([], 11) := by decide +kernel
 theorem x_416_622_keys : fkeysOk D.NE_fr.x_416_622 = true := by decide +kernel
 theorem x_416_622_ok : refReport Index.ix D.NE_fr.x_416_622 = ([], 0) := by decide +kernel
 theorem x_416_632_keys : fkeysOk D.NE_fr.x_416_632 = true := by decide +kernel
@@ -580,9 +582,9 @@ theorem x_416_633_2_ok : refReport Index.ix D.NE_fr.x_416_633_2 = ([], 9) := by 
 theorem x_416_633_3_keys : fkeysOk D.NE_fr.x_416_633_3 = true := by decide +kernel
 theorem x_416_633_3_ok : refReport Index.ix D.NE_fr.x_416_633_3 = ([], 0) := by decide +kernel
 theorem x_416_634_keys : fkeysOk D.NE_fr.x_416_634 = true := by decide +kernel
-theorem x_416_634_ok : refReport Index.ix D.NE_fr.x_416_634 = ([], 0) := by decide +kernel
+theorem x_416_634_ok : refReport Index.ix D.NE_fr.x_416_634 = ([(1, "", "eli/cc/1996/2588_2588_2588", "")], 2) := by decide +kernel
 theorem x_416_634_200_keys : fkeysOk D.NE_fr.x_416_634_200 = true := by decide +kernel
-theorem x_416_634_200_ok : refReport Index.ix D.NE_fr.x_416_634_200 = ([(1, "Art. 8", "eli/cc/2002/124", "")], 1) := by decide +kernel
+theorem x_416_634_200_ok : refReport Index.ix D.NE_fr.x_416_634_200 = ([(1, "notes", "eli/cc/2002/124", "")], 1) := by decide +kernel
 theorem x_416_634_300_keys : fkeysOk D.NE_fr.x_416_634_300 = true := by decide +kernel
 theorem x_416_634_300_ok : refReport Index.ix D.NE_fr.x_416_634_300 = ([], 1) := by decide +kernel
 theorem x_416_640_keys : fkeysOk D.NE_fr.x_416_640 = true := by decide +kernel
@@ -590,15 +592,15 @@ theorem x_416_640_ok : refReport Index.ix D.NE_fr.x_416_640 = ([], 0) := by deci
 theorem x_416_641_keys : fkeysOk D.NE_fr.x_416_641 = true := by decide +kernel
 theorem x_416_641_ok : refReport Index.ix D.NE_fr.x_416_641 = ([], 0) := by decide +kernel
 theorem x_416_642_keys : fkeysOk D.NE_fr.x_416_642 = true := by decide +kernel
-theorem x_416_642_ok : refReport Index.ix D.NE_fr.x_416_642 = ([], 6) := by decide +kernel
+theorem x_416_642_ok : refReport Index.ix D.NE_fr.x_416_642 = ([], 4) := by decide +kernel
 theorem x_416_651_0_keys : fkeysOk D.NE_fr.x_416_651_0 = true := by decide +kernel
-theorem x_416_651_0_ok : refReport Index.ix D.NE_fr.x_416_651_0 = ([(1, "Art. 24", "eli/cc/2002/307", "")], 1) := by decide +kernel
+theorem x_416_651_0_ok : refReport Index.ix D.NE_fr.x_416_651_0 = ([(1, "notes", "eli/cc/2002/307", "")], 1) := by decide +kernel
 theorem x_416_67_keys : fkeysOk D.NE_fr.x_416_67 = true := by decide +kernel
 theorem x_416_67_ok : refReport Index.ix D.NE_fr.x_416_67 = ([], 1) := by decide +kernel
 theorem x_416_68_keys : fkeysOk D.NE_fr.x_416_68 = true := by decide +kernel
 theorem x_416_68_ok : refReport Index.ix D.NE_fr.x_416_68 = ([(1, "", "eli/cc/1996/2588_2588_2588", "")], 2) := by decide +kernel
 theorem x_417_10_keys : fkeysOk D.NE_fr.x_417_10 = true := by decide +kernel
-theorem x_417_10_ok : refReport Index.ix D.NE_fr.x_417_10 = ([], 1) := by decide +kernel
+theorem x_417_10_ok : refReport Index.ix D.NE_fr.x_417_10 = ([(1, "Art. 33", "eli/cc/39/353_361_363", "")], 1) := by decide +kernel
 theorem x_417_103_keys : fkeysOk D.NE_fr.x_417_103 = true := by decide +kernel
 theorem x_417_103_ok : refReport Index.ix D.NE_fr.x_417_103 = ([], 0) := by decide +kernel
 theorem x_417_105_keys : fkeysOk D.NE_fr.x_417_105 = true := by decide +kernel
@@ -616,7 +618,7 @@ theorem x_441_0_ok : refReport Index.ix D.NE_fr.x_441_0 = ([], 0) := by decide +
 theorem x_442_15_keys : fkeysOk D.NE_fr.x_442_15 = true := by decide +kernel
 theorem x_442_15_ok : refReport Index.ix D.NE_fr.x_442_15 = ([], 4) := by decide +kernel
 theorem x_442_17_keys : fkeysOk D.NE_fr.x_442_17 = true := by decide +kernel
-theorem x_442_17_ok : refReport Index.ix D.NE_fr.x_442_17 = ([(1, "Art. 6", "eli/cc/1993/2093_2093_2093", "")], 0) := by decide +kernel
+theorem x_442_17_ok : refReport Index.ix D.NE_fr.x_442_17 = ([(1, "notes", "eli/cc/1993/2093_2093_2093", "")], 0) := by decide +kernel
 theorem x_442_18_keys : fkeysOk D.NE_fr.x_442_18 = true := by decide +kernel
 theorem x_442_18_ok : refReport Index.ix D.NE_fr.x_442_18 = ([], 0) := by decide +kernel
 theorem x_442_20_keys : fkeysOk D.NE_fr.x_442_20 = true := by decide +kernel
@@ -662,7 +664,7 @@ theorem x_461_13_ok : refReport Index.ix D.NE_fr.x_461_13 = ([], 7) := by decide
 theorem x_461_21_keys : fkeysOk D.NE_fr.x_461_21 = true := by decide +kernel
 theorem x_461_21_ok : refReport Index.ix D.NE_fr.x_461_21 = ([], 1) := by decide +kernel
 theorem x_461_30_keys : fkeysOk D.NE_fr.x_461_30 = true := by decide +kernel
-theorem x_461_30_ok : refReport Index.ix D.NE_fr.x_461_30 = ([], 3) := by decide +kernel
+theorem x_461_30_ok : refReport Index.ix D.NE_fr.x_461_30 = ([], 4) := by decide +kernel
 theorem x_461_301_keys : fkeysOk D.NE_fr.x_461_301 = true := by decide +kernel
 theorem x_461_301_ok : refReport Index.ix D.NE_fr.x_461_301 = ([], 0) := by decide +kernel
 theorem x_461_301_1_keys : fkeysOk D.NE_fr.x_461_301_1 = true := by decide +kernel
@@ -684,7 +686,7 @@ theorem x_501_31_ok : refReport Index.ix D.NE_fr.x_501_31 = ([], 1) := by decide
 theorem x_501_312_keys : fkeysOk D.NE_fr.x_501_312 = true := by decide +kernel
 theorem x_501_312_ok : refReport Index.ix D.NE_fr.x_501_312 = ([], 0) := by decide +kernel
 theorem x_501_32_keys : fkeysOk D.NE_fr.x_501_32 = true := by decide +kernel
-theorem x_501_32_ok : refReport Index.ix D.NE_fr.x_501_32 = ([], 1) := by decide +kernel
+theorem x_501_32_ok : refReport Index.ix D.NE_fr.x_501_32 = ([], 2) := by decide +kernel
 theorem x_501_33_keys : fkeysOk D.NE_fr.x_501_33 = true := by decide +kernel
 theorem x_501_33_ok : refReport Index.ix D.NE_fr.x_501_33 = ([], 0) := by decide +kernel
 theorem x_503_1_keys : fkeysOk D.NE_fr.x_503_1 = true := by decide +kernel
@@ -702,17 +704,17 @@ theorem x_521_10_ok : refReport Index.ix D.NE_fr.x_521_10 = ([], 3) := by decide
 theorem x_521_100_keys : fkeysOk D.NE_fr.x_521_100 = true := by decide +kernel
 theorem x_521_100_ok : refReport Index.ix D.NE_fr.x_521_100 = ([], 0) := by decide +kernel
 theorem x_521_11_keys : fkeysOk D.NE_fr.x_521_11 = true := by decide +kernel
-theorem x_521_11_ok : refReport Index.ix D.NE_fr.x_521_11 = ([(1, "Art. 27", "eli/cc/2003/762", "")], 5) := by decide +kernel
+theorem x_521_11_ok : refReport Index.ix D.NE_fr.x_521_11 = ([(1, "notes", "eli/cc/2003/762", "")], 5) := by decide +kernel
 theorem x_521_16_keys : fkeysOk D.NE_fr.x_521_16 = true := by decide +kernel
 theorem x_521_16_ok : refReport Index.ix D.NE_fr.x_521_16 = ([], 0) := by decide +kernel
 theorem x_527_1_keys : fkeysOk D.NE_fr.x_527_1 = true := by decide +kernel
-theorem x_527_1_ok : refReport Index.ix D.NE_fr.x_527_1 = ([(1, "Art. 18", "eli/cc/1964/487_483_485", "")], 1) := by decide +kernel
+theorem x_527_1_ok : refReport Index.ix D.NE_fr.x_527_1 = ([(1, "notes", "eli/cc/1964/487_483_485", "")], 1) := by decide +kernel
 theorem x_542_1_keys : fkeysOk D.NE_fr.x_542_1 = true := by decide +kernel
-theorem x_542_1_ok : refReport Index.ix D.NE_fr.x_542_1 = ([(1, "Art. 13", "eli/cc/1983/949_949_949", "")], 1) := by decide +kernel
+theorem x_542_1_ok : refReport Index.ix D.NE_fr.x_542_1 = ([(1, "notes", "eli/cc/1983/949_949_949", "")], 1) := by decide +kernel
 theorem x_561_1_keys : fkeysOk D.NE_fr.x_561_1 = true := by decide +kernel
-theorem x_561_1_ok : refReport Index.ix D.NE_fr.x_561_1 = ([], 17) := by decide +kernel
+theorem x_561_1_ok : refReport Index.ix D.NE_fr.x_561_1 = ([], 21) := by decide +kernel
 theorem x_561_10_keys : fkeysOk D.NE_fr.x_561_10 = true := by decide +kernel
-theorem x_561_10_ok : refReport Index.ix D.NE_fr.x_561_10 = ([(1, "Art. 87", "eli/cc/1972/734_742_666", "")], 4) := by decide +kernel
+theorem x_561_10_ok : refReport Index.ix D.NE_fr.x_561_10 = ([(1, "notes", "eli/cc/1972/734_742_666", "")], 4) := by decide +kernel
 theorem x_561_100_keys : fkeysOk D.NE_fr.x_561_100 = true := by decide +kernel
 theorem x_561_100_ok : refReport Index.ix D.NE_fr.x_561_100 = ([], 0) := by decide +kernel
 theorem x_561_11_keys : fkeysOk D.NE_fr.x_561_11 = true := by decide +kernel
@@ -724,7 +726,7 @@ theorem x_561_13_ok : refReport Index.ix D.NE_fr.x_561_13 = ([], 0) := by decide
 theorem x_561_14_keys : fkeysOk D.NE_fr.x_561_14 = true := by decide +kernel
 theorem x_561_14_ok : refReport Index.ix D.NE_fr.x_561_14 = ([], 0) := by decide +kernel
 theorem x_561_15_keys : fkeysOk D.NE_fr.x_561_15 = true := by decide +kernel
-theorem x_561_15_ok : refReport Index.ix D.NE_fr.x_561_15 = ([], 1) := by decide +kernel
+theorem x_561_15_ok : refReport Index.ix D.NE_fr.x_561_15 = ([], 2) := by decide +kernel
 theorem x_561_160_keys : fkeysOk D.NE_fr.x_561_160 = true := by decide +kernel
 theorem x_561_160_ok : refReport Index.ix D.NE_fr.x_561_160 = ([], 0) := by decide +kernel
 theorem x_561_160_0_keys : fkeysOk D.NE_fr.x_561_160_0 = true := by decide +kernel
@@ -772,7 +774,7 @@ theorem x_601_70_ok : refReport Index.ix D.NE_fr.x_601_70 = ([], 0) := by decide
 theorem x_601_71_keys : fkeysOk D.NE_fr.x_601_71 = true := by decide +kernel
 theorem x_601_71_ok : refReport Index.ix D.NE_fr.x_601_71 = ([], 0) := by decide +kernel
 theorem x_601_710_keys : fkeysOk D.NE_fr.x_601_710 = true := by decide +kernel
-theorem x_601_710_ok : refReport Index.ix D.NE_fr.x_601_710 = ([(2, "Art. 63", "eli/cc/56/956_1002_1260", ""), (2, "Art. 63", "eli/cc/1976/689_689_689", ""), (2, "Art. 63", "eli/cc/2001/188", ""), (2, "Art. 63", "eli/cc/1973/1602_1602_1602", ""), (2, "Art. 63", "eli/cc/1958/485_507_507", ""), (2, "Art. 63", "eli/cc/1961/810_824_840", ""), (2, "Art. 63", "eli/cc/2001/204", ""), (2, "Art. 63", "eli/cc/2003/168", ""), (2, "Art. 63", "eli/cc/1988/1752_1752_1752", ""), (2, "Art. 63", "eli/cc/1989/477_477_477", ""), (2, "Art. 63", "eli/cc/1992/1125_1125_1125", ""), (2, "Art. 63", "eli/cc/2004/347", ""), (2, "Art. 63", "eli/cc/1995/1408_1408_1408", ""), (2, "Art. 63", "eli/cc/1994/1052_1052_1052", ""), (2, "Art. 63", "eli/cc/1975/1135_1136_1136", ""), (2, "Art. 63", "eli/cc/1983/887_887_887", "")], 6) := by decide +kernel
+theorem x_601_710_ok : refReport Index.ix D.NE_fr.x_601_710 = ([(2, "Art. 65", "eli/cc/56/956_1002_1260", ""), (2, "Art. 65", "eli/cc/1976/689_689_689", ""), (2, "Art. 65", "eli/cc/2001/188", ""), (2, "Art. 65", "eli/cc/1973/1602_1602_1602", ""), (2, "Art. 65", "eli/cc/1958/485_507_507", ""), (2, "Art. 65", "eli/cc/1961/810_824_840", ""), (2, "Art. 65", "eli/cc/2001/204", ""), (2, "Art. 65", "eli/cc/2003/168", ""), (2, "Art. 65", "eli/cc/1988/1752_1752_1752", ""), (2, "Art. 65", "eli/cc/1989/477_477_477", ""), (2, "Art. 65", "eli/cc/1992/1125_1125_1125", ""), (2, "Art. 65", "eli/cc/2004/347", ""), (2, "Art. 65", "eli/cc/1995/1408_1408_1408", ""), (2, "Art. 65", "eli/cc/1994/1052_1052_1052", ""), (2, "Art. 65", "eli/cc/1975/1135_1136_1136", ""), (2, "Art. 65", "eli/cc/1983/887_887_887", "")], 6) := by decide +kernel
 theorem x_601_72_keys : fkeysOk D.NE_fr.x_601_72 = true := by decide +kernel
 theorem x_601_72_ok : refReport Index.ix D.NE_fr.x_601_72 = ([], 2) := by decide +kernel
 theorem x_601_720_keys : fkeysOk D.NE_fr.x_601_720 = true := by decide +kernel
@@ -792,7 +794,7 @@ theorem x_621_3_ok : refReport Index.ix D.NE_fr.x_621_3 = ([], 2) := by decide +
 theorem x_621_7_keys : fkeysOk D.NE_fr.x_621_7 = true := by decide +kernel
 theorem x_621_7_ok : refReport Index.ix D.NE_fr.x_621_7 = ([], 0) := by decide +kernel
 theorem x_631_0_keys : fkeysOk D.NE_fr.x_631_0 = true := by decide +kernel
-theorem x_631_0_ok : refReport Index.ix D.NE_fr.x_631_0 = ([(1, "notes", "eli/cc/2019/2206_cc", "")], 29) := by decide +kernel
+theorem x_631_0_ok : refReport Index.ix D.NE_fr.x_631_0 = ([(1, "notes", "eli/cc/2019/2206_cc", "")], 41) := by decide +kernel
 theorem x_631_00_keys : fkeysOk D.NE_fr.x_631_00 = true := by decide +kernel
 theorem x_631_00_ok : refReport Index.ix D.NE_fr.x_631_00 = ([], 0) := by decide +kernel
 theorem x_631_00_1_keys : fkeysOk D.NE_fr.x_631_00_1 = true := by decide +kernel
@@ -840,7 +842,7 @@ theorem x_636_21_ok : refReport Index.ix D.NE_fr.x_636_21 = ([], 0) := by decide
 theorem x_636_30_keys : fkeysOk D.NE_fr.x_636_30 = true := by decide +kernel
 theorem x_636_30_ok : refReport Index.ix D.NE_fr.x_636_30 = ([], 0) := by decide +kernel
 theorem x_637_01_keys : fkeysOk D.NE_fr.x_637_01 = true := by decide +kernel
-theorem x_637_01_ok : refReport Index.ix D.NE_fr.x_637_01 = ([(4, "Art. 2", "eli/cc/1991/1184_1184_1184", "art_218")], 1) := by decide +kernel
+theorem x_637_01_ok : refReport Index.ix D.NE_fr.x_637_01 = ([(4, "Art. 3", "eli/cc/1991/1184_1184_1184", "art_218")], 1) := by decide +kernel
 theorem x_637_010_keys : fkeysOk D.NE_fr.x_637_010 = true := by decide +kernel
 theorem x_637_010_ok : refReport Index.ix D.NE_fr.x_637_010 = ([], 0) := by decide +kernel
 theorem x_637_20_keys : fkeysOk D.NE_fr.x_637_20 = true := by decide +kernel
@@ -852,7 +854,7 @@ theorem x_637_301_ok : refReport Index.ix D.NE_fr.x_637_301 = ([], 4) := by deci
 theorem x_637_50_keys : fkeysOk D.NE_fr.x_637_50 = true := by decide +kernel
 theorem x_637_50_ok : refReport Index.ix D.NE_fr.x_637_50 = ([], 0) := by decide +kernel
 theorem x_637_501_keys : fkeysOk D.NE_fr.x_637_501 = true := by decide +kernel
-theorem x_637_501_ok : refReport Index.ix D.NE_fr.x_637_501 = ([(5, "", "eli/cc/1995/4324_4324_4324", "art_10")], 15) := by decide +kernel
+theorem x_637_501_ok : refReport Index.ix D.NE_fr.x_637_501 = ([(5, "Art. 5", "eli/cc/1995/4324_4324_4324", "art_10")], 15) := by decide +kernel
 theorem x_638_1_keys : fkeysOk D.NE_fr.x_638_1 = true := by decide +kernel
 theorem x_638_1_ok : refReport Index.ix D.NE_fr.x_638_1 = ([], 0) := by decide +kernel
 theorem x_638_3_keys : fkeysOk D.NE_fr.x_638_3 = true := by decide +kernel
@@ -864,15 +866,15 @@ theorem x_660_1_ok : refReport Index.ix D.NE_fr.x_660_1 = ([(1, "", "eli/cc/1/1_
 theorem x_681_1_keys : fkeysOk D.NE_fr.x_681_1 = true := by decide +kernel
 theorem x_681_1_ok : refReport Index.ix D.NE_fr.x_681_1 = ([], 0) := by decide +kernel
 theorem x_701_0_keys : fkeysOk D.NE_fr.x_701_0 = true := by decide +kernel
-theorem x_701_0_ok : refReport Index.ix D.NE_fr.x_701_0 = ([], 15) := by decide +kernel
+theorem x_701_0_ok : refReport Index.ix D.NE_fr.x_701_0 = ([], 16) := by decide +kernel
 theorem x_701_01_keys : fkeysOk D.NE_fr.x_701_01 = true := by decide +kernel
 theorem x_701_01_ok : refReport Index.ix D.NE_fr.x_701_01 = ([], 0) := by decide +kernel
 theorem x_701_012_keys : fkeysOk D.NE_fr.x_701_012 = true := by decide +kernel
 theorem x_701_012_ok : refReport Index.ix D.NE_fr.x_701_012 = ([], 0) := by decide +kernel
 theorem x_701_02_keys : fkeysOk D.NE_fr.x_701_02 = true := by decide +kernel
-theorem x_701_02_ok : refReport Index.ix D.NE_fr.x_701_02 = ([], 2) := by decide +kernel
+theorem x_701_02_ok : refReport Index.ix D.NE_fr.x_701_02 = ([], 3) := by decide +kernel
 theorem x_701_05_keys : fkeysOk D.NE_fr.x_701_05 = true := by decide +kernel
-theorem x_701_05_ok : refReport Index.ix D.NE_fr.x_701_05 = ([], 3) := by decide +kernel
+theorem x_701_05_ok : refReport Index.ix D.NE_fr.x_701_05 = ([], 4) := by decide +kernel
 theorem x_701_07_keys : fkeysOk D.NE_fr.x_701_07 = true := by decide +kernel
 theorem x_701_07_ok : refReport Index.ix D.NE_fr.x_701_07 = ([], 0) := by decide +kernel
 theorem x_701_2_keys : fkeysOk D.NE_fr.x_701_2 = true := by decide +kernel
@@ -906,7 +908,7 @@ theorem x_710_1_ok : refReport Index.ix D.NE_fr.x_710_1 = ([], 0) := by decide +
 theorem x_710_2_keys : fkeysOk D.NE_fr.x_710_2 = true := by decide +kernel
 theorem x_710_2_ok : refReport Index.ix D.NE_fr.x_710_2 = ([], 0) := by decide +kernel
 theorem x_711_1_keys : fkeysOk D.NE_fr.x_711_1 = true := by decide +kernel
-theorem x_711_1_ok : refReport Index.ix D.NE_fr.x_711_1 = ([], 2) := by decide +kernel
+theorem x_711_1_ok : refReport Index.ix D.NE_fr.x_711_1 = ([], 3) := by decide +kernel
 theorem x_711_2_keys : fkeysOk D.NE_fr.x_711_2 = true := by decide +kernel
 theorem x_711_2_ok : refReport Index.ix D.NE_fr.x_711_2 = ([], 4) := by decide +kernel
 theorem x_720_0_keys : fkeysOk D.NE_fr.x_720_0 = true := by decide +kernel
@@ -914,11 +916,11 @@ theorem x_720_0_ok : refReport Index.ix D.NE_fr.x_720_0 = ([], 5) := by decide +
 theorem x_720_1_keys : fkeysOk D.NE_fr.x_720_1 = true := by decide +kernel
 theorem x_720_1_ok : refReport Index.ix D.NE_fr.x_720_1 = ([], 5) := by decide +kernel
 theorem x_720_10_keys : fkeysOk D.NE_fr.x_720_10 = true := by decide +kernel
-theorem x_720_10_ok : refReport Index.ix D.NE_fr.x_720_10 = ([(1, "Art. 5", "eli/cc/2005/795", ""), (1, "Art. 5", "eli/cc/2005/813", "")], 12) := by decide +kernel
+theorem x_720_10_ok : refReport Index.ix D.NE_fr.x_720_10 = ([(1, "Art. 15", "eli/cc/2005/795", ""), (1, "Art. 15", "eli/cc/2005/813", "")], 17) := by decide +kernel
 theorem x_720_11_keys : fkeysOk D.NE_fr.x_720_11 = true := by decide +kernel
-theorem x_720_11_ok : refReport Index.ix D.NE_fr.x_720_11 = ([(1, "Art. 5", "eli/cc/2005/795", ""), (1, "Art. 5", "eli/cc/2005/813", "")], 12) := by decide +kernel
+theorem x_720_11_ok : refReport Index.ix D.NE_fr.x_720_11 = ([(1, "Art. 15", "eli/cc/2005/795", ""), (1, "Art. 15", "eli/cc/2005/813", "")], 17) := by decide +kernel
 theorem x_720_12_keys : fkeysOk D.NE_fr.x_720_12 = true := by decide +kernel
-theorem x_720_12_ok : refReport Index.ix D.NE_fr.x_720_12 = ([(1, "Art. 5", "eli/cc/2005/795", ""), (1, "Art. 5", "eli/cc/2005/813", "")], 12) := by decide +kernel
+theorem x_720_12_ok : refReport Index.ix D.NE_fr.x_720_12 = ([(1, "Art. 15", "eli/cc/2005/795", ""), (1, "Art. 15", "eli/cc/2005/813", "")], 17) := by decide +kernel
 theorem x_720_13_keys : fkeysOk D.NE_fr.x_720_13 = true := by decide +kernel
 theorem x_720_13_ok : refReport Index.ix D.NE_fr.x_720_13 = ([], 0) := by decide +kernel
 theorem x_720_5_keys : fkeysOk D.NE_fr.x_720_5 = true := by decide +kernel
@@ -938,7 +940,7 @@ theorem x_727_02_ok : refReport Index.ix D.NE_fr.x_727_02 = ([], 0) := by decide
 theorem x_727_1_keys : fkeysOk D.NE_fr.x_727_1 = true := by decide +kernel
 theorem x_727_1_ok : refReport Index.ix D.NE_fr.x_727_1 = ([], 0) := by decide +kernel
 theorem x_727_2_keys : fkeysOk D.NE_fr.x_727_2 = true := by decide +kernel
-theorem x_727_2_ok : refReport Index.ix D.NE_fr.x_727_2 = ([(2, "Art. 1", "eli/cc/1993/750_750_750", ""), (2, "Art. 1", "eli/cc/2002/360", "")], 1) := by decide +kernel
+theorem x_727_2_ok : refReport Index.ix D.NE_fr.x_727_2 = ([(2, "notes", "eli/cc/1993/750_750_750", ""), (2, "notes", "eli/cc/2002/360", "")], 1) := by decide +kernel
 theorem x_727_20_keys : fkeysOk D.NE_fr.x_727_20 = true := by decide +kernel
 theorem x_727_20_ok : refReport Index.ix D.NE_fr.x_727_20 = ([], 2) := by decide +kernel
 theorem x_727_21_keys : fkeysOk D.NE_fr.x_727_21 = true := by decide +kernel
@@ -950,7 +952,7 @@ theorem x_727_3_ok : refReport Index.ix D.NE_fr.x_727_3 = ([], 1) := by decide +
 theorem x_727_4_keys : fkeysOk D.NE_fr.x_727_4 = true := by decide +kernel
 theorem x_727_4_ok : refReport Index.ix D.NE_fr.x_727_4 = ([], 0) := by decide +kernel
 theorem x_731_151_keys : fkeysOk D.NE_fr.x_731_151 = true := by decide +kernel
-theorem x_731_151_ok : refReport Index.ix D.NE_fr.x_731_151 = ([(1, "Art. 18", "eli/cc/2005/498", "")], 5) := by decide +kernel
+theorem x_731_151_ok : refReport Index.ix D.NE_fr.x_731_151 = ([(1, "notes", "eli/cc/2005/498", "")], 5) := by decide +kernel
 theorem x_731_202_keys : fkeysOk D.NE_fr.x_731_202 = true := by decide +kernel
 theorem x_731_202_ok : refReport Index.ix D.NE_fr.x_731_202 = ([], 2) := by decide +kernel
 theorem x_731_223_keys : fkeysOk D.NE_fr.x_731_223 = true := by decide +kernel
@@ -1006,7 +1008,7 @@ theorem x_761_101_ok : refReport Index.ix D.NE_fr.x_761_101 = ([], 2) := by deci
 theorem x_761_102_keys : fkeysOk D.NE_fr.x_761_102 = true := by decide +kernel
 theorem x_761_102_ok : refReport Index.ix D.NE_fr.x_761_102 = ([], 1) := by decide +kernel
 theorem x_761_107_keys : fkeysOk D.NE_fr.x_761_107 = true := by decide +kernel
-theorem x_761_107_ok : refReport Index.ix D.NE_fr.x_761_107 = ([(1, "Art. 5", "eli/cc/2011/578", "")], 1) := by decide +kernel
+theorem x_761_107_ok : refReport Index.ix D.NE_fr.x_761_107 = ([(1, "notes", "eli/cc/2011/578", "")], 1) := by decide +kernel
 theorem x_761_108_keys : fkeysOk D.NE_fr.x_761_108 = true := by decide +kernel
 theorem x_761_108_ok : refReport Index.ix D.NE_fr.x_761_108 = ([], 0) := by decide +kernel
 theorem x_761_110_keys : fkeysOk D.NE_fr.x_761_110 = true := by decide +kernel
@@ -1030,7 +1032,7 @@ theorem x_761_30_ok : refReport Index.ix D.NE_fr.x_761_30 = ([], 1) := by decide
 theorem x_761_400_keys : fkeysOk D.NE_fr.x_761_400 = true := by decide +kernel
 theorem x_761_400_ok : refReport Index.ix D.NE_fr.x_761_400 = ([], 2) := by decide +kernel
 theorem x_761_41_keys : fkeysOk D.NE_fr.x_761_41 = true := by decide +kernel
-theorem x_761_41_ok : refReport Index.ix D.NE_fr.x_761_41 = ([], 2) := by decide +kernel
+theorem x_761_41_ok : refReport Index.ix D.NE_fr.x_761_41 = ([], 7) := by decide +kernel
 theorem x_761_43_keys : fkeysOk D.NE_fr.x_761_43 = true := by decide +kernel
 theorem x_761_43_ok : refReport Index.ix D.NE_fr.x_761_43 = ([], 5) := by decide +kernel
 theorem x_761_50_keys : fkeysOk D.NE_fr.x_761_50 = true := by decide +kernel
@@ -1042,7 +1044,7 @@ theorem x_764_3_ok : refReport Index.ix D.NE_fr.x_764_3 = ([], 0) := by decide +
 theorem x_765_1_keys : fkeysOk D.NE_fr.x_765_1 = true := by decide +kernel
 theorem x_765_1_ok : refReport Index.ix D.NE_fr.x_765_1 = ([], 0) := by decide +kernel
 theorem x_765_100_keys : fkeysOk D.NE_fr.x_765_100 = true := by decide +kernel
-theorem x_765_100_ok : refReport Index.ix D.NE_fr.x_765_100 = ([(5, "", "eli/cc/2009/739", "art_30"), (5, "Art. 3", "eli/cc/2009/739", "art_30")], 5) := by decide +kernel
+theorem x_765_100_ok : refReport Index.ix D.NE_fr.x_765_100 = ([(5, "Art. 1", "eli/cc/2009/739", "art_30"), (5, "Art. 5", "eli/cc/2009/739", "art_30")], 6) := by decide +kernel
 theorem x_766_10_keys : fkeysOk D.NE_fr.x_766_10 = true := by decide +kernel
 theorem x_766_10_ok : refReport Index.ix D.NE_fr.x_766_10 = ([], 0) := by decide +kernel
 theorem x_766_100_keys : fkeysOk D.NE_fr.x_766_100 = true := by decide +kernel
@@ -1096,13 +1098,13 @@ theorem x_766_389_ok : refReport Index.ix D.NE_fr.x_766_389 = ([], 3) := by deci
 theorem x_766_390_keys : fkeysOk D.NE_fr.x_766_390 = true := by decide +kernel
 theorem x_766_390_ok : refReport Index.ix D.NE_fr.x_766_390 = ([], 2) := by decide +kernel
 theorem x_766_391_keys : fkeysOk D.NE_fr.x_766_391 = true := by decide +kernel
-theorem x_766_391_ok : refReport Index.ix D.NE_fr.x_766_391 = ([(2, "Art. 2", "eli/cc/1975/2223_2223_2223", "")], 2) := by decide +kernel
+theorem x_766_391_ok : refReport Index.ix D.NE_fr.x_766_391 = ([(2, "notes", "eli/cc/1975/2223_2223_2223", "")], 2) := by decide +kernel
 theorem x_766_392_keys : fkeysOk D.NE_fr.x_766_392 = true := by decide +kernel
 theorem x_766_392_ok : refReport Index.ix D.NE_fr.x_766_392 = ([], 2) := by decide +kernel
 theorem x_766_393_keys : fkeysOk D.NE_fr.x_766_393 = true := by decide +kernel
-theorem x_766_393_ok : refReport Index.ix D.NE_fr.x_766_393 = ([(5, "", "eli/cc/1979/337_337_337", "art_166/para_17")], 2) := by decide +kernel
+theorem x_766_393_ok : refReport Index.ix D.NE_fr.x_766_393 = ([(5, "Art. 1", "eli/cc/1979/337_337_337", "art_166/para_17")], 2) := by decide +kernel
 theorem x_766_394_keys : fkeysOk D.NE_fr.x_766_394 = true := by decide +kernel
-theorem x_766_394_ok : refReport Index.ix D.NE_fr.x_766_394 = ([(2, "Art. 2", "eli/cc/1975/2223_2223_2223", "")], 3) := by decide +kernel
+theorem x_766_394_ok : refReport Index.ix D.NE_fr.x_766_394 = ([(2, "notes", "eli/cc/1975/2223_2223_2223", "")], 3) := by decide +kernel
 theorem x_766_395_keys : fkeysOk D.NE_fr.x_766_395 = true := by decide +kernel
 theorem x_766_395_ok : refReport Index.ix D.NE_fr.x_766_395 = ([], 2) := by decide +kernel
 theorem x_766_396_keys : fkeysOk D.NE_fr.x_766_396 = true := by decide +kernel
@@ -1114,7 +1116,7 @@ theorem x_766_398_ok : refReport Index.ix D.NE_fr.x_766_398 = ([], 3) := by deci
 theorem x_766_399_keys : fkeysOk D.NE_fr.x_766_399 = true := by decide +kernel
 theorem x_766_399_ok : refReport Index.ix D.NE_fr.x_766_399 = ([], 2) := by decide +kernel
 theorem x_766_400_keys : fkeysOk D.NE_fr.x_766_400 = true := by decide +kernel
-theorem x_766_400_ok : refReport Index.ix D.NE_fr.x_766_400 = ([(2, "Art. 2", "eli/cc/1975/2223_2223_2223", "")], 3) := by decide +kernel
+theorem x_766_400_ok : refReport Index.ix D.NE_fr.x_766_400 = ([(2, "notes", "eli/cc/1975/2223_2223_2223", "")], 3) := by decide +kernel
 theorem x_766_401_keys : fkeysOk D.NE_fr.x_766_401 = true := by decide +kernel
 theorem x_766_401_ok : refReport Index.ix D.NE_fr.x_766_401 = ([], 2) := by decide +kernel
 theorem x_766_402_keys : fkeysOk D.NE_fr.x_766_402 = true := by decide +kernel
@@ -1126,13 +1128,13 @@ theorem x_767_10_ok : refReport Index.ix D.NE_fr.x_767_10 = ([], 0) := by decide
 theorem x_780_keys : fkeysOk D.NE_fr.x_780 = true := by decide +kernel
 theorem x_780_ok : refReport Index.ix D.NE_fr.x_780 = ([], 1) := by decide +kernel
 theorem x_800_1_keys : fkeysOk D.NE_fr.x_800_1 = true := by decide +kernel
-theorem x_800_1_ok : refReport Index.ix D.NE_fr.x_800_1 = ([], 46) := by decide +kernel
+theorem x_800_1_ok : refReport Index.ix D.NE_fr.x_800_1 = ([], 37) := by decide +kernel
 theorem x_800_10_keys : fkeysOk D.NE_fr.x_800_10 = true := by decide +kernel
 theorem x_800_10_ok : refReport Index.ix D.NE_fr.x_800_10 = ([], 0) := by decide +kernel
 theorem x_800_100_keys : fkeysOk D.NE_fr.x_800_100 = true := by decide +kernel
 theorem x_800_100_ok : refReport Index.ix D.NE_fr.x_800_100 = ([], 0) := by decide +kernel
 theorem x_800_100_01_keys : fkeysOk D.NE_fr.x_800_100_01 = true := by decide +kernel
-theorem x_800_100_01_ok : refReport Index.ix D.NE_fr.x_800_100_01 = ([(2, "Art. 70", "eli/cc/2022/491", "")], 6) := by decide +kernel
+theorem x_800_100_01_ok : refReport Index.ix D.NE_fr.x_800_100_01 = ([(2, "notes", "eli/cc/2022/491", "")], 3) := by decide +kernel
 theorem x_800_100_02_keys : fkeysOk D.NE_fr.x_800_100_02 = true := by decide +kernel
 theorem x_800_100_02_ok : refReport Index.ix D.NE_fr.x_800_100_02 = ([], 0) := by decide +kernel
 theorem x_800_100_05_keys : fkeysOk D.NE_fr.x_800_100_05 = true := by decide +kernel
@@ -1154,7 +1156,7 @@ theorem x_800_5_ok : refReport Index.ix D.NE_fr.x_800_5 = ([], 1) := by decide +
 theorem x_801_100_keys : fkeysOk D.NE_fr.x_801_100 = true := by decide +kernel
 theorem x_801_100_ok : refReport Index.ix D.NE_fr.x_801_100 = ([], 0) := by decide +kernel
 theorem x_801_102_keys : fkeysOk D.NE_fr.x_801_102 = true := by decide +kernel
-theorem x_801_102_ok : refReport Index.ix D.NE_fr.x_801_102 = ([(1, "Art. 14", "eli/cc/2019/3694_cc", ""), (2, "Art. 14", "eli/cc/2002/243", ""), (2, "Art. 14", "eli/cc/1960/590_635_621", "")], 0) := by decide +kernel
+theorem x_801_102_ok : refReport Index.ix D.NE_fr.x_801_102 = ([(1, "notes", "eli/cc/2019/3694_cc", ""), (2, "notes", "eli/cc/2002/243", ""), (2, "notes", "eli/cc/1960/590_635_621", "")], 0) := by decide +kernel
 theorem x_801_103_keys : fkeysOk D.NE_fr.x_801_103 = true := by decide +kernel
 theorem x_801_103_ok : refReport Index.ix D.NE_fr.x_801_103 = ([(1, "notes", "eli/cc/2019/3694_cc", "")], 0) := by decide +kernel
 theorem x_801_104_keys : fkeysOk D.NE_fr.x_801_104 = true := by decide +kernel
@@ -1162,7 +1164,7 @@ theorem x_801_104_ok : refReport Index.ix D.NE_fr.x_801_104 = ([], 0) := by deci
 theorem x_802_105_keys : fkeysOk D.NE_fr.x_802_105 = true := by decide +kernel
 theorem x_802_105_ok : refReport Index.ix D.NE_fr.x_802_105 = ([], 0) := by decide +kernel
 theorem x_802_310_keys : fkeysOk D.NE_fr.x_802_310 = true := by decide +kernel
-theorem x_802_310_ok : refReport Index.ix D.NE_fr.x_802_310 = ([], 3) := by decide +kernel
+theorem x_802_310_ok : refReport Index.ix D.NE_fr.x_802_310 = ([], 0) := by decide +kernel
 theorem x_802_4_keys : fkeysOk D.NE_fr.x_802_4 = true := by decide +kernel
 theorem x_802_4_ok : refReport Index.ix D.NE_fr.x_802_4 = ([], 1) := by decide +kernel
 theorem x_802_540_keys : fkeysOk D.NE_fr.x_802_540 = true := by decide +kernel
@@ -1172,9 +1174,9 @@ theorem x_802_550_ok : refReport Index.ix D.NE_fr.x_802_550 = ([], 2) := by deci
 theorem x_804_10_keys : fkeysOk D.NE_fr.x_804_10 = true := by decide +kernel
 theorem x_804_10_ok : refReport Index.ix D.NE_fr.x_804_10 = ([], 21) := by decide +kernel
 theorem x_804_30_keys : fkeysOk D.NE_fr.x_804_30 = true := by decide +kernel
-theorem x_804_30_ok : refReport Index.ix D.NE_fr.x_804_30 = ([(4, "Art. 2", "eli/cc/1952/241_241_245", "art_15_a"), (5, "Art. 15", "eli/cc/1952/241_241_245", "art_15"), (4, "Art. 15", "eli/cc/1952/241_241_245", "art_15_a")], 9) := by decide +kernel
+theorem x_804_30_ok : refReport Index.ix D.NE_fr.x_804_30 = ([(4, "Art. 4", "eli/cc/1952/241_241_245", "art_15_a"), (5, "Art. 20", "eli/cc/1952/241_241_245", "art_15"), (4, "Art. 20", "eli/cc/1952/241_241_245", "art_15_a")], 9) := by decide +kernel
 theorem x_804_8_keys : fkeysOk D.NE_fr.x_804_8 = true := by decide +kernel
-theorem x_804_8_ok : refReport Index.ix D.NE_fr.x_804_8 = ([], 8) := by decide +kernel
+theorem x_804_8_ok : refReport Index.ix D.NE_fr.x_804_8 = ([], 9) := by decide +kernel
 theorem x_804_80_keys : fkeysOk D.NE_fr.x_804_80 = true := by decide +kernel
 theorem x_804_80_ok : refReport Index.ix D.NE_fr.x_804_80 = ([], 3) := by decide +kernel
 theorem x_805_10_keys : fkeysOk D.NE_fr.x_805_10 = true := by decide +kernel
@@ -1194,7 +1196,7 @@ theorem x_805_30_ok : refReport Index.ix D.NE_fr.x_805_30 = ([], 13) := by decid
 theorem x_805_301_keys : fkeysOk D.NE_fr.x_805_301 = true := by decide +kernel
 theorem x_805_301_ok : refReport Index.ix D.NE_fr.x_805_301 = ([], 0) := by decide +kernel
 theorem x_805_301_2_keys : fkeysOk D.NE_fr.x_805_301_2 = true := by decide +kernel
-theorem x_805_301_2_ok : refReport Index.ix D.NE_fr.x_805_301_2 = ([(1, "Art. 8", "eli/cc/1986/1254_1254_1254", "")], 4) := by decide +kernel
+theorem x_805_301_2_ok : refReport Index.ix D.NE_fr.x_805_301_2 = ([(1, "notes", "eli/cc/1986/1254_1254_1254", "")], 4) := by decide +kernel
 theorem x_805_302_keys : fkeysOk D.NE_fr.x_805_302 = true := by decide +kernel
 theorem x_805_302_ok : refReport Index.ix D.NE_fr.x_805_302 = ([], 3) := by decide +kernel
 theorem x_805_60_keys : fkeysOk D.NE_fr.x_805_60 = true := by decide +kernel
@@ -1210,15 +1212,15 @@ theorem x_806_12_ok : refReport Index.ix D.NE_fr.x_806_12 = ([], 7) := by decide
 theorem x_806_13_keys : fkeysOk D.NE_fr.x_806_13 = true := by decide +kernel
 theorem x_806_13_ok : refReport Index.ix D.NE_fr.x_806_13 = ([], 2) := by decide +kernel
 theorem x_806_15_keys : fkeysOk D.NE_fr.x_806_15 = true := by decide +kernel
-theorem x_806_15_ok : refReport Index.ix D.NE_fr.x_806_15 = ([(1, "Art. 5", "eli/cc/2005/814", "")], 7) := by decide +kernel
+theorem x_806_15_ok : refReport Index.ix D.NE_fr.x_806_15 = ([(1, "notes", "eli/cc/2005/814", "")], 7) := by decide +kernel
 theorem x_807_10_keys : fkeysOk D.NE_fr.x_807_10 = true := by decide +kernel
 theorem x_807_10_ok : refReport Index.ix D.NE_fr.x_807_10 = ([(1, "Art. 3", "eli/cc/1974/1088_1089_1089", "")], 2) := by decide +kernel
 theorem x_807_13_keys : fkeysOk D.NE_fr.x_807_13 = true := by decide +kernel
-theorem x_807_13_ok : refReport Index.ix D.NE_fr.x_807_13 = ([(1, "Art. 21", "eli/cc/44/731_785_769", ""), (1, "Art. 21", "eli/cc/46/413_419_426", "")], 1) := by decide +kernel
+theorem x_807_13_ok : refReport Index.ix D.NE_fr.x_807_13 = ([(1, "Art. 24", "eli/cc/44/731_785_769", ""), (1, "notes", "eli/cc/46/413_419_426", "")], 1) := by decide +kernel
 theorem x_807_201_keys : fkeysOk D.NE_fr.x_807_201 = true := by decide +kernel
 theorem x_807_201_ok : refReport Index.ix D.NE_fr.x_807_201 = ([], 0) := by decide +kernel
 theorem x_807_301_keys : fkeysOk D.NE_fr.x_807_301 = true := by decide +kernel
-theorem x_807_301_ok : refReport Index.ix D.NE_fr.x_807_301 = ([], 2) := by decide +kernel
+theorem x_807_301_ok : refReport Index.ix D.NE_fr.x_807_301 = ([], 4) := by decide +kernel
 theorem x_810_40_keys : fkeysOk D.NE_fr.x_810_40 = true := by decide +kernel
 theorem x_810_40_ok : refReport Index.ix D.NE_fr.x_810_40 = ([], 9) := by decide +kernel
 theorem x_811_101_keys : fkeysOk D.NE_fr.x_811_101 = true := by decide +kernel
@@ -1232,13 +1234,13 @@ theorem x_811_30_ok : refReport Index.ix D.NE_fr.x_811_30 = ([], 1) := by decide
 theorem x_811_40_keys : fkeysOk D.NE_fr.x_811_40 = true := by decide +kernel
 theorem x_811_40_ok : refReport Index.ix D.NE_fr.x_811_40 = ([], 2) := by decide +kernel
 theorem x_813_10_keys : fkeysOk D.NE_fr.x_813_10 = true := by decide +kernel
-theorem x_813_10_ok : refReport Index.ix D.NE_fr.x_813_10 = ([], 25) := by decide +kernel
+theorem x_813_10_ok : refReport Index.ix D.NE_fr.x_813_10 = ([], 27) := by decide +kernel
 theorem x_813_100_keys : fkeysOk D.NE_fr.x_813_100 = true := by decide +kernel
-theorem x_813_100_ok : refReport Index.ix D.NE_fr.x_813_100 = ([], 25) := by decide +kernel
+theorem x_813_100_ok : refReport Index.ix D.NE_fr.x_813_100 = ([], 33) := by decide +kernel
 theorem x_813_100_0_keys : fkeysOk D.NE_fr.x_813_100_0 = true := by decide +kernel
-theorem x_813_100_0_ok : refReport Index.ix D.NE_fr.x_813_100_0 = ([], 1) := by decide +kernel
+theorem x_813_100_0_ok : refReport Index.ix D.NE_fr.x_813_100_0 = ([], 3) := by decide +kernel
 theorem x_813_100_01_keys : fkeysOk D.NE_fr.x_813_100_01 = true := by decide +kernel
-theorem x_813_100_01_ok : refReport Index.ix D.NE_fr.x_813_100_01 = ([], 2) := by decide +kernel
+theorem x_813_100_01_ok : refReport Index.ix D.NE_fr.x_813_100_01 = ([], 3) := by decide +kernel
 theorem x_813_102_keys : fkeysOk D.NE_fr.x_813_102 = true := by decide +kernel
 theorem x_813_102_ok : refReport Index.ix D.NE_fr.x_813_102 = ([], 2) := by decide +kernel
 theorem x_813_102_0_keys : fkeysOk D.NE_fr.x_813_102_0 = true := by decide +kernel
@@ -1246,19 +1248,19 @@ theorem x_813_102_0_ok : refReport Index.ix D.NE_fr.x_813_102_0 = ([], 3) := by 
 theorem x_813_103_keys : fkeysOk D.NE_fr.x_813_103 = true := by decide +kernel
 theorem x_813_103_ok : refReport Index.ix D.NE_fr.x_813_103 = ([], 4) := by decide +kernel
 theorem x_813_110_keys : fkeysOk D.NE_fr.x_813_110 = true := by decide +kernel
-theorem x_813_110_ok : refReport Index.ix D.NE_fr.x_813_110 = ([], 6) := by decide +kernel
+theorem x_813_110_ok : refReport Index.ix D.NE_fr.x_813_110 = ([], 7) := by decide +kernel
 theorem x_813_111_keys : fkeysOk D.NE_fr.x_813_111 = true := by decide +kernel
-theorem x_813_111_ok : refReport Index.ix D.NE_fr.x_813_111 = ([(2, "Art. 14", "eli/cc/2002/243", ""), (2, "Art. 14", "eli/cc/1960/590_635_621", "")], 9) := by decide +kernel
+theorem x_813_111_ok : refReport Index.ix D.NE_fr.x_813_111 = ([(2, "notes", "eli/cc/2002/243", ""), (2, "notes", "eli/cc/1960/590_635_621", "")], 9) := by decide +kernel
 theorem x_813_112_keys : fkeysOk D.NE_fr.x_813_112 = true := by decide +kernel
 theorem x_813_112_ok : refReport Index.ix D.NE_fr.x_813_112 = ([], 2) := by decide +kernel
 theorem x_813_113_keys : fkeysOk D.NE_fr.x_813_113 = true := by decide +kernel
 theorem x_813_113_ok : refReport Index.ix D.NE_fr.x_813_113 = ([], 2) := by decide +kernel
 theorem x_813_31_keys : fkeysOk D.NE_fr.x_813_31 = true := by decide +kernel
-theorem x_813_31_ok : refReport Index.ix D.NE_fr.x_813_31 = ([(1, "Art. 5", "eli/cc/1986/1791_1791_1791", "")], 0) := by decide +kernel
+theorem x_813_31_ok : refReport Index.ix D.NE_fr.x_813_31 = ([(1, "Art. 6", "eli/cc/1986/1791_1791_1791", "")], 0) := by decide +kernel
 theorem x_813_319_keys : fkeysOk D.NE_fr.x_813_319 = true := by decide +kernel
 theorem x_813_319_ok : refReport Index.ix D.NE_fr.x_813_319 = ([], 5) := by decide +kernel
 theorem x_820_10_keys : fkeysOk D.NE_fr.x_820_10 = true := by decide +kernel
-theorem x_820_10_ok : refReport Index.ix D.NE_fr.x_820_10 = ([(5, "Art. 19", "eli/cc/1959/827_857_845", "art_81")], 13) := by decide +kernel
+theorem x_820_10_ok : refReport Index.ix D.NE_fr.x_820_10 = ([(5, "Art. 20", "eli/cc/1959/827_857_845", "art_81")], 13) := by decide +kernel
 theorem x_820_101_keys : fkeysOk D.NE_fr.x_820_101 = true := by decide +kernel
 theorem x_820_101_ok : refReport Index.ix D.NE_fr.x_820_101 = ([], 4) := by decide +kernel
 theorem x_820_102_keys : fkeysOk D.NE_fr.x_820_102 = true := by decide +kernel
@@ -1268,7 +1270,7 @@ theorem x_820_104_ok : refReport Index.ix D.NE_fr.x_820_104 = ([], 9) := by deci
 theorem x_820_105_keys : fkeysOk D.NE_fr.x_820_105 = true := by decide +kernel
 theorem x_820_105_ok : refReport Index.ix D.NE_fr.x_820_105 = ([], 0) := by decide +kernel
 theorem x_820_22_keys : fkeysOk D.NE_fr.x_820_22 = true := by decide +kernel
-theorem x_820_22_ok : refReport Index.ix D.NE_fr.x_820_22 = ([(2, "notes", "eli/cc/2014/245", "")], 5) := by decide +kernel
+theorem x_820_22_ok : refReport Index.ix D.NE_fr.x_820_22 = ([(2, "notes", "eli/cc/2014/245", "")], 8) := by decide +kernel
 theorem x_820_220_keys : fkeysOk D.NE_fr.x_820_220 = true := by decide +kernel
 theorem x_820_220_ok : refReport Index.ix D.NE_fr.x_820_220 = ([], 1) := by decide +kernel
 theorem x_820_221_keys : fkeysOk D.NE_fr.x_820_221 = true := by decide +kernel
@@ -1276,9 +1278,9 @@ theorem x_820_221_ok : refReport Index.ix D.NE_fr.x_820_221 = ([], 0) := by deci
 theorem x_820_223_keys : fkeysOk D.NE_fr.x_820_223 = true := by decide +kernel
 theorem x_820_223_ok : refReport Index.ix D.NE_fr.x_820_223 = ([], 0) := by decide +kernel
 theorem x_820_30_keys : fkeysOk D.NE_fr.x_820_30 = true := by decide +kernel
-theorem x_820_30_ok : refReport Index.ix D.NE_fr.x_820_30 = ([], 6) := by decide +kernel
+theorem x_820_30_ok : refReport Index.ix D.NE_fr.x_820_30 = ([], 7) := by decide +kernel
 theorem x_820_301_keys : fkeysOk D.NE_fr.x_820_301 = true := by decide +kernel
-theorem x_820_301_ok : refReport Index.ix D.NE_fr.x_820_301 = ([], 2) := by decide +kernel
+theorem x_820_301_ok : refReport Index.ix D.NE_fr.x_820_301 = ([], 3) := by decide +kernel
 theorem x_820_301_01_keys : fkeysOk D.NE_fr.x_820_301_01 = true := by decide +kernel
 theorem x_820_301_01_ok : refReport Index.ix D.NE_fr.x_820_301_01 = ([], 0) := by decide +kernel
 theorem x_820_301_02_keys : fkeysOk D.NE_fr.x_820_301_02 = true := by decide +kernel
@@ -1286,35 +1288,35 @@ theorem x_820_301_02_ok : refReport Index.ix D.NE_fr.x_820_301_02 = ([], 0) := b
 theorem x_820_301_03_keys : fkeysOk D.NE_fr.x_820_301_03 = true := by decide +kernel
 theorem x_820_301_03_ok : refReport Index.ix D.NE_fr.x_820_301_03 = ([], 1) := by decide +kernel
 theorem x_820_304_keys : fkeysOk D.NE_fr.x_820_304 = true := by decide +kernel
-theorem x_820_304_ok : refReport Index.ix D.NE_fr.x_820_304 = ([], 14) := by decide +kernel
+theorem x_820_304_ok : refReport Index.ix D.NE_fr.x_820_304 = ([], 15) := by decide +kernel
 theorem x_820_305_keys : fkeysOk D.NE_fr.x_820_305 = true := by decide +kernel
 theorem x_820_305_ok : refReport Index.ix D.NE_fr.x_820_305 = ([], 1) := by decide +kernel
 theorem x_821_10_keys : fkeysOk D.NE_fr.x_821_10 = true := by decide +kernel
-theorem x_821_10_ok : refReport Index.ix D.NE_fr.x_821_10 = ([(4, "", "eli/cc/1995/1328_1328_1328", "art_11"), (4, "Art. 42", "eli/cc/1995/1328_1328_1328", "art_12")], 11) := by decide +kernel
+theorem x_821_10_ok : refReport Index.ix D.NE_fr.x_821_10 = ([(1, "Art. 45", "eli/cc/28/353_351_341", "")], 7) := by decide +kernel
 theorem x_821_101_keys : fkeysOk D.NE_fr.x_821_101 = true := by decide +kernel
-theorem x_821_101_ok : refReport Index.ix D.NE_fr.x_821_101 = ([], 12) := by decide +kernel
+theorem x_821_101_ok : refReport Index.ix D.NE_fr.x_821_101 = ([], 11) := by decide +kernel
 theorem x_821_102_keys : fkeysOk D.NE_fr.x_821_102 = true := by decide +kernel
 theorem x_821_102_ok : refReport Index.ix D.NE_fr.x_821_102 = ([], 0) := by decide +kernel
 theorem x_821_102_10_keys : fkeysOk D.NE_fr.x_821_102_10 = true := by decide +kernel
-theorem x_821_102_10_ok : refReport Index.ix D.NE_fr.x_821_102_10 = ([], 5) := by decide +kernel
+theorem x_821_102_10_ok : refReport Index.ix D.NE_fr.x_821_102_10 = ([], 2) := by decide +kernel
 theorem x_821_103_keys : fkeysOk D.NE_fr.x_821_103 = true := by decide +kernel
 theorem x_821_103_ok : refReport Index.ix D.NE_fr.x_821_103 = ([], 0) := by decide +kernel
 theorem x_821_104_keys : fkeysOk D.NE_fr.x_821_104 = true := by decide +kernel
 theorem x_821_104_ok : refReport Index.ix D.NE_fr.x_821_104 = ([], 0) := by decide +kernel
 theorem x_821_105_keys : fkeysOk D.NE_fr.x_821_105 = true := by decide +kernel
-theorem x_821_105_ok : refReport Index.ix D.NE_fr.x_821_105 = ([(1, "", "eli/cc/1978/1836_1836_1836", "")], 6) := by decide +kernel
+theorem x_821_105_ok : refReport Index.ix D.NE_fr.x_821_105 = ([(1, "", "eli/cc/1978/1836_1836_1836", "")], 5) := by decide +kernel
 theorem x_821_107_keys : fkeysOk D.NE_fr.x_821_107 = true := by decide +kernel
-theorem x_821_107_ok : refReport Index.ix D.NE_fr.x_821_107 = ([], 8) := by decide +kernel
+theorem x_821_107_ok : refReport Index.ix D.NE_fr.x_821_107 = ([], 5) := by decide +kernel
 theorem x_821_121_2_keys : fkeysOk D.NE_fr.x_821_121_2 = true := by decide +kernel
-theorem x_821_121_2_ok : refReport Index.ix D.NE_fr.x_821_121_2 = ([], 1) := by decide +kernel
+theorem x_821_121_2_ok : refReport Index.ix D.NE_fr.x_821_121_2 = ([], 0) := by decide +kernel
 theorem x_821_121_20_keys : fkeysOk D.NE_fr.x_821_121_20 = true := by decide +kernel
-theorem x_821_121_20_ok : refReport Index.ix D.NE_fr.x_821_121_20 = ([], 8) := by decide +kernel
+theorem x_821_121_20_ok : refReport Index.ix D.NE_fr.x_821_121_20 = ([], 0) := by decide +kernel
 theorem x_821_121_33_keys : fkeysOk D.NE_fr.x_821_121_33 = true := by decide +kernel
-theorem x_821_121_33_ok : refReport Index.ix D.NE_fr.x_821_121_33 = ([], 3) := by decide +kernel
+theorem x_821_121_33_ok : refReport Index.ix D.NE_fr.x_821_121_33 = ([], 2) := by decide +kernel
 theorem x_821_121_34_keys : fkeysOk D.NE_fr.x_821_121_34 = true := by decide +kernel
-theorem x_821_121_34_ok : refReport Index.ix D.NE_fr.x_821_121_34 = ([], 3) := by decide +kernel
+theorem x_821_121_34_ok : refReport Index.ix D.NE_fr.x_821_121_34 = ([], 1) := by decide +kernel
 theorem x_821_128_keys : fkeysOk D.NE_fr.x_821_128 = true := by decide +kernel
-theorem x_821_128_ok : refReport Index.ix D.NE_fr.x_821_128 = ([], 2) := by decide +kernel
+theorem x_821_128_ok : refReport Index.ix D.NE_fr.x_821_128 = ([], 1) := by decide +kernel
 theorem x_821_204_keys : fkeysOk D.NE_fr.x_821_204 = true := by decide +kernel
 theorem x_821_204_ok : refReport Index.ix D.NE_fr.x_821_204 = ([], 5) := by decide +kernel
 theorem x_821_204_1_keys : fkeysOk D.NE_fr.x_821_204_1 = true := by decide +kernel
@@ -1338,7 +1340,7 @@ theorem x_822_313_ok : refReport Index.ix D.NE_fr.x_822_313 = ([], 0) := by deci
 theorem x_822_32_keys : fkeysOk D.NE_fr.x_822_32 = true := by decide +kernel
 theorem x_822_32_ok : refReport Index.ix D.NE_fr.x_822_32 = ([], 1) := by decide +kernel
 theorem x_823_201_keys : fkeysOk D.NE_fr.x_823_201 = true := by decide +kernel
-theorem x_823_201_ok : refReport Index.ix D.NE_fr.x_823_201 = ([], 11) := by decide +kernel
+theorem x_823_201_ok : refReport Index.ix D.NE_fr.x_823_201 = ([], 14) := by decide +kernel
 theorem x_823_201_1_keys : fkeysOk D.NE_fr.x_823_201_1 = true := by decide +kernel
 theorem x_823_201_1_ok : refReport Index.ix D.NE_fr.x_823_201_1 = ([], 4) := by decide +kernel
 theorem x_823_31_keys : fkeysOk D.NE_fr.x_823_31 = true := by decide +kernel
@@ -1346,9 +1348,9 @@ theorem x_823_31_ok : refReport Index.ix D.NE_fr.x_823_31 = ([], 6) := by decide
 theorem x_824_0_keys : fkeysOk D.NE_fr.x_824_0 = true := by decide +kernel
 theorem x_824_0_ok : refReport Index.ix D.NE_fr.x_824_0 = ([], 1) := by decide +kernel
 theorem x_831_0_keys : fkeysOk D.NE_fr.x_831_0 = true := by decide +kernel
-theorem x_831_0_ok : refReport Index.ix D.NE_fr.x_831_0 = ([(1, "Art. 79", "eli/cc/2019/2206_cc", "")], 6) := by decide +kernel
+theorem x_831_0_ok : refReport Index.ix D.NE_fr.x_831_0 = ([(1, "notes", "eli/cc/2019/2206_cc", "")], 6) := by decide +kernel
 theorem x_831_01_keys : fkeysOk D.NE_fr.x_831_01 = true := by decide +kernel
-theorem x_831_01_ok : refReport Index.ix D.NE_fr.x_831_01 = ([], 3) := by decide +kernel
+theorem x_831_01_ok : refReport Index.ix D.NE_fr.x_831_01 = ([], 2) := by decide +kernel
 theorem x_831_02_keys : fkeysOk D.NE_fr.x_831_02 = true := by decide +kernel
 theorem x_831_02_ok : refReport Index.ix D.NE_fr.x_831_02 = ([], 2) := by decide +kernel
 theorem x_831_03_keys : fkeysOk D.NE_fr.x_831_03 = true := by decide +kernel
@@ -1364,7 +1366,7 @@ theorem x_831_4_ok : refReport Index.ix D.NE_fr.x_831_4 = ([], 0) := by decide +
 theorem x_831_40_keys : fkeysOk D.NE_fr.x_831_40 = true := by decide +kernel
 theorem x_831_40_ok : refReport Index.ix D.NE_fr.x_831_40 = ([], 0) := by decide +kernel
 theorem x_832_0_keys : fkeysOk D.NE_fr.x_832_0 = true := by decide +kernel
-theorem x_832_0_ok : refReport Index.ix D.NE_fr.x_832_0 = ([], 2) := by decide +kernel
+theorem x_832_0_ok : refReport Index.ix D.NE_fr.x_832_0 = ([], 3) := by decide +kernel
 theorem x_832_10_keys : fkeysOk D.NE_fr.x_832_10 = true := by decide +kernel
 theorem x_832_10_ok : refReport Index.ix D.NE_fr.x_832_10 = ([], 0) := by decide +kernel
 theorem x_832_101_keys : fkeysOk D.NE_fr.x_832_101 = true := by decide +kernel
@@ -1378,11 +1380,11 @@ theorem x_832_104_ok : refReport Index.ix D.NE_fr.x_832_104 = ([], 0) := by deci
 theorem x_832_105_keys : fkeysOk D.NE_fr.x_832_105 = true := by decide +kernel
 theorem x_832_105_ok : refReport Index.ix D.NE_fr.x_832_105 = ([], 1) := by decide +kernel
 theorem x_832_30_keys : fkeysOk D.NE_fr.x_832_30 = true := by decide +kernel
-theorem x_832_30_ok : refReport Index.ix D.NE_fr.x_832_30 = ([], 4) := by decide +kernel
+theorem x_832_30_ok : refReport Index.ix D.NE_fr.x_832_30 = ([], 1) := by decide +kernel
 theorem x_832_300_keys : fkeysOk D.NE_fr.x_832_300 = true := by decide +kernel
 theorem x_832_300_ok : refReport Index.ix D.NE_fr.x_832_300 = ([], 1) := by decide +kernel
 theorem x_832_33_keys : fkeysOk D.NE_fr.x_832_33 = true := by decide +kernel
-theorem x_832_33_ok : refReport Index.ix D.NE_fr.x_832_33 = ([], 2) := by decide +kernel
+theorem x_832_33_ok : refReport Index.ix D.NE_fr.x_832_33 = ([], 1) := by decide +kernel
 theorem x_832_35_keys : fkeysOk D.NE_fr.x_832_35 = true := by decide +kernel
 theorem x_832_35_ok : refReport Index.ix D.NE_fr.x_832_35 = ([], 0) := by decide +kernel
 theorem x_832_36_keys : fkeysOk D.NE_fr.x_832_36 = true := by decide +kernel
@@ -1456,7 +1458,7 @@ theorem x_910_11_ok : refReport Index.ix D.NE_fr.x_910_11 = ([], 3) := by decide
 theorem x_913_1_keys : fkeysOk D.NE_fr.x_913_1 = true := by decide +kernel
 theorem x_913_1_ok : refReport Index.ix D.NE_fr.x_913_1 = ([], 11) := by decide +kernel
 theorem x_913_10_keys : fkeysOk D.NE_fr.x_913_10 = true := by decide +kernel
-theorem x_913_10_ok : refReport Index.ix D.NE_fr.x_913_10 = ([], 14) := by decide +kernel
+theorem x_913_10_ok : refReport Index.ix D.NE_fr.x_913_10 = ([], 15) := by decide +kernel
 theorem x_915_20_keys : fkeysOk D.NE_fr.x_915_20 = true := by decide +kernel
 theorem x_915_20_ok : refReport Index.ix D.NE_fr.x_915_20 = ([], 0) := by decide +kernel
 theorem x_916_120_keys : fkeysOk D.NE_fr.x_916_120 = true := by decide +kernel
@@ -1469,6 +1471,8 @@ theorem x_916_120_7_keys : fkeysOk D.NE_fr.x_916_120_7 = true := by decide +kern
 theorem x_916_120_7_ok : refReport Index.ix D.NE_fr.x_916_120_7 = ([], 0) := by decide +kernel
 theorem x_916_120_8_keys : fkeysOk D.NE_fr.x_916_120_8 = true := by decide +kernel
 theorem x_916_120_8_ok : refReport Index.ix D.NE_fr.x_916_120_8 = ([], 0) := by decide +kernel
+theorem x_916_120_9_keys : fkeysOk D.NE_fr.x_916_120_9 = true := by decide +kernel
+theorem x_916_120_9_ok : refReport Index.ix D.NE_fr.x_916_120_9 = ([], 1) := by decide +kernel
 theorem x_916_201_keys : fkeysOk D.NE_fr.x_916_201 = true := by decide +kernel
 theorem x_916_201_ok : refReport Index.ix D.NE_fr.x_916_201 = ([], 0) := by decide +kernel
 theorem x_916_310_0_keys : fkeysOk D.NE_fr.x_916_310_0 = true := by decide +kernel
@@ -1508,9 +1512,9 @@ theorem x_921_101_1_ok : refReport Index.ix D.NE_fr.x_921_101_1 = ([], 0) := by 
 theorem x_921_109_keys : fkeysOk D.NE_fr.x_921_109 = true := by decide +kernel
 theorem x_921_109_ok : refReport Index.ix D.NE_fr.x_921_109 = ([], 1) := by decide +kernel
 theorem x_922_10_keys : fkeysOk D.NE_fr.x_922_10 = true := by decide +kernel
-theorem x_922_10_ok : refReport Index.ix D.NE_fr.x_922_10 = ([], 10) := by decide +kernel
+theorem x_922_10_ok : refReport Index.ix D.NE_fr.x_922_10 = ([], 12) := by decide +kernel
 theorem x_922_101_keys : fkeysOk D.NE_fr.x_922_101 = true := by decide +kernel
-theorem x_922_101_ok : refReport Index.ix D.NE_fr.x_922_101 = ([], 4) := by decide +kernel
+theorem x_922_101_ok : refReport Index.ix D.NE_fr.x_922_101 = ([], 6) := by decide +kernel
 theorem x_922_101_1_keys : fkeysOk D.NE_fr.x_922_101_1 = true := by decide +kernel
 theorem x_922_101_1_ok : refReport Index.ix D.NE_fr.x_922_101_1 = ([], 6) := by decide +kernel
 theorem x_922_101_2_keys : fkeysOk D.NE_fr.x_922_101_2 = true := by decide +kernel
@@ -1540,7 +1544,7 @@ theorem x_931_12_ok : refReport Index.ix D.NE_fr.x_931_12 = ([], 0) := by decide
 theorem x_933_10_keys : fkeysOk D.NE_fr.x_933_10 = true := by decide +kernel
 theorem x_933_10_ok : refReport Index.ix D.NE_fr.x_933_10 = ([], 0) := by decide +kernel
 theorem x_933_103_keys : fkeysOk D.NE_fr.x_933_103 = true := by decide +kernel
-theorem x_933_103_ok : refReport Index.ix D.NE_fr.x_933_103 = ([], 4) := by decide +kernel
+theorem x_933_103_ok : refReport Index.ix D.NE_fr.x_933_103 = ([], 5) := by decide +kernel
 theorem x_933_103_01_keys : fkeysOk D.NE_fr.x_933_103_01 = true := by decide +kernel
 theorem x_933_103_01_ok : refReport Index.ix D.NE_fr.x_933_103_01 = ([], 2) := by decide +kernel
 theorem x_933_20_keys : fkeysOk D.NE_fr.x_933_20 = true := by decide +kernel
@@ -1556,7 +1560,7 @@ theorem x_933_402_ok : refReport Index.ix D.NE_fr.x_933_402 = ([], 0) := by deci
 theorem x_933_402_1_keys : fkeysOk D.NE_fr.x_933_402_1 = true := by decide +kernel
 theorem x_933_402_1_ok : refReport Index.ix D.NE_fr.x_933_402_1 = ([], 0) := by decide +kernel
 theorem x_933_515_keys : fkeysOk D.NE_fr.x_933_515 = true := by decide +kernel
-theorem x_933_515_ok : refReport Index.ix D.NE_fr.x_933_515 = ([(2, "Art. 39", "eli/cc/2022/491", "")], 23) := by decide +kernel
+theorem x_933_515_ok : refReport Index.ix D.NE_fr.x_933_515 = ([(2, "Art. 45", "eli/cc/2022/491", "")], 23) := by decide +kernel
 theorem x_933_517_keys : fkeysOk D.NE_fr.x_933_517 = true := by decide +kernel
 theorem x_933_517_ok : refReport Index.ix D.NE_fr.x_933_517 = ([], 7) := by decide +kernel
 theorem x_933_52_keys : fkeysOk D.NE_fr.x_933_52 = true := by decide +kernel
@@ -1564,9 +1568,9 @@ theorem x_933_52_ok : refReport Index.ix D.NE_fr.x_933_52 = ([], 6) := by decide
 theorem x_933_53_keys : fkeysOk D.NE_fr.x_933_53 = true := by decide +kernel
 theorem x_933_53_ok : refReport Index.ix D.NE_fr.x_933_53 = ([], 0) := by decide +kernel
 theorem x_941_01_keys : fkeysOk D.NE_fr.x_941_01 = true := by decide +kernel
-theorem x_941_01_ok : refReport Index.ix D.NE_fr.x_941_01 = ([(1, "Art. 56", "eli/cc/39/353_361_363", ""), (1, "Art. 57", "eli/cc/2013/2096_cc", "")], 6) := by decide +kernel
+theorem x_941_01_ok : refReport Index.ix D.NE_fr.x_941_01 = ([(1, "Art. 56", "eli/cc/39/353_361_363", ""), (1, "notes", "eli/cc/2013/2096_cc", "")], 6) := by decide +kernel
 theorem x_941_010_keys : fkeysOk D.NE_fr.x_941_010 = true := by decide +kernel
-theorem x_941_010_ok : refReport Index.ix D.NE_fr.x_941_010 = ([(1, "Art. 81", "eli/cc/2013/2096_cc", "")], 2) := by decide +kernel
+theorem x_941_010_ok : refReport Index.ix D.NE_fr.x_941_010 = ([(1, "notes", "eli/cc/2013/2096_cc", "")], 2) := by decide +kernel
 theorem x_941_011_keys : fkeysOk D.NE_fr.x_941_011 = true := by decide +kernel
 theorem x_941_011_ok : refReport Index.ix D.NE_fr.x_941_011 = ([], 1) := by decide +kernel
 theorem x_941_011_1_keys : fkeysOk D.NE_fr.x_941_011_1 = true := by decide +kernel
@@ -1586,9 +1590,9 @@ theorem x_941_71_ok : refReport Index.ix D.NE_fr.x_941_71 = ([], 0) := by decide
 theorem x_941_72_keys : fkeysOk D.NE_fr.x_941_72 = true := by decide +kernel
 theorem x_941_72_ok : refReport Index.ix D.NE_fr.x_941_72 = ([], 0) := by decide +kernel
 theorem x_944_151_keys : fkeysOk D.NE_fr.x_944_151 = true := by decide +kernel
-theorem x_944_151_ok : refReport Index.ix D.NE_fr.x_944_151 = ([(1, "Art. 7", "eli/cc/1998/2620_2620_2620", "")], 3) := by decide +kernel
+theorem x_944_151_ok : refReport Index.ix D.NE_fr.x_944_151 = ([(1, "notes", "eli/cc/1998/2620_2620_2620", "")], 3) := by decide +kernel
 theorem x_944_161_keys : fkeysOk D.NE_fr.x_944_161 = true := by decide +kernel
-theorem x_944_161_ok : refReport Index.ix D.NE_fr.x_944_161 = ([], 4) := by decide +kernel
+theorem x_944_161_ok : refReport Index.ix D.NE_fr.x_944_161 = ([], 6) := by decide +kernel
 theorem x_961_1_keys : fkeysOk D.NE_fr.x_961_1 = true := by decide +kernel
 theorem x_961_1_ok : refReport Index.ix D.NE_fr.x_961_1 = ([], 3) := by decide +kernel
 theorem x_961_10_keys : fkeysOk D.NE_fr.x_961_10 = true := by decide +kernel

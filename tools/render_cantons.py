@@ -13,6 +13,7 @@ floats one decimal, None prints "n/a"); partials `{{> canton_table}}`, `{{> coun
 `{{> drift_table}}`, `{{> portal_table}}`, `{{> agreement_table}}`. A missing key or a leftover
 placeholder fails the run. No federal number is read here.
 """
+import csv
 import json
 import re
 import sys
@@ -38,6 +39,7 @@ def load():
            "consprec": j("results/cantons/consistency/precision.json"),
            "tc": j("results/cantons/textchecks.json"),
            "textonly": j("results/cantons/textonly/dates_summary.json"),
+           "tofed": j("results/cantons/textonly/fedrefs_summary.json"),
            "neportal": {k: v for k, v in j("results/cantons/consistency/ne_portal.json").items() if not k.endswith("items")}}
     snap = (ROOT / "SNAPSHOT_CANTONS").read_text().splitlines()
     src["snapshot"] = {"primary_commit": re.search(r"benjamin-arfa/swiss-law main ([0-9a-f]{40})", "\n".join(snap)).group(1),
@@ -65,6 +67,17 @@ def load():
         src["derived"].update({
             "to_cantons": len({k.split("/")[0] for k in to["cantons"]}),
             "to_impossible": max(len(f.read_text(encoding="utf-8").splitlines()) - 1, 0) if f.exists() else 0,
+        })
+    tf = src["tofed"]
+    if tf:  # Check 2 on the same text: alerts as in the atlas (tools/build_site_atlas.py `alerts`)
+        with open(ROOT / "results" / "cantons" / "textonly" / "fedrefs_findings.csv", newline="", encoding="utf-8") as f:
+            cls = [r["class"] for r in csv.DictReader(f)]
+        t = tf["total"]
+        src["derived"].update({
+            "to_fr_refs": t.get("refs_act", 0) + t.get("refs_article", 0),
+            "to_fr_ok": t.get("class_ok", 0), "to_fr_unresolved": t.get("class_unresolved", 0),
+            "to_fr_alerts": sum(c in ("act_repealed", "article_repealed", "article_absent") for c in cls),
+            "to_fr_theorems": 2 * t.get("acts", 0),
         })
     tc = src["tc"]
     if tc:
@@ -226,7 +239,7 @@ def consistency_sources(src):
     site = _j.loads((ROOT / "site" / "data" / "cantons" / "consistency.json").read_text())
     label = {"arfa": "benjamin-arfa/swiss-law rendering (portal-checked sample)", "lexwork": "official portal (LexWork)",
              "ti-html": "official portal (Raccolta delle leggi)", "ge-html": "official portal (silgeneve.ch)",
-             "vd-akn": "official portal (BLV)", "ne-rendering": "benjamin-arfa/swiss-law only (portal unreachable): unverified",
+             "vd-akn": "official portal (BLV)", "ne-html": "official portal (rsn.ne.ch)",
              "mixed": "mixed"}
     rows = ["| Canton | Read from | Acts checked | Acts with an article-numbering gap |", "|---|---|---:|---:|"]
     for ct, v in sorted(site["cantons"].items()):

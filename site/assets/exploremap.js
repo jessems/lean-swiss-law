@@ -51,7 +51,6 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
   const numBucket = (id) => {
     const c = cons[id];
     if (!c || c.status !== "checked") return "na";
-    if (c.source === "ne-rendering") return "uv";  // read from a rendering the portal could not confirm
     const v = c.article_gap_per_100_acts || 0;
     return v === 0 ? "0" : v < 0.3 ? "1" : v < 0.6 ? "2" : "3";
   };
@@ -188,7 +187,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     if (r.startsWith("PDF")) return t("xmap_num_reason_pdf");
     return t("xmap_num_reason_none");
   }
-  const srcLabel = (src) => t(src === "arfa" ? "xmap_src_arfa" : src === "ne-rendering" ? "xmap_src_ne" : "xmap_src_official");
+  const srcLabel = (src) => t(src === "arfa" ? "xmap_src_arfa" : "xmap_src_official");
   function showTip(id, evt) {
     if (mode === "numbering") {
       tip.innerHTML = `<strong>${escHtml(cantonName(id, lang))}</strong> ${chips(OFFICIAL[id] || [])}<div class="xmap-tip-status">${escHtml(numTip(id))}</div>`;
@@ -353,8 +352,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
         <span class="xmap-pub ${v.published_as === "findings" ? "is-pub" : ""}">${escHtml(v.published_as === "findings" ? t("xmap_pub_findings") : t("xmap_pub_unverified"))}</span></li>`;
     };
     if (!selected) {
-      // unverified (rendering-only, portal unreachable) cantons are not counted in the totals
-      const checked = Object.values(cons).filter((c) => c.status === "checked" && c.source !== "ne-rendering");
+      const checked = Object.values(cons).filter((c) => c.status === "checked");
       panel.innerHTML = `
         <h3>${escHtml(t("xmap_num_intro_title"))}</h3>
         <p class="muted">${escHtml(t("xmap_num_intro"))}</p>
@@ -483,8 +481,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
       legend.innerHTML = `<span><i class="xl xl-num0"></i>0</span><span><i class="xl xl-num1"></i>&lt; 0.3</span>
         <span><i class="xl xl-num2"></i>0.3–0.6</span><span><i class="xl xl-num3"></i>≥ 0.6</span>
         <span class="muted">${escHtml(t("xmap_num_leg_unit"))}</span>
-        <span><i class="xl xl-single"></i>${escHtml(t("xmap_num_leg_na"))}</span>
-        <span><i class="xl xl-uv"></i>${escHtml(t("xmap_num_leg_uv"))}</span>`;
+        <span><i class="xl xl-single"></i>${escHtml(t("xmap_num_leg_na"))}</span>`;
       return;
     }
     legend.innerHTML = mode === "coverage"

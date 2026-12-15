@@ -136,6 +136,18 @@ def findings(arts, paras, lets):
     return out
 
 
+def typed_findings(arts, paras, lets):
+    """findings() with the kind of sequence each jump comes from: article, paragraph or label. The
+    place alone cannot tell: a list directly under an article has the article's eid, like the
+    article's paragraph sequence."""
+    out = [("article", "", a, b) for a, b in jumps(arts)]
+    for eid, l in paras:
+        out += [("paragraph", eid, a, b) for a, b in jumps([0] + l)]
+    for eid, l in lets:
+        out += [("label", eid, a, b) for a, b in jumps([0] + l)]
+    return out
+
+
 def lean_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
@@ -158,7 +170,8 @@ SOURCE_LABEL = {"arfa": "benjamin-arfa/swiss-law (structured rendering)",
                 "ti-html": "official portal (Raccolta delle leggi, HTML)",
                 "ge-html": "official portal (silgeneve.ch, HTML)",
                 "vd-akn": "official portal (BLV, Akoma Ntoso HTML)",
-                "ne-rendering": "benjamin-arfa/swiss-law (copied from rsn.ne.ch; portal unreachable)"}
+                "ne-rendering": "benjamin-arfa/swiss-law (copied from rsn.ne.ch; portal unreachable)",
+                "ne-html": "official portal (rsn.ne.ch, HTML)"}
 NOT_CHECKABLE = {"ZH": "official consolidated text is published as PDF only",
                  "JU": "official consolidated text is published as PDF only",
                  "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}
@@ -211,11 +224,12 @@ def main():
               f"set_option maxRecDepth 100000\n\nnamespace ChLaw.Consistency.C.{mod}\nopen ChLaw.Consistency\n"]
         for number, arts, paras, lets, page in entries:
             fs = findings(arts, paras, lets)
+            typed = typed_findings(arts, paras, lets)
+            assert [(e, x, y) for _, e, x, y in typed] == fs
             c["acts"] += 1
             c["articles"] += len(arts)
             c["acts_with_findings"] += bool(fs)
-            for eid, a, b in fs:
-                kind = ("article" if eid == "" else "label" if ("/" in eid or eid.endswith("#n")) else "paragraph")
+            for kind, eid, a, b in typed:
                 kind_full = f"{kind}_{'gap' if b > a + 1 else 'order'}"
                 c[kind_full] += 1
                 rows.append([CT, lang, number, kind_full, eid.replace("#n", ""), a, b, P.slug_of(number), source, page])
