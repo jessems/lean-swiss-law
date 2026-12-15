@@ -30,6 +30,8 @@ They come from a recheck of `results/tierb_refs_de.csv.gz` at `4a90f95`, run wit
 
 ## Check it
 
+Nothing here runs in CI. To check the rows by hand, download the binary for your platform from the [Checkable CLI 0.1.0 release](https://github.com/checkablelaw/checkable-cli/releases/tag/v0.1.0), compare its sha256 with the release's `SHA256SUMS`, and run it from the repository root:
+
 ```
 check law vlrs
 ```
