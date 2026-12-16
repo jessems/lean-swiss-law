@@ -250,9 +250,9 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 
 ### Check 3: references to acts of the same canton
 
-74,144 references in 20 cantons, 57,104 resolved, 17,040 unresolved. 2,372 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,527 days (10th–90th percentile 1,074–6,552 days); under 1 year 124, 1–5 years 425, 5–10 years 661, 10 years or more 1,162.
+74,144 references in 20 cantons, 57,147 resolved, 16,997 unresolved. 2,428 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,418 days (10th–90th percentile 1,074–6,521 days); under 1 year 135, 1–5 years 428, 5–10 years 689, 10 years or more 1,176.
 
-| Canton | Act versions | References | Resolved | Unresolved | Target in force | target act repealed (official index) | target number not in the official index | target number not in the official index of acts in force (Ticino: repealed or wrong number) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
+| Canton | Act versions | References | Resolved | Unresolved | Target in force | target act repealed (official index) | target number not in the official index | target act no longer in the official index of acts in force (Ticino, archived index states since 2013) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | AG | 401 | 1,613 | 1,385 | 228 | 1,269 | 5 | 0 | 0 | 0 | 111 |
 | AI | 389 | 404 | 211 | 193 | 207 | 0 | 0 | 0 | 0 | 4 |
@@ -270,7 +270,7 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 | SH | 429 | 1,178 | 713 | 465 | 684 | 0 | 1 | 0 | 0 | 28 |
 | SO | 416 | 2,740 | 2,239 | 501 | 1,801 | 7 | 0 | 0 | 1 | 430 |
 | TG | 456 | 938 | 808 | 130 | 795 | 0 | 0 | 0 | 0 | 13 |
-| TI | 611 | 1,913 | 1,340 | 573 | 1,323 | 0 | 0 | 1 | 0 | 16 |
+| TI | 611 | 1,913 | 1,383 | 530 | 1,327 | 0 | 0 | 1 | 2 | 53 |
 | UR | 373 | 2,368 | 2,109 | 259 | 2,084 | 0 | 16 | 0 | 0 | 9 |
 | VS | 1,344 | 4,960 | 3,066 | 1,894 | 3,045 | 5 | 0 | 0 | 0 | 16 |
 | ZG | 628 | 2,755 | 2,289 | 466 | 2,191 | 5 | 0 | 0 | 0 | 93 |
@@ -288,15 +288,16 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 | target act repealed (official index) | it | 3 | 3 | 2 | 0 | 1 | 0 | 0 | 66.7 % | 20.8–93.9 % | unverified candidates |
 | target number not in the official index | de | 28 | 25 | 19 | 0 | 6 | 0 | 3 | 76.0 % | 56.6–88.5 % | unverified candidates |
 | target number not in the official index | fr | 6 | 6 | 1 | 0 | 5 | 0 | 0 | 16.7 % | 3.0–56.4 % | unverified candidates |
-| target number not in the official index of acts in force (Ticino: repealed or wrong number) | it | 1 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | unverified candidates |
+| target act no longer in the official index of acts in force (Ticino, archived index states since 2013) | it | 1 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | de | 4 | 4 | 2 | 1 | 1 | 0 | 0 | 50.0 % | 15.0–85.0 % | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | fr | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 100.0 % | 34.2–100.0 % | unverified candidates |
+| repealed less than a year before the snapshot (consolidation lag) | it | 2 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | unverified candidates |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 1,095 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | fr | 785 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
-| kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 66 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 100 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in the act's ingress (the law it was enacted under) | de | 66 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in the act's ingress (the law it was enacted under) | fr | 32 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
-| kept apart: in the act's ingress (the law it was enacted under) | it | 2 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | it | 5 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: citing act officially not in force | de | 50 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 
 The tables give the second council round; the first round, on earlier resolver rules, is kept in `council/textrefs/round1/` (its systematic artefacts and the rule changes they led to are in CORRECTIONS.md).
@@ -334,7 +335,7 @@ See `results/cantons/generator_stats.json` and the build logs (`logs/build-canto
 - In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force. For the text checks the official status was read instead (see above); for NE, ZH, JU and SZ no official status was read.
 - Text checks, residual resolver errors seen by the second council round and not fixed (a third round would be needed): abbreviations of cantonal or intercantonal acts that are also federal short titles and are not in any title line read here ("IKV" for the intercantonal diploma agreement read as the federal Instruktionskorps ordinance; Bern's "LFP", Vaud's "LCH"); an unqualified "Beamtengesetz" in a cantonal act read as the federal one; an ingress detected only when the segment starts with "gestützt auf" / "vu" / "visto"; removal and transitional clauses phrased in other words ("wird aus der Gesetzessammlung entfernt"). German `act_repealed` fell from 93 % (round 1, old rules) to 70 % (round 2): the second sample drew more of these cases after the round-1 artefacts were removed.
 - Council seats: Gemini 4 Carbon was run through the orchestrator (the Gemini CLI on this machine has no credentials); Claude Sonnet 5.5 ran batch 1 of round 1 by CLI and the rest through the orchestrator after the CLI reached its usage limit; Grok 4.7 Build Fast by CLI. The Sonnet seat reported that, where the batch material was thin, it relied on its own knowledge of Swiss law.
-- Text checks: numeric dates ("31.06.2004") are not read; cantonal-to-cantonal references to other cantons are out of scope; references to cantonal acts are checked at act level only (not the cited article); Geneva, Vaud and Neuchâtel are not checkable for references to their own acts (no official list of repealed acts with dates was read); Ticino is checked against its official index of acts in force, so a cited number missing from it (class "not among the acts in force") may be a repealed act or a wrong number, and no repeal date is known.
+- Text checks: numeric dates ("31.06.2004") are not read; cantonal-to-cantonal references to other cantons are out of scope; references to cantonal acts are checked at act level only (not the cited article); Geneva, Vaud and Neuchâtel are not checkable for references to their own acts (no official list of repealed acts with dates was read); Ticino publishes an index of its acts in force only: the acts that left it since 2013 come from its archived states (Internet Archive copies of the official index, `tools/ti_history.py`, `results/cantons/status/ti_history.csv`), each with the window in which it left; acts that left the collection before 2013 are not known, so a reference to one stays unresolved or "not found".
 - No per-directorate data: the primary source has no responsible directorate per act.
 - No portal-confirmation sample of the headline: the headline is empty in all four cantons. Instead every structured-act finding was checked on the portal, plus a random recall sample of acts per canton.
 - Scope was not cut: all four cantons, the Romansh side report and the EN/DE/FR/IT UI strings were done.

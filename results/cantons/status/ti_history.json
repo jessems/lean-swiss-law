@@ -1,0 +1,435 @@
+{
+ "copies": 46,
+ "first_copy": "2018-12-28",
+ "last_copy": "2026-08-28",
+ "current_index": "2026-12-11",
+ "acts_ever_listed": 703,
+ "in_current_index": 623,
+ "no_longer_listed": 274,
+ "renumbered": 15,
+ "left_the_collection": 259,
+ "left_at_renumbering": 94,
+ "old_numbering": {
+  "volumes": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "acts_ever_listed": 799,
+  "followed_into_renumbered_index": 607,
+  "aliases": 558,
+  "ambiguous_successor": 49
+ },
+ "per_copy": [
+  {
+   "bollettino": "2018-12-28",
+   "archived": "20190104184909",
+   "acts": 638
+  },
+  {
+   "bollettino": "2019-03-15",
+   "archived": "20190327095103",
+   "acts": 636
+  },
+  {
+   "bollettino": "2019-07-12",
+   "archived": "20190717214229",
+   "acts": 638
+  },
+  {
+   "bollettino": "2019-09-13",
+   "archived": "20190919115512",
+   "acts": 638
+  },
+  {
+   "bollettino": "2019-10-15",
+   "archived": "20191016182249",
+   "acts": 638
+  },
+  {
+   "bollettino": "2019-11-15",
+   "archived": "20191119094110",
+   "acts": 637
+  },
+  {
+   "bollettino": "2019-12-06",
+   "archived": "20191212151320",
+   "acts": 637
+  },
+  {
+   "bollettino": "2020-06-05",
+   "archived": "20200612005444",
+   "acts": 642
+  },
+  {
+   "bollettino": "2020-09-25",
+   "archived": "20201001201027",
+   "acts": 636
+  },
+  {
+   "bollettino": "2020-10-16",
+   "archived": "20201016045718",
+   "acts": 636
+  },
+  {
+   "bollettino": "2020-11-13",
+   "archived": "20201113053001",
+   "acts": 634
+  },
+  {
+   "bollettino": "2021-01-22",
+   "archived": "20210124094517",
+   "acts": 638
+  },
+  {
+   "bollettino": "2021-04-16",
+   "archived": "20210417204832",
+   "acts": 642
+  },
+  {
+   "bollettino": "2021-07-16",
+   "archived": "20210724235645",
+   "acts": 641
+  },
+  {
+   "bollettino": "2021-10-15",
+   "archived": "20211020011447",
+   "acts": 633
+  },
+  {
+   "bollettino": "2021-11-19",
+   "archived": "20211123055549",
+   "acts": 633
+  },
+  {
+   "bollettino": "2022-01-14",
+   "archived": "20220118013730",
+   "acts": 633
+  },
+  {
+   "bollettino": "2022-07-01",
+   "archived": "20220706011543",
+   "acts": 627
+  },
+  {
+   "bollettino": "2022-09-30",
+   "archived": "20221007183247",
+   "acts": 630
+  },
+  {
+   "bollettino": "2022-12-02",
+   "archived": "20221209013913",
+   "acts": 629
+  },
+  {
+   "bollettino": "2023-02-03",
+   "archived": "20230208095945",
+   "acts": 628
+  },
+  {
+   "bollettino": "2023-03-31",
+   "archived": "20230402122140",
+   "acts": 629
+  },
+  {
+   "bollettino": "2023-06-02",
+   "archived": "20230602112623",
+   "acts": 629
+  },
+  {
+   "bollettino": "2023-09-15",
+   "archived": "20231002014526",
+   "acts": 630
+  },
+  {
+   "bollettino": "2023-11-24",
+   "archived": "20231128224426",
+   "acts": 631
+  },
+  {
+   "bollettino": "2024-02-16",
+   "archived": "20240221113222",
+   "acts": 631
+  },
+  {
+   "bollettino": "2024-02-23",
+   "archived": "20240302034621",
+   "acts": 632
+  },
+  {
+   "bollettino": "2024-05-17",
+   "archived": "20240521192119",
+   "acts": 630
+  },
+  {
+   "bollettino": "2024-06-07",
+   "archived": "20240618045646",
+   "acts": 631
+  },
+  {
+   "bollettino": "2024-07-12",
+   "archived": "20241110213915",
+   "acts": 631
+  },
+  {
+   "bollettino": "2024-09-13",
+   "archived": "20240920164214",
+   "acts": 631
+  },
+  {
+   "bollettino": "2024-12-13",
+   "archived": "20241214155224",
+   "acts": 633
+  },
+  {
+   "bollettino": "2025-03-14",
+   "archived": "20250315072334",
+   "acts": 637
+  },
+  {
+   "bollettino": "2025-03-21",
+   "archived": "20250324101948",
+   "acts": 637
+  },
+  {
+   "bollettino": "2025-04-18",
+   "archived": "20250421200223",
+   "acts": 637
+  },
+  {
+   "bollettino": "2025-07-04",
+   "archived": "20250708211418",
+   "acts": 637
+  },
+  {
+   "bollettino": "2025-08-08",
+   "archived": "20250812174918",
+   "acts": 637
+  },
+  {
+   "bollettino": "2025-10-03",
+   "archived": "20251005223746",
+   "acts": 638
+  },
+  {
+   "bollettino": "2025-12-12",
+   "archived": "20251212212804",
+   "acts": 637
+  },
+  {
+   "bollettino": "2026-02-13",
+   "archived": "20260213074140",
+   "acts": 620
+  },
+  {
+   "bollettino": "2026-03-06",
+   "archived": "20260309122919",
+   "acts": 620
+  },
+  {
+   "bollettino": "2026-05-08",
+   "archived": "20260511083720",
+   "acts": 618
+  },
+  {
+   "bollettino": "2026-05-29",
+   "archived": "20260615051023",
+   "acts": 621
+  },
+  {
+   "bollettino": "2026-07-10",
+   "archived": "20260720163014",
+   "acts": 623
+  },
+  {
+   "bollettino": "2026-08-07",
+   "archived": "20260814152202",
+   "acts": 623
+  },
+  {
+   "bollettino": "2026-08-28",
+   "archived": "20260902045822",
+   "acts": 622
+  }
+ ],
+ "per_old_state": [
+  {
+   "date": "2013-07-23",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "acts": 719
+  },
+  {
+   "date": "2013-11-29",
+   "volumes": [
+    10
+   ],
+   "acts": 46
+  },
+  {
+   "date": "2014-03-12",
+   "volumes": [
+    6
+   ],
+   "acts": 134
+  },
+  {
+   "date": "2014-06-08",
+   "volumes": [
+    1,
+    11
+   ],
+   "acts": 106
+  },
+  {
+   "date": "2014-11-15",
+   "volumes": [
+    7,
+    9
+   ],
+   "acts": 147
+  },
+  {
+   "date": "2015-03-27",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "acts": 701
+  },
+  {
+   "date": "2015-05-20",
+   "volumes": [
+    1,
+    2,
+    10,
+    11
+   ],
+   "acts": 223
+  },
+  {
+   "date": "2015-09-07",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "acts": 695
+  },
+  {
+   "date": "2015-10-08",
+   "volumes": [
+    1
+   ],
+   "acts": 62
+  },
+  {
+   "date": "2015-11-10",
+   "volumes": [
+    1
+   ],
+   "acts": 62
+  },
+  {
+   "date": "2016-04-01",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "acts": 702
+  },
+  {
+   "date": "2016-05-31",
+   "volumes": [
+    2
+   ],
+   "acts": 72
+  },
+  {
+   "date": "2016-06-02",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "acts": 702
+  },
+  {
+   "date": "2016-07-02",
+   "volumes": [
+    2
+   ],
+   "acts": 72
+  },
+  {
+   "date": "2017-11-12",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "acts": 704
+  }
+ ]
+}

@@ -6,14 +6,15 @@
     python3 -I tools/cantonal_canrefs.py only TI_it   redo these canton/language pairs and merge into the results
 
 Checked: the cantons whose official status source is readable with repealed acts and dates (the LexWork
-portals, tools/cantonal_status.py), and Ticino, whose official index (RLeggi "elenco atti") lists the acts in
-force only. In Ticino a cited RL number absent from that index is class target_not_in_force (repealed or a wrong
-number: without a list of repealed acts the two cannot be told apart, and there is no repeal date, so no
-recent_lt_1y). A dated title is in that class only when its title and date identify an act in the rendering's
-metadata that the rendering marks repealed and the act is absent from the official index (two sources agree);
-otherwise a title resolved to an act outside the index stays unresolved, as in the other cantons. Geneva and Vaud also give the status of acts in force only but are not checked yet, Neuchâtel's
-portal publishes no status index, and Zurich, Jura and Schwyz are not read at all: these are listed as not
-checkable.
+portals, tools/cantonal_status.py), and Ticino. Ticino's official index (RLeggi "elenco atti") lists the acts in
+force only; its archived states since 2013 (tools/ti_history.py) give the acts that left it, each with the window
+in which it left (last listed, first missing). Ticino's index is therefore: the current index (in force), the acts
+that left it since 2013 (status 1, class target_not_in_force, the window's end as the date: an upper bound, so
+`recent_lt_1y` when it is less than a year before the snapshot), and the old numbers of before 2019 that continue
+under one current number (with that act's status). A number never listed since 2013 is target_not_found (it may
+also be an act that left the collection before 2013). Geneva and Vaud also give the status of acts in force only
+but are not checked yet, Neuchâtel's portal publishes no status index, and Zurich, Jura and Schwyz are not read at
+all: these are listed as not checkable.
 
 What is a reference (decided here, not by the kernel):
   number     the canton's systematic collection and a number: "BSG 661.11", "SG 371.100",
@@ -27,7 +28,7 @@ What is a reference (decided here, not by the kernel):
              that also names a federal act is left to Check 2.
 Target status (kernel, the federal `linkStatus` on a per-canton index of the portal's acts):
 0 = not in the canton's official index, 1 = repealed, 3 = in force. Classes (never merged):
-target_repealed, target_not_found, target_not_in_force (Ticino: status 0 on an index of acts in force), unresolved, recent_lt_1y (repealed less than a year before the
+target_repealed, target_not_found, target_not_in_force (Ticino: status 1, the act left the official index of acts in force), unresolved, recent_lt_1y (repealed less than a year before the
 snapshot), in_repeal_amend_or_transition_clause (the citing provision repeals or amends the target: "Folgende
 Erlasse werden aufgehoben", "wird wie folgt geändert", transitional rules keeping old law), in_preamble
 (the act's ingress), note_* (the reference is in a footnote or
@@ -62,7 +63,7 @@ PREFIX = {"AG": ["SAR"], "AI": ["GS"], "AR": ["bGS"], "BE": ["BSG", "RSB"], "BL"
           "FR": ["SGF", "RSF"], "GL": ["GS"], "GR": ["BR", "CSC"], "LU": ["SRL Nr\\.", "SRL"], "NW": ["NG"],
           "OW": ["GDB"], "SG": ["sGS"], "SH": ["SHR"], "SO": ["BGS"], "TG": ["RB"], "UR": ["RB"], "ZG": ["BGS"],
           "VS": ["RS/VS", "SGS/VS", "RSVS"], "TI": ["RL"]}
-IN_FORCE_ONLY = {"TI"}  # the official index lists acts in force only (no repealed acts, no dates)
+IN_FORCE_ONLY = {"TI"}  # the official index lists acts in force only; the acts that left it come from its archived states
 NOT_CHECKABLE = {
     "GE": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
     "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
@@ -108,13 +109,31 @@ class Canton:
             import official_reader as O
             import cantonal_dates as D
             self.plang = "it"
+            import ti_history as TH
+            self.window, self.alias = {}, {}
+            titles = []
             for _, nr, title in O.ti_index():
                 assert nr not in self.index
                 self.index[nr] = (True, "", title)
-                m = re.search(r" - (\d{1,2})°? (\w+) (\d{4})$", title)
-                mon = D.MONTHS_BY_LANG["it"].get(m.group(2).lower()) if m else None
-                if mon:
-                    self.dates[(int(m.group(1)), mon, int(m.group(3)))].add(nr)
+                titles.append((nr, title))
+            hist = ROOT / "results" / "cantons" / "status"
+            with open(hist / "ti_history.csv", newline="") as f:
+                for r in csv.DictReader(f):
+                    if r["renumbered_to"] or r["number"] in self.index:
+                        continue
+                    self.index[r["number"]] = (False, r["gone_by"], r["title"])
+                    self.window[r["number"]] = (r["last_seen"], r["gone_by"])
+                    titles.append((r["number"], r["title"]))
+            with open(hist / "ti_oldnumbers.csv", newline="") as f:
+                for r in csv.DictReader(f):
+                    if r["number"] in self.index and r["old_number"] not in self.index:
+                        # for an old number written in the text only: the act's title resolves to its current number
+                        self.index[r["old_number"]] = self.index[r["number"]][:2] + (r["title"],)
+                        self.alias[r["old_number"]] = r["number"]
+            for nr, title in titles:
+                d, _ = TH.title_key(title)
+                if d:
+                    self.dates[(d[2], d[1], d[0])].add(nr)
         else:
             host, self.plang = S.LEXWORK[CT.lower()]
             idx = S.portal_index(CT.lower())
@@ -297,24 +316,6 @@ def run(acts, write=True, show=False):
                          "page": page, "excerpt": "… " + " ".join(text[max(0, a - 110):e + 110].split()) + " …"}
                     if nr is None:
                         r.update(status="", target_title="", repeal_date="", age_days="", **{"class": "unresolved"})
-                    elif (how == "title" and nr not in C.index and CT in IN_FORCE_ONLY
-                          and C.rflag.get(nr, "").startswith("repealed")):
-                        # Ticino: the official index lists acts in force only, so a repealed act is absent from it by
-                        # design. The title and enactment date identify the act in the rendering's metadata, which
-                        # marks it repealed; the official index (kernel: status 0) confirms it is not in force.
-                        r.update(status=0, target_title="", repeal_date="", age_days="", rendering_flag=C.rflag[nr])
-                        r["reason"] = (why + "; " if why else "") + ("identified by its title and enactment date in the "
-                                       "rendering's metadata (marked repealed there); not in the official index of acts in force")
-                        cls = "target_not_in_force"
-                        if in_clause:
-                            cls = "in_repeal_amend_or_transition_clause"
-                        elif in_preamble:
-                            cls = "in_preamble"
-                        if kind == "note":
-                            cls = "note_" + cls
-                        if citing != "in_force":
-                            cls = "citing_not_in_force"
-                        r["class"] = cls
                     elif how in ("abbreviation", "title") and nr not in C.index:
                         # the number came from the rendering's metadata, not from the text: it proves nothing
                         r.update(status="", target_title="", repeal_date="", age_days="", **{"class": "unresolved"})
@@ -325,9 +326,17 @@ def run(acts, write=True, show=False):
                         info = C.index.get(nr, (False, "", ""))
                         r.update(status=st, target_title=info[2], repeal_date=info[1] if st == 1 else "")
                         r["age_days"] = (SNAPSHOT - datetime.date.fromisoformat(info[1])).days if (st == 1 and info[1]) else ""
-                        cls = {0: "target_not_in_force" if CT in IN_FORCE_ONLY else "target_not_found", 1: "target_repealed", 3: "ok"}[st]
-                        if cls == "target_repealed" and r["age_days"] != "" and r["age_days"] < 365:
+                        cls = {0: "target_not_found", 1: "target_not_in_force" if CT in IN_FORCE_ONLY else "target_repealed", 3: "ok"}[st]
+                        if cls in ("target_repealed", "target_not_in_force") and r["age_days"] != "" and r["age_days"] < 365:
                             cls = "recent_lt_1y"
+                        cur = getattr(C, "alias", {}).get(nr)
+                        if cur:
+                            r["reason"] = (why + "; " if why else "") + f"number of before 2019, now {cur}"
+                        w = getattr(C, "window", {}).get(cur or nr)
+                        if st == 1 and w:
+                            last, gone = w
+                            r["reason"] = (r["reason"] + "; " if r["reason"] else "") + (f"listed in the official index of acts in force until "
+                                                                         f"{last}, no longer listed on {gone}")
                         if cls != "ok" and in_clause:
                             cls = "in_repeal_amend_or_transition_clause"
                         elif cls != "ok" and in_preamble:
@@ -373,8 +382,9 @@ def write_index(C):
     d.mkdir(parents=True, exist_ok=True)
     (d / f"IX_{C.CT}.lean").write_text(
         "import ChLaw.Basic\n\n/-! GENERATED by `python3 -I tools/cantonal_canrefs.py` -- do not edit.\n"
-        + (f"The official index of {C.CT}'s acts in force (RLeggi \"elenco atti\"; it lists no repealed acts): one entry per act number,\n"
-           "`inForce = true`, `inCorpus = true`; a number absent from it is status 0. -/"
+        + (f"The official index of {C.CT}'s acts (RLeggi \"elenco atti\", acts in force) with the acts that left it since 2013\n"
+           "(its archived states, tools/ti_history.py: `inForce = false`) and the old numbers of before 2019 continued under one\n"
+           "current number (that act's status); `inCorpus = true`. A number in none of them is status 0. -/"
            if C.CT in IN_FORCE_ONLY else
            f"The official index of {C.CT}'s acts (LexWork portal, `show_abrogated=true`): one entry per act number,\n"
            "`inForce` = not abrogated, `inCorpus = true`. -/")

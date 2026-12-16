@@ -274,7 +274,7 @@ FED_LABEL = {"act_repealed": "act no longer in force (Fedlex)", "act_no_longer_i
              "citing_not_in_force": "kept apart: citing act officially not in force",
              "in_preamble": "kept apart: in the act's ingress (the law it was enacted under)", "citing_status_unknown": "kept apart: citing act's official status unknown",
              "target_repealed": "target act repealed (official index)", "target_not_found": "target number not in the official index",
-             "target_not_in_force": "target number not in the official index of acts in force (Ticino: repealed or wrong number)",
+             "target_not_in_force": "target act no longer in the official index of acts in force (Ticino, archived index states since 2013)",
              "unresolved": "unresolved (act not determined)", "ok": "ok (target in force)"}
 NAMES_ALL = {"ZH": "Zurich", "BE": "Bern", "LU": "Lucerne", "UR": "Uri", "SZ": "Schwyz", "OW": "Obwalden", "NW": "Nidwalden",
              "GL": "Glarus", "ZG": "Zug", "FR": "Fribourg", "SO": "Solothurn", "BS": "Basel-Stadt", "BL": "Basel-Landschaft",

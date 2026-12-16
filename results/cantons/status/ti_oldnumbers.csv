@@ -1,0 +1,559 @@
+old_number,number,title,last_seen_old
+1.1.1.1,101.000,Costituzione della Repubblica e Cantone Ticino - 14 dicembre 1997,2017-11-12
+1.1.1.2,110.100,L sui colori e sigillo del Cantone - 25 maggio 1803,2017-11-12
+1.1.1.2.1,110.110,DE concernente i colori e sigillo del Cantone - 18 aprile 1996,2017-11-12
+1.2.1.1,141.100,L sulla cittadinanza ticinese e sull'attinenza comunale (LCCit) - 8 novembre 1994,2017-11-12
+1.2.1.2,142.100,L di applicazione alla Legge federale sui documenti di identità dei cittadini svizzeri - 16 dicembre 2002,2017-11-12
+1.2.1.2.1,142.110,R della legge di applicazione alla legge federale sui documenti di identità dei cittadini svizzeri – 9 febbraio 2010,2017-11-12
+1.2.2.1,143.100,L di applicazione alla legislazione federale in materia di persone straniere - 8 giugno 1998,2017-11-12
+1.2.2.1.3,143.250,R della Commissione cantonale per l'integrazione degli stranieri – 4 ottobre 2011,2017-11-12
+1.2.2.2,143.200,L cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri (Lamc) - 17 aprile 1997,2017-11-12
+1.2.2.2.1,143.210,R della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri (RLamc) - 28 maggio 1997,2017-11-12
+1.2.3.1,130.100,DL concernente lo stanziamento di un credito quadro per la cooperazione transfrontaliera - 18 giugno 1990,2017-11-12
+1.2.3.2,130.200,DL concernente la nuova regolamentazione dei rapporti tra il Cantone Ticino e il Comune di Campione d'Italia - 10 marzo 1998,2017-11-12
+1.2.3.3.1,120.300,"Convenzione quadro per la collaborazione intercantonale con compensazione degli oneri (Convenzione quadro intercantonale, CQI) – 24 giugno 2005",2017-11-12
+1.2.3.4,120.500,"DL concernente l’adesione alla convenzione tra la Confederazione e i Cantoni concernente la trasposizione, l’applicazione e lo sviluppo dell’acquis di Schengen e Dublino – 23 settembre 2008",2017-11-12
+1.2.3.4.1,120.500,"Convenzione fra la Confederazione e i Cantoni concernente la trasposizione, l’applicazione e lo sviluppo dell’acquis di Schengen e Dublino",2017-11-12
+1.2.4.1.1,144.110,R della legge di applicazione della legge federale sull’armonizzazione dei registri e concernente il controllo degli abitanti e la banca dati movimento della popolazione – 2 dicembre 2009,2017-11-12
+1.2.4.1.2,185.350,R concernente il controllo delle attività economiche - 28 agosto 2001,2017-11-12
+1.2.5.1,130.350,R concernente la cooperazione allo sviluppo e l'aiuto umanitario internazionale - 15 gennaio 2002,2017-11-12
+1.3.1.1,150.100,L sull'esercizio dei diritti politici - 7 ottobre 1998,2017-11-12
+1.3.1.2,150.110,R di applicazione della Legge sull'esercizio dei diritti politici (RALEDP) - 18 novembre 1998,2017-11-12
+1.4.1.1,550.100,L sull'ordine pubblico (LOrP) – 23 novembre 2015,2017-11-12
+1.4.1.3,550.500,L sull'esercizio della prostituzione - 25 giugno 2001,2017-11-12
+1.4.1.4,550.200,L sulla dissimulazione del volto negli spazi pubblici – 23 novembre 2015,2017-11-12
+1.4.1.4.1,550.250,R sull’ordine pubblico e sulla dissimulazione del volto negli spazi pubblici (ROrP) – 6 aprile 2016,2017-11-12
+1.4.2.1,561.100,L sulla polizia (LPol) - 12 dicembre 1989,2017-11-12
+1.4.2.1.1,561.110,R sulla polizia - 6 marzo 1990,2017-11-12
+1.4.2.1.2,561.250,R concernente le tasse per prestazioni della polizia cantonale – 29 settembre 2016,2017-11-12
+1.4.2.1.3,561.350,R sulle registrazioni audio e video per l’identificazione dei veicoli – 12 luglio 2011,2017-11-12
+1.4.2.1.4,561.360,R per l’impiego di apparecchi audio e video a supporto delle operazioni e degli interventi della polizia cantonale – 8 febbraio 2012,2017-11-12
+1.4.2.1.5,561.150,R sulla Scuola di polizia del V Circondario d’esami – 22 febbraio 2017,2017-11-12
+1.4.2.2,350.150,Convenzione concernente i trasporti di polizia - 23 giugno 1909,2017-11-12
+1.4.2.3.1,569.200,Concordato sulle misure contro la violenza in occasione di manifestazioni sportive – 15 novembre 2007 – 2 febbraio 2012,2017-11-12
+1.4.2.4,569.310,DL concernente l’adesione all’accordo intercantonale del 2 aprile 2009 sulla cooperazione dei cantoni mediante il sistema di analisi delle relazioni fra crimini violenti (concordato ViCLAS) – 29 novembre 2011,2017-11-12
+1.4.2.4.1,569.300,Accord (respectivement concordat) intercantonal du 2 avril 2009 (concordat ViCLAS) de la coopération assistée par ordinateur des cantons lors de l’élucidation des délits de violence,2017-11-12
+1.4.2.5,563.100,L sulla collaborazione fra la Polizia cantonale e le Polizie comunali (LCPol) – 16 marzo 2011,2017-11-12
+1.4.2.5.1,563.200,R della legge sulla collaborazione fra la Polizia cantonale e le Polizie comunali – 27 giugno 2012,2017-11-12
+1.4.2.5.2,563.210,R conc. l’uniformazione dei gradi e delle condizioni di stipendio dei Corpi di polizia cantonale e comunali (RUGraS) – 1 giugno 2017,2017-11-12
+1.4.3.1,550.400,L sulle attività private di investigazione e di sorveglianza - 8 novembre 1976,2017-11-12
+1.4.3.1.1,550.410,R della legge sulle attività private di investigazione e di sorveglianza (RLAPIS) - 17 dicembre 1976,2017-11-12
+1.5.2.1,573.100,DL concernente il sussidiamento delle piazze di tiro - 3 luglio 1961,2017-11-12
+1.5.3.1,651.150,R per l'esecuzione della legge federale sulla tassa d'esenzione dall'obbligo militare - 25 giugno 2013,2017-11-12
+1.5.4.1.1,520.110,R sulla protezione civile (RPCi) - 3 giugno 2008,2017-11-12
+1.5.4.1.2,520.250,DE concernente il servizio sanitario coordinato - 20 giugno 1990,2017-11-12
+1.5.4.1.3,520.350,R del Fondo dei contributi sostitutivi - 17 dicembre 2013,2017-11-12
+1.5.4.2.1,520.110,R sulla protezione della popolazione (RProtPop) - 3 giugno 2008,2017-11-12
+1.6.1.1,163.100,L sulla protezione dei dati personali (LPDP) - 9 marzo 1987,2017-11-12
+1.6.1.1.1,163.110,R di applicazione alla legge cantonale sulla protezione dei dati personali del 9 marzo 1987 (RLPDP) - 6 dicembre 2000,2017-11-12
+1.6.1.1.2,163.115,R della Commissione cantonale per la protezione dei dati - 16 dicembre 2008,2017-11-12
+1.6.1.2,163.150,L sulla protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali (LPDPpol) - 13 dicembre 1999,2017-11-12
+1.6.2.1.1,164.110,R di applicazione della legge sull’archiviazione e sugli archivi pubblici (RLArch) - 28 marzo 2012,2017-11-12
+1.6.3.1.1,162.110,R della legge sull’informazione e sulla trasparenza dello Stato (RLIT) – 5 settembre 2012,2017-11-12
+1.7.3.1,161.100,L sulle pubblicazioni ufficiali (LPU) – 22 settembre 2014,2017-11-12
+1.7.3.1.1,161.110,R sulle pubblicazioni ufficiali (RPU) - 15 aprile 2015,2017-11-12
+1.7.4.1,451.100,L sulla statistica cantonale (LStaC) – 22 settembre 2009,2017-11-12
+1.7.4.1.1,451.110,R della legge sulla statistica cantonale (RLStaC) – 2 marzo 2010,2017-11-12
+1.7.4.1.2,451.350,R concernente l’allestimento di un censimento delle abitazioni vuote – 4 maggio 2010,2017-11-12
+10.1.1.1,841.100,L cantonale sul lavoro - 11 novembre 1968,2017-11-12
+10.1.1.1.1,841.110,R di applicazione della Legge cantonale sul lavoro - 22 gennaio 1970,2017-11-12
+10.1.1.1.2,843.200,L concernente i giorni festivi ufficiali nel Cantone Ticino – 15 dicembre 2009,2017-11-12
+10.1.1.2,843.400,L conc. il rafforzamento della sorveglianza del mercato del lavoro – 25 settembre 2016,2017-11-12
+10.1.1.3.1,843.110,"R sul lavoro nell’industria, nell’artigianato e nel commercio e sul lavoro a domicilio - 31 maggio 2011",2017-11-12
+10.1.1.5,843.300,L d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero - 11 marzo 2008,2017-11-12
+10.1.1.5.1,843.310,R della Legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero - 24 settembre 2008,2017-11-12
+10.1.2.1.1,842.110,R sull’Ufficio cantonale di conciliazione - 31 maggio 2011,2017-11-12
+10.1.4.1,857.100,L sul rilancio dell'occupazione e sul sostegno ai disoccupati (L-rilocc) - 13 ottobre 1997,2017-11-12
+10.1.4.1.1,857.110,R della legge sul rilancio dell'occupazione e sul sostegno ai disoccupati - 4 febbraio 1998,2017-11-12
+10.1.4.1.2,857.120,R delle commissioni tripartite in materia di disoccupazione - 14 gennaio 1998,2017-11-12
+10.1.4.1.5,857.200,DL concernente l’istituzione di un Fondo cantonale per favorire il lavoro – 25 novembre 2013,2017-11-12
+10.2.1.1,640.100,L tributaria - 21 giugno 1994,2017-11-12
+10.2.1.1.1,640.110,R della legge tributaria - 18 ottobre 1994,2017-11-12
+10.2.1.1.2,644.300,DL concernente la concessione di ammortamenti accelerati per nuovi investimenti - 13 novembre 1996,2017-11-12
+10.2.1.2,671.100,Concordato fra i Cantoni della Confederazione Svizzera sul divieto di convenzioni fiscali - 10 dicembre 1948,2017-11-12
+10.2.1.3,672.110,Accordo di reciprocità in materia di tasse di successione (Basilea-Città) - 26 febbraio 1965,2017-11-12
+10.2.1.3.1,672.120,Accordo di reciprocità in materia di tasse di successione (Zugo) - 12 marzo 1965,2017-11-12
+10.2.1.3.2,672.130,Accordo di reciprocità in materia di tasse di successione (Berna) - 10 settembre 1965,2017-11-12
+10.2.1.3.3,672.140,Accordo di reciprocità tra il Canton Ticino e il Canton Vaud in materia di esenzione d’imposta sulle successioni e le donazioni – 30 agosto 2011,2017-11-12
+10.2.3.1,641.200,DL concernente il riparto intercomunale delle imposte alla fonte e delle imposte delle aziende relative ai lavori per la trasversale alpina - 14 marzo 1994,2017-11-12
+10.2.3.2,641.100,"L per il riparto in sede comunale dell'imposta delle aziende idroelettriche, delle aziende del gas e dell'acqua potabile, delle imprese ferroviarie, tramvie e funicolari e delle aziende municipalizzate - 13 novembre 1957",2017-11-12
+10.2.4.1,643.100,DL concernente l'imposta di culto delle Parrocchie e delle Comunità regionali della Chiesa evangelica riformata - 10 novembre 1992,2017-11-12
+10.2.4.1.1,643.110,R di applicazione del decreto legislativo sull'imposta di culto - 3 febbraio 1993,2017-11-12
+10.2.7.1,620.100,L sui sussidi cantonali - 22 giugno 1994,2017-11-12
+10.2.8.1,653.100,L sull'imposta di bollo e sugli spettacoli cinematografici - 20 ottobre 1986,2017-11-12
+10.2.9.1,215.600,L sulla stima ufficiale della sostanza immobiliare - 13 novembre 1996,2017-11-12
+10.2.9.1.1,215.610,R di applicazione della legge sulla stima ufficiale della sostanza immobiliare - 19 dicembre 1997,2017-11-12
+10.2.9.1.3,215.620,DE conc. l’aggiornamento intermedio dei valori di stima ufficiale sulla sostanza immobiliare sul territorio del Cantone Ticino – 31 maggio 2016,2017-11-12
+11.1.1.1.1,946.110,R sulla metrologia (Rmetro) – 3 agosto 2017,2017-11-12
+11.1.2.2,945.100,L di applicazione della legge federale sul commercio ambulante e della legge federale sul gioco d'azzardo e sulle case da gioco - 27 gennaio 2003,2017-11-12
+11.1.2.2.1,945.110,R della legge di applicazione della legge federale sul commercio ambulante e della legge federale sul gioco d'azzardo e sulle case da gioco - 25 marzo 2003,2017-11-12
+11.1.2.4,571.100,"L cantonale di applicazione della legge federale sulle armi, gli accessori di armi e le munizioni (LCLArm) - 20 aprile 2009",2017-11-12
+11.1.2.5,948.100,Convenzione intercantonale sulla vendita del sale in Svizzera - 22 novembre 1973,2017-11-12
+11.1.3.1,944.100,L sulle lotterie e giochi d'azzardo - 4 novembre 1931,2017-11-12
+11.1.3.1.1,944.110,R concernente le lotterie e giochi d'azzardo – 11 dicembre 1986,2017-11-12
+11.1.3.1.2,944.120,R del Fondo Swisslos – 7 novembre 2012,2017-11-12
+11.1.3.1.3,944.130,R del Fondo Sport-toto – 18 gennaio 2011,2017-11-12
+11.1.3.2,944.200,"Convenzione intercantonale sulla sorveglianza, l’autorizzazione e la ripartizione dei proventi delle lotterie e delle scommesse gestite sul piano intercantonale o su tutto il territorio della Confederazione - 7 gennaio 2005",2017-11-12
+11.1.3.2.1,944.140,R del Fondo gioco patologico - 16 aprile 2008,2017-11-12
+11.1.4.1,953.100,L sull'esercizio delle professioni di fiduciario (LFid) - 1 dicembre 2009,2017-11-12
+11.1.4.1.1,953.110,R della legge sull'esercizio delle professioni di fiduciario (RFid) – 30 maggio 2012,2017-11-12
+11.1.4.1.3,953.165,R sulle tasse dell’Autorità di vigilanza sull’esercizio delle professioni di fiduciario – 14 gennaio 2013,2017-11-12
+11.2.1.1,960.100,L sulla Banca dello Stato del Cantone Ticino - 25 ottobre 1988,2017-11-12
+11.2.1.3,960.200,DL concernente il regime fiscale della Banca dello Stato e la costituzione di un fondo di compensazione intercomunale - 19 maggio 1952,2017-11-12
+11.3.1.1,901.100,L d'applicazione della legge federale sulla politica regionale del 6 ottobre 2006 – 22 giugno 2009,2017-11-12
+11.3.1.1.1,901.110,R della L cantonale di applicazione della legge federale sulla politica regionale – 20 aprile 2010,2017-11-12
+11.3.1.2,901.200,"DL concernente lo stanziamento di un credito quadro di fr. 13'000'000.—, per misure cantonali complementari al Programma d’attuazione 2016-2019 – 16 dicembre 2015",2017-11-12
+11.3.2.1,942.100,L sugli esercizi alberghieri e sulla ristorazione (Lear) – 1° giugno 2010,2017-11-12
+11.3.2.1.1,942.110,R della legge sugli esercizi alberghieri e sulla ristorazione (RLear) – 16 marzo 2011,2017-11-12
+11.3.2.1.4,834.250,R di applicazione dell'Ordinanza federale concernente la protezione del pubblico delle manifestazioni dagli effetti nocivi degli stimoli sonori e dei raggi laser (ROSLa) – 10 novembre 2009,2017-11-12
+11.3.2.2,943.100,L sui campeggi - 26 gennaio 2004,2017-11-12
+11.3.2.2.1,943.110,R della legge sui campeggi - 27 aprile 2004,2017-11-12
+11.3.2.3,942.120,R che disciplina le notifiche degli ospiti alla polizia - 11 novembre 2003,2017-11-12
+11.3.3.1,900.100,L per l'innovazione economica (LInn) – 14 dicembre 2015,2017-11-12
+11.3.3.1.1,900.110,R sulla legge per l'innovazione economica (RLInn) – 17 febbraio 2016,2017-11-12
+11.3.3.3.3,900.200,DL concernente il rilascio di una garanzia da parte del Cantone a favore di BancaStato per la concessione di crediti a favore di nuove iniziative e progetti da stanziare a sostegno delle piccole e medie imprese – 15 dicembre 2011,2017-11-12
+11.3.4.1,948.200,Concordato intercantonale concernente l'eliminazione degli ostacoli tecnici al commercio (CIOTC) - 23 ottobre 1998,2017-11-12
+11.4.1.1,947.100,L di applicazione alla legislazione federale in materia di indicazione dei prezzi - 3 novembre 2003,2017-11-12
+11.4.1.1.1,947.110,DE concernente la designazione del Dipartimento competente in materia di indicazione dei prezzi – 30 giugno 2010,2017-11-12
+2.1.1.1,180.100,"L concernente le Circoscrizioni dei Comuni, Circoli e Distretti - 25 giugno 1803",2017-11-12
+2.1.1.2,181.100,L organica comunale - 10 marzo 1987,2017-11-12
+2.1.1.2.4,181.120,R concernente la certificazione cantonale dei sistemi di gestione della qualità nei Comuni – 10 giugno 2014,2017-11-12
+2.1.1.3,181.110,R di applicazione della Legge organica comunale - 30 giugno 1987,2017-11-12
+2.1.2.1,184.150,R sulla gestione finanziaria e sulla contabilità dei comuni - 30 giugno 1987,2017-11-12
+2.1.2.3,184.300,L sulla perequazione finanziaria intercomunale - 25 giugno 2002,2017-11-12
+2.1.2.3.1,184.310,R sulla perequazione finanziaria intercomunale - 3 dicembre 2002,2017-11-12
+2.1.2.4.4,184.200,DL concernente l’introduzione di una partecipazione finanziaria dei comuni al finanziamento dei compiti cantonali – 29 gennaio 2014,2017-11-12
+2.1.3.1,181.200,L sulla municipalizzazione dei servizi pubblici - 12 dicembre 1907,2017-11-12
+2.1.3.1.1,181.210,R per un modello unico di tariffa - 23 dicembre 2003,2017-11-12
+2.1.4.1,182.100,L sulla fusione e separazione di Comuni - 6 marzo 1945,2017-11-12
+2.1.4.2,183.100,L sul consorziamento dei Comuni - 22 febbraio 2010,2017-11-12
+2.1.4.2.1,183.110,R di applicazione della Legge sul consorziamento dei Comuni del 22 febbraio 2010 - 12 luglio 2011,2017-11-12
+2.1.4.3,182.200,L sulle aggregazioni e separazioni dei Comuni - 16 dicembre 2003,2017-11-12
+2.1.5.1,181.300,L concernente l'organico dei segretari comunali - 5 novembre 1984,2017-11-12
+2.1.5.1.1,181.310,R sulla formazione professionale di base e continua per il settore degli enti locali - 6 giugno 2001,2017-11-12
+2.1.5.1.2,181.320,R sulla formazione professionale di base e continua dei Segretari comunali – 28 ottobre 2009,2017-11-12
+2.2.1.1,188.100,L organica patriziale - 28 aprile 1992,2017-11-12
+2.2.1.1.1,188.110,R di applicazione della legge organica patriziale - 11 ottobre 1994,2017-11-12
+2.2.1.2,188.120,R concernente la gestione finanziaria e la tenuta della contabilità dei patriziati - 11 ottobre 1994,2017-11-12
+2.2.2.1,188.200,L sulle elezioni patriziali (LElPatr) - 10 novembre 2008,2017-11-12
+2.3.1.1,191.100,L sulla Chiesa cattolica - 16 dicembre 2002,2017-11-12
+2.3.1.1.1,191.110,R della legge sulla Chiesa cattolica - 7 dicembre 2004,2017-11-12
+2.3.1.1.2,191.115,Statuto diocesano,2017-11-12
+2.3.1.2,191.160,Convenzione tra il Consiglio federale svizzero e la Santa Sede concernente la separazione dell'Amministrazione Apostolica del Ticino dalla Diocesi di Basilea e la sua trasformazione in Diocesi (conchiusa- 24 luglio 1968),2017-11-12
+2.3.1.2.1,191.160,DL concernente l'approvazione della Convenzione 24 luglio 1968 tra il Consiglio federale svizzero e la Santa Sede circa la separazione dell'Amministrazione apostolica del Ticino dalla Diocesi di Basilea e la sua trasformazione in Diocesi - 13 ottobre 1969,2017-11-12
+2.3.1.3,191.150,Convenzione tra il Cantone Ticino e la Santa Sede per la istituzione di un'Amministrazione apostolica nella Repubblica e Cantone del Ticino - 23 settembre 1884,2017-11-12
+2.3.2.1,192.100,L sulla Chiesa evangelica riformata nel Cantone Ticino - 14 aprile 1997,2017-11-12
+2.3.2.2,192.115,Statuti della Chiesa evangelica riformata nel Ticino del 15 giugno 2016,2017-11-12
+2.4.1.1,171.100,L sul Gran Consiglio e sui rapporti con il Consiglio di Stato (LGC) – 24 febbraio 2015,2017-11-12
+2.4.1.11,120.200,Convenzione sulla Conferenza dei Governi cantonali - 8 ottobre 1993,2017-11-12
+2.4.1.2.1,177.415,R della Commissione d'esperti indipendenti per l'esame e il preavviso delle nuove candidature all'elezione dei magistrati - 23 giugno 2000,2017-11-12
+2.4.1.4,172.350,"R concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato - 6 maggio 2008",2017-11-12
+2.4.1.6,172.100,L concernente le competenze organizzative del Consiglio di Stato e dei suoi dipartimenti - 25 giugno 1928,2017-11-12
+2.4.1.6.1,172.210,R sull'organizzazione del Consiglio di Stato e dell'Amministrazione - 26 aprile 2001,2017-11-12
+2.4.1.7,170.100,L sulla pianificazione cantonale - 10 dicembre 1980,2017-11-12
+2.4.1.8,172.220,R sulle deleghe di competenze decisionali - 24 agosto 1994,2017-11-12
+2.5.1.1,600.100,L sulla gestione e sul controllo finanziario dello Stato (LGF) - 20 gennaio 1986,2017-11-12
+2.5.1.1.1,600.110,R sulla gestione finanziaria dello Stato - 21 dicembre 2004,2017-11-12
+2.5.1.1.2,600.250,R del controllo cantonale delle finanze (RCCF) - 21 dicembre 2004,2017-11-12
+2.5.1.1.3,176.100,L sul finanziamento tramite il budget globale e il mandato di prestazione delle Unità Amministrative Autonome (LUAA) - 12 ottobre 2015,2017-11-12
+2.5.1.1.5,176.110,R concernente la legge sul finanziamento tramite il budget globale e il mandato di prestazione delle Unità Amministrative Autonome (RLUAA) – 15 marzo 2016,2017-11-12
+2.5.1.1.6,164.200,R sulla gestione dei documenti nell’amministrazione cantonale – 5 settembre 2012,2017-11-12
+2.5.3.3,172.400,L sull'onorario e sulle previdenze a favore dei membri del Consiglio di Stato - 19 dicembre 1963,2017-11-12
+2.5.3.4,172.410,DL conc. le condizioni retributive e previdenziali a favore dei membri del Consiglio di Stato - 23 febbraio 2015,2017-11-12
+2.5.3.5,177.200,L sugli onorari dei magistrati - 14 maggio 1973,2017-11-12
+2.5.3.6,177.300,DL concernente la previdenza a favore dei magistrati dell'ordine giudiziario - 11 dicembre 1985,2017-11-12
+2.5.4.1,173.100,L sull'ordinamento degli impiegati dello Stato e dei docenti (LORD) - 15 marzo 1995,2017-11-12
+2.5.4.1.4,173.170,R sul personale ausiliario dello Stato - 3 aprile 1990,2017-11-12
+2.5.4.1.5,173.190,R sul rapporto d’impiego dei dipendenti del Ristorante Castelgrande – 22 febbraio 2011,2017-11-12
+2.5.4.1.6,173.180,R concernente la formazione continua degli impiegati - 29 aprile 2003,2017-11-12
+2.5.4.1.7,173.210,R concernente l'assegnazione e l'uso di appartamenti di servizio nell'amministrazione cantonale - 15 ottobre 2003,2017-11-12
+2.5.4.2,173.600,L sull'assegnazione e sull'uso di posteggi nell'amministrazione cantonale - 8 novembre 2005,2017-11-12
+2.5.4.3,173.120,R sul rapporto d'impiego dei collaboratori personali dei Consiglieri di Stato - 7 dicembre 1999,2017-11-12
+2.5.4.4.1,173.450,R concernente le indennità ai dipendenti dello Stato - 27 settembre 2011,2017-11-12
+2.5.5.2,173.550,R sull'assicurazione del personale dello Stato e dei docenti contro gli infortuni - 12 novembre 1985,2017-11-12
+2.6.1.1,166.100,L sulla responsabilità civile degli enti pubblici e degli agenti pubblici - 24 ottobre 1988,2017-11-12
+3.1.1.1,177.100,L sull’organizzazione giudiziaria – 10 maggio 2006,2017-11-12
+3.1.1.2,177.130,R del Tribunale d'appello - 11 dicembre 1924,2017-11-12
+3.1.1.2.2,177.430,"R concernente lo svolgimento di mandati arbitrali, peritali e di mediazione in campo privato da parte dei magistrati dell'ordine giudiziario - 30 agosto 2000",2017-11-12
+3.1.1.3,177.120,R delle Preture - 11 novembre 2003,2017-11-12
+3.1.1.4,177.110,R delle Giudicature di pace – 1° aprile 2009,2017-11-12
+3.1.1.5,178.200,L sulla tariffa giudiziaria (LTG) - 30 novembre 2010,2017-11-12
+3.1.1.5.2,178.210,R concernente le tasse di cancelleria delle autorità giudiziarie – 18 dicembre 2012,2017-11-12
+3.1.1.6,951.400,DL concernente il finanziamento della formazione permanente dei giuristi - 18 febbraio 1991,2017-11-12
+3.1.1.7.1,178.310,R sulla tariffa per i casi di patrocinio d’ufficio e di assistenza giudiziaria e per la fissazione delle ripetibili – 19 dicembre 2007,2017-11-12
+3.1.1.7.3,178.320,R di applicazione della legge sulla tariffa giudiziaria e della legge sull’assistenza giudiziaria e sul patrocinio d’ufficio – 19 settembre 2012,2017-11-12
+3.2.1.1,951.100,L sull'avvocatura (LAvv) - 13 febbraio 2012,2017-11-12
+3.2.1.1.1,951.110,R sull'avvocatura (RAvv) - 18 dicembre 2012,2017-11-12
+3.2.1.1.3,951.205,Statuto dell’Ordine degli avvocati del Cantone Ticino - 8 giugno 2017,2017-11-12
+3.2.2.1,952.100,L sul notariato – 26 novembre 2013,2017-11-12
+3.2.2.1.1,952.110,R sul notariato (RN) – 25 marzo 2015,2017-11-12
+3.2.2.2,952.300,L sulla tariffa notarile - 26 novembre 2013,2017-11-12
+3.3.1.1,165.100,L sulla procedura amministrativa (LPAmm) - 24 settembre 2013,2017-11-12
+3.3.2.1.4,222.100,L di applicazione delle norme federali in materia di locazione di locali d'abitazione e commerciali e di affitto – 24 giugno 2010,2017-11-12
+3.3.2.1.4.1,222.110,R della legge di applicazione delle norme federali in materia di locazione di locali d'abitazione e commerciali e di affitto - 17 maggio 2005,2017-11-12
+3.3.3.3,343.400,Concordato concernente le spese di esecuzione delle pene e di altre misure - 23 giugno 1944,2017-11-12
+3.3.3.3.1,343.410,"DE circa l'applicazione del Concordato intercantonale concernente le spese di esecuzione delle pene e di altre misure e del decreto legislativo 19 aprile 1943 concernente le spese d'internamento, cura e collocamento ordinate in applicazione del Codice penale svizzero - 14 giugno 1945",2017-11-12
+3.3.3.4,311.100,L di procedura per le contravvenzioni - 20 aprile 2010,2017-11-12
+3.3.3.4.1,311.110,R concernente la designazione dell’autorità amministrativa competente per l’esazione della multa inflitta in materia di contravvenzioni – 14 dicembre 2010,2017-11-12
+3.3.3.5,312.400,L di applicazione e complemento della legge federale concernente l'aiuto alle vittime di reati (LAV) - 8 marzo 1995,2017-11-12
+3.3.3.5.1,312.410,R della Legge di applicazione e complemento della Legge federale concernente l'aiuto alle vittime di reati (RLACLAV) - 21 dicembre 2010,2017-11-12
+3.4.1.1,178.100,L di procedura per le cause davanti al Tribunale cantonale delle assicurazioni (Lptca)2 – 3 giugno 2008,2017-11-12
+3.4.1.1.2,178.110,R concernente l'organizzazione e la procedura del Tribunale arbitrale in materia di assicurazione contro le malattie e gli infortuni – 18 marzo 1998,2017-11-12
+3.5.1.2,280.200,L sulla procedura di ricorso in materia di esecuzione e fallimento (LPR) – 27 aprile 1992,2017-11-12
+3.5.1.3,280.300,DL concernente la designazione dell'autorità cantonale competente in materia di esecuzione contro i comuni e altri enti di diritto pubblico cantonale – 27 ottobre 1949,2017-11-12
+3.5.1.4.1,280.110,R sull’organizzazione dell’Ufficio di esecuzione e dell’Ufficio dei fallimenti – 17 dicembre 2014,2017-11-12
+4.1.1.1,211.100,L di applicazione e complemento del Codice civile svizzero - 18 aprile 1911,2017-11-12
+4.1.1.1.1,215.100,L sugli atti pubblici stesi dai segretari comunali – 26 novembre 2013,2017-11-12
+4.1.1.2.1,213.210,R concernente i consultori matrimoniali-familiari - 11 novembre 2003,2017-11-12
+4.1.1.3,224.100,L cantonale sul registro di commercio - 12 marzo 1997,2017-11-12
+4.1.1.3.1,224.110,DE concernente l’autorità di vigilanza sul registro di commercio – 3 febbraio 2010,2017-11-12
+4.1.1.3.2,224.120,R concernente le tasse per le prestazioni del Registro di commercio – 21 ottobre 2014,2017-11-12
+4.1.1.5,215.310,R sul prestito a pegno - 30 giugno 1994,2017-11-12
+4.1.1.6,213.310,DE concernente la mediazione matrimoniale o di ricerca di partner a titolo professionale per o con persone all'estero - 11 novembre 2003,2017-11-12
+4.1.2.1,212.150,R sullo stato civile - 29 marzo 2011,2017-11-12
+4.1.2.2,213.100,L sull'organizzazione e la procedura in materia di protezione del minore e dell’adulto (LPMA) - 8 marzo 1999,2017-11-12
+4.1.2.2.1,213.110,R della legge sull'organizzazione e la procedura in materia di protezione del minore e dell’adulto (ROPMA) - 29 novembre 2000,2017-11-12
+4.1.2.2.2,213.410,R concernente l’accoglienza degli adottandi - 8 ottobre 2013,2017-11-12
+4.1.3.1,216.100,L sul registro fondiario - 2 febbraio 1998,2017-11-12
+4.1.3.1.1,216.110,R concernente la legge sul registro fondiario (RLRF) - 1° aprile 1998,2017-11-12
+4.1.3.1.2,216.200,L sulle tariffe per le operazioni nel Registro fondiario (LTORF) – 16 ottobre 2006,2017-11-12
+4.1.3.1.3,216.120,R per la tenuta dei catastrini censuari ufficiali dei comuni con il regime del registro fondiario provvisorio - 13 maggio 1958,2017-11-12
+4.1.4.0,216.300,L sulla misurazione ufficiale (LMU) - 8 novembre 2005,2017-11-12
+4.1.4.1,216.310,R sulla misurazione ufficiale – 10 ottobre 2006,2017-11-12
+4.1.4.1.1,216.320,R sugli emolumenti per il rilascio di estratti ed elaborazioni della misurazione ufficiale - 13 marzo 2007,2017-11-12
+4.1.4.4.3,216.330,Tariffa per la tenuta a giorno della misurazione ufficiale nel Cantone Ticino - 17 dicembre 2002,2017-11-12
+4.1.8.1,215.400,L di applicazione della legge federale sull'acquisto di fondi da parte di persone all'estero (LALAFE) - 21 marzo 1988,2017-11-12
+4.1.9.1,226.100,L cantonale di applicazione alla legge federale sul credito al consumo (LALCC) - 2 giugno 2003,2017-11-12
+4.2.1.1,341.100,L sull'esecuzione delle pene e delle misure per gli adulti – 20 aprile 2010,2017-11-12
+4.2.1.1.1,341.110,R sull'esecuzione delle pene e delle misure per gli adulti – 6 marzo 2007,2017-11-12
+4.2.1.1.11,343.520,R relativo alla lista degli stabilimenti per l’esecuzione – anche anticipata – delle sanzioni penali privative di libertà – 25 settembre 2008,2017-11-12
+4.2.1.1.2,342.110,R delle strutture carcerarie del Cantone Ticino – 15 dicembre 2010,2017-11-12
+4.2.1.1.3,343.200,Concordato sull’esecuzione delle pene privative di libertà e delle misure concernenti gli adulti e i giovani adulti nei cantoni latini (Concordato latino sulla detenzione penale degli adulti) - 10 aprile 2006,2017-11-12
+4.2.1.1.4,343.200,DL concernente l'adesione parziale del Cantone Ticino al Concordato sull'esecuzione delle pene privative di libertà e delle misure concernenti gli adulti ed i giovani adulti nei cantoni latini (Concordato latino sulla detenzione penale degli adulti) – 7 novembre 2006,2017-11-12
+4.2.1.1.5,341.130,R relativo alla Fondazione latina Progetti pilota – Dipendenze – 22 marzo 2012,2017-11-12
+4.2.1.1.7,341.120,R sull'esecuzione della pena nella forma degli arresti domiciliari - 13 luglio 2004,2017-11-12
+4.2.1.1.8,343.300,Concordato sull’esecuzione della detenzione penale delle persone minorenni nei Cantoni romandi e parzialmente nel Cantone Ticino,2017-11-12
+4.2.2.1,314.100,L sull’organizzazione delle autorità penali minorili - 24 giugno 2010,2017-11-12
+4.2.2.1.2,314.150,R sulla mediazione penale minorile – 23 gennaio 2007,2017-11-12
+4.2.3.1,340.100,L sull'esercizio del diritto di grazia - 5 novembre 1945,2017-11-12
+5.1.1.1,400.100,L della scuola - 1° febbraio 1990,2017-11-12
+5.1.1.1.1,400.110,R della legge della scuola - 19 maggio 1992,2017-11-12
+5.1.1.1.2,401.150,R sul credito a disposizione degli istituti scolastici - 8 luglio 1992,2017-11-12
+5.1.1.1.3,400.120,R concernente l'entità e le modalità di assegnazione del monte ore - 15 gennaio 2002,2017-11-12
+5.1.2.1,413.100,L sulla pedagogia speciale - 15 dicembre 2011,2017-11-12
+5.1.2.1.1,413.110,R della pedagogia speciale - 14 giugno 2017,2017-11-12
+5.1.2.3,400.140,R sui corsi di lingua italiana e le attività di integrazione - 31 maggio 1994,2017-11-12
+5.1.2.4,400.160,R del Centro di risorse didattiche e digitali – 3 dicembre 2014,2017-11-12
+5.1.2.6.1,404.150,R dell’assicurazione scolastica – 12 luglio 2016,2017-11-12
+5.1.3.1,431.100,L sugli aiuti allo studio (LASt)- 23 febbraio 2015,2017-11-12
+5.1.3.1.1,431.110,R della legge sugli aiuti allo studio – 15 aprile 2015,2017-11-12
+5.1.3.1.3,432.100,Accordo intercantonale sull’armonizzazione dei criteri per la concessione degli aiuti allo studio – 18 giugno 2009,2017-11-12
+5.1.4.2,406.160,R sulle supplenze dei docenti - 13 febbraio 1996,2017-11-12
+5.1.4.3,406.200,L sulla formazione continua dei docenti - 19 giugno 1990,2017-11-12
+5.1.4.3.2,406.210,R sulla formazione continua dei docenti – 9 giugno 2015,2017-11-12
+5.1.4.5,400.250,Convenzione sull'organizzazione dell'insegnamento religioso e sullo statuto dell'insegnante di religione – 12 aprile 2017,2017-11-12
+5.1.5.1,411.100,L sulla scuola dell'infanzia e sulla scuola elementare - 7 febbraio 1996,2017-11-12
+5.1.5.2,411.110,R delle scuole comunali - 3 luglio 1996,2017-11-12
+5.1.6.1,412.100,L sulla scuola media - 21 ottobre 1974,2017-11-12
+5.1.7.1,414.100,L sulle scuole medie superiori - 26 maggio 1982,2017-11-12
+5.1.7.1.1,414.110,R delle scuole medie superiori - 15 giugno 2016,2017-11-12
+5.1.8.2,405.100,Accordo intercantonale sull’armonizzazione della scuola obbligatoria (HarmoS) – 14 giugno 2007,2017-11-12
+5.1.8.3,405.200,Convenzione sulla frequenza delle scuole medie superiori e delle scuole professionali di base e specializzate superiori del Ticino da parte di allievi provenienti dal Grigioni Italiano – 11/18 dicembre 2007,2017-11-12
+5.1.8.3.1,405.200,"DL concernente la ratifica della Convenzione dell’11 dicembre 2007, rispettivamente del 18 dicembre 2007, tra il Cantone Ticino e il Cantone dei Grigioni sulla frequenza delle scuole medie superiori e delle scuole professionali di base e specializzate superiori del Ticino da parte di allievi provenienti dal Grigioni Italiano – 5 maggio 2008",2017-11-12
+5.1.8.6,405.300,Accordo intercantonale sulla collaborazione nel settore della pedagogia speciale – 25 ottobre 2007,2017-11-12
+5.2.1.1,416.100,L sull'orientamento scolastico e professionale e sulla formazione professionale e continua (Lorform) - 4 febbraio 1998,2017-11-12
+5.2.1.1.3,416.130,R del fondo cantonale per la formazione professionale – 13 ottobre 2009,2017-11-12
+5.2.1.1.5.1,343.100,"DL concernente la sottoscrizione della Convenzione tra il Cantone Ticino e il Centro svizzero di formazione per il personale dei penitenziari, relativa al contributo finanziario annuale che il Canton Ticino deve versare al Centro svizzero di formazione - 20 aprile 1998",2017-11-12
+5.2.2.1,415.100,L sulle scuole professionali - 2 ottobre 1996,2017-11-12
+5.2.2.1.1,415.110,R delle scuole professionali – 1 luglio 2015,2017-11-12
+5.2.2.2.1,415.120,R della maturità professionale – 1 luglio 2015,2017-11-12
+5.2.3.1,405.400,"Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base (Accordo sulle scuole professionali di base, ASPr) – 22 giugno 2006",2017-11-12
+5.3.1.1,421.100,"L sull'Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca - 3 ottobre 1995",2017-11-12
+5.3.1.1.1,421.110,"R della legge sull'Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca – 18 febbraio 2014",2017-11-12
+5.3.3.1,422.200,Accordo intercantonale nel settore delle scuole universitarie svizzere (concordato sulle scuole universitarie – 20 giugno 2013,2017-11-12
+5.3.3.1.1,422.210,Convenzione tra la Confederazione e i cantoni sulla cooperazione nel settore universitario (ConSU) – 12 novembre 2014 – Statuto 1 gennaio 2015,2017-11-12
+5.3.3.2,422.100,Accordo intercantonale sulle università – 20 febbraio 1997,2017-11-12
+5.3.3.3,422.400,Accordo intercantonale sulle scuole universitarie professionali (ASUP) - 4 giugno 1998/12 giugno 2003,2017-11-12
+5.3.4.8,417.100,Accordo intercantonale sui contributi per i cicli di formazione delle scuole specializzate superiori (ASSS) – 22 marzo 2012,2017-11-12
+5.3.4.8.1,417.100,DL concernente l'adesione all'Accordo intercantonale sui contributi per i cicli di formazione delle scuole specializzate superiori (ASSS) del 22 marzo 2012 – 26 novembre 2012,2017-11-12
+5.4.1.1,405.500,Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali - 18 febbraio 1993,2017-11-12
+5.5.1.1,440.100,L sul sostegno alla cultura – 16 dicembre 2013,2017-11-12
+5.5.1.1.1,440.110,R della legge sul sostegno alla cultura – 16 dicembre 2014,2017-11-12
+5.5.1.2,442.200,L sui musei etnografici regionali– 18 giugno 1990,2017-11-12
+5.5.1.3,443.100,L sul cinema - 9 novembre 2005,2017-11-12
+5.5.1.3.1,443.110,R della Legge sul cinema – 19 ottobre 2010,2017-11-12
+5.5.2.1.1,442.310,R della Pinacoteca cantonale Giovanni Züst – 16 dicembre 2014,2017-11-12
+5.5.2.2,441.100,L delle biblioteche - 11 marzo 1991,2017-11-12
+5.5.2.2.1,441.110,R della Legge delle biblioteche - 19 maggio 1993,2017-11-12
+5.5.2.4,444.100,DL sulla costituzione della «Fondazione per l'Orchestra della Svizzera italiana» - 5 novembre 1990,2017-11-12
+5.6.1.1,461.100,L sullo sport e l’attività fisica – 17 febbraio 2014,2017-11-12
+5.6.1.1.1,461.110,R della legge sullo sport e l’attività fisica – 18 marzo 2014,2017-11-12
+5.6.1.3,405.600,Accordo intercantonale sulle scuole che offrono delle formazioni specifiche per allievi superdotati – del 20 febbraio 2003,2017-11-12
+5.6.2.1,462.100,L sul promovimento e il coordinamento delle colonie di vacanza - 17 dicembre 1973,2017-11-12
+5.6.2.1.1,462.110,"R d’applicazione della legge concernente il promovimento, il coordinamento ed il sussidiamento delle colonie di vacanza - 22 maggio 1974",2017-11-12
+6.1.1.1,801.100,L sulla promozione della salute e il coordinamento sanitario (Legge sanitaria) - 18 aprile 1989,2017-11-12
+6.1.1.1.1,801.150,DE concernente la designazione del Dipartimento competente per l'applicazione della legge sanitaria - 22 novembre 1989,2017-11-12
+6.1.1.1.11,873.116,Direttiva concernente i requisiti essenziali di qualità per gli istituti di cura per anziani (Direttiva sulla qualità) - 15 dicembre 2003,2017-11-12
+6.1.1.1.12,872.120,R sui requisiti essenziali di qualità per i servizi di assistenza e cura a domicilio e per i centri terapeutici somatici diurni e notturni – 22 marzo 2011,2017-11-12
+6.1.1.1.14,872.125,Direttiva sulle qualifiche minime del personale curante a dipendenza delle prestazioni erogate nei Servizi di assistenza e cura a domicilio – 13 maggio 2011,2017-11-12
+6.1.1.1.2,802.150,R della Commissione di vigilanza sanitaria - 27 ottobre 1992,2017-11-12
+6.1.1.1.3,813.110,R concernente l'esercizio delle professioni sanitarie con formazione accademica - 31 ottobre 1958,2017-11-12
+6.1.1.1.4,811.350,R sulla chirurgia ambulatoriale nelle sale operatorie annesse agli studi medici - 17 gennaio 1996,2017-11-12
+6.1.1.1.5,803.150,R del Comitato etico - 2 luglio 2002,2017-11-12
+6.1.1.1.6,801.200,L concernente l’autorizzazione delle attrezzature medico-tecniche di diagnosi o di cura a tecnologia avanzata o particolarmente costosa (clausola del bisogno) – 10 ottobre 2016,2017-11-12
+6.1.1.1.7,811.550,R concernente i servizi di urgenza medica negli ospedali e nelle cliniche - 29 aprile 2005,2017-11-12
+6.1.1.1.8,801.160,R concernente la protezione contro il fumo – 24 aprile 2013,2017-11-12
+6.1.1.2,805.210,"DE concernente le tasse per decisioni amministrative, controlli, visite e ispezioni previste dalla legislazione sanitaria federale e cantonale - 16 dicembre 2008",2017-11-12
+6.1.1.3,821.100,L sul registro dei tumori - 21 giugno 1994,2017-11-12
+6.1.1.4,821.110,R della Legge sul registro dei tumori - 9 giugno 1998,2017-11-12
+6.1.1.5,821.450,R concernente il progetto pilota di Rete sanitaria di piattaforma informatica per la condivisione delle informazioni riguardanti pazienti – 19 settembre 2012,2017-11-12
+6.1.1.7,823.150,"R sulle pompe funebri, l’esumazione e il trasporto delle salme (regolamento pompe funebri) – 1 aprile 2015",2017-11-12
+6.1.2.1.1,821.150,R concernente le vaccinazioni contro le malattie trasmissibili - 18 febbraio 2003,2017-11-12
+6.1.2.1.2,821.200,DL concernente l’approvazione del Programma cantonale di vaccinazione contro l’infezione da papilloma virus umano (HPV) – 15 dicembre 2008,2017-11-12
+6.1.2.2,402.150,R sulla medicina scolastica - 23 settembre 1998,2017-11-12
+6.1.2.2.1,813.350,R sui medici delegati - 30 settembre 1998,2017-11-12
+6.1.2.2.2,402.175,Direttiva concernente l'ammissione e l'esclusione dalla scuola in caso di malattie infettive – 17 giugno 2013,2017-11-12
+6.1.2.2.3,402.185,Direttiva concernente l’esibizione obbligatoria di certificati medici nelle scuole – 11 giugno 2007,2017-11-12
+6.1.2.3,402.160,R per il servizio dentario scolastico - 12 dicembre 1989,2017-11-12
+6.1.3.3,822.100,L d’applicazione della legge federale sugli stupefacenti del 3 ottobre 1951 - 19 giugno 1978,2017-11-12
+6.1.3.3.2,822.150,DE riguardante le tasse per la consegna di permessi ed autorizzazioni e per l'effettuazione di controlli in materia di stupefacenti - 28 febbraio 1978,2017-11-12
+6.1.3.3.3,822.110,"R della legge d’applicazione della legge federale sugli stupefacenti del 3 ottobre 1951, del 19 giugno 1978 - 3 settembre 2002",2017-11-12
+6.1.3.3.4,822.200,L sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti (Lcan) - 24 giugno 2002,2017-11-12
+6.1.3.3.5,822.210,R sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti (Rcan) - 17 febbraio 2004,2017-11-12
+6.1.4.1,813.255,Statuto dell'Ordine dei medici del Cantone Ticino - 26 febbraio 2003,2017-11-12
+6.1.4.10,813.800,Convenzione intercantonale concernente gli infermieri e le infermiere - 8 settembre 1947,2017-11-12
+6.1.4.11,813.630,R concernente l'esame per l'ottenimento dell'autorizzazione d'esercizio quale terapista complementare - 17 febbraio 2004,2017-11-12
+6.1.4.12,821.355,Direttive per l’uso dei defibrillatori automatici da parte di personale non sanitario - 28 marzo 2008,2017-11-12
+6.1.4.2,813.555,Statuti dell'Ordine dei veterinari del Cantone Ticino – 11 maggio 2006,2017-11-12
+6.1.4.3,813.455,Statuto dell'Ordine dei farmacisti - 29 aprile 1974,2017-11-12
+6.1.4.5,813.610,R concernente l'esercizio dell'ottica - 9 marzo 1994,2017-11-12
+6.1.4.6,813.620,R concernente l'esercizio della professione di psicologo attivo in ambito sanitario e di psicoterapeuta – 27 marzo 2013,2017-11-12
+6.1.4.8,813.640,R concernente l'esercizio della podologia - 15 ottobre 1975,2017-11-12
+6.1.4.9,813.650,R concernente l'esercizio della professione di estetista - 5 luglio 1995,2017-11-12
+6.2.1.1,824.100,L cantonale di applicazione della legge federale sulle derrate alimentari e sugli oggetti d'uso – 30 settembre 1996,2017-11-12
+6.2.1.1.1,824.110,R della legge cantonale di applicazione della legge federale sulle derrate alimentari e sugli oggetti d'uso – 28 marzo 2017,2017-11-12
+6.2.1.1.4,824.250,DE concernente la vendita di funghi selvatici freschi - 21 settembre 1976,2017-11-12
+6.2.1.2,836.100,L cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi (LaLPChim) - 21 gennaio 2008,2017-11-12
+6.2.1.2.1,836.110,R della legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi (RLaLPChim) - 25 giugno 2008,2017-11-12
+6.2.2.1,831.350,R sull'igiene del suolo e dell'abitato - 14 ottobre 1958,2017-11-12
+6.2.2.2,825.150,R sull'igiene delle acque balneabili - 12 luglio 2011,2017-11-12
+6.3.1.1,811.100,L sull'EOC (Ente ospedaliero cantonale) - 19 dicembre 2000,2017-11-12
+6.3.1.2,811.400,L d’applicazione della legge federale sui consultori di gravidanza del 9 ottobre 1981 - 2 novembre 1987,2017-11-12
+6.3.1.3,811.410,R sull'interruzione della gravidanza - 27 marzo 2007,2017-11-12
+6.3.1.4,811.200,DL concernente l'istituzione e l'esercizio di un «Istituto cantonale di anatomia patologica» a Locarno - 11 luglio 1958,2017-11-12
+6.3.1.5,809.100,Convenzione intercantonale sulla medicina altamente specializzata,2017-11-12
+6.3.2.1,806.100,L sull'assistenza sociopsichiatrica (LASP) - 2 febbraio 1999,2017-11-12
+6.3.2.1.1,806.110,R d’applicazione della legge sull'assistenza sociopsichiatrica (LASP) del 2 febbraio 1999 - 11 aprile 2000,2017-11-12
+6.3.2.1.2,806.150,R sull'uso della sala polivalente dell'Organizzazione sociopsichiatrica cantonale a Mendrisio - 26 settembre 2000,2017-11-12
+6.3.3.1,805.100,L sul servizio medico nelle zone di montagna (LMont.) - 5 novembre 1997,2017-11-12
+6.3.3.1.1,805.110,R del Consiglio di Stato sul servizio medico nelle zone di montagna - 26 gennaio 1999,2017-11-12
+6.3.4.1,812.100,L sul servizio pre-ospedaliero di soccorso e trasporto sanitario (Legge autoambulanze) - 26 giugno 2001,2017-11-12
+6.3.4.1.1,812.110,R della Legge sul servizio pre-ospedaliero di soccorso e trasporto sanitario (Legge autoambulanze del 26 giugno 2001) - 3 dicembre 2002,2017-11-12
+6.4.1.1,856.100,L sugli assegni di famiglia - 18 dicembre 2008,2017-11-12
+6.4.1.1.1,856.110,R sugli assegni di famiglia (Reg. Laf) – 23 giugno 2009,2017-11-12
+6.4.1.1.2,855.120,"DE concernente la determinazione dell'aliquota contributiva, incluse le spese amministrative, a carico delle salariate e dei salariati il cui datore di lavoro non sottostà all'obbligo contributivo affiliati alla Cassa cantonale per gli assegni familiari – 30 novembre 2016",2017-11-12
+6.4.1.1.3,855.120,"DE concernente la determinazione dell'aliquota contributiva, incluse le spese amministrative, a carico dei datori di lavoro affiliati alla Cassa cantonale per gli assegni familiari – 30 novembre 2016",2017-11-12
+6.4.1.1.4,856.455,Decreto del Dipartimento della sanità e della socialità riguardante l’ammontare della spesa di collocamento rimborsata ai sensi degli art. 55 segg. della legge sugli assegni di famiglia del 18 dicembre 2008 (Laf) per la cura del figlio durante l’esercizio di un’attività lucrativa – 20 dicembre 2011,2017-11-12
+6.4.1.1.6,855.120,"DE concernente la determinazione dell’aliquota contributiva, incluse le spese amministrative, a carico dei lavoratori indipendenti affiliati alla Cassa cantonale per gli assegni familiari – 30 novembre 2016",2017-11-12
+6.4.1.1.7,855.120,"DE concernente la determinazione dell’aliquota contributiva, incluse le spese amministrative, a carico delle persone senza attività lucrativa affiliate alla Cassa cantonale per gli assegni familiari – 30 novembre 2016",2017-11-12
+6.4.1.1.8,855.120,"DE conc. l’indennizzo alle Casse di compensazione per gli assegni familiari per la riscossione del contributo per il finanziamento dell’assegno familiare integrativo per gli anni 2014, 2015 e 2016 – 30 novembre 2016",2017-11-12
+6.4.1.2.1,870.110,R sull'armonizzazione e il coordinamento delle prestazioni sociali (Laps) - 17 dicembre 2002,2017-11-12
+6.4.1.3,855.100,L sulle indennità di perdita di guadagno in caso di adozione – 23 settembre 2015,2017-11-12
+6.4.10.1,861.100,L sull'abitazione - 22 ottobre 1985,2017-11-12
+6.4.10.1.1,861.110,R di applicazione della legge sull'abitazione (LA) - 18 dicembre 1985,2017-11-12
+6.4.10.3,862.100,L concernente il rinnovo di abitazioni - 12 settembre 1978,2017-11-12
+6.4.10.3.1,862.110,R di applicazione del decreto legislativo del 12 settembre 1978 concernente il rinnovo di abitazioni - 31 gennaio 1979,2017-11-12
+6.4.10.4,863.100,L concernente il miglioramento delle condizioni di abitazioni nelle regioni di montagna - 29 marzo 1972,2017-11-12
+6.4.10.4.1,863.110,R del decreto legislativo concernente il miglioramento delle condizioni di abitazione nelle regioni di montagna del 29 marzo 1972 - 17 giugno 1992,2017-11-12
+6.4.11.1,871.100,L sull'assistenza sociale - 8 marzo 1971,2017-11-12
+6.4.11.1.1,871.110,R sull'assistenza sociale - 18 febbraio 2003,2017-11-12
+6.4.11.2,874.350,R concernente l'anticipo e l'incasso degli alimenti per i figli minorenni - 18 maggio 1988,2017-11-12
+6.4.11.3,143.310,"R concernente le prestazioni assistenziali per i richiedenti d’asilo, le persone bisognose di protezione non titolari di un permesso di dimora, le persone provvisoriamente ammesse e le persone la cui domanda d’asilo è stata rigettata e che devono lasciare il territorio svizzero – 23 gennaio 2007",2017-11-12
+6.4.11.3.1,143.320,R sulle competenze e procedure per l’utilizzo dell’importo assegnato dalla Confederazione al Cantone per l’integrazione delle persone ammesse provvisoriamente e dei rifugiati riconosciuti – 29 aprile 2009,2017-11-12
+6.4.2.1,874.100,L sul sostegno alle attività delle famiglie e di protezione dei minorenni (Legge per le famiglie) - 15 settembre 2003,2017-11-12
+6.4.2.1.1,874.110,R della legge per le famiglie - 20 dicembre 2005,2017-11-12
+6.4.2.1.5,874.120,DE concernente il rimborso della spesa di collocamento figlio - 5 aprile 2017,2017-11-12
+6.4.4.1,874.200,L sul sostegno e il coordinamento delle attività giovanili (legge giovani) - 2 ottobre 1996,2017-11-12
+6.4.4.1.1,874.210,R d’applicazione della legge sul sostegno e il coordinamento delle attività giovanili (legge giovani) del 2 ottobre 1996 - 10 giugno 1997,2017-11-12
+6.4.5.1,873.100,"L concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane (LAnz) – 30 novembre 2010",2017-11-12
+6.4.5.1.1,873.110,"R d’applicazione della Legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane – 22 agosto 2012",2017-11-12
+6.4.5.2,851.100,DL di applicazione della legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e superstiti - 28 gennaio 1948,2017-11-12
+6.4.5.3,851.200,"L di applicazione della legge federale del 6 ottobre 2006 concernente le prestazioni complementari all'assicurazione federale per la vecchiaia, i superstiti e l'invalidità (LaLPC) - 23 ottobre 2007",2017-11-12
+6.4.5.3.1,851.210,"R della legge di applicazione della legge federale 6 ottobre 2006 concernente le prestazioni complementari all'assicurazione federale per la vecchiaia, i superstiti e l'invalidità (Reg. LaLPC) – 19 dicembre 2007",2017-11-12
+6.4.5.4,851.300,L concernente gli onorari minimi dei gerenti delle agenzie comunali della cassa cantonale di compensazione AVS - 24 aprile 1990,2017-11-12
+6.4.5.5,872.100,L sull'assistenza e cura a domicilio (LACD) - 30 novembre 2010,2017-11-12
+6.4.5.5.1,872.110,R d’applicazione della Legge sull'assistenza e cura a domicilio – 22 agosto 2012,2017-11-12
+6.4.5.5.2,872.130,DE concernente la definizione dei comprensori di attività dei Servizi di assistenza e cura a domicilio (SACD) - 17 novembre 1999,2017-11-12
+6.4.5.5.5,873.120,"R della Commissione consultiva dei Comuni in base alla legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane (LAnz) del 30 novembre 2010 e alla legge sull’assistenza e cura a domicilio (LACD) del 30 novembre 2010 – 22 ottobre 2013",2017-11-12
+6.4.6.1,853.100,L di applicazione della Legge federale sull'assicurazione malattie (LCAMal) - 26 giugno 1997,2017-11-12
+6.4.6.1.1.1,853.160,DE concernente la legge di applicazione della legge sull’assicurazione malattie del 26 giugno 1997 (LCAMal) – 9 settembre 2014,2017-11-12
+6.4.6.1.2,853.500,DL concernente l’elenco degli istituti autorizzati ad esercitare a carico dell’assicurazione obbligatoria contro le malattie – 15 dicembre 2015,2017-11-12
+6.4.6.1.3.1,853.350,DE che designa l'istanza deputata a verificare se sono adempiuti i requisiti per l'assunzione da parte del Cantone dei costi di cui all'art. 41 cpv. 3 LAMal - 10 dicembre 2002,2017-11-12
+6.4.6.1.3.2,853.400,DL che disciplina le conseguenze del mancato pagamento dei premi e delle partecipazioni ai costi nell’assicurazione obbligatoria contro le malattie – 16 dicembre 2009,2017-11-12
+6.4.6.2,854.100,L sull'assicurazione contro gli infortuni - 16 aprile 1984,2017-11-12
+6.4.7.1,875.100,L sull'integrazione sociale e professionale degli invalidi - 14 marzo 1979,2017-11-12
+6.4.7.1.1,875.110,R della legge sull'integrazione sociale e professionale degli invalidi – 19 giugno 2012,2017-11-12
+6.4.7.2,851.400,L di applicazione della legge federale sull'assicurazione invalidità - 21 giugno 1993,2017-11-12
+6.4.8.1,852.100,L concernente la vigilanza sugli istituti di previdenza professionale e sulle fondazioni - 29 novembre 2011,2017-11-12
+6.4.8.1.3,852.150,Accordo di collaborazione tra il Cantone Ticino e la Vigilanza sulle fondazioni e LPP della Svizzera orientale concernente la vigilanza sulle istituzioni della previdenza professionale aventi sede in Ticino e le fondazioni classiche sottoposte alla vigilanza del Cantone Ticino,2017-11-12
+6.4.8.1.4,852.165,Disposizioni procedurali della Vigilanza sulle fondazioni e LPP della Svizzera orientale – 16 novembre 2015,2017-11-12
+6.4.8.1.5,852.175,Tariffario della Vigilanza sulle fondazioni e LPP della Svizzera orientale – 8 luglio 2015,2017-11-12
+7.1.1.1,701.100,L sullo sviluppo territoriale (LST) - 21 giugno 2011,2017-11-12
+7.1.1.1.1,701.110,R della legge sullo sviluppo territoriale (RLst) - 20 dicembre 2011,2017-11-12
+7.1.1.1.2,701.200,DL concernente l'adozione degli Obiettivi pianificatori cantonali del Piano direttore – 26 giugno 2007,2017-11-12
+7.1.1.1.3,701.610,R sull’organizzazione dei servizi del Dipartimento del territorio nell’ambito delle procedure di pianificazione e di autorizzazione di edifici e impianti (RsDT) –- 27 febbraio 2007,2017-11-12
+7.1.1.2,701.500,L sui territori interessati da pericoli naturali - 29 maggio 2017 (LTPNat),2017-11-12
+7.1.1.2.1,701.510,R della Legge sui territori interessati da pericoli naturali (RLTPNat)- 11 luglio 2017,2017-11-12
+7.1.1.3,701.400,L sulla protezione delle rive dei laghi - 20 novembre 1961,2017-11-12
+7.1.1.3.1,701.410,R d'esecuzione della legge sulla protezione delle rive dei laghi - 3 agosto 1962,2017-11-12
+7.1.2.1,705.100,L edilizia cantonale - 13 marzo 1991,2017-11-12
+7.1.2.1.1,705.110,R di applicazione della Legge edilizia (RLE) - 9 dicembre 1992,2017-11-12
+7.1.2.1.2,705.150,DE che designa le Organizzazioni legittimate a fare opposizione ai sensi dell'art. 8 LE - 22 febbraio 1995,2017-11-12
+7.1.2.3,701.300,L sul coordinamento delle procedure (Lcoord) - 10 ottobre 2005,2017-11-12
+7.1.4.1,730.100,L sulle commesse pubbliche (LCPubb) - 20 febbraio 2001,2017-11-12
+7.1.4.1.3,730.500,Concordato intercantonale sugli appalti pubblici (CIAP) - 25 novembre 1994/15 marzo 2001,2017-11-12
+7.1.4.1.4,730.510,DL concernente l'adesione del Cantone Ticino al Concordato intercantonale sugli appalti pubblici del 25 novembre 1994/15 marzo 2001 - 6 febbraio 1996/30 novembre 2004,2017-11-12
+7.1.4.1.6,730.110,R di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici (RLCPubb/CIAP) – 12 settembre 2006,2017-11-12
+7.1.5.1,705.400,L cantonale sull'esercizio delle professioni di ingegnere e di architetto - 24 marzo 2004,2017-11-12
+7.1.5.1.1,705.410,R di applicazione della Legge cantonale sull'esercizio delle professioni di ingegnere e di architetto - 5 luglio 2005,2017-11-12
+7.1.5.1.3,705.455,Statuto dell’Ordine degli ingegneri e degli architetti del Cantone Ticino – 14 giugno 1991 – 12 giugno 2007,2017-11-12
+7.1.5.1.4,705.456,Codice deontologico dell’Ordine degli ingegneri e architetti del Cantone Ticino (OTIA) – 7 giugno 2010,2017-11-12
+7.1.5.3,705.500,L sull'esercizio della professione di impresario costruttore e di operatore specialista nel settore principale della costruzione (LEPICOSC) - 1° dicembre 1997,2017-11-12
+7.1.5.3.1,705.510,R della legge sull'esercizio della professione di impresario costruttore e di operatore specialista nel settore principale della costruzione (RLEPICOSC) – 3 dicembre 2014,2017-11-12
+7.1.5.4.1,930.110,R della legge sulle imprese artigianali (RLIA) – 20 gennaio 2016,2017-11-12
+7.2.1.1,725.200,L di applicazione della Legge federale sulle strade nazionali (LALSN) – 17 settembre 2007,2017-11-12
+7.2.1.1.1,725.210,R sulle strade nazionali - 27 novembre 2007,2017-11-12
+7.2.1.2,725.100,L sulle strade - 23 marzo 1983,2017-11-12
+7.2.1.2.1,725.310,R concernente le autorimesse ed i posteggi lungo le strade cantonali - 22 dicembre 1967,2017-11-12
+7.2.1.2.2,725.320,R sulla manutenzione dei percorsi ciclabili (RMPC) - 14 febbraio 2017,2017-11-12
+7.2.1.3,726.150,DE che istituisce misure d'applicazione alla legge federale 4 ottobre 1985 sui percorsi pedonali e i sentieri (LPS) - 15 gennaio 1992,2017-11-12
+7.2.1.4,726.100,L sui percorsi pedonali ed i sentieri escursionistici (LCPS) - 9 febbraio 1994,2017-11-12
+7.2.1.4.1,726.160,DE che istituisce la Commissione cantonale dei sentieri - 6 giugno 2001,2017-11-12
+7.2.1.4.2,726.170,R sui Gruppi di gestione dei sentieri (RGGS) – 20 ottobre 2009,2017-11-12
+7.3.1.1,710.100,L di espropriazione - 8 marzo 1971,2017-11-12
+7.3.1.1.1,710.110,R d'esecuzione della legge di espropriazione - 17 dicembre 1971,2017-11-12
+7.3.2.1,702.100,L sul raggruppamento e la permuta dei terreni - 23 novembre 1970,2017-11-12
+7.3.2.1.1,702.110,R della legge sul raggruppamento e la permuta dei terreni – 20 giugno 2012,2017-11-12
+7.3.2.1.2,702.120,DE concernente il rimborso dei sussidi in caso di sottrazione dei fondi alla destinazione agricola nelle zone raggruppate o bonificate – 9 gennaio 2007,2017-11-12
+7.3.3.1,703.100,L sui contributi di miglioria - 24 aprile 1990,2017-11-12
+7.4.1.1,752.100,L sui trasporti pubblici (LTPub) - 6 dicembre 1994,2017-11-12
+7.4.1.1.1,752.110,R sulla tassa di collegamento (RTColl) – 28 giugno 2016,2017-11-12
+7.4.1.2,752.200,DL concernente l'istituzione di una Comunità tariffale nel Cantone Ticino e nel Moesano - 17 dicembre 1996,2017-11-12
+7.4.1.3,751.100,L sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di servizi di trasporto - 12 marzo 1997,2017-11-12
+7.4.1.4,751.110,R concernente le autorizzazioni cantonali di trasporto – 23 gennaio 2007,2017-11-12
+7.4.1.5,751.120,R sull'organizzazione ed il funzionamento delle Commissioni regionali dei trasporti - 10 luglio 2001,2017-11-12
+7.4.2.1,760.100,L di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul traffico pesante - 24 settembre 1985,2017-11-12
+7.4.2.1.1,760.110,R della legge cantonale di applicazione alla legislazione federale sulla circolazione stradale - 2 marzo 1999,2017-11-12
+7.4.2.1.2,760.120,"R sulle slitte a motore, sui veicoli per la preparazione delle piste e sulla circolazione fuori strada – 8 gennaio 2008",2017-11-12
+7.4.2.2,760.500,L sulle imposte e tasse di circolazione dei veicoli a motore - 9 febbraio 1977,2017-11-12
+7.4.2.2.1,760.510,R di applicazione della Legge sulle imposte e tasse di circolazione dei veicoli a motore - 1° dicembre 1992,2017-11-12
+7.4.2.4,832.200,L concernente l'eliminazione degli autoveicoli inservibili - 11 novembre 1968,2017-11-12
+7.4.2.5,705.600,L sugli impianti pubblicitari - 26 febbraio 2007,2017-11-12
+7.4.2.5.1,705.610,R d'esecuzione della Legge sugli impianti pubblicitari - 24 settembre 2008,2017-11-12
+7.4.2.6,753.100,DL conc. la costituzione di un fondo di fr. 2'000'000.—per il finanziamento di provvedimenti a favore della mobilità aziendale ed altri progetti - 14 dicembre 2015,2017-11-12
+7.4.2.6.1,753.110,DE conc. la concessione di contributi per la mobilità aziendale – 15 marzo 2016,2017-11-12
+7.4.4.1,770.100,L sulle funi metalliche (LFM) - 17 dicembre 2009,2017-11-12
+7.4.4.1.1,770.110,R di applicazione della Legge cantonale sulle funi metalliche (RLFM) – 7 settembre 2010,2017-11-12
+7.4.4.1.3,770.310,R concernente le funivie e le sciovie esonerate dalla concessione federale - 14 dicembre 1982,2017-11-12
+7.4.4.2.1,770.200,Concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale - 15 ottobre 1951,2017-11-12
+7.4.5.1,781.100,L cantonale di applicazione alla legge federale del 3 ottobre 1975 sulla navigazione interna - 22 novembre 1982,2017-11-12
+7.4.5.1.1,781.110,R della legge cantonale d’applicazione alla legge federale 3 ottobre 1975 sulla navigazione interna del 22 novembre 1982 - 31 marzo 1993,2017-11-12
+7.4.5.2,943.210,DE concernente gli stabilimenti balneari - 31 marzo 1987,2017-11-12
+7.4.6.1,782.150,DE che designa le autorità competenti in materia di navigazione aerea - 6 aprile 1993,2017-11-12
+7.4.6.1.1,782.160,DE concernente i voli a bassa quota e gli atterraggi esterni effettuati con elicotteri - 17 giugno 1987,2017-11-12
+7.5.1.1,941.100,L sul turismo (LTur) – 25 giugno 2014,2017-11-12
+7.5.1.1.1,941.110,R della legge sul turismo (RLTur) – 17 dicembre 2014,2017-11-12
+7.5.1.1.2,941.120,DE sulle tasse turistiche – 14 settembre 2016,2017-11-12
+7.5.1.1.3,941.200,DL concernente la costituzione dell’Agenzia turistica ticinese SA – 25 giugno 2014,2017-11-12
+8.1.1.1,910.100,L sull'agricoltura - 3 dicembre 2002,2017-11-12
+8.1.1.1.1,910.110,R sull'agricoltura - 23 dicembre 2003,2017-11-12
+8.1.1.2,910.200,L sulla conservazione del territorio agricolo - 19 dicembre 1989,2017-11-12
+8.1.1.3,910.210,R della Legge sulla conservazione del territorio agricolo - 9 giugno 1998,2017-11-12
+8.1.2.1,915.150,R sulla formazione agricola e sugli esami di fine apprendistato per agricoltore - 14 gennaio 1998,2017-11-12
+8.1.2.1.1,915.200,Concordato concernente la Scuola tecnica superiore svizzera d'agraria - 1° settembre 1964,2017-11-12
+8.1.2.1.4,915.160,R sulla formazione professionale e gli esami di capacità di cantiniere - 23 aprile 1986,2017-11-12
+8.1.3.1,911.100,L sul diritto fondiario rurale e sull’affitto agricolo - 30 gennaio 2007,2017-11-12
+8.1.3.1.1,911.110,R sul diritto fondiario rurale e sull’affitto agricolo – 22 maggio 2007,2017-11-12
+8.2.1.1.1,916.150,R sulla viticoltura – 8 luglio 2015,2017-11-12
+8.3.1.1,482.100,L di applicazione alla legge federale sulla protezione degli animali - 10 febbraio 1987,2017-11-12
+8.3.1.1.1,482.110,R di applicazione alla Legge cantonale sulla protezione degli animali - 30 giugno 1987,2017-11-12
+8.3.1.2,482.300,L sui cani - 19 febbraio 2008,2017-11-12
+8.3.1.2.1,482.310,R sui cani - 11 febbraio 2009,2017-11-12
+8.3.1.2.3,482.315,Direttive concernenti il corso d’istruzione per la detenzione dei cani delle razze soggette ad autorizzazione – 15 aprile 2010,2017-11-12
+8.3.1.3,917.150,DE concernente il Servizio di consulenza e sanitario in materia di allevamento porcino (SSP) - 26 marzo 1985,2017-11-12
+8.3.2.1,914.400,L cantonale sui provvedimenti per combattere le epizoozie (legge sulle epizoozie) - 3 giugno 1969,2017-11-12
+8.3.2.1.1,914.410,R d’applicazione della legge cantonale sulle epizoozie - 19 novembre 1969,2017-11-12
+8.3.2.1.5,914.450,DE concernente il risanamento nei confronti della polmonite enzootica (EP) e dell'actinobacillosi suina (APP) - 18 febbraio 2003,2017-11-12
+8.3.2.2,826.100,L di applicazione alla Ordinanza concernente l'eliminazione dei sottoprodotti di origine animale del 23 giugno 2004 – 20 settembre 2010,2017-11-12
+8.3.2.2.0,826.110,R sull'eliminazione dei rifiuti di origine animale - 11 febbraio 1998,2017-11-12
+8.3.2.3.1,813.660,DE concernente le tariffe applicate dall’Ufficio del veterinario cantonale - 5 aprile 2011,2017-11-12
+8.3.3.1,917.250,R concernente il servizio di ispezione e consulenza per l'economia lattiera - 14 settembre 2004,2017-11-12
+8.4.1.1,921.100,L cantonale sulle foreste (LCFo) - 21 aprile 1998,2017-11-12
+8.4.1.1.1,921.110,R della Legge cantonale sulle foreste (RLCFo) - 22 ottobre 2002,2017-11-12
+8.5.1.1,922.100,L sulla caccia e la protezione dei mammiferi e degli uccelli selvatici - 11 dicembre 1990,2017-11-12
+8.5.1.1.1,922.110,R sulla caccia e la protezione dei mammiferi e degli uccelli selvatici – 11 luglio 2006,2017-11-12
+8.5.1.2,922.120,R sulla caccia selettiva allo stambecco - 25 ottobre 2017,2017-11-12
+8.5.1.3,922.250,R per l'ottenimento del certificato d'abilitazione alla caccia - 13 gennaio 1993,2017-11-12
+8.5.2.1,923.100,L cantonale sulla pesca e sulla protezione dei pesci e gamberi indigeni - 26 giugno 1996,2017-11-12
+8.5.2.1.1,923.110,R di applicazione della Legge cantonale sulla pesca e sulla protezione dei pesci e dei gamberi indigeni - 15 ottobre 1996,2017-11-12
+8.5.2.5,923.260,"DE conc. la pesca nei laghi Ritom, Naret Grande e Sambuco – 18 maggio 2016",2017-11-12
+9.1.1.1,833.110,DE che designa il Dipartimento ed il servizio competenti in materia di protezione delle acque dall'inquinamento - 3 settembre 1991,2017-11-12
+9.1.1.2,833.100,L d’applicazione della legge federale contro l'inquinamento delle acque dell' 8 ottobre 1971 - 2 aprile 1975,2017-11-12
+9.1.1.3,723.310,R per gli scavi o le estrazioni di materiali nell'ambito della protezione delle acque - 4 dicembre 1969,2017-11-12
+9.1.1.4,833.150,"R sull'organizzazione dei preparativi, dell'allarme e dell'intervento in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato - 14 marzo 1995",2017-11-12
+9.1.1.5,833.140,DE relativo all'allestimento del catasto dei piccoli serbatoi e dei serbatoi di media grandezza che servono al deposito di idrocarburi o altri liquidi nocivi alle acque ed alla loro revisione - 14 maggio 1974,2017-11-12
+9.1.1.6,833.130,DE sulla protezione delle acque dall'inquinamento da idrocarburi o altri liquidi nocivi in deposito - 23 febbraio 1971,2017-11-12
+9.1.1.7,833.120,"DE concernente il regolamento delle canalizzazioni, i contributi e le tasse - 3 febbraio 1977",2017-11-12
+9.1.1.8,790.150,R sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (RLITC) – 14 maggio 2013,2017-11-12
+9.1.2.1,722.100,L sull'approvvigionamento idrico - 22 giugno 1994,2017-11-12
+9.1.2.2,833.200,L concernente le tasse in materia di protezione delle acque - 31 marzo 1982,2017-11-12
+9.1.2.2.1,833.210,DE concernente le tasse ed il recupero spese in materia di protezione delle acque - 3 dicembre 1991,2017-11-12
+9.1.3.2,722.300,L sulle acque sotterranee - 12 settembre 1978,2017-11-12
+9.1.3.2.1,722.310,R della legge sulle acque sotterranee - 19 gennaio 1979,2017-11-12
+9.1.4.1,723.100,L sui consorzi - 21 luglio 1913,2017-11-12
+9.1.4.1.1,723.110,DL in aggiunta ed a complemento della Legge 21 luglio 1913 sui Consorzi - 2 giugno 1921,2017-11-12
+9.1.4.2,723.200,L sul finanziamento della rinaturazione dei corsi d'acqua e delle rive lacustri - 10 ottobre 2005,2017-11-12
+9.1.5.1,723.300,"L regolante gli scavi all'alveo dei laghi, fiumi e torrenti - 17 settembre 1928",2017-11-12
+9.1.5.2,723.320,DE concernente l'estrazione di materiale dalle acque pubbliche - 21 gennaio 1966,2017-11-12
+9.1.6.1,721.100,L sull'utilizzazione delle acque - 7 ottobre 2002,2017-11-12
+9.1.6.1.1,721.110,R sull'utilizzazione delle acque - 29 aprile 2003,2017-11-12
+9.1.6.3,721.150,DE concernente l'adeguamento del canone d'acqua - 23 novembre 2010,2017-11-12
+9.1.6.4,721.200,DL che designa l'autorità competente ad esercitare la sorveglianza sugli impianti di accumulazione - 18 aprile 2005,2017-11-12
+9.1.7.1,740.100,L cantonale sull'energia (Len) - 8 febbraio 1994,2017-11-12
+9.1.7.1.4,741.250,"DE concernente le condizioni per l’ottenimento dei sussidi e dei crediti per la promozione dell’energia del legno, in particolare dei teleriscaldamenti di quartiere a legna – 26 giugno 2007",2017-11-12
+9.1.7.1.5,741.260,R del Fondo per le energie rinnovabili (RFER) – 29 aprile 2014,2017-11-12
+9.1.7.1.6,740.110,R sull'utilizzazione dell'energia (RUEn) - 16 settembre 2008,2017-11-12
+9.1.7.1.8,741.270,"DE concernente l’attuazione di una politica energetica integrata attraverso un programma di incentivi per l’impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione e l’utilizzazione di energia da fonti indigene rinnovabili, e la distribuzione di energia termica tramite reti di teleriscaldamento, nonché attraverso il sostegno e la promozione della formazione, della postformazione e della consulenza nel settore dell’energia - 6 aprile 2016",2017-11-12
+9.1.7.2,743.100,L sull’Azienda elettrica ticinese (LAET) - 10 maggio 2016,2017-11-12
+9.1.7.2.2,743.110,R di applicazione della Legge sull’Azienda elettrica ticinese – 7 dicembre 2016,2017-11-12
+9.1.7.3,742.100,L cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007 (LA-LAEl) – 30 novembre 2009,2017-11-12
+9.1.7.3.1,742.110,R della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007 (RLA-LAEI) – 23 novembre 2010,2017-11-12
+9.2.1.1.2.1,832.120,R di applicazione dell'Ordinanza sul traffico di rifiuti (ROTRif) - 10 luglio 2007,2017-11-12
+9.2.1.1.4,834.350,R di applicazione dell'ordinanza contro l'inquinamento atmosferico (ROIAt) – 6 maggio 2015,2017-11-12
+9.2.1.1.5,837.110,R di applicazione dell'Ordinanza federale sulla protezione da radiazioni non ionizzanti (RORNI) - 26 giugno 2001,2017-11-12
+9.2.1.1.6,831.150,R di applicazione dell’Ordinanza federale concernente l’esame dell’impatto sull’ambiente (ROEIA) - 20 marzo 2007,2017-11-12
+9.2.1.7,831.200,DL concernente la limitazione degli orari di apertura delle stazioni di distribuzione e di vendita dei carburanti nel Sottoceneri - 16 marzo 1994,2017-11-12
+9.2.1.8,834.360,DE concernente i provvedimenti d’urgenza in caso di inquinamento atmosferico acuto - 23 novembre 2016,2017-11-12
+9.2.2.1,835.100,"L sull'organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura (LLI) - 5 febbraio 1996",2017-11-12
+9.2.2.1.1,835.110,"R sull'organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni della natura - 7 aprile 1998",2017-11-12
+9.2.2.1.2,835.120,DE che stabilisce le indennità ai corpi pompieri - 21 dicembre 1994,2017-11-12
+9.2.2.2,835.130,R sugli impianti calorici a combustione (RICC) – 26 ottobre 2016,2017-11-12
+9.2.2.3,835.140,DE concernente le misure di polizia del fuoco da adottare per i depositi di idrocarburi - 2 agosto 1962,2017-11-12
+9.2.2.4,572.100,L di applicazione alla legge federale 25 marzo 1977 sugli esplosivi – 10 novembre 2010,2017-11-12
+9.2.2.4.1,572.110,R della legge di applicazione della legge federale 25 marzo 1977 sugli esplosivi (RLCLEspl) – 14 dicembre 2010,2017-11-12
+9.2.2.4.2,835.150,DE concernente l'uso dei fuochi d'artificio e l'accensione di falò per le celebrazioni commemorative in periodo di siccità - 11 luglio 1990,2017-11-12
+9.3.1.1,480.100,L cantonale sulla protezione della natura - 12 dicembre 2001,2017-11-12
+9.3.1.1.1,480.110,R della legge cantonale sulla protezione della natura (RLCN) – 23 gennaio 2013,2017-11-12
+9.3.1.3,483.100,L concernente la raccolta di funghi - 30 maggio 2005,2017-11-12
+9.3.1.4,484.150,Ordinanza per la protezione delle Bolle di Magadino - 30 marzo 1979,2017-11-12
+9.3.1.6.1,442.400,R del Parco botanico - 7 febbraio 1995,2017-11-12
+9.3.2.1,445.100,L sulla protezione dei beni culturali - 13 maggio 1997,2017-11-12
+9.3.2.1.1,445.110,R sulla protezione dei beni culturali - 6 aprile 2004,2017-11-12
+9.3.2.3,442.100,L concernente la conservazione dei musei storici e archeologici - 28 febbraio 1944,2017-11-12
+9.3.2.3.1,442.110,"R di applicazione del decreto legislativo 28 febbraio 1944 concernente la conservazione dei musei storici ed archeologici, e del decreto legislativo 26 gennaio 1942 per la tutela dei ritrovamenti archeologici - 19 maggio 1944",2017-11-12
+9.3.2.4,445.150,DE circa zona di protezione dei castelli e delle mura di Bellinzona - 18 maggio 1926,2017-11-12
+9.3.2.4.1,445.160,DE circa la zona di protezione dei castelli e delle mura di Bellinzona - 23 ottobre 1962,2017-11-12
+9.4.1.1,720.100,L sul demanio pubblico - 18 marzo 1986,2017-11-12
+9.4.1.1.1,720.110,R sul demanio pubblico - 30 agosto 1994,2017-11-12
+9.5.1.1,704.100,L cantonale sulla geoinformazione (LCGI) – 28 gennaio 2013,2017-11-12
+9.5.1.1.1,704.110,R della legge cantonale sulla geoinformazione (RLCGI) – 11 dicembre 2013,2017-11-12

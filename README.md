@@ -360,9 +360,9 @@ Three more checks read the text of the same 16,884 act versions as the numbering
 | kept apart: citing act officially not in force | de | 11 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: citing act's official status unknown | fr | 127 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 
-**Check 3: references to acts of the same canton.** References by collection number ("BSG 661.11", "SG 371.100", "SRL Nr. 2"), by dated title ("Gesetz vom 18. Mai 2011 über ...", resolved by the enactment date and the words of the title) and by abbreviation after an article ("§ 5 EG ZGB") are resolved against the canton's official index; the kernel checks each against that index with the federal link-status function (`linkStatus`, `linkReport`; per canton an index module with `indexOk` proved). 20 cantons were checked; 6 are not checkable (see the table). Ticino publishes an official index of its acts in force only: a cited RL number missing from it is a class of its own (target_not_in_force: a repealed act or a wrong number, which cannot be told apart without a list of repealed acts; no repeal date, so no "less than a year" class). 74,144 references were found, 57,104 resolved (52,800 to an act in force) and 17,040 left unresolved. Age of breakage: 2,372 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,527 days (10th–90th percentile 1,074–6,552 days); under 1 year 124, 1–5 years 425, 5–10 years 661, 10 years or more 1,162.
+**Check 3: references to acts of the same canton.** References by collection number ("BSG 661.11", "SG 371.100", "SRL Nr. 2"), by dated title ("Gesetz vom 18. Mai 2011 über ...", resolved by the enactment date and the words of the title) and by abbreviation after an article ("§ 5 EG ZGB") are resolved against the canton's official index; the kernel checks each against that index with the federal link-status function (`linkStatus`, `linkReport`; per canton an index module with `indexOk` proved). 20 cantons were checked; 6 are not checkable (see the table). Ticino publishes an official index of its acts in force only. The acts that left it are taken from archived copies of that index (Internet Archive: 46 states since December 2018 and the volume pages of the earlier numbering since July 2013; `tools/ti_history.py`, `results/cantons/status/ti_history.csv`): a reference to one is class target_not_in_force, dated by the window in which it left the index (the window's end counts for "less than a year"). Acts that left before 2013 are not known. 74,144 references were found, 57,147 resolved (52,804 to an act in force) and 16,997 left unresolved. Age of breakage: 2,428 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,418 days (10th–90th percentile 1,074–6,521 days); under 1 year 135, 1–5 years 428, 5–10 years 689, 10 years or more 1,176.
 
-| Canton | Act versions | References | Resolved | Unresolved | Target in force | target act repealed (official index) | target number not in the official index | target number not in the official index of acts in force (Ticino: repealed or wrong number) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
+| Canton | Act versions | References | Resolved | Unresolved | Target in force | target act repealed (official index) | target number not in the official index | target act no longer in the official index of acts in force (Ticino, archived index states since 2013) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | AG | 401 | 1,613 | 1,385 | 228 | 1,269 | 5 | 0 | 0 | 0 | 111 |
 | AI | 389 | 404 | 211 | 193 | 207 | 0 | 0 | 0 | 0 | 4 |
@@ -380,7 +380,7 @@ Three more checks read the text of the same 16,884 act versions as the numbering
 | SH | 429 | 1,178 | 713 | 465 | 684 | 0 | 1 | 0 | 0 | 28 |
 | SO | 416 | 2,740 | 2,239 | 501 | 1,801 | 7 | 0 | 0 | 1 | 430 |
 | TG | 456 | 938 | 808 | 130 | 795 | 0 | 0 | 0 | 0 | 13 |
-| TI | 611 | 1,913 | 1,340 | 573 | 1,323 | 0 | 0 | 1 | 0 | 16 |
+| TI | 611 | 1,913 | 1,383 | 530 | 1,327 | 0 | 0 | 1 | 2 | 53 |
 | UR | 373 | 2,368 | 2,109 | 259 | 2,084 | 0 | 16 | 0 | 0 | 9 |
 | VS | 1,344 | 4,960 | 3,066 | 1,894 | 3,045 | 5 | 0 | 0 | 0 | 16 |
 | ZG | 628 | 2,755 | 2,289 | 466 | 2,191 | 5 | 0 | 0 | 0 | 93 |
@@ -398,15 +398,16 @@ Three more checks read the text of the same 16,884 act versions as the numbering
 | target act repealed (official index) | it | 3 | 3 | 2 | 0 | 1 | 0 | 0 | 66.7 % | 20.8–93.9 % | unverified candidates |
 | target number not in the official index | de | 28 | 25 | 19 | 0 | 6 | 0 | 3 | 76.0 % | 56.6–88.5 % | unverified candidates |
 | target number not in the official index | fr | 6 | 6 | 1 | 0 | 5 | 0 | 0 | 16.7 % | 3.0–56.4 % | unverified candidates |
-| target number not in the official index of acts in force (Ticino: repealed or wrong number) | it | 1 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | unverified candidates |
+| target act no longer in the official index of acts in force (Ticino, archived index states since 2013) | it | 1 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | de | 4 | 4 | 2 | 1 | 1 | 0 | 0 | 50.0 % | 15.0–85.0 % | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | fr | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 100.0 % | 34.2–100.0 % | unverified candidates |
+| repealed less than a year before the snapshot (consolidation lag) | it | 2 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | unverified candidates |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 1,095 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | fr | 785 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
-| kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 66 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 100 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in the act's ingress (the law it was enacted under) | de | 66 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in the act's ingress (the law it was enacted under) | fr | 32 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
-| kept apart: in the act's ingress (the law it was enacted under) | it | 2 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in the act's ingress (the law it was enacted under) | it | 5 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: citing act officially not in force | de | 50 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 
 A class is published as findings only at 90 % or more measured precision and with at least 10 members (the rule of the numbering check); the others are unverified candidates, with the measured figure. Classes are never merged. The tables give the second council round: a first round on earlier rules showed systematic resolver errors (for example the 2019 public-procurement agreement IVöB/AIMP read as its 1994 predecessor in the SR, a bare "ordinanza" read as an act title); the rules were changed, the first round is kept in `council/textrefs/round1/` and every change is in CORRECTIONS.md. A reference in a provision that repeals or amends the cited act, in a footnote or editorial note, or in an act that is not officially in force, is kept apart and never published as a finding. Lists: `results/cantons/dates/findings.csv`, `results/cantons/fedrefs/findings.csv`, `results/cantons/canrefs/findings.csv` (and `refs.csv.gz` with every reference), `results/cantons/status/`.

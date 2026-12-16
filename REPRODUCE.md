@@ -285,4 +285,12 @@ cantonal references alone and merge them into the other cantons' results:
       p.write_text(json.dumps(d, ensure_ascii=False, sort_keys=True) + '\n')"
     python3 -I tools/cantonal_dates.py only TI_it
     python3 -I tools/cantonal_fedrefs.py only TI_it
+    python3 -I tools/ti_history.py fetch      # archived copies of the official index -> .cache/official/raw/ti/wayback/
+    python3 -I tools/ti_history.py build      # results/cantons/status/ti_history.{csv,json}, ti_oldnumbers.csv
     python3 -I tools/cantonal_canrefs.py only TI_it              # ChLaw/Refs/Cantons/IX_TI.lean, ChLaw/Refs/{D,C}/CR_TI_it.lean
+
+The acts that left Ticino's collection come from the Internet Archive's copies of the official index (GET only,
+one request every 2 seconds): the "elenco atti" since 2018 (one copy per month and host, dated by its own
+"data ultimo Bollettino ufficiale" line) and the volume pages ("libro/id/<n>") of the numbering used before
+2019, archived from 2013 to 2017. The archive can change: `snapshots.json` and `volumes.json` in the cache
+record the copies used.

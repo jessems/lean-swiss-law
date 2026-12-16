@@ -1,15 +1,15 @@
 {
  "age_days": {
-  "1_5y": 425,
-  "5_10y": 661,
-  "ge_10y": 1162,
-  "lt_1y": 124,
-  "median": 3527,
-  "n": 2372,
+  "1_5y": 428,
+  "5_10y": 689,
+  "ge_10y": 1176,
+  "lt_1y": 135,
+  "median": 3418,
+  "n": 2428,
   "p10": 1074,
   "p25": 2169,
-  "p75": 5457,
-  "p90": 6552
+  "p75": 5366,
+  "p90": 6521
  },
  "cantons": {
   "AG/de": {
@@ -278,12 +278,13 @@
   },
   "TI/it": {
    "acts": 611,
-   "class_in_preamble": 1,
-   "class_in_repeal_amend_or_transition_clause": 14,
+   "class_in_preamble": 4,
+   "class_in_repeal_amend_or_transition_clause": 48,
    "class_note_target_not_in_force": 1,
-   "class_ok": 1323,
+   "class_ok": 1327,
+   "class_recent_lt_1y": 2,
    "class_target_not_in_force": 1,
-   "class_unresolved": 573,
+   "class_unresolved": 530,
    "how_number": 173,
    "how_title": 1740
   },
@@ -347,19 +348,19 @@
  "total": {
   "acts": 13270,
   "class_citing_not_in_force": 50,
-  "class_in_preamble": 100,
-  "class_in_repeal_amend_or_transition_clause": 1946,
+  "class_in_preamble": 103,
+  "class_in_repeal_amend_or_transition_clause": 1980,
   "class_note_in_repeal_amend_or_transition_clause": 81,
   "class_note_recent_lt_1y": 67,
   "class_note_target_not_found": 1047,
   "class_note_target_not_in_force": 1,
   "class_note_target_repealed": 840,
-  "class_ok": 52800,
-  "class_recent_lt_1y": 6,
+  "class_ok": 52804,
+  "class_recent_lt_1y": 8,
   "class_target_not_found": 34,
   "class_target_not_in_force": 1,
   "class_target_repealed": 131,
-  "class_unresolved": 17040,
+  "class_unresolved": 16997,
   "how_abbreviation": 8216,
   "how_number": 36242,
   "how_title": 29686
