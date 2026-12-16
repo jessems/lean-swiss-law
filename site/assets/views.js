@@ -1623,6 +1623,8 @@ export function renderMethodView(root, ctx) {
         </div>
       </section>
 
+      <div id="method-pipeline-mount"></div>
+
       <section class="panel">
         <h2>${escHtml(t("method_provenance"))}</h2>
         <div class="meta-grid">
@@ -1734,6 +1736,16 @@ export function renderMethodView(root, ctx) {
   root.querySelector("#copy-cite-btn").addEventListener("click", (e) => {
     copyText(citeSentence, e.currentTarget, t("copied"));
   });
+
+  // How the data is ingested and processed, with the numbers of each stage (data/pipeline.json)
+  const pipelineMount = root.querySelector("#method-pipeline-mount");
+  if (pipelineMount && ctx.loadPipeline) {
+    Promise.all([import("./pipeline.js"), ctx.loadPipeline()])
+      .then(([mod, data]) => {
+        if (document.body.contains(pipelineMount)) mod.renderPipeline(pipelineMount, data, lang);
+      })
+      .catch(() => {});
+  }
 
   // Lazily populate the separate Cantonal layer section on #/method
   const cantonMount = root.querySelector("#method-canton-mount");

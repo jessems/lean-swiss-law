@@ -156,6 +156,15 @@ python3 -I tools/build_site.py
 
 The builder cross-checks every computed count against `results/counts.json` (exiting non-zero on any mismatch), extracts three-language XML excerpts for headline findings, copies the result files into `site/data/downloads/`, and writes deterministic, sorted JSON shards under `site/data/`. Two consecutive runs on the same commit produce byte-identical output.
 
+The "From source to finding" section of the Method page reads `site/data/pipeline.json`, which collects the
+numbers of each stage (ingest, parse, status, proofs, results) from the committed results and the atlas and
+coverage files. Rebuild it last, after `build_site_atlas.py` and `build_site_coverage.py`:
+
+```sh
+python3 -I tools/build_site_pipeline.py            # site/data/pipeline.json
+python3 -I tools/build_site_pipeline.py --check    # exit 1 if it is out of date
+```
+
 To open the dashboard locally (no network requests required):
 
 ```sh

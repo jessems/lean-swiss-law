@@ -509,6 +509,7 @@ async function routeNow() {
     loadFederalList: (id) => fetchJson(`./data/federal/${encodeURIComponent(id)}.json`),
     loadCantonMap: () => fetchJson("./data/canton_map.json"),
     loadCantonSummary: () => fetchJson("./data/cantons/summary.json"),
+    loadPipeline: () => fetchJson("./data/pipeline.json"),
     loadCantonAuthorities: () => fetchJson("./data/cantons/authorities.json"),
     loadCantonActs: (ct) => fetchJson(`./data/cantons/acts_${encodeURIComponent(ct)}.json`),
     loadCantonActFindings: (ct, slug) =>
