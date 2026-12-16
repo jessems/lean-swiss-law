@@ -3,6 +3,7 @@
 
     python3 -I tools/cantonal_status.py fetch [--canton be ...] [--limit N]   download (cached, polite)
     python3 -I tools/cantonal_status.py table                                  -> results/cantons/status/
+    python3 -I tools/cantonal_status.py ti                                     Ticino's table alone (merged)
 
 Why: benjamin-arfa/swiss-law marks repealed acts with `is_active: false` for some acts only, rarely
 with a date, and an act without the flag is treated as in force. The text checks (dates, federal
@@ -19,11 +20,13 @@ Sources, one per publication system:
            date the repeal takes effect, after "per"/"au"/"con effetto", is used). A number the
            rendering has and the index lacks is recorded as `not_on_portal` (older repeals are
            dropped from the index).
-  ge-html / vd-akn / ti-html  official material already cached by tools/official_reader.py for the
+  ge-html / vd-akn  official material already cached by tools/official_reader.py for the
            acts the numbering check read: Geneva's page status line ("Texte en vigueur"), Vaud's
-           repeal class in the act markup, Ticino's official index of acts in force. No abrogation
-           date and no list of repealed acts: enough for the status of a citing act, not for the
-           targets of cantonal references.
+           repeal class in the act markup. No abrogation date and no list of repealed acts: enough
+           for the status of a citing act, not for the targets of cantonal references.
+  ti-index Ticino's official index of acts in force (RLeggi "elenco atti") and the acts that left it
+           since 2013, from its archived copies (tools/ti_history.py, results/cantons/ti_history/):
+           "abrogated" without a date, the note gives the window in which the act left the index.
 Requests: GET only, generic User-Agent, robots.txt of each host read first and obeyed, at most 1
 request per second per host (hosts in parallel), every request logged in
 .cache/official/reqlog.txt, every response cached under .cache/official/raw/<ct>/<lang>/ (the
@@ -67,7 +70,8 @@ LEXWORK = {"be": ("https://www.belex.sites.be.ch", "de"), "fr": ("https://bdlf.f
            "ur": ("https://rechtsbuch.ur.ch", "de"), "ow": ("https://gdb.ow.ch", "de"),
            "nw": ("https://gesetze.nw.ch", "de"), "sh": ("https://rechtsbuch.sh.ch", "de"),
            "ai": ("https://ai.clex.ch", "de")}
-PAGE_CANTONS = {"GE": "ge-html", "VD": "vd-akn", "TI": "ti-html"}
+PAGE_CANTONS = {"GE": "ge-html", "VD": "vd-akn"}
+TI_HISTORY = ROOT / "results" / "cantons" / "ti_history"
 NOT_READABLE = {"NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
                 "ZH": "official consolidated text is published as PDF only",
                 "JU": "official consolidated text is published as PDF only",
@@ -319,8 +323,66 @@ def cmd_table(args):
                         "rendering_repealed_date", "title", "note"])
             w.writerows(sorted(rows))
         summ["page_cantons"][CT] = dict(sorted(c.items()))
+    write_ti(summ)
     (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     print(json.dumps(summ, indent=1))
+
+
+def ti_rows():
+    """Ticino's status table: the official index of acts in force (results/cantons/ti_history/index.csv, the copy
+    of the RLeggi "elenco atti" read for the snapshot) and the acts that left it since 2013 (history.csv, from its
+    archived copies, tools/ti_history.py), as "abrogated" without a date: the note gives the window in which the act
+    left the index (last listed, first missing). Renumbered acts are not repeated under their old number."""
+    flags = rendering_acts("ti", "it")
+    rows, c = [], Counter()
+
+    def add(nr, st, page, title, note):
+        flag, rdate = flags.get(nr, ("", ""))
+        rend = ("repealed" if flag.lower() == "false" else "in_force") if nr in flags else "not_in_rendering"
+        rows.append([nr, st, "", "ti-index", page, rend, rdate, title, note])
+        c["acts"] += 1
+        c[f"official_{st}"] += 1
+        if nr in flags:
+            c["in_rendering"] += 1
+            c["compared"] += 1
+            off = "repealed" if st == "abrogated" else "in_force"
+            if off != rend:
+                c[f"disagree_rendering_{rend}_official_{off}"] += 1
+        if st == "abrogated":
+            c["abrogated_without_date"] += 1
+    with open(TI_HISTORY / "index.csv", newline="") as f:
+        for r in csv.DictReader(f):
+            add(r["number"], "in_force", r["page"], r["title"],
+                f"in the official index of acts in force (Bollettino of {r['bollettino']})")
+    listed = {r[0] for r in rows}
+    with open(TI_HISTORY / "history.csv", newline="") as f:
+        for r in csv.DictReader(f):
+            if r["renumbered_to"] or r["number"] in listed:
+                continue
+            add(r["number"], "abrogated", "", r["title"],
+                f"left the official index of acts in force: listed until {r['last_seen']}, no longer on {r['gone_by']}")
+    c["source"] = "ti-index"
+    return sorted(rows), dict(sorted(c.items()))
+
+
+def write_ti(summ):
+    rows, c = ti_rows()
+    with open(OUT / "TI.csv", "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["number", "official_status", "abrogation_date", "source", "page", "rendering_flag",
+                    "rendering_repealed_date", "title", "note"])
+        w.writerows(rows)
+    summ["cantons"]["TI"] = c
+    summ["page_cantons"].pop("TI", None)
+
+
+def cmd_ti(args):
+    """Redo Ticino's status table alone and merge it into summary.json."""
+    summ = json.loads((OUT / "summary.json").read_text())
+    write_ti(summ)
+    summ["cantons"] = dict(sorted(summ["cantons"].items()))
+    (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    print(json.dumps(summ["cantons"]["TI"], indent=1))
 
 
 def load():
@@ -340,8 +402,9 @@ def main():
     f.add_argument("--canton", nargs="+")
     f.add_argument("--limit", type=int)
     sub.add_parser("table")
+    sub.add_parser("ti")
     args = ap.parse_args()
-    {"fetch": cmd_fetch, "table": cmd_table}[args.cmd](args)
+    {"fetch": cmd_fetch, "table": cmd_table, "ti": cmd_ti}[args.cmd](args)
 
 
 if __name__ == "__main__":

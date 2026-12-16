@@ -75,7 +75,7 @@ def main():
     stat = {}
     for ct in ALL:
         if ct in st.get("cantons", {}) or ct in st.get("page_cantons", {}):
-            src = "lexwork" if ct in st.get("cantons", {}) else "page"
+            src = (st["cantons"][ct].get("source", "lexwork")) if ct in st.get("cantons", {}) else "page"
             whole = (st.get("cantons", {}) or {}).get(ct) or (st.get("page_cantons", {}) or {}).get(ct)
             c = Counter()
             for nr in sorted(checked.get(ct, ())):

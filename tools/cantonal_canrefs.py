@@ -116,15 +116,15 @@ class Canton:
                 assert nr not in self.index
                 self.index[nr] = (True, "", title)
                 titles.append((nr, title))
-            hist = ROOT / "results" / "cantons" / "status"
-            with open(hist / "ti_history.csv", newline="") as f:
+            hist = ROOT / "results" / "cantons" / "ti_history"
+            with open(hist / "history.csv", newline="") as f:
                 for r in csv.DictReader(f):
                     if r["renumbered_to"] or r["number"] in self.index:
                         continue
                     self.index[r["number"]] = (False, r["gone_by"], r["title"])
                     self.window[r["number"]] = (r["last_seen"], r["gone_by"])
                     titles.append((r["number"], r["title"]))
-            with open(hist / "ti_oldnumbers.csv", newline="") as f:
+            with open(hist / "oldnumbers.csv", newline="") as f:
                 for r in csv.DictReader(f):
                     if r["number"] in self.index and r["old_number"] not in self.index:
                         # for an old number written in the text only: the act's title resolves to its current number

@@ -313,6 +313,8 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     const st = c.status;
     if (!st || st.source === "none") out.push(`<p class="muted">${escHtml(t("tc_status_none", { reason: (st && st.reason) || "" }))}</p>`);
     else if (st.source === "page") out.push(`<p>${escHtml(t("tc_status_page", { n: fmtNum(st.checked_not_in_force, lang) }))}</p>`);
+    else if (st.source === "ti-index") out.push(`<p>${escHtml(t("tc_status_ti", { inforce: fmtNum(st.official_in_force, lang), repealed: fmtNum(st.official_abrogated, lang),
+      n: fmtNum(st.checked_not_in_force, lang) }))}</p>`);
     else out.push(`<p>${escHtml(t("tc_status_line", { inforce: fmtNum(st.official_in_force, lang), repealed: fmtNum(st.official_abrogated, lang),
       dis: fmtNum(st.rendering_in_force_official_repealed + st.rendering_repealed_official_in_force, lang), n: fmtNum(st.checked_not_in_force, lang) }))}</p>`);
     if (c.dates) {

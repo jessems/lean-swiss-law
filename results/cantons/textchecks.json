@@ -2180,14 +2180,14 @@
    "checked_acts": 611,
    "checked_in_force": 611,
    "checked_not_in_force": 0,
-   "compared": 611,
+   "compared": 851,
    "not_on_portal": 0,
-   "official_abrogated": 0,
-   "official_in_force": 611,
+   "official_abrogated": 259,
+   "official_in_force": 623,
    "rendering_in_force_official_repealed": 0,
    "rendering_repealed_official_in_force": 3,
-   "source": "page",
-   "table_acts": 611
+   "source": "ti-index",
+   "table_acts": 882
   },
   "UR": {
    "checked_acts": 373,

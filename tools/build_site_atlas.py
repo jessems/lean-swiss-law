@@ -153,14 +153,15 @@ def build():
         parsed = checked[code]
         assert len(parsed) == c["acts_checked"]
         assert sum(map(len, parsed.values())) == t[code]["dates"]["acts"]
-        direct = c["source"] in ("ge-html", "ti-html", "vd-akn")
+        # Ticino: the official index of acts in force with its archived states (cantonal_status.py ti)
+        direct = c["source"] in ("ge-html", "vd-akn")
         scope = "subset" if direct else "nostatus" if c["source"] == "ne-html" else "index"
         status = {}
         if scope != "nostatus":
             status = {r["number"]: r for r in rows(f"status/{code}.csv")}
             assert parsed.keys() <= status.keys()
             if scope == "index":
-                assert all(r["source"] == "lexwork" for r in status.values())
+                assert all(r["source"] == ("ti-index" if code == "TI" else "lexwork") for r in status.values())
         live = {n for n, r in status.items() if r["official_status"] == "in_force"}
         matched = len(live & parsed.keys())
         if scope == "subset":

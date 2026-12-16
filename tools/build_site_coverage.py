@@ -305,16 +305,25 @@ def add_catalogues(collections):
 
     A match supplies a title only, never the status of an act or proof of a test.
     The independent indexes have priority. These source lists supplement only
-    the seven cantons without a full status index.
+    the cantons without a full status index. Ticino's catalogue is the official
+    index of acts in force, which is also its status index: there it only
+    cross-checks that every listed act has a row marked in force.
     """
     catalogues = defaultdict(dict)
     for meta in records(COVERAGE / "coverage_catalogues.csv.gz"):
         entries = catalogues[meta["canton"]]
         assert meta["number"] not in entries
         entries[meta["number"]] = meta
-    assert catalogues.keys() == {c for c, items in collections.items() if items["scope"] != "index"}
+    assert catalogues.keys() == {c for c, items in collections.items() if items["scope"] != "index"} | {"TI"}
     for code, items in collections.items():
         if items["scope"] == "index":
+            if code in catalogues:
+                listed = {row[0]: row for row in items["rows"]}
+                assert catalogues[code].keys() == {n for n, row in listed.items() if row[4] == "in_force"}
+                for number, meta in catalogues[code].items():
+                    act = listed[number]
+                    assert act[6] == meta["page"] and act[1] == {"original": meta["title"]}
+                    act[1] = {meta["language"]: meta["title"]}
             continue
         by_number = {row[0]: row for row in items["rows"]}
         for number, meta in catalogues[code].items():
@@ -322,7 +331,7 @@ def add_catalogues(collections):
             if number in by_number:
                 act = by_number[number]
                 assert not act[1] and act[3] == "read"
-                if code in {"GE", "VD", "TI"}:
+                if code in {"GE", "VD"}:
                     assert act[6] == meta["page"]
                 act[1] = title
                 continue

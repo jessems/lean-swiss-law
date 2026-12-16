@@ -148,6 +148,16 @@
    "official_in_force": 461,
    "official_not_on_portal": 89
   },
+  "TI": {
+   "abrogated_without_date": 259,
+   "acts": 882,
+   "compared": 851,
+   "disagree_rendering_repealed_official_in_force": 3,
+   "in_rendering": 851,
+   "official_abrogated": 259,
+   "official_in_force": 623,
+   "source": "ti-index"
+  },
   "UR": {
    "acts": 484,
    "compared": 377,
@@ -187,12 +197,6 @@
    "compared": 831,
    "disagree_rendering_repealed_official_in_force": 8,
    "official_in_force": 831
-  },
-  "TI": {
-   "acts": 611,
-   "compared": 611,
-   "disagree_rendering_repealed_official_in_force": 3,
-   "official_in_force": 611
   },
   "VD": {
    "acts": 1988,

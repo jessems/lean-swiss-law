@@ -150,7 +150,7 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 
 ### Official status of the citing acts
 
-`tools/cantonal_status.py`: for 19 LexWork cantons the portal's own act index with repealed acts shown (`/api/<lang>/texts_of_law/lightweight_index?show_abrogated=true`, one request per canton) and the record of each repealed act (`abrogated_dates_str`: the date the repeal takes effect); for GE, VD and TI the official page or index already cached (acts in force only, no dates). GET only, robots.txt read and obeyed per host, at most 1 request per second per host, every response cached in `.cache/official/`. Of 16,498 acts present in both sources, the rendering's flag disagrees with the official status for 46 acts (rendering: in force; official: repealed) and 179 acts (rendering: repealed; official: in force). 45 of the checked act versions are not officially in force: their findings form their own class.
+`tools/cantonal_status.py`: for 19 LexWork cantons the portal's own act index with repealed acts shown (`/api/<lang>/texts_of_law/lightweight_index?show_abrogated=true`, one request per canton) and the record of each repealed act (`abrogated_dates_str`: the date the repeal takes effect); for GE and VD the official page already cached (acts in force only, no dates); for TI the official index of acts in force with its archived copies since 2013 (`tools/ti_history.py`, `results/cantons/ti_history/`): an act that left the index is repealed, with the window between the last copy that lists it and the first that does not, no exact date. GET only, robots.txt read and obeyed per host, at most 1 request per second per host, every response cached in `.cache/official/`. Of 16,738 acts present in both sources, the rendering's flag disagrees with the official status for 46 acts (rendering: in force; official: repealed) and 179 acts (rendering: repealed; official: in force). 45 of the checked act versions are not officially in force: their findings form their own class.
 
 | Canton | Official status read from | Acts in the status table | In force | Repealed (with date) | Not in the official index | Rendering: in force, official: repealed | Rendering: repealed, official: in force | Checked act versions not officially in force |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -161,7 +161,7 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 | BL | LexWork portal index and records | 1,150 | 860 | 124 | 166 | 4 | 5 | 4 |
 | BS | LexWork portal index and records | 1,539 | 1,066 | 358 | 115 | 2 | 1 | 1 |
 | FR | LexWork portal index and records | 1,602 | 811 | 331 | 460 | 0 | 12 | 0 |
-| GE | official page / official index (in force only, no dates) | 831 | 831 | 0 | 0 | 0 | 8 | 0 |
+| GE | official page (in force only, no dates) | 831 | 831 | 0 | 0 | 0 | 8 | 0 |
 | GL | LexWork portal index and records | 732 | 489 | 143 | 100 | 1 | 13 | 1 |
 | GR | LexWork portal index and records | 669 | 419 | 172 | 78 | 0 | 8 | 0 |
 | JU | not read: official consolidated text is published as PDF only | – | – | – | – | – | – | – |
@@ -174,9 +174,9 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 | SO | LexWork portal index and records | 1,520 | 540 | 951 | 29 | 28 | 0 | 28 |
 | SZ | not read: the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled | – | – | – | – | – | – | – |
 | TG | LexWork portal index and records | 609 | 461 | 59 | 89 | 0 | 4 | 0 |
-| TI | official page / official index (in force only, no dates) | 611 | 611 | 0 | 0 | 0 | 3 | 0 |
+| TI | official index of acts in force and its archived copies since 2013 (repeal window, no exact date) | 882 | 623 | 259 | 0 | 0 | 3 | 0 |
 | UR | LexWork portal index and records | 484 | 379 | 0 | 105 | 0 | 4 | 0 |
-| VD | official page / official index (in force only, no dates) | 1,988 | 1,988 | 0 | 0 | 0 | 79 | 0 |
+| VD | official page (in force only, no dates) | 1,988 | 1,988 | 0 | 0 | 0 | 79 | 0 |
 | VS | LexWork portal index and records | 916 | 693 | 67 | 156 | 0 | 13 | 0 |
 | ZG | LexWork portal index and records | 915 | 690 | 142 | 83 | 0 | 2 | 0 |
 | ZH | not read: official consolidated text is published as PDF only | – | – | – | – | – | – | – |
@@ -335,7 +335,7 @@ See `results/cantons/generator_stats.json` and the build logs (`logs/build-canto
 - In-force status in the primary is inferred from `is_active`; acts with no flag are assumed in force. For the text checks the official status was read instead (see above); for NE, ZH, JU and SZ no official status was read.
 - Text checks, residual resolver errors seen by the second council round and not fixed (a third round would be needed): abbreviations of cantonal or intercantonal acts that are also federal short titles and are not in any title line read here ("IKV" for the intercantonal diploma agreement read as the federal Instruktionskorps ordinance; Bern's "LFP", Vaud's "LCH"); an unqualified "Beamtengesetz" in a cantonal act read as the federal one; an ingress detected only when the segment starts with "gestützt auf" / "vu" / "visto"; removal and transitional clauses phrased in other words ("wird aus der Gesetzessammlung entfernt"). German `act_repealed` fell from 93 % (round 1, old rules) to 70 % (round 2): the second sample drew more of these cases after the round-1 artefacts were removed.
 - Council seats: Gemini 4 Carbon was run through the orchestrator (the Gemini CLI on this machine has no credentials); Claude Sonnet 5.5 ran batch 1 of round 1 by CLI and the rest through the orchestrator after the CLI reached its usage limit; Grok 4.7 Build Fast by CLI. The Sonnet seat reported that, where the batch material was thin, it relied on its own knowledge of Swiss law.
-- Text checks: numeric dates ("31.06.2004") are not read; cantonal-to-cantonal references to other cantons are out of scope; references to cantonal acts are checked at act level only (not the cited article); Geneva, Vaud and Neuchâtel are not checkable for references to their own acts (no official list of repealed acts with dates was read); Ticino publishes an index of its acts in force only: the acts that left it since 2013 come from its archived states (Internet Archive copies of the official index, `tools/ti_history.py`, `results/cantons/status/ti_history.csv`), each with the window in which it left; acts that left the collection before 2013 are not known, so a reference to one stays unresolved or "not found".
+- Text checks: numeric dates ("31.06.2004") are not read; cantonal-to-cantonal references to other cantons are out of scope; references to cantonal acts are checked at act level only (not the cited article); Geneva, Vaud and Neuchâtel are not checkable for references to their own acts (no official list of repealed acts with dates was read); Ticino publishes an index of its acts in force only: the acts that left it since 2013 come from its archived states (Internet Archive copies of the official index, `tools/ti_history.py`, `results/cantons/ti_history/history.csv`), each with the window in which it left; acts that left the collection before 2013 are not known, so a reference to one stays unresolved or "not found".
 - No per-directorate data: the primary source has no responsible directorate per act.
 - No portal-confirmation sample of the headline: the headline is empty in all four cantons. Instead every structured-act finding was checked on the portal, plus a random recall sample of acts per canton.
 - Scope was not cut: all four cantons, the Romansh side report and the EN/DE/FR/IT UI strings were done.

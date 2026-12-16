@@ -1,0 +1,624 @@
+number,portal_id,title,page,bollettino
+101.000,1,Costituzione della Repubblica e Cantone Ticino - 14 dicembre 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/1,2026-12-11
+110.100,2,Legge sui colori e sigillo del Cantone - 25 maggio 1803,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/2,2026-12-11
+110.110,3,Decreto esecutivo concernente i colori e sigillo del Cantone - 18 aprile 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/3,2026-12-11
+120.200,101,Convenzione sulla Conferenza dei Governi cantonali - 8 ottobre 1993,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/101,2026-12-11
+120.300,15,"Convenzione quadro per la collaborazione intercantonale con compensazione degli oneri (Convenzione quadro intercantonale, CQI) - 24 giugno 2005",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/15,2026-12-11
+120.500,16,"Convenzione fra la Confederazione e i Cantoni concernente la trasposizione, l’applicazione e lo sviluppo dell’acquis di Schengen e Dublino - 23 settembre 2008",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/16,2026-12-11
+130.100,13,Decreto legislativo concernente lo stanziamento di un credito quadro per la cooperazione transfrontaliera - 18 giugno 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/13,2026-12-11
+130.200,14,Decreto legislativo concernente la nuova regolamentazione dei rapporti tra il Cantone Ticino e il Comune di Campione d’Italia - 10 marzo 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/14,2026-12-11
+130.350,20,Regolamento concernente la cooperazione allo sviluppo e l’aiuto umanitario internazionale - 15 gennaio 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/20,2026-12-11
+141.100,4,Legge sulla cittadinanza ticinese e sull’attinenza comunale (LCCit) - 8 novembre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/4,2026-12-11
+141.110,5,Regolamento della legge sulla cittadinanza ticinese e sull’attinenza comunale (RLCCit) - 13 dicembre 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/5,2026-12-11
+142.100,6,Legge di applicazione alla legge federale sui documenti di identità dei cittadini svizzeri - 16 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/6,2026-12-11
+142.110,7,Regolamento della legge di applicazione alla legge federale sui documenti di identità dei cittadini svizzeri - 9 febbraio 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/7,2026-12-11
+143.100,8,Legge di applicazione alla legislazione federale sugli stranieri e la loro integrazione (LALSI) - 8 giugno 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/8,2026-12-11
+143.110,9,Regolamento della legge di applicazione della legislazione federale sugli stranieri e la loro integrazione (RLALSI) - 23 giugno 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/9,2026-12-11
+143.130,854,Regolamento del Centro cantonale polivalente di Camorino (RCCP) - 10 settembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/854,2026-12-11
+143.200,11,Legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri (Lamc) - 17 aprile 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/11,2026-12-11
+143.210,867,Regolamento della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri (RLAMC) - 17 dicembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/867,2026-12-11
+143.250,10,Regolamento della Commissione cantonale per l’integrazione degli stranieri - 4 ottobre 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/10,2026-12-11
+143.320,397,Regolamento sulle competenze e procedure per l’utilizzo dell’importo assegnato dalla Confederazione al Cantone per l’integrazione delle persone ammesse provvisoriamente e dei rifugiati riconosciuti - 29 aprile 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/397,2026-12-11
+144.100,17,Legge di applicazione della legge federale sull’armonizzazione dei registri e concernente la banca dati movimento della popolazione - 5 giugno 2000,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/17,2026-12-11
+144.110,18,Regolamento della legge di applicazione della legge federale sull’armonizzazione dei registri e concernente il controllo degli abitanti e la banca dati movimento della popolazione - 2 dicembre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/18,2026-12-11
+150.100,676,Legge sull’esercizio dei diritti politici (LEDP) - 19 novembre 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/676,2026-12-11
+150.110,677,Regolamento sull’esercizio dei diritti politici (REDP) - 5 giugno 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/677,2026-12-11
+161.100,58,Legge sulle pubblicazioni ufficiali (LPU) - 22 settembre 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/58,2026-12-11
+161.110,59,Regolamento sulle pubblicazioni ufficiali (RPU) - 15 aprile 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/59,2026-12-11
+162.100,56,Legge sull’informazione e sulla trasparenza dello Stato (LIT) - 15 marzo 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/56,2026-12-11
+162.110,57,Regolamento della legge sull’informazione e sulla trasparenza dello Stato (RLIT) - 5 settembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/57,2026-12-11
+163.100,50,Legge sulla protezione dei dati personali (LPDP) - 9 marzo 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/50,2026-12-11
+163.110,51,Regolamento di applicazione alla legge cantonale sulla protezione dei dati personali (RLPDP) - 6 dicembre 2000,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/51,2026-12-11
+163.115,52,Regolamento della Commissione cantonale per la protezione dei dati - 16 dicembre 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/52,2026-12-11
+163.150,53,Legge sulla protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali (LPDPpol) - 13 dicembre 1999,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/53,2026-12-11
+164.100,54,Legge sull’archiviazione e sugli archivi pubblici (LArch) - 15 marzo 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/54,2026-12-11
+164.110,55,Regolamento di applicazione della legge sull’archiviazione e sugli archivi pubblici (RLArch) - 28 marzo 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/55,2026-12-11
+164.200,107,Regolamento sulla gestione dei documenti nell’amministrazione cantonale - 5 settembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/107,2026-12-11
+165.100,151,Legge sulla procedura amministrativa (LPAmm) - 24 settembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/151,2026-12-11
+165.110,814,Regolamento sulla comunicazione per via elettronica nell'ambito di procedimenti amministrativi (RCE-LPAmm) - 10 gennaio 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/814,2026-12-11
+166.100,131,Legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici - 24 ottobre 1988,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/131,2026-12-11
+170.100,98,Legge sulla pianificazione cantonale - 10 dicembre 1980,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/98,2026-12-11
+171.100,93,Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato (LGC) - 24 febbraio 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/93,2026-12-11
+171.110,644,Regolamento sull'istituzione delle Commissioni tematiche - 9 aprile 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/644,2026-12-11
+172.100,96,Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi dipartimenti - 25 giugno 1928,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/96,2026-12-11
+172.210,97,Regolamento sull’organizzazione del Consiglio di Stato e dell’Amministrazione - 26 aprile 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/97,2026-12-11
+172.220,99,Regolamento sulle deleghe di competenze decisionali - 24 agosto 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/99,2026-12-11
+172.230,100,Regolamento concernente il Servizio dei ricorsi del Consiglio di Stato ed i suoi rapporti con il Collegio governativo e l’Amministrazione cantonale - 16 giugno 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/100,2026-12-11
+172.350,95,"Regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato - 6 maggio 2008",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/95,2026-12-11
+172.400,743,Legge sulla retribuzione e sulla previdenza professionale dei membri del Consiglio di Stato (LRetCdS) - 20 ottobre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/743,2026-12-11
+173.100,112,Legge sull’ordinamento degli impiegati dello Stato e dei docenti (LORD) - 15 marzo 1995,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/112,2026-12-11
+173.110,113,Regolamento dei dipendenti dello Stato (RDSt) - 11 luglio 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/113,2026-12-11
+173.120,125,Regolamento sul rapporto d’impiego dei collaboratori personali dei Consiglieri di Stato - 7 dicembre 1999,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/125,2026-12-11
+173.130,123,Regolamento concernente i gradi e le promozioni presso la Polizia cantonale - 12 dicembre 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/123,2026-12-11
+173.140,120,Regolamento concernente le promozioni del personale uniformato delle Strutture carcerarie cantonali - 12 dicembre 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/120,2026-12-11
+173.150,122,Regolamento concernente le promozioni per la Divisione delle contribuzioni - 12 dicembre 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/122,2026-12-11
+173.160,121,Regolamento concernente le promozioni presso l'Istituto delle assicurazioni sociali - 12 dicembre 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/121,2026-12-11
+173.170,710,Regolamento sul personale ausiliario dello Stato (RPASt) - 23 settembre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/710,2026-12-11
+173.180,889,Regolamento concernente la formazione continua degli impiegati - 2 settembre 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/889,2026-12-11
+173.190,116,Regolamento sul rapporto d’impiego dei dipendenti del Ristorante Castelgrande - 22 febbraio 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/116,2026-12-11
+173.210,118,Regolamento concernente l’assegnazione e l’uso di appartamenti di servizio nell’Amministrazione cantonale - 15 ottobre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/118,2026-12-11
+173.300,126,Legge sugli stipendi degli impiegati dello Stato e dei docenti (LStip) - 23 gennaio 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/126,2026-12-11
+173.310,114,Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato - 11 luglio 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/114,2026-12-11
+173.320,868,Decreto esecutivo sull’adeguamento degli stipendi al rincaro 2026 - 17 dicembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/868,2026-12-11
+173.450,127,Regolamento concernente le indennità ai dipendenti dello Stato - 27 settembre 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/127,2026-12-11
+173.460,833,Regolamento concernente le indennità e i rimborsi spese della Sezione cinofila della Polizia cantonale (RCino) - 16 ottobre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/833,2026-12-11
+173.550,130,Regolamento sull’assicurazione del personale dello Stato e dei docenti contro gli infortuni - 12 novembre 1985,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/130,2026-12-11
+173.600,124,Legge sull’assegnazione e sull’uso di posteggi nell’Amministrazione cantonale - 8 novembre 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/124,2026-12-11
+174.100,129,Legge sull’Istituto di previdenza del Cantone Ticino (LIPCT) - 6 novembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/129,2026-12-11
+174.120,826,Decreto esecutivo concernente il contributo supplementare destinato ad aumentare gli accrediti di vecchiaia - 25 settembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/826,2026-12-11
+175.100,600,Decreto legislativo concernente le tasse di cancelleria per legalizzazioni di atti e per il rilascio di atti o estratti - 18 dicembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/600,2026-12-11
+175.110,601,Regolamento concernente le tasse per le prestazioni dell’Ufficio di statistica - 28 febbraio 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/601,2026-12-11
+176.100,105,Legge sul finanziamento tramite il budget globale e il mandato di prestazione delle unità amministrative autonome (LUAA) - 12 ottobre 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/105,2026-12-11
+176.110,106,Regolamento concernente la legge sul finanziamento tramite il budget globale e il mandato di prestazione delle unità amministrative autonome (RLUAA) - 15 marzo 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/106,2026-12-11
+177.100,132,Legge sull’organizzazione giudiziaria (LOG) - 10 maggio 2006,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/132,2026-12-11
+177.110,136,Regolamento delle Giudicature di pace - 1° aprile 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/136,2026-12-11
+177.120,135,Regolamento delle Preture - 11 novembre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/135,2026-12-11
+177.130,864,Regolamento del Tribunale d’appello (RTA) - 14 novembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/864,2026-12-11
+177.200,110,Legge sugli onorari dei magistrati (LOM) - 14 maggio 1973,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/110,2026-12-11
+177.300,111,Decreto legislativo concernente la previdenza a favore dei magistrati dell’ordine giudiziario - 11 dicembre 1985,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/111,2026-12-11
+177.415,678,Regolamento della Commissione di esperti indipendenti per l’esame e il preavviso delle nuove candidature all’elezione dei magistrati - 24 settembre 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/678,2026-12-11
+177.430,134,"Regolamento concernente lo svolgimento di mandati arbitrali, peritali e di mediazione in campo privato da parte dei magistrati dell’ordine giudiziario - 30 agosto 2000",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/134,2026-12-11
+177.445,820,Regolamento del Consiglio della magistratura (RCdM) - 10 novembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/820,2026-12-11
+178.100,161,Legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni (Lptca) - 23 giugno 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/161,2026-12-11
+178.110,162,Regolamento concernente l’organizzazione e la procedura del Tribunale arbitrale in materia di assicurazione contro le malattie e gli infortuni - 18 marzo 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/162,2026-12-11
+178.200,137,Legge sulla tariffa giudiziaria (LTG) - 30 novembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/137,2026-12-11
+178.210,138,Regolamento concernente le tasse di cancelleria delle autorità giudiziarie - 18 dicembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/138,2026-12-11
+178.300,140,Legge sull’assistenza giudiziaria e sul patrocinio d’ufficio (LAG) - 15 marzo 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/140,2026-12-11
+178.310,141,Regolamento sulla tariffa per i casi di patrocinio d’ufficio e di assistenza giudiziaria e per la fissazione delle ripetibili - 19 dicembre 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/141,2026-12-11
+178.320,142,Regolamento di applicazione della legge sulla tariffa giudiziaria e della legge sull’assistenza giudiziaria e sul patrocinio d’ufficio - 19 settembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/142,2026-12-11
+180.100,64,"Legge concernente le Circoscrizioni dei Comuni, Circoli e Distretti - 25 giugno 1803",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/64,2026-12-11
+181.100,65,Legge organica comunale (LOC) - 10 marzo 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/65,2026-12-11
+181.110,67,Regolamento di applicazione della legge organica comunale (RALOC) - 30 giugno 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/67,2026-12-11
+181.120,66,Regolamento concernente la certificazione cantonale dei sistemi di gestione della qualità nei Comuni - 10 giugno 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/66,2026-12-11
+181.210,74,Regolamento per un modello unico di tariffa - 23 dicembre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/74,2026-12-11
+181.300,79,Legge concernente l’organico dei segretari comunali - 5 novembre 1984,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/79,2026-12-11
+181.310,80,Regolamento sulla formazione professionale di base e continua per il settore degli enti locali - 6 giugno 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/80,2026-12-11
+181.320,81,Regolamento sulla formazione professionale di base e continua dei segretari comunali - 28 ottobre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/81,2026-12-11
+182.100,75,Legge sulla fusione e separazione di Comuni - 6 marzo 1945,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/75,2026-12-11
+182.200,78,Legge sulle aggregazioni e separazioni dei Comuni (LAggr) - 16 dicembre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/78,2026-12-11
+183.100,76,Legge sul consorziamento dei Comuni - 22 febbraio 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/76,2026-12-11
+183.110,77,Regolamento di applicazione della legge sul consorziamento dei Comuni - 12 luglio 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/77,2026-12-11
+184.150,671,Regolamento sulla gestione finanziaria e sulla contabilità dei comuni (RGFCC) - 22 maggio 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/671,2026-12-11
+184.200,72,Decreto legislativo concernente l’introduzione di una partecipazione finanziaria dei comuni al finanziamento dei compiti cantonali - 29 gennaio 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/72,2026-12-11
+184.300,70,Legge sulla perequazione finanziaria intercomunale (LPI) - 25 giugno 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/70,2026-12-11
+184.310,71,Regolamento sulla perequazione finanziaria intercomunale (RPI) - 3 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/71,2026-12-11
+185.350,19,Regolamento concernente il controllo delle attività economiche - 28 agosto 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/19,2026-12-11
+188.100,82,Legge organica patriziale (LOP) - 28 aprile 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/82,2026-12-11
+188.110,83,Regolamento di applicazione della Legge organica patriziale (RALOP) - 11 ottobre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/83,2026-12-11
+188.120,84,Regolamento concernente la gestione finanziaria e la tenuta della contabilità dei patriziati - 11 ottobre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/84,2026-12-11
+188.200,85,Legge sulle elezioni patriziali (LElPatr) - 10 novembre 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/85,2026-12-11
+191.100,86,Legge sulla Chiesa cattolica (LCCatt) - 16 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/86,2026-12-11
+191.110,87,Regolamento della legge sulla Chiesa cattolica (RCCatt) - 7 dicembre 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/87,2026-12-11
+191.115,88,Statuto diocesano - 11 novembre 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/88,2026-12-11
+191.150,90,Convenzione tra il Cantone Ticino e la Santa Sede per la istituzione di un’Amministrazione apostolica nella Repubblica e Cantone del Ticino - 23 settembre 1884,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/90,2026-12-11
+191.160,89,Convenzione tra il Consiglio federale svizzero e la Santa Sede concernente la separazione dell’Amministrazione Apostolica del Ticino dalla Diocesi di Basilea e la sua trasformazione in Diocesi - 24 luglio 1968,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/89,2026-12-11
+192.100,91,Legge sulla Chiesa evangelica riformata nel Cantone Ticino - 14 aprile 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/91,2026-12-11
+192.115,92,Statuti della Chiesa evangelica riformata nel Ticino - 15 giugno 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/92,2026-12-11
+211.100,167,Legge di applicazione e complemento del Codice civile svizzero (LAC) - 18 aprile 1911,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/167,2026-12-11
+211.120,752,Regolamento sulla sorveglianza elettronica in ambito civile - 17 novembre 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/752,2026-12-11
+212.150,175,Regolamento sullo stato civile (RSC) - 29 marzo 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/175,2026-12-11
+213.100,176,Legge sull’organizzazione e la procedura in materia di protezione del minore e dell’adulto (LPMA) - 8 marzo 1999,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/176,2026-12-11
+213.110,177,Regolamento della legge sull’organizzazione e la procedura in materia di protezione del minore e dell’adulto (ROPMA) - 29 novembre 2000,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/177,2026-12-11
+213.210,830,Regolamento concernente i consultori matrimoniali-familiari - 2 ottobre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/830,2026-12-11
+213.310,174,Decreto esecutivo concernente la mediazione matrimoniale o di ricerca di partner a titolo professionale per o con persone all’estero - 11 novembre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/174,2026-12-11
+213.410,178,Regolamento concernente l’accoglienza degli adottandi - 8 ottobre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/178,2026-12-11
+213.510,759,Decreto esecutivo che designa l'autorità competente in materia di aiuto all'incasso di pretese di mantenimento fondate sul diritto di famiglia - 15 dicembre 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/759,2026-12-11
+215.100,168,Legge sugli atti pubblici stesi dai segretari comunali - 26 novembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/168,2026-12-11
+215.310,173,Regolamento sul prestito a pegno - 30 giugno 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/173,2026-12-11
+215.400,187,Legge di applicazione della legge federale sull’acquisto di fondi da parte di persone all’estero (LALAFE) - 21 marzo 1988,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/187,2026-12-11
+215.600,602,Legge sulla stima ufficiale della sostanza immobiliare - 13 novembre 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/602,2026-12-11
+215.610,603,Regolamento di applicazione della legge sulla stima ufficiale della sostanza immobiliare - 19 dicembre 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/603,2026-12-11
+215.620,604,Decreto esecutivo concernente l’aggiornamento intermedio dei valori di stima ufficiale sulla sostanza immobiliare sul territorio del Cantone Ticino - 31 maggio 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/604,2026-12-11
+215.650,875,Decreto legislativo concernente l'aggiornamento straordinario dei valori di stima ufficiale sulla sostanza immobiliare e la revisione generale - 16 dicembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/875,2026-12-11
+215.660,896,Decreto esecutivo concernente l'entrata in vigore dell'aggiornamento straordinario dei valori di stima ufficiale sulla sostanza immobiliare - 25 novembre 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/896,2026-12-11
+216.100,179,Legge sul registro fondiario - 2 febbraio 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/179,2026-12-11
+216.110,180,Regolamento concernente la legge sul registro fondiario (RLRF) - 1° aprile 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/180,2026-12-11
+216.120,182,Regolamento per la tenuta dei catastrini censuari ufficiali dei comuni con il regime del registro fondiario provvisorio - 13 maggio 1958,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/182,2026-12-11
+216.200,181,Legge sulle tariffe per le operazioni nel Registro fondiario (LTORF) - 16 ottobre 2006,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/181,2026-12-11
+216.300,183,Legge sulla misurazione ufficiale (LMU) - 8 novembre 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/183,2026-12-11
+216.310,184,Regolamento sulla misurazione ufficiale (RMU) - 10 ottobre 2006,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/184,2026-12-11
+216.330,186,Decreto esecutivo concernente la tariffa per la tenuta a giorno della misurazione ufficiale - 17 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/186,2026-12-11
+222.100,153,Legge di applicazione delle norme federali in materia di locazione di locali d’abitazione e commerciali e di affitto - 24 giugno 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/153,2026-12-11
+222.110,154,Regolamento della legge di applicazione delle norme federali in materia di locazione di locali d’abitazione e commerciali e di affitto - 17 maggio 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/154,2026-12-11
+224.100,170,Legge cantonale sul registro di commercio - 12 marzo 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/170,2026-12-11
+224.120,727,Regolamento concernente le tasse per le prestazioni del registro di commercio - 16 dicembre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/727,2026-12-11
+226.100,188,Legge cantonale di applicazione alla legge federale sul credito al consumo (LALCC) - 2 giugno 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/188,2026-12-11
+270.100,152,Legge di applicazione del codice di diritto processuale civile svizzero (LACPC) - 24 giugno 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/152,2026-12-11
+270.200,63,Legge di applicazione della legge federale sulla parità dei sessi nei rapporti di lavoro di diritto pubblico - 24 giugno 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/63,2026-12-11
+280.100,163,Legge cantonale di applicazione della legge federale sulla esecuzione e sul fallimento (LALEF) - 12 marzo 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/163,2026-12-11
+280.200,164,Legge sulla procedura di ricorso in materia di esecuzione e fallimento (LPR) - 27 aprile 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/164,2026-12-11
+280.300,165,Decreto legislativo concernente la designazione dell'autorità cantonale competente in materia di esecuzione contro i comuni e altri enti di diritto pubblico cantonale - 27 ottobre 1949,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/165,2026-12-11
+311.100,157,Legge di procedura per le contravvenzioni - 20 aprile 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/157,2026-12-11
+311.110,158,Regolamento concernente la designazione dell’autorità amministrativa competente per l’esazione della multa inflitta in materia di contravvenzioni - 14 dicembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/158,2026-12-11
+312.400,159,Legge di applicazione e complemento della legge federale concernente l’aiuto alle vittime di reati (LAV) - 8 marzo 1995,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/159,2026-12-11
+312.410,160,Regolamento della legge di applicazione e complemento della legge federale concernente l’aiuto alle vittime di reati (RLACLAV) - 21 dicembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/160,2026-12-11
+314.100,204,Legge sull’organizzazione delle autorità penali minorili (LOAPM) - 24 giugno 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/204,2026-12-11
+314.150,205,Regolamento sulla mediazione penale minorile - 23 gennaio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/205,2026-12-11
+316.100,745,Legge sul rimborso delle spese per i procedimenti connessi alla legittima difesa - 26 settembre 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/745,2026-12-11
+317.110,813,Decreto esecutivo concernente l'Istituto di medicina legale - 20 dicembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/813,2026-12-11
+340.100,206,Legge sull’esercizio del diritto di grazia - 5 novembre 1945,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/206,2026-12-11
+341.100,189,Legge sull’esecuzione delle pene e delle misure per gli adulti (LEPM) - 20 aprile 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/189,2026-12-11
+341.110,190,Regolamento sull’esecuzione delle pene e delle misure per gli adulti - 6 marzo 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/190,2026-12-11
+341.130,196,Regolamento relativo alla Fondazione latina Progetti pilota - Dipendenze - 22 marzo 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/196,2026-12-11
+341.140,193,Regolamento sull’esecuzione delle pene privative di libertà sotto sorveglianza elettronica - 30 marzo 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/193,2026-12-11
+341.150,194,Regolamento sull'esecuzione delle pene nella forma del lavoro di utilità pubblica (Regolamento sul LUP) - 30 marzo 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/194,2026-12-11
+341.160,195,Regolamento relativo all'esecuzione delle pene nella forma della semiprigionia (Regolamento sulla semiprigionia) - 30 marzo 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/195,2026-12-11
+342.110,191,Regolamento delle strutture carcerarie del Cantone Ticino - 15 dicembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/191,2026-12-11
+343.100,240,"Decreto legislativo concernente la sottoscrizione della convenzione tra il Cantone Ticino e il Centro svizzero di formazione per il personale dei penitenziari, relativa al contributo finanziario annuale che il Canton Ticino deve versare al Centro svizzero di formazione - 20 aprile 1998",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/240,2026-12-11
+343.200,192,Concordato sull’esecuzione delle pene privative di libertà e delle misure concernenti gli adulti e i giovani adulti nei cantoni latini (Concordato latino sulla detenzione penale degli adulti) - 10 aprile 2006,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/192,2026-12-11
+343.300,198,Concordato sull’esecuzione della detenzione penale delle persone minorenni nei Cantoni romandi e parzialmente nel Cantone Ticino - 24 marzo 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/198,2026-12-11
+343.400,155,Concordato concernente le spese di esecuzione delle pene e di altre misure - 23 giugno 1944,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/155,2026-12-11
+343.410,156,"Decreto esecutivo circa l’applicazione del concordato intercantonale concernente le spese di esecuzione delle pene e di altre misure e del decreto legislativo concernente le spese di internamento, cura e collocamento ordinate in applicazione del Codice penale svizzero - 14 giugno 1945",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/156,2026-12-11
+343.510,199,Regolamento relativo alla concessione di autorizzazioni di uscita alle persone condannate adulte e ai giovani adulti - 31 ottobre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/199,2026-12-11
+343.520,200,Regolamento relativo alla lista degli stabilimenti per l’esecuzione - anche anticipata - delle sanzioni penali privative di libertà - 25 settembre 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/200,2026-12-11
+343.530,201,Regolamento concordatario relativo alla concessione di autorizzazioni di uscita alle persone condannate minorenni - 31 ottobre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/201,2026-12-11
+343.540,202,Decisione relativa alla remunerazione e alle indennità versate alle persone minorenni collocate o detenute negli stabilimenti concordatari di detenzione - 31 ottobre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/202,2026-12-11
+343.550,203,Regolamento concordatario sul diritto disciplinare applicabile alle persone detenute penalmente o collocate in uno stabilimento chiuso per minorenni - 31 ottobre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/203,2026-12-11
+350.150,33,Convenzione concernente i trasporti di polizia - 23 giugno 1909,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/33,2026-12-11
+400.100,207,Legge della scuola (LSc) - 1° febbraio 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/207,2026-12-11
+400.110,208,Regolamento della legge della scuola (RLSc) - 19 maggio 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/208,2026-12-11
+400.120,670,Regolamento sul monte ore scolastico - 13 marzo 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/670,2026-12-11
+400.140,722,Regolamento dei corsi di lingua italiana e delle attività di integrazione - 2 dicembre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/722,2026-12-11
+400.160,215,Regolamento del Centro di risorse didattiche e digitali - 3 dicembre 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/215,2026-12-11
+400.170,767,Regolamento del Servizio mobilità e scambi - 6 luglio 2022,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/767,2026-12-11
+400.250,225,Convenzione sull’organizzazione dell’insegnamento religioso e sullo statuto dell’insegnante di religione - 20 aprile 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/225,2026-12-11
+401.150,209,Regolamento sul credito a disposizione degli istituti scolastici - 8 luglio 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/209,2026-12-11
+401.250,871,Decreto esecutivo sul contributo cantonale per sezione di scuola comunale per l'anno 2026 - 5 gennaio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/871,2026-12-11
+402.150,700,Regolamento sulla medicina scolastica - 19 febbraio 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/700,2026-12-11
+402.160,295,Regolamento per il servizio dentario scolastico - 12 dicembre 1989,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/295,2026-12-11
+402.175,777,"Direttiva concernente l'esclusione dall'ambito scolare, prescolare e dalle colonie in caso di malattie trasmissibili - 15 novembre 2022",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/777,2026-12-11
+402.185,294,Direttiva concernente l’esibizione obbligatoria di certificati medici nelle scuole - 11 giugno 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/294,2026-12-11
+403.150,211,Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello Stato - 16 giugno 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/211,2026-12-11
+404.150,216,Regolamento dell’assicurazione scolastica - 12 luglio 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/216,2026-12-11
+405.100,233,Accordo intercantonale sull’armonizzazione della scuola obbligatoria (HarmoS) - 14 giugno 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/233,2026-12-11
+405.200,234,Convenzione sulla frequenza delle scuole medie superiori e delle scuole professionali di base e specializzate superiori del Ticino da parte di allievi provenienti dal Grigioni italiano - 11/18 dicembre 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/234,2026-12-11
+405.300,235,Accordo intercantonale sulla collaborazione nel settore della pedagogia speciale - 25 ottobre 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/235,2026-12-11
+405.400,245,"Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base (Accordo sulle scuole professionali di base, ASPr) - 22 giugno 2006",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/245,2026-12-11
+405.500,253,Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali - 18 febbraio 1993,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/253,2026-12-11
+405.600,266,Accordo intercantonale sulle scuole che offrono delle formazioni specifiche per allievi superdotati - 20 febbraio 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/266,2026-12-11
+406.150,645,Regolamento sull'onere d'insegnamento dei docenti - 23 maggio 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/645,2026-12-11
+406.160,221,Regolamento sulle supplenze dei docenti - 13 febbraio 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/221,2026-12-11
+406.200,222,Legge sulla formazione continua dei docenti - 19 giugno 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/222,2026-12-11
+406.210,223,Regolamento sulla formazione continua dei docenti - 9 giugno 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/223,2026-12-11
+411.100,226,Legge sulla scuola dell’infanzia e sulla scuola elementare - 7 febbraio 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/226,2026-12-11
+411.110,227,Regolamento delle scuole comunali - 3 luglio 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/227,2026-12-11
+411.120,763,Decreto esecutivo sui docenti di appoggio obbligatori per l'anno scolastico 2022/2023 nelle scuole comunali - 23 febbraio 2022,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/763,2026-12-11
+412.100,229,Legge sulla scuola media - 21 ottobre 1974,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/229,2026-12-11
+412.110,646,Regolamento della scuola media - 30 maggio 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/646,2026-12-11
+413.100,212,Legge sulla pedagogia speciale - 15 dicembre 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/212,2026-12-11
+413.110,213,Regolamento della pedagogia speciale - 14 giugno 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/213,2026-12-11
+414.100,231,Legge sulle scuole medie superiori - 26 maggio 1982,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/231,2026-12-11
+414.110,232,Regolamento delle scuole medie superiori - 15 giugno 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/232,2026-12-11
+415.100,241,Legge sulle scuole professionali - 2 ottobre 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/241,2026-12-11
+415.110,242,Regolamento delle scuole professionali - 1° luglio 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/242,2026-12-11
+415.120,244,Regolamento della maturità professionale - 1° luglio 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/244,2026-12-11
+415.130,843,Decreto esecutivo sulle professioni insegnate nelle scuole professionali nell’anno scolastico 2024/2025 - 13 novembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/843,2026-12-11
+416.100,236,Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua (Lorform) - 4 febbraio 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/236,2026-12-11
+416.110,237,Regolamento della formazione professionale e continua - 1° luglio 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/237,2026-12-11
+416.120,239,Regolamento sull’orientamento scolastico e professionale - 1° luglio 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/239,2026-12-11
+416.130,238,Regolamento del fondo cantonale per la formazione professionale - 13 ottobre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/238,2026-12-11
+417.100,252,Accordo intercantonale sui contributi per i cicli di formazione delle scuole specializzate superiori (ASSS) - 22 marzo 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/252,2026-12-11
+421.100,246,Legge sulle scuole universitarie (LSU) - 3 ottobre 1995,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/246,2026-12-11
+421.110,247,Regolamento della legge sulle scuole universitarie (RLSU) - 18 febbraio 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/247,2026-12-11
+422.100,250,Accordo intercantonale sulle università - 20 febbraio 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/250,2026-12-11
+422.200,248,Accordo intercantonale nel settore delle scuole universitarie svizzere (concordato sulle scuole universitarie) - 20 giugno 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/248,2026-12-11
+422.210,249,Convenzione tra la Confederazione e i Cantoni sulla cooperazione nel settore universitario (ConSU) - 12 novembre 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/249,2026-12-11
+422.400,251,Accordo intercantonale sulle scuole universitarie professionali (ASUP) - 4 giugno 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/251,2026-12-11
+431.100,217,Legge sugli aiuti allo studio (LASt) - 23 febbraio 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/217,2026-12-11
+431.110,218,Regolamento della legge sugli aiuti allo studio (RLASt) - 15 aprile 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/218,2026-12-11
+431.120,878,Decreto esecutivo sulle basi di calcolo 2026/2027 della legge sugli aiuti allo studio - 6 maggio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/878,2026-12-11
+432.100,219,Accordo intercantonale sull’armonizzazione dei criteri per la concessione degli aiuti allo studio - 18 giugno 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/219,2026-12-11
+440.100,254,Legge sul sostegno alla cultura (LCult) - 16 dicembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/254,2026-12-11
+440.110,887,Regolamento sul sostegno alla cultura (RCult) - 5 agosto 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/887,2026-12-11
+441.100,260,Legge delle biblioteche - 11 marzo 1991,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/260,2026-12-11
+441.110,679,Regolamento della legge delle biblioteche - 9 ottobre 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/679,2026-12-11
+442.100,558,Legge concernente la conservazione dei musei storici e archeologici - 28 febbraio 1944,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/558,2026-12-11
+442.110,559,Regolamento di applicazione del decreto legislativo concernente la conservazione dei musei storici ed archeologici e del decreto legislativo per la tutela dei ritrovamenti archeologici - 19 maggio 1944,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/559,2026-12-11
+442.200,256,Legge sui musei etnografici regionali - 18 giugno 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/256,2026-12-11
+442.310,259,Regolamento della Pinacoteca cantonale Giovanni Züst - 16 dicembre 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/259,2026-12-11
+442.320,263,Decreto legislativo concernente la costituzione della Fondazione Museo d'arte della Svizzera Italiana - 22 giugno 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/263,2026-12-11
+444.100,262,Decreto legislativo sulla costituzione della Fondazione per l’Orchestra della Svizzera italiana - 5 novembre 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/262,2026-12-11
+445.100,556,Legge sulla protezione dei beni culturali - 13 maggio 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/556,2026-12-11
+445.110,557,Regolamento sulla protezione dei beni culturali - 6 aprile 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/557,2026-12-11
+445.150,560,Decreto esecutivo circa zona di protezione dei castelli e delle mura di Bellinzona - 18 maggio 1926,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/560,2026-12-11
+445.160,561,Decreto esecutivo circa la zona di protezione dei castelli e delle mura di Bellinzona - 23 ottobre 1962,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/561,2026-12-11
+446.110,845,Regolamento del Centro di dialettologia e di etnografia - 18 dicembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/845,2026-12-11
+451.100,60,Legge sulla statistica cantonale (LStaC) - 22 settembre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/60,2026-12-11
+451.110,61,Regolamento della legge sulla statistica cantonale (RLStaC) - 2 marzo 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/61,2026-12-11
+451.350,62,Regolamento concernente l’allestimento di un censimento delle abitazioni vuote - 4 maggio 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/62,2026-12-11
+461.100,264,Legge sullo sport e l’attività fisica - 17 febbraio 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/264,2026-12-11
+461.110,265,Regolamento della legge sullo sport e l’attività fisica - 18 marzo 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/265,2026-12-11
+480.100,551,Legge cantonale sulla protezione della natura - 12 dicembre 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/551,2026-12-11
+480.110,552,Regolamento della legge cantonale sulla protezione della natura (RLCN) - 23 gennaio 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/552,2026-12-11
+482.100,477,Legge di applicazione della legge federale sulla protezione degli animali - 10 febbraio 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/477,2026-12-11
+482.110,478,Regolamento di applicazione della legge cantonale sulla protezione degli animali - 30 giugno 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/478,2026-12-11
+482.300,479,Legge sui cani (LCani) - 19 febbraio 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/479,2026-12-11
+482.310,869,Regolamento sui cani (RCani) - 30 dicembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/869,2026-12-11
+482.315,481,Direttive concernenti il corso d’istruzione per la detenzione dei cani delle razze soggette ad autorizzazione - 15 aprile 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/481,2026-12-11
+483.100,553,Legge concernente la raccolta di funghi - 30 maggio 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/553,2026-12-11
+484.150,554,Ordinanza per la protezione delle Bolle di Magadino - 30 marzo 1979,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/554,2026-12-11
+500.100,48,Legge sulla protezione della popolazione (LProtPop) - 26 febbraio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/48,2026-12-11
+500.110,49,Regolamento sulla protezione della popolazione (RProtPop) - 18 ottobre 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/49,2026-12-11
+510.100,737,Legge di applicazione della legislazione federale sull'esercito e sull'amministrazione militare (LALM) - 17 dicembre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/737,2026-12-11
+510.110,738,Regolamento della legge di applicazione della legislazione federale sull'esercito e sull'amministrazione militare (RLALM) - 14 aprile 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/738,2026-12-11
+520.100,44,Legge sulla protezione civile (LPCi) - 26 febbraio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/44,2026-12-11
+520.110,45,Regolamento sulla protezione civile (RPCi) - 3 giugno 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/45,2026-12-11
+520.250,46,Decreto esecutivo concernente il servizio sanitario coordinato - 20 giugno 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/46,2026-12-11
+520.350,47,Regolamento del Fondo dei contributi sostitutivi - 17 dicembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/47,2026-12-11
+550.100,23,Legge sull’ordine pubblico (LOrP) - 23 novembre 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/23,2026-12-11
+550.250,26,Regolamento sull’ordine pubblico (ROrP) - 6 aprile 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/26,2026-12-11
+550.300,877,Legge sulla videosorveglianza pubblica (LViSo) - 12 giugno 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/877,2026-12-11
+550.400,730,Legge sulle prestazioni private di sicurezza e investigazione (LPPS) - 9 novembre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/730,2026-12-11
+550.410,739,Regolamento della legge sulle prestazione private di sicurezza e investigazione (RLPPS) - 14 aprile 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/739,2026-12-11
+550.500,643,Legge sull’esercizio della prostituzione (LProst) - 22 gennaio 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/643,2026-12-11
+550.510,674,Regolamento sull'esercizio della prostituzione (RProst) - 5 giugno 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/674,2026-12-11
+561.100,27,Legge sulla polizia (LPol) - 12 dicembre 1989,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/27,2026-12-11
+561.110,28,Regolamento sulla polizia (RPol) - 6 marzo 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/28,2026-12-11
+561.150,32,Regolamento sulla Scuola di polizia del V Circondario d'esami - 22 febbraio 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/32,2026-12-11
+561.250,29,Regolamento concernente le tasse per prestazioni della polizia cantonale - 29 settembre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/29,2026-12-11
+561.350,30,Regolamento sulle registrazioni audio e video per l’identificazione dei veicoli - 12 luglio 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/30,2026-12-11
+561.360,31,Regolamento per l’impiego di apparecchi audio e video a supporto delle operazioni e degli interventi della polizia cantonale - 8 febbraio 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/31,2026-12-11
+563.100,37,Legge sulla collaborazione fra la polizia cantonale e le polizie comunali (LCPol) - 16 marzo 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/37,2026-12-11
+563.200,38,Regolamento della legge sulla collaborazione fra la polizia cantonale e le polizie comunali (RLCPol) - 27 giugno 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/38,2026-12-11
+563.210,39,Regolamento concernente l’uniformazione dei gradi e delle condizioni di stipendio dei corpi di polizia cantonale e comunali (RUGraS) - 1° giugno 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/39,2026-12-11
+569.200,34,Concordato sulle misure contro la violenza in occasione di manifestazioni sportive - 15 novembre 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/34,2026-12-11
+571.100,609,"Legge cantonale di applicazione della legge federale sulle armi, gli accessori di armi e le munizioni (LCLArm) - 20 aprile 2009",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/609,2026-12-11
+571.110,610,"Regolamento della legge cantonale di applicazione della legge federale sulle armi, gli accessori di armi e le munizioni (RLCLArm) - 23 giugno 2009",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/610,2026-12-11
+572.100,548,Legge di applicazione alla legge federale sugli esplosivi - 10 novembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/548,2026-12-11
+572.110,549,Regolamento della legge di applicazione della legge federale sugli esplosivi (RLCLEspl) - 14 dicembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/549,2026-12-11
+600.100,102,Legge sulla gestione e sul controllo finanziario dello Stato (LGF) - 20 gennaio 1986,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/102,2026-12-11
+600.110,103,Regolamento sulla gestione finanziaria dello Stato (RGF) - 21 dicembre 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/103,2026-12-11
+600.250,104,Regolamento del controllo cantonale delle finanze (RCCF) - 21 dicembre 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/104,2026-12-11
+620.100,598,Legge sui sussidi cantonali - 22 giugno 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/598,2026-12-11
+640.100,580,Legge tributaria (LT) - 21 giugno 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/580,2026-12-11
+640.110,581,Regolamento della legge tributaria (RLT) - 18 ottobre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/581,2026-12-11
+640.120,721,Regolamento sull'imposta alla fonte nel quadro della legge tributaria (RFLT) - 2 dicembre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/721,2026-12-11
+640.130,805,Regolamento sulle procedure elettroniche in ambito fiscale (RPEAF) - 29 novembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/805,2026-12-11
+640.140,838,Regolamento di applicazione dell’ordinanza concernente l’imposizione minima dei grandi gruppi di imprese (ROImM) - 6 novembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/838,2026-12-11
+640.210,862,Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2026 - 19 novembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/862,2026-12-11
+640.220,890,Decreto esecutivo concernente l'imposizione delle persone fisiche valido per il periodo fiscale 2026 - 7 ottobre 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/890,2026-12-11
+640.310,861,Decreto esecutivo concernente la riscossione e i tassi d’interesse delle imposte cantonali valevole per il 2026 - 19 novembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/861,2026-12-11
+640.320,839,Decreto esecutivo concernente la riscossione e i tassi d'interesse delle imposte cantonali valevole per il 2025 - 6 novembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/839,2026-12-11
+641.100,593,"Legge per il riparto in sede comunale dell’imposta delle aziende idroelettriche, delle aziende del gas e dell’acqua potabile, delle imprese ferroviarie, tramvie e funicolari e delle aziende municipalizzate - 13 novembre 1957",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/593,2026-12-11
+641.200,592,Decreto legislativo concernente il riparto intercomunale delle imposte alla fonte e delle imposte delle aziende relative ai lavori per la trasversale alpina - 14 marzo 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/592,2026-12-11
+642.150,596,Regolamento di applicazione della legge federale sull’imposta federale diretta (RLIFD) - 18 ottobre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/596,2026-12-11
+642.250,597,"Regolamento cantonale di applicazione concernente la legge federale sull’imposta preventiva, il computo di imposte alla fonte estere e la trattenuta supplementare d'imposta USA (RLIP) - 18 ottobre 1994",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/597,2026-12-11
+643.100,594,Decreto legislativo concernente l’imposta di culto delle Parrocchie e delle Comunità regionali della Chiesa evangelica riformata - 10 novembre 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/594,2026-12-11
+643.110,595,Regolamento di applicazione del decreto legislativo sull’imposta di culto - 3 febbraio 1993,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/595,2026-12-11
+651.150,43,Regolamento per l’esecuzione della legge federale sulla tassa d'esenzione dall’obbligo militare (RTEO) - 25 giugno 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/43,2026-12-11
+653.100,599,Legge sull’imposta di bollo e sugli spettacoli cinematografici - 20 ottobre 1986,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/599,2026-12-11
+671.100,583,Concordato fra i Cantoni della Confederazione Svizzera sul divieto di convenzioni fiscali - 10 dicembre 1948,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/583,2026-12-11
+672.110,584,Accordo di reciprocità in materia di tasse di successione (Basilea-Città) - 26 febbraio 1965,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/584,2026-12-11
+672.120,585,Accordo di reciprocità in materia di tasse di successione (Zugo) - 12 marzo 1965,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/585,2026-12-11
+672.130,586,Accordo di reciprocità in materia di tasse di successione (Berna) - 10 settembre 1965,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/586,2026-12-11
+672.140,587,Accordo di reciprocità tra il Canton Ticino e il Canton Vaud in materia di esenzione d’imposta sulle successioni e le donazioni - 30 agosto 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/587,2026-12-11
+701.100,398,Legge sullo sviluppo territoriale (LST) - 21 giugno 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/398,2026-12-11
+701.110,399,Regolamento della legge sullo sviluppo territoriale (RLST) - 20 dicembre 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/399,2026-12-11
+701.200,400,Decreto legislativo concernente l’adozione degli Obiettivi pianificatori cantonali del Piano direttore - 26 giugno 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/400,2026-12-11
+701.300,409,Legge sul coordinamento delle procedure (Lcoord) - 10 ottobre 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/409,2026-12-11
+701.310,809,Regolamento sul coordinamento delle procedure (Rcoord) - 13 dicembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/809,2026-12-11
+701.400,404,Legge sulla protezione delle rive dei laghi - 20 novembre 1961,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/404,2026-12-11
+701.410,405,Regolamento d’esecuzione della legge sulla protezione delle rive dei laghi - 3 agosto 1962,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/405,2026-12-11
+701.500,402,Legge sui territori interessati da pericoli naturali (LTPNat) - 29 maggio 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/402,2026-12-11
+701.510,403,Regolamento della Legge sui territori interessati da pericoli naturali (RLTPNat) - 11 luglio 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/403,2026-12-11
+702.100,433,Legge sul raggruppamento e la permuta dei terreni - 23 novembre 1970,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/433,2026-12-11
+702.110,434,Regolamento della legge sul raggruppamento e la permuta dei terreni - 20 giugno 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/434,2026-12-11
+702.120,712,Decreto esecutivo concernente il rimborso dei sussidi in caso di sottrazione dei fondi alla destinazione agricola nelle zone raggruppate o bonificate - 28 ottobre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/712,2026-12-11
+703.100,436,Legge sui contributi di miglioria - 24 aprile 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/436,2026-12-11
+704.100,564,Legge cantonale sulla geoinformazione (LCGI) - 28 gennaio 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/564,2026-12-11
+704.110,565,Regolamento della legge cantonale sulla geoinformazione (RLCGI) - 11 dicembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/565,2026-12-11
+704.120,667,Regolamento sul Catasto delle restrizioni di diritto pubblico della proprietà (RCRDPP) - 30 gennaio 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/667,2026-12-11
+705.100,406,Legge edilizia cantonale - 13 marzo 1991,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/406,2026-12-11
+705.110,407,Regolamento di applicazione della legge edilizia (RLE) - 9 dicembre 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/407,2026-12-11
+705.150,408,Decreto esecutivo che designa le organizzazioni legittimate a fare opposizione ai sensi dell’art. 8 LE - 22 febbraio 1995,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/408,2026-12-11
+705.200,807,Legge sulla protezione antincendio (LPA) - 14 dicembre 2022,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/807,2026-12-11
+705.210,808,Regolamento sulla protezione antincendio (RPA) - 6 dicembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/808,2026-12-11
+705.400,414,Legge cantonale sull’esercizio delle professioni di ingegnere e di architetto - 24 marzo 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/414,2026-12-11
+705.410,415,Regolamento di applicazione della legge cantonale sull’esercizio delle professioni di ingegnere e di architetto (RLEPIA) - 5 luglio 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/415,2026-12-11
+705.455,416,Statuto dell’Ordine degli ingegneri e degli architetti del Cantone Ticino - 14 giugno 1991,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/416,2026-12-11
+705.456,417,Codice deontologico dell’Ordine degli ingegneri e architetti del Cantone Ticino (OTIA) - 7 giugno 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/417,2026-12-11
+705.500,418,Legge sull’esercizio della professione di impresario costruttore e di operatore specialista nel settore principale della costruzione (LEPICOSC) - 1° dicembre 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/418,2026-12-11
+705.510,419,Regolamento della legge sull’esercizio della professione di impresario costruttore e di operatore specialista nel settore principale della costruzione (RLEPICOSC) - 3 dicembre 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/419,2026-12-11
+705.600,449,Legge sugli impianti pubblicitari - 26 febbraio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/449,2026-12-11
+705.610,450,Regolamento d’esecuzione della legge sugli impianti pubblicitari - 24 settembre 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/450,2026-12-11
+710.100,431,Legge di espropriazione - 8 marzo 1971,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/431,2026-12-11
+710.110,432,Regolamento d’esecuzione della legge di espropriazione - 17 dicembre 1971,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/432,2026-12-11
+720.100,562,Legge sul demanio pubblico - 18 marzo 1986,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/562,2026-12-11
+720.110,563,Regolamento sul demanio pubblico - 30 agosto 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/563,2026-12-11
+720.310,709,Regolamento delle Isole di Brissago - 3 giugno 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/709,2026-12-11
+721.100,856,Legge sulla gestione delle acque (LGA) - 21 gennaio 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/856,2026-12-11
+721.110,858,Regolamento sulla gestione delle acque (RGA) - 12 novembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/858,2026-12-11
+723.100,514,Legge sui Consorzi - 21 luglio 1913,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/514,2026-12-11
+723.110,515,Decreto legislativo in aggiunta e a complemento della legge sui consorzi - 2 giugno 1921,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/515,2026-12-11
+725.100,424,Legge sulle strade - 23 marzo 1983,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/424,2026-12-11
+725.110,811,Regolamento sulle strade (RStr) - 13 dicembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/811,2026-12-11
+725.200,422,Legge di applicazione della legge federale sulle strade nazionali (LALSN) - 17 settembre 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/422,2026-12-11
+725.210,423,Regolamento sulle strade nazionali - 27 novembre 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/423,2026-12-11
+726.100,428,Legge sui percorsi pedonali ed i sentieri escursionistici (LCPS) - 9 febbraio 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/428,2026-12-11
+726.150,427,Decreto esecutivo che istituisce misure d'applicazione alla legge federale sui percorsi pedonali e i sentieri (LPS) - 15 gennaio 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/427,2026-12-11
+726.160,429,Decreto esecutivo che istituisce la Commissione cantonale dei sentieri - 6 giugno 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/429,2026-12-11
+726.170,430,Regolamento sui Gruppi di gestione dei sentieri (RGGS) - 20 ottobre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/430,2026-12-11
+730.100,410,Legge sulle commesse pubbliche (LCPubb) - 20 febbraio 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/410,2026-12-11
+730.110,413,Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici (RLCPubb/CIAP) - 12 settembre 2006,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/413,2026-12-11
+730.500,411,Concordato intercantonale sugli appalti pubblici (CIAP) - 25 novembre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/411,2026-12-11
+730.510,412,Decreto legislativo concernente l’adesione del Cantone Ticino al Concordato intercantonale sugli appalti pubblici - 6 febbraio 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/412,2026-12-11
+740.100,523,Legge cantonale sull’energia (LEn) - 8 febbraio 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/523,2026-12-11
+740.110,870,Regolamento sull’utilizzazione dell’energia (RUEn) - 15 marzo 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/870,2026-12-11
+741.250,850,Decreto esecutivo concernente l'erogazione dei fondi federali del programma d'impulso di cui all'articolo 50a della legge federale sull'energia - 15 gennaio 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/850,2026-12-11
+741.260,525,Regolamento del Fondo per le energie rinnovabili (RFER) - 29 aprile 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/525,2026-12-11
+741.270,848,"Decreto esecutivo concernente l'accesso agli incentivi per la decarbonizzazione, l’efficacia ed efficienza energetiche, la produzione di energia termica e la promozione dell’informazione nel settore dell’energia - 18 dicembre 2024",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/848,2026-12-11
+741.280,788,"Decreto esecutivo concernente gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori circolazione di veicoli inquinanti - 8 marzo 2023",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/788,2026-12-11
+741.290,849,Decreto esecutivo concernente l'accesso agli incentivi per progetti di sviluppo delle reti di teleriscaldamento - 18 dicembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/849,2026-12-11
+742.100,530,Legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico (LA-LAEl) - 30 novembre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/530,2026-12-11
+742.110,531,Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico (RLA-LAEI) - 23 novembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/531,2026-12-11
+743.100,528,Legge sull’Azienda elettrica ticinese (LAET) - 10 maggio 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/528,2026-12-11
+743.110,529,Regolamento di applicazione della legge sull’Azienda elettrica ticinese - 7 dicembre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/529,2026-12-11
+751.100,440,Legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di servizi di trasporto - 12 marzo 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/440,2026-12-11
+751.110,441,Regolamento concernente le autorizzazioni cantonali di trasporto - 23 gennaio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/441,2026-12-11
+751.120,884,Regolamento della legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di servizi di trasporto (RCPF) - 24 giugno 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/884,2026-12-11
+752.100,437,Legge sui trasporti pubblici (LTPub) - 6 dicembre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/437,2026-12-11
+752.200,439,Decreto legislativo concernente l’istituzione di una Comunità tariffale nel Cantone Ticino e nel Moesano - 17 dicembre 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/439,2026-12-11
+753.110,769,Decreto esecutivo concernente la concessione di contributi per la mobilità aziendale - 21 settembre 2022,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/769,2026-12-11
+753.120,770,Decreto esecutivo concernente la concessione di contributi per posteggi per biciclette presso le fermate del trasporto pubblico - 21 settembre 2022,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/770,2026-12-11
+760.100,443,Legge di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul traffico pesante - 24 settembre 1985,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/443,2026-12-11
+760.110,444,Regolamento della legge cantonale di applicazione della legislazione federale sulla circolazione stradale e la tassa sul traffico pesante (RLACS) - 2 marzo 1999,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/444,2026-12-11
+760.120,445,"Regolamento sulle slitte a motore, sui veicoli per la preparazione delle piste e sulla circolazione fuori strada - 8 gennaio 2008",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/445,2026-12-11
+760.500,446,Legge sulle imposte e tasse di circolazione dei veicoli a motore - 9 febbraio 1977,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/446,2026-12-11
+760.510,447,Regolamento di applicazione della legge sulle imposte e tasse di circolazione dei veicoli a motore - 1° dicembre 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/447,2026-12-11
+770.100,453,Legge sulle funi metalliche (LFM) - 17 dicembre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/453,2026-12-11
+770.110,454,Regolamento di applicazione della legge cantonale sulle funi metalliche (RLFM) - 7 settembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/454,2026-12-11
+770.200,456,Concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale - 15 ottobre 1951,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/456,2026-12-11
+770.300,642,Legge d'applicazione del concordato concernente gli impianti di trasporto a fune e le sciovie esonerati dalla concessione federale (LFun) - 9 aprile 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/642,2026-12-11
+770.310,455,Regolamento concernente le funivie e le sciovie esonerate dalla concessione federale (RLFun) - 14 dicembre 1982,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/455,2026-12-11
+781.100,458,Legge cantonale di applicazione alla legge federale sulla navigazione interna - 22 novembre 1982,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/458,2026-12-11
+781.110,459,Regolamento della legge cantonale di applicazione della legge federale sulla navigazione interna - 31 marzo 1993,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/459,2026-12-11
+782.160,462,Decreto esecutivo concernente i voli a bassa quota e gli atterraggi esterni effettuati con elicotteri - 17 giugno 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/462,2026-12-11
+790.150,508,Regolamento sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (RLITC) - 14 maggio 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/508,2026-12-11
+801.100,270,"Legge sulla promozione della salute e il coordinamento sanitario (Legge sanitaria, LSan) - 18 aprile 1989",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/270,2026-12-11
+801.140,284,Regolamento concernente le tasse previste dalla legge sulla promozione della salute e il coordinamento sanitario - 16 dicembre 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/284,2026-12-11
+801.160,882,Regolamento concernente la protezione contro il fumo - 27 maggio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/882,2026-12-11
+801.200,276,Legge concernente l’autorizzazione delle attrezzature medico-tecniche di diagnosi o di cura a tecnologia avanzata o particolarmente costosa (clausola del bisogno) - 10 ottobre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/276,2026-12-11
+801.410,772,Regolamento sull'obbligo formativo nel settore sanitario e sociosanitario (RForSan) - 12 ottobre 2022,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/772,2026-12-11
+802.150,272,Regolamento della Commissione di vigilanza sanitaria - 27 ottobre 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/272,2026-12-11
+803.150,275,Regolamento del Comitato etico - 2 luglio 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/275,2026-12-11
+805.100,328,Legge sul servizio medico nelle zone di montagna (LMont) - 5 novembre 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/328,2026-12-11
+805.110,329,Regolamento sul servizio medico nelle zone di montagna (RMont) - 26 gennaio 1999,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/329,2026-12-11
+806.100,325,Legge sull’assistenza sociopsichiatrica (LASP) - 2 febbraio 1999,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/325,2026-12-11
+806.110,326,Regolamento d’applicazione della legge sull’assistenza sociopsichiatrica - 11 aprile 2000,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/326,2026-12-11
+806.150,327,Regolamento sull’uso della sala polivalente dell’Organizzazione sociopsichiatrica cantonale a Mendrisio - 26 settembre 2000,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/327,2026-12-11
+809.100,324,Convenzione intercantonale sulla medicina altamente specializzata - 14 marzo 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/324,2026-12-11
+811.100,320,Legge sull’Ente Ospedaliero Cantonale (LEOC) - 19 dicembre 2000,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/320,2026-12-11
+811.350,274,Regolamento sulla chirurgia ambulatoriale nelle sale operatorie annesse agli studi medici - 17 gennaio 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/274,2026-12-11
+811.400,321,Legge d’applicazione della legge federale sui consultori di gravidanza - 2 novembre 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/321,2026-12-11
+811.410,322,Regolamento sull’interruzione della gravidanza - 27 marzo 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/322,2026-12-11
+811.550,277,Regolamento concernente i servizi di urgenza medica negli ospedali e nelle cliniche - 29 aprile 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/277,2026-12-11
+811.715,279,Direttiva del Dipartimento della sanità e della socialità sui servizi di Emergenza e Pronto Soccorso (categoria A) - 4 giugno 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/279,2026-12-11
+811.716,280,Direttiva del Dipartimento della sanità e della socialità sui servizi di Pronto Soccorso (categoria B) - 4 giugno 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/280,2026-12-11
+811.850,786,Regolamento sulla qualità e la sicurezza delle strutture ospedaliere - 18 gennaio 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/786,2026-12-11
+812.100,330,Legge sul servizio pre-ospedaliero di soccorso e trasporto sanitario (Legge autoambulanze) - 26 giugno 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/330,2026-12-11
+812.110,331,Regolamento della legge sul servizio pre-ospedaliero di soccorso e trasporto sanitario (Legge autoambulanze) - 3 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/331,2026-12-11
+813.110,273,Regolamento concernente l’esercizio delle professioni sanitarie con formazione accademica - 31 ottobre 1958,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/273,2026-12-11
+813.120,647,Regolamento concernente l'esercizio di un'attività sanitaria da parte degli operatori sanitari (ROSan) - 11 luglio 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/647,2026-12-11
+813.255,303,Statuto dell’Ordine dei medici del Cantone Ticino - 26 febbraio 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/303,2026-12-11
+813.350,292,Regolamento sui medici delegati - 30 settembre 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/292,2026-12-11
+813.455,842,Statuto dell’Ordine dei farmacisti del Cantone Ticino - 16 aprile 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/842,2026-12-11
+813.610,306,Regolamento concernente l’esercizio dell’ottica - 9 marzo 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/306,2026-12-11
+813.620,307,Regolamento concernente l’esercizio della professione di psicologo attivo in ambito sanitario e di psicoterapeuta - 27 marzo 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/307,2026-12-11
+813.630,311,Regolamento concernente l’esame per l’ottenimento dell’autorizzazione d’esercizio quale terapista complementare - 17 febbraio 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/311,2026-12-11
+813.640,859,Regolamento concernente l’esercizio della podologia - 12 novembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/859,2026-12-11
+813.650,309,Regolamento concernente l’esercizio della professione di estetista - 5 luglio 1995,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/309,2026-12-11
+813.660,823,Regolamento di applicazione della legislazione federale sulla protezione dai pericoli delle radiazioni non ionizzanti e degli stimoli sonori nell’ambito dell’utilizzo dei solarium e dei prodotti per scopi estetici (RLRNIS) - 5 giugno 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/823,2026-12-11
+813.720,489,Decreto esecutivo concernente le tariffe applicate dall'Ufficio del veterinario cantonale - 5 aprile 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/489,2026-12-11
+813.755,304,Statuti dell'Ordine dei veterinari del Cantone Ticino - 11 maggio 2006,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/304,2026-12-11
+821.100,285,Legge sul registro dei tumori - 21 giugno 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/285,2026-12-11
+821.110,286,Regolamento della legge sul registro dei tumori - 9 giugno 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/286,2026-12-11
+821.150,289,Regolamento concernente le vaccinazioni contro le malattie trasmissibili - 18 febbraio 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/289,2026-12-11
+821.450,287,Regolamento concernente il progetto pilota di Rete sanitaria di piattaforma informatica per la condivisione delle informazioni riguardanti pazienti - 19 settembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/287,2026-12-11
+822.100,296,Legge cantonale sugli stupefacenti (LCStup) - 19 giugno 1978,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/296,2026-12-11
+822.110,299,Regolamento cantonale sugli stupefacenti (RCStup) - 3 settembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/299,2026-12-11
+822.150,298,Decreto esecutivo sulle tasse per il rilascio delle autorizzazioni e l'esecuzione di controlli in materia di stupefacenti - 28 febbraio 1978,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/298,2026-12-11
+822.200,300,Legge sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti (Lcan) - 24 giugno 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/300,2026-12-11
+822.210,301,Regolamento sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti (Rcan) - 17 febbraio 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/301,2026-12-11
+822.310,297,Regolamento concernente il trattamento dei tossicomani con stupefacenti (Regolamento sulle terapie sostitutive) - 5 aprile 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/297,2026-12-11
+823.150,288,"Regolamento sulle pompe funebri, l’esumazione e il trasporto delle salme (regolamento pompe funebri) - 1° aprile 2015",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/288,2026-12-11
+824.100,313,Legge cantonale di applicazione della legge federale sulle derrate alimentari e sugli oggetti d’uso - 30 settembre 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/313,2026-12-11
+824.110,314,Regolamento della legge cantonale di applicazione della legge federale sulle derrate alimentari e sugli oggetti d’uso - 28 marzo 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/314,2026-12-11
+825.150,319,Regolamento sull’igiene delle acque balneabili lacustri e fluviali - 12 luglio 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/319,2026-12-11
+826.100,486,Legge di applicazione alla ordinanza concernente l’eliminazione dei sottoprodotti di origine animale - 20 settembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/486,2026-12-11
+826.110,487,Regolamento sull’eliminazione dei rifiuti di origine animale - 11 febbraio 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/487,2026-12-11
+826.120,655,Decreto esecutivo concernente i comprensori di raccolta dei rifiuti di origine animale - 12 dicembre 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/655,2026-12-11
+831.100,532,Legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (LALPAmb) - 24 marzo 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/532,2026-12-11
+831.110,533,Regolamento generale della legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (RLaLPAmb) - 17 maggio 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/533,2026-12-11
+831.150,539,Regolamento di applicazione dell’ordinanza federale concernente l’esame dell’impatto sull’ambiente (ROEIA) - 20 marzo 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/539,2026-12-11
+831.200,541,Decreto legislativo concernente la limitazione degli orari di apertura delle stazioni di distribuzione e di vendita dei carburanti nel Sottoceneri - 16 marzo 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/541,2026-12-11
+831.350,318,Regolamento sull’igiene del suolo e dell’abitato - 14 ottobre 1958,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/318,2026-12-11
+831.450,504,"Regolamento sull’organizzazione dei preparativi, dell’allarme e dell’intervento in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato - 14 marzo 1995",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/504,2026-12-11
+832.100,540,Legge concernente l’istituzione dell’azienda cantonale dei rifiuti (LACR) - 24 marzo 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/540,2026-12-11
+832.110,742,Regolamento di applicazione dell’ordinanza sulla prevenzione e lo smaltimento dei rifiuti (ROPSR) - 30 giugno 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/742,2026-12-11
+832.120,535,Regolamento di applicazione dell’ordinanza sul traffico di rifiuti (ROTRif) - 10 luglio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/535,2026-12-11
+832.200,448,Legge concernente l’eliminazione degli autoveicoli inservibili (LEVI) - 11 novembre 1968,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/448,2026-12-11
+834.150,536,Regolamento di applicazione dell’ordinanza federale contro l’inquinamento fonico (ROIF) - 17 maggio 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/536,2026-12-11
+834.250,751,Regolamento concernente la protezione dagli stimoli sonori nell’ambito di manifestazioni (RSS) - 10 novembre 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/751,2026-12-11
+834.350,537,Regolamento di applicazione dell’ordinanza contro l’inquinamento atmosferico (ROIAt) - 6 maggio 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/537,2026-12-11
+834.360,542,Decreto esecutivo concernente i provvedimenti d’urgenza in caso di inquinamento atmosferico acuto - 23 novembre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/542,2026-12-11
+835.100,543,"Legge sull’organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura (LLI) - 5 febbraio 1996",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/543,2026-12-11
+835.110,544,"Regolamento sull’organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura - 7 aprile 1998",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/544,2026-12-11
+835.120,545,Decreto esecutivo che stabilisce le indennità ai corpi pompieri - 21 dicembre 1994,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/545,2026-12-11
+835.140,547,Decreto esecutivo concernente le misure di polizia del fuoco da adottare per i depositi di idrocarburi - 2 agosto 1962,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/547,2026-12-11
+835.150,550,Decreto esecutivo concernente l’uso dei fuochi d'artificio e l’accensione di falò per le celebrazioni commemorative in periodo di siccità - 11 luglio 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/550,2026-12-11
+836.100,316,Legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi (LaLPChim) - 21 gennaio 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/316,2026-12-11
+836.110,317,Regolamento della legge cantonale di applicazione della legge federale sulla protezione contro le sostanze e i preparati pericolosi (RLaLPChim) - 25 giugno 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/317,2026-12-11
+837.110,538,Regolamento di applicazione dell’ordinanza federale sulla protezione da radiazioni non ionizzanti (RORNI) - 26 giugno 2001,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/538,2026-12-11
+842.100,574,Legge sull’Ufficio cantonale di conciliazione e sul conferimento del carattere obbligatorio generale al contratto collettivo di lavoro - 14 marzo 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/574,2026-12-11
+842.110,575,Regolamento sull’Ufficio cantonale di conciliazione - 31 maggio 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/575,2026-12-11
+843.100,569,"Legge di applicazione della legge federale sul lavoro nell’industria, nell’artigianato e nel commercio e della legge federale sul lavoro a domicilio - 14 marzo 2011",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/569,2026-12-11
+843.110,571,"Regolamento sul lavoro nell’industria, nell’artigianato e nel commercio e sul lavoro a domicilio - 31 maggio 2011",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/571,2026-12-11
+843.200,568,Legge concernente i giorni festivi ufficiali nel Cantone Ticino - 15 dicembre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/568,2026-12-11
+843.300,572,Legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero - 11 marzo 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/572,2026-12-11
+843.310,573,Regolamento della legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero - 24 settembre 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/573,2026-12-11
+843.400,570,Legge concernente il rafforzamento della sorveglianza del mercato del lavoro - 25 settembre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/570,2026-12-11
+843.600,698,Legge sul salario minimo (LSM) - 11 dicembre 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/698,2026-12-11
+843.610,717,Regolamento della legge cantonale sul salario minimo (RLSM) - 18 novembre 2020,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/717,2026-12-11
+843.620,865,Decreto esecutivo concernente il salario minimo orario per settore economico - 11 dicembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/865,2026-12-11
+851.100,359,Decreto legislativo di applicazione della legge federale sull’assicurazione per la vecchiaia e superstiti - 28 gennaio 1948,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/359,2026-12-11
+851.200,360,"Legge di applicazione della legge federale concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità (LaLPC) - 23 ottobre 2007",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/360,2026-12-11
+851.210,361,"Regolamento della legge di applicazione della legge federale concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità (Reg. LaLPC) - 19 dicembre 2007",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/361,2026-12-11
+851.220,874,"Decreto esecutivo concernente la legge federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità per l'anno 2026 - 5 gennaio 2026",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/874,2026-12-11
+851.300,363,Legge concernente gli onorari minimi dei gerenti delle agenzie comunali della cassa cantonale di compensazione AVS - 24 aprile 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/363,2026-12-11
+851.400,381,Legge di applicazione della legge federale sull’assicurazione invalidità - 21 giugno 1993,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/381,2026-12-11
+852.100,382,Legge concernente la vigilanza sugli istituti di previdenza professionale e sulle fondazioni - 29 novembre 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/382,2026-12-11
+852.150,860,"Convenzione intercantonale sulla vigilanza sulle fondazioni classiche e LPP dei Cantoni di Zurigo, Glarona, Sciaffusa, Appenzello Interno, Appenzello Esterno, San Gallo, Grigioni, Turgovia e Ticino (CVLPPF) - 22 maggio 2024",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/860,2026-12-11
+853.100,370,Legge di applicazione della legge federale sull’assicurazione malattie (LCAMal) - 26 giugno 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/370,2026-12-11
+853.110,371,Regolamento della legge di applicazione della legge federale sull’assicurazione malattie (RLCAMal) - 29 maggio 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/371,2026-12-11
+853.160,372,Decreto esecutivo concernente la legge di applicazione della legge federale sull’assicurazione malattie - 9 settembre 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/372,2026-12-11
+853.310,863,Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2026 - 19 novembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/863,2026-12-11
+853.320,841,Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2025 - 6 novembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/841,2026-12-11
+853.350,374,Decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i requisiti per l’assunzione da parte del Cantone dei costi di cui all’art. 41 cpv. 3 LAMal - 10 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/374,2026-12-11
+853.400,375,Decreto legislativo che disciplina le conseguenze del mancato pagamento dei premi e delle partecipazioni ai costi nell’assicurazione obbligatoria contro le malattie - 16 dicembre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/375,2026-12-11
+853.500,373,Decreto legislativo concernente l’elenco degli istituti autorizzati a esercitare a carico dell’assicurazione obbligatoria contro le malattie - 15 dicembre 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/373,2026-12-11
+853.510,872,Decreto esecutivo concernente l’elenco degli istituti autorizzati a esercitare a carico dell’assicurazione obbligatoria contro le malattie - 14 gennaio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/872,2026-12-11
+853.600,797,Decreto legislativo sulla determinazione di numeri massimi di medici nel settore ambulatoriale - 21 giugno 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/797,2026-12-11
+853.610,853,Regolamento sulla determinazione di numeri massimi di medici nel settore ambulatoriale - 18 giugno 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/853,2026-12-11
+854.100,378,Legge sull’assicurazione contro gli infortuni - 16 aprile 1984,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/378,2026-12-11
+855.100,342,Legge sulle indennità di perdita di guadagno in caso di adozione (LIPGA) - 23 settembre 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/342,2026-12-11
+855.110,343,Regolamento della legge sulle indennità di perdita di guadagno in caso di adozione (RLIPGA) - 30 novembre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/343,2026-12-11
+855.120,344,Decreto esecutivo concernente l’aliquota per il finanziamento dell’indennità di perdita di guadagno in caso di adozione - 30 novembre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/344,2026-12-11
+856.100,332,Legge sugli assegni di famiglia - 18 dicembre 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/332,2026-12-11
+856.110,333,Regolamento sugli assegni di famiglia (Reg. Laf) - 23 giugno 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/333,2026-12-11
+856.130,828,Decreto esecutivo sugli assegni di famiglia - 25 settembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/828,2026-12-11
+856.310,855,"Decreto esecutivo concernente la determinazione dell'aliquota contributiva a carico dei datori di lavoro, dei lavoratori indipendenti e dei salariati il cui datore di lavoro non sottostà all'obbligo contributivo affiliati alla Cassa cantonale di compensazione per gli assegni familiari per l'anno 2026 - 22 ottobre 2025",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/855,2026-12-11
+856.455,336,Decreto del Dipartimento della sanità e della socialità riguardante l’ammontare della spesa di collocamento rimborsata ai sensi degli art. 55 segg. della legge sugli assegni di famiglia per la cura del figlio durante l’esercizio di un’attività lucrativa - 20 dicembre 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/336,2026-12-11
+857.100,576,Legge sul rilancio dell’occupazione e sul sostegno ai disoccupati (L-rilocc) - 13 ottobre 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/576,2026-12-11
+857.110,577,Regolamento della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati (RL-rilocc) - 4 febbraio 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/577,2026-12-11
+857.120,578,Regolamento delle commissioni tripartite in materia di disoccupazione - 14 gennaio 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/578,2026-12-11
+857.200,897,Decreto legislativo concernente la sperimentazione di una misura transitoria di sostegno per le persone disoccupate di età uguale o superiore ai 50 anni a beneficio di prestazioni assistenziali iscritte agli Uffici regionali di collocamento - 15 settembre 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/897,2026-12-11
+861.100,386,Legge sull’abitazione - 22 ottobre 1985,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/386,2026-12-11
+861.110,387,Regolamento di applicazione della legge sull’abitazione -18 dicembre 1985,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/387,2026-12-11
+862.100,388,Legge concernente il rinnovo di abitazioni - 12 settembre 1978,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/388,2026-12-11
+862.110,389,Regolamento concernente il rinnovo di abitazioni - 31 gennaio 1979,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/389,2026-12-11
+863.100,390,Legge concernente il miglioramento delle condizioni di abitazioni nelle regioni di montagna - 29 marzo 1972,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/390,2026-12-11
+863.110,391,Regolamento del decreto legislativo concernente il miglioramento delle condizioni di abitazione nelle regioni di montagna - 17 giugno 1992,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/391,2026-12-11
+870.100,340,Legge sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps) - 5 giugno 2000,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/340,2026-12-11
+870.110,341,Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali (RLAPS) - 17 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/341,2026-12-11
+870.130,829,Decreto esecutivo sull'armonizzazione e il coordinamento delle prestazioni sociali - 25 settembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/829,2026-12-11
+871.100,392,Legge sull’assistenza sociale - 8 marzo 1971,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/392,2026-12-11
+871.110,393,Regolamento sull’assistenza sociale - 18 febbraio 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/393,2026-12-11
+871.120,879,Regolamento sull'aiuto sociale in materia d'asilo (RASMA) - 13 maggio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/879,2026-12-11
+872.100,364,Legge sull’assistenza e cura a domicilio (LACD) - 30 novembre 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/364,2026-12-11
+872.110,365,Regolamento d’applicazione della legge sull’assistenza e cura a domicilio - 22 agosto 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/365,2026-12-11
+872.120,282,Regolamento sui requisiti essenziali di qualità per i servizi di assistenza e cura a domicilio e per i centri terapeutici diurni e notturni - 22 marzo 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/282,2026-12-11
+872.130,366,Decreto esecutivo concernente la definizione dei comprensori di attività dei servizi di assistenza e cura a domicilio (SACD) - 17 novembre 1999,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/366,2026-12-11
+873.100,356,"Legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane (LAnz) - 30 novembre 2010",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/356,2026-12-11
+873.110,357,"Regolamento d’applicazione della legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane (RLAnz) - 22 agosto 2012",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/357,2026-12-11
+873.116,281,Direttiva concernente i requisiti essenziali di qualità per gli istituti di cura per anziani (Direttiva sulla qualità) - 15 dicembre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/281,2026-12-11
+873.120,369,"Regolamento della Commissione consultiva dei Comuni in base alla legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane e alla legge sull’assistenza e cura a domicilio - 22 ottobre 2013",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/369,2026-12-11
+873.130,881,Regolamento concernente il computo della retta giornaliera a carico dell'ospite nelle strutture sociosanitarie riconosciute (RROsp) - 20 maggio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/881,2026-12-11
+874.100,345,"Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni (legge per le famiglie, LFam) - 15 settembre 2003",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/345,2026-12-11
+874.110,346,Regolamento della legge per le famiglie (RLFam) - 20 dicembre 2005,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/346,2026-12-11
+874.200,866,"Legge sulla promozione delle attività dell'infanzia e della gioventù (legge per i giovani e per le colonie, LGioCo) - 12 giugno 2025",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/866,2026-12-11
+874.210,873,Regolamento della legge sulla promozione delle attività dell'infanzia e della gioventù (RLGioCo) - 11 febbraio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/873,2026-12-11
+874.350,395,Regolamento concernente l’anticipo e l’incasso degli alimenti per i figli minorenni - 18 maggio 1988,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/395,2026-12-11
+874.500,353,Legge sulle misure restrittive della libertà dei minorenni nei centri educativi - 11 aprile 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/353,2026-12-11
+875.100,379,Legge sull’integrazione sociale e professionale degli invalidi - 14 marzo 1979,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/379,2026-12-11
+875.110,380,Regolamento della legge sull’integrazione sociale e professionale degli invalidi - 19 giugno 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/380,2026-12-11
+900.100,634,Legge per l’innovazione economica (LInn) - 14 dicembre 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/634,2026-12-11
+900.110,635,Regolamento sulla legge per l’innovazione economica (RLInn) - 17 febbraio 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/635,2026-12-11
+900.120,636,Decreto esecutivo concernente i criteri salariali - 17 febbraio 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/636,2026-12-11
+900.130,637,Decreto esecutivo concernente i criteri d’occupazione residente - 17 febbraio 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/637,2026-12-11
+900.200,638,Decreto legislativo concernente il rilascio di una garanzia da parte del Cantone a favore di BancaStato per la concessione di crediti a favore di nuove iniziative e progetti da stanziare a sostegno delle piccole e medie imprese - 15 dicembre 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/638,2026-12-11
+901.100,625,Legge d’applicazione della legge federale sulla politica regionale - 22 giugno 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/625,2026-12-11
+901.110,626,Regolamento della legge cantonale di applicazione della legge federale sulla politica regionale (RLaLPR) - 20 aprile 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/626,2026-12-11
+901.200,817,Decreto legislativo concernente lo stanziamento di un credito quadro di 11’600’000 franchi a favore di misure cantonali di politica regionale complementari al programma d’attuazione della politica economica regionale 2024-2027 - 11 dicembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/817,2026-12-11
+901.210,818,Decreto esecutivo concernente lo stanziamento di un credito quadro di 11'600'000 franchi per l'adozione di misure cantonali di politica regionale complementari al programma d'attuazione della politica economica regionale 2024-2027 - 21 febbraio 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/818,2026-12-11
+909.100,736,Legge di applicazione per i casi di rigore della legge COVID-19 - 25 gennaio 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/736,2026-12-11
+909.110,732,Regolamento concernente l’adozione di misure a favore dei casi di rigore ai sensi delle ordinanze COVID-19 casi di rigore - 27 gennaio 2021,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/732,2026-12-11
+910.100,467,Legge sull’agricoltura (LAgr) - 3 dicembre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/467,2026-12-11
+910.110,468,Regolamento sull’agricoltura (RAgr) - 23 dicembre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/468,2026-12-11
+910.200,469,Legge sulla conservazione del territorio agricolo - 19 dicembre 1989,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/469,2026-12-11
+910.210,470,Regolamento della legge sulla conservazione del territorio agricolo - 9 giugno 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/470,2026-12-11
+910.300,654,Decreto legislativo concernente la concessione di aiuti agli investimenti per il raggruppamento di terreni agricoli in affitto - 15 ottobre 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/654,2026-12-11
+911.100,474,Legge sul diritto fondiario rurale e sull’affitto agricolo - 30 gennaio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/474,2026-12-11
+911.110,475,Regolamento sul diritto fondiario rurale e sull’affitto agricolo - 22 maggio 2007,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/475,2026-12-11
+914.400,483,Legge cantonale sui provvedimenti per combattere le epizoozie (legge sulle epizoozie) - 3 giugno 1969,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/483,2026-12-11
+914.410,484,Regolamento d’applicazione della legge cantonale sulle epizoozie - 19 novembre 1969,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/484,2026-12-11
+914.430,834,Decreto esecutivo concernente il programma nazionale di lotta contro la zoppina negli ovini - 16 ottobre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/834,2026-12-11
+915.150,471,Regolamento sulla formazione agricola e sugli esami di fine apprendistato per agricoltore - 14 gennaio 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/471,2026-12-11
+915.160,473,Regolamento sulla formazione professionale e gli esami di capacità di cantiniere - 23 aprile 1986,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/473,2026-12-11
+915.200,472,Concordato concernente la Scuola tecnica superiore svizzera d'agraria - 1° settembre 1964,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/472,2026-12-11
+916.150,825,Regolamento sulla viticoltura (RViti) - 11 settembre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/825,2026-12-11
+917.150,482,Decreto esecutivo concernente il Servizio di consulenza e sanitario in materia di allevamento porcino (SSP) - 26 marzo 1985,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/482,2026-12-11
+917.250,490,Regolamento concernente il servizio di ispezione e consulenza per l’economia lattiera - 14 settembre 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/490,2026-12-11
+921.100,491,Legge cantonale sulle foreste (LCFo) - 21 aprile 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/491,2026-12-11
+921.110,492,Regolamento della legge cantonale sulle foreste (RLCFo) - 22 ottobre 2002,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/492,2026-12-11
+922.100,493,Legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici - 11 dicembre 1990,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/493,2026-12-11
+922.110,494,Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici - 11 luglio 2006,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/494,2026-12-11
+922.120,495,Regolamento sulla caccia selettiva allo stambecco - 25 ottobre 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/495,2026-12-11
+922.250,496,Regolamento per l’ottenimento del certificato d’abilitazione alla caccia - 13 gennaio 1993,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/496,2026-12-11
+922.260,662,Regolamento sulla prova periodica della precisione di tiro per cacciatori - 12 dicembre 2018,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/662,2026-12-11
+923.100,497,Legge cantonale sulla pesca e sulla protezione dei pesci e gamberi indigeni (LCSP) - 26 giugno 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/497,2026-12-11
+923.110,498,Regolamento di applicazione della legge cantonale sulla pesca e sulla protezione dei pesci e dei gamberi indigeni (RALCSP) - 15 ottobre 1996,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/498,2026-12-11
+923.120,880,Decreto esecutivo concernente la pesca nel bacino di Carassina - 13 maggio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/880,2026-12-11
+923.250,831,Decreto esecutivo concernente le zone di protezione pesca 2025–2030 - 9 ottobre 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/831,2026-12-11
+941.100,463,Legge sul turismo (LTur) - 25 giugno 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/463,2026-12-11
+941.110,464,Regolamento della legge sul turismo (RLTur) - 17 dicembre 2014,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/464,2026-12-11
+941.120,465,Decreto esecutivo sulle tasse turistiche - 14 settembre 2016,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/465,2026-12-11
+942.100,792,Legge sugli esercizi alberghieri e sulla ristorazione (LEAR) - 15 marzo 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/792,2026-12-11
+942.110,793,Regolamento sugli esercizi alberghieri e sulla ristorazione (RLEAR) - 7 giugno 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/793,2026-12-11
+942.120,824,Regolamento che disciplina le notifiche degli ospiti alla Polizia cantonale - 5 giugno 2024,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/824,2026-12-11
+942.130,790,Decreto esecutivo concernente la prestazione di un deposito a titolo di garanzia per gli esercizi pubblici che fungono da attività accessoria all’interno di un locale erotico - 15 marzo 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/790,2026-12-11
+942.140,883,Decreto esecutivo concernente il termine di adeguamento delle autorizzazioni alla gerenza - 27 maggio 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/883,2026-12-11
+943.100,631,Legge sui campeggi - 26 gennaio 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/631,2026-12-11
+943.110,632,Regolamento della legge sui campeggi - 27 aprile 2004,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/632,2026-12-11
+943.210,460,Decreto esecutivo concernente gli stabilimenti balneari - 31 marzo 1987,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/460,2026-12-11
+944.100,794,Legge di applicazione della legge federale sui giochi in denaro (LALGD) - 15 marzo 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/794,2026-12-11
+944.110,812,Regolamento della legge di applicazione della legge federale sui giochi in denaro (RLALGD) - 20 dicembre 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/812,2026-12-11
+944.120,614,Regolamento del Fondo Swisslos - 7 novembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/614,2026-12-11
+944.130,615,Regolamento del Fondo Sport - 18 gennaio 2011,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/615,2026-12-11
+944.140,617,Regolamento del Fondo gioco patologico - 16 aprile 2008,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/617,2026-12-11
+944.200,616,"Convenzione intercantonale sulla sorveglianza, l’autorizzazione e la ripartizione dei proventi delle lotterie e delle scommesse gestite sul piano intercantonale o su tutto il territorio della Confederazione - 7 gennaio 2005",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/616,2026-12-11
+945.200,688,Legge sull'apertura dei negozi - 23 marzo 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/688,2026-12-11
+945.210,694,Regolamento della legge sull'apertura dei negozi (RLAN) - 18 dicembre 2019,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/694,2026-12-11
+945.220,693,"Decreto esecutivo concernente la designazione delle località turistiche e di confine, i comuni di frontiera e le strade principali con traffico intenso di viaggiatori - 18 dicembre 2019",https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/693,2026-12-11
+945.230,888,Decreto esecutivo concernente la designazione delle località per l'apertura generalizzata dei negozi alla domenica o nei giorni festivi parificati alla domenica - 26 agosto 2026,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/888,2026-12-11
+945.300,795,Legge di applicazione della legge federale sul commercio ambulante - 15 marzo 2023,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/795,2026-12-11
+946.100,605,Legge cantonale di esecuzione della legge federale sulla metrologia - 12 marzo 1997,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/605,2026-12-11
+946.110,606,Regolamento sulla metrologia (Rmetro) - 3 agosto 2017,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/606,2026-12-11
+947.100,640,Legge di applicazione alla legislazione federale in materia di indicazione dei prezzi - 3 novembre 2003,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/640,2026-12-11
+948.100,611,Convenzione intercantonale sulla vendita del sale in Svizzera - 22 novembre 1973,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/611,2026-12-11
+948.200,639,Concordato intercantonale concernente l’eliminazione degli ostacoli tecnici al commercio (CIOTC) - 23 ottobre 1998,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/639,2026-12-11
+951.100,143,Legge sull’avvocatura (LAvv) - 13 febbraio 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/143,2026-12-11
+951.110,144,Regolamento sull’avvocatura (RAvv) - 18 dicembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/144,2026-12-11
+951.205,876,Statuto dell'Ordine degli avvocati del Cantone Ticino - 27 maggio 2025,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/876,2026-12-11
+951.400,139,Decreto legislativo concernente il finanziamento della formazione permanente dei giuristi - 18 febbraio 1991,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/139,2026-12-11
+952.100,146,Legge sul notariato - 26 novembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/146,2026-12-11
+952.110,147,Regolamento sul notariato (RN) - 25 marzo 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/147,2026-12-11
+952.205,150,Codice professionale dell’Ordine dei Notai del Cantone Ticino - 18 giugno 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/150,2026-12-11
+952.215,149,Statuto dell’Ordine dei notai del Cantone Ticino - 18 giugno 2015,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/149,2026-12-11
+952.300,148,Legge sulla tariffa notarile - 26 novembre 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/148,2026-12-11
+953.100,618,Legge sull’esercizio delle professioni di fiduciario (LFid) - 1° dicembre 2009,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/618,2026-12-11
+953.110,619,Regolamento della legge sull’esercizio delle professioni di fiduciario (RFid) - 30 maggio 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/619,2026-12-11
+953.155,620,Regolamento sull’organizzazione e la gestione dell’Autorità di vigilanza sull'esercizio delle professioni di fiduciario - 6 novembre 2012,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/620,2026-12-11
+953.165,621,Regolamento sulle tasse dell’Autorità di vigilanza sull’esercizio delle professioni di fiduciario - 14 gennaio 2013,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/621,2026-12-11
+960.100,622,Legge sulla Banca dello Stato del Cantone Ticino - 25 ottobre 1988,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/622,2026-12-11
+960.150,623,Regolamento della Commissione del controllo del mandato pubblico della Banca dello Stato del Cantone Ticino - 13 aprile 2010,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/623,2026-12-11
+960.200,624,Decreto legislativo concernente il regime fiscale della Banca dello Stato e la costituzione di un fondo di compensazione intercomunale - 19 maggio 1952,https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/624,2026-12-11

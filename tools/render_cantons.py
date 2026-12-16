@@ -293,7 +293,9 @@ def status_table(src):
         if v["source"] == "none":
             rows.append(f"| {ct} | not read: {v['reason']} | – | – | – | – | – | – | – |")
             continue
-        label = "LexWork portal index and records" if v["source"] == "lexwork" else "official page / official index (in force only, no dates)"
+        label = {"lexwork": "LexWork portal index and records",
+                 "ti-index": "official index of acts in force and its archived copies since 2013 (repeal window, no exact date)"}.get(
+            v["source"], "official page (in force only, no dates)")
         rows.append(f"| {ct} | {label} | {v['table_acts']:,} | {v['official_in_force']:,} | {v['official_abrogated']:,} | {v['not_on_portal']:,} | "
                     f"{v['rendering_in_force_official_repealed']:,} | {v['rendering_repealed_official_in_force']:,} | {v['checked_not_in_force']:,} |")
     return "\n".join(rows)

@@ -286,7 +286,7 @@ cantonal references alone and merge them into the other cantons' results:
     python3 -I tools/cantonal_dates.py only TI_it
     python3 -I tools/cantonal_fedrefs.py only TI_it
     python3 -I tools/ti_history.py fetch      # archived copies of the official index -> .cache/official/raw/ti/wayback/
-    python3 -I tools/ti_history.py build      # results/cantons/status/ti_history.{csv,json}, ti_oldnumbers.csv
+    python3 -I tools/ti_history.py build      # results/cantons/ti_history/{index,history,oldnumbers}.csv, summary.json
     python3 -I tools/cantonal_canrefs.py only TI_it              # ChLaw/Refs/Cantons/IX_TI.lean, ChLaw/Refs/{D,C}/CR_TI_it.lean
 
 The acts that left Ticino's collection come from the Internet Archive's copies of the official index (GET only,

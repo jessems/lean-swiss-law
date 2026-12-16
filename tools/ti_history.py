@@ -2,7 +2,7 @@
 """Ticino's acts no longer in force, from archived copies of the official index of acts in force.
 
     python3 -I tools/ti_history.py fetch    archived copies of the RLeggi "elenco atti" (Internet Archive) -> cache
-    python3 -I tools/ti_history.py build    -> results/cantons/status/ti_history.{csv,json}, ti_oldnumbers.csv
+    python3 -I tools/ti_history.py build    -> results/cantons/ti_history/{index,history,oldnumbers}.csv, summary.json
 
 The official portal (m3.ti.ch, formerly www3.ti.ch) lists the acts in force only; earlier versions of an act are
 behind a login and a repealed act's page answers "L'atto normativo cercato non è presente". The index itself was
@@ -16,7 +16,7 @@ under another number was renumbered, not repealed (`renumbered_to`).
 Before 2019 the index used another numbering (1.1.1.2) and was published per volume ("libro/id/<n>"); the archive
 holds complete sets of the volume pages from 2013 to 2017 (dated by the day they were archived). An act of the
 last of them (2017-11-12) is followed into the renumbered index (2018-12-28) by its enactment date and title words
-(ti_oldnumbers.csv: old number -> number, when exactly one act matches); one that matches none left the collection
+(oldnumbers.csv: old number -> number, when exactly one act matches); one that matches none left the collection
 at the renumbering (gone_by = the first copy of the renumbered index). Acts that left the collection before 2013
 are not in the archive.
 
@@ -37,7 +37,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import official_reader as O  # noqa: E402
 
 CACHE = O.OFF / "raw" / "ti" / "wayback"
-OUT = ROOT / "results" / "cantons" / "status"
+OUT = ROOT / "results" / "cantons" / "ti_history"
 UA = O.UA
 HOSTS = ["m3.ti.ch", "www3.ti.ch"]
 PATH = "/CAN/RLeggi/public/index.php/raccolta-leggi/elenco-atti"
@@ -306,11 +306,11 @@ def cmd_build():
         r["era"] = "old numbering (-2018)"
     rows = orows + rows
     OUT.mkdir(parents=True, exist_ok=True)
-    with open(OUT / "ti_history.csv", "w", newline="") as f:
+    with open(OUT / "history.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]) if rows else ["number"], lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
-    with open(OUT / "ti_oldnumbers.csv", "w", newline="") as f:
+    with open(OUT / "oldnumbers.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["old_number", "number", "title", "last_seen_old"], lineterminator="\n")
         w.writeheader()
         w.writerows(aliases)
@@ -323,7 +323,12 @@ def cmd_build():
             "old_numbering": {k: v for k, v in osumm.items() if k != "states"},
             "per_copy": [{"bollettino": d, "archived": ts, "acts": len(a)} for d, ts, _, a in copies],
             "per_old_state": osumm.get("states", [])}
-    (OUT / "ti_history.json").write_text(json.dumps(summ, indent=1) + "\n")
+    (OUT / "summary.json").write_text(json.dumps(summ, indent=1) + "\n")
+    with open(OUT / "index.csv", "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["number", "portal_id", "title", "page", "bollettino"])
+        for num, nr, title in current:
+            w.writerow([nr, num, title, O.TI_ACT.format(num=num), CURRENT])
     print(json.dumps({k: v for k, v in summ.items() if k != "per_copy"}, indent=1))
 
 
