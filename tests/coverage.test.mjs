@@ -34,7 +34,7 @@ test("every jurisdiction and number identifies one titled and sourced record", (
     assert.ok(r.url.startsWith("https://"), r.key);
     assert.equal(r.checks.length, tests.length);
     assert.ok(r.checks.every((n) => Number.isInteger(n) && n >= NO_INPUT));
-    assert.equal(r.ran > 0, ["read", "xml"].includes(r.text), r.key);
+    assert.equal(r.ran > 0, ["read", "xml", "pdfText"].includes(r.text), r.key);
   }
 });
 
@@ -66,8 +66,11 @@ test("catalogue records do not inflate portal denominators or imply an audit", (
       assert.equal(counts.catalogue, 0);
     } else assert.equal(g.listed.length, 0);
     if (source.scope === "pdf" || source.scope === "blocked") {
-      assert.equal(counts.catalogue, g.acts.length);
-      assert.equal(counts.read, 0);
+      // only catalogue entries and plain text extracted from PDFs: no numbering, no comparison
+      const text = g.acts.filter((r) => r.text === "pdfText");
+      assert.equal(counts.catalogue + text.length, g.acts.length);
+      assert.equal(counts.parsed + counts.comparisonOnly, 0);
+      assert.equal(counts.read, text.length);
     }
   }
   assert.ok(scope.catalogue.length > 0);
@@ -80,7 +83,12 @@ test("catalogue records do not inflate portal denominators or imply an audit", (
 
 test("a language comparison can run independently of numbering and date parsing", () => {
   const c = inventory(scope.indexed);
-  assert.equal(c.read, c.parsed + c.comparisonOnly);
+  // the rest of the read acts are plain text (a PDF, or an official page the rendering lacks): dates and references only
+  const textOnly = scope.indexed.filter(
+    (r) => ["read", "pdfText"].includes(r.text) && r.checks[tests.indexOf("numbering")] < 0 && r.checks[tests.indexOf("structure")] < 0,
+  );
+  assert.ok(textOnly.every((r) => r.extra.pdfText && r.checks[tests.indexOf("dates")] >= 0), "plain text, dates read");
+  assert.equal(c.read, c.parsed + c.comparisonOnly + textOnly.length);
   const r = model.lookup.get("FR/28.81");
   assert.equal(r.progress, "partial");
   assert.ok(r.checks[tests.indexOf("structure")] >= 0);

@@ -89,9 +89,14 @@ test("coverage denominators require independent indexes and count only matched l
     for (const n of Object.values(targets)) assert.ok(ns.has(n));
     for (const r of acts.filter((a) => a.date)) assert.ok(r.excerpt.includes(r.date[0]));
   }
-  assert.equal(metric(cantons.NE, "gaps"), null);
-  assert.equal(metric(cantons.NE, "refs"), null);
-  assert.equal(ids.filter((k) => cantons[k].scope === "index").length, 19);
+  // Neuchâtel is read from its official portal (gaps are official, federal references run) but publishes
+  // no status index: no denominator.
+  assert.equal(cantons.NE.scope, "nostatus");
+  assert.equal(metric(cantons.NE, "gaps"), cantons.NE.official);
+  assert.equal(metric(cantons.NE, "refs"), 0);
+  assert.equal(metric(cantons.NE, "coverage"), null);
+  // 19 LexWork indexes and Ticino's official index with its archived copies
+  assert.equal(ids.filter((k) => cantons[k].scope === "index").length, 20);
 });
 
 test("federal flags only describe the matching class and skipped acts never count as parsed", () => {
