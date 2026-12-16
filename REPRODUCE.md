@@ -270,3 +270,19 @@ reading agrees with the official one:
 
 Without the other cantons' raw official pages, `python3 -I tools/sequences_from_lean.py` rebuilds
 .cache/official/sequences/ from the committed ChLaw/Consistency/D modules (byte-identical rebuild).
+
+Ticino references to its own acts (check 3), against the official index of acts in force (RLeggi "elenco
+atti"; the portal has no list of repealed acts). The official pages are fetched again (GET only, 1 request
+per second); the numbering sequences are kept as committed (only TI 212.150 changed on the portal since the
+snapshot, and its numbering is not redone). The sequence file rebuilt by `sequences_from_lean.py` lacks most
+page URLs: take them from the official index before the merge runs, then redo the Ticino dates, federal and
+cantonal references alone and merge them into the other cantons' results:
+
+    python3 -I tools/official_reader.py fetch --canton ti    # .cache/official/raw/ti/it/<number>.html
+    python3 -I -c "import sys,json; sys.path.insert(0,'tools'); import official_reader as O; \
+      p=O.OFF/'sequences'/'TI_it.json'; d=json.loads(p.read_text()); \
+      u={nr: O.TI_ACT.format(num=n) for n, nr, _ in O.ti_index()}; [a.update(page=u[a['number']]) for a in d['acts']]; \
+      p.write_text(json.dumps(d, ensure_ascii=False, sort_keys=True) + '\n')"
+    python3 -I tools/cantonal_dates.py only TI_it
+    python3 -I tools/cantonal_fedrefs.py only TI_it
+    python3 -I tools/cantonal_canrefs.py only TI_it              # ChLaw/Refs/Cantons/IX_TI.lean, ChLaw/Refs/{D,C}/CR_TI_it.lean

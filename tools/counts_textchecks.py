@@ -23,7 +23,7 @@ THRESHOLD = 90.0
 FED_MAIN = ["act_repealed", "act_no_longer_in_sr", "act_status_unknown", "article_repealed", "article_absent",
             "act_outside_corpus", "recent_lt_1y"]
 FED_APART = ["in_repeal_amend_or_transition_clause", "in_preamble", "citing_not_in_force", "citing_status_unknown"]
-CAN_MAIN = ["target_repealed", "target_not_found", "recent_lt_1y"]
+CAN_MAIN = ["target_repealed", "target_not_found", "target_not_in_force", "recent_lt_1y"]
 CAN_APART = ["in_repeal_amend_or_transition_clause", "in_preamble", "citing_not_in_force"]
 
 

@@ -130,7 +130,7 @@ def build():
     alerts = defaultdict(lambda: defaultdict(list))
     for source, classes, target in [
         ("fedrefs", {"act_repealed", "article_repealed", "article_absent"}, "target_sr"),
-        ("canrefs", {"target_repealed"}, "target"),
+        ("canrefs", {"target_repealed", "target_not_in_force"}, "target"),
     ]:
         for r in rows(source + "/findings.csv"):
             if r["class"] in classes:

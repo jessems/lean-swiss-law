@@ -295,7 +295,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
   // ---- text checks (dates, references) in the numbering panel ---------------
   const TC = (consistency && consistency.textchecks) || null;
   const FED_CLS = ["act_repealed", "act_no_longer_in_sr", "article_repealed", "article_absent", "recent_lt_1y"];
-  const CAN_CLS = ["target_repealed", "target_not_found", "recent_lt_1y"];
+  const CAN_CLS = ["target_repealed", "target_not_found", "target_not_in_force", "recent_lt_1y"];
   function pubBadge(p) {
     if (!p) return "";
     const pub = p.startsWith("findings");

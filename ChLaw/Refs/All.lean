@@ -26,6 +26,7 @@ import ChLaw.Refs.C.CR_SG_de
 import ChLaw.Refs.C.CR_SH_de
 import ChLaw.Refs.C.CR_SO_de
 import ChLaw.Refs.C.CR_TG_de
+import ChLaw.Refs.C.CR_TI_it
 import ChLaw.Refs.C.CR_UR_de
 import ChLaw.Refs.C.CR_VS_de
 import ChLaw.Refs.C.CR_VS_fr

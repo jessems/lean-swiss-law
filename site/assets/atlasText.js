@@ -75,6 +75,7 @@ const labels = {
   article_absent: ["Article not found", "Artikel nicht gefunden", "Article introuvable", "Articolo non trovato"],
   article_repealed: ["Repealed article", "Aufgehobener Artikel", "Article abrogé", "Articolo abrogato"],
   act_repealed: ["Repealed act", "Aufgehobener Erlass", "Acte abrogé", "Atto abrogato"],
+  target_not_in_force: ["Act not in force", "Erlass nicht in Kraft", "Acte non en vigueur", "Atto non in vigore"],
   linked: ["Cited by", "Zitiert von", "Cité par", "Citato da"],
   linkHelp: ["One example per federal act matched by the citation checker. Repeated references count once.", "Ein Beispiel pro Bundeserlass mit zugeordnetem Verweis. Mehrfachverweise zählen einmal.", "Un exemple par acte fédéral identifié par le contrôle des renvois. Les citations répétées comptent une fois.", "Un esempio per atto federale identificato dal controllo dei rinvii. I riferimenti ripetuti contano una volta."],
   caution: ["A signal can reflect a deliberate edit or a parsing issue. Check the source before calling it a legal error.", "Ein Hinweis kann auf Absicht oder einen Lesefehler zurückgehen. Vor einer rechtlichen Bewertung die Quelle prüfen.", "Un signal peut tenir à un choix rédactionnel ou à une erreur de lecture. Vérifiez la source avant de conclure à une erreur de droit.", "Un segnale può dipendere da una scelta redazionale o da un errore di lettura. Verificare la fonte prima di parlare di errore giuridico."],

@@ -253,6 +253,19 @@
     "references": 938,
     "resolved": 808
    },
+   "TI": {
+    "acts": 611,
+    "classes": {
+     "in_preamble": 1,
+     "in_repeal_amend_or_transition_clause": 14,
+     "note_target_not_in_force": 1,
+     "ok": 1323,
+     "target_not_in_force": 1,
+     "unresolved": 573
+    },
+    "references": 1913,
+    "resolved": 1340
+   },
    "UR": {
     "acts": 373,
     "classes": {
@@ -375,6 +388,22 @@
     "wilson_low": 3.0
    },
    {
+    "artefact": 0,
+    "cannot": 0,
+    "class": "target_not_in_force",
+    "judged": 0,
+    "lang": "it",
+    "legit": 0,
+    "population": 1,
+    "precision": null,
+    "published_as": "unverified candidates",
+    "real": 0,
+    "sampled": true,
+    "split": 0,
+    "wilson_high": null,
+    "wilson_low": null
+   },
+   {
     "artefact": 1,
     "cannot": 0,
     "class": "recent_lt_1y",
@@ -445,7 +474,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 52,
+    "population": 66,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -493,7 +522,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 1,
+    "population": 2,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -557,7 +586,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 130,
+    "population": 703,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -605,7 +634,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 1131,
+    "population": 2454,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -620,7 +649,6 @@
    "JU": "official consolidated text is published as PDF only",
    "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
    "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
-   "TI": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
    "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
    "ZH": "official consolidated text is published as PDF only"
   },
@@ -628,26 +656,29 @@
    "note_in_repeal_amend_or_transition_clause": 81,
    "note_recent_lt_1y": 67,
    "note_target_not_found": 1047,
+   "note_target_not_in_force": 1,
    "note_target_repealed": 840
   },
   "snapshot": "2026-12-10",
   "total": {
-   "acts": 12659,
+   "acts": 13270,
    "class_citing_not_in_force": 50,
-   "class_in_preamble": 99,
-   "class_in_repeal_amend_or_transition_clause": 1932,
+   "class_in_preamble": 100,
+   "class_in_repeal_amend_or_transition_clause": 1946,
    "class_note_in_repeal_amend_or_transition_clause": 81,
    "class_note_recent_lt_1y": 67,
    "class_note_target_not_found": 1047,
+   "class_note_target_not_in_force": 1,
    "class_note_target_repealed": 840,
-   "class_ok": 51477,
+   "class_ok": 52800,
    "class_recent_lt_1y": 6,
    "class_target_not_found": 34,
+   "class_target_not_in_force": 1,
    "class_target_repealed": 131,
-   "class_unresolved": 16467,
+   "class_unresolved": 17040,
    "how_abbreviation": 8216,
-   "how_number": 36069,
-   "how_title": 27946
+   "how_number": 36242,
+   "how_title": 29686
   }
  },
  "cantons_checked": [
@@ -933,10 +964,10 @@
    "acts_status_in_force": 16044,
    "acts_status_unknown": 795,
    "dates": 144752,
-   "entries": 125867,
-   "entries_body": 44749,
+   "entries": 125877,
+   "entries_body": 44752,
    "entries_note": 15828,
-   "entries_title": 65290,
+   "entries_title": 65297,
    "invalid_body": 2
   },
   "wilson_high": 100.0,
@@ -1296,12 +1327,12 @@
      "in_preamble": 1,
      "in_repeal_amend_or_transition_clause": 3,
      "note_act_repealed": 2,
-     "ok": 1712,
+     "ok": 1713,
      "recent_lt_1y": 1,
      "unresolved": 277
     },
-    "references": 2031,
-    "resolved": 1754
+    "references": 2032,
+    "resolved": 1755
    },
    "UR": {
     "acts": 373,
@@ -1845,7 +1876,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 2656,
+    "population": 2657,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -1882,15 +1913,15 @@
    "class_note_act_status_unknown": 76,
    "class_note_in_repeal_amend_or_transition_clause": 18,
    "class_note_recent_lt_1y": 11,
-   "class_ok": 55394,
+   "class_ok": 55395,
    "class_recent_lt_1y": 74,
    "class_unresolved": 15877,
    "refs_act": 27181,
-   "refs_article": 46978
+   "refs_article": 46979
   }
  },
  "lean": {
-  "canrefs": 25337,
+  "canrefs": 26560,
   "dates": 22236,
   "fedrefs": 33768
  },

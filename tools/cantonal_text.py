@@ -216,6 +216,9 @@ def ti_segments(x):
     body, notes = (x, "") if j < 0 else (x[:j], x[j:])
     # the article designation is a bold span on the line of the article's first paragraph
     body = re.sub(r"(font-weight:bold\"?>\s*Art\.\s*\d+[^<]{0,20}</span>)", r"\1<br>", body)
+    # ... or split over spans at the start of a paragraph ("Art." + " " + "2"), bold or not
+    body = re.sub(r"(<p\b[^>]*>\s*<span[^>]*>\s*Art\.\s*</span>(?:<span[^>]*>\s*</span>)?<span[^>]*>\s*\d+[a-z]*\s*</span>)",
+                  r"\1<br>", body)
     k = body.find("numeroLegge")
     if k >= 0:
         body = body[body.rfind("<", 0, k):]

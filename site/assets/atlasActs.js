@@ -241,7 +241,7 @@ export function mountActs({ container, ctx, index, s, setURL, params }) {
           `<details><summary>${s("refs")} (${r.refs.length})</summary>${r.refs
             .map(
               ([l, where_, k, target, excerpt]) =>
-                `<p><b>${h(l.toUpperCase())} · ${h(where_)} · ${s(k === "target_repealed" ? "act_repealed" : k)} · ${k === "target_repealed" ? where : sr} ${h(target)}</b>
+                `<p><b>${h(l.toUpperCase())} · ${h(where_)} · ${s(k === "target_repealed" ? "act_repealed" : k)} · ${k === "target_repealed" || k === "target_not_in_force" ? where : sr} ${h(target)}</b>
           <br><span lang="${h(l)}">${h(excerpt)}</span></p>`,
             )
             .join("")}</details>`,

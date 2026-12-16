@@ -276,6 +276,17 @@
    "how_number": 595,
    "how_title": 172
   },
+  "TI/it": {
+   "acts": 611,
+   "class_in_preamble": 1,
+   "class_in_repeal_amend_or_transition_clause": 14,
+   "class_note_target_not_in_force": 1,
+   "class_ok": 1323,
+   "class_target_not_in_force": 1,
+   "class_unresolved": 573,
+   "how_number": 173,
+   "how_title": 1740
+  },
   "UR/de": {
    "acts": 373,
    "class_in_preamble": 4,
@@ -329,27 +340,28 @@
   "JU": "official consolidated text is published as PDF only",
   "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
   "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
-  "TI": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
   "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
   "ZH": "official consolidated text is published as PDF only"
  },
  "snapshot": "2026-12-10",
  "total": {
-  "acts": 12659,
+  "acts": 13270,
   "class_citing_not_in_force": 50,
-  "class_in_preamble": 99,
-  "class_in_repeal_amend_or_transition_clause": 1932,
+  "class_in_preamble": 100,
+  "class_in_repeal_amend_or_transition_clause": 1946,
   "class_note_in_repeal_amend_or_transition_clause": 81,
   "class_note_recent_lt_1y": 67,
   "class_note_target_not_found": 1047,
+  "class_note_target_not_in_force": 1,
   "class_note_target_repealed": 840,
-  "class_ok": 51477,
+  "class_ok": 52800,
   "class_recent_lt_1y": 6,
   "class_target_not_found": 34,
+  "class_target_not_in_force": 1,
   "class_target_repealed": 131,
-  "class_unresolved": 16467,
+  "class_unresolved": 17040,
   "how_abbreviation": 8216,
-  "how_number": 36069,
-  "how_title": 27946
+  "how_number": 36242,
+  "how_title": 29686
  }
 }

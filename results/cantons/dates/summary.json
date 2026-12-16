@@ -200,10 +200,10 @@
    "acts": 611,
    "acts_status_in_force": 611,
    "dates": 5913,
-   "entries": 5649,
-   "entries_body": 2379,
+   "entries": 5659,
+   "entries_body": 2382,
    "entries_note": 494,
-   "entries_title": 2776
+   "entries_title": 2783
   },
   "UR/de": {
    "acts": 373,
@@ -257,10 +257,10 @@
   "acts_status_in_force": 16044,
   "acts_status_unknown": 795,
   "dates": 144752,
-  "entries": 125867,
-  "entries_body": 44749,
+  "entries": 125877,
+  "entries_body": 44752,
   "entries_note": 15828,
-  "entries_title": 65290,
+  "entries_title": 65297,
   "invalid_body": 2
  }
 }

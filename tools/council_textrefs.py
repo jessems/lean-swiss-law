@@ -8,7 +8,7 @@ Same procedure as council/cantons and council/precision: a fixed-seed sample (se
 check, language and class: 30 findings, or all of them when the class has 30 or fewer. Only the
 classes that could be published as findings are sampled (Check 2: act_repealed, act_no_longer_in_sr,
 act_status_unknown, article_repealed, article_absent, act_outside_corpus, recent_lt_1y; Check 3:
-target_repealed, target_not_found, recent_lt_1y). The kept-apart classes (footnotes, repeal or
+target_repealed, target_not_found, target_not_in_force, recent_lt_1y). The kept-apart classes (footnotes, repeal or
 amendment clauses, citing act not in force) are never published as findings and are not sampled.
 Three blind seats (council/textrefs/prompt.md), batches of 25 items; the majority vote counts; a
 three-way split is settled in council/textrefs/adjudication.json (kept apart if absent). Precision =
@@ -38,7 +38,7 @@ BATCH = 25
 SEATS = ["sonnet", "carbon", "grok"]
 SAMPLED = {"fedrefs": ["act_repealed", "act_no_longer_in_sr", "act_status_unknown", "article_repealed", "article_absent",
                        "act_outside_corpus", "recent_lt_1y"],
-           "canrefs": ["target_repealed", "target_not_found", "recent_lt_1y"]}
+           "canrefs": ["target_repealed", "target_not_found", "target_not_in_force", "recent_lt_1y"]}
 
 
 def rows(check):

@@ -20,7 +20,7 @@ theorem x_120_200_ok : refReport Index.ix D.TI_it.x_120_200 = ([], 0) := by deci
 theorem x_120_300_keys : fkeysOk D.TI_it.x_120_300 = true := by decide +kernel
 theorem x_120_300_ok : refReport Index.ix D.TI_it.x_120_300 = ([], 1) := by decide +kernel
 theorem x_120_500_keys : fkeysOk D.TI_it.x_120_500 = true := by decide +kernel
-theorem x_120_500_ok : refReport Index.ix D.TI_it.x_120_500 = ([(2, "", "eli/cc/2008/115", "")], 0) := by decide +kernel
+theorem x_120_500_ok : refReport Index.ix D.TI_it.x_120_500 = ([(2, "Art. 10", "eli/cc/2008/115", "")], 0) := by decide +kernel
 theorem x_130_100_keys : fkeysOk D.TI_it.x_130_100 = true := by decide +kernel
 theorem x_130_100_ok : refReport Index.ix D.TI_it.x_130_100 = ([], 0) := by decide +kernel
 theorem x_130_200_keys : fkeysOk D.TI_it.x_130_200 = true := by decide +kernel
@@ -240,7 +240,7 @@ theorem x_211_100_ok : refReport Index.ix D.TI_it.x_211_100 = ([], 25) := by dec
 theorem x_211_120_keys : fkeysOk D.TI_it.x_211_120 = true := by decide +kernel
 theorem x_211_120_ok : refReport Index.ix D.TI_it.x_211_120 = ([], 1) := by decide +kernel
 theorem x_212_150_keys : fkeysOk D.TI_it.x_212_150 = true := by decide +kernel
-theorem x_212_150_ok : refReport Index.ix D.TI_it.x_212_150 = ([(5, "Art. 5", "eli/cc/2004/362", "art_74")], 12) := by decide +kernel
+theorem x_212_150_ok : refReport Index.ix D.TI_it.x_212_150 = ([(5, "Art. 5", "eli/cc/2004/362", "art_74")], 13) := by decide +kernel
 theorem x_213_100_keys : fkeysOk D.TI_it.x_213_100 = true := by decide +kernel
 theorem x_213_100_ok : refReport Index.ix D.TI_it.x_213_100 = ([], 6) := by decide +kernel
 theorem x_213_110_keys : fkeysOk D.TI_it.x_213_110 = true := by decide +kernel
@@ -392,7 +392,7 @@ theorem x_405_300_ok : refReport Index.ix D.TI_it.x_405_300 = ([], 2) := by deci
 theorem x_405_400_keys : fkeysOk D.TI_it.x_405_400 = true := by decide +kernel
 theorem x_405_400_ok : refReport Index.ix D.TI_it.x_405_400 = ([], 2) := by decide +kernel
 theorem x_405_500_keys : fkeysOk D.TI_it.x_405_500 = true := by decide +kernel
-theorem x_405_500_ok : refReport Index.ix D.TI_it.x_405_500 = ([(1, "", "eli/cc/1996/2588_2588_2588", "")], 5) := by decide +kernel
+theorem x_405_500_ok : refReport Index.ix D.TI_it.x_405_500 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", "")], 5) := by decide +kernel
 theorem x_405_600_keys : fkeysOk D.TI_it.x_405_600 = true := by decide +kernel
 theorem x_405_600_ok : refReport Index.ix D.TI_it.x_405_600 = ([], 0) := by decide +kernel
 theorem x_406_150_keys : fkeysOk D.TI_it.x_406_150 = true := by decide +kernel
@@ -762,7 +762,7 @@ theorem x_760_100_ok : refReport Index.ix D.TI_it.x_760_100 = ([], 0) := by deci
 theorem x_760_110_keys : fkeysOk D.TI_it.x_760_110 = true := by decide +kernel
 theorem x_760_110_ok : refReport Index.ix D.TI_it.x_760_110 = ([(5, "Art. 5", "eli/cc/1976/2423_2423_2423", "art_125_126")], 36) := by decide +kernel
 theorem x_760_120_keys : fkeysOk D.TI_it.x_760_120 = true := by decide +kernel
-theorem x_760_120_ok : refReport Index.ix D.TI_it.x_760_120 = ([], 2) := by decide +kernel
+theorem x_760_120_ok : refReport Index.ix D.TI_it.x_760_120 = ([], 4) := by decide +kernel
 theorem x_760_500_keys : fkeysOk D.TI_it.x_760_500 = true := by decide +kernel
 theorem x_760_500_ok : refReport Index.ix D.TI_it.x_760_500 = ([], 0) := by decide +kernel
 theorem x_760_510_keys : fkeysOk D.TI_it.x_760_510 = true := by decide +kernel
@@ -858,7 +858,7 @@ theorem x_821_110_ok : refReport Index.ix D.TI_it.x_821_110 = ([], 0) := by deci
 theorem x_821_150_keys : fkeysOk D.TI_it.x_821_150 = true := by decide +kernel
 theorem x_821_150_ok : refReport Index.ix D.TI_it.x_821_150 = ([], 0) := by decide +kernel
 theorem x_821_450_keys : fkeysOk D.TI_it.x_821_450 = true := by decide +kernel
-theorem x_821_450_ok : refReport Index.ix D.TI_it.x_821_450 = ([(1, "Art. 19", "eli/cc/1993/1945_1945_1945", "")], 3) := by decide +kernel
+theorem x_821_450_ok : refReport Index.ix D.TI_it.x_821_450 = ([(1, "Art. 22", "eli/cc/1993/1945_1945_1945", "")], 4) := by decide +kernel
 theorem x_822_100_keys : fkeysOk D.TI_it.x_822_100 = true := by decide +kernel
 theorem x_822_100_ok : refReport Index.ix D.TI_it.x_822_100 = ([], 9) := by decide +kernel
 theorem x_822_110_keys : fkeysOk D.TI_it.x_822_110 = true := by decide +kernel
@@ -910,7 +910,7 @@ theorem x_834_150_ok : refReport Index.ix D.TI_it.x_834_150 = ([], 12) := by dec
 theorem x_834_250_keys : fkeysOk D.TI_it.x_834_250 = true := by decide +kernel
 theorem x_834_250_ok : refReport Index.ix D.TI_it.x_834_250 = ([], 1) := by decide +kernel
 theorem x_834_350_keys : fkeysOk D.TI_it.x_834_350 = true := by decide +kernel
-theorem x_834_350_ok : refReport Index.ix D.TI_it.x_834_350 = ([(5, "Art. 1", "eli/cc/1986/208_208_208", "art_20")], 18) := by decide +kernel
+theorem x_834_350_ok : refReport Index.ix D.TI_it.x_834_350 = ([(5, "Art. 12", "eli/cc/1986/208_208_208", "art_20")], 23) := by decide +kernel
 theorem x_834_360_keys : fkeysOk D.TI_it.x_834_360 = true := by decide +kernel
 theorem x_834_360_ok : refReport Index.ix D.TI_it.x_834_360 = ([], 1) := by decide +kernel
 theorem x_835_100_keys : fkeysOk D.TI_it.x_835_100 = true := by decide +kernel
@@ -968,7 +968,7 @@ theorem x_852_100_ok : refReport Index.ix D.TI_it.x_852_100 = ([], 6) := by deci
 theorem x_852_150_keys : fkeysOk D.TI_it.x_852_150 = true := by decide +kernel
 theorem x_852_150_ok : refReport Index.ix D.TI_it.x_852_150 = ([], 11) := by decide +kernel
 theorem x_853_100_keys : fkeysOk D.TI_it.x_853_100 = true := by decide +kernel
-theorem x_853_100_ok : refReport Index.ix D.TI_it.x_853_100 = ([(5, "Art. 43a", "eli/cc/1995/1328_1328_1328", "art_106"), (4, "Art. 43a", "eli/cc/1995/1328_1328_1328", "art_106_c")], 24) := by decide +kernel
+theorem x_853_100_ok : refReport Index.ix D.TI_it.x_853_100 = ([(5, "Art. 43a", "eli/cc/1995/1328_1328_1328", "art_106"), (4, "Art. 43a", "eli/cc/1995/1328_1328_1328", "art_106_c")], 27) := by decide +kernel
 theorem x_853_110_keys : fkeysOk D.TI_it.x_853_110 = true := by decide +kernel
 theorem x_853_110_ok : refReport Index.ix D.TI_it.x_853_110 = ([(1, "Art. 19c", "eli/cc/2012/828", "")], 14) := by decide +kernel
 theorem x_853_160_keys : fkeysOk D.TI_it.x_853_160 = true := by decide +kernel

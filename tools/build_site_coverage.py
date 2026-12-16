@@ -256,7 +256,7 @@ def cantons(index):
                 assert checks["dates"] == int("date" in act)
                 checks["numbering"] = sum(numbers[code, number, lang] for lang in langs)
                 refs = act.get("refs", [])
-                local = sum(row[2] == "target_repealed" for row in refs)
+                local = sum(row[2] in ("target_repealed", "target_not_in_force") for row in refs)
                 checks["references"] = len(refs) - local
                 if code in runs["canrefs"]:
                     checks["local"] = local

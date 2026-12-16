@@ -364,11 +364,11 @@
    "class_in_preamble": 1,
    "class_in_repeal_amend_or_transition_clause": 3,
    "class_note_act_repealed": 2,
-   "class_ok": 1712,
+   "class_ok": 1713,
    "class_recent_lt_1y": 1,
    "class_unresolved": 277,
    "refs_act": 129,
-   "refs_article": 1902
+   "refs_article": 1903
   },
   "UR/de": {
    "acts": 373,
@@ -465,10 +465,10 @@
   "class_note_act_status_unknown": 76,
   "class_note_in_repeal_amend_or_transition_clause": 18,
   "class_note_recent_lt_1y": 11,
-  "class_ok": 55394,
+  "class_ok": 55395,
   "class_recent_lt_1y": 74,
   "class_unresolved": 15877,
   "refs_act": 27181,
-  "refs_article": 46978
+  "refs_article": 46979
  }
 }
