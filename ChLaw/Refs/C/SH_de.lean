@@ -282,7 +282,7 @@ theorem x_410_210_ok : refReport Index.ix D.SH_de.x_410_210 = ([], 0) := by deci
 theorem x_410_220_keys : fkeysOk D.SH_de.x_410_220 = true := by decide +kernel
 theorem x_410_220_ok : refReport Index.ix D.SH_de.x_410_220 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", "")], 10) := by decide +kernel
 theorem x_410_221_keys : fkeysOk D.SH_de.x_410_221 = true := by decide +kernel
-theorem x_410_221_ok : refReport Index.ix D.SH_de.x_410_221 = ([(1, "Art. 1", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 3", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 4", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 5", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 10", "eli/cc/1990/1943_1943_1943", "")], 2) := by decide +kernel
+theorem x_410_221_ok : refReport Index.ix D.SH_de.x_410_221 = ([], 2) := by decide +kernel
 theorem x_410_231_keys : fkeysOk D.SH_de.x_410_231 = true := by decide +kernel
 theorem x_410_231_ok : refReport Index.ix D.SH_de.x_410_231 = ([], 0) := by decide +kernel
 theorem x_410_232_keys : fkeysOk D.SH_de.x_410_232 = true := by decide +kernel

@@ -252,7 +252,7 @@ theorem x_311_5_ok : refReport Index.ix D.NW_de.x_311_5 = ([(1, "Art. 1", "eli/c
 theorem x_311_51_keys : fkeysOk D.NW_de.x_311_51 = true := by decide +kernel
 theorem x_311_51_ok : refReport Index.ix D.NW_de.x_311_51 = ([], 0) := by decide +kernel
 theorem x_311_52_keys : fkeysOk D.NW_de.x_311_52 = true := by decide +kernel
-theorem x_311_52_ok : refReport Index.ix D.NW_de.x_311_52 = ([(1, "Art. 1", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 3", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 4", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 5", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 10", "eli/cc/1990/1943_1943_1943", "")], 2) := by decide +kernel
+theorem x_311_52_ok : refReport Index.ix D.NW_de.x_311_52 = ([], 2) := by decide +kernel
 theorem x_311_53_keys : fkeysOk D.NW_de.x_311_53 = true := by decide +kernel
 theorem x_311_53_ok : refReport Index.ix D.NW_de.x_311_53 = ([], 0) := by decide +kernel
 theorem x_311_561_3_keys : fkeysOk D.NW_de.x_311_561_3 = true := by decide +kernel

@@ -193,7 +193,7 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 
 ### Check 2: references to federal acts
 
-74,160 references, 58,234 resolved, 15,926 unresolved. 1,728 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 4,057 days (10th–90th percentile 861–9,840 days); under 1 year 100, 1–5 years 306, 5–10 years 344, 10 years or more 978. On the text-only layer (kept apart, not judged by the council): 10,464 references, 7,519 to a provision or act in force, 2,466 unresolved, **44** to a repealed federal act or article or an absent article in an act in force (6,292 theorems, `ChLaw/Refs/C/T_*.lean`).
+74,164 references, 58,213 resolved, 15,951 unresolved. 1,706 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,996 days (10th–90th percentile 861–9,840 days); under 1 year 100, 1–5 years 306, 5–10 years 344, 10 years or more 956. On the text-only layer (kept apart, not judged by the council): 10,464 references, 7,519 to a provision or act in force, 2,466 unresolved, **44** to a repealed federal act or article or an absent article in an act in force (6,292 theorems, `ChLaw/Refs/C/T_*.lean`).
 
 | Canton | Act versions | References | Resolved | Unresolved | Target in force | act no longer in force (Fedlex) | act no longer published in the SR (Fedlex) | provision is a repealed stub | provision absent from the current text | act in force, outside the corpus (treaty, no SR number, no XML) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -204,27 +204,27 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 | BL | 859 | 2,662 | 2,276 | 386 | 2,130 | 36 | 0 | 23 | 15 | 3 | 3 | 66 |
 | BS | 1,065 | 2,305 | 2,022 | 283 | 1,915 | 21 | 0 | 26 | 9 | 7 | 2 | 42 |
 | FR | 1,414 | 5,652 | 3,053 | 2,599 | 2,821 | 51 | 0 | 22 | 16 | 2 | 4 | 137 |
-| GE | 831 | 3,286 | 2,167 | 1,119 | 2,110 | 18 | 0 | 7 | 10 | 5 | 0 | 17 |
+| GE | 831 | 3,287 | 2,167 | 1,120 | 2,110 | 18 | 0 | 7 | 10 | 5 | 0 | 17 |
 | GL | 470 | 1,825 | 1,374 | 451 | 1,325 | 11 | 0 | 19 | 2 | 2 | 1 | 14 |
 | GR | 722 | 2,920 | 2,043 | 877 | 1,940 | 4 | 0 | 4 | 12 | 1 | 2 | 80 |
 | LU | 583 | 2,629 | 2,275 | 354 | 2,196 | 13 | 0 | 15 | 10 | 1 | 2 | 38 |
 | NE | 795 | 2,970 | 2,303 | 667 | 2,176 | 0 | 0 | 0 | 0 | 0 | 0 | 127 |
-| NW | 377 | 3,312 | 2,883 | 429 | 2,755 | 17 | 0 | 17 | 8 | 9 | 3 | 74 |
-| OW | 390 | 2,605 | 2,193 | 412 | 2,086 | 27 | 0 | 22 | 4 | 8 | 3 | 43 |
+| NW | 377 | 3,312 | 2,876 | 436 | 2,755 | 12 | 0 | 17 | 8 | 9 | 3 | 72 |
+| OW | 390 | 2,605 | 2,191 | 414 | 2,084 | 27 | 0 | 22 | 4 | 8 | 3 | 43 |
 | SG | 719 | 3,926 | 2,911 | 1,015 | 2,781 | 13 | 0 | 14 | 0 | 1 | 0 | 102 |
-| SH | 429 | 2,170 | 1,695 | 475 | 1,550 | 45 | 0 | 29 | 12 | 20 | 2 | 37 |
+| SH | 429 | 2,170 | 1,688 | 482 | 1,550 | 40 | 0 | 29 | 12 | 20 | 2 | 35 |
 | SO | 416 | 3,090 | 2,787 | 303 | 2,657 | 10 | 0 | 31 | 12 | 4 | 7 | 66 |
 | TG | 456 | 1,737 | 1,462 | 275 | 1,407 | 10 | 0 | 9 | 3 | 2 | 3 | 28 |
 | TI | 611 | 2,032 | 1,755 | 277 | 1,713 | 8 | 0 | 17 | 7 | 3 | 1 | 6 |
 | UR | 373 | 1,989 | 1,738 | 251 | 1,624 | 30 | 0 | 13 | 11 | 20 | 0 | 35 |
-| VD | 1,988 | 8,777 | 7,473 | 1,304 | 7,115 | 145 | 0 | 10 | 28 | 31 | 18 | 126 |
+| VD | 1,988 | 8,780 | 7,468 | 1,312 | 7,118 | 137 | 0 | 10 | 28 | 31 | 18 | 126 |
 | VS | 1,344 | 5,131 | 4,044 | 1,087 | 3,906 | 23 | 0 | 33 | 21 | 8 | 6 | 47 |
 | ZG | 628 | 2,367 | 2,151 | 216 | 2,054 | 16 | 0 | 20 | 6 | 2 | 0 | 53 |
 
 | Class | Language | In class | Judged | Real | Artefact | Legitimate | Cannot tell | Split | Precision | 95 % interval | Published as |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| act no longer in force (Fedlex) | de | 342 | 26 | 21 | 3 | 2 | 0 | 0 | 80.8 % | 62.1–91.5 % | unverified candidates |
-| act no longer in force (Fedlex) | fr | 210 | 28 | 21 | 4 | 3 | 0 | 1 | 75.0 % | 56.6–87.3 % | unverified candidates |
+| act no longer in force (Fedlex) | de | 332 | 25 | 21 | 2 | 2 | 0 | 0 | 84.0 % | 65.3–93.6 % | unverified candidates |
+| act no longer in force (Fedlex) | fr | 202 | 25 | 21 | 1 | 3 | 0 | 1 | 84.0 % | 65.3–93.6 % | unverified candidates |
 | act no longer in force (Fedlex) | it | 11 | 11 | 11 | 0 | 0 | 0 | 0 | 100.0 % | 74.1–100.0 % | findings |
 | act without a Fedlex status | de | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0.0 % | 0.0–43.4 % | unverified candidates |
 | provision is a repealed stub | de | 332 | 30 | 26 | 3 | 1 | 0 | 0 | 86.7 % | 70.3–94.7 % | unverified candidates |
@@ -239,7 +239,7 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 | repealed less than a year before the snapshot (consolidation lag) | de | 45 | 30 | 25 | 5 | 0 | 0 | 0 | 83.3 % | 66.4–92.7 % | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | fr | 27 | 27 | 18 | 9 | 0 | 0 | 0 | 66.7 % | 47.8–81.4 % | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | it | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 100.0 % | 34.2–100.0 % | unverified candidates |
-| kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 86 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 82 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | fr | 123 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 4 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in the act's ingress (the law it was enacted under) | de | 258 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
@@ -250,12 +250,12 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 
 ### Check 3: references to acts of the same canton
 
-74,144 references in 20 cantons, 57,147 resolved, 16,997 unresolved. 2,428 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,418 days (10th–90th percentile 1,074–6,521 days); under 1 year 135, 1–5 years 428, 5–10 years 689, 10 years or more 1,176.
+74,154 references in 20 cantons, 57,166 resolved, 16,988 unresolved. 2,428 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 3,418 days (10th–90th percentile 1,074–6,521 days); under 1 year 135, 1–5 years 428, 5–10 years 689, 10 years or more 1,176.
 
 | Canton | Act versions | References | Resolved | Unresolved | Target in force | target act repealed (official index) | target number not in the official index | target act no longer in the official index of acts in force (Ticino, archived index states since 2013) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | AG | 401 | 1,613 | 1,385 | 228 | 1,269 | 5 | 0 | 0 | 0 | 111 |
-| AI | 389 | 404 | 211 | 193 | 207 | 0 | 0 | 0 | 0 | 4 |
+| AI | 389 | 414 | 226 | 188 | 222 | 0 | 0 | 0 | 0 | 4 |
 | AR | 266 | 1,510 | 1,231 | 279 | 1,071 | 1 | 0 | 0 | 0 | 159 |
 | BE | 1,358 | 14,074 | 10,553 | 3,521 | 9,845 | 24 | 0 | 0 | 1 | 683 |
 | BL | 859 | 5,390 | 4,185 | 1,205 | 3,914 | 8 | 0 | 0 | 0 | 263 |
@@ -264,14 +264,14 @@ Run of 11 Dec 2026 on branch `cantonal-dates-refs`. The same 16,884 act versions
 | GL | 470 | 1,377 | 1,143 | 234 | 1,101 | 3 | 0 | 0 | 0 | 39 |
 | GR | 722 | 2,791 | 2,477 | 314 | 2,267 | 4 | 0 | 0 | 0 | 206 |
 | LU | 583 | 4,333 | 3,307 | 1,026 | 3,090 | 6 | 0 | 0 | 0 | 211 |
-| NW | 377 | 2,417 | 2,023 | 394 | 1,890 | 0 | 0 | 0 | 0 | 133 |
-| OW | 390 | 2,024 | 1,530 | 494 | 1,432 | 5 | 0 | 0 | 0 | 93 |
+| NW | 377 | 2,417 | 2,027 | 390 | 1,894 | 0 | 0 | 0 | 0 | 133 |
+| OW | 390 | 2,024 | 1,529 | 495 | 1,431 | 5 | 0 | 0 | 0 | 93 |
 | SG | 719 | 5,223 | 4,205 | 1,018 | 3,736 | 20 | 0 | 0 | 0 | 449 |
 | SH | 429 | 1,178 | 713 | 465 | 684 | 0 | 1 | 0 | 0 | 28 |
 | SO | 416 | 2,740 | 2,239 | 501 | 1,801 | 7 | 0 | 0 | 1 | 430 |
 | TG | 456 | 938 | 808 | 130 | 795 | 0 | 0 | 0 | 0 | 13 |
 | TI | 611 | 1,913 | 1,383 | 530 | 1,327 | 0 | 0 | 1 | 2 | 53 |
-| UR | 373 | 2,368 | 2,109 | 259 | 2,084 | 0 | 16 | 0 | 0 | 9 |
+| UR | 373 | 2,368 | 2,110 | 258 | 2,085 | 0 | 16 | 0 | 0 | 9 |
 | VS | 1,344 | 4,960 | 3,066 | 1,894 | 3,045 | 5 | 0 | 0 | 0 | 16 |
 | ZG | 628 | 2,755 | 2,289 | 466 | 2,191 | 5 | 0 | 0 | 0 | 93 |
 | GE | not checkable: the official source gives the status of acts in force only (no list of repealed acts, no repeal dates) | – | – | – | – | – | – | – | – | – |

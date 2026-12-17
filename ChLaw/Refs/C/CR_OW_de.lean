@@ -282,7 +282,7 @@ theorem x_415_111_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_415_111 = ([(0, 
 theorem x_415_31_keys : linkKeysOk D.CR_OW_de.x_415_31 = true := by decide +kernel
 theorem x_415_31_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_415_31 = ([], 3) := by decide +kernel
 theorem x_415_421_keys : linkKeysOk D.CR_OW_de.x_415_421 = true := by decide +kernel
-theorem x_415_421_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_415_421 = ([], 3) := by decide +kernel
+theorem x_415_421_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_415_421 = ([], 2) := by decide +kernel
 theorem x_415_422_keys : linkKeysOk D.CR_OW_de.x_415_422 = true := by decide +kernel
 theorem x_415_422_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_415_422 = ([], 1) := by decide +kernel
 theorem x_415_423_keys : linkKeysOk D.CR_OW_de.x_415_423 = true := by decide +kernel

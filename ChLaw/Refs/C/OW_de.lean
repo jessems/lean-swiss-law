@@ -354,7 +354,7 @@ theorem x_530_41_ok : refReport Index.ix D.OW_de.x_530_41 = ([(5, "Art. 4", "eli
 theorem x_540_1_keys : fkeysOk D.OW_de.x_540_1 = true := by decide +kernel
 theorem x_540_1_ok : refReport Index.ix D.OW_de.x_540_1 = ([], 1) := by decide +kernel
 theorem x_540_111_keys : fkeysOk D.OW_de.x_540_111 = true := by decide +kernel
-theorem x_540_111_ok : refReport Index.ix D.OW_de.x_540_111 = ([], 4) := by decide +kernel
+theorem x_540_111_ok : refReport Index.ix D.OW_de.x_540_111 = ([], 2) := by decide +kernel
 theorem x_540_112_keys : fkeysOk D.OW_de.x_540_112 = true := by decide +kernel
 theorem x_540_112_ok : refReport Index.ix D.OW_de.x_540_112 = ([], 0) := by decide +kernel
 theorem x_540_21_keys : fkeysOk D.OW_de.x_540_21 = true := by decide +kernel

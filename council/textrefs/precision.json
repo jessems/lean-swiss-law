@@ -145,22 +145,22 @@
    "withdrawn": 0
   },
   {
-   "artefact": 3,
+   "artefact": 2,
    "cannot": 0,
    "check": "fedrefs",
    "class": "act_repealed",
-   "judged": 26,
+   "judged": 25,
    "lang": "de",
    "legit": 2,
-   "population": 342,
+   "population": 332,
    "population_at_sample": 374,
-   "precision": 80.8,
+   "precision": 84.0,
    "published_as": "unverified candidates",
    "real": 21,
    "split": 0,
-   "wilson_high": 91.5,
-   "wilson_low": 62.1,
-   "withdrawn": 4
+   "wilson_high": 93.6,
+   "wilson_low": 65.3,
+   "withdrawn": 5
   },
   {
    "artefact": 5,
@@ -253,22 +253,22 @@
    "withdrawn": 0
   },
   {
-   "artefact": 4,
+   "artefact": 1,
    "cannot": 0,
    "check": "fedrefs",
    "class": "act_repealed",
-   "judged": 28,
+   "judged": 25,
    "lang": "fr",
    "legit": 3,
-   "population": 210,
+   "population": 202,
    "population_at_sample": 212,
-   "precision": 75.0,
+   "precision": 84.0,
    "published_as": "unverified candidates",
    "real": 21,
    "split": 1,
-   "wilson_high": 87.3,
-   "wilson_low": 56.6,
-   "withdrawn": 1
+   "wilson_high": 93.6,
+   "wilson_low": 65.3,
+   "withdrawn": 4
   },
   {
    "artefact": 3,
@@ -601,7 +601,7 @@
    "class": "act_repealed",
    "id": 16,
    "lang": "de",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
@@ -2353,7 +2353,7 @@
    "class": "act_repealed",
    "id": 162,
    "lang": "fr",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
@@ -2365,7 +2365,7 @@
    "class": "act_repealed",
    "id": 163,
    "lang": "fr",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
@@ -2377,7 +2377,7 @@
    "class": "act_repealed",
    "id": 164,
    "lang": "fr",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",

@@ -158,7 +158,7 @@ theorem x_141_11_160620_1_1_ok : refReport Index.ix D.VD_fr.x_141_11_160620_1_1 
 theorem x_142_01_keys : fkeysOk D.VD_fr.x_142_01 = true := by decide +kernel
 theorem x_142_01_ok : refReport Index.ix D.VD_fr.x_142_01 = ([], 0) := by decide +kernel
 theorem x_142_01_1_keys : fkeysOk D.VD_fr.x_142_01_1 = true := by decide +kernel
-theorem x_142_01_1_ok : refReport Index.ix D.VD_fr.x_142_01_1 = ([(1, "Art. 1", "eli/cc/1966/1658_1715_1699", ""), (1, "Art. 6", "eli/cc/1966/1658_1715_1699", ""), (1, "Art. 7", "eli/cc/1966/1658_1715_1699", ""), (1, "Art. 15", "eli/cc/1966/1658_1715_1699", ""), (1, "Art. 18", "eli/cc/1966/1658_1715_1699", ""), (1, "Art. 20", "eli/cc/1966/1658_1715_1699", ""), (1, "Art. 21", "eli/cc/1966/1658_1715_1699", "")], 0) := by decide +kernel
+theorem x_142_01_1_ok : refReport Index.ix D.VD_fr.x_142_01_1 = ([], 0) := by decide +kernel
 theorem x_142_10_09122009_1_keys : fkeysOk D.VD_fr.x_142_10_09122009_1 = true := by decide +kernel
 theorem x_142_10_09122009_1_ok : refReport Index.ix D.VD_fr.x_142_10_09122009_1 = ([], 0) := by decide +kernel
 theorem x_142_10_111212_1_keys : fkeysOk D.VD_fr.x_142_10_111212_1 = true := by decide +kernel

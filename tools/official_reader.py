@@ -94,6 +94,18 @@ def ti_fetch():
             p.write_bytes(data)
 
 
+def index_rows(ct):
+    """{number, url} of a canton's acts: swisslaw-git's index when it is cached, else the official page URLs
+    recorded in results/cantons/status/<CT>.csv (the acts of the published results)."""
+    import csv
+    idx = ROOT / ".cache" / "swisslaw-git" / "index.csv"
+    if idx.exists():
+        return [{"number": r["number"], "url": r["url"]} for r in csv.DictReader(open(idx))
+                if r["jurisdiction"] == ct and r["kind"] == "cantonal"]
+    with open(ROOT / "results" / "cantons" / "status" / f"{ct}.csv", newline="") as f:
+        return [{"number": r["number"], "url": r["page"]} for r in csv.DictReader(f) if r["page"]]
+
+
 GE_DELAY = 5.1  # silgeneve.ch robots.txt: Crawl-delay: 5
 
 
@@ -102,8 +114,8 @@ def ge_list():
     in swisslaw-git's index (the act list only; the text is read from the official page)."""
     import csv
     out = {}
-    for r in csv.DictReader(open(ROOT / ".cache" / "swisslaw-git" / "index.csv")):
-        if r["jurisdiction"] == "GE" and r["kind"] == "cantonal" and "silgeneve.ch/legis/program/books/rsg/htm/" in r["url"]:
+    for r in index_rows("GE"):
+        if "silgeneve.ch/legis/program/books/rsg/htm/" in r["url"]:
             out[r["number"]] = r["url"]
     return sorted(out.items())
 
@@ -207,11 +219,10 @@ def vd_list():
     """[(systematic number, act id, official page url)] from the official URLs listed in swisslaw-git's index."""
     import csv
     out = {}
-    for r in csv.DictReader(open(ROOT / ".cache" / "swisslaw-git" / "index.csv")):
-        if r["jurisdiction"] == "VD" and r["kind"] == "cantonal":
-            m = re.search(r"/actes/consolide/([^?]+)\?id=([0-9a-f-]+)", r["url"])
-            if m:
-                out[m.group(1)] = (m.group(2), r["url"])
+    for r in index_rows("VD"):
+        m = re.search(r"/actes/consolide/([^?]+)\?id=([0-9a-f-]+)", r["url"])
+        if m:
+            out[m.group(1)] = (m.group(2), r["url"])
     return sorted((k, v[0], v[1]) for k, v in out.items())
 
 

@@ -780,7 +780,7 @@ theorem x_F_20_1_20_50_08_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_50_08 = ([
 theorem x_F_20_1_20_50_09_keys : fkeysOk D.GE_fr.x_F_20_1_20_50_09 = true := by decide +kernel
 theorem x_F_20_1_20_50_09_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_50_09 = ([], 1) := by decide +kernel
 theorem x_F_20_1_20_50_15_keys : fkeysOk D.GE_fr.x_F_20_1_20_50_15 = true := by decide +kernel
-theorem x_F_20_1_20_50_15_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_50_15 = ([], 20) := by decide +kernel
+theorem x_F_20_1_20_50_15_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_50_15 = ([], 21) := by decide +kernel
 theorem x_F_20_1_20_50_24_keys : fkeysOk D.GE_fr.x_F_20_1_20_50_24 = true := by decide +kernel
 theorem x_F_20_1_20_50_24_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_50_24 = ([], 7) := by decide +kernel
 theorem x_F_20_1_20_51_keys : fkeysOk D.GE_fr.x_F_20_1_20_51 = true := by decide +kernel
@@ -1316,7 +1316,7 @@ theorem x_K_20_1_20_36_ok : refReport Index.ix D.GE_fr.x_K_20_1_20_36 = ([(5, "A
 theorem x_K_20_1_20_36_01_keys : fkeysOk D.GE_fr.x_K_20_1_20_36_01 = true := by decide +kernel
 theorem x_K_20_1_20_36_01_ok : refReport Index.ix D.GE_fr.x_K_20_1_20_36_01 = ([], 2) := by decide +kernel
 theorem x_K_20_1_20_37_keys : fkeysOk D.GE_fr.x_K_20_1_20_37 = true := by decide +kernel
-theorem x_K_20_1_20_37_ok : refReport Index.ix D.GE_fr.x_K_20_1_20_37 = ([], 1) := by decide +kernel
+theorem x_K_20_1_20_37_ok : refReport Index.ix D.GE_fr.x_K_20_1_20_37 = ([], 0) := by decide +kernel
 theorem x_K_20_1_20_37_0_keys : fkeysOk D.GE_fr.x_K_20_1_20_37_0 = true := by decide +kernel
 theorem x_K_20_1_20_37_0_ok : refReport Index.ix D.GE_fr.x_K_20_1_20_37_0 = ([], 1) := by decide +kernel
 theorem x_K_20_1_20_37_01_keys : fkeysOk D.GE_fr.x_K_20_1_20_37_01 = true := by decide +kernel
