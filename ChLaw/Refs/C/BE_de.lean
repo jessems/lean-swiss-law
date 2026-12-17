@@ -588,7 +588,7 @@ theorem x_414_110_ok : refReport Index.ix D.BE_de.x_414_110 = ([], 0) := by deci
 theorem x_414_111_keys : fkeysOk D.BE_de.x_414_111 = true := by decide +kernel
 theorem x_414_111_ok : refReport Index.ix D.BE_de.x_414_111 = ([], 0) := by decide +kernel
 theorem x_414_311_keys : fkeysOk D.BE_de.x_414_311 = true := by decide +kernel
-theorem x_414_311_ok : refReport Index.ix D.BE_de.x_414_311 = ([(4, "Art. 4", "eli/cc/1996/546_546_546", "art_54_a")], 0) := by decide +kernel
+theorem x_414_311_ok : refReport Index.ix D.BE_de.x_414_311 = ([], 0) := by decide +kernel
 theorem x_414_522_keys : fkeysOk D.BE_de.x_414_522 = true := by decide +kernel
 theorem x_414_522_ok : refReport Index.ix D.BE_de.x_414_522 = ([], 0) := by decide +kernel
 theorem x_414_54_keys : fkeysOk D.BE_de.x_414_54 = true := by decide +kernel

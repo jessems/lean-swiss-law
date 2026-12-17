@@ -800,7 +800,7 @@ theorem x_VIII_20_A_2f_3_2f_2_ok : refReport Index.ix D.GL_de.x_VIII_20_A_2f_3_2
 theorem x_VIII_20_A_2f_3_2f_3_keys : fkeysOk D.GL_de.x_VIII_20_A_2f_3_2f_3 = true := by decide +kernel
 theorem x_VIII_20_A_2f_3_2f_3_ok : refReport Index.ix D.GL_de.x_VIII_20_A_2f_3_2f_3 = ([], 1) := by decide +kernel
 theorem x_VIII_20_A_2f_3_2f_6_keys : fkeysOk D.GL_de.x_VIII_20_A_2f_3_2f_6 = true := by decide +kernel
-theorem x_VIII_20_A_2f_3_2f_6_ok : refReport Index.ix D.GL_de.x_VIII_20_A_2f_3_2f_6 = ([(1, "Art. 1", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 3", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 4", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 5", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 10", "eli/cc/1990/1943_1943_1943", "")], 2) := by decide +kernel
+theorem x_VIII_20_A_2f_3_2f_6_ok : refReport Index.ix D.GL_de.x_VIII_20_A_2f_3_2f_6 = ([], 2) := by decide +kernel
 theorem x_VIII_20_A_2f_3_2f_7_keys : fkeysOk D.GL_de.x_VIII_20_A_2f_3_2f_7 = true := by decide +kernel
 theorem x_VIII_20_A_2f_3_2f_7_ok : refReport Index.ix D.GL_de.x_VIII_20_A_2f_3_2f_7 = ([(2, "[6]", "eli/cc/2002/243", "")], 0) := by decide +kernel
 theorem x_VIII_20_A_2f_3_2f_8_keys : fkeysOk D.GL_de.x_VIII_20_A_2f_3_2f_8 = true := by decide +kernel

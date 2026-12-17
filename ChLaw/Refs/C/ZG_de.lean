@@ -992,7 +992,7 @@ theorem x_821_16_ok : refReport Index.ix D.ZG_de.x_821_16 = ([], 0) := by decide
 theorem x_821_17_keys : fkeysOk D.ZG_de.x_821_17 = true := by decide +kernel
 theorem x_821_17_ok : refReport Index.ix D.ZG_de.x_821_17 = ([], 2) := by decide +kernel
 theorem x_821_18_keys : fkeysOk D.ZG_de.x_821_18 = true := by decide +kernel
-theorem x_821_18_ok : refReport Index.ix D.ZG_de.x_821_18 = ([(1, "Art. 1", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 3", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 4", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 5", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 10", "eli/cc/1990/1943_1943_1943", "")], 2) := by decide +kernel
+theorem x_821_18_ok : refReport Index.ix D.ZG_de.x_821_18 = ([], 2) := by decide +kernel
 theorem x_822_1_keys : fkeysOk D.ZG_de.x_822_1 = true := by decide +kernel
 theorem x_822_1_ok : refReport Index.ix D.ZG_de.x_822_1 = ([(1, "[1]", "eli/cc/2019/3694_cc", ""), (1, "[3]", "eli/cc/2019/3694_cc", ""), (1, "[4]", "eli/cc/2019/3694_cc", ""), (1, "[6]", "eli/cc/2019/3694_cc", ""), (1, "[8]", "eli/cc/2019/3694_cc", ""), (1, "[9]", "eli/cc/2019/3694_cc", "")], 0) := by decide +kernel
 theorem x_822_11_keys : fkeysOk D.ZG_de.x_822_11 = true := by decide +kernel

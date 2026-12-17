@@ -1402,7 +1402,7 @@ theorem x_951_16_ok : refReport Index.ix D.FR_de.x_951_16 = ([], 0) := by decide
 theorem x_952_1_keys : fkeysOk D.FR_de.x_952_1 = true := by decide +kernel
 theorem x_952_1_ok : refReport Index.ix D.FR_de.x_952_1 = ([(4, "", "eli/cc/1999/404", "art_31_ter")], 2) := by decide +kernel
 theorem x_952_11_keys : fkeysOk D.FR_de.x_952_11 = true := by decide +kernel
-theorem x_952_11_ok : refReport Index.ix D.FR_de.x_952_11 = ([], 2) := by decide +kernel
+theorem x_952_11_ok : refReport Index.ix D.FR_de.x_952_11 = ([], 0) := by decide +kernel
 theorem x_952_81_keys : fkeysOk D.FR_de.x_952_81 = true := by decide +kernel
 theorem x_952_81_ok : refReport Index.ix D.FR_de.x_952_81 = ([], 0) := by decide +kernel
 theorem x_954_1_keys : fkeysOk D.FR_de.x_954_1 = true := by decide +kernel

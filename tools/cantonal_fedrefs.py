@@ -29,7 +29,12 @@ abbreviation or an SR number belongs to several federal acts (renamed or reused)
 after it decides; without a date the one act in force is taken (column `shared` = 1); otherwise
 the reference is unresolved. An abbreviation that is also the abbreviation of an act of the citing
 canton, and an SR number that is also a number of the citing canton's own collection, are
-unresolved (never guessed). Versioned citations ("in der Fassung vom ...") are not read.
+unresolved (never guessed). An abbreviation means what the citing act says it means
+(`own_abbreviations`): it is unresolved when the act defines it for another act ("... vom
+26. November 2003 (LG)", "LG = Bundesgesetz über die Luftfahrt") or, in German, when it points to an
+act not in force that the act cites nowhere else while the act cites an act in force whose name the
+two letters also fit ("Art. 28 LG" next to "Art. 48 des Luftfahrtgesetzes": not the lottery law).
+Versioned citations ("in der Fassung vom ...") are not read.
 
 Status (kernel, ChLaw/Refs/Basic.lean `refStatus`): act not in force; act outside the corpus
 (treaty, no SR number, no XML); provision absent; provision a repealed stub; ok. Classes (never
@@ -213,6 +218,9 @@ def canton_abbrs():
     for p in sorted(st.glob("*.csv")) if st.is_dir() else []:
         with open(p, newline="") as f:
             for r in csv.DictReader(f):
+                if r.get("source") == "ti-index" and FEDERAL_WORD.search(r.get("title") or ""):
+                    continue  # the Ticino index lists decrees by full title: "DE concernente la legge federale ... (LPC)"
+                    #           names the federal act in the bracket, not a cantonal abbreviation
                 for g in TR._PAREN_RE.findall(r.get("title") or ""):
                     for piece in re.split(r"[;,]", g):
                         piece = piece.strip()
@@ -623,6 +631,94 @@ def act_refs(R, segs, abbrs, numbers, cnames=frozenset(), pdf=False):
                     cls = {"3": "act_repealed", "1": "act_no_longer_in_sr"}.get(fed.fstatus, "act_status_unknown")
                 rows.append(dict(base, target_sr=fed.sr, target_id=fed.id, target_eid=eid, target_title=fed.title, status=st,
                                  cls=cls, reason=why, module=fed.module if fed.in_corpus else None))
+    return own_abbreviations(R, segs, rows)
+
+
+LAW_WORD = re.compile(r"gesetz|verordnung|reglement|beschluss|konkordat|vereinbarung|\bloi\b|ordonnance|\bcode\b|règlement|"
+                      r"arrêté|concordat|convention|\blegge\b|ordinanza|codice|regolamento|decreto|concordato", re.I)
+TITLE_STOP = re.compile(r"(?:bundes)?(?:gesetz|gesetzes|verordnung|beschluss|beschlusses)|reglement|ordonnance|ordinanza|règlement|"
+                        r"regolamento|arrêtés?|decreto|fédérales?|federale|eidgenössisch\w*|schweiz\w*|suisse|svizzer\w*|bundesrat\w*|bundesbeschluss\w*|unter|"
+                        r"betreffend|concernant|concernente|relativ\w*|januar|februar|märz|april|juni|juli|august|september|oktober|"
+                        r"mars|juin|août|mai|"
+                        r"november|dezember|janvier|février|avril|juillet|octobre|décembre|gennaio|febbraio|marzo|aprile|maggio|"
+                        r"giugno|luglio|agosto|settembre|ottobre|dicembre|über|sowie|durch|leggi?|lois?|dans|pour|avec|entre|eine[mnrs]?|oder|sind|"
+                        r"nach|gegen|sulla|sulle|sugli|della|delle|degli|dello|alla|alle|nella|nelle|codice|code|traité|accordo|dalla")
+
+
+def title_words(fed):
+    """Distinctive words (4 letters or more; stems of up to 6 letters) of a federal act's title and short title."""
+    words = (re.sub(r"^bundes(?=\w{4})", "", w.lower()) for w in re.findall(r"[^\W\d_]{4,}", f"{fed.title} {fed.short or ''}")
+             if not TITLE_STOP.fullmatch(w.lower()))
+    return {w[:6] for w in words}  # "Bundesverfassung": "verfas" (every federal title has "Bundes...")
+
+
+def names_act(definition, fed):
+    """Does the text an act gives for an abbreviation name this federal act (a distinctive title word, or its date)?"""
+    d = definition.lower()
+    if any(w in d for w in title_words(fed)):
+        return True
+    return bool(fed.date and str(fed.date[2]) in d and re.search(rf"\b{fed.date[0]}\b", d))
+
+
+def short_names(fed):
+    """One-word names in the title's brackets ("Luftfahrtgesetz" in "(Luftfahrtgesetz, LFG)")."""
+    return [p.strip() for g in TR._PAREN_RE.findall(fed.title or "") for p in re.split(r"[;,]", g)
+            if re.fullmatch(r"[A-ZÄÖÜ][a-zäöüß]{6,}", p.strip())]
+
+
+def abbr_fits(abbr, name):
+    """German convention for two-letter abbreviations: the name's first letter and the initial of its head noun
+    ("LG": Luftfahrtgesetz, "AG": Arbeitsgesetz). Longer abbreviations are not guessed from a name."""
+    a, n = abbr.lower(), name.lower()
+    head = "g" if n.endswith(("gesetz", "gesetzbuch")) else "v" if n.endswith("verordnung") else None
+    return len(a) == 2 and head is not None and a == n[0] + head
+
+
+def own_abbreviations(R, segs, rows):
+    """An abbreviation means what the citing act says it means. Article-level references attached to a federal
+    act by an abbreviation become unresolved (never re-attached elsewhere) when
+      (1) the act defines the abbreviation itself ("... vom 26. November 2003 (LG)", "LG = Bundesgesetz über die
+          Luftfahrt") and no definition names the matched act, or
+      (2) (German) the matched act is not in force, the act cites it nowhere else, and it cites an act in force
+          whose name the abbreviation also fits ("Art. 48 des Luftfahrtgesetzes" ... "Art. 28 LG").
+    """
+    text = "\n".join(t for _, _, t in segs)
+    cited = collections.defaultdict(list)  # actid -> spans resolved to it
+    for r in rows:
+        if r["target_id"]:
+            cited[r["target_id"].replace("/", "_")].append(r["span"])
+    for r in rows:
+        if r["level"] != "article" or not r["target_id"] or r["cls"] == "unresolved":
+            continue
+        toks = r["span"].strip(" ,();.:").split()
+        ab = toks[-1].strip(" ,();.:") if toks else ""
+        if not ab or (ab,) not in R.names.abbr:
+            continue
+        fed = R.fed[r["target_id"].replace("/", "_")]
+        defs = []
+        # "(LG)" or "(Landwirtschaftsgesetz, LG)" after a title (a bracket with a number is a citation, not a definition)
+        for m in re.finditer(r"\((?:[^()\d]{0,60},\s*)?" + re.escape(ab) + r"\)", text):
+            pre = text[max(0, m.start() - 200):m.end()]
+            d = " ".join(pre[max(pre.rfind(";"), pre.rfind("\n\n")) + 1:].split())
+            if LAW_WORD.search(d[-160:]):
+                defs.append((d, d[-90:]))
+        for m in re.finditer(r"(?<![\w(])" + re.escape(ab) + r"\s*=\s*([^\n;]{8,160})", text):  # "LG = Bundesgesetz über ..."
+            d = " ".join(m.group(1).split())
+            if LAW_WORD.search(d[:60]):
+                defs.append((d, f"{ab} = {d[:80]}"))
+        named = [d for d, _ in defs if names_act(d, fed)]
+        if defs and not named:
+            r.update(cls="unresolved", status="", reason=f"the act defines {ab} itself: {defs[0][1]}")
+            continue
+        if R.lang != "de" or fed.in_force or named:
+            continue
+        if any(not s.strip(" ,();.:").endswith(ab) for s in cited[fed.actid]):
+            continue  # the act names the matched act also without the abbreviation
+        other = [(nm, a) for a in sorted(cited) if a != fed.actid and a in R.fed and R.fed[a].in_force
+                 for nm in short_names(R.fed[a]) if abbr_fits(ab, nm)]
+        if other:
+            nm, a = other[0]
+            r.update(cls="unresolved", status="", reason=f"{ab} also fits {nm} (SR {R.fed[a].sr}), which this act cites")
     return rows
 
 

@@ -11,7 +11,9 @@ act_status_unknown, article_repealed, article_absent, act_outside_corpus, recent
 target_repealed, target_not_found, target_not_in_force, recent_lt_1y). The kept-apart classes (footnotes, repeal or
 amendment clauses, citing act not in force) are never published as findings and are not sampled.
 Three blind seats (council/textrefs/prompt.md), batches of 25 items; the majority vote counts; a
-three-way split is settled in council/textrefs/adjudication.json (kept apart if absent). Precision =
+three-way split is settled in council/textrefs/adjudication.json (kept apart if absent). A sampled finding
+that the current results no longer report is `withdrawn` and not judged (the rest is still a random sample
+of the current class; `population` is the class now, `population_at_sample` when drawn). Precision =
 real / judged; Wilson 95 % interval; a class is published as findings only at >= 90 % and with at least 10
 members (the rule of the numbering check, tools/build_site_consistency.py).
 
@@ -135,18 +137,28 @@ def cmd_tally():
         for v in d["votes"]:
             votes[v["item"]][d["seat"]] = v["vote"]
     adj = json.loads((C / "adjudication.json").read_text()) if (C / "adjudication.json").exists() else {}
+    # A sampled finding the current results no longer report (a later rule change made it unresolved) is
+    # withdrawn: not judged. The rest is still a random sample of the current class, whose size is `population`.
+    current = collections.Counter()
+    for check in SAMPLED:
+        for r in rows(check):
+            current[(check, r["canton"], r["number"], r["lang"], r["span"], r["class"])] += 1  # not `where`: re-read texts relabel provisions
+    pool = collections.Counter((check, r["lang"], r["class"]) for check in SAMPLED for r in rows(check))
     out = collections.defaultdict(lambda: collections.Counter())
-    pop = {}
+    pop, pop0 = {}, {}
     items = []
     for s in sample:
         vs = votes.get(s["id"], {})
         c = collections.Counter(vs.values())
         top, n = c.most_common(1)[0] if c else (None, 0)
         verdict = top if n >= 2 else adj.get(str(s["id"]), "split")
+        it = s["item"]
+        if not current[(s["check"], it["canton"], it["act"], it["lang"], it["citation"], s["class"])]:
+            verdict = "withdrawn"
         key = (s["check"], s["lang"], s["class"])
         out[key][verdict] += 1
-        out[key]["judged"] += 1 if verdict != "split" else 0
-        pop[key] = s["population"]
+        out[key]["judged"] += 1 if verdict not in ("split", "withdrawn") else 0
+        pop[key], pop0[key] = pool[key], s["population"]
         items.append({"id": s["id"], "check": s["check"], "lang": s["lang"], "class": s["class"], "votes": vs, "verdict": verdict})
     res = []
     for key in sorted(out):
@@ -155,7 +167,8 @@ def cmd_tally():
         k = c["real"]
         lo, hi = wilson(k, n)
         prec = round(100 * k / n, 1) if n else None
-        res.append({"check": key[0], "lang": key[1], "class": key[2], "population": pop[key], "judged": n,
+        res.append({"check": key[0], "lang": key[1], "class": key[2], "population": pop[key], "population_at_sample": pop0[key],
+                    "judged": n, "withdrawn": c["withdrawn"],
                     "real": k, "artefact": c["artefact"], "legit": c["legit"], "cannot": c["cannot"], "split": c["split"],
                     "precision": prec, "wilson_low": lo, "wilson_high": hi,
                     # as for the numbering check: findings need >= 90 % and a class of at least 10

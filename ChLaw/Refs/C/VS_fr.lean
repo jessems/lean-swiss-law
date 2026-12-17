@@ -1332,7 +1332,7 @@ theorem x_941_2_ok : refReport Index.ix D.VS_fr.x_941_2 = ([], 2) := by decide +
 theorem x_941_200_keys : fkeysOk D.VS_fr.x_941_200 = true := by decide +kernel
 theorem x_941_200_ok : refReport Index.ix D.VS_fr.x_941_200 = ([], 0) := by decide +kernel
 theorem x_941_4_keys : fkeysOk D.VS_fr.x_941_4 = true := by decide +kernel
-theorem x_941_4_ok : refReport Index.ix D.VS_fr.x_941_4 = ([], 9) := by decide +kernel
+theorem x_941_4_ok : refReport Index.ix D.VS_fr.x_941_4 = ([], 8) := by decide +kernel
 theorem x_946_1_keys : fkeysOk D.VS_fr.x_946_1 = true := by decide +kernel
 theorem x_946_1_ok : refReport Index.ix D.VS_fr.x_946_1 = ([], 0) := by decide +kernel
 theorem x_946_2_keys : fkeysOk D.VS_fr.x_946_2 = true := by decide +kernel

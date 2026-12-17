@@ -444,7 +444,7 @@ theorem x_312_310_ok : refReport Index.ix D.SG_de.x_312_310 = ([(2, "[4]", "eli/
 theorem x_312_311_keys : fkeysOk D.SG_de.x_312_311 = true := by decide +kernel
 theorem x_312_311_ok : refReport Index.ix D.SG_de.x_312_311 = ([], 1) := by decide +kernel
 theorem x_312_32_keys : fkeysOk D.SG_de.x_312_32 = true := by decide +kernel
-theorem x_312_32_ok : refReport Index.ix D.SG_de.x_312_32 = ([(1, "Art. 1", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 3", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 4", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 5", "eli/cc/1990/1943_1943_1943", ""), (1, "Art. 10", "eli/cc/1990/1943_1943_1943", "")], 2) := by decide +kernel
+theorem x_312_32_ok : refReport Index.ix D.SG_de.x_312_32 = ([], 2) := by decide +kernel
 theorem x_312_71_keys : fkeysOk D.SG_de.x_312_71 = true := by decide +kernel
 theorem x_312_71_ok : refReport Index.ix D.SG_de.x_312_71 = ([], 0) := by decide +kernel
 theorem x_312_72_keys : fkeysOk D.SG_de.x_312_72 = true := by decide +kernel

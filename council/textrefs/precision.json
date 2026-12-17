@@ -9,12 +9,14 @@
    "lang": "de",
    "legit": 1,
    "population": 4,
+   "population_at_sample": 4,
    "precision": 50.0,
    "published_as": "unverified candidates",
    "real": 2,
    "split": 0,
    "wilson_high": 85.0,
-   "wilson_low": 15.0
+   "wilson_low": 15.0,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -25,12 +27,14 @@
    "lang": "de",
    "legit": 6,
    "population": 28,
+   "population_at_sample": 28,
    "precision": 76.0,
    "published_as": "unverified candidates",
    "real": 19,
    "split": 3,
    "wilson_high": 88.5,
-   "wilson_low": 56.6
+   "wilson_low": 56.6,
+   "withdrawn": 0
   },
   {
    "artefact": 2,
@@ -41,12 +45,14 @@
    "lang": "de",
    "legit": 16,
    "population": 99,
+   "population_at_sample": 99,
    "precision": 40.0,
    "published_as": "unverified candidates",
    "real": 12,
    "split": 0,
    "wilson_high": 57.7,
-   "wilson_low": 24.6
+   "wilson_low": 24.6,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -57,12 +63,14 @@
    "lang": "fr",
    "legit": 0,
    "population": 2,
+   "population_at_sample": 2,
    "precision": 100.0,
    "published_as": "unverified candidates",
    "real": 2,
    "split": 0,
    "wilson_high": 100.0,
-   "wilson_low": 34.2
+   "wilson_low": 34.2,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -73,12 +81,14 @@
    "lang": "fr",
    "legit": 5,
    "population": 6,
+   "population_at_sample": 6,
    "precision": 16.7,
    "published_as": "unverified candidates",
    "real": 1,
    "split": 0,
    "wilson_high": 56.4,
-   "wilson_low": 3.0
+   "wilson_low": 3.0,
+   "withdrawn": 0
   },
   {
    "artefact": 4,
@@ -89,12 +99,14 @@
    "lang": "fr",
    "legit": 5,
    "population": 29,
+   "population_at_sample": 29,
    "precision": 69.0,
    "published_as": "unverified candidates",
    "real": 20,
    "split": 0,
    "wilson_high": 82.7,
-   "wilson_low": 50.8
+   "wilson_low": 50.8,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -105,12 +117,14 @@
    "lang": "it",
    "legit": 1,
    "population": 3,
+   "population_at_sample": 3,
    "precision": 66.7,
    "published_as": "unverified candidates",
    "real": 2,
    "split": 0,
    "wilson_high": 93.9,
-   "wilson_low": 20.8
+   "wilson_low": 20.8,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -121,28 +135,32 @@
    "lang": "de",
    "legit": 0,
    "population": 127,
+   "population_at_sample": 127,
    "precision": 100.0,
    "published_as": "findings",
    "real": 30,
    "split": 0,
    "wilson_high": 100.0,
-   "wilson_low": 88.6
+   "wilson_low": 88.6,
+   "withdrawn": 0
   },
   {
-   "artefact": 7,
+   "artefact": 3,
    "cannot": 0,
    "check": "fedrefs",
    "class": "act_repealed",
-   "judged": 30,
+   "judged": 26,
    "lang": "de",
    "legit": 2,
-   "population": 374,
-   "precision": 70.0,
+   "population": 342,
+   "population_at_sample": 374,
+   "precision": 80.8,
    "published_as": "unverified candidates",
    "real": 21,
    "split": 0,
-   "wilson_high": 83.3,
-   "wilson_low": 52.1
+   "wilson_high": 91.5,
+   "wilson_low": 62.1,
+   "withdrawn": 4
   },
   {
    "artefact": 5,
@@ -153,12 +171,14 @@
    "lang": "de",
    "legit": 0,
    "population": 5,
+   "population_at_sample": 5,
    "precision": 0.0,
    "published_as": "unverified candidates",
    "real": 0,
    "split": 0,
    "wilson_high": 43.4,
-   "wilson_low": 0.0
+   "wilson_low": 0.0,
+   "withdrawn": 0
   },
   {
    "artefact": 7,
@@ -168,13 +188,15 @@
    "judged": 30,
    "lang": "de",
    "legit": 0,
-   "population": 150,
+   "population": 149,
+   "population_at_sample": 150,
    "precision": 76.7,
    "published_as": "unverified candidates",
    "real": 23,
    "split": 0,
    "wilson_high": 88.2,
-   "wilson_low": 59.1
+   "wilson_low": 59.1,
+   "withdrawn": 0
   },
   {
    "artefact": 3,
@@ -185,12 +207,14 @@
    "lang": "de",
    "legit": 1,
    "population": 332,
+   "population_at_sample": 332,
    "precision": 86.7,
    "published_as": "unverified candidates",
    "real": 26,
    "split": 0,
    "wilson_high": 94.7,
-   "wilson_low": 70.3
+   "wilson_low": 70.3,
+   "withdrawn": 0
   },
   {
    "artefact": 5,
@@ -201,12 +225,14 @@
    "lang": "de",
    "legit": 0,
    "population": 45,
+   "population_at_sample": 45,
    "precision": 83.3,
    "published_as": "unverified candidates",
    "real": 25,
    "split": 0,
    "wilson_high": 92.7,
-   "wilson_low": 66.4
+   "wilson_low": 66.4,
+   "withdrawn": 0
   },
   {
    "artefact": 3,
@@ -217,28 +243,32 @@
    "lang": "fr",
    "legit": 0,
    "population": 50,
+   "population_at_sample": 50,
    "precision": 90.0,
    "published_as": "findings",
    "real": 27,
    "split": 0,
    "wilson_high": 96.5,
-   "wilson_low": 74.4
+   "wilson_low": 74.4,
+   "withdrawn": 0
   },
   {
-   "artefact": 5,
+   "artefact": 4,
    "cannot": 0,
    "check": "fedrefs",
    "class": "act_repealed",
-   "judged": 29,
+   "judged": 28,
    "lang": "fr",
    "legit": 3,
-   "population": 212,
-   "precision": 72.4,
+   "population": 210,
+   "population_at_sample": 212,
+   "precision": 75.0,
    "published_as": "unverified candidates",
    "real": 21,
    "split": 1,
-   "wilson_high": 85.3,
-   "wilson_low": 54.3
+   "wilson_high": 87.3,
+   "wilson_low": 56.6,
+   "withdrawn": 1
   },
   {
    "artefact": 3,
@@ -249,12 +279,14 @@
    "lang": "fr",
    "legit": 1,
    "population": 64,
+   "population_at_sample": 64,
    "precision": 86.2,
    "published_as": "unverified candidates",
    "real": 25,
    "split": 1,
    "wilson_high": 94.5,
-   "wilson_low": 69.4
+   "wilson_low": 69.4,
+   "withdrawn": 0
   },
   {
    "artefact": 1,
@@ -265,12 +297,14 @@
    "lang": "fr",
    "legit": 0,
    "population": 47,
+   "population_at_sample": 47,
    "precision": 96.7,
    "published_as": "findings",
    "real": 29,
    "split": 0,
    "wilson_high": 99.4,
-   "wilson_low": 83.3
+   "wilson_low": 83.3,
+   "withdrawn": 0
   },
   {
    "artefact": 9,
@@ -281,12 +315,14 @@
    "lang": "fr",
    "legit": 0,
    "population": 27,
+   "population_at_sample": 27,
    "precision": 66.7,
    "published_as": "unverified candidates",
    "real": 18,
    "split": 0,
    "wilson_high": 81.4,
-   "wilson_low": 47.8
+   "wilson_low": 47.8,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -297,12 +333,14 @@
    "lang": "it",
    "legit": 0,
    "population": 3,
+   "population_at_sample": 3,
    "precision": 100.0,
    "published_as": "unverified candidates",
    "real": 3,
    "split": 0,
    "wilson_high": 100.0,
-   "wilson_low": 43.8
+   "wilson_low": 43.8,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -313,12 +351,14 @@
    "lang": "it",
    "legit": 0,
    "population": 11,
+   "population_at_sample": 11,
    "precision": 100.0,
    "published_as": "findings",
    "real": 11,
    "split": 0,
    "wilson_high": 100.0,
-   "wilson_low": 74.1
+   "wilson_low": 74.1,
+   "withdrawn": 0
   },
   {
    "artefact": 3,
@@ -329,12 +369,14 @@
    "lang": "it",
    "legit": 1,
    "population": 10,
+   "population_at_sample": 10,
    "precision": 60.0,
    "published_as": "unverified candidates",
    "real": 6,
    "split": 0,
    "wilson_high": 83.2,
-   "wilson_low": 31.3
+   "wilson_low": 31.3,
+   "withdrawn": 0
   },
   {
    "artefact": 1,
@@ -345,12 +387,14 @@
    "lang": "it",
    "legit": 0,
    "population": 19,
+   "population_at_sample": 19,
    "precision": 94.7,
    "published_as": "findings",
    "real": 18,
    "split": 0,
    "wilson_high": 99.1,
-   "wilson_low": 75.4
+   "wilson_low": 75.4,
+   "withdrawn": 0
   },
   {
    "artefact": 0,
@@ -361,12 +405,14 @@
    "lang": "it",
    "legit": 0,
    "population": 2,
+   "population_at_sample": 2,
    "precision": 100.0,
    "published_as": "unverified candidates",
    "real": 2,
    "split": 0,
    "wilson_high": 100.0,
-   "wilson_low": 34.2
+   "wilson_low": 34.2,
+   "withdrawn": 0
   }
  ],
  "items": [
@@ -507,7 +553,7 @@
    "class": "act_repealed",
    "id": 12,
    "lang": "de",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
@@ -519,7 +565,7 @@
    "class": "act_repealed",
    "id": 13,
    "lang": "de",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
@@ -615,7 +661,7 @@
    "class": "act_repealed",
    "id": 21,
    "lang": "de",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
@@ -711,7 +757,7 @@
    "class": "act_repealed",
    "id": 29,
    "lang": "de",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
@@ -2235,7 +2281,7 @@
    "class": "act_repealed",
    "id": 156,
    "lang": "fr",
-   "verdict": "artefact",
+   "verdict": "withdrawn",
    "votes": {
     "carbon": "artefact",
     "grok": "artefact",
