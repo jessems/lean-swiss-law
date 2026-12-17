@@ -16,7 +16,7 @@
    "articles": 6211,
    "label_gap": 3,
    "paragraph_gap": 1,
-   "skipped_no_structured_text": 7
+   "skipped_not_fetched": 7
   },
   "AR/de": {
    "acts": 266,
@@ -76,9 +76,7 @@
    "article_order": 3,
    "articles": 21817,
    "label_gap": 31,
-   "paragraph_gap": 81,
-   "skipped_no_articles": 29,
-   "skipped_not_fetched": 5
+   "paragraph_gap": 81
   },
   "GL/de": {
    "acts": 470,
@@ -101,6 +99,17 @@
    "articles": 8785,
    "label_gap": 2,
    "pdf_derived_skipped": 50
+  },
+  "JU/fr": {
+   "acts": 829,
+   "acts_with_findings": 27,
+   "article_gap": 12,
+   "article_order": 1,
+   "articles": 15933,
+   "label_gap": 2,
+   "label_order": 2,
+   "paragraph_gap": 17,
+   "skipped_no_articles": 7
   },
   "LU/de": {
    "acts": 583,
@@ -128,7 +137,7 @@
    "articles": 10221,
    "label_gap": 6,
    "paragraph_gap": 1,
-   "skipped_no_structured_text": 2
+   "skipped_not_fetched": 2
   },
   "OW/de": {
    "acts": 390,
@@ -137,7 +146,7 @@
    "articles": 7098,
    "label_gap": 11,
    "paragraph_gap": 2,
-   "skipped_no_structured_text": 121
+   "skipped_not_fetched": 121
   },
   "SG/de": {
    "acts": 719,
@@ -164,6 +173,16 @@
    "articles": 9858,
    "label_gap": 5,
    "pdf_derived_skipped": 138
+  },
+  "SZ/de": {
+   "acts": 363,
+   "acts_with_findings": 25,
+   "article_gap": 7,
+   "articles": 9090,
+   "label_gap": 2,
+   "label_order": 4,
+   "paragraph_gap": 17,
+   "skipped_no_articles": 67
   },
   "TG/de": {
    "acts": 456,
@@ -200,9 +219,7 @@
    "article_order": 2,
    "articles": 25468,
    "label_order": 1,
-   "paragraph_gap": 1,
-   "skipped_no_articles": 3,
-   "skipped_not_fetched_or_not_in_force": 4
+   "paragraph_gap": 1
   },
   "VS/de": {
    "acts": 680,
@@ -229,13 +246,20 @@
    "label_gap": 4,
    "paragraph_gap": 3,
    "pdf_derived_skipped": 60
+  },
+  "ZH/de": {
+   "acts": 831,
+   "acts_with_findings": 41,
+   "article_gap": 24,
+   "article_order": 18,
+   "articles": 21967,
+   "label_gap": 4,
+   "label_order": 1,
+   "paragraph_gap": 15,
+   "skipped_no_articles": 105
   }
  },
- "not_checkable": {
-  "JU": "official consolidated text is published as PDF only",
-  "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
-  "ZH": "official consolidated text is published as PDF only"
- },
+ "not_checkable": {},
  "sources": {
   "AG/de": "arfa",
   "AI/de": "lexwork",
@@ -250,6 +274,7 @@
   "GL/de": "arfa",
   "GR/de": "arfa",
   "GR/it": "arfa",
+  "JU/fr": "pdf-layout",
   "LU/de": "arfa",
   "NE/fr": "ne-html",
   "NW/de": "lexwork",
@@ -257,14 +282,16 @@
   "SG/de": "arfa",
   "SH/de": "lexwork",
   "SO/de": "arfa",
+  "SZ/de": "lexfind-pdf",
   "TG/de": "arfa",
   "TI/it": "ti-html",
   "UR/de": "lexwork",
   "VD/fr": "vd-akn",
   "VS/de": "arfa",
   "VS/fr": "arfa",
-  "ZG/de": "arfa"
+  "ZG/de": "arfa",
+  "ZH/de": "pdf-layout"
  },
- "theorems": 16884,
- "total_findings": 610
+ "theorems": 18907,
+ "total_findings": 736
 }

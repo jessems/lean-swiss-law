@@ -13,6 +13,7 @@ other, so a number on the page is always the one in the result files:
   cantonal  results/cantons/{consistency,dates,canrefs,fedrefs}/summary.json, results/cantons/textchecks.json,
             results/cantons/textonly/*.csv, results/cantons/status/summary.json,
             results/cantons/ti_history/summary.json, results/counts_cantons.json,
+            results/cantons/pdf_layout/calibration.json, results/cantons/lexfind/agreement.json,
             site/data/atlas/index.json, site/data/coverage.json, site/data/cantons/summary.json
 """
 
@@ -127,6 +128,8 @@ def cantonal():
     textonly = rows(CT / "textonly/acts.csv")
     zh = rows(CT / "textonly/zh_pdf.csv")
     missing = rows(CT / "textonly/missing_official.csv")
+    calib = load(CT / "pdf_layout/calibration.json")
+    lexfind_agree = load(CT / "lexfind/agreement.json")
 
     # 1. ingest: where the text of each canton and language comes from
     text_source = cons["sources"]
@@ -227,7 +230,12 @@ def cantonal():
             "zh_pdfs": sum(r["status"] == "ok" for r in zh),
             "zh_pdf_bytes": sum(int(r["bytes"] or 0) for r in zh if r["status"] == "ok"),
             "official_missing": sum(r["status"] == "ok" for r in missing),
-            "not_read": {"SZ": status["not_readable"]["SZ"]},
+            "not_read": status["not_readable"],
+            # structure read from the layout of PDFs (tools/pdf_layout.py), calibrated on acts that
+            # also have an official structured text
+            "layout": {key: cons["cantons"][key]["acts"] for key, src in sorted(text_source.items())
+                       if src in ("pdf-layout", "lexfind-pdf")},
+            "layout_calibration": {k: calib["total"][k] for k in ("acts", "findings_equal")},
         },
         "status": {
             "cantons": len(st) + len(status["page_cantons"]),
@@ -240,6 +248,10 @@ def cantonal():
             "ti": {k: ti[k] for k in ("copies", "first_copy", "last_copy", "left_the_collection")} | {
                 "old_states": len(ti["per_old_state"]), "old_numbers": ti["old_numbering"]["aliases"]},
             "none": sorted(status["not_readable"]),
+            "lexfind": sorted(c for c, v in st.items() if v.get("source") == "lexfind"),
+            "pages": sorted(c for c, v in st.items() if v.get("source") in ("zh-page", "ju-page")),
+            "lexfind_agreement": {"acts": lexfind_agree["total"]["agree"] + lexfind_agree["total"]["disagree"],
+                                  "agree": lexfind_agree["total"]["agree"]},
         },
         "checks": {
             "numbering": {"versions": cons["theorems"], "theorems": cons["theorems"],

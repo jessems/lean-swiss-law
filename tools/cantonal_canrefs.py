@@ -13,8 +13,8 @@ that left it since 2013 (status 1, class target_not_in_force, the window's end a
 `recent_lt_1y` when it is less than a year before the snapshot), and the old numbers of before 2019 that continue
 under one current number (with that act's status). A number never listed since 2013 is target_not_found (it may
 also be an act that left the collection before 2013). Geneva and Vaud also give the status of acts in force only
-but are not checked yet, Neuchâtel's portal publishes no status index, and Zurich, Jura and Schwyz are not read at
-all: these are listed as not checkable.
+but are not checked yet, Neuchâtel's portal publishes no status index, Zurich's and Jura's official pages cover the
+current collection only, and Schwyz is not crawled (its status comes from LexFind): these are listed as not checkable.
 
 What is a reference (decided here, not by the kernel):
   number     the canton's systematic collection and a number: "BSG 661.11", "SG 371.100",
@@ -67,10 +67,10 @@ IN_FORCE_ONLY = {"TI"}  # the official index lists acts in force only; the acts 
 NOT_CHECKABLE = {
     "GE": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
     "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
-    "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
-    "ZH": "official consolidated text is published as PDF only",
-    "JU": "official consolidated text is published as PDF only",
-    "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}
+    "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status (LexFind's is used for the status of citing acts, not yet as the index of targets)",
+    "ZH": "the official pages give the status of the acts in the current collection only (no list of repealed acts with dates was read)",
+    "JU": "the official pages give the status of the acts in the current collection only (no list of repealed acts with dates was read)",
+    "SZ": "the canton's website asks AI crawlers not to fetch it; LexFind's index is used for the status of citing acts, not yet as the index of targets"}
 NUM = r"(\d{1,4}(?:\.\d+)*(?:[a-z])?|[IVX]+ [A-Z](?:/\d+)+)"
 LAW = {"de": r"(?:\w*[Gg]esetz(?:es|buch(?:es)?)?|\w*[Vv]erordnung|\w*[Dd]ekret(?:s|es)?|\w*[Rr]eglement(?:s|es)?|\w*[Bb]eschluss(?:es)?|"
              r"\w*[Vv]erfassung|\w*[Oo]rdnung|\w*[Vv]ereinbarung|\w*[Kk]onkordat(?:s|es)?)",

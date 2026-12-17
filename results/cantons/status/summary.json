@@ -85,6 +85,15 @@
    "official_in_force": 419,
    "official_not_on_portal": 78
   },
+  "JU": {
+   "acts": 855,
+   "compared": 836,
+   "disagree_rendering_repealed_official_in_force": 7,
+   "in_rendering": 853,
+   "official_in_force": 838,
+   "official_unknown": 17,
+   "source": "ju-page"
+  },
   "LU": {
    "acts": 1019,
    "compared": 807,
@@ -93,6 +102,16 @@
    "official_abrogated": 177,
    "official_in_force": 630,
    "official_not_on_portal": 212
+  },
+  "NE": {
+   "abrogated_without_date": 263,
+   "acts": 1656,
+   "compared": 1605,
+   "disagree_rendering_repealed_official_in_force": 13,
+   "in_rendering": 1605,
+   "official_abrogated": 833,
+   "official_in_force": 823,
+   "source": "lexfind"
   },
   "NW": {
    "acts": 730,
@@ -139,6 +158,16 @@
    "official_in_force": 540,
    "official_not_on_portal": 29
   },
+  "SZ": {
+   "abrogated_without_date": 6,
+   "acts": 582,
+   "compared": 582,
+   "disagree_rendering_repealed_official_in_force": 4,
+   "in_rendering": 582,
+   "official_abrogated": 152,
+   "official_in_force": 430,
+   "source": "lexfind"
+  },
   "TG": {
    "acts": 609,
    "compared": 520,
@@ -183,14 +212,19 @@
    "official_abrogated": 142,
    "official_in_force": 690,
    "official_not_on_portal": 83
+  },
+  "ZH": {
+   "acts": 944,
+   "compared": 922,
+   "disagree_rendering_in_force_official_repealed": 7,
+   "disagree_rendering_repealed_official_in_force": 15,
+   "in_rendering": 922,
+   "official_abrogated": 8,
+   "official_in_force": 936,
+   "source": "zh-page"
   }
  },
- "not_readable": {
-  "JU": "official consolidated text is published as PDF only",
-  "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
-  "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
-  "ZH": "official consolidated text is published as PDF only"
- },
+ "not_readable": {},
  "page_cantons": {
   "GE": {
    "acts": 831,

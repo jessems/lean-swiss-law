@@ -40,7 +40,10 @@ def load():
            "tc": j("results/cantons/textchecks.json"),
            "textonly": j("results/cantons/textonly/dates_summary.json"),
            "tofed": j("results/cantons/textonly/fedrefs_summary.json"),
-           "neportal": {k: v for k, v in j("results/cantons/consistency/ne_portal.json").items() if not k.endswith("items")}}
+           "neportal": {k: v for k, v in j("results/cantons/consistency/ne_portal.json").items() if not k.endswith("items")},
+           "layout": j("results/cantons/pdf_layout/calibration.json").get("total", {}),
+           "lexfind": (lambda t: {"agree": f"{t.get('agree', 0):,}", "acts": f"{t.get('agree', 0) + t.get('disagree', 0):,}"})(
+               j("results/cantons/lexfind/agreement.json").get("total", {}))}
     snap = (ROOT / "SNAPSHOT_CANTONS").read_text().splitlines()
     src["snapshot"] = {"primary_commit": re.search(r"benjamin-arfa/swiss-law main ([0-9a-f]{40})", "\n".join(snap)).group(1),
                        "primary_date": re.search(r"\(commit (\d{4}-\d\d-\d\d)", "\n".join(snap)).group(1),
@@ -240,6 +243,8 @@ def consistency_sources(src):
     label = {"arfa": "benjamin-arfa/swiss-law rendering (portal-checked sample)", "lexwork": "official portal (LexWork)",
              "ti-html": "official portal (Raccolta delle leggi)", "ge-html": "official portal (silgeneve.ch)",
              "vd-akn": "official portal (BLV)", "ne-html": "official portal (rsn.ne.ch)",
+             "pdf-layout": "official portal's PDF (structure read from the layout)",
+             "lexfind-pdf": "LexFind's copy of the official PDF (structure read from the layout)",
              "mixed": "mixed"}
     rows = ["| Canton | Read from | Acts checked | Acts with an article-numbering gap |", "|---|---|---:|---:|"]
     for ct, v in sorted(site["cantons"].items()):

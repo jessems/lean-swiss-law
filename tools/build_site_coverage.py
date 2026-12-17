@@ -314,16 +314,23 @@ def add_catalogues(collections):
         entries = catalogues[meta["canton"]]
         assert meta["number"] not in entries
         entries[meta["number"]] = meta
-    assert catalogues.keys() == {c for c, items in collections.items() if items["scope"] != "index"} | {"TI"}
+    assert catalogues.keys() >= {c for c, items in collections.items() if items["scope"] != "index"} | {"TI"}
     for code, items in collections.items():
         if items["scope"] == "index":
-            if code in catalogues:
-                listed = {row[0]: row for row in items["rows"]}
+            listed = {row[0]: row for row in items["rows"]}
+            if code == "TI":
                 assert catalogues[code].keys() == {n for n, row in listed.items() if row[4] == "in_force"}
                 for number, meta in catalogues[code].items():
                     act = listed[number]
                     assert act[6] == meta["page"] and act[1] == {"original": meta["title"]}
                     act[1] = {meta["language"]: meta["title"]}
+            elif code in catalogues:
+                # Zurich, Jura, Neuchâtel, Schwyz: the status index (official pages, LexFind) came
+                # later than the catalogue; the catalogue only names the title's language
+                for number, meta in catalogues[code].items():
+                    act = listed.get(number)
+                    if act is not None and act[1] in ("", {"original": meta["title"]}):
+                        act[1] = {meta["language"]: meta["title"]}
             continue
         by_number = {row[0]: row for row in items["rows"]}
         for number, meta in catalogues[code].items():

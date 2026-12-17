@@ -4,6 +4,7 @@
     python3 -I tools/cantonal_status.py fetch [--canton be ...] [--limit N]   download (cached, polite)
     python3 -I tools/cantonal_status.py table                                  -> results/cantons/status/
     python3 -I tools/cantonal_status.py ti                                     Ticino's table alone (merged)
+    python3 -I tools/cantonal_status.py merge                                  ZH, JU, NE, SZ tables (merged)
 
 Why: benjamin-arfa/swiss-law marks repealed acts with `is_active: false` for some acts only, rarely
 with a date, and an act without the flag is treated as in force. The text checks (dates, federal
@@ -27,6 +28,14 @@ Sources, one per publication system:
   ti-index Ticino's official index of acts in force (RLeggi "elenco atti") and the acts that left it
            since 2013, from its archived copies (tools/ti_history.py, results/cantons/ti_history/):
            "abrogated" without a date, the note gives the window in which the act left the index.
+  zh-page / ju-page  the official page of each act in Zurich's and Jura's catalogue (tools/act_pages.py):
+           "Aufhebungsdatum" on zh.ch, the version selector on rsju.jura.ch.
+  lexfind  LexFind (lexfind.ch, the cantons' joint index of their collections; tools/lexfind.py), for
+           Neuchâtel (whose portal has no index with status) and Schwyz (whose site asks crawlers to
+           stay away). LexFind agrees with the official registers on 99.6% of the acts of the
+           cantons where both are read (results/cantons/lexfind/agreement.json).
+  The tables of these three are written by their tools; `merge` adds the rendering's flag to them and
+  their counts to summary.json (`table` does too).
 Requests: GET only, generic User-Agent, robots.txt of each host read first and obeyed, at most 1
 request per second per host (hosts in parallel), every request logged in
 .cache/official/reqlog.txt, every response cached under .cache/official/raw/<ct>/<lang>/ (the
@@ -72,10 +81,9 @@ LEXWORK = {"be": ("https://www.belex.sites.be.ch", "de"), "fr": ("https://bdlf.f
            "ai": ("https://ai.clex.ch", "de")}
 PAGE_CANTONS = {"GE": "ge-html", "VD": "vd-akn"}
 TI_HISTORY = ROOT / "results" / "cantons" / "ti_history"
-NOT_READABLE = {"NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
-                "ZH": "official consolidated text is published as PDF only",
-                "JU": "official consolidated text is published as PDF only",
-                "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}
+# tables written by other tools (tools/act_pages.py, tools/lexfind.py): canton -> (source, language)
+EXTERNAL = {"ZH": ("zh-page", "de"), "JU": ("ju-page", "fr"), "NE": ("lexfind", "fr"), "SZ": ("lexfind", "de")}
+NOT_READABLE = {}
 _log = threading.Lock()
 
 
@@ -324,8 +332,56 @@ def cmd_table(args):
             w.writerows(sorted(rows))
         summ["page_cantons"][CT] = dict(sorted(c.items()))
     write_ti(summ)
+    merge_external(summ)
     (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     print(json.dumps(summ, indent=1))
+
+
+def merge_external(summ):
+    """Add the rendering's flag to the tables of EXTERNAL and their counts to `summ`."""
+    head = ["number", "official_status", "abrogation_date", "source", "page", "rendering_flag",
+            "rendering_repealed_date", "title", "note"]
+    for CT, (source, lang) in sorted(EXTERNAL.items()):
+        p = OUT / f"{CT}.csv"
+        if not p.exists():
+            continue
+        flags = rendering_acts(CT.lower(), lang)
+        with open(p, newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        assert rows and all(r["source"] == source for r in rows), (CT, source)
+        c = Counter()
+        for r in rows:
+            nr, st = r["number"], r["official_status"]
+            flag, rdate = flags.get(nr, ("", ""))
+            rend = ("repealed" if flag.lower() == "false" else "in_force") if nr in flags else "not_in_rendering"
+            r["rendering_flag"], r["rendering_repealed_date"] = rend, rdate
+            c["acts"] += 1
+            c[f"official_{st}"] += 1
+            if nr in flags:
+                c["in_rendering"] += 1
+            if st in ("in_force", "abrogated") and rend != "not_in_rendering":
+                off = "repealed" if st == "abrogated" else "in_force"
+                c["compared"] += 1
+                if off != rend:
+                    c[f"disagree_rendering_{rend}_official_{off}"] += 1
+            if st == "abrogated" and not r["abrogation_date"]:
+                c["abrogated_without_date"] += 1
+        c["source"] = source
+        with open(p, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, head, lineterminator="\n")
+            w.writeheader()
+            w.writerows(sorted(rows, key=lambda r: r["number"]))
+        summ["cantons"][CT] = dict(sorted(c.items()))
+    summ["cantons"] = dict(sorted(summ["cantons"].items()))
+    summ["not_readable"] = {k: v for k, v in summ.get("not_readable", {}).items() if k not in summ["cantons"]}
+
+
+def cmd_merge(args):
+    """Redo the EXTERNAL cantons' entries alone and merge them into summary.json."""
+    summ = json.loads((OUT / "summary.json").read_text())
+    merge_external(summ)
+    (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    print(json.dumps({k: summ["cantons"][k] for k in EXTERNAL if k in summ["cantons"]}, indent=1))
 
 
 def ti_rows():
@@ -403,8 +459,9 @@ def main():
     f.add_argument("--limit", type=int)
     sub.add_parser("table")
     sub.add_parser("ti")
+    sub.add_parser("merge")
     args = ap.parse_args()
-    {"fetch": cmd_fetch, "table": cmd_table, "ti": cmd_ti}[args.cmd](args)
+    {"fetch": cmd_fetch, "table": cmd_table, "ti": cmd_ti, "merge": cmd_merge}[args.cmd](args)
 
 
 if __name__ == "__main__":

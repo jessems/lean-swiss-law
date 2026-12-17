@@ -231,11 +231,44 @@ python3 -I tools/official_reader.py fetch --canton ur ow nw sh ai ti ge vd
 python3 -I tools/official_reader.py read --canton ur ow nw sh ai ti ge vd ne
 python3 -I tools/consistency_build.py            # rerun to include them
 
+### Zurich, Jura, Schwyz from PDF layout; status of Zurich, Jura, Neuchâtel, Schwyz
+
+Zurich and Jura publish their consolidated texts as PDF only; Schwyz's website asks AI crawlers not
+to fetch it. The structure of a PDF is read from its layout (`tools/pdf_layout.py`: type size, bold
+type and position of each run from `mutool draw -F stext`; superscript paragraph numbers, article
+headings at the column's edge, list items, footnote calls told apart by their position; quoted
+amendments and annexes left out). It is calibrated on acts that also have an official structured
+text: LexFind's PDF of a sample of 40 acts per canton against the official sequences
+(`results/cantons/pdf_layout/calibration.json`).
+
+```sh
+# Zurich and Jura: each act's official page (status) and PDF, GET only, max 1 req/s per host
+python3 -I tools/act_pages.py fetch ZH JU
+python3 -I tools/act_pages.py table ZH JU          # results/cantons/status/{ZH,JU}.csv, results/cantons/pdf/
+# LexFind (lexfind.ch, the joint index of the cantonal collections; robots.txt allows everything)
+python3 -I tools/lexfind.py index                  # results/cantons/lexfind/<CT>.csv, all 26 cantons
+python3 -I tools/lexfind.py pdf SZ --active        # Schwyz's PDFs from LexFind (no request to sz.ch)
+python3 -I tools/lexfind.py versions SZ --inactive && python3 -I tools/lexfind.py versions NE --inactive
+python3 -I tools/lexfind.py status NE SZ           # results/cantons/status/{NE,SZ}.csv
+python3 -I tools/lexfind.py agreement              # LexFind vs the official indexes, per canton
+python3 -I tools/cantonal_status.py merge          # rendering flags and summary.json for ZH, JU, NE, SZ
+# structure from the PDFs -> .cache/official/sequences/{ZH_de,JU_fr,SZ_de}.json
+python3 -I tools/pdf_layout.py read ZH && python3 -I tools/pdf_layout.py read JU && python3 -I tools/pdf_layout.py read SZ
+python3 -I tools/pdf_layout.py calibrate --sample <canton -> numbers json>   # needs `lexfind.py pdf <CT> --number ...`
+python3 -I tools/consistency_build.py
+python3 -I tools/textonly_acts.py
+python3 -I tools/cantonal_dates.py only ZH_de JU_fr SZ_de && python3 -I tools/cantonal_dates.py textonly
+python3 -I tools/cantonal_fedrefs.py only ZH_de JU_fr SZ_de && python3 -I tools/cantonal_fedrefs.py textonly
+```
+
+Schwyz's findings are facts about LexFind's copy of its PDFs until confirmed in the official text.
+Neuchâtel's and Schwyz's status comes from LexFind, not from the canton.
+
 ### Text-only layer: dates in acts published as PDF (all cantons)
 
-The numbering check reads structured renderings only, so acts whose benjamin-arfa/swiss-law file is
-text extracted from a PDF were not checked at all: Jura, Schwyz, most of Zurich, and the PDF-only acts
-of the other cantons. The date check reads words, not numbering sequences, and runs on that text
+Acts whose benjamin-arfa/swiss-law file is text extracted from a PDF and that no structured or
+PDF-layout reader covers (the PDF-only acts of the other cantons, Zurich and Schwyz acts without
+article headings) are not in the numbering check. The date check reads words, not numbering sequences, and runs on that text
 (`pdf_segments` in `tools/cantonal_text.py` removes page furniture, side headings and footnote calls,
 and joins words hyphenated across lines). Numbering and the two reference checks do not run on it.
 

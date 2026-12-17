@@ -1,15 +1,15 @@
 {
  "age_days": {
-  "1_5y": 57,
-  "5_10y": 45,
-  "ge_10y": 191,
-  "lt_1y": 11,
-  "median": 5732,
-  "n": 304,
-  "p10": 1074,
-  "p25": 2169,
-  "p75": 10085,
-  "p90": 15318
+  "1_5y": 4,
+  "5_10y": 10,
+  "ge_10y": 54,
+  "lt_1y": 1,
+  "median": 8013,
+  "n": 69,
+  "p10": 2169,
+  "p25": 4361,
+  "p75": 11393,
+  "p90": 12457
  },
  "cantons": {
   "AG/de": {
@@ -106,12 +106,11 @@
    "refs_article": 105
   },
   "JU/fr": {
-   "acts": 855,
-   "class_citing_status_unknown": 205,
-   "class_ok": 2005,
-   "class_unresolved": 1095,
-   "refs_act": 1435,
-   "refs_article": 1870
+   "acts": 26,
+   "class_ok": 44,
+   "class_unresolved": 35,
+   "refs_act": 27,
+   "refs_article": 52
   },
   "LU/de": {
    "acts": 38,
@@ -169,12 +168,13 @@
    "refs_article": 107
   },
   "SZ/de": {
-   "acts": 426,
-   "class_citing_status_unknown": 96,
-   "class_ok": 2191,
-   "class_unresolved": 272,
-   "refs_act": 676,
-   "refs_article": 1883
+   "acts": 67,
+   "class_act_repealed": 6,
+   "class_article_repealed": 1,
+   "class_ok": 48,
+   "class_unresolved": 3,
+   "refs_act": 5,
+   "refs_article": 53
   },
   "TG/de": {
    "acts": 1
@@ -210,30 +210,32 @@
    "refs_article": 41
   },
   "ZH/de": {
-   "acts": 943,
-   "class_citing_status_unknown": 73,
-   "class_ok": 1812,
-   "class_unresolved": 446,
-   "refs_act": 1053,
-   "refs_article": 1278
+   "acts": 113,
+   "class_citing_not_in_force": 1,
+   "class_note_act_repealed": 1,
+   "class_ok": 43,
+   "class_unresolved": 11,
+   "refs_act": 32,
+   "refs_article": 24
   }
  },
  "snapshot": "2026-12-10",
  "total": {
-  "acts": 3146,
+  "acts": 1128,
   "class_act_no_longer_in_sr": 1,
   "class_act_outside_corpus": 19,
-  "class_act_repealed": 35,
+  "class_act_repealed": 41,
   "class_article_absent": 3,
-  "class_article_repealed": 6,
-  "class_citing_not_in_force": 3,
-  "class_citing_status_unknown": 379,
+  "class_article_repealed": 7,
+  "class_citing_not_in_force": 4,
+  "class_citing_status_unknown": 5,
   "class_in_preamble": 10,
   "class_in_repeal_amend_or_transition_clause": 13,
   "class_note_act_outside_corpus": 10,
-  "class_ok": 7519,
-  "class_unresolved": 2466,
-  "refs_act": 4108,
-  "refs_article": 6356
+  "class_note_act_repealed": 1,
+  "class_ok": 1646,
+  "class_unresolved": 702,
+  "refs_act": 1008,
+  "refs_article": 1454
  }
 }

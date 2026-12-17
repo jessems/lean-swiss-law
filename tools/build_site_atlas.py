@@ -25,6 +25,7 @@ CT = ROOT / "results/cantons"
 OUT = SITE / "atlas"
 
 
+STATUS_SOURCE = {"TI": "ti-index", "ZH": "zh-page", "JU": "ju-page", "NE": "lexfind", "SZ": "lexfind"}
 NE_PAGE = "https://rsn.ne.ch/DATA/program/books/rsne/htm/"  # the official page read by tools/official_reader.py
 
 
@@ -154,14 +155,16 @@ def build():
         assert len(parsed) == c["acts_checked"]
         assert sum(map(len, parsed.values())) == t[code]["dates"]["acts"]
         # Ticino: the official index of acts in force with its archived states (cantonal_status.py ti)
+        # Zurich and Jura: each act's official page (act_pages.py); Neuchâtel and Schwyz: LexFind
         direct = c["source"] in ("ge-html", "vd-akn")
-        scope = "subset" if direct else "nostatus" if c["source"] == "ne-html" else "index"
+        has_table = (CT / f"status/{code}.csv").exists()
+        scope = "subset" if direct else "index" if has_table else "nostatus"
         status = {}
         if scope != "nostatus":
             status = {r["number"]: r for r in rows(f"status/{code}.csv")}
             assert parsed.keys() <= status.keys()
             if scope == "index":
-                assert all(r["source"] == ("ti-index" if code == "TI" else "lexwork") for r in status.values())
+                assert all(r["source"] == STATUS_SOURCE.get(code, "lexwork") for r in status.values())
         live = {n for n, r in status.items() if r["official_status"] == "in_force"}
         matched = len(live & parsed.keys())
         if scope == "subset":
@@ -198,7 +201,7 @@ def build():
             if r.get("page"):
                 assert r["page"].startswith("https://")
                 item["url"] = r["page"]
-            if scope == "nostatus":
+            if c["source"] == "ne-html":  # the official page the text was read from
                 item["url"] = NE_PAGE + urllib.parse.quote(n) + ".htm"
             if r.get("title"):
                 item["title"] = r["title"]

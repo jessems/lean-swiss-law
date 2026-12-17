@@ -89,14 +89,17 @@ test("coverage denominators require independent indexes and count only matched l
     for (const n of Object.values(targets)) assert.ok(ns.has(n));
     for (const r of acts.filter((a) => a.date)) assert.ok(r.excerpt.includes(r.date[0]));
   }
-  // Neuchâtel is read from its official portal (gaps are official, federal references run) but publishes
-  // no status index: no denominator.
-  assert.equal(cantons.NE.scope, "nostatus");
+  // Neuchâtel is read from its official portal (gaps are official); its portal publishes no status index,
+  // so its status and denominator come from LexFind. Schwyz is read from LexFind's copies of its PDFs:
+  // its gaps are not official.
+  assert.equal(cantons.NE.scope, "index");
   assert.equal(metric(cantons.NE, "gaps"), cantons.NE.official);
-  assert.equal(metric(cantons.NE, "refs"), 0);
-  assert.equal(metric(cantons.NE, "coverage"), null);
-  // 19 LexWork indexes and Ticino's official index with its archived copies
-  assert.equal(ids.filter((k) => cantons[k].scope === "index").length, 20);
+  assert.equal(cantons.SZ.source, "lexfind-pdf");
+  assert.equal(cantons.SZ.official, 0);
+  assert.ok(metric(cantons.SZ, "coverage") > 50);
+  // 19 LexWork indexes, Ticino's official index with its archived copies, the official pages of
+  // Zurich and Jura, and LexFind for Neuchâtel and Schwyz
+  assert.equal(ids.filter((k) => cantons[k].scope === "index").length, 24);
 });
 
 test("federal flags only describe the matching class and skipped acts never count as parsed", () => {

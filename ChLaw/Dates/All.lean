@@ -13,6 +13,7 @@ import ChLaw.Dates.C.GE_fr
 import ChLaw.Dates.C.GL_de
 import ChLaw.Dates.C.GR_de
 import ChLaw.Dates.C.GR_it
+import ChLaw.Dates.C.JU_fr
 import ChLaw.Dates.C.LU_de
 import ChLaw.Dates.C.NE_fr
 import ChLaw.Dates.C.NW_de
@@ -20,6 +21,7 @@ import ChLaw.Dates.C.OW_de
 import ChLaw.Dates.C.SG_de
 import ChLaw.Dates.C.SH_de
 import ChLaw.Dates.C.SO_de
+import ChLaw.Dates.C.SZ_de
 import ChLaw.Dates.C.TG_de
 import ChLaw.Dates.C.TI_it
 import ChLaw.Dates.C.UR_de
@@ -27,6 +29,7 @@ import ChLaw.Dates.C.VD_fr
 import ChLaw.Dates.C.VS_de
 import ChLaw.Dates.C.VS_fr
 import ChLaw.Dates.C.ZG_de
+import ChLaw.Dates.C.ZH_de
 import ChLaw.Dates.C.T_AG_de
 import ChLaw.Dates.C.T_AI_de
 import ChLaw.Dates.C.T_AR_de

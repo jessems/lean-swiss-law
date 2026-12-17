@@ -22,6 +22,10 @@ Sources (column `source` of acts.csv):
                 catalogue-only acts, tools/missing_official.py)
   lexwork-pdf   official LexWork PDF of an act published without text, as text (.cache/official/raw/
                 <ct>/<lang>/<number>.txt, pdftotext -layout; tools/missing_official.py)
+  pdf-layout    official PDF read through its layout (.cache/official/pdf/<ct>/<lang>/<number>.pdf,
+                tools/act_pages.py; tools/pdf_layout.py): Zurich and Jura, the numbering check's acts
+  lexfind-pdf   LexFind's copy of the official PDF, read the same way (.cache/lexfind/pdf/..., tools/lexfind.py):
+                Schwyz, whose website is never requested
   ne-html       official Neuchâtel HTML (.cache/official/raw/ne/fr/<number>.htm, cp1252; the numbering
                 check's Neuchâtel acts, and catalogue-only acts from tools/missing_official.py)
 
@@ -464,6 +468,11 @@ def read_act(ct, lang, number, source):
     if source == "vd-akn":
         p = OFF / "raw" / "vd" / "fr" / f"{safe(number)}.html"
         return vd_segments(p.read_text(encoding="utf-8", errors="replace")) if p.exists() else None
+    if source in ("pdf-layout", "lexfind-pdf"):
+        import pdf_layout
+        base = OFF / "pdf" if source == "pdf-layout" else ROOT / ".cache" / "lexfind" / "pdf"
+        p = base / c / lang / f"{safe(number)}.pdf"
+        return [(w, k, clean(t)) for w, k, t in pdf_layout.segments(p) if clean(t)] if p.exists() else None
     raise ValueError(source)
 
 
@@ -472,8 +481,9 @@ SOURCE_LABEL = {"arfa": "benjamin-arfa/swiss-law rendering", "ne-rendering": "be
                 "zh-pdf": "official portal (ZHLex PDF)", "ju-pdf": "official portal (RSJU PDF)",
                 "ne-html": "official portal (rsn.ne.ch)", "lexwork-pdf": "official portal (LexWork PDF)",
                 "lexwork": "official portal (LexWork)", "ti-html": "official portal (Raccolta delle leggi)",
-                "ge-html": "official portal (silgeneve.ch)", "vd-akn": "official portal (BLV)"}
-OFFICIAL = {"lexwork", "ti-html", "ge-html", "vd-akn", "zh-pdf", "ju-pdf", "ne-html", "lexwork-pdf"}
+                "ge-html": "official portal (silgeneve.ch)", "vd-akn": "official portal (BLV)",
+                "pdf-layout": "official portal (PDF, layout read)", "lexfind-pdf": "LexFind copy of the official PDF (layout read)"}
+OFFICIAL = {"lexwork", "ti-html", "ge-html", "vd-akn", "zh-pdf", "ju-pdf", "ne-html", "lexwork-pdf", "pdf-layout"}
 
 
 def main():

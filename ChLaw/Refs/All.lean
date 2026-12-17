@@ -37,6 +37,7 @@ import ChLaw.Refs.C.GE_fr
 import ChLaw.Refs.C.GL_de
 import ChLaw.Refs.C.GR_de
 import ChLaw.Refs.C.GR_it
+import ChLaw.Refs.C.JU_fr
 import ChLaw.Refs.C.LU_de
 import ChLaw.Refs.C.NE_fr
 import ChLaw.Refs.C.NW_de
@@ -44,6 +45,7 @@ import ChLaw.Refs.C.OW_de
 import ChLaw.Refs.C.SG_de
 import ChLaw.Refs.C.SH_de
 import ChLaw.Refs.C.SO_de
+import ChLaw.Refs.C.SZ_de
 import ChLaw.Refs.C.TG_de
 import ChLaw.Refs.C.TI_it
 import ChLaw.Refs.C.T_AG_de
@@ -74,3 +76,4 @@ import ChLaw.Refs.C.VD_fr
 import ChLaw.Refs.C.VS_de
 import ChLaw.Refs.C.VS_fr
 import ChLaw.Refs.C.ZG_de
+import ChLaw.Refs.C.ZH_de

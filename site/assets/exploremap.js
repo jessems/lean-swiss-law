@@ -187,7 +187,16 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     if (r.startsWith("PDF")) return t("xmap_num_reason_pdf");
     return t("xmap_num_reason_none");
   }
-  const srcLabel = (src) => t(src === "arfa" ? "xmap_src_arfa" : "xmap_src_official");
+  const srcLabel = (src) =>
+    t(
+      src === "arfa"
+        ? "xmap_src_arfa"
+        : src === "pdf-layout"
+          ? "xmap_src_pdf_layout"
+          : src === "lexfind-pdf"
+            ? "xmap_src_lexfind_pdf"
+            : "xmap_src_official",
+    );
   function showTip(id, evt) {
     if (mode === "numbering") {
       tip.innerHTML = `<strong>${escHtml(cantonName(id, lang))}</strong> ${chips(OFFICIAL[id] || [])}<div class="xmap-tip-status">${escHtml(numTip(id))}</div>`;
@@ -388,7 +397,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
           ${g.portal === "official" ? `<span class="badge badge-portal badge-portal-confirmed">${escHtml(t("xmap_gap_official"))}</span>`
             : g.portal === "read_from_official" ? `<span class="badge badge-portal badge-portal-confirmed">${escHtml(t("xmap_gap_read_official"))}</span>`
             : g.portal === "rendering" ? `<span class="badge badge-portal badge-portal-not-confirmed">${escHtml(t("xmap_gap_rendering"))}</span>`
-            : g.portal === "portal_unreachable" ? `<span class="badge badge-portal badge-portal-unchecked">${escHtml(t("xmap_gap_unverified"))}</span>` : ""}
+            : g.portal === "portal_unreachable" || g.portal === "read_from_copy" ? `<span class="badge badge-portal badge-portal-unchecked">${escHtml(t("xmap_gap_unverified"))}</span>` : ""}
           ${g.portal_page ? `<a href="${escHtml(g.portal_page)}" target="_blank" rel="noopener noreferrer">↗</a>` : ""}</li>`).join("");
       body = `
         <p class="xmap-compared">${escHtml(t("xmap_num_checked_langs"))} ${chips(c.languages)}<span class="xmap-note">${escHtml(t("xmap_num_read_from"))} ${escHtml(srcLabel(c.source))}</span></p>

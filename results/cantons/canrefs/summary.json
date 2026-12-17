@@ -338,11 +338,11 @@
  },
  "not_checkable": {
   "GE": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
-  "JU": "official consolidated text is published as PDF only",
-  "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status",
-  "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled",
+  "JU": "the official pages give the status of the acts in the current collection only (no list of repealed acts with dates was read)",
+  "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status (LexFind's is used for the status of citing acts, not yet as the index of targets)",
+  "SZ": "the canton's website asks AI crawlers not to fetch it; LexFind's index is used for the status of citing acts, not yet as the index of targets",
   "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
-  "ZH": "official consolidated text is published as PDF only"
+  "ZH": "the official pages give the status of the acts in the current collection only (no list of repealed acts with dates was read)"
  },
  "snapshot": "2026-12-10",
  "total": {

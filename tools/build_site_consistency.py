@@ -93,6 +93,8 @@ def main():
             elif src == "ne-rendering":
                 nv, page = ne_verdict.get((r["number"], r["kind"], r["where"], r["from"], r["to"]), ("unclear", ""))
                 v = {"confirmed": "official", "artefact": "rendering"}.get(nv, "portal_unreachable")
+            elif src == "lexfind-pdf":  # a third-party copy of the official PDF: not confirmed
+                v, page = "read_from_copy", r.get("page", "")
             else:
                 v, page = "read_from_official", r.get("page", "")
             gaps[r["canton"]].append({"lang": r["lang"], "number": r["number"], "from": int(r["from"]),

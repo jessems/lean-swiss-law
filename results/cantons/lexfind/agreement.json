@@ -1,0 +1,927 @@
+{
+ "cantons": {
+  "AG": {
+   "agreement": 1.0,
+   "both": 981,
+   "counts": {
+    "abrogated/inactive": 298,
+    "agree": 761,
+    "in_force/active": 463,
+    "official_not_on_portal": 220
+   },
+   "disagreements": [],
+   "lexfind": 981,
+   "official": 981,
+   "only_lexfind": 0,
+   "only_official": 0
+  },
+  "AI": {
+   "agreement": 1.0,
+   "both": 508,
+   "counts": {
+    "abrogated/inactive": 73,
+    "agree": 494,
+    "in_force/active": 421,
+    "official_not_on_portal": 14
+   },
+   "disagreements": [],
+   "lexfind": 554,
+   "official": 508,
+   "only_lexfind": 46,
+   "only_official": 0
+  },
+  "AR": {
+   "agreement": 1.0,
+   "both": 450,
+   "counts": {
+    "abrogated/inactive": 94,
+    "agree": 426,
+    "in_force/active": 332,
+    "official_not_on_portal": 24
+   },
+   "disagreements": [],
+   "lexfind": 452,
+   "official": 450,
+   "only_lexfind": 2,
+   "only_official": 0
+  },
+  "BE": {
+   "agreement": 1.0,
+   "both": 1089,
+   "counts": {
+    "abrogated/inactive": 124,
+    "agree": 836,
+    "in_force/active": 712,
+    "official_not_on_portal": 253
+   },
+   "disagreements": [],
+   "lexfind": 1124,
+   "official": 1089,
+   "only_lexfind": 35,
+   "only_official": 0
+  },
+  "BL": {
+   "agreement": 0.999,
+   "both": 1148,
+   "counts": {
+    "abrogated/active": 1,
+    "abrogated/inactive": 121,
+    "agree": 981,
+    "disagree": 1,
+    "in_force/active": 860,
+    "official_not_on_portal": 166
+   },
+   "disagreements": [
+    {
+     "lexfind_active": true,
+     "note": "Ausser Kraft! (aufgehoben am 16.03.2021 per 01.08.2026 - GS 2021.072)",
+     "number": "649.213",
+     "official": "abrogated",
+     "source": "lexwork"
+    }
+   ],
+   "lexfind": 1154,
+   "official": 1150,
+   "only_lexfind": 6,
+   "only_official": 2
+  },
+  "BS": {
+   "agreement": 1.0,
+   "both": 1522,
+   "counts": {
+    "abrogated/inactive": 341,
+    "agree": 1407,
+    "in_force/active": 1066,
+    "official_not_on_portal": 115
+   },
+   "disagreements": [],
+   "lexfind": 1522,
+   "official": 1539,
+   "only_lexfind": 0,
+   "only_official": 17
+  },
+  "FR": {
+   "agreement": 1.0,
+   "both": 1599,
+   "counts": {
+    "abrogated/inactive": 328,
+    "agree": 1139,
+    "in_force/active": 811,
+    "official_not_on_portal": 460
+   },
+   "disagreements": [],
+   "lexfind": 1607,
+   "official": 1602,
+   "only_lexfind": 8,
+   "only_official": 3
+  },
+  "GE": {
+   "agreement": 1.0,
+   "both": 831,
+   "counts": {
+    "agree": 831,
+    "in_force/active": 831
+   },
+   "disagreements": [],
+   "lexfind": 1306,
+   "official": 831,
+   "only_lexfind": 475,
+   "only_official": 0
+  },
+  "GL": {
+   "agreement": 1.0,
+   "both": 732,
+   "counts": {
+    "abrogated/inactive": 143,
+    "agree": 632,
+    "in_force/active": 489,
+    "official_not_on_portal": 100
+   },
+   "disagreements": [],
+   "lexfind": 752,
+   "official": 732,
+   "only_lexfind": 20,
+   "only_official": 0
+  },
+  "GR": {
+   "agreement": 1.0,
+   "both": 669,
+   "counts": {
+    "abrogated/inactive": 172,
+    "agree": 591,
+    "in_force/active": 419,
+    "official_not_on_portal": 78
+   },
+   "disagreements": [],
+   "lexfind": 669,
+   "official": 669,
+   "only_lexfind": 0,
+   "only_official": 0
+  },
+  "JU": {
+   "agreement": 1.0,
+   "both": 855,
+   "counts": {
+    "agree": 838,
+    "in_force/active": 838,
+    "official_unknown": 17
+   },
+   "disagreements": [],
+   "lexfind": 1151,
+   "official": 855,
+   "only_lexfind": 296,
+   "only_official": 0
+  },
+  "LU": {
+   "agreement": 1.0,
+   "both": 1019,
+   "counts": {
+    "abrogated/inactive": 177,
+    "agree": 807,
+    "in_force/active": 630,
+    "official_not_on_portal": 212
+   },
+   "disagreements": [],
+   "lexfind": 1020,
+   "official": 1019,
+   "only_lexfind": 1,
+   "only_official": 0
+  },
+  "NW": {
+   "agreement": 1.0,
+   "both": 730,
+   "counts": {
+    "abrogated/inactive": 36,
+    "agree": 437,
+    "in_force/active": 401,
+    "official_not_on_portal": 293
+   },
+   "disagreements": [],
+   "lexfind": 801,
+   "official": 730,
+   "only_lexfind": 71,
+   "only_official": 0
+  },
+  "OW": {
+   "agreement": 1.0,
+   "both": 871,
+   "counts": {
+    "abrogated/inactive": 81,
+    "agree": 598,
+    "in_force/active": 517,
+    "official_not_on_portal": 273
+   },
+   "disagreements": [],
+   "lexfind": 871,
+   "official": 873,
+   "only_lexfind": 0,
+   "only_official": 2
+  },
+  "SG": {
+   "agreement": 1.0,
+   "both": 1405,
+   "counts": {
+    "abrogated/inactive": 346,
+    "agree": 1077,
+    "in_force/active": 731,
+    "official_not_on_portal": 328
+   },
+   "disagreements": [],
+   "lexfind": 1405,
+   "official": 1406,
+   "only_lexfind": 0,
+   "only_official": 1
+  },
+  "SH": {
+   "agreement": 1.0,
+   "both": 621,
+   "counts": {
+    "abrogated/inactive": 4,
+    "agree": 436,
+    "in_force/active": 432,
+    "official_not_on_portal": 185
+   },
+   "disagreements": [],
+   "lexfind": 621,
+   "official": 621,
+   "only_lexfind": 0,
+   "only_official": 0
+  },
+  "SO": {
+   "agreement": 1.0,
+   "both": 1192,
+   "counts": {
+    "abrogated/inactive": 623,
+    "agree": 1163,
+    "in_force/active": 540,
+    "official_not_on_portal": 29
+   },
+   "disagreements": [],
+   "lexfind": 1200,
+   "official": 1520,
+   "only_lexfind": 8,
+   "only_official": 328
+  },
+  "TG": {
+   "agreement": 1.0,
+   "both": 609,
+   "counts": {
+    "abrogated/inactive": 59,
+    "agree": 520,
+    "in_force/active": 461,
+    "official_not_on_portal": 89
+   },
+   "disagreements": [],
+   "lexfind": 613,
+   "official": 609,
+   "only_lexfind": 4,
+   "only_official": 0
+  },
+  "TI": {
+   "agreement": 1.0,
+   "both": 851,
+   "counts": {
+    "abrogated/inactive": 228,
+    "agree": 851,
+    "in_force/active": 623
+   },
+   "disagreements": [],
+   "lexfind": 1013,
+   "official": 882,
+   "only_lexfind": 162,
+   "only_official": 31
+  },
+  "UR": {
+   "agreement": 1.0,
+   "both": 484,
+   "counts": {
+    "agree": 379,
+    "in_force/active": 379,
+    "official_not_on_portal": 105
+   },
+   "disagreements": [],
+   "lexfind": 484,
+   "official": 484,
+   "only_lexfind": 0,
+   "only_official": 0
+  },
+  "VD": {
+   "agreement": 0.9271,
+   "both": 960,
+   "counts": {
+    "agree": 890,
+    "disagree": 70,
+    "in_force/active": 890,
+    "in_force/inactive": 70
+   },
+   "disagreements": [
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "132.15.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "133.00.201223.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "150.11",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "170.50",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "172.215.1.2",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "172.31.030620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "172.755",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "173.21.2",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "173.35",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "175.11.230420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "175.11.230620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "211.22.060520.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "211.22.230620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "211.425",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "221.30.111120.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "221.315.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "400.00.010420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "400.00.130820.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "400.00.170620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "400.00.230621.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "400.00.250320.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "413.01.240620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "413.01.280421.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "414.11.080420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "414.11.230620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "414.97.2",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "419.00.031120.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "419.00.270121.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "419.11.080420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "419.11.230620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "419.415",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "446.11.080420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "446.11.230620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "600.00.250320.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "642.00.031023.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "642.00.111218.4",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "685.21",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "700.11.230620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "725.25",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "740.00.280217.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "740.21.160321.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "747.26.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "800.00.150622.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "800.00.161220.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "800.00.300620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "812.11.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "818.41.010420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "818.41.181120.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "832.01.3",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "850.507",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "850.519.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.010520.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.021220.2",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.021220.5",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.100620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.151220.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.151220.2",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.151220.4",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.151220.5",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.160321.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.230620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.251120.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.251120.4",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.05.300620.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "900.055.2",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "931.11",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "931.151",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "951.215",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "963.11.010420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    },
+    {
+     "lexfind_active": false,
+     "note": "listed; no repeal mark in the act's markup",
+     "number": "963.15.010420.1",
+     "official": "in_force",
+     "source": "vd-akn"
+    }
+   ],
+   "lexfind": 1285,
+   "official": 1988,
+   "only_lexfind": 325,
+   "only_official": 1028
+  },
+  "VS": {
+   "agreement": 1.0,
+   "both": 916,
+   "counts": {
+    "abrogated/inactive": 67,
+    "agree": 760,
+    "in_force/active": 693,
+    "official_not_on_portal": 156
+   },
+   "disagreements": [],
+   "lexfind": 923,
+   "official": 916,
+   "only_lexfind": 7,
+   "only_official": 0
+  },
+  "ZG": {
+   "agreement": 1.0,
+   "both": 915,
+   "counts": {
+    "abrogated/inactive": 142,
+    "agree": 832,
+    "in_force/active": 690,
+    "official_not_on_portal": 83
+   },
+   "disagreements": [],
+   "lexfind": 915,
+   "official": 915,
+   "only_lexfind": 0,
+   "only_official": 0
+  },
+  "ZH": {
+   "agreement": 0.9915,
+   "both": 944,
+   "counts": {
+    "abrogated/active": 8,
+    "agree": 936,
+    "disagree": 8,
+    "in_force/active": 936
+   },
+   "disagreements": [
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.11.2026",
+     "number": "143.2",
+     "official": "abrogated",
+     "source": "zh-page"
+    },
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.12.2026",
+     "number": "172.11",
+     "official": "abrogated",
+     "source": "zh-page"
+    },
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.11.2026",
+     "number": "414.253.811",
+     "official": "abrogated",
+     "source": "zh-page"
+    },
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.11.2026",
+     "number": "415.111",
+     "official": "abrogated",
+     "source": "zh-page"
+    },
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.12.2026",
+     "number": "415.401",
+     "official": "abrogated",
+     "source": "zh-page"
+    },
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.01.2026",
+     "number": "631.1",
+     "official": "abrogated",
+     "source": "zh-page"
+    },
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.06.2026",
+     "number": "741.2",
+     "official": "abrogated",
+     "source": "zh-page"
+    },
+    {
+     "lexfind_active": true,
+     "note": "Aufhebungsdatum 01.01.2026",
+     "number": "923.12",
+     "official": "abrogated",
+     "source": "zh-page"
+    }
+   ],
+   "lexfind": 1351,
+   "official": 944,
+   "only_lexfind": 407,
+   "only_official": 0
+  }
+ },
+ "note": "official status (results/cantons/status/<CT>.csv) vs LexFind is_active, for the acts both list",
+ "total": {
+  "abrogated/active": 9,
+  "abrogated/inactive": 3457,
+  "agree": 18622,
+  "agreement": 0.9958,
+  "disagree": 79,
+  "in_force/active": 15165,
+  "in_force/inactive": 70
+ }
+}

@@ -171,7 +171,9 @@ SOURCE_LABEL = {"arfa": "benjamin-arfa/swiss-law (structured rendering)",
                 "ge-html": "official portal (silgeneve.ch, HTML)",
                 "vd-akn": "official portal (BLV, Akoma Ntoso HTML)",
                 "ne-rendering": "benjamin-arfa/swiss-law (copied from rsn.ne.ch; portal unreachable)",
-                "ne-html": "official portal (rsn.ne.ch, HTML)"}
+                "ne-html": "official portal (rsn.ne.ch, HTML)",
+                "pdf-layout": "official portal (PDF; structure read from its layout by tools/pdf_layout.py)",
+                "lexfind-pdf": "LexFind's copy of the official PDF (structure read from its layout by tools/pdf_layout.py)"}
 NOT_CHECKABLE = {"ZH": "official consolidated text is published as PDF only",
                  "JU": "official consolidated text is published as PDF only",
                  "SZ": "the canton's website asks AI crawlers not to fetch it (robots.txt); not crawled"}
