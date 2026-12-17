@@ -23,6 +23,15 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test the dashboard data and modules
+        # The atlas and coverage tests read site/data and import site/assets, so they run here
+        # (every deploy) and not in verify.yml, whose guard fingerprint does not cover site/.
+        # A failing test stops the deploy; the live site stays at the last green commit.
+        run: node --test tests/atlas.test.mjs tests/coverage.test.mjs
       - name: Stamp asset versions (cache busting)
         # GitHub Pages serves files with max-age=600 and the site loads plain ES modules, so a
         # browser could mix old and new files for ten minutes after a deploy. Every module import,
