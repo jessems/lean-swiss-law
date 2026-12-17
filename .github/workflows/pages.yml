@@ -14,11 +14,12 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
+# Two jobs, as in GitHub's Pages starter workflow. With upload and deploy in one job, deploy-pages
+# sometimes looked up the artifact before the artifact service listed it ("No artifacts named
+# github-pages were found"), 5 of 32 push deploys up to 2026-12-17. A failed deploy job can now be
+# re-run on its own: it reuses the uploaded artifact instead of uploading a second one.
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -48,6 +49,14 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "site"
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
