@@ -11,6 +11,8 @@ them back, with the reader name from results/cantons/consistency/summary.json, t
 the same file and the act's page from findings.csv.gz, so that consistency_build.py can run on a
 machine without the portal caches. Running consistency_build.py afterwards must reproduce the
 committed outputs byte for byte (check with `git diff --exit-code ChLaw/Consistency results/cantons/consistency`).
+Acts added from PDF (docstring "/-- CT number [reader] -/", tools/pdf_layout.py supplement) go back to
+.cache/official/sequences/supplement/<CT>_<lang>.json.
 """
 import ast
 import csv
@@ -37,14 +39,28 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for key, reader in sorted(summ["sources"].items()):
         ct, lang = key.split("/")
-        if reader == "arfa" or (wanted and f"{ct}_{lang}" not in wanted):
+        if wanted and f"{ct}_{lang}" not in wanted:
             continue
-        acts = []
+        acts, supp = [], []
         for m in DEF.finditer((D / f"{ct}_{lang}.lean").read_text(encoding="utf-8")):
             assert m.group(1) == ct
             arts, paras, lets = ast.literal_eval("(" + m.group(4) + ")")
-            acts.append({"number": m.group(2), "page": pages.get((ct, lang, m.group(2)), ""), "arts": arts,
-                         "paras": [list(p) for p in paras], "lets": [list(p) for p in lets]})
+            number, tag = re.fullmatch(r"(.+?)(?: \[([\w-]+)\])?", m.group(2)).groups()
+            a = {"number": number, "page": pages.get((ct, lang, number), ""), "arts": arts,
+                 "paras": [list(p) for p in paras], "lets": [list(p) for p in lets]}
+            if tag:
+                a["reader"] = tag
+            (supp if tag else acts).append(a)
+        if supp:
+            (OUT / "supplement").mkdir(parents=True, exist_ok=True)
+            skipped = {k[len("supplement_skipped_"):]: v for k, v in summ["cantons"][key].items()
+                       if k.startswith("supplement_skipped_")}
+            doc = {"canton": ct, "lang": lang, "acts": supp, "skipped": skipped,
+                   "note": "rebuilt from ChLaw/Consistency/D by tools/sequences_from_lean.py"}
+            (OUT / "supplement" / f"{ct}_{lang}.json").write_text(json.dumps(doc, ensure_ascii=False, sort_keys=True) + "\n")
+            print(ct, lang, "supplement", len(supp), "acts")
+        if reader == "arfa":
+            continue
         skipped = {k[len("skipped_"):]: v for k, v in summ["cantons"][key].items() if k.startswith("skipped_")}
         doc = {"canton": ct, "lang": lang, "reader": reader, "acts": acts, "skipped": skipped,
                "note": "rebuilt from ChLaw/Consistency/D by tools/sequences_from_lean.py"}

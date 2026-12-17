@@ -10,14 +10,11 @@ open ChLaw.Dates
 theorem x_180_100_ok : invalid D.T_TI_it.x_180_100 = [] := by decide +kernel
 theorem x_191_115_ok : invalid D.T_TI_it.x_191_115 = [] := by decide +kernel
 theorem x_216_330_ok : invalid D.T_TI_it.x_216_330 = [] := by decide +kernel
-theorem x_350_150_ok : invalid D.T_TI_it.x_350_150 = [] := by decide +kernel
 theorem x_672_110_ok : invalid D.T_TI_it.x_672_110 = [] := by decide +kernel
 theorem x_672_120_ok : invalid D.T_TI_it.x_672_120 = [] := by decide +kernel
 theorem x_672_130_ok : invalid D.T_TI_it.x_672_130 = [] := by decide +kernel
-theorem x_809_100_ok : invalid D.T_TI_it.x_809_100 = [] := by decide +kernel
 theorem x_811_715_ok : invalid D.T_TI_it.x_811_715 = [] := by decide +kernel
 theorem x_811_716_ok : invalid D.T_TI_it.x_811_716 = [] := by decide +kernel
 theorem x_856_455_ok : invalid D.T_TI_it.x_856_455 = [] := by decide +kernel
-theorem x_948_200_ok : invalid D.T_TI_it.x_948_200 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_TI_it

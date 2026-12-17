@@ -1214,7 +1214,7 @@ theorem x_704_14_ok : refReport Index.ix D.ZH_de.x_704_14 = ([], 0) := by decide
 theorem x_704_15_keys : fkeysOk D.ZH_de.x_704_15 = true := by decide +kernel
 theorem x_704_15_ok : refReport Index.ix D.ZH_de.x_704_15 = ([], 4) := by decide +kernel
 theorem x_704_16_keys : fkeysOk D.ZH_de.x_704_16 = true := by decide +kernel
-theorem x_704_16_ok : refReport Index.ix D.ZH_de.x_704_16 = ([(1, "Art. 3", "eli/cc/1993/1945_1945_1945", ""), (2, "[6]", "eli/cc/2022/491", "")], 2) := by decide +kernel
+theorem x_704_16_ok : refReport Index.ix D.ZH_de.x_704_16 = ([(1, "§ 1", "eli/cc/1993/1945_1945_1945", ""), (2, "[6]", "eli/cc/2022/491", "")], 2) := by decide +kernel
 theorem x_710_2_keys : fkeysOk D.ZH_de.x_710_2 = true := by decide +kernel
 theorem x_710_2_ok : refReport Index.ix D.ZH_de.x_710_2 = ([(5, "§ 3", "eli/cc/1984/1122_1122_1122", "art_6")], 2) := by decide +kernel
 theorem x_710_3_keys : fkeysOk D.ZH_de.x_710_3 = true := by decide +kernel

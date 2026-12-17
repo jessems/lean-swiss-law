@@ -89,7 +89,7 @@ test("a language comparison can run independently of numbering and date parsing"
   );
   assert.ok(textOnly.every((r) => r.extra.pdfText && r.checks[tests.indexOf("dates")] >= 0), "plain text, dates read");
   assert.equal(c.read, c.parsed + c.comparisonOnly + textOnly.length);
-  const r = model.lookup.get("FR/28.81");
+  const r = model.lookup.get("FR/743.0.1"); // FR 28.81 joined the numbering check (PDF layout supplement)
   assert.equal(r.progress, "partial");
   assert.ok(r.checks[tests.indexOf("structure")] >= 0);
   assert.equal(r.checks[tests.indexOf("numbering")], MISSING);

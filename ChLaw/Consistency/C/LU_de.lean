@@ -19,6 +19,7 @@ theorem x_13_ok : check D.LU_de.x_13 = [] := by decide +kernel
 theorem x_130_ok : check D.LU_de.x_130 = [] := by decide +kernel
 theorem x_131_ok : check D.LU_de.x_131 = [] := by decide +kernel
 theorem x_135_ok : check D.LU_de.x_135 = [] := by decide +kernel
+theorem x_15_ok : check D.LU_de.x_15 = [] := by decide +kernel
 theorem x_150_ok : check D.LU_de.x_150 = [] := by decide +kernel
 theorem x_151_ok : check D.LU_de.x_151 = [] := by decide +kernel
 theorem x_152_ok : check D.LU_de.x_152 = [] := by decide +kernel
@@ -69,6 +70,7 @@ theorem x_195a_ok : check D.LU_de.x_195a = [] := by decide +kernel
 theorem x_2_ok : check D.LU_de.x_2 = [] := by decide +kernel
 theorem x_20_ok : check D.LU_de.x_20 = [] := by decide +kernel
 theorem x_200_ok : check D.LU_de.x_200 = [] := by decide +kernel
+theorem x_200a_ok : check D.LU_de.x_200a = [] := by decide +kernel
 theorem x_201_ok : check D.LU_de.x_201 = [] := by decide +kernel
 theorem x_202_ok : check D.LU_de.x_202 = [] := by decide +kernel
 theorem x_202a_ok : check D.LU_de.x_202a = [] := by decide +kernel
@@ -81,6 +83,7 @@ theorem x_21_ok : check D.LU_de.x_21 = [] := by decide +kernel
 theorem x_210_ok : check D.LU_de.x_210 = [] := by decide +kernel
 theorem x_215_ok : check D.LU_de.x_215 = [] := by decide +kernel
 theorem x_216_ok : check D.LU_de.x_216 = [] := by decide +kernel
+theorem x_217_ok : check D.LU_de.x_217 = [] := by decide +kernel
 theorem x_218_ok : check D.LU_de.x_218 = [] := by decide +kernel
 theorem x_218a_ok : check D.LU_de.x_218a = [] := by decide +kernel
 theorem x_219_ok : check D.LU_de.x_219 = [] := by decide +kernel
@@ -151,10 +154,14 @@ theorem x_300_ok : check D.LU_de.x_300 = [] := by decide +kernel
 theorem x_305_ok : check D.LU_de.x_305 = [] := by decide +kernel
 theorem x_31_ok : check D.LU_de.x_31 = [] := by decide +kernel
 theorem x_314_ok : check D.LU_de.x_314 = [] := by decide +kernel
+theorem x_325_ok : check D.LU_de.x_325 = [] := by decide +kernel
 theorem x_327_ok : check D.LU_de.x_327 = [] := by decide +kernel
 theorem x_35_ok : check D.LU_de.x_35 = [] := by decide +kernel
 theorem x_350_ok : check D.LU_de.x_350 = [] := by decide +kernel
 theorem x_351_ok : check D.LU_de.x_351 = [] := by decide +kernel
+theorem x_352_ok : check D.LU_de.x_352 = [] := by decide +kernel
+theorem x_354_ok : check D.LU_de.x_354 = [] := by decide +kernel
+theorem x_355_ok : check D.LU_de.x_355 = [] := by decide +kernel
 theorem x_356_ok : check D.LU_de.x_356 = [] := by decide +kernel
 theorem x_36_ok : check D.LU_de.x_36 = [] := by decide +kernel
 theorem x_364_ok : check D.LU_de.x_364 = [] := by decide +kernel
@@ -178,6 +185,9 @@ theorem x_396_ok : check D.LU_de.x_396 = [] := by decide +kernel
 theorem x_39a_ok : check D.LU_de.x_39a = [] := by decide +kernel
 theorem x_40_ok : check D.LU_de.x_40 = [] := by decide +kernel
 theorem x_400a_ok : check D.LU_de.x_400a = [] := by decide +kernel
+theorem x_401_ok : check D.LU_de.x_401 = [] := by decide +kernel
+theorem x_401d_ok : check D.LU_de.x_401d = [] := by decide +kernel
+theorem x_401m_ok : check D.LU_de.x_401m = [] := by decide +kernel
 theorem x_402_ok : check D.LU_de.x_402 = [] := by decide +kernel
 theorem x_405_ok : check D.LU_de.x_405 = [] := by decide +kernel
 theorem x_405a_ok : check D.LU_de.x_405a = [] := by decide +kernel
@@ -192,6 +202,8 @@ theorem x_430_ok : check D.LU_de.x_430 = [("art_37/para_1", 2, 4), ("art_37/para
 theorem x_432_ok : check D.LU_de.x_432 = [] := by decide +kernel
 theorem x_438_ok : check D.LU_de.x_438 = [] := by decide +kernel
 theorem x_444_ok : check D.LU_de.x_444 = [] := by decide +kernel
+theorem x_446_ok : check D.LU_de.x_446 = [] := by decide +kernel
+theorem x_450_ok : check D.LU_de.x_450 = [] := by decide +kernel
 theorem x_5_ok : check D.LU_de.x_5 = [] := by decide +kernel
 theorem x_50_ok : check D.LU_de.x_50 = [] := by decide +kernel
 theorem x_501_ok : check D.LU_de.x_501 = [] := by decide +kernel
@@ -210,6 +222,7 @@ theorem x_516c_ok : check D.LU_de.x_516c = [] := by decide +kernel
 theorem x_518_ok : check D.LU_de.x_518 = [] := by decide +kernel
 theorem x_518a_ok : check D.LU_de.x_518a = [] := by decide +kernel
 theorem x_52_ok : check D.LU_de.x_52 = [] := by decide +kernel
+theorem x_520_ok : check D.LU_de.x_520 = [] := by decide +kernel
 theorem x_520b_ok : check D.LU_de.x_520b = [] := by decide +kernel
 theorem x_520e_ok : check D.LU_de.x_520e = [] := by decide +kernel
 theorem x_520f_ok : check D.LU_de.x_520f = [] := by decide +kernel
@@ -218,6 +231,7 @@ theorem x_522_ok : check D.LU_de.x_522 = [] := by decide +kernel
 theorem x_524_ok : check D.LU_de.x_524 = [] := by decide +kernel
 theorem x_52a_ok : check D.LU_de.x_52a = [] := by decide +kernel
 theorem x_53_ok : check D.LU_de.x_53 = [] := by decide +kernel
+theorem x_535_ok : check D.LU_de.x_535 = [] := by decide +kernel
 theorem x_539_ok : check D.LU_de.x_539 = [] := by decide +kernel
 theorem x_539a_ok : check D.LU_de.x_539a = [] := by decide +kernel
 theorem x_539c_ok : check D.LU_de.x_539c = [] := by decide +kernel
@@ -327,12 +341,14 @@ theorem x_547e_ok : check D.LU_de.x_547e = [] := by decide +kernel
 theorem x_547f_ok : check D.LU_de.x_547f = [("art_7/para_4", 3, 5)] := by decide +kernel
 theorem x_547g_ok : check D.LU_de.x_547g = [] := by decide +kernel
 theorem x_55_ok : check D.LU_de.x_55 = [] := by decide +kernel
+theorem x_570_ok : check D.LU_de.x_570 = [] := by decide +kernel
 theorem x_575_ok : check D.LU_de.x_575 = [] := by decide +kernel
 theorem x_575a_ok : check D.LU_de.x_575a = [] := by decide +kernel
 theorem x_585_ok : check D.LU_de.x_585 = [] := by decide +kernel
 theorem x_586_ok : check D.LU_de.x_586 = [] := by decide +kernel
 theorem x_595_ok : check D.LU_de.x_595 = [] := by decide +kernel
 theorem x_595a_ok : check D.LU_de.x_595a = [] := by decide +kernel
+theorem x_596_ok : check D.LU_de.x_596 = [] := by decide +kernel
 theorem x_597_ok : check D.LU_de.x_597 = [] := by decide +kernel
 theorem x_597a_ok : check D.LU_de.x_597a = [] := by decide +kernel
 theorem x_598_ok : check D.LU_de.x_598 = [] := by decide +kernel
@@ -354,11 +370,13 @@ theorem x_645_ok : check D.LU_de.x_645 = [] := by decide +kernel
 theorem x_647_ok : check D.LU_de.x_647 = [] := by decide +kernel
 theorem x_650_ok : check D.LU_de.x_650 = [] := by decide +kernel
 theorem x_652_ok : check D.LU_de.x_652 = [] := by decide +kernel
+theorem x_660_ok : check D.LU_de.x_660 = [] := by decide +kernel
 theorem x_665_ok : check D.LU_de.x_665 = [] := by decide +kernel
 theorem x_666_ok : check D.LU_de.x_666 = [] := by decide +kernel
 theorem x_667_ok : check D.LU_de.x_667 = [] := by decide +kernel
 theorem x_670_ok : check D.LU_de.x_670 = [] := by decide +kernel
 theorem x_671_ok : check D.LU_de.x_671 = [] := by decide +kernel
+theorem x_676_ok : check D.LU_de.x_676 = [] := by decide +kernel
 theorem x_677_ok : check D.LU_de.x_677 = [] := by decide +kernel
 theorem x_680_ok : check D.LU_de.x_680 = [] := by decide +kernel
 theorem x_681_ok : check D.LU_de.x_681 = [] := by decide +kernel
@@ -369,11 +387,13 @@ theorem x_690_ok : check D.LU_de.x_690 = [] := by decide +kernel
 theorem x_7_ok : check D.LU_de.x_7 = [] := by decide +kernel
 theorem x_70_ok : check D.LU_de.x_70 = [] := by decide +kernel
 theorem x_700_ok : check D.LU_de.x_700 = [] := by decide +kernel
+theorem x_700a_ok : check D.LU_de.x_700a = [] := by decide +kernel
 theorem x_701_ok : check D.LU_de.x_701 = [] := by decide +kernel
 theorem x_701a_ok : check D.LU_de.x_701a = [] := by decide +kernel
 theorem x_702_ok : check D.LU_de.x_702 = [] := by decide +kernel
 theorem x_703_ok : check D.LU_de.x_703 = [] := by decide +kernel
 theorem x_703a_ok : check D.LU_de.x_703a = [] := by decide +kernel
+theorem x_704_ok : check D.LU_de.x_704 = [] := by decide +kernel
 theorem x_705_ok : check D.LU_de.x_705 = [] := by decide +kernel
 theorem x_709a_ok : check D.LU_de.x_709a = [] := by decide +kernel
 theorem x_710_ok : check D.LU_de.x_710 = [] := by decide +kernel
@@ -404,7 +424,10 @@ theorem x_72_ok : check D.LU_de.x_72 = [] := by decide +kernel
 theorem x_720_ok : check D.LU_de.x_720 = [] := by decide +kernel
 theorem x_721_ok : check D.LU_de.x_721 = [] := by decide +kernel
 theorem x_722a_ok : check D.LU_de.x_722a = [] := by decide +kernel
+theorem x_723_ok : check D.LU_de.x_723 = [] := by decide +kernel
 theorem x_723a_ok : check D.LU_de.x_723a = [] := by decide +kernel
+theorem x_724_ok : check D.LU_de.x_724 = [] := by decide +kernel
+theorem x_724a_ok : check D.LU_de.x_724a = [] := by decide +kernel
 theorem x_724b_ok : check D.LU_de.x_724b = [] := by decide +kernel
 theorem x_725_ok : check D.LU_de.x_725 = [] := by decide +kernel
 theorem x_725a_ok : check D.LU_de.x_725a = [] := by decide +kernel
@@ -415,6 +438,7 @@ theorem x_73_ok : check D.LU_de.x_73 = [] := by decide +kernel
 theorem x_730_ok : check D.LU_de.x_730 = [] := by decide +kernel
 theorem x_731_ok : check D.LU_de.x_731 = [] := by decide +kernel
 theorem x_732_ok : check D.LU_de.x_732 = [] := by decide +kernel
+theorem x_733a_ok : check D.LU_de.x_733a = [] := by decide +kernel
 theorem x_733b_ok : check D.LU_de.x_733b = [] := by decide +kernel
 theorem x_733c_ok : check D.LU_de.x_733c = [] := by decide +kernel
 theorem x_734_ok : check D.LU_de.x_734 = [] := by decide +kernel
@@ -422,6 +446,7 @@ theorem x_735_ok : check D.LU_de.x_735 = [] := by decide +kernel
 theorem x_736_ok : check D.LU_de.x_736 = [] := by decide +kernel
 theorem x_736a_ok : check D.LU_de.x_736a = [] := by decide +kernel
 theorem x_736b_ok : check D.LU_de.x_736b = [] := by decide +kernel
+theorem x_737_ok : check D.LU_de.x_737 = [] := by decide +kernel
 theorem x_739_ok : check D.LU_de.x_739 = [("art_15/para_1", 3, 5)] := by decide +kernel
 theorem x_739a_ok : check D.LU_de.x_739a = [] := by decide +kernel
 theorem x_73a_ok : check D.LU_de.x_73a = [] := by decide +kernel
@@ -440,6 +465,7 @@ theorem x_758b_ok : check D.LU_de.x_758b = [] := by decide +kernel
 theorem x_760_ok : check D.LU_de.x_760 = [] := by decide +kernel
 theorem x_760a_ok : check D.LU_de.x_760a = [] := by decide +kernel
 theorem x_762_ok : check D.LU_de.x_762 = [] := by decide +kernel
+theorem x_763_ok : check D.LU_de.x_763 = [] := by decide +kernel
 theorem x_764_ok : check D.LU_de.x_764 = [] := by decide +kernel
 theorem x_768_ok : check D.LU_de.x_768 = [] := by decide +kernel
 theorem x_770_ok : check D.LU_de.x_770 = [] := by decide +kernel
@@ -456,10 +482,14 @@ theorem x_776_ok : check D.LU_de.x_776 = [] := by decide +kernel
 theorem x_777_ok : check D.LU_de.x_777 = [] := by decide +kernel
 theorem x_778_ok : check D.LU_de.x_778 = [] := by decide +kernel
 theorem x_783_ok : check D.LU_de.x_783 = [] := by decide +kernel
+theorem x_785_ok : check D.LU_de.x_785 = [] := by decide +kernel
+theorem x_786_ok : check D.LU_de.x_786 = [] := by decide +kernel
 theorem x_787_ok : check D.LU_de.x_787 = [] := by decide +kernel
 theorem x_787a_ok : check D.LU_de.x_787a = [] := by decide +kernel
 theorem x_788a_ok : check D.LU_de.x_788a = [] := by decide +kernel
 theorem x_788b_ok : check D.LU_de.x_788b = [] := by decide +kernel
+theorem x_793_ok : check D.LU_de.x_793 = [] := by decide +kernel
+theorem x_794_ok : check D.LU_de.x_794 = [] := by decide +kernel
 theorem x_798_ok : check D.LU_de.x_798 = [] := by decide +kernel
 theorem x_8_ok : check D.LU_de.x_8 = [] := by decide +kernel
 theorem x_800_ok : check D.LU_de.x_800 = [] := by decide +kernel
@@ -478,6 +508,8 @@ theorem x_806a_ok : check D.LU_de.x_806a = [] := by decide +kernel
 theorem x_806b_ok : check D.LU_de.x_806b = [] := by decide +kernel
 theorem x_810a_ok : check D.LU_de.x_810a = [] := by decide +kernel
 theorem x_830_ok : check D.LU_de.x_830 = [] := by decide +kernel
+theorem x_832_ok : check D.LU_de.x_832 = [] := by decide +kernel
+theorem x_832a_ok : check D.LU_de.x_832a = [] := by decide +kernel
 theorem x_833_ok : check D.LU_de.x_833 = [] := by decide +kernel
 theorem x_834_ok : check D.LU_de.x_834 = [] := by decide +kernel
 theorem x_835_ok : check D.LU_de.x_835 = [] := by decide +kernel
@@ -510,6 +542,7 @@ theorem x_865_ok : check D.LU_de.x_865 = [] := by decide +kernel
 theorem x_865a_ok : check D.LU_de.x_865a = [] := by decide +kernel
 theorem x_865b_ok : check D.LU_de.x_865b = [] := by decide +kernel
 theorem x_865c_ok : check D.LU_de.x_865c = [] := by decide +kernel
+theorem x_865d_ok : check D.LU_de.x_865d = [] := by decide +kernel
 theorem x_866_ok : check D.LU_de.x_866 = [] := by decide +kernel
 theorem x_866a_ok : check D.LU_de.x_866a = [] := by decide +kernel
 theorem x_867_ok : check D.LU_de.x_867 = [] := by decide +kernel
@@ -546,7 +579,9 @@ theorem x_893_ok : check D.LU_de.x_893 = [] := by decide +kernel
 theorem x_893c_ok : check D.LU_de.x_893c = [] := by decide +kernel
 theorem x_893d_ok : check D.LU_de.x_893d = [] := by decide +kernel
 theorem x_894_ok : check D.LU_de.x_894 = [] := by decide +kernel
+theorem x_894a_ok : check D.LU_de.x_894a = [] := by decide +kernel
 theorem x_894b_ok : check D.LU_de.x_894b = [] := by decide +kernel
+theorem x_896_ok : check D.LU_de.x_896 = [] := by decide +kernel
 theorem x_897_ok : check D.LU_de.x_897 = [] := by decide +kernel
 theorem x_897a_ok : check D.LU_de.x_897a = [] := by decide +kernel
 theorem x_897b_ok : check D.LU_de.x_897b = [] := by decide +kernel
@@ -579,6 +614,7 @@ theorem x_938_ok : check D.LU_de.x_938 = [] := by decide +kernel
 theorem x_938a_ok : check D.LU_de.x_938a = [] := by decide +kernel
 theorem x_945_ok : check D.LU_de.x_945 = [] := by decide +kernel
 theorem x_946_ok : check D.LU_de.x_946 = [] := by decide +kernel
+theorem x_949_ok : check D.LU_de.x_949 = [] := by decide +kernel
 theorem x_950_ok : check D.LU_de.x_950 = [] := by decide +kernel
 theorem x_955_ok : check D.LU_de.x_955 = [("art_1/para_1", 1, 3)] := by decide +kernel
 theorem x_956_ok : check D.LU_de.x_956 = [] := by decide +kernel
@@ -588,6 +624,8 @@ theorem x_977_ok : check D.LU_de.x_977 = [] := by decide +kernel
 theorem x_980_ok : check D.LU_de.x_980 = [] := by decide +kernel
 theorem x_981_ok : check D.LU_de.x_981 = [] := by decide +kernel
 theorem x_991_ok : check D.LU_de.x_991 = [] := by decide +kernel
+theorem x_992_ok : check D.LU_de.x_992 = [] := by decide +kernel
+theorem x_992a_ok : check D.LU_de.x_992a = [("art_35", 3, 5)] := by decide +kernel
 theorem x_993_ok : check D.LU_de.x_993 = [] := by decide +kernel
 theorem x_994_ok : check D.LU_de.x_994 = [] := by decide +kernel
 

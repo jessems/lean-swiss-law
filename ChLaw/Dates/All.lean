@@ -40,7 +40,6 @@ import ChLaw.Dates.C.T_GE_fr
 import ChLaw.Dates.C.T_GR_de
 import ChLaw.Dates.C.T_GR_it
 import ChLaw.Dates.C.T_JU_fr
-import ChLaw.Dates.C.T_LU_de
 import ChLaw.Dates.C.T_NE_fr
 import ChLaw.Dates.C.T_NW_de
 import ChLaw.Dates.C.T_OW_de

@@ -15,23 +15,17 @@ theorem x_191_115_keys : fkeysOk D.T_TI_it.x_191_115 = true := by decide +kernel
 theorem x_191_115_ok : refReport Index.ix D.T_TI_it.x_191_115 = ([], 1) := by decide +kernel
 theorem x_216_330_keys : fkeysOk D.T_TI_it.x_216_330 = true := by decide +kernel
 theorem x_216_330_ok : refReport Index.ix D.T_TI_it.x_216_330 = ([], 0) := by decide +kernel
-theorem x_350_150_keys : fkeysOk D.T_TI_it.x_350_150 = true := by decide +kernel
-theorem x_350_150_ok : refReport Index.ix D.T_TI_it.x_350_150 = ([], 1) := by decide +kernel
 theorem x_672_110_keys : fkeysOk D.T_TI_it.x_672_110 = true := by decide +kernel
 theorem x_672_110_ok : refReport Index.ix D.T_TI_it.x_672_110 = ([], 0) := by decide +kernel
 theorem x_672_120_keys : fkeysOk D.T_TI_it.x_672_120 = true := by decide +kernel
 theorem x_672_120_ok : refReport Index.ix D.T_TI_it.x_672_120 = ([], 0) := by decide +kernel
 theorem x_672_130_keys : fkeysOk D.T_TI_it.x_672_130 = true := by decide +kernel
 theorem x_672_130_ok : refReport Index.ix D.T_TI_it.x_672_130 = ([], 0) := by decide +kernel
-theorem x_809_100_keys : fkeysOk D.T_TI_it.x_809_100 = true := by decide +kernel
-theorem x_809_100_ok : refReport Index.ix D.T_TI_it.x_809_100 = ([], 2) := by decide +kernel
 theorem x_811_715_keys : fkeysOk D.T_TI_it.x_811_715 = true := by decide +kernel
 theorem x_811_715_ok : refReport Index.ix D.T_TI_it.x_811_715 = ([], 0) := by decide +kernel
 theorem x_811_716_keys : fkeysOk D.T_TI_it.x_811_716 = true := by decide +kernel
 theorem x_811_716_ok : refReport Index.ix D.T_TI_it.x_811_716 = ([], 0) := by decide +kernel
 theorem x_856_455_keys : fkeysOk D.T_TI_it.x_856_455 = true := by decide +kernel
 theorem x_856_455_ok : refReport Index.ix D.T_TI_it.x_856_455 = ([], 0) := by decide +kernel
-theorem x_948_200_keys : fkeysOk D.T_TI_it.x_948_200 = true := by decide +kernel
-theorem x_948_200_ok : refReport Index.ix D.T_TI_it.x_948_200 = ([], 1) := by decide +kernel
 
 end ChLaw.Refs.C.T_TI_it

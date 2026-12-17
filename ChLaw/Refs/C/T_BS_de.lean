@@ -9,8 +9,6 @@ set_option maxHeartbeats 0
 namespace ChLaw.Refs.C.T_BS_de
 open ChLaw ChLaw.Refs
 
-theorem x_730_150_keys : fkeysOk D.T_BS_de.x_730_150 = true := by decide +kernel
-theorem x_730_150_ok : refReport Index.ix D.T_BS_de.x_730_150 = ([], 5) := by decide +kernel
 theorem x_RiE_20_730_150_keys : fkeysOk D.T_BS_de.x_RiE_20_730_150 = true := by decide +kernel
 theorem x_RiE_20_730_150_ok : refReport Index.ix D.T_BS_de.x_RiE_20_730_150 = ([], 1) := by decide +kernel
 

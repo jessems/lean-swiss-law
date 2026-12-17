@@ -12,9 +12,15 @@ in which it left (last listed, first missing). Ticino's index is therefore: the 
 that left it since 2013 (status 1, class target_not_in_force, the window's end as the date: an upper bound, so
 `recent_lt_1y` when it is less than a year before the snapshot), and the old numbers of before 2019 that continue
 under one current number (with that act's status). A number never listed since 2013 is target_not_found (it may
-also be an act that left the collection before 2013). Geneva and Vaud also give the status of acts in force only
-but are not checked yet, Neuchâtel's portal publishes no status index, Zurich's and Jura's official pages cover the
-current collection only, and Schwyz is not crawled (its status comes from LexFind): these are listed as not checkable.
+also be an act that left the collection before 2013). Geneva, Vaud, Zurich and Jura give the status of their acts in
+force only, Neuchâtel's portal publishes no status index and Schwyz is not crawled: for these six (`LEXFIND_INDEX`)
+the index is the status table (results/cantons/status/<CT>.csv) completed by the acts LexFind lists with no version
+in force, dated by the end of their last version (tools/lexfind.py versions CT --inactive); the reason of a reference
+to such an act says the repeal comes from LexFind. Enactment dates come from each act's own heading (its title ends
+with its date, or Neuchâtel's heading starts with it) and LexFind's version history; a reference by title must name
+the kind of act the target's title names first ("loi" is not "décret"), and German titles are compared without
+genitive endings ("des Polizeigesetzes" / "Polizeigesetz"). Geneva's numbers are also read without a prefix
+("(LaCC; E 1 05)"), leaving out an act's own number in its heading.
 
 What is a reference (decided here, not by the kernel):
   number     the canton's systematic collection and a number: "BSG 661.11", "SG 371.100",
@@ -62,16 +68,19 @@ SEED = 20261211
 PREFIX = {"AG": ["SAR"], "AI": ["GS"], "AR": ["bGS"], "BE": ["BSG", "RSB"], "BL": ["SGS"], "BS": ["SG"],
           "FR": ["SGF", "RSF"], "GL": ["GS"], "GR": ["BR", "CSC"], "LU": ["SRL Nr\\.", "SRL"], "NW": ["NG"],
           "OW": ["GDB"], "SG": ["sGS"], "SH": ["SHR"], "SO": ["BGS"], "TG": ["RB"], "UR": ["RB"], "ZG": ["BGS"],
-          "VS": ["RS/VS", "SGS/VS", "RSVS"], "TI": ["RL"]}
+          "VS": ["RS/VS", "SGS/VS", "RSVS"], "TI": ["RL"],
+          "ZH": ["LS"], "JU": ["RSJU"], "NE": ["RSN"], "SZ": ["SRSZ"], "VD": ["BLV", "RSV"], "GE": ["rs/GE", "RSG"]}
 IN_FORCE_ONLY = {"TI"}  # the official index lists acts in force only; the acts that left it come from its archived states
-NOT_CHECKABLE = {
-    "GE": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
-    "VD": "the official source gives the status of acts in force only (no list of repealed acts, no repeal dates)",
-    "NE": "the official portal (rsn.ne.ch) publishes no index of its acts with their status (LexFind's is used for the status of citing acts, not yet as the index of targets)",
-    "ZH": "the official pages give the status of the acts in the current collection only (no list of repealed acts with dates was read)",
-    "JU": "the official pages give the status of the acts in the current collection only (no list of repealed acts with dates was read)",
-    "SZ": "the canton's website asks AI crawlers not to fetch it; LexFind's index is used for the status of citing acts, not yet as the index of targets"}
+# Cantons whose official source lists the acts in force only (GE, VD, ZH, JU) or no index at all (NE; SZ is not crawled):
+# the index of targets is the official status table (results/cantons/status/<CT>.csv) completed by LexFind's acts
+# with no version in force, dated by LexFind's version history (tools/lexfind.py).
+LEXFIND_INDEX = {"GE": "fr", "VD": "fr", "NE": "fr", "ZH": "de", "JU": "fr", "SZ": "de"}
+NOT_CHECKABLE = {}
 NUM = r"(\d{1,4}(?:\.\d+)*(?:[a-z])?|[IVX]+ [A-Z](?:/\d+)+)"
+# numbers of another shape: Schwyz "SRSZ 140.110" (not "SRSZ 1.1.2015", the date of an edition), Geneva "E 1 05",
+# "B 5 10.17", cited mostly without a prefix ("(LaCC; E 1 05)")
+NUM_BY = {"SZ": r"(\d{3}\.\d{3}(?:\.\d+)?)", "GE": r"([A-L] \d{1,2} \d\d(?:\.\d\d)?)"}
+BARE = {"GE"}  # numbers are also read without a prefix; a reference of an act to its own number is then left out
 LAW = {"de": r"(?:\w*[Gg]esetz(?:es|buch(?:es)?)?|\w*[Vv]erordnung|\w*[Dd]ekret(?:s|es)?|\w*[Rr]eglement(?:s|es)?|\w*[Bb]eschluss(?:es)?|"
              r"\w*[Vv]erfassung|\w*[Oo]rdnung|\w*[Vv]ereinbarung|\w*[Kk]onkordat(?:s|es)?)",
        "fr": r"(?:loi|règlement|arrêté|ordonnance|décret|constitution|concordat|convention)",
@@ -105,6 +114,8 @@ class Canton:
         self.CT = CT
         self.index = {}  # number -> (in force, abrogation date, title)
         self.dates = collections.defaultdict(set)  # (d, m, y) -> numbers
+        self.abbr = collections.defaultdict(set)
+        self.titles = collections.defaultdict(set)
         if CT == "TI":
             import official_reader as O
             import cantonal_dates as D
@@ -134,6 +145,9 @@ class Canton:
                 d, _ = TH.title_key(title)
                 if d:
                     self.dates[(d[2], d[1], d[0])].add(nr)
+        elif CT in LEXFIND_INDEX:
+            self.plang = LEXFIND_INDEX[CT]
+            self.lexfind_index()
         else:
             host, self.plang = S.LEXWORK[CT.lower()]
             idx = S.portal_index(CT.lower())
@@ -142,8 +156,6 @@ class Canton:
                 r = st.get(nr, {})
                 self.index[nr] = (not ab, r.get("abrogation_date", "") if ab else "", title)
         # enactment dates and abbreviations (rendering front matter of every language; portal records)
-        self.abbr = collections.defaultdict(set)
-        self.titles = collections.defaultdict(set)
         for lang_dir in sorted((ARFA / CT.lower()).iterdir()) if (ARFA / CT.lower()).is_dir() else []:
             for p in lang_dir.rglob("*.md"):
                 head = p.read_text(encoding="utf-8", errors="replace")[:3000]
@@ -177,13 +189,115 @@ class Canton:
         for nr, (flag, rdate) in S.rendering_acts(CT.lower(), self.plang).items():
             self.rflag[nr] = ("repealed" + (f" {rdate}" if rdate else "")) if flag.lower() == "false" else "in force"
         pre = "|".join(PREFIX.get(CT, []))
-        self.num_re = re.compile(r"(?<![\w/])(" + pre + r")\s*" + NUM + r"(?![\w.]*\d)") if pre else None
+        num = NUM_BY.get(CT, NUM)
+        self.num_re = re.compile(r"(?<![\w/])(" + pre + r")" + ("?" if CT in BARE else "") + r"\s*" + num + r"(?![\w.]*\d)") \
+            if pre else None
+        self.build_abbr_re()
+
+    def build_abbr_re(self):
         # abbreviations only (two capitals at least: "EG ZGB", "IVöB"); a short title in words ("Strafprozessordnung")
         # is often a federal act's name too
         good = sorted((a for a, ns in self.abbr.items() if a and sum(ch.isupper() for ch in a) >= 2 and len(a) <= 16),
                       key=len, reverse=True)
         self.abbr_re = re.compile(r"(?:§§?|Art\.|Artikel|art\.|article|articolo)\s*\d+[a-z]*[^.;§]{0,50}?(?<![\w-])(" +
                                   "|".join(re.escape(a) for a in good) + r")(?![\w-])") if good else None
+
+    def lexfind_index(self):
+        """The official status table, completed by LexFind's acts with no version in force (repealed, dated by the
+        end of their last version when LexFind's version history is cached). Enactment dates: LexFind's
+        `family_active_since` (cached act records) and dates in the titles; each act's own heading adds its date
+        while the acts are read (`front`)."""
+        import lexfind as LF
+        CT = self.CT
+        self.src = {}
+        official = {nr: r for (ct, nr), r in S.load().items() if ct == CT}
+        lf = collections.defaultdict(list)
+        for r in LF.load_index(CT):
+            if r["number"]:
+                lf[LF.norm(r["number"])].append(r)
+        for nr, r in official.items():
+            st = r["official_status"]
+            if st not in ("in_force", "abrogated") and nr in lf:  # unknown: LexFind decides
+                st = "in_force" if any(x["is_active"] == "true" for x in lf[nr]) else "abrogated"
+            # an act of the official collection with an unknown status counts as in force
+            self.index[nr] = (st != "abrogated", r["abrogation_date"] if st == "abrogated" else "", r["title"])
+            self.src[nr] = r["source"]
+        for nr, rs in sorted(lf.items()):
+            recs = [LF.CACHE / "tol" / f"{x['lexfind_id']}.json" for x in rs]
+            recs = [json.loads(q.read_bytes()) for q in recs if q.exists()]
+            # the earliest family start: later families may be amending acts ("loi du 19 décembre 2006 modifiant
+            # le code de procédure civile" is not the code)
+            starts = sorted(LF.dmy(v.get("family_active_since")) for rec in recs for fam in rec.get("families") or []
+                            for grp in fam for v in grp if LF.dmy(v.get("family_active_since")))
+            if starts:
+                y, m, dd = map(int, starts[0].split("-"))
+                self.dates[(dd, m, y)].add(nr)
+            for x in rs:
+                self.titles[nr].add(re.sub(r"\s*-->.*$", "", x["title"]))
+            if nr in self.index:
+                continue
+            active = any(x["is_active"] == "true" for x in rs)
+            ends = sorted(LF.summary(rec)["inactive_since"] for rec in recs) if not active else []
+            self.index[nr] = (active, ends[-1] if ends else "", rs[0]["title"])
+            self.src[nr] = "lexfind"
+        for nr, (_, _, title) in self.index.items():
+            self.titles[nr].add(title)
+            self.title_facts(nr, title)
+
+    # the act's own date ends its title ("... du 11 octobre 2012", "(vom 17. Oktober 1946)", "(LaCC) du 8 octobre 2025 (*)")
+    # or, in Neuchâtel's headings, follows its number ("813.103 9 mai 2007 Arrêté ..."); a date inside the title is
+    # another act's ("Loi d'introduction de la loi fédérale du 13 mars 1964 sur le travail")
+    DATE_END = re.compile(r"(?:\b(?:vom|Vom|du|del)\s+|\()(\d{1,2})(?:\.|er|°)?\s*([A-Za-zäéèû]+)\.?\s+(\d{4})\)?"
+                          r"(?:\s*\([^()]*\))*\s*[.,;:]?\s*$")
+    DATE_START = re.compile(r"^\s*[\d.]*\s*(\d{1,2})(?:\.|er|°)?\s*([A-Za-zäéèû]+)\.?\s+(\d{4})\b")
+    ABBR = re.compile(r"\(([^()]{2,40})\)")
+
+    def title_facts(self, nr, title):
+        """Enactment date and abbreviations written in a title ("... du 11 octobre 2012 (LaCC)")."""
+        import cantonal_dates as D
+        # a title naming a federal act ends with that act's date ("Loi d'introduction de la loi fédérale sur le
+        # travail ..., du 13 mars 1964"): only a date opening the heading counts there
+        m = self.DATE_START.match(title) if FEDERAL.search(title) else (self.DATE_END.search(title) or self.DATE_START.match(title))
+        if m:
+            mon = D.MONTHS_BY_LANG[self.plang].get(m.group(2).lower())
+            if mon:
+                self.dates[(int(m.group(1)), mon, int(m.group(3)))].add(nr)
+        for m in self.ABBR.finditer(title):
+            for piece in re.split(r"[;,]|\s[-–]\s", m.group(1)):
+                piece = piece.strip()
+                if 2 <= len(piece) <= 16 and " " not in piece.strip(".") and sum(ch.isupper() for ch in piece) >= 2 \
+                        and self.act_abbr(piece):
+                    self.abbr[piece].add(nr)
+
+    def act_abbr(self, a):
+        """Shaped like the abbreviation of an act, not of a term in its title ("EMS", "KKJPD"): French and Italian
+        ones start with the kind of act (LaCC, RCEPF, ASUBEn), German ones end with it (PolG, KVV, UniO)."""
+        a = re.sub(r"[-./]?\d+$", "", a.strip("."))
+        if self.plang == "de":
+            return bool(re.search(r"(?:G|V|VO|O|R|B|K|E)$", a))
+        return a[:1] in "LRAODC"
+
+    def front(self, nr, segs):
+        """An act of the canton read in full: the title and date in its heading (before the first article)."""
+        if nr not in self.index:
+            return
+        head = []
+        for where, kind, text in segs[:12]:
+            if where or kind != "body":
+                break
+            head.append(text)
+        head = " ".join(" ".join(head).split())[:400]
+        # the heading ends where the preamble or the state of the text begins: what follows cites other acts
+        m = re.search(r"\b(?:vu|vus|gestützt|in Ausführung|Le Conseil|Le Grand Conseil|LE GRAND CONSEIL|LE CONSEIL|"
+                      r"Der Regierungsrat|Der Kantonsrat|Der Grosse Rat|Der Landrat|Le Gouvernement|Le Département|"
+                      r"Le Parlement|Das Volk|Le peuple|Die Kantone|Der Erziehungsrat|Etat au|État au|Stand)\b", head)
+        head = head[:m.start()] if m else head
+        # Geneva's heading starts with the state of the text ("Texte en vigueur Dernières modifications au 1er juillet 2025")
+        head = re.sub(r"^Texte en vigueur\s*(?:Dernières modifications au \d{1,2}(?:er)? \w+ \d{4}\s*)?", "", head)
+        if not head:
+            return
+        self.title_facts(nr, head)
+        self.titles[nr].add(head[:200])
 
     def status(self, nr):
         """Python mirror of linkStatus on the canton's index: 0 not found, 1 repealed, 3 in force."""
@@ -217,6 +331,28 @@ def ti_ingress(segs):
     return out
 
 
+TYPES = {"de": ["gesetz", "verordnung", "dekret", "reglement", "beschluss", "verfassung", "ordnung", "vereinbarung", "konkordat"],
+         "fr": ["loi", "règlement", "arrêté", "ordonnance", "décret", "constitution", "concordat", "convention"],
+         "it": ["legge", "regolamento", "decreto", "ordinanza", "costituzione", "concordato", "convenzione"]}
+
+
+def act_type(text, lang):
+    """The first kind of act named in a title ("Règlement d'application de l'ordonnance ..." -> règlement;
+    "Polizeigesetzes" -> gesetz), or None."""
+    t = text.lower()
+    best = None
+    for w in TYPES[lang]:
+        m = re.search((r"" if lang == "de" else r"\b") + re.escape(w), t)
+        if m and (best is None or (m.start(), -len(w)) < best[0]):
+            best = ((m.start(), -len(w)), w)
+    return best[1] if best else None
+
+
+def stem(w):
+    """A German genitive or plural ending dropped ("gesetzes" -> "gesetz", "verordnungen" -> "verordnung")."""
+    return re.sub(r"(?:es|s|en|n)$", "", w) if len(w) > 6 else w
+
+
 def refs_in(C, lang, where, kind, text, fed_abbrs):
     """[(start, end, number or None, how, reason)]"""
     import cantonal_dates as D
@@ -238,16 +374,30 @@ def refs_in(C, lang, where, kind, text, fed_abbrs):
             if mon is None:
                 continue
             nrs = C.dates.get((int(m.group(2)), mon, int(m.group(4))), set())
+            if nrs and C.CT in LEXFIND_INDEX:  # the kind of act cited must be the kind the title names first
+                kind_ = act_type(m.group(1), lang)
+                def fits(n):
+                    kinds = {act_type(t, lang) for t in C.titles[n] if t} - {None}
+                    return not kinds or kind_ in kinds
+                nrs = {n for n in nrs if fits(n)}
             if not nrs:
                 out.append((m.start(), m.end(), None, "title", "no act of the canton with this enactment date"))
                 continue
             # the words of the cited title must share a word with the act's title (also with one candidate)
             after = re.split(r"[;(:]|\.\s", text[m.end():m.end() + 110])[0]
+            if C.CT in LEXFIND_INDEX and re.search(r"\b(?:modifiant|portant modification|ändernd|zur Änderung|che modifica)\b",
+                                                   text[m.start():m.end()] + " " + after[:40]):
+                out.append((m.start(), m.end(), None, "title", "an amending act (not in the systematic collection)"))
+                continue
             if not re.match(r"\s*(?:über|betreffend|zur|zum|für|sur|concernant|relatif|relative|sul|sulla|sui|concernente|che|per)\b", after):
                 after = ""
             words = set(w.lower() for w in re.findall(r"\w{5,}", text[m.start():m.start(3)] + " " + after)) - STOP
-            sc = sorted(((max((len(words & set(w.lower() for w in re.findall(r"\w{5,}", t))) for t in C.titles[n]), default=0), n)
-                         for n in nrs), reverse=True)
+            if C.CT in LEXFIND_INDEX:  # a cited title is often in the genitive ("des Polizeigesetzes" / "Polizeigesetz")
+                words = {stem(w) for w in words}
+                tw = lambda t: {stem(w.lower()) for w in re.findall(r"\w{5,}", t)}
+            else:
+                tw = lambda t: set(w.lower() for w in re.findall(r"\w{5,}", t))
+            sc = sorted(((max((len(words & tw(t)) for t in C.titles[n]), default=0), n) for n in nrs), reverse=True)
             if sc[0][0] == 0:
                 out.append((m.start(), m.end(), None, "title", "an act of the canton has this date, but its title does not match"))
                 continue
@@ -291,15 +441,20 @@ def run(acts, write=True, show=False):
     rows_all, summ = [], {"cantons": {}, "not_checkable": NOT_CHECKABLE}
     by = collections.defaultdict(list)
     for a in acts:
-        if a[0] in PREFIX and (a[0].lower() in S.LEXWORK or a[0] in IN_FORCE_ONLY):
+        if a[0] in PREFIX and (a[0].lower() in S.LEXWORK or a[0] in IN_FORCE_ONLY or a[0] in LEXFIND_INDEX):
             by[(a[0], a[1])].append(a)
     cantons = {}
     for (CT, lang) in sorted(by):
         C = cantons.get(CT) or cantons.setdefault(CT, Canton(CT))
         c = collections.Counter()
         lean_acts = []
-        for ct, lg, number, source in by[(CT, lang)]:
-            segs = T.read_act(ct, lg, number, source)
+        texts = [(a, T.read_act(*a)) for a in by[(CT, lang)]]
+        if CT in LEXFIND_INDEX:  # each act's heading gives its enactment date and abbreviation
+            for a, segs in texts:
+                if segs:
+                    C.front(a[2], segs)
+            C.build_abbr_re()
+        for (ct, lg, number, source), segs in texts:
             if segs is None:
                 continue
             citing = (status.get((CT, number)) or {}).get("official_status", "unknown")
@@ -311,6 +466,8 @@ def run(acts, write=True, show=False):
                 in_clause = (where in clause and where != "") if kind == "body" else bool(CLAUSE.search(text))
                 in_preamble = kind == "body" and where == "" and (bool(T.PREAMBLE.match(text)) or i in ingress)
                 for a, e, nr, how, why in refs_in(C, lang, where, kind, text, fed_abbrs):
+                    if CT in BARE and nr == number:
+                        continue  # the act's own number (its heading)
                     r = {"canton": CT, "lang": lang, "number": number, "citing_status": citing, "where": where, "context": kind,
                          "how": how, "span": " ".join(text[a:e].split()), "target": nr or "", "reason": why, "source": source,
                          "page": page, "excerpt": "… " + " ".join(text[max(0, a - 110):e + 110].split()) + " …"}
@@ -337,6 +494,10 @@ def run(acts, write=True, show=False):
                             last, gone = w
                             r["reason"] = (r["reason"] + "; " if r["reason"] else "") + (f"listed in the official index of acts in force until "
                                                                          f"{last}, no longer listed on {gone}")
+                        if st == 1 and getattr(C, "src", {}).get(nr) == "lexfind":
+                            r["reason"] = (r["reason"] + "; " if r["reason"] else "") + (
+                                "repealed according to LexFind (no version in force"
+                                + (f"; last version until {info[1]})" if info[1] else ")"))
                         if cls != "ok" and in_clause:
                             cls = "in_repeal_amend_or_transition_clause"
                         elif cls != "ok" and in_preamble:
@@ -386,6 +547,10 @@ def write_index(C):
            "(its archived states, tools/ti_history.py: `inForce = false`) and the old numbers of before 2019 continued under one\n"
            "current number (that act's status); `inCorpus = true`. A number in none of them is status 0. -/"
            if C.CT in IN_FORCE_ONLY else
+           f"The index of {C.CT}'s acts: the official status table (results/cantons/status/{C.CT}.csv) and the acts\n"
+           "LexFind lists with no version in force (tools/lexfind.py): one entry per act number, `inForce` = not\n"
+           "abrogated, `inCorpus = true`. -/"
+           if C.CT in LEXFIND_INDEX else
            f"The official index of {C.CT}'s acts (LexWork portal, `show_abrogated=true`): one entry per act number,\n"
            "`inForce` = not abrogated, `inCorpus = true`. -/")
         + "\n\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\n\n"

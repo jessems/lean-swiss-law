@@ -208,7 +208,6 @@ theorem x_452_650_1_ok : check D.SZ_de.x_452_650_1 = [] := by decide +kernel
 theorem x_452_660_1_ok : check D.SZ_de.x_452_660_1 = [] := by decide +kernel
 theorem x_452_710_1_ok : check D.SZ_de.x_452_710_1 = [] := by decide +kernel
 theorem x_452_810_1_ok : check D.SZ_de.x_452_810_1 = [] := by decide +kernel
-theorem x_452_910_1_ok : check D.SZ_de.x_452_910_1 = [] := by decide +kernel
 theorem x_453_110_1_ok : check D.SZ_de.x_453_110_1 = [] := by decide +kernel
 theorem x_453_120_1_ok : check D.SZ_de.x_453_120_1 = [] := by decide +kernel
 theorem x_453_210_1_ok : check D.SZ_de.x_453_210_1 = [] := by decide +kernel
@@ -347,7 +346,6 @@ theorem x_781_100_ok : check D.SZ_de.x_781_100 = [] := by decide +kernel
 theorem x_781_211_ok : check D.SZ_de.x_781_211 = [] := by decide +kernel
 theorem x_781_310_ok : check D.SZ_de.x_781_310 = [] := by decide +kernel
 theorem x_781_310_1_ok : check D.SZ_de.x_781_310_1 = [] := by decide +kernel
-theorem x_781_310_3_ok : check D.SZ_de.x_781_310_3 = [] := by decide +kernel
 theorem x_781_321_ok : check D.SZ_de.x_781_321 = [] := by decide +kernel
 theorem x_781_330_ok : check D.SZ_de.x_781_330 = [] := by decide +kernel
 theorem x_781_330_1_ok : check D.SZ_de.x_781_330_1 = [] := by decide +kernel

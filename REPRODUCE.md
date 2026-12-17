@@ -264,6 +264,34 @@ python3 -I tools/cantonal_fedrefs.py only ZH_de JU_fr SZ_de && python3 -I tools/
 Schwyz's findings are facts about LexFind's copy of its PDFs until confirmed in the official text.
 Neuchâtel's and Schwyz's status comes from LexFind, not from the canton.
 
+PDF-only acts of the other cantons (in the text-only layer because their rendering is text extracted
+from a PDF) join the numbering check when their PDF prints article headings: LexFind's copy of the
+canton's PDF is read from its layout and added to the canton's module, each act marked with its
+source (`/-- CT number [lexfind-pdf] -/`); acts without article headings stay text-only. Only acts
+the canton's status table lists in force are added, and only in cantons whose reference checks can
+run again with them (a LexWork canton needs its cached portal index: Graubünden's portal does not
+answer, so its PDF-only acts stay text-only for now). The candidates are the text-only list as it is
+without any supplement (`textonly_acts.build(main_only=True)`), so the command gives the same result
+when run again. The calibration leaves out sequences that were themselves read from a PDF.
+
+```sh
+python3 -I tools/lexfind.py pdf <CT> --number ...  # the PDFs of the text-only acts (results/cantons/textonly/acts.csv)
+python3 -I tools/pdf_layout.py supplement          # -> .cache/official/sequences/supplement/<CT>_<lang>.json
+python3 -I tools/consistency_build.py
+python3 -I tools/textonly_acts.py
+python3 -I tools/cantonal_dates.py only <CT_lang ...> && python3 -I tools/cantonal_dates.py textonly
+python3 -I tools/cantonal_fedrefs.py only <CT_lang ...> && python3 -I tools/cantonal_fedrefs.py textonly
+```
+
+References to acts of the same canton in Geneva, Vaud, Neuchâtel, Zurich, Jura and Schwyz: the index
+of targets is the canton's status table completed by the acts LexFind lists with no version in force,
+dated by the end of their last version.
+
+```sh
+python3 -I tools/lexfind.py versions GE --inactive   # likewise VD, ZH, JU (NE and SZ above)
+python3 -I tools/cantonal_canrefs.py only GE_fr VD_fr NE_fr ZH_de JU_fr SZ_de
+```
+
 ### Text-only layer: dates in acts published as PDF (all cantons)
 
 Acts whose benjamin-arfa/swiss-law file is text extracted from a PDF and that no structured or

@@ -507,6 +507,7 @@ theorem x_730_100_ok : invalid D.BS_de.x_730_100 = [] := by decide +kernel
 theorem x_730_110_ok : invalid D.BS_de.x_730_110 = [] := by decide +kernel
 theorem x_730_115_ok : invalid D.BS_de.x_730_115 = [] := by decide +kernel
 theorem x_730_120_ok : invalid D.BS_de.x_730_120 = [] := by decide +kernel
+theorem x_730_150_ok : invalid D.BS_de.x_730_150 = [] := by decide +kernel
 theorem x_730_210_ok : invalid D.BS_de.x_730_210 = [] := by decide +kernel
 theorem x_730_310_ok : invalid D.BS_de.x_730_310 = [] := by decide +kernel
 theorem x_730_320_ok : invalid D.BS_de.x_730_320 = [] := by decide +kernel

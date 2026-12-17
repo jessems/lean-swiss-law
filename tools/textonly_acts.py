@@ -26,6 +26,7 @@ Acts marked `is_active: false` are left out. An act with less than 200 character
 listed with status `empty` and not read.
 """
 import csv
+import json
 import io
 import sys
 from pathlib import Path
@@ -47,9 +48,15 @@ COLS = ["canton", "lang", "number", "source", "status", "chars", "page"]
 MIN_CHARS = 200
 
 
-def build():
+def build(main_only=False):
+    """The text-only list as CSV text. main_only: count as numbered only the acts of each canton's main source,
+    so that the acts tools/pdf_layout.py supplement added are listed again (its candidates)."""
     with open(NUMBERING, newline="") as f:
-        numbering = {(r["canton"], r["lang"], r["number"]) for r in csv.DictReader(f)}
+        rows_ = list(csv.DictReader(f))
+    if main_only:
+        main = json.loads((NUMBERING.parent / "summary.json").read_text())["sources"]
+        rows_ = [r for r in rows_ if r["source"] == main.get(f"{r['canton']}/{r['lang']}")]
+    numbering = {(r["canton"], r["lang"], r["number"]) for r in rows_}
     zh = {}
     if ZH_LOG.exists():
         with open(ZH_LOG, newline="") as f:

@@ -9,6 +9,7 @@ open ChLaw.Consistency
 
 theorem x_111_1_ok : check D.SG_de.x_111_1 = [] := by decide +kernel
 theorem x_113_1_ok : check D.SG_de.x_113_1 = [] := by decide +kernel
+theorem x_113_11_ok : check D.SG_de.x_113_11 = [] := by decide +kernel
 theorem x_115_1_ok : check D.SG_de.x_115_1 = [] := by decide +kernel
 theorem x_115_2_ok : check D.SG_de.x_115_2 = [] := by decide +kernel
 theorem x_115_3_ok : check D.SG_de.x_115_3 = [] := by decide +kernel
@@ -268,8 +269,8 @@ theorem x_325_21_ok : check D.SG_de.x_325_21 = [] := by decide +kernel
 theorem x_325_211_ok : check D.SG_de.x_325_211 = [] := by decide +kernel
 theorem x_325_41_ok : check D.SG_de.x_325_41 = [] := by decide +kernel
 theorem x_325_51_ok : check D.SG_de.x_325_51 = [] := by decide +kernel
-theorem x_325_921_0_ok : check D.SG_de.x_325_921_0 = [] := by decide +kernel
 theorem x_325_921_ok : check D.SG_de.x_325_921 = [] := by decide +kernel
+theorem x_325_921_0_ok : check D.SG_de.x_325_921_0 = [] := by decide +kernel
 theorem x_325_922_ok : check D.SG_de.x_325_922 = [] := by decide +kernel
 theorem x_325_924_ok : check D.SG_de.x_325_924 = [] := by decide +kernel
 theorem x_326_31_ok : check D.SG_de.x_326_31 = [] := by decide +kernel
@@ -283,8 +284,8 @@ theorem x_331_41_ok : check D.SG_de.x_331_41 = [] := by decide +kernel
 theorem x_331_42_ok : check D.SG_de.x_331_42 = [] := by decide +kernel
 theorem x_331_43_ok : check D.SG_de.x_331_43 = [] := by decide +kernel
 theorem x_331_441_ok : check D.SG_de.x_331_441 = [] := by decide +kernel
-theorem x_331_538_1_ok : check D.SG_de.x_331_538_1 = [] := by decide +kernel
 theorem x_331_538_ok : check D.SG_de.x_331_538 = [] := by decide +kernel
+theorem x_331_538_1_ok : check D.SG_de.x_331_538_1 = [] := by decide +kernel
 theorem x_331_539_ok : check D.SG_de.x_331_539 = [] := by decide +kernel
 theorem x_350_1_ok : check D.SG_de.x_350_1 = [] := by decide +kernel
 theorem x_350_2_ok : check D.SG_de.x_350_2 = [] := by decide +kernel
@@ -297,6 +298,7 @@ theorem x_353_92_ok : check D.SG_de.x_353_92 = [] := by decide +kernel
 theorem x_355_2_ok : check D.SG_de.x_355_2 = [] := by decide +kernel
 theorem x_355_20_ok : check D.SG_de.x_355_20 = [] := by decide +kernel
 theorem x_355_21_ok : check D.SG_de.x_355_21 = [] := by decide +kernel
+theorem x_355_211_ok : check D.SG_de.x_355_211 = [] := by decide +kernel
 theorem x_361_0_ok : check D.SG_de.x_361_0 = [] := by decide +kernel
 theorem x_361_11_ok : check D.SG_de.x_361_11 = [] := by decide +kernel
 theorem x_371_1_ok : check D.SG_de.x_371_1 = [] := by decide +kernel
@@ -529,8 +531,8 @@ theorem x_737_7_ok : check D.SG_de.x_737_7 = [] := by decide +kernel
 theorem x_738_3_ok : check D.SG_de.x_738_3 = [] := by decide +kernel
 theorem x_741_1_ok : check D.SG_de.x_741_1 = [] := by decide +kernel
 theorem x_741_11_ok : check D.SG_de.x_741_11 = [] := by decide +kernel
-theorem x_741_115_1_ok : check D.SG_de.x_741_115_1 = [] := by decide +kernel
 theorem x_741_115_ok : check D.SG_de.x_741_115 = [] := by decide +kernel
+theorem x_741_115_1_ok : check D.SG_de.x_741_115_1 = [] := by decide +kernel
 theorem x_741_12_ok : check D.SG_de.x_741_12 = [] := by decide +kernel
 theorem x_741_123_ok : check D.SG_de.x_741_123 = [] := by decide +kernel
 theorem x_741_2_ok : check D.SG_de.x_741_2 = [] := by decide +kernel
@@ -646,12 +648,12 @@ theorem x_854_11_ok : check D.SG_de.x_854_11 = [] := by decide +kernel
 theorem x_854_311_ok : check D.SG_de.x_854_311 = [] := by decide +kernel
 theorem x_854_312_ok : check D.SG_de.x_854_312 = [] := by decide +kernel
 theorem x_854_350_ok : check D.SG_de.x_854_350 = [] := by decide +kernel
+theorem x_854_351_ok : check D.SG_de.x_854_351 = [] := by decide +kernel
 theorem x_854_351_0_ok : check D.SG_de.x_854_351_0 = [] := by decide +kernel
 theorem x_854_351_00_ok : check D.SG_de.x_854_351_00 = [] := by decide +kernel
 theorem x_854_351_1_ok : check D.SG_de.x_854_351_1 = [] := by decide +kernel
 theorem x_854_351_2_ok : check D.SG_de.x_854_351_2 = [] := by decide +kernel
 theorem x_854_351_3_ok : check D.SG_de.x_854_351_3 = [] := by decide +kernel
-theorem x_854_351_ok : check D.SG_de.x_854_351 = [] := by decide +kernel
 theorem x_854_353_ok : check D.SG_de.x_854_353 = [] := by decide +kernel
 theorem x_854_371_ok : check D.SG_de.x_854_371 = [] := by decide +kernel
 theorem x_854_373_ok : check D.SG_de.x_854_373 = [] := by decide +kernel
@@ -696,12 +698,14 @@ theorem x_914_371_ok : check D.SG_de.x_914_371 = [] := by decide +kernel
 theorem x_914_372_ok : check D.SG_de.x_914_372 = [] := by decide +kernel
 theorem x_914_41_ok : check D.SG_de.x_914_41 = [] := by decide +kernel
 theorem x_914_45_ok : check D.SG_de.x_914_45 = [] := by decide +kernel
+theorem x_914_5_ok : check D.SG_de.x_914_5 = [] := by decide +kernel
 theorem x_921_1_ok : check D.SG_de.x_921_1 = [] := by decide +kernel
 theorem x_941_1_ok : check D.SG_de.x_941_1 = [] := by decide +kernel
 theorem x_941_10_ok : check D.SG_de.x_941_10 = [] := by decide +kernel
 theorem x_941_112_ok : check D.SG_de.x_941_112 = [] := by decide +kernel
 theorem x_941_113_ok : check D.SG_de.x_941_113 = [] := by decide +kernel
 theorem x_941_114_ok : check D.SG_de.x_941_114 = [] := by decide +kernel
+theorem x_941_12_ok : check D.SG_de.x_941_12 = [] := by decide +kernel
 theorem x_941_13_ok : check D.SG_de.x_941_13 = [] := by decide +kernel
 theorem x_941_21_ok : check D.SG_de.x_941_21 = [] := by decide +kernel
 theorem x_941_22_ok : check D.SG_de.x_941_22 = [] := by decide +kernel

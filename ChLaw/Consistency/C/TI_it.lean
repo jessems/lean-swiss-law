@@ -179,6 +179,7 @@ theorem x_343_520_ok : check D.TI_it.x_343_520 = [] := by decide +kernel
 theorem x_343_530_ok : check D.TI_it.x_343_530 = [] := by decide +kernel
 theorem x_343_540_ok : check D.TI_it.x_343_540 = [] := by decide +kernel
 theorem x_343_550_ok : check D.TI_it.x_343_550 = [] := by decide +kernel
+theorem x_350_150_ok : check D.TI_it.x_350_150 = [("art_4", 2, 4)] := by decide +kernel
 theorem x_400_100_ok : check D.TI_it.x_400_100 = [] := by decide +kernel
 theorem x_400_110_ok : check D.TI_it.x_400_110 = [("art_34/para_2", 2, 2)] := by decide +kernel
 theorem x_400_120_ok : check D.TI_it.x_400_120 = [] := by decide +kernel
@@ -407,6 +408,7 @@ theorem x_805_110_ok : check D.TI_it.x_805_110 = [] := by decide +kernel
 theorem x_806_100_ok : check D.TI_it.x_806_100 = [] := by decide +kernel
 theorem x_806_110_ok : check D.TI_it.x_806_110 = [] := by decide +kernel
 theorem x_806_150_ok : check D.TI_it.x_806_150 = [] := by decide +kernel
+theorem x_809_100_ok : check D.TI_it.x_809_100 = [] := by decide +kernel
 theorem x_811_100_ok : check D.TI_it.x_811_100 = [] := by decide +kernel
 theorem x_811_350_ok : check D.TI_it.x_811_350 = [] := by decide +kernel
 theorem x_811_400_ok : check D.TI_it.x_811_400 = [] := by decide +kernel
@@ -602,6 +604,7 @@ theorem x_946_100_ok : check D.TI_it.x_946_100 = [] := by decide +kernel
 theorem x_946_110_ok : check D.TI_it.x_946_110 = [] := by decide +kernel
 theorem x_947_100_ok : check D.TI_it.x_947_100 = [] := by decide +kernel
 theorem x_948_100_ok : check D.TI_it.x_948_100 = [] := by decide +kernel
+theorem x_948_200_ok : check D.TI_it.x_948_200 = [] := by decide +kernel
 theorem x_951_100_ok : check D.TI_it.x_951_100 = [] := by decide +kernel
 theorem x_951_110_ok : check D.TI_it.x_951_110 = [] := by decide +kernel
 theorem x_951_205_ok : check D.TI_it.x_951_205 = [] := by decide +kernel

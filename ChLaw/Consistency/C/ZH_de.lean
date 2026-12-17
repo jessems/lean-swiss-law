@@ -19,7 +19,7 @@ theorem x_131_3_ok : check D.ZH_de.x_131_3 = [] := by decide +kernel
 theorem x_131_5_ok : check D.ZH_de.x_131_5 = [] := by decide +kernel
 theorem x_131_6_ok : check D.ZH_de.x_131_6 = [] := by decide +kernel
 theorem x_132_1_ok : check D.ZH_de.x_132_1 = [] := by decide +kernel
-theorem x_132_11_ok : check D.ZH_de.x_132_11 = [("", 46, 187), ("", 187, 6), ("", 28, 3), ("art_187", 0, 2)] := by decide +kernel
+theorem x_132_11_ok : check D.ZH_de.x_132_11 = [] := by decide +kernel
 theorem x_132_2_ok : check D.ZH_de.x_132_2 = [] := by decide +kernel
 theorem x_132_21_ok : check D.ZH_de.x_132_21 = [] := by decide +kernel
 theorem x_141_1_ok : check D.ZH_de.x_141_1 = [] := by decide +kernel
@@ -187,7 +187,7 @@ theorem x_252_1_ok : check D.ZH_de.x_252_1 = [] := by decide +kernel
 theorem x_252_5_ok : check D.ZH_de.x_252_5 = [] := by decide +kernel
 theorem x_281_ok : check D.ZH_de.x_281 = [] := by decide +kernel
 theorem x_281_1_ok : check D.ZH_de.x_281_1 = [] := by decide +kernel
-theorem x_281_11_ok : check D.ZH_de.x_281_11 = [("", 4, 147), ("", 147, 3)] := by decide +kernel
+theorem x_281_11_ok : check D.ZH_de.x_281_11 = [] := by decide +kernel
 theorem x_281_2_ok : check D.ZH_de.x_281_2 = [] := by decide +kernel
 theorem x_281_51_ok : check D.ZH_de.x_281_51 = [] := by decide +kernel
 theorem x_283_1_ok : check D.ZH_de.x_283_1 = [] := by decide +kernel
@@ -609,7 +609,7 @@ theorem x_704_12_ok : check D.ZH_de.x_704_12 = [("art_11", 2, 7), ("art_12", 3, 
 theorem x_704_13_ok : check D.ZH_de.x_704_13 = [] := by decide +kernel
 theorem x_704_14_ok : check D.ZH_de.x_704_14 = [] := by decide +kernel
 theorem x_704_15_ok : check D.ZH_de.x_704_15 = [] := by decide +kernel
-theorem x_704_16_ok : check D.ZH_de.x_704_16 = [("", 3, 2)] := by decide +kernel
+theorem x_704_16_ok : check D.ZH_de.x_704_16 = [] := by decide +kernel
 theorem x_710_2_ok : check D.ZH_de.x_710_2 = [] := by decide +kernel
 theorem x_710_3_ok : check D.ZH_de.x_710_3 = [] := by decide +kernel
 theorem x_710_31_ok : check D.ZH_de.x_710_31 = [] := by decide +kernel
@@ -684,7 +684,7 @@ theorem x_810_4_ok : check D.ZH_de.x_810_4 = [] := by decide +kernel
 theorem x_810_5_ok : check D.ZH_de.x_810_5 = [] := by decide +kernel
 theorem x_810_6_ok : check D.ZH_de.x_810_6 = [] := by decide +kernel
 theorem x_811_11_ok : check D.ZH_de.x_811_11 = [] := by decide +kernel
-theorem x_811_21_ok : check D.ZH_de.x_811_21 = [("", 11, 13), ("", 21, 23), ("", 27, 29)] := by decide +kernel
+theorem x_811_21_ok : check D.ZH_de.x_811_21 = [] := by decide +kernel
 theorem x_811_241_ok : check D.ZH_de.x_811_241 = [] := by decide +kernel
 theorem x_811_242_ok : check D.ZH_de.x_811_242 = [] := by decide +kernel
 theorem x_811_341_ok : check D.ZH_de.x_811_341 = [] := by decide +kernel
@@ -695,8 +695,8 @@ theorem x_811_4_ok : check D.ZH_de.x_811_4 = [] := by decide +kernel
 theorem x_811_41_ok : check D.ZH_de.x_811_41 = [] := by decide +kernel
 theorem x_811_42_ok : check D.ZH_de.x_811_42 = [] := by decide +kernel
 theorem x_811_43_ok : check D.ZH_de.x_811_43 = [] := by decide +kernel
-theorem x_811_61_ok : check D.ZH_de.x_811_61 = [("", 15, 23), ("", 23, 15)] := by decide +kernel
-theorem x_812_1_ok : check D.ZH_de.x_812_1 = [("", 35, 43), ("", 44, 14)] := by decide +kernel
+theorem x_811_61_ok : check D.ZH_de.x_811_61 = [] := by decide +kernel
+theorem x_812_1_ok : check D.ZH_de.x_812_1 = [] := by decide +kernel
 theorem x_812_4_ok : check D.ZH_de.x_812_4 = [] := by decide +kernel
 theorem x_813_11_ok : check D.ZH_de.x_813_11 = [] := by decide +kernel
 theorem x_813_111_ok : check D.ZH_de.x_813_111 = [] := by decide +kernel
@@ -761,7 +761,7 @@ theorem x_836_1_ok : check D.ZH_de.x_836_1 = [] := by decide +kernel
 theorem x_836_11_ok : check D.ZH_de.x_836_11 = [] := by decide +kernel
 theorem x_837_1_ok : check D.ZH_de.x_837_1 = [] := by decide +kernel
 theorem x_837_11_ok : check D.ZH_de.x_837_11 = [] := by decide +kernel
-theorem x_837_15_ok : check D.ZH_de.x_837_15 = [("", 5, 17), ("", 17, 59), ("", 59, 3), ("art_59d", 0, 2)] := by decide +kernel
+theorem x_837_15_ok : check D.ZH_de.x_837_15 = [("", 5, 59), ("", 59, 3), ("art_59d", 0, 2)] := by decide +kernel
 theorem x_841_ok : check D.ZH_de.x_841 = [] := by decide +kernel
 theorem x_841_1_ok : check D.ZH_de.x_841_1 = [] := by decide +kernel
 theorem x_851_1_ok : check D.ZH_de.x_851_1 = [] := by decide +kernel
@@ -770,7 +770,7 @@ theorem x_851_13_ok : check D.ZH_de.x_851_13 = [] := by decide +kernel
 theorem x_851_14_ok : check D.ZH_de.x_851_14 = [] := by decide +kernel
 theorem x_851_5_ok : check D.ZH_de.x_851_5 = [] := by decide +kernel
 theorem x_852_1_ok : check D.ZH_de.x_852_1 = [] := by decide +kernel
-theorem x_852_11_ok : check D.ZH_de.x_852_11 = [("", 14, 32), ("", 32, 13)] := by decide +kernel
+theorem x_852_11_ok : check D.ZH_de.x_852_11 = [] := by decide +kernel
 theorem x_852_12_ok : check D.ZH_de.x_852_12 = [] := by decide +kernel
 theorem x_852_13_ok : check D.ZH_de.x_852_13 = [] := by decide +kernel
 theorem x_852_14_ok : check D.ZH_de.x_852_14 = [] := by decide +kernel

@@ -9,14 +9,10 @@ set_option maxHeartbeats 0
 namespace ChLaw.Refs.C.T_SG_de
 open ChLaw ChLaw.Refs
 
-theorem x_113_11_keys : fkeysOk D.T_SG_de.x_113_11 = true := by decide +kernel
-theorem x_113_11_ok : refReport Index.ix D.T_SG_de.x_113_11 = ([], 0) := by decide +kernel
 theorem x_215_15_keys : fkeysOk D.T_SG_de.x_215_15 = true := by decide +kernel
 theorem x_215_15_ok : refReport Index.ix D.T_SG_de.x_215_15 = ([], 0) := by decide +kernel
 theorem x_311_3_keys : fkeysOk D.T_SG_de.x_311_3 = true := by decide +kernel
 theorem x_311_3_ok : refReport Index.ix D.T_SG_de.x_311_3 = ([], 1) := by decide +kernel
-theorem x_355_211_keys : fkeysOk D.T_SG_de.x_355_211 = true := by decide +kernel
-theorem x_355_211_ok : refReport Index.ix D.T_SG_de.x_355_211 = ([], 2) := by decide +kernel
 theorem x_514_211_keys : fkeysOk D.T_SG_de.x_514_211 = true := by decide +kernel
 theorem x_514_211_ok : refReport Index.ix D.T_SG_de.x_514_211 = ([], 0) := by decide +kernel
 theorem x_718_1_keys : fkeysOk D.T_SG_de.x_718_1 = true := by decide +kernel
@@ -25,9 +21,5 @@ theorem x_821_5_keys : fkeysOk D.T_SG_de.x_821_5 = true := by decide +kernel
 theorem x_821_5_ok : refReport Index.ix D.T_SG_de.x_821_5 = ([(1, "Art. 12", "eli/cc/1964/487_483_485", ""), (1, "Art. 7", "eli/cc/2012/459", "")], 129) := by decide +kernel
 theorem x_854_2_keys : fkeysOk D.T_SG_de.x_854_2 = true := by decide +kernel
 theorem x_854_2_ok : refReport Index.ix D.T_SG_de.x_854_2 = ([(1, "", "eli/cc/1975/2345_2345_2345", "")], 1) := by decide +kernel
-theorem x_914_5_keys : fkeysOk D.T_SG_de.x_914_5 = true := by decide +kernel
-theorem x_914_5_ok : refReport Index.ix D.T_SG_de.x_914_5 = ([], 30) := by decide +kernel
-theorem x_941_12_keys : fkeysOk D.T_SG_de.x_941_12 = true := by decide +kernel
-theorem x_941_12_ok : refReport Index.ix D.T_SG_de.x_941_12 = ([], 38) := by decide +kernel
 
 end ChLaw.Refs.C.T_SG_de

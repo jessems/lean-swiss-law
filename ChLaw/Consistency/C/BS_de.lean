@@ -507,6 +507,7 @@ theorem x_730_100_ok : check D.BS_de.x_730_100 = [] := by decide +kernel
 theorem x_730_110_ok : check D.BS_de.x_730_110 = [] := by decide +kernel
 theorem x_730_115_ok : check D.BS_de.x_730_115 = [] := by decide +kernel
 theorem x_730_120_ok : check D.BS_de.x_730_120 = [] := by decide +kernel
+theorem x_730_150_ok : check D.BS_de.x_730_150 = [] := by decide +kernel
 theorem x_730_210_ok : check D.BS_de.x_730_210 = [] := by decide +kernel
 theorem x_730_310_ok : check D.BS_de.x_730_310 = [] := by decide +kernel
 theorem x_730_320_ok : check D.BS_de.x_730_320 = [] := by decide +kernel
@@ -533,10 +534,10 @@ theorem x_731_150_085_ok : check D.BS_de.x_731_150_085 = [] := by decide +kernel
 theorem x_731_150_090_ok : check D.BS_de.x_731_150_090 = [] := by decide +kernel
 theorem x_731_150_094_ok : check D.BS_de.x_731_150_094 = [] := by decide +kernel
 theorem x_731_150_096_ok : check D.BS_de.x_731_150_096 = [] := by decide +kernel
-theorem x_731_150_097_a_ok : check D.BS_de.x_731_150_097_a = [] := by decide +kernel
 theorem x_731_150_097_ok : check D.BS_de.x_731_150_097 = [] := by decide +kernel
-theorem x_731_150_098_a_ok : check D.BS_de.x_731_150_098_a = [] := by decide +kernel
+theorem x_731_150_097_a_ok : check D.BS_de.x_731_150_097_a = [] := by decide +kernel
 theorem x_731_150_098_ok : check D.BS_de.x_731_150_098 = [] := by decide +kernel
+theorem x_731_150_098_a_ok : check D.BS_de.x_731_150_098_a = [] := by decide +kernel
 theorem x_731_150_104_ok : check D.BS_de.x_731_150_104 = [] := by decide +kernel
 theorem x_731_150_108_ok : check D.BS_de.x_731_150_108 = [] := by decide +kernel
 theorem x_731_150_114_ok : check D.BS_de.x_731_150_114 = [] := by decide +kernel
@@ -593,6 +594,7 @@ theorem x_731_150_203_ok : check D.BS_de.x_731_150_203 = [] := by decide +kernel
 theorem x_731_150_204_ok : check D.BS_de.x_731_150_204 = [] := by decide +kernel
 theorem x_731_150_205_ok : check D.BS_de.x_731_150_205 = [] := by decide +kernel
 theorem x_731_150_206_ok : check D.BS_de.x_731_150_206 = [] := by decide +kernel
+theorem x_731_150_207_ok : check D.BS_de.x_731_150_207 = [] := by decide +kernel
 theorem x_731_150_207_1_ok : check D.BS_de.x_731_150_207_1 = [] := by decide +kernel
 theorem x_731_150_207_2A_ok : check D.BS_de.x_731_150_207_2A = [] := by decide +kernel
 theorem x_731_150_207_2B_ok : check D.BS_de.x_731_150_207_2B = [] := by decide +kernel
@@ -601,7 +603,6 @@ theorem x_731_150_207_4_ok : check D.BS_de.x_731_150_207_4 = [] := by decide +ke
 theorem x_731_150_207_5_ok : check D.BS_de.x_731_150_207_5 = [] := by decide +kernel
 theorem x_731_150_207_6_ok : check D.BS_de.x_731_150_207_6 = [] := by decide +kernel
 theorem x_731_150_207_7_ok : check D.BS_de.x_731_150_207_7 = [] := by decide +kernel
-theorem x_731_150_207_ok : check D.BS_de.x_731_150_207 = [] := by decide +kernel
 theorem x_731_150_210_ok : check D.BS_de.x_731_150_210 = [] := by decide +kernel
 theorem x_731_150_211_ok : check D.BS_de.x_731_150_211 = [] := by decide +kernel
 theorem x_731_150_212_ok : check D.BS_de.x_731_150_212 = [] := by decide +kernel
@@ -748,8 +749,8 @@ theorem x_819_850_ok : check D.BS_de.x_819_850 = [] := by decide +kernel
 theorem x_819_870_ok : check D.BS_de.x_819_870 = [] := by decide +kernel
 theorem x_819_872_ok : check D.BS_de.x_819_872 = [] := by decide +kernel
 theorem x_819_878_ok : check D.BS_de.x_819_878 = [] := by decide +kernel
-theorem x_819_879_001_ok : check D.BS_de.x_819_879_001 = [] := by decide +kernel
 theorem x_819_879_ok : check D.BS_de.x_819_879 = [] := by decide +kernel
+theorem x_819_879_001_ok : check D.BS_de.x_819_879_001 = [] := by decide +kernel
 theorem x_820_100_ok : check D.BS_de.x_820_100 = [] := by decide +kernel
 theorem x_820_550_ok : check D.BS_de.x_820_550 = [] := by decide +kernel
 theorem x_831_290_ok : check D.BS_de.x_831_290 = [] := by decide +kernel
@@ -933,9 +934,9 @@ theorem x_BeE_20_660_100_ok : check D.BS_de.x_BeE_20_660_100 = [] := by decide +
 theorem x_BeE_20_680_100_ok : check D.BS_de.x_BeE_20_680_100 = [] := by decide +kernel
 theorem x_BeE_20_680_200_ok : check D.BS_de.x_BeE_20_680_200 = [] := by decide +kernel
 theorem x_BeE_20_730_500_ok : check D.BS_de.x_BeE_20_730_500 = [] := by decide +kernel
+theorem x_BeE_20_731_150_ok : check D.BS_de.x_BeE_20_731_150 = [] := by decide +kernel
 theorem x_BeE_20_731_150_188_ok : check D.BS_de.x_BeE_20_731_150_188 = [] := by decide +kernel
 theorem x_BeE_20_731_150_189_ok : check D.BS_de.x_BeE_20_731_150_189 = [] := by decide +kernel
-theorem x_BeE_20_731_150_ok : check D.BS_de.x_BeE_20_731_150 = [] := by decide +kernel
 theorem x_BeE_20_750_100_ok : check D.BS_de.x_BeE_20_750_100 = [("", 13, 15)] := by decide +kernel
 theorem x_BeE_20_750_110_ok : check D.BS_de.x_BeE_20_750_110 = [] := by decide +kernel
 theorem x_BeE_20_786_100_ok : check D.BS_de.x_BeE_20_786_100 = [] := by decide +kernel
@@ -1015,6 +1016,7 @@ theorem x_RiE_20_730_350_ok : check D.BS_de.x_RiE_20_730_350 = [] := by decide +
 theorem x_RiE_20_730_500_ok : check D.BS_de.x_RiE_20_730_500 = [] := by decide +kernel
 theorem x_RiE_20_730_700_ok : check D.BS_de.x_RiE_20_730_700 = [] := by decide +kernel
 theorem x_RiE_20_730_710_ok : check D.BS_de.x_RiE_20_730_710 = [] := by decide +kernel
+theorem x_RiE_20_731_150_ok : check D.BS_de.x_RiE_20_731_150 = [] := by decide +kernel
 theorem x_RiE_20_731_150_007_ok : check D.BS_de.x_RiE_20_731_150_007 = [] := by decide +kernel
 theorem x_RiE_20_731_150_028_ok : check D.BS_de.x_RiE_20_731_150_028 = [] := by decide +kernel
 theorem x_RiE_20_731_150_032_ok : check D.BS_de.x_RiE_20_731_150_032 = [] := by decide +kernel
@@ -1044,7 +1046,6 @@ theorem x_RiE_20_731_150_224_ok : check D.BS_de.x_RiE_20_731_150_224 = [] := by 
 theorem x_RiE_20_731_150_227_ok : check D.BS_de.x_RiE_20_731_150_227 = [] := by decide +kernel
 theorem x_RiE_20_731_150_231_ok : check D.BS_de.x_RiE_20_731_150_231 = [] := by decide +kernel
 theorem x_RiE_20_731_150_242_ok : check D.BS_de.x_RiE_20_731_150_242 = [] := by decide +kernel
-theorem x_RiE_20_731_150_ok : check D.BS_de.x_RiE_20_731_150 = [] := by decide +kernel
 theorem x_RiE_20_750_100_ok : check D.BS_de.x_RiE_20_750_100 = [] := by decide +kernel
 theorem x_RiE_20_750_110_ok : check D.BS_de.x_RiE_20_750_110 = [] := by decide +kernel
 theorem x_RiE_20_771_200_ok : check D.BS_de.x_RiE_20_771_200 = [] := by decide +kernel

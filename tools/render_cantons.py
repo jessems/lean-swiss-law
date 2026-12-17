@@ -63,6 +63,8 @@ def load():
         "cons_cantons": len({k.split("/")[0] for k in src["cons"].get("cantons", {})}),
         "cons_versions": src["cons"].get("theorems"),
         "cons_not_checkable": len(src["cons"].get("not_checkable", {})),
+        "cons_supplement": sum(v["acts"] for v in src["cons"].get("supplements", {}).values()),
+        "cons_supplement_cantons": len({k.split("/")[0] for k in src["cons"].get("supplements", {})}),
     }
     to = src["textonly"]
     if to:  # date check on text read from PDFs (acts with no structured text)

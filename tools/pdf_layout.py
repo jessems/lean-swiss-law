@@ -4,6 +4,8 @@
     python3 -I tools/pdf_layout.py keys FILE.pdf [--lang de]     print the keys of one PDF
     python3 -I tools/pdf_layout.py rows FILE.pdf [PAGES]          print the rows as the reader sees them
     python3 -I tools/pdf_layout.py read CT [--jobs 2] [--force]   -> .cache/official/sequences/<CT>_<lang>.json
+    python3 -I tools/pdf_layout.py supplement [CT ...] [--jobs 2]  acts the other cantons publish as PDF only
+                                                                  -> .cache/official/sequences/supplement/<CT>_<lang>.json
     python3 -I tools/pdf_layout.py calibrate [--sample JSON]      PDF reading vs official structured text
                                                                   -> results/cantons/pdf_layout/calibration.json
 
@@ -65,8 +67,8 @@ OUT = ROOT / "results" / "cantons" / "pdf_layout"
 
 SUFFIX = r"(?:\s?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|nonies|decies)|[a-z]{1,2}(?![a-z]))?"
 # "Art. 5a", "§ 12.", "Article premier", "Art. 5 et 6", "§§ 6 und 7.", "[Art. 20, 21, 22]" (repealed)
-ART = re.compile(r"^\[?(?:Art(?:\.|icle|icolo|ikel)?|§§?|Artt?\.)\s*(?P<n>\d+|premier|primo|erster)(?P<s>" + SUFFIX + r")(?P<d1>\.)?"
-                 r"(?:(?:\s*,\s*\d+" + SUFFIX + r")*\s*(?:,|[–−-]|bis\s+zu|bis|à|a|et|und|e)\s*(?P<m>\d+)(?P<t>" + SUFFIX + r"))?(?P<d2>\.)?\]?"
+ART = re.compile(r"^\[?(?:Art(?:\.|icle|icolo|ikel)?|§§?|Artt?\.)\s*(?P<n>\d+|premier|primo|erster)(?P<s>" + SUFFIX + r")(?P<d1> ?\.)?"
+                 r"(?:(?:\s*,\s*\d+" + SUFFIX + r")*\s*(?:,|[–−-]|bis\s+zu|bis|à|a|et|und|e)\s*(?P<m>\d+)(?P<t>" + SUFFIX + r"))?(?P<d2> ?\.)?\]?"
                  r"(?=\s|$|[A-ZÄÖÜÉÈ*(\[])")
 SPACED = re.compile(r"^(§§?\s*\d+)\s([a-z])(?=\.|\s*[–-]|\s+(?:und|bis)\s)")
 SPACED2 = re.compile(r"^(§§?\s*\d+[a-z]?\s*(?:[–-]|und|bis)\s*\d+)\s([a-z])(?=\.)")
@@ -291,7 +293,8 @@ def page_edges(rows_by_page, size):
 
 def running(rows_by_page, heights):
     """Drop running heads and page numbers: rows whose text, digits ignored, recurs at the same
-    height (within 4 pt) on at least 3 pages and a quarter of them."""
+    height (within 4 pt) on at least 3 pages and a quarter of them. An article heading is never one:
+    with digits ignored, "§ 9" and "§ 18" at the top of three pages look alike."""
     if len(rows_by_page) < 3:
         return rows_by_page
     seen = defaultdict(set)
@@ -307,7 +310,7 @@ def running(rows_by_page, heights):
         # only in the top and bottom margins ("Art. 2" may recur at one height by chance)
         h = max(heights) or 1
         margin = r["top"] < 0.15 * h or r["top"] > 0.85 * h
-        return margin and len(pages) >= need and len(r["text"]) <= 80
+        return margin and len(pages) >= need and len(r["text"]) <= 80 and not art_match(r["text"])
 
     return [[r for r in rows if not is_running(i, r)] for i, rows in enumerate(rows_by_page)]
 
@@ -333,17 +336,20 @@ def layout(pdf):
         # without bold, a heading is told from a wrapped cross-reference ("§ 250 StGB" at the start
         # of a line) by its position: the headings of an act all start at one indent from the
         # body column ("§ 5." versus "§ 93 gilt sinngemäss"); if nearly all headings put a full
-        # stop after the number, one without it is a reference
-        offsets, dots = Counter(), Counter()
+        # stop after the number, one without it is a reference; and the headings all use one word
+        # ("Art. 1 Name" against a wrapped "Artikel 530 OR mit Sitz in Bern")
+        offsets, dots, words = Counter(), Counter(), Counter()
         for i, rows in enumerate(rows_by_page):
             for r in rows:
                 m = None if r["small"] else candidate(r, size, edges[i], False)
                 if m:
                     offsets[round(r["left"] - edges[i])] += 1
                     dots[bool(m["d1"] or m["d2"])] += 1
+                    words[head_word(r["text"])] += 1
         if offsets:
             need_dot = dots[True] >= 0.9 * sum(dots.values()) and dots[True] >= 3
-            heading = (offsets.most_common(1)[0][0], need_dot)
+            word, n = words.most_common(1)[0]
+            heading = (offsets.most_common(1)[0][0], need_dot, word if n >= 0.9 * sum(words.values()) and n >= 3 else None)
             # a page whose column edge was misjudged (nearly all its lines indented) is set right
             # by a heading at the learnt indent from a line that does start at the edge
             for i, rows in enumerate(rows_by_page):
@@ -372,9 +378,18 @@ def candidate(r, size, left_edge, bold, heading=None):
     rest = m.string[m.end():].strip()
     if rest and not (rest[:1].isupper() or rest[:1] in "§«\"(" or r["sup"] or LET.match(rest)):
         return None
-    if heading is not None and (abs(r["left"] - left_edge - heading[0]) > 2.5 or (heading[1] and not (m["d1"] or m["d2"]))):
+    if re.match(r"(?:Abs\.|Absatz|Ziff\.|Bst\.|lit\.|al\.|let\.|cpv\.|ch\.)", rest):
+        return None  # a wrapped reference: "Art. 24 Abs. 2 JStG"
+    if heading is not None and (abs(r["left"] - left_edge - heading[0]) > 2.5 or (heading[1] and not (m["d1"] or m["d2"]))
+                                or (heading[2] and head_word(r["text"]) != heading[2])):
         return None
     return m
+
+
+def head_word(text):
+    """The word of a heading: "Art.", "Artikel", "Article", "Articolo", "§" ("§§" and "Artt." count as one)."""
+    w = re.match(r"\[?(Art(?:\.|icle|icolo|ikel)?|§§?|Artt?\.)", text).group(1)
+    return {"§§": "§", "Artt.": "Art."}.get(w, w)
 
 
 def art_key(m):
@@ -524,6 +539,7 @@ def segments(pdf):
 # ------------------------------------------------------------------------------------------------ cli
 
 LEXFIND = ROOT / ".cache" / "lexfind" / "pdf"
+STATUS_DIR = ROOT / "results" / "cantons" / "status"
 LANGS = {"ZH": "de", "JU": "fr", "SZ": "de"}
 
 
@@ -602,6 +618,86 @@ def cmd_read(args):
         print(ct, lang, reader, len(d["acts"]), "acts read;", dict(d["skipped"]), flush=True)
 
 
+def supplement_acts(cantons=None):
+    """[(number, lang, pdf path, page, reader)] of the text-only acts (results/cantons/textonly/acts.csv: in force,
+    no structured text in the canton's main source) whose PDF we hold: the canton's official PDF for Zurich and
+    Jura, LexFind's copy otherwise. Only acts the canton's status table lists in force, and only in cantons whose
+    checks can run again with them: a LexWork canton needs its cached portal index for the same-canton
+    reference check (Graubünden's portal does not answer)."""
+    import cantonal_status as S
+    out = []
+    official = S.load()
+    waiting = {ct.upper() for ct in S.LEXWORK if not S.index_path(ct, S.LEXWORK[ct][1]).exists()}
+    pages = {}
+    # the text-only list as it is without any supplement (acts an earlier supplement added stay candidates)
+    import io
+    import textonly_acts
+    cands = [r for r in csv.DictReader(io.StringIO(textonly_acts.build(main_only=True))) if r["status"] == "read"]
+    idx = {}
+    for ct in {r["canton"] for r in cands}:
+        p = ROOT / "results" / "cantons" / "lexfind" / f"{ct}.csv"
+        if p.exists():
+            with open(p, newline="", encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    if r["is_active"] == "true":
+                        idx[(ct, r["number"])] = r["lexfind_id"]
+    if True:
+        for r in cands:
+            ct, lang, number = r["canton"], r["lang"], r["number"]
+            if r["status"] != "read" or (cantons and ct not in cantons) or ct in waiting:
+                continue
+            st = official.get((ct, number))
+            if (STATUS_DIR / f"{ct}.csv").exists() and (st or {}).get("official_status") != "in_force":
+                continue
+            off = OFF / "pdf" / ct.lower() / lang / f"{safe(number)}.pdf"
+            lf = LEXFIND / ct.lower() / lang / f"{safe(number)}.pdf"
+            if ct in ("ZH", "JU") and off.exists():
+                out.append((number, lang, off, r["page"] or pages.get((ct, lang, number), ""), "pdf-layout", ct))
+            elif lf.exists() and (ct, number) in idx:
+                out.append((number, lang, lf, f"https://www.lexfind.ch/fe/de/tol/{idx[(ct, number)]}/{lang}", "lexfind-pdf", ct))
+    return sorted(out, key=lambda x: (x[5], x[1], x[0]))
+
+
+def _read_supp(item):
+    *rest, ct = item
+    return (ct,) + _read_one(tuple(rest))
+
+
+def cmd_supplement(args):
+    """The acts a canton publishes only as PDF while its other acts come from a structured source: their
+    structure read from the PDF's layout, one supplement file per canton and language. The numbering check
+    (tools/consistency_build.py) adds them to that canton's module, each act with its own source."""
+    from multiprocessing import Pool
+    import official_reader as OR
+    items = supplement_acts({c.upper() for c in args.canton} or None)
+    with Pool(args.jobs) as pool:
+        results = pool.map(_read_supp, items, chunksize=4)
+    by = defaultdict(lambda: {"acts": [], "skipped": Counter(), "readers": Counter()})
+    for ct, number, lang, page, reader, keys, info in results:
+        d = by[(ct, lang)]
+        if keys is None:
+            d["skipped"]["read_error"] += 1
+            continue
+        if not any(k.startswith("art_") and "/" not in k for k in keys):
+            d["skipped"]["no_articles"] += 1
+            continue
+        arts, paras, lets = OR.sequences_from_keys(keys, lang)
+        d["readers"][reader] += 1
+        d["acts"].append({"number": number, "page": page, "reader": reader, "arts": arts, "paras": paras, "lets": lets,
+                          "bold": info["bold"]})
+    out_dir = SEQ / "supplement"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for old in out_dir.glob("*.json"):  # a canton left out this time must not keep an earlier supplement
+        if not args.canton or old.stem.split("_")[0] in {c.upper() for c in args.canton}:
+            old.unlink()
+    for (ct, lang), d in sorted(by.items()):
+        doc = {"canton": ct, "lang": lang, "note": "acts published as PDF only; structure read from the PDF's layout "
+               "(tools/pdf_layout.py supplement)", "acts": sorted(d["acts"], key=lambda a: a["number"]),
+               "skipped": dict(sorted(d["skipped"].items()))}
+        (out_dir / f"{ct}_{lang}.json").write_text(json.dumps(doc, ensure_ascii=False, sort_keys=True) + "\n")
+        print(ct, lang, len(d["acts"]), "acts read;", dict(d["readers"]), dict(d["skipped"]), flush=True)
+
+
 def cmd_keys(args):
     keys, info = read_pdf(args.pdf, args.lang)
     print(json.dumps(info))
@@ -645,8 +741,8 @@ def cmd_calibrate(args):
     for f in sorted(SEQ.glob("*.json")):
         d = json.loads(f.read_text())
         ct, lang = d["canton"], d["lang"]
-        if d.get("reader") == "pdf-layout":
-            continue
+        if d.get("reader") in ("pdf-layout", "lexfind-pdf"):
+            continue  # read from a PDF itself: nothing to calibrate against
         off = {a["number"]: a for a in d["acts"]}
         pdfdir = ROOT / ".cache" / "lexfind" / "pdf" / ct.lower() / lang
         c = Counter()
@@ -701,10 +797,13 @@ def main():
     s.add_argument("canton")
     s.add_argument("--jobs", type=int, default=2)
     s.add_argument("--force", action="store_true", help="replace a sequences file read from official structured text")
+    s = sub.add_parser("supplement")
+    s.add_argument("canton", nargs="*")
+    s.add_argument("--jobs", type=int, default=2)
     s = sub.add_parser("calibrate")
     s.add_argument("--sample")
     args = ap.parse_args()
-    {"keys": cmd_keys, "rows": cmd_rows, "read": cmd_read, "calibrate": cmd_calibrate}[args.cmd](args)
+    {"keys": cmd_keys, "rows": cmd_rows, "read": cmd_read, "supplement": cmd_supplement, "calibrate": cmd_calibrate}[args.cmd](args)
 
 
 if __name__ == "__main__":

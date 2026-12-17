@@ -236,6 +236,9 @@ def cantonal():
             "layout": {key: cons["cantons"][key]["acts"] for key, src in sorted(text_source.items())
                        if src in ("pdf-layout", "lexfind-pdf")},
             "layout_calibration": {k: calib["total"][k] for k in ("acts", "findings_equal")},
+            # PDF-only acts of the other cantons added to their canton's module (tools/pdf_layout.py supplement)
+            "layout_supplement": {"acts": sum(v["acts"] for v in cons.get("supplements", {}).values()),
+                                  "cantons": len({k.split("/")[0] for k in cons.get("supplements", {})})},
         },
         "status": {
             "cantons": len(st) + len(status["page_cantons"]),

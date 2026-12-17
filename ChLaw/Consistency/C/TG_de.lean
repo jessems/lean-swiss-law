@@ -303,13 +303,13 @@ theorem x_672_525_ok : check D.TG_de.x_672_525 = [] := by decide +kernel
 theorem x_672_526_ok : check D.TG_de.x_672_526 = [] := by decide +kernel
 theorem x_690_ok : check D.TG_de.x_690 = [] := by decide +kernel
 theorem x_691_ok : check D.TG_de.x_691 = [] := by decide +kernel
+theorem x_700_ok : check D.TG_de.x_700 = [] := by decide +kernel
 theorem x_700_1_ok : check D.TG_de.x_700_1 = [] := by decide +kernel
 theorem x_700_11_ok : check D.TG_de.x_700_11 = [] := by decide +kernel
 theorem x_700_2_ok : check D.TG_de.x_700_2 = [] := by decide +kernel
 theorem x_700_3_ok : check D.TG_de.x_700_3 = [] := by decide +kernel
 theorem x_700_4_ok : check D.TG_de.x_700_4 = [] := by decide +kernel
 theorem x_700_41_ok : check D.TG_de.x_700_41 = [] := by decide +kernel
-theorem x_700_ok : check D.TG_de.x_700 = [] := by decide +kernel
 theorem x_708_1_ok : check D.TG_de.x_708_1 = [] := by decide +kernel
 theorem x_708_11_ok : check D.TG_de.x_708_11 = [] := by decide +kernel
 theorem x_708_14_ok : check D.TG_de.x_708_14 = [] := by decide +kernel

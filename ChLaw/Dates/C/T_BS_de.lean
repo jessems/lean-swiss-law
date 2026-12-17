@@ -7,7 +7,6 @@ set_option maxRecDepth 100000
 namespace ChLaw.Dates.C.T_BS_de
 open ChLaw.Dates
 
-theorem x_730_150_ok : invalid D.T_BS_de.x_730_150 = [] := by decide +kernel
 theorem x_RiE_20_730_150_ok : invalid D.T_BS_de.x_RiE_20_730_150 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_BS_de

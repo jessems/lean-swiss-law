@@ -9,6 +9,7 @@ open ChLaw.Dates
 
 theorem x_111_1_ok : invalid D.SG_de.x_111_1 = [] := by decide +kernel
 theorem x_113_1_ok : invalid D.SG_de.x_113_1 = [] := by decide +kernel
+theorem x_113_11_ok : invalid D.SG_de.x_113_11 = [] := by decide +kernel
 theorem x_115_1_ok : invalid D.SG_de.x_115_1 = [] := by decide +kernel
 theorem x_115_2_ok : invalid D.SG_de.x_115_2 = [] := by decide +kernel
 theorem x_115_3_ok : invalid D.SG_de.x_115_3 = [] := by decide +kernel
@@ -297,6 +298,7 @@ theorem x_353_92_ok : invalid D.SG_de.x_353_92 = [] := by decide +kernel
 theorem x_355_2_ok : invalid D.SG_de.x_355_2 = [] := by decide +kernel
 theorem x_355_20_ok : invalid D.SG_de.x_355_20 = [] := by decide +kernel
 theorem x_355_21_ok : invalid D.SG_de.x_355_21 = [] := by decide +kernel
+theorem x_355_211_ok : invalid D.SG_de.x_355_211 = [] := by decide +kernel
 theorem x_361_0_ok : invalid D.SG_de.x_361_0 = [] := by decide +kernel
 theorem x_361_11_ok : invalid D.SG_de.x_361_11 = [] := by decide +kernel
 theorem x_371_1_ok : invalid D.SG_de.x_371_1 = [] := by decide +kernel
@@ -696,12 +698,14 @@ theorem x_914_371_ok : invalid D.SG_de.x_914_371 = [] := by decide +kernel
 theorem x_914_372_ok : invalid D.SG_de.x_914_372 = [] := by decide +kernel
 theorem x_914_41_ok : invalid D.SG_de.x_914_41 = [] := by decide +kernel
 theorem x_914_45_ok : invalid D.SG_de.x_914_45 = [] := by decide +kernel
+theorem x_914_5_ok : invalid D.SG_de.x_914_5 = [] := by decide +kernel
 theorem x_921_1_ok : invalid D.SG_de.x_921_1 = [] := by decide +kernel
 theorem x_941_1_ok : invalid D.SG_de.x_941_1 = [] := by decide +kernel
 theorem x_941_10_ok : invalid D.SG_de.x_941_10 = [] := by decide +kernel
 theorem x_941_112_ok : invalid D.SG_de.x_941_112 = [] := by decide +kernel
 theorem x_941_113_ok : invalid D.SG_de.x_941_113 = [] := by decide +kernel
 theorem x_941_114_ok : invalid D.SG_de.x_941_114 = [] := by decide +kernel
+theorem x_941_12_ok : invalid D.SG_de.x_941_12 = [] := by decide +kernel
 theorem x_941_13_ok : invalid D.SG_de.x_941_13 = [] := by decide +kernel
 theorem x_941_21_ok : invalid D.SG_de.x_941_21 = [] := by decide +kernel
 theorem x_941_22_ok : invalid D.SG_de.x_941_22 = [] := by decide +kernel

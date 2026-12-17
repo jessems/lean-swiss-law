@@ -33,6 +33,8 @@ theorem x_131_keys : linkKeysOk D.CR_LU_de.x_131 = true := by decide +kernel
 theorem x_131_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_131 = ([], 1) := by decide +kernel
 theorem x_135_keys : linkKeysOk D.CR_LU_de.x_135 = true := by decide +kernel
 theorem x_135_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_135 = ([], 13) := by decide +kernel
+theorem x_15_keys : linkKeysOk D.CR_LU_de.x_15 = true := by decide +kernel
+theorem x_15_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_15 = ([], 0) := by decide +kernel
 theorem x_150_keys : linkKeysOk D.CR_LU_de.x_150 = true := by decide +kernel
 theorem x_150_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_150 = ([(1, "§ 115", "157"), (1, "[17]", "156")], 40) := by decide +kernel
 theorem x_151_keys : linkKeysOk D.CR_LU_de.x_151 = true := by decide +kernel
@@ -133,6 +135,8 @@ theorem x_20_keys : linkKeysOk D.CR_LU_de.x_20 = true := by decide +kernel
 theorem x_20_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_20 = ([], 17) := by decide +kernel
 theorem x_200_keys : linkKeysOk D.CR_LU_de.x_200 = true := by decide +kernel
 theorem x_200_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_200 = ([(1, "§ 100", "209"), (1, "§ 100", "260a"), (0, "[29]", "220"), (0, "[30]", "250"), (0, "[31]", "859"), (1, "[35]", "209"), (0, "[36]", "240"), (1, "[38]", "260a"), (0, "[49]", "769")], 41) := by decide +kernel
+theorem x_200a_keys : linkKeysOk D.CR_LU_de.x_200a = true := by decide +kernel
+theorem x_200a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_200a = ([], 0) := by decide +kernel
 theorem x_201_keys : linkKeysOk D.CR_LU_de.x_201 = true := by decide +kernel
 theorem x_201_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_201 = ([], 2) := by decide +kernel
 theorem x_202_keys : linkKeysOk D.CR_LU_de.x_202 = true := by decide +kernel
@@ -157,6 +161,8 @@ theorem x_215_keys : linkKeysOk D.CR_LU_de.x_215 = true := by decide +kernel
 theorem x_215_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_215 = ([(1, "§ 18", "695"), (1, "[11]", "695"), (1, "[12]", "695"), (1, "[19]", "695"), (1, "[26]", "695")], 1) := by decide +kernel
 theorem x_216_keys : linkKeysOk D.CR_LU_de.x_216 = true := by decide +kernel
 theorem x_216_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_216 = ([], 2) := by decide +kernel
+theorem x_217_keys : linkKeysOk D.CR_LU_de.x_217 = true := by decide +kernel
+theorem x_217_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_217 = ([], 0) := by decide +kernel
 theorem x_218_keys : linkKeysOk D.CR_LU_de.x_218 = true := by decide +kernel
 theorem x_218_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_218 = ([], 2) := by decide +kernel
 theorem x_218a_keys : linkKeysOk D.CR_LU_de.x_218a = true := by decide +kernel
@@ -297,6 +303,8 @@ theorem x_31_keys : linkKeysOk D.CR_LU_de.x_31 = true := by decide +kernel
 theorem x_31_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_31 = ([(1, "§ 95", "31a"), (1, "[9]", "31a")], 8) := by decide +kernel
 theorem x_314_keys : linkKeysOk D.CR_LU_de.x_314 = true := by decide +kernel
 theorem x_314_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_314 = ([], 12) := by decide +kernel
+theorem x_325_keys : linkKeysOk D.CR_LU_de.x_325 = true := by decide +kernel
+theorem x_325_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_325 = ([], 2) := by decide +kernel
 theorem x_327_keys : linkKeysOk D.CR_LU_de.x_327 = true := by decide +kernel
 theorem x_327_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_327 = ([], 17) := by decide +kernel
 theorem x_35_keys : linkKeysOk D.CR_LU_de.x_35 = true := by decide +kernel
@@ -305,6 +313,12 @@ theorem x_350_keys : linkKeysOk D.CR_LU_de.x_350 = true := by decide +kernel
 theorem x_350_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_350 = ([], 16) := by decide +kernel
 theorem x_351_keys : linkKeysOk D.CR_LU_de.x_351 = true := by decide +kernel
 theorem x_351_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_351 = ([], 14) := by decide +kernel
+theorem x_352_keys : linkKeysOk D.CR_LU_de.x_352 = true := by decide +kernel
+theorem x_352_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_352 = ([(0, "[6]", "357")], 1) := by decide +kernel
+theorem x_354_keys : linkKeysOk D.CR_LU_de.x_354 = true := by decide +kernel
+theorem x_354_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_354 = ([], 0) := by decide +kernel
+theorem x_355_keys : linkKeysOk D.CR_LU_de.x_355 = true := by decide +kernel
+theorem x_355_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_355 = ([], 0) := by decide +kernel
 theorem x_356_keys : linkKeysOk D.CR_LU_de.x_356 = true := by decide +kernel
 theorem x_356_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_356 = ([], 2) := by decide +kernel
 theorem x_36_keys : linkKeysOk D.CR_LU_de.x_36 = true := by decide +kernel
@@ -351,6 +365,12 @@ theorem x_40_keys : linkKeysOk D.CR_LU_de.x_40 = true := by decide +kernel
 theorem x_40_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_40 = ([], 6) := by decide +kernel
 theorem x_400a_keys : linkKeysOk D.CR_LU_de.x_400a = true := by decide +kernel
 theorem x_400a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_400a = ([(0, "[6]", "400"), (0, "[7]", "400"), (0, "[9]", "400y")], 3) := by decide +kernel
+theorem x_401_keys : linkKeysOk D.CR_LU_de.x_401 = true := by decide +kernel
+theorem x_401_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_401 = ([], 0) := by decide +kernel
+theorem x_401d_keys : linkKeysOk D.CR_LU_de.x_401d = true := by decide +kernel
+theorem x_401d_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_401d = ([], 1) := by decide +kernel
+theorem x_401m_keys : linkKeysOk D.CR_LU_de.x_401m = true := by decide +kernel
+theorem x_401m_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_401m = ([], 0) := by decide +kernel
 theorem x_402_keys : linkKeysOk D.CR_LU_de.x_402 = true := by decide +kernel
 theorem x_402_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_402 = ([], 3) := by decide +kernel
 theorem x_405_keys : linkKeysOk D.CR_LU_de.x_405 = true := by decide +kernel
@@ -379,6 +399,10 @@ theorem x_438_keys : linkKeysOk D.CR_LU_de.x_438 = true := by decide +kernel
 theorem x_438_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_438 = ([], 4) := by decide +kernel
 theorem x_444_keys : linkKeysOk D.CR_LU_de.x_444 = true := by decide +kernel
 theorem x_444_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_444 = ([], 5) := by decide +kernel
+theorem x_446_keys : linkKeysOk D.CR_LU_de.x_446 = true := by decide +kernel
+theorem x_446_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_446 = ([], 0) := by decide +kernel
+theorem x_450_keys : linkKeysOk D.CR_LU_de.x_450 = true := by decide +kernel
+theorem x_450_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_450 = ([], 1) := by decide +kernel
 theorem x_5_keys : linkKeysOk D.CR_LU_de.x_5 = true := by decide +kernel
 theorem x_5_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_5 = ([], 4) := by decide +kernel
 theorem x_50_keys : linkKeysOk D.CR_LU_de.x_50 = true := by decide +kernel
@@ -415,6 +439,8 @@ theorem x_518a_keys : linkKeysOk D.CR_LU_de.x_518a = true := by decide +kernel
 theorem x_518a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_518a = ([], 2) := by decide +kernel
 theorem x_52_keys : linkKeysOk D.CR_LU_de.x_52 = true := by decide +kernel
 theorem x_52_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_52 = ([(0, "[24]", "56")], 17) := by decide +kernel
+theorem x_520_keys : linkKeysOk D.CR_LU_de.x_520 = true := by decide +kernel
+theorem x_520_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_520 = ([], 8) := by decide +kernel
 theorem x_520b_keys : linkKeysOk D.CR_LU_de.x_520b = true := by decide +kernel
 theorem x_520b_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_520b = ([], 1) := by decide +kernel
 theorem x_520e_keys : linkKeysOk D.CR_LU_de.x_520e = true := by decide +kernel
@@ -431,6 +457,8 @@ theorem x_52a_keys : linkKeysOk D.CR_LU_de.x_52a = true := by decide +kernel
 theorem x_52a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_52a = ([], 2) := by decide +kernel
 theorem x_53_keys : linkKeysOk D.CR_LU_de.x_53 = true := by decide +kernel
 theorem x_53_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_53 = ([], 5) := by decide +kernel
+theorem x_535_keys : linkKeysOk D.CR_LU_de.x_535 = true := by decide +kernel
+theorem x_535_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_535 = ([], 0) := by decide +kernel
 theorem x_539_keys : linkKeysOk D.CR_LU_de.x_539 = true := by decide +kernel
 theorem x_539_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_539 = ([(0, "[7]", "400")], 6) := by decide +kernel
 theorem x_539a_keys : linkKeysOk D.CR_LU_de.x_539a = true := by decide +kernel
@@ -649,6 +677,8 @@ theorem x_547g_keys : linkKeysOk D.CR_LU_de.x_547g = true := by decide +kernel
 theorem x_547g_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_547g = ([], 2) := by decide +kernel
 theorem x_55_keys : linkKeysOk D.CR_LU_de.x_55 = true := by decide +kernel
 theorem x_55_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_55 = ([], 3) := by decide +kernel
+theorem x_570_keys : linkKeysOk D.CR_LU_de.x_570 = true := by decide +kernel
+theorem x_570_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_570 = ([], 0) := by decide +kernel
 theorem x_575_keys : linkKeysOk D.CR_LU_de.x_575 = true := by decide +kernel
 theorem x_575_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_575 = ([], 4) := by decide +kernel
 theorem x_575a_keys : linkKeysOk D.CR_LU_de.x_575a = true := by decide +kernel
@@ -661,6 +691,8 @@ theorem x_595_keys : linkKeysOk D.CR_LU_de.x_595 = true := by decide +kernel
 theorem x_595_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_595 = ([], 6) := by decide +kernel
 theorem x_595a_keys : linkKeysOk D.CR_LU_de.x_595a = true := by decide +kernel
 theorem x_595a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_595a = ([], 7) := by decide +kernel
+theorem x_596_keys : linkKeysOk D.CR_LU_de.x_596 = true := by decide +kernel
+theorem x_596_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_596 = ([], 0) := by decide +kernel
 theorem x_597_keys : linkKeysOk D.CR_LU_de.x_597 = true := by decide +kernel
 theorem x_597_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_597 = ([(0, "[2]", "608")], 1) := by decide +kernel
 theorem x_597a_keys : linkKeysOk D.CR_LU_de.x_597a = true := by decide +kernel
@@ -703,6 +735,8 @@ theorem x_650_keys : linkKeysOk D.CR_LU_de.x_650 = true := by decide +kernel
 theorem x_650_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_650 = ([(0, "[10]", "651")], 4) := by decide +kernel
 theorem x_652_keys : linkKeysOk D.CR_LU_de.x_652 = true := by decide +kernel
 theorem x_652_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_652 = ([], 4) := by decide +kernel
+theorem x_660_keys : linkKeysOk D.CR_LU_de.x_660 = true := by decide +kernel
+theorem x_660_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_660 = ([], 0) := by decide +kernel
 theorem x_665_keys : linkKeysOk D.CR_LU_de.x_665 = true := by decide +kernel
 theorem x_665_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_665 = ([], 6) := by decide +kernel
 theorem x_666_keys : linkKeysOk D.CR_LU_de.x_666 = true := by decide +kernel
@@ -713,6 +747,8 @@ theorem x_670_keys : linkKeysOk D.CR_LU_de.x_670 = true := by decide +kernel
 theorem x_670_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_670 = ([], 6) := by decide +kernel
 theorem x_671_keys : linkKeysOk D.CR_LU_de.x_671 = true := by decide +kernel
 theorem x_671_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_671 = ([], 2) := by decide +kernel
+theorem x_676_keys : linkKeysOk D.CR_LU_de.x_676 = true := by decide +kernel
+theorem x_676_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_676 = ([], 0) := by decide +kernel
 theorem x_677_keys : linkKeysOk D.CR_LU_de.x_677 = true := by decide +kernel
 theorem x_677_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_677 = ([], 0) := by decide +kernel
 theorem x_680_keys : linkKeysOk D.CR_LU_de.x_680 = true := by decide +kernel
@@ -733,6 +769,8 @@ theorem x_70_keys : linkKeysOk D.CR_LU_de.x_70 = true := by decide +kernel
 theorem x_70_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_70 = ([], 2) := by decide +kernel
 theorem x_700_keys : linkKeysOk D.CR_LU_de.x_700 = true := by decide +kernel
 theorem x_700_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_700 = ([], 11) := by decide +kernel
+theorem x_700a_keys : linkKeysOk D.CR_LU_de.x_700a = true := by decide +kernel
+theorem x_700a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_700a = ([], 0) := by decide +kernel
 theorem x_701_keys : linkKeysOk D.CR_LU_de.x_701 = true := by decide +kernel
 theorem x_701_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_701 = ([], 11) := by decide +kernel
 theorem x_701a_keys : linkKeysOk D.CR_LU_de.x_701a = true := by decide +kernel
@@ -743,6 +781,8 @@ theorem x_703_keys : linkKeysOk D.CR_LU_de.x_703 = true := by decide +kernel
 theorem x_703_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_703 = ([], 10) := by decide +kernel
 theorem x_703a_keys : linkKeysOk D.CR_LU_de.x_703a = true := by decide +kernel
 theorem x_703a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_703a = ([], 3) := by decide +kernel
+theorem x_704_keys : linkKeysOk D.CR_LU_de.x_704 = true := by decide +kernel
+theorem x_704_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_704 = ([], 0) := by decide +kernel
 theorem x_705_keys : linkKeysOk D.CR_LU_de.x_705 = true := by decide +kernel
 theorem x_705_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_705 = ([], 19) := by decide +kernel
 theorem x_709a_keys : linkKeysOk D.CR_LU_de.x_709a = true := by decide +kernel
@@ -803,8 +843,14 @@ theorem x_721_keys : linkKeysOk D.CR_LU_de.x_721 = true := by decide +kernel
 theorem x_721_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_721 = ([], 4) := by decide +kernel
 theorem x_722a_keys : linkKeysOk D.CR_LU_de.x_722a = true := by decide +kernel
 theorem x_722a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_722a = ([], 1) := by decide +kernel
+theorem x_723_keys : linkKeysOk D.CR_LU_de.x_723 = true := by decide +kernel
+theorem x_723_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_723 = ([], 0) := by decide +kernel
 theorem x_723a_keys : linkKeysOk D.CR_LU_de.x_723a = true := by decide +kernel
 theorem x_723a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_723a = ([], 3) := by decide +kernel
+theorem x_724_keys : linkKeysOk D.CR_LU_de.x_724 = true := by decide +kernel
+theorem x_724_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_724 = ([], 0) := by decide +kernel
+theorem x_724a_keys : linkKeysOk D.CR_LU_de.x_724a = true := by decide +kernel
+theorem x_724a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_724a = ([], 0) := by decide +kernel
 theorem x_724b_keys : linkKeysOk D.CR_LU_de.x_724b = true := by decide +kernel
 theorem x_724b_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_724b = ([], 2) := by decide +kernel
 theorem x_725_keys : linkKeysOk D.CR_LU_de.x_725 = true := by decide +kernel
@@ -825,6 +871,8 @@ theorem x_731_keys : linkKeysOk D.CR_LU_de.x_731 = true := by decide +kernel
 theorem x_731_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_731 = ([], 1) := by decide +kernel
 theorem x_732_keys : linkKeysOk D.CR_LU_de.x_732 = true := by decide +kernel
 theorem x_732_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_732 = ([(0, "[2]", "921")], 5) := by decide +kernel
+theorem x_733a_keys : linkKeysOk D.CR_LU_de.x_733a = true := by decide +kernel
+theorem x_733a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_733a = ([], 1) := by decide +kernel
 theorem x_733b_keys : linkKeysOk D.CR_LU_de.x_733b = true := by decide +kernel
 theorem x_733b_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_733b = ([], 3) := by decide +kernel
 theorem x_733c_keys : linkKeysOk D.CR_LU_de.x_733c = true := by decide +kernel
@@ -839,6 +887,8 @@ theorem x_736a_keys : linkKeysOk D.CR_LU_de.x_736a = true := by decide +kernel
 theorem x_736a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_736a = ([], 6) := by decide +kernel
 theorem x_736b_keys : linkKeysOk D.CR_LU_de.x_736b = true := by decide +kernel
 theorem x_736b_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_736b = ([], 1) := by decide +kernel
+theorem x_737_keys : linkKeysOk D.CR_LU_de.x_737 = true := by decide +kernel
+theorem x_737_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_737 = ([], 2) := by decide +kernel
 theorem x_739_keys : linkKeysOk D.CR_LU_de.x_739 = true := by decide +kernel
 theorem x_739_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_739 = ([], 11) := by decide +kernel
 theorem x_739a_keys : linkKeysOk D.CR_LU_de.x_739a = true := by decide +kernel
@@ -875,6 +925,8 @@ theorem x_760a_keys : linkKeysOk D.CR_LU_de.x_760a = true := by decide +kernel
 theorem x_760a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_760a = ([], 29) := by decide +kernel
 theorem x_762_keys : linkKeysOk D.CR_LU_de.x_762 = true := by decide +kernel
 theorem x_762_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_762 = ([], 3) := by decide +kernel
+theorem x_763_keys : linkKeysOk D.CR_LU_de.x_763 = true := by decide +kernel
+theorem x_763_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_763 = ([], 0) := by decide +kernel
 theorem x_764_keys : linkKeysOk D.CR_LU_de.x_764 = true := by decide +kernel
 theorem x_764_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_764 = ([], 1) := by decide +kernel
 theorem x_768_keys : linkKeysOk D.CR_LU_de.x_768 = true := by decide +kernel
@@ -907,6 +959,10 @@ theorem x_778_keys : linkKeysOk D.CR_LU_de.x_778 = true := by decide +kernel
 theorem x_778_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_778 = ([(0, "[13]", "791")], 15) := by decide +kernel
 theorem x_783_keys : linkKeysOk D.CR_LU_de.x_783 = true := by decide +kernel
 theorem x_783_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_783 = ([], 1) := by decide +kernel
+theorem x_785_keys : linkKeysOk D.CR_LU_de.x_785 = true := by decide +kernel
+theorem x_785_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_785 = ([], 0) := by decide +kernel
+theorem x_786_keys : linkKeysOk D.CR_LU_de.x_786 = true := by decide +kernel
+theorem x_786_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_786 = ([], 0) := by decide +kernel
 theorem x_787_keys : linkKeysOk D.CR_LU_de.x_787 = true := by decide +kernel
 theorem x_787_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_787 = ([(0, "[14]", "795")], 7) := by decide +kernel
 theorem x_787a_keys : linkKeysOk D.CR_LU_de.x_787a = true := by decide +kernel
@@ -915,6 +971,10 @@ theorem x_788a_keys : linkKeysOk D.CR_LU_de.x_788a = true := by decide +kernel
 theorem x_788a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_788a = ([], 3) := by decide +kernel
 theorem x_788b_keys : linkKeysOk D.CR_LU_de.x_788b = true := by decide +kernel
 theorem x_788b_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_788b = ([], 3) := by decide +kernel
+theorem x_793_keys : linkKeysOk D.CR_LU_de.x_793 = true := by decide +kernel
+theorem x_793_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_793 = ([(0, "[4]", "789")], 0) := by decide +kernel
+theorem x_794_keys : linkKeysOk D.CR_LU_de.x_794 = true := by decide +kernel
+theorem x_794_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_794 = ([], 1) := by decide +kernel
 theorem x_798_keys : linkKeysOk D.CR_LU_de.x_798 = true := by decide +kernel
 theorem x_798_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_798 = ([], 0) := by decide +kernel
 theorem x_8_keys : linkKeysOk D.CR_LU_de.x_8 = true := by decide +kernel
@@ -951,6 +1011,10 @@ theorem x_810a_keys : linkKeysOk D.CR_LU_de.x_810a = true := by decide +kernel
 theorem x_810a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_810a = ([], 5) := by decide +kernel
 theorem x_830_keys : linkKeysOk D.CR_LU_de.x_830 = true := by decide +kernel
 theorem x_830_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_830 = ([], 11) := by decide +kernel
+theorem x_832_keys : linkKeysOk D.CR_LU_de.x_832 = true := by decide +kernel
+theorem x_832_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_832 = ([], 0) := by decide +kernel
+theorem x_832a_keys : linkKeysOk D.CR_LU_de.x_832a = true := by decide +kernel
+theorem x_832a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_832a = ([], 0) := by decide +kernel
 theorem x_833_keys : linkKeysOk D.CR_LU_de.x_833 = true := by decide +kernel
 theorem x_833_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_833 = ([], 7) := by decide +kernel
 theorem x_834_keys : linkKeysOk D.CR_LU_de.x_834 = true := by decide +kernel
@@ -1015,6 +1079,8 @@ theorem x_865b_keys : linkKeysOk D.CR_LU_de.x_865b = true := by decide +kernel
 theorem x_865b_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_865b = ([], 0) := by decide +kernel
 theorem x_865c_keys : linkKeysOk D.CR_LU_de.x_865c = true := by decide +kernel
 theorem x_865c_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_865c = ([], 4) := by decide +kernel
+theorem x_865d_keys : linkKeysOk D.CR_LU_de.x_865d = true := by decide +kernel
+theorem x_865d_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_865d = ([], 1) := by decide +kernel
 theorem x_866_keys : linkKeysOk D.CR_LU_de.x_866 = true := by decide +kernel
 theorem x_866_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_866 = ([], 4) := by decide +kernel
 theorem x_866a_keys : linkKeysOk D.CR_LU_de.x_866a = true := by decide +kernel
@@ -1087,8 +1153,12 @@ theorem x_893d_keys : linkKeysOk D.CR_LU_de.x_893d = true := by decide +kernel
 theorem x_893d_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_893d = ([], 2) := by decide +kernel
 theorem x_894_keys : linkKeysOk D.CR_LU_de.x_894 = true := by decide +kernel
 theorem x_894_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_894 = ([], 5) := by decide +kernel
+theorem x_894a_keys : linkKeysOk D.CR_LU_de.x_894a = true := by decide +kernel
+theorem x_894a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_894a = ([], 0) := by decide +kernel
 theorem x_894b_keys : linkKeysOk D.CR_LU_de.x_894b = true := by decide +kernel
 theorem x_894b_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_894b = ([], 13) := by decide +kernel
+theorem x_896_keys : linkKeysOk D.CR_LU_de.x_896 = true := by decide +kernel
+theorem x_896_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_896 = ([], 9) := by decide +kernel
 theorem x_897_keys : linkKeysOk D.CR_LU_de.x_897 = true := by decide +kernel
 theorem x_897_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_897 = ([], 0) := by decide +kernel
 theorem x_897a_keys : linkKeysOk D.CR_LU_de.x_897a = true := by decide +kernel
@@ -1153,6 +1223,8 @@ theorem x_945_keys : linkKeysOk D.CR_LU_de.x_945 = true := by decide +kernel
 theorem x_945_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_945 = ([], 20) := by decide +kernel
 theorem x_946_keys : linkKeysOk D.CR_LU_de.x_946 = true := by decide +kernel
 theorem x_946_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_946 = ([(1, "§ 28", "714"), (0, "[10]", "107"), (0, "[12]", "947"), (0, "[13]", "948"), (1, "[16]", "714"), (0, "[18]", "244")], 21) := by decide +kernel
+theorem x_949_keys : linkKeysOk D.CR_LU_de.x_949 = true := by decide +kernel
+theorem x_949_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_949 = ([], 0) := by decide +kernel
 theorem x_950_keys : linkKeysOk D.CR_LU_de.x_950 = true := by decide +kernel
 theorem x_950_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_950 = ([], 1) := by decide +kernel
 theorem x_955_keys : linkKeysOk D.CR_LU_de.x_955 = true := by decide +kernel
@@ -1171,6 +1243,10 @@ theorem x_981_keys : linkKeysOk D.CR_LU_de.x_981 = true := by decide +kernel
 theorem x_981_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_981 = ([(0, "[10]", "982"), (0, "[11]", "995")], 5) := by decide +kernel
 theorem x_991_keys : linkKeysOk D.CR_LU_de.x_991 = true := by decide +kernel
 theorem x_991_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_991 = ([], 4) := by decide +kernel
+theorem x_992_keys : linkKeysOk D.CR_LU_de.x_992 = true := by decide +kernel
+theorem x_992_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_992 = ([], 4) := by decide +kernel
+theorem x_992a_keys : linkKeysOk D.CR_LU_de.x_992a = true := by decide +kernel
+theorem x_992a_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_992a = ([], 2) := by decide +kernel
 theorem x_993_keys : linkKeysOk D.CR_LU_de.x_993 = true := by decide +kernel
 theorem x_993_ok : linkReport Cantons.IX_LU.ix D.CR_LU_de.x_993 = ([], 1) := by decide +kernel
 theorem x_994_keys : linkKeysOk D.CR_LU_de.x_994 = true := by decide +kernel

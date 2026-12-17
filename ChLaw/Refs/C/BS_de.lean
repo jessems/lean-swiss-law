@@ -1009,6 +1009,8 @@ theorem x_730_115_keys : fkeysOk D.BS_de.x_730_115 = true := by decide +kernel
 theorem x_730_115_ok : refReport Index.ix D.BS_de.x_730_115 = ([], 2) := by decide +kernel
 theorem x_730_120_keys : fkeysOk D.BS_de.x_730_120 = true := by decide +kernel
 theorem x_730_120_ok : refReport Index.ix D.BS_de.x_730_120 = ([], 0) := by decide +kernel
+theorem x_730_150_keys : fkeysOk D.BS_de.x_730_150 = true := by decide +kernel
+theorem x_730_150_ok : refReport Index.ix D.BS_de.x_730_150 = ([], 6) := by decide +kernel
 theorem x_730_210_keys : fkeysOk D.BS_de.x_730_210 = true := by decide +kernel
 theorem x_730_210_ok : refReport Index.ix D.BS_de.x_730_210 = ([], 2) := by decide +kernel
 theorem x_730_310_keys : fkeysOk D.BS_de.x_730_310 = true := by decide +kernel

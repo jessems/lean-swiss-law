@@ -43,6 +43,7 @@ theorem x_452_660_ok : invalid D.T_SZ_de.x_452_660 = [] := by decide +kernel
 theorem x_452_710_ok : invalid D.T_SZ_de.x_452_710 = [] := by decide +kernel
 theorem x_452_810_ok : invalid D.T_SZ_de.x_452_810 = [] := by decide +kernel
 theorem x_452_910_ok : invalid D.T_SZ_de.x_452_910 = [] := by decide +kernel
+theorem x_452_910_1_ok : invalid D.T_SZ_de.x_452_910_1 = [] := by decide +kernel
 theorem x_453_110_ok : invalid D.T_SZ_de.x_453_110 = [] := by decide +kernel
 theorem x_453_120_ok : invalid D.T_SZ_de.x_453_120 = [] := by decide +kernel
 theorem x_453_210_ok : invalid D.T_SZ_de.x_453_210 = [] := by decide +kernel
@@ -70,6 +71,7 @@ theorem x_711_510_ok : invalid D.T_SZ_de.x_711_510 = [] := by decide +kernel
 theorem x_772_310_ok : invalid D.T_SZ_de.x_772_310 = [] := by decide +kernel
 theorem x_772_411_1_ok : invalid D.T_SZ_de.x_772_411_1 = [] := by decide +kernel
 theorem x_781_310_2_ok : invalid D.T_SZ_de.x_781_310_2 = [] := by decide +kernel
+theorem x_781_310_3_ok : invalid D.T_SZ_de.x_781_310_3 = [] := by decide +kernel
 theorem x_Abk_fc_rzungen_ok : invalid D.T_SZ_de.x_Abk_fc_rzungen = [] := by decide +kernel
 theorem x_Alphabetisches_20_Register_ok : invalid D.T_SZ_de.x_Alphabetisches_20_Register = [] := by decide +kernel
 theorem x_Ben_fc_tzungshinweise_ok : invalid D.T_SZ_de.x_Ben_fc_tzungshinweise = [] := by decide +kernel
