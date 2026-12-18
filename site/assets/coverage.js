@@ -351,7 +351,7 @@ export function renderCoverage(root, { lang, t }, params, data, structure = null
       CH: s("federal"),
       all: s("all"),
       cantons: s("cantonal"),
-      registers: s("allRegisters"),
+      registers: s("allRegisters").replace("{n}", num(Object.values(model.groups).filter((g) => g.scope === "index").length - 1)),
       catalogue: s("catalogue"),
       indexed: s("registers"),
       other: s("others"),

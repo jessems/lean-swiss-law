@@ -343,6 +343,11 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     } else if (TC.canrefs.not_checkable[id]) {
       out.push(`<p class="muted">${escHtml(t("tc_can_none", { reason: TC.canrefs.not_checkable[id] }))}</p>`);
     }
+    const to = c.textonly;
+    if (to && to.acts) {
+      out.push(`<p>${escHtml(t("tc_textonly_line", { acts: fmtNum(to.acts, lang), refs: fmtNum(to.references, lang),
+        fed: fmtNum(to.fed_alerts, lang), can: fmtNum(to.can_alerts, lang) }))}</p>`);
+    }
     return `<h4 class="xmap-subhead">${escHtml(t("tc_title"))}</h4>${out.join("")}<p class="muted xmap-caveat">${escHtml(t("tc_caveat"))}</p>`;
   }
   function textOverview() {
@@ -351,6 +356,16 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
     return `<h4 class="xmap-subhead">${escHtml(t("tc_title"))}</h4>
       <p>${escHtml(t("tc_overview", { dates: fmtNum(TC.dates.impossible, lang), fed: fmtNum(sum("fedrefs", FED_CLS), lang), can: fmtNum(sum("canrefs", CAN_CLS), lang) }))}</p>
       <p class="muted xmap-caveat">${escHtml(t("tc_caveat"))}</p>`;
+  }
+
+  function supplementLine(sp) {
+    if (!sp) return "";
+    const n = (k) => fmtNum(sp[k] || 0, lang);
+    const out = [];
+    if (sp.versions)
+      out.push(t("xmap_num_supplement", { versions: n("versions"), pdf: n("pdf"), portal: n("portal"), items: n("items") }));
+    if (sp.nothing || sp.unreadable) out.push(t("xmap_num_nothing", { nothing: n("nothing"), unreadable: n("unreadable") }));
+    return out.map((x) => `<p class="muted xmap-caveat">${escHtml(x)}</p>`).join("");
   }
 
   function renderNumberingPanel() {
@@ -401,6 +416,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
           ${g.portal_page ? `<a href="${escHtml(g.portal_page)}" target="_blank" rel="noopener noreferrer">↗</a>` : ""}</li>`).join("");
       body = `
         <p class="xmap-compared">${escHtml(t("xmap_num_checked_langs"))} ${chips(c.languages)}<span class="xmap-note">${escHtml(t("xmap_num_read_from"))} ${escHtml(srcLabel(c.source))}</span></p>
+        ${supplementLine(c.supplement)}
         <dl class="xmap-stats">
           ${stat(t("xmap_num_stat_acts"), fmtNum(c.acts_checked, lang))}
           ${stat(t("xmap_num_stat_gap_acts"), fmtNum(c.acts_with_article_gap, lang), true)}
@@ -492,7 +508,7 @@ export function renderExploreMap(mount, { cantonMap, langMap, cantonSummary, con
       legend.innerHTML = `<span><i class="xl xl-num0"></i>0</span><span><i class="xl xl-num1"></i>&lt; 0.3</span>
         <span><i class="xl xl-num2"></i>0.3–0.6</span><span><i class="xl xl-num3"></i>≥ 0.6</span>
         <span class="muted">${escHtml(t("xmap_num_leg_unit"))}</span>
-        <span><i class="xl xl-single"></i>${escHtml(t("xmap_num_leg_na"))}</span>`;
+        ${Object.values(cons).some((c) => c.status !== "checked") ? `<span><i class="xl xl-single"></i>${escHtml(t("xmap_num_leg_na"))}</span>` : ""}`;
       return;
     }
     legend.innerHTML = mode === "coverage"

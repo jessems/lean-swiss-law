@@ -278,7 +278,12 @@ def cantonal():
                           "provisions": sum(v["provisions"] for v in bilingual.values()),
                           "corroborated": sum(v["corroborated"] for v in bilingual.values())},
         },
-        "coverage": {"pairs": pairs, "text": dict(text_kinds)},
+        "coverage": {"pairs": pairs, "text": dict(text_kinds),
+                     # cells of the cantonal rows per test: not run (-1), nothing to check (-3)
+                     "missing": {t: sum(r[7][i] == -1 for code, c in cov["collections"].items() if code != "CH" for r in c["rows"])
+                                 for i, t in enumerate(cov["tests"]) if t in ("dates", "numbering", "references", "local")},
+                     "nothing": {t: sum(r[7][i] == -3 for code, c in cov["collections"].items() if code != "CH" for r in c["rows"])
+                                 for i, t in enumerate(cov["tests"]) if t in ("dates", "numbering")}},
         "per_canton": cantons,
     }
 

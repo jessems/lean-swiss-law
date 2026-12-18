@@ -14,7 +14,7 @@ Classes are published as findings only at >= 90 % measured precision; the others
 import csv
 import gzip
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict
 import sys
 from pathlib import Path
 
@@ -100,6 +100,10 @@ def main():
             gaps[r["canton"]].append({"lang": r["lang"], "number": r["number"], "from": int(r["from"]),
                                       "to": int(r["to"]), "portal": v, "portal_page": page})
             acts_gap[r["canton"]].add(r["number"])
+    not_numbered = []
+    if (RES / "not_numbered.csv").exists():
+        with open(RES / "not_numbered.csv", newline="", encoding="utf8") as f:
+            not_numbered = list(csv.DictReader(f))
     numbers = defaultdict(set)
     for r in csv.DictReader(open(RES / "acts.csv", encoding="utf8")):
         numbers[r["canton"]].add(r["number"])
@@ -122,6 +126,18 @@ def main():
                             for l, v in sorted(langs.items())},
             "article_gaps": sorted(gaps[ct], key=lambda g: (g["number"], g["lang"], g["from"])),
         }
+        sup = [v for k, v in summ.get("supplements", {}).items() if k.split("/")[0] == ct]
+        left = Counter(r["reason"] for r in not_numbered if r["canton"] == ct)
+        if sup or left:
+            # act versions the main source lacks, read from a PDF or the portal's structured record
+            # (tools/pdf_layout.py supplement), and the PDF-only versions with nothing to number
+            by = Counter()
+            for v in sup:
+                by.update(v.get("by_reader", {}))
+            out["cantons"][ct]["supplement"] = {
+                "versions": sum(by.values()), "portal": by["lexwork"] + by["ne-html"],
+                "pdf": sum(by.values()) - by["lexwork"] - by["ne-html"], "items": sum(v.get("items", 0) for v in sup),
+                "nothing": left["no_articles"], "unreadable": left["ziffern_unreadable"]}
     # Lean: theorem totals (from the results files) and a few generated theorems shown verbatim
     fed = json.loads((ROOT / "results" / "counts.json").read_text())["lean"]["theorems"]
     cant = json.loads((ROOT / "results" / "counts_cantons.json").read_text())["lean"]["theorems"]
