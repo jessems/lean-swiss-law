@@ -130,6 +130,8 @@ def cantonal():
     zh = rows(CT / "textonly/zh_pdf.csv")
     missing = rows(CT / "textonly/missing_official.csv")
     calib = load(CT / "pdf_layout/calibration.json")
+    # the items reader read blind by a three-model council (tools/council_items.py): agreement per stratum
+    council = load(ROOT / "council" / "items" / "precision.json")["strata"]
     lexfind_agree = load(CT / "lexfind/agreement.json")
 
     # 1. ingest: where the text of each canton and language comes from
@@ -237,6 +239,8 @@ def cantonal():
             "layout": {key: cons["cantons"][key]["acts"] for key, src in sorted(text_source.items())
                        if src in ("pdf-layout", "lexfind-pdf")},
             "layout_calibration": {k: calib["total"][k] for k in ("acts", "findings_equal")},
+            "items_council": {k: {f: v[f] for f in ("judged", "agree", "wilson_low", "wilson_high")}
+                              for k, v in council.items()},
             # PDF-only acts of the other cantons added to their canton's module (tools/pdf_layout.py supplement)
             # (read from PDFs, of which by numbered items; read from the portal's structured record)
             "layout_supplement": {"acts": sum(n for v in cons.get("supplements", {}).values()

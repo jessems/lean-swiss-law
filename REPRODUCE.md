@@ -300,6 +300,20 @@ python3 -I tools/cantonal_status.py pages          # Geneva's and Vaud's tables 
 python3 -I tools/cantonal_dates.py all && python3 -I tools/cantonal_fedrefs.py all && python3 -I tools/cantonal_canrefs.py all
 ```
 
+The items reader (acts without article headings, `units: "ziffern"`) has no official structured text to be
+calibrated against. A three-model council reads a fixed-seed sample blind from the PDF text instead: 40 acts
+read by their items and 20 acts the reader found nothing in (`council/items/prompt.md`; seats claude-sonnet-5-5,
+gemini-4-carbon and gpt-6.3-astra, the last two through the orchestrator; round 1 had grok-4.7-build-fast in
+place of astra). Round 1 (`council/items/round1/`)
+was judged before the reader's present rules; round 2 draws a new sample (seed 20261218) and leaves out the
+acts round 1 judged. The votes need model calls; the tally does not:
+
+```sh
+python3 -I tools/council_items.py sample           # after the supplement: council/items/{sample.json,batches/}
+sh council/items/run_seat.sh sonnet b01 b02 b03 b04 b05 b06   # carbon and astra via the orchestrator
+python3 -I tools/council_items.py tally            # -> council/items/precision.json (site, CANTONS.md)
+```
+
 References to acts of the same canton in Geneva, Vaud, Neuchâtel, Zurich, Jura and Schwyz: the index
 of targets is the canton's status table completed by the acts LexFind lists with no version in force,
 dated by the end of their last version.

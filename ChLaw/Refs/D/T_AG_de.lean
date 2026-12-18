@@ -19,7 +19,5 @@ noncomputable def x_633_180 : List FRef := []
 noncomputable def x_633_190 : List FRef := []
 /-- AG 958.011 -/
 noncomputable def x_958_011 : List FRef := []
-/-- AG 995.010 -/
-noncomputable def x_995_010 : List FRef := []
 
 end ChLaw.Refs.D.T_AG_de

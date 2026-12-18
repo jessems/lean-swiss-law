@@ -1,0 +1,86 @@
+{
+  "seat": "astra",
+  "model": "gpt-6.3-astra",
+  "batch": "b01",
+  "answers": [
+    {
+      "item": 1,
+      "answer": "none",
+      "why": "Unnumbered notice directing readers to the university website."
+    },
+    {
+      "item": 2,
+      "answer": "none",
+      "why": "Cross-reference to another publication only."
+    },
+    {
+      "item": 3,
+      "answer": "none",
+      "why": "Paragraph numbering restarts under separate unnumbered headings for delegated tasks and final provisions."
+    },
+    {
+      "item": 4,
+      "answer": "articles",
+      "why": "The union act explicitly labels its six articles Art.e I through Art.e VI."
+    },
+    {
+      "item": 5,
+      "answer": "none",
+      "why": "Only the recitals are numbered. The decision following beschliesst is one unnumbered paragraph."
+    },
+    {
+      "item": 6,
+      "answer": [
+        1,
+        2
+      ],
+      "why": "Two numbered clauses cover exemptions and commencement."
+    },
+    {
+      "item": 7,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Three numbered decisions cover accession, implementation and referendum."
+    },
+    {
+      "item": 8,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Roman clauses I–III establish the seat, staffing and substitutes."
+    },
+    {
+      "item": 9,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "why": "Roman headings I–X organize the statute above the Arabic provisions."
+    },
+    {
+      "item": 10,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "why": "Roman clauses I–VI govern the agreement through termination."
+    }
+  ]
+}

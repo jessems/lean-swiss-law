@@ -1,0 +1,2045 @@
+{
+ "seed": 20261218,
+ "seats": [
+  "sonnet",
+  "carbon",
+  "astra"
+ ],
+ "strata": {
+  "items": {
+   "population": 369,
+   "sampled": 40,
+   "judged": 40,
+   "agree": 33,
+   "agreement": 82.5,
+   "wilson_low": 68.0,
+   "wilson_high": 91.3
+  },
+  "nothing": {
+   "population": 183,
+   "sampled": 20,
+   "judged": 20,
+   "agree": 18,
+   "agreement": 90.0,
+   "wilson_low": 69.9,
+   "wilson_high": 97.2
+  }
+ },
+ "items": [
+  {
+   "item": 5,
+   "stratum": "items",
+   "canton": "OW",
+   "lang": "de",
+   "number": "720.21",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 6,
+   "stratum": "items",
+   "canton": "OW",
+   "lang": "de",
+   "number": "641.53",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 7,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "631.130",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 8,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "631.531",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 9,
+   "stratum": "items",
+   "canton": "TI",
+   "lang": "it",
+   "number": "191.115",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 10,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "424.542",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 11,
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "546.700",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 12,
+   "stratum": "items",
+   "canton": "NE",
+   "lang": "fr",
+   "number": "633.413",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 13,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "452.310",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 15,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "423.543",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 16,
+   "stratum": "items",
+   "canton": "SG",
+   "lang": "de",
+   "number": "854.2",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 17,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "452.910",
+   "reader": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 18,
+   "stratum": "items",
+   "canton": "AG",
+   "lang": "de",
+   "number": "633.220",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 19,
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "920.760",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 20,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "672.617",
+   "reader": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 21,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "702.311",
+   "reader": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 22,
+   "stratum": "items",
+   "canton": "JU",
+   "lang": "fr",
+   "number": "324.111",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "seats": {
+    "sonnet": "articles",
+    "carbon": "articles",
+    "astra": "articles"
+   },
+   "reference": "articles",
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 23,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "702.476",
+   "reader": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 24,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "436.914.3",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 25,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "614.352.109",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 26,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "614.352.113",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 28,
+   "stratum": "items",
+   "canton": "ZG",
+   "lang": "de",
+   "number": "423.311-A2",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 29,
+   "stratum": "items",
+   "canton": "AG",
+   "lang": "de",
+   "number": "530.037",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 33,
+   "stratum": "items",
+   "canton": "AG",
+   "lang": "de",
+   "number": "633.260",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 34,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "672.603",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 36,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "452.650",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 37,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "452.510",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 40,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "212.83",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 42,
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "730.100",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 45,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "436.915",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 46,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "212.53",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 47,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "225.55",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 48,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "311.410",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 49,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "320.110",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 51,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "125.751.3",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2
+    ],
+    "carbon": [
+     1,
+     2
+    ],
+    "astra": [
+     1,
+     2
+    ]
+   },
+   "reference": [
+    1,
+    2
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 52,
+   "stratum": "items",
+   "canton": "TI",
+   "lang": "it",
+   "number": "672.110",
+   "reader": [
+    1,
+    2
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 53,
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "452.111.3",
+   "reader": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 54,
+   "stratum": "items",
+   "canton": "AG",
+   "lang": "de",
+   "number": "633.010",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 57,
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "423.373.11",
+   "reader": [
+    1,
+    2,
+    3
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3
+    ],
+    "carbon": [
+     1,
+     2,
+     3
+    ],
+    "astra": [
+     1,
+     2,
+     3
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 58,
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "702.435",
+   "reader": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "seats": {
+    "sonnet": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "carbon": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "astra": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "reference": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 1,
+   "stratum": "nothing",
+   "canton": "FR",
+   "lang": "de",
+   "number": "431.0.10",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 2,
+   "stratum": "nothing",
+   "canton": "FR",
+   "lang": "fr",
+   "number": "261.12",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 3,
+   "stratum": "nothing",
+   "canton": "OW",
+   "lang": "de",
+   "number": "816.262",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 4,
+   "stratum": "nothing",
+   "canton": "GE",
+   "lang": "fr",
+   "number": "A 1 01",
+   "reader": "none",
+   "seats": {
+    "sonnet": "articles",
+    "carbon": "articles",
+    "astra": "articles"
+   },
+   "reference": "articles",
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 14,
+   "stratum": "nothing",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "701.1",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 27,
+   "stratum": "nothing",
+   "canton": "FR",
+   "lang": "fr",
+   "number": "710.32",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 30,
+   "stratum": "nothing",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "672.602",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 31,
+   "stratum": "nothing",
+   "canton": "FR",
+   "lang": "fr",
+   "number": "559.60",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 32,
+   "stratum": "nothing",
+   "canton": "ZG",
+   "lang": "de",
+   "number": "131.2-A3",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 35,
+   "stratum": "nothing",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "283.2",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 38,
+   "stratum": "nothing",
+   "canton": "ZG",
+   "lang": "de",
+   "number": "511.74-A1",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 39,
+   "stratum": "nothing",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "212.126",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 41,
+   "stratum": "nothing",
+   "canton": "FR",
+   "lang": "fr",
+   "number": "410.40",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 43,
+   "stratum": "nothing",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "672.607",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 44,
+   "stratum": "nothing",
+   "canton": "OW",
+   "lang": "de",
+   "number": "141.116",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 50,
+   "stratum": "nothing",
+   "canton": "ZG",
+   "lang": "de",
+   "number": "531.14-A2",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 55,
+   "stratum": "nothing",
+   "canton": "AI",
+   "lang": "de",
+   "number": "175.250",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 56,
+   "stratum": "nothing",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "672.613",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  },
+  {
+   "item": 59,
+   "stratum": "nothing",
+   "canton": "AR",
+   "lang": "de",
+   "number": "212.031",
+   "reader": "none",
+   "seats": {
+    "sonnet": "articles",
+    "carbon": "articles",
+    "astra": "articles"
+   },
+   "reference": "articles",
+   "how": "majority",
+   "agree": false
+  },
+  {
+   "item": 60,
+   "stratum": "nothing",
+   "canton": "SO",
+   "lang": "de",
+   "number": "423.373.23",
+   "reader": "none",
+   "seats": {
+    "sonnet": "none",
+    "carbon": "none",
+    "astra": "none"
+   },
+   "reference": "none",
+   "how": "majority",
+   "agree": true
+  }
+ ]
+}

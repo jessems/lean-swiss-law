@@ -1,0 +1,93 @@
+{
+  "seat": "astra",
+  "model": "gpt-6.3-astra",
+  "batch": "b06",
+  "answers": [
+    {
+      "item": 51,
+      "answer": [
+        1,
+        2
+      ],
+      "why": "Two numbered clauses specify the competent authorities."
+    },
+    {
+      "item": 52,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Operative clauses 1–3 follow numbered recitals and appear in parallel translations."
+    },
+    {
+      "item": 53,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "why": "Headings 1–15 run from subject matter to commencement. Decimal provisions are subordinate."
+    },
+    {
+      "item": 54,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Three numbered clauses address reciprocity, withdrawal and commencement."
+    },
+    {
+      "item": 55,
+      "answer": "none",
+      "why": "Continuous boundary description uses survey point and parcel numbers."
+    },
+    {
+      "item": 56,
+      "answer": "none",
+      "why": "Exemption, notification and withdrawal are unnumbered paragraphs."
+    },
+    {
+      "item": 57,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Headings 1–3 govern election participation, repeal and commencement, each with decimal subitems."
+    },
+    {
+      "item": 58,
+      "answer": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "why": "Roman clauses I–IV cover boundaries, hunting, plant protection and repeal."
+    },
+    {
+      "item": 59,
+      "answer": "articles",
+      "why": "The regulation uses § 1, § 2 and subsequent sections under Roman headings."
+    },
+    {
+      "item": 60,
+      "answer": "none",
+      "why": "Detached numbers correspond to footnotes on the date and oaths. The operative paragraphs are unnumbered."
+    }
+  ]
+}

@@ -16,6 +16,5 @@ theorem x_665_1_ok : invalid D.T_OW_de.x_665_1 = [] := by decide +kernel
 theorem x_710_41_ok : invalid D.T_OW_de.x_710_41 = [] := by decide +kernel
 theorem x_816_262_ok : invalid D.T_OW_de.x_816_262 = [] := by decide +kernel
 theorem x_816_264_ok : invalid D.T_OW_de.x_816_264 = [] := by decide +kernel
-theorem x_880_211_ok : invalid D.T_OW_de.x_880_211 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_OW_de

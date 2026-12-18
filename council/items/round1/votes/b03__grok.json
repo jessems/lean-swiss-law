@@ -1,0 +1,57 @@
+{
+  "seat": "grok",
+  "model": "grok-4.7",
+  "batch": "b03",
+  "answers": [
+    {
+      "item": 21,
+      "answer": "none",
+      "why": "Only a note that the French text is published elsewhere."
+    },
+    {
+      "item": 22,
+      "answer": [1, 2, 3, 4, 5, 6, 7],
+      "why": "Numbered contract clauses 1 to 7; annex list excluded."
+    },
+    {
+      "item": 23,
+      "answer": [1, 2, 3],
+      "why": "Roman sections I to III; arabic points under them are sub-items."
+    },
+    {
+      "item": 24,
+      "answer": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "why": "Sections 1 to 10; decimals and table figures sit inside them."
+    },
+    {
+      "item": 25,
+      "answer": "none",
+      "why": "Unnumbered agreement; only lettered points a and b."
+    },
+    {
+      "item": 26,
+      "answer": [1, 2],
+      "why": "First decision has points 1 and 2; a later decision follows."
+    },
+    {
+      "item": 27,
+      "answer": [1, 2, 3],
+      "why": "Operative Beschluss points 1 to 3; trailing notes are footnotes."
+    },
+    {
+      "item": 28,
+      "answer": [1, 2],
+      "why": "Two numbered operative points."
+    },
+    {
+      "item": 29,
+      "answer": [1, 2, 3, 4],
+      "why": "Beschluss points 1 to 4."
+    },
+    {
+      "item": 30,
+      "answer": [1, 2],
+      "why": "Roman items I and II."
+    }
+  ]
+}

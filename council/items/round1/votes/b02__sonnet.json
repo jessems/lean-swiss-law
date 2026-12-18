@@ -1,0 +1,12 @@
+{"seat":"sonnet","model":"claude-sonnet-5-5","batch":"b02","answers":[
+{"item":11,"answer":"articles","why":"'Einziger Artikel' (single article)."},
+{"item":12,"answer":[1,2,3,4],"why":"Roman I-IV items; annex excluded."},
+{"item":13,"answer":"none","why":"Title page only, no divisions."},
+{"item":14,"answer":[1,2,3,4,5,6,7,8,9],"why":"Numbered items 1-9."},
+{"item":15,"answer":[1,2,3],"why":"Numbered items 1-3 after 'beschliesst'."},
+{"item":16,"answer":[1,2,3,4],"why":"Items 1, 1a, 2, 3, 4; 1a belongs to 1."},
+{"item":17,"answer":"none","why":"Unnumbered decree text."},
+{"item":18,"answer":"none","why":"Only a table of publication references."},
+{"item":19,"answer":[1,2,3],"why":"Numbered items 1-3 after 'beschliesst'."},
+{"item":20,"answer":"none","why":"Unnumbered arrêté; '1' and '2' are paragraphs (alinéas)."}
+]}

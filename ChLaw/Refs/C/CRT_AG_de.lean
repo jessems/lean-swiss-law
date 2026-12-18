@@ -19,7 +19,5 @@ theorem x_633_190_keys : linkKeysOk D.CRT_AG_de.x_633_190 = true := by decide +k
 theorem x_633_190_ok : linkReport Cantons.IX_AG.ix D.CRT_AG_de.x_633_190 = ([], 0) := by decide +kernel
 theorem x_958_011_keys : linkKeysOk D.CRT_AG_de.x_958_011 = true := by decide +kernel
 theorem x_958_011_ok : linkReport Cantons.IX_AG.ix D.CRT_AG_de.x_958_011 = ([], 0) := by decide +kernel
-theorem x_995_010_keys : linkKeysOk D.CRT_AG_de.x_995_010 = true := by decide +kernel
-theorem x_995_010_ok : linkReport Cantons.IX_AG.ix D.CRT_AG_de.x_995_010 = ([], 0) := by decide +kernel
 
 end ChLaw.Refs.C.CRT_AG_de

@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b03",
+  "answers": [
+    {
+      "item": 21,
+      "answer": [1, 2, 3, 4],
+      "why": "Operative text is divided into Roman items I–IV (Arabic 1–5 under II)."
+    },
+    {
+      "item": 22,
+      "answer": "articles",
+      "why": "Operative text is divided into articles (Article premier–Art. 8)."
+    },
+    {
+      "item": 23,
+      "answer": [1, 2, 3, 4],
+      "why": "Decision text is divided into Roman items I–IV."
+    },
+    {
+      "item": 24,
+      "answer": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "why": "Operative regulations are divided into top-level numbered items 1–9 (with sub-items)."
+    },
+    {
+      "item": 25,
+      "answer": [1, 2, 3],
+      "why": "RRB is divided into Roman items I–III, with the quoted agreement inside II."
+    },
+    {
+      "item": 26,
+      "answer": [1, 2],
+      "why": "Operative text is divided into numbered items 1–2."
+    },
+    {
+      "item": 27,
+      "answer": "none",
+      "why": "Informational note and publication reference table; no operative numbered items."
+    },
+    {
+      "item": 28,
+      "answer": "none",
+      "why": "Entire file is Anhang 2 (museum inventory list); annexes are excluded at 'Anhang' heading."
+    },
+    {
+      "item": 29,
+      "answer": [1, 2, 3, 4, 5, 6],
+      "why": "Agreement is divided into top-level numbered sections 1–6 (with sub-items)."
+    },
+    {
+      "item": 30,
+      "answer": "none",
+      "why": "Two unnumbered paragraphs; neither articles nor numbered items."
+    }
+  ]
+}

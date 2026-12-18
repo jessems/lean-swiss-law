@@ -13,7 +13,7 @@
  },
  "cantons": {
   "AG/de": {
-   "acts": 6
+   "acts": 5
   },
   "AI/de": {
    "acts": 3
@@ -44,10 +44,11 @@
    "refs_article": 3
   },
   "GE/fr": {
-   "acts": 22,
+   "acts": 20,
    "class_citing_status_unknown": 1,
-   "class_ok": 2,
-   "class_unresolved": 3,
+   "class_ok": 6,
+   "class_unresolved": 1,
+   "refs_act": 2,
    "refs_article": 6
   },
   "GL/de": {
@@ -75,9 +76,9 @@
    "acts": 1
   },
   "OW/de": {
-   "acts": 10,
-   "class_ok": 8,
-   "refs_act": 7,
+   "acts": 9,
+   "class_ok": 7,
+   "refs_act": 6,
    "refs_article": 1
   },
   "SG/de": {
@@ -136,13 +137,13 @@
  },
  "snapshot": "2026-12-10",
  "total": {
-  "acts": 238,
+  "acts": 234,
   "class_citing_not_in_force": 4,
   "class_citing_status_unknown": 5,
   "class_in_repeal_amend_or_transition_clause": 5,
-  "class_ok": 253,
-  "class_unresolved": 126,
-  "refs_act": 150,
+  "class_ok": 256,
+  "class_unresolved": 124,
+  "refs_act": 151,
   "refs_article": 243
  }
 }

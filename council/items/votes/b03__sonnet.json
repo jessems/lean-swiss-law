@@ -1,0 +1,12 @@
+{"seat":"sonnet","model":"claude-sonnet-5-5","batch":"b03","answers":[
+{"item":21,"answer":[1,2,3,4],"why":"Roman I-IV; arabic 1-5 under II are sub-items."},
+{"item":22,"answer":"articles","why":"Article premier, Art. 2-8."},
+{"item":23,"answer":[1,2,3,4],"why":"Roman I to IV."},
+{"item":24,"answer":[1,2,3,4,5,6,7,8,9],"why":"Numbered items 1-9 with subsections 5.1 etc."},
+{"item":25,"answer":[1,2,3],"why":"Roman I-III of the RRB; inner agreement's I/II are within II."},
+{"item":26,"answer":[1,2],"why":"Items 1 and 2."},
+{"item":27,"answer":"none","why":"Only a list of publications."},
+{"item":28,"answer":[1,2],"why":"Annex text divided by roman I and II; other numbers are sub-lists."},
+{"item":29,"answer":[1,2,3,4,5,6],"why":"Numbered sections 1-6 with 1.1 subitems."},
+{"item":30,"answer":"none","why":"Two unnumbered paragraphs."}
+]}

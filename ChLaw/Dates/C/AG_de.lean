@@ -456,6 +456,7 @@ theorem x_991_100_ok : invalid D.AG_de.x_991_100 = [] := by decide +kernel
 theorem x_991_111_ok : invalid D.AG_de.x_991_111 = [] := by decide +kernel
 theorem x_991_172_ok : invalid D.AG_de.x_991_172 = [] := by decide +kernel
 theorem x_991_173_ok : invalid D.AG_de.x_991_173 = [] := by decide +kernel
+theorem x_995_010_ok : invalid D.AG_de.x_995_010 = [] := by decide +kernel
 theorem x_995_011_ok : invalid D.AG_de.x_995_011 = [] := by decide +kernel
 theorem x_995_030_ok : invalid D.AG_de.x_995_030 = [] := by decide +kernel
 theorem x_995_100_ok : invalid D.AG_de.x_995_100 = [] := by decide +kernel

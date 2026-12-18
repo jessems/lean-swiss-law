@@ -1,0 +1,82 @@
+{
+  "seat": "astra",
+  "model": "gpt-6.3-astra",
+  "batch": "b04",
+  "answers": [
+    {
+      "item": 31,
+      "answer": "none",
+      "why": "Unnumbered publication notice directs readers to the AIETC website."
+    },
+    {
+      "item": 32,
+      "answer": "none",
+      "why": "Candidate numbers and dimensions belong to a sample ballot."
+    },
+    {
+      "item": 33,
+      "answer": [
+        1,
+        2
+      ],
+      "why": "Numbered headings identify recipients in Aargau and Freiburg respectively."
+    },
+    {
+      "item": 34,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Three Roman clauses address reciprocity, commencement and withdrawal."
+    },
+    {
+      "item": 35,
+      "answer": "none",
+      "why": "The two declarations have lettered headings A and B. Paragraph numbers restart within each."
+    },
+    {
+      "item": 36,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Approval, reservation and publication form I–III, with III rendered as lll."
+    },
+    {
+      "item": 37,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Roman divisions I–III contain subordinate Arabic conditions."
+    },
+    {
+      "item": 38,
+      "answer": "none",
+      "why": "Annex diagram labels motorway junctions and police jurisdictions."
+    },
+    {
+      "item": 39,
+      "answer": "none",
+      "why": "One unnumbered decision identifies judicial districts by number."
+    },
+    {
+      "item": 40,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "why": "Roman clauses I–IX end with publication and notification."
+    }
+  ]
+}

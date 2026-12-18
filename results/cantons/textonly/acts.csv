@@ -4,7 +4,6 @@ AG,de,633.050,pdf-copy,read,642,https://github.com/benjamin-arfa/swiss-law/blob/
 AG,de,633.180,pdf-copy,read,3303,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ag/de/633.180.md
 AG,de,633.190,pdf-copy,read,1163,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ag/de/633.190.md
 AG,de,958.011,pdf-copy,read,263,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ag/de/958.011.md
-AG,de,995.010,pdf-copy,read,360,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ag/de/995.010.md
 AI,de,175.220,pdf-copy,read,4599,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ai/de/175.220.md
 AI,de,175.240,pdf-copy,read,1463,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ai/de/175.240.md
 AI,de,175.250,pdf-copy,read,3775,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ai/de/175.250.md
@@ -61,18 +60,16 @@ GE,fr,A 1 07,pdf-copy,read,23779,https://github.com/benjamin-arfa/swiss-law/blob
 GE,fr,A 1 09,pdf-copy,read,534,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/A 1 09.md
 GE,fr,A 2 10,pdf-copy,read,526,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/A 2 10.md
 GE,fr,A 2 30,pdf-copy,read,265,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/A 2 30.md
-GE,fr,A 2 35,pdf-copy,read,251,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/A 2 35.md
+GE,fr,D 1 35.05,pdf-copy,read,2933,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/D 1 35.05.md
 GE,fr,D 3 05.30,pdf-copy,read,1504,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/D 3 05.30.md
 GE,fr,D 3 08.07,pdf-copy,read,2481,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/D 3 08.07.md
 GE,fr,D 3 08.10,pdf-copy,read,4005,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/D 3 08.10.md
 GE,fr,D 3 25.09,pdf-copy,read,3635,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/D 3 25.09.md
+GE,fr,F 1 15.0,pdf-copy,read,905,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/F 1 15.0.md
 GE,fr,F 2 12.0,pdf-copy,read,735,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/F 2 12.0.md
-GE,fr,H 2 05.02,pdf-copy,read,394,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/H 2 05.02.md
-GE,fr,I 4 45.07,pdf-copy,read,1333,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/I 4 45.07.md
-GE,fr,L 1 35.06,pdf-copy,read,1471,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/L 1 35.06.md
-GE,fr,L 2 30.03,pdf-copy,read,494,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/L 2 30.03.md
+GE,fr,H 2 15.03,pdf-copy,read,1720,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/H 2 15.03.md
 GE,fr,L 2 32,pdf-copy,read,583,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/L 2 32.md
-GE,fr,L 5 20.03,pdf-copy,read,1689,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/L 5 20.03.md
+GE,fr,L 5 15,pdf-copy,read,1658,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/L 5 15.md
 GE,fr,L 5 20.05,pdf-copy,read,1067,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ge/fr/L 5 20.05.md
 GL,de,VI C/1/5/2,pdf-copy,empty,130,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/gl/de/VI C/1/5/2.md
 GL,de,VII A/1/4,pdf-copy,read,1880,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/gl/de/VII A/1/4.md
@@ -117,7 +114,6 @@ OW,de,710.41,pdf-copy,read,1919,https://github.com/benjamin-arfa/swiss-law/blob/
 OW,de,780.32,lexwork-pdf,empty,0,http://gdb.ow.ch/api/de/versions/1867/pdf_file
 OW,de,816.262,pdf-copy,read,1356,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ow/de/816.262.md
 OW,de,816.264,pdf-copy,read,2190,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ow/de/816.264.md
-OW,de,880.211,pdf-copy,read,519,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/ow/de/880.211.md
 SG,de,311.3,pdf-copy,read,706,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/sg/de/311.3.md
 SG,de,514.211,pdf-copy,read,1663,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/sg/de/514.211.md
 SG,de,718.1,pdf-copy,read,36422,https://github.com/benjamin-arfa/swiss-law/blob/main/ch/sg/de/718.1.md

@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b04",
+  "answers": [
+    {
+      "item": 31,
+      "answer": [1, 2],
+      "why": "Divided into top-level Roman numerals I and II (with nested Arabic sub-items 1 and 2 under II)."
+    },
+    {
+      "item": 32,
+      "answer": [1, 2, 3, 4],
+      "why": "Reciprocity agreement divided into top-level numbered items 1 to 4."
+    },
+    {
+      "item": 33,
+      "answer": [1, 2, 3, 4, 5],
+      "why": "Standalone valuation formula enactment divided into numbered items 1 through 5."
+    },
+    {
+      "item": 34,
+      "answer": [1, 2, 3, 4],
+      "why": "Decision divided into top-level numbered items 1, 2, 3, and 4."
+    },
+    {
+      "item": 35,
+      "answer": [1, 2, 3, 4],
+      "why": "Reciprocity agreement divided into top-level numbered items 1 to 4."
+    },
+    {
+      "item": 36,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into top-level numbered items 1, 2, and 3."
+    },
+    {
+      "item": 37,
+      "answer": "none",
+      "why": "Single unnumbered operative sentence introducing a commune tax rate table."
+    },
+    {
+      "item": 38,
+      "answer": [1, 2, 3, 4, 5],
+      "why": "Guidelines divided into top-level numbered items 1 through 5."
+    },
+    {
+      "item": 39,
+      "answer": "none",
+      "why": "Single unnumbered historical note referencing the 1564 treaty."
+    },
+    {
+      "item": 40,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into top-level numbered items 1, 2, and 3."
+    }
+  ]
+}

@@ -19,7 +19,5 @@ theorem x_633_190_keys : fkeysOk D.T_AG_de.x_633_190 = true := by decide +kernel
 theorem x_633_190_ok : refReport Index.ix D.T_AG_de.x_633_190 = ([], 0) := by decide +kernel
 theorem x_958_011_keys : fkeysOk D.T_AG_de.x_958_011 = true := by decide +kernel
 theorem x_958_011_ok : refReport Index.ix D.T_AG_de.x_958_011 = ([], 0) := by decide +kernel
-theorem x_995_010_keys : fkeysOk D.T_AG_de.x_995_010 = true := by decide +kernel
-theorem x_995_010_ok : refReport Index.ix D.T_AG_de.x_995_010 = ([], 0) := by decide +kernel
 
 end ChLaw.Refs.C.T_AG_de

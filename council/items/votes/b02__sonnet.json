@@ -1,0 +1,12 @@
+{"seat":"sonnet","model":"claude-sonnet-5-5","batch":"b02","answers":[
+{"item":11,"answer":[1,2,3],"why":"Items 1, 1a, 2, 3; 1a belongs with 1."},
+{"item":12,"answer":[1,2,3],"why":"Numbered items 1 to 3."},
+{"item":13,"answer":[1,2],"why":"Roman I and II; letters are sub-items."},
+{"item":14,"answer":"none","why":"Only a notice and amendment list; no articles."},
+{"item":15,"answer":[1,2,3,4,5,6],"why":"Roman I-VI top level; arabic 1,2 under I are sub-items."},
+{"item":16,"answer":[1,2],"why":"Roman I (tariff table) and II; table numbers are not items."},
+{"item":17,"answer":[1,2,3,4],"why":"Roman I to IV."},
+{"item":18,"answer":[1,2],"why":"Items 1 and 2."},
+{"item":19,"answer":[1,2,3,4,5,6,7,8,9,10,11,12],"why":"Decision items 1-12."},
+{"item":20,"answer":[1,2,3,4],"why":"Items 1-4; Anhang excluded."}
+]}

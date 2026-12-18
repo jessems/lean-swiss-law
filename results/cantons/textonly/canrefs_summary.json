@@ -13,7 +13,7 @@
  },
  "cantons": {
   "AG/de": {
-   "acts": 6,
+   "acts": 5,
    "class_ok": 2,
    "how_number": 2
   },
@@ -46,13 +46,13 @@
    "how_title": 8
   },
   "GE/fr": {
-   "acts": 22,
+   "acts": 20,
    "class_citing_not_in_force": 2,
-   "class_ok": 29,
-   "class_unresolved": 2,
+   "class_ok": 43,
+   "class_unresolved": 3,
    "how_abbreviation": 9,
-   "how_number": 1,
-   "how_title": 23
+   "how_number": 26,
+   "how_title": 13
   },
   "GL/de": {
    "acts": 1
@@ -89,14 +89,14 @@
    "how_title": 1
   },
   "OW/de": {
-   "acts": 10,
+   "acts": 9,
    "class_in_preamble": 1,
-   "class_note_target_not_found": 11,
-   "class_ok": 12,
+   "class_note_target_not_found": 10,
+   "class_ok": 10,
    "class_recent_lt_1y": 1,
-   "class_unresolved": 10,
-   "how_number": 18,
-   "how_title": 17
+   "class_unresolved": 9,
+   "how_number": 16,
+   "how_title": 15
   },
   "SG/de": {
    "acts": 4,
@@ -168,19 +168,19 @@
  "not_checkable": {},
  "snapshot": "2026-12-10",
  "total": {
-  "acts": 238,
+  "acts": 234,
   "class_citing_not_in_force": 14,
   "class_in_preamble": 2,
   "class_in_repeal_amend_or_transition_clause": 20,
   "class_note_recent_lt_1y": 1,
-  "class_note_target_not_found": 22,
-  "class_ok": 603,
+  "class_note_target_not_found": 21,
+  "class_ok": 615,
   "class_recent_lt_1y": 1,
   "class_target_not_found": 18,
   "class_target_repealed": 2,
   "class_unresolved": 155,
   "how_abbreviation": 34,
-  "how_number": 526,
-  "how_title": 278
+  "how_number": 549,
+  "how_title": 266
  }
 }

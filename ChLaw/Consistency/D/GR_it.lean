@@ -539,7 +539,7 @@ def x_720_265 : Nums := ⟨[1, 2, 3, 4, 5], [], []⟩
 /-- GR 720.270 [lexfind-pdf, items] -/
 def x_720_270 : Nums := ⟨[1, 2, 3, 4], [], []⟩
 /-- GR 720.275 [lexfind-pdf, items] -/
-def x_720_275 : Nums := ⟨[1, 2, 3], [], []⟩
+def x_720_275 : Nums := ⟨[1, 2, 3, 4], [], []⟩
 /-- GR 720.280 [lexfind-pdf, items] -/
 def x_720_280 : Nums := ⟨[1, 2, 3, 4], [], []⟩
 /-- GR 720.290 [lexfind-pdf] -/

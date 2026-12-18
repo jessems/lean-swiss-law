@@ -1,0 +1,12 @@
+{"seat":"sonnet","model":"claude-sonnet-5-5","batch":"b01","answers":[
+{"item":1,"answer":"none","why":"Single notice paragraph, no articles or items."},
+{"item":2,"answer":"none","why":"Title and reference only."},
+{"item":3,"answer":"none","why":"Unnumbered headings; only numbered paragraphs inside."},
+{"item":4,"answer":"articles","why":"Art. I to VI."},
+{"item":5,"answer":"none","why":"Numbers only in preamble Erwägungen; operative text single paragraph."},
+{"item":6,"answer":[1,2],"why":"Items 1 and 2 of the agreement."},
+{"item":7,"answer":[1,2,3],"why":"Three numbered operative items."},
+{"item":8,"answer":[1,2,3],"why":"Roman I, II, III items."},
+{"item":9,"answer":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32],"why":"Consecutive arabic items 1-32 act as articles; roman are chapter headings."},
+{"item":10,"answer":[1,2,3,4,5,6],"why":"Roman I to VI items."}
+]}

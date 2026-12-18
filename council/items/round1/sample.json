@@ -1,0 +1,795 @@
+{
+ "seed": 20261211,
+ "per": {
+  "items": 40,
+  "nothing": 20
+ },
+ "items": [
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "614.352.112",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 1
+  },
+  {
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "442.412.1",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 2
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "672.614",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "population": 365,
+   "item": 3
+  },
+  {
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "935.800",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 4
+  },
+  {
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "de",
+   "number": "720.265",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "population": 365,
+   "item": 5
+  },
+  {
+   "stratum": "nothing",
+   "canton": "GE",
+   "lang": "fr",
+   "number": "I 4 45.07",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 6
+  },
+  {
+   "stratum": "nothing",
+   "canton": "GR",
+   "lang": "it",
+   "number": "421.150",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 7
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "411.214.2",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 8
+  },
+  {
+   "stratum": "nothing",
+   "canton": "ZG",
+   "lang": "de",
+   "number": "811.15-A1",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 9
+  },
+  {
+   "stratum": "nothing",
+   "canton": "SO",
+   "lang": "de",
+   "number": "125.752.1",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 10
+  },
+  {
+   "stratum": "nothing",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "781.310.3",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 11
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "631.611",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "population": 365,
+   "item": 12
+  },
+  {
+   "stratum": "nothing",
+   "canton": "NW",
+   "lang": "de",
+   "number": "611.19",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 13
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "412.222",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "population": 365,
+   "item": 14
+  },
+  {
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "542.220",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 15
+  },
+  {
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "420.570",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "population": 365,
+   "item": 16
+  },
+  {
+   "stratum": "nothing",
+   "canton": "JU",
+   "lang": "fr",
+   "number": "479.13",
+   "reader": "pdf-layout",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 17
+  },
+  {
+   "stratum": "nothing",
+   "canton": "FR",
+   "lang": "de",
+   "number": "710.32",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 18
+  },
+  {
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "520.250",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 19
+  },
+  {
+   "stratum": "nothing",
+   "canton": "GE",
+   "lang": "fr",
+   "number": "L 1 35.06",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 20
+  },
+  {
+   "stratum": "nothing",
+   "canton": "FR",
+   "lang": "de",
+   "number": "823.2",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 21
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "511.11",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "population": 365,
+   "item": 22
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "625.731",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 23
+  },
+  {
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "452.111.2",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "population": 365,
+   "item": 24
+  },
+  {
+   "stratum": "nothing",
+   "canton": "AG",
+   "lang": "de",
+   "number": "633.190",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 25
+  },
+  {
+   "stratum": "items",
+   "canton": "GL",
+   "lang": "de",
+   "number": "II G/1/1",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 26
+  },
+  {
+   "stratum": "items",
+   "canton": "OW",
+   "lang": "de",
+   "number": "451.315",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 27
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "225.51",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 28
+  },
+  {
+   "stratum": "items",
+   "canton": "OW",
+   "lang": "de",
+   "number": "810.13",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "population": 365,
+   "item": 29
+  },
+  {
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "172.411",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 30
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "923.71",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 31
+  },
+  {
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "720.275",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 32
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "212.478.411",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "population": 365,
+   "item": 33
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "511.514.1",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "population": 365,
+   "item": 34
+  },
+  {
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "720.260",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "population": 365,
+   "item": 35
+  },
+  {
+   "stratum": "items",
+   "canton": "OW",
+   "lang": "de",
+   "number": "451.320",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 36
+  },
+  {
+   "stratum": "nothing",
+   "canton": "GE",
+   "lang": "fr",
+   "number": "D 3 05.30",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 37
+  },
+  {
+   "stratum": "nothing",
+   "canton": "OW",
+   "lang": "de",
+   "number": "880.211",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 38
+  },
+  {
+   "stratum": "nothing",
+   "canton": "GE",
+   "lang": "fr",
+   "number": "A 1 09",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 39
+  },
+  {
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "581.220",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 40
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "931.73",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 41
+  },
+  {
+   "stratum": "nothing",
+   "canton": "GE",
+   "lang": "fr",
+   "number": "A 2 10",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 42
+  },
+  {
+   "stratum": "items",
+   "canton": "OW",
+   "lang": "de",
+   "number": "451.318",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 43
+  },
+  {
+   "stratum": "nothing",
+   "canton": "ZG",
+   "lang": "de",
+   "number": "511.5-A1",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 44
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "212.478.452",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 45
+  },
+  {
+   "stratum": "items",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "453.311.1",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "population": 365,
+   "item": 46
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "614.352.108",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 47
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "631.62",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 48
+  },
+  {
+   "stratum": "nothing",
+   "canton": "SZ",
+   "lang": "de",
+   "number": "Abkürzungen",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 49
+  },
+  {
+   "stratum": "items",
+   "canton": "OW",
+   "lang": "de",
+   "number": "786.55",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 50
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "235.52",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 51
+  },
+  {
+   "stratum": "nothing",
+   "canton": "SO",
+   "lang": "de",
+   "number": "423.351.1",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 52
+  },
+  {
+   "stratum": "items",
+   "canton": "AR",
+   "lang": "de",
+   "number": "920.121",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "population": 365,
+   "item": 53
+  },
+  {
+   "stratum": "items",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "700.71",
+   "reader": "pdf-layout",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 54
+  },
+  {
+   "stratum": "nothing",
+   "canton": "ZG",
+   "lang": "de",
+   "number": "131.2-A8",
+   "reader": "lexfind-pdf",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 55
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "614.352.111",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2
+   ],
+   "population": 365,
+   "item": 56
+  },
+  {
+   "stratum": "items",
+   "canton": "GR",
+   "lang": "it",
+   "number": "720.265",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "population": 365,
+   "item": 57
+  },
+  {
+   "stratum": "nothing",
+   "canton": "ZH",
+   "lang": "de",
+   "number": "673.11",
+   "reader": "pdf-layout",
+   "reader_answer": "none",
+   "population": 187,
+   "item": 58
+  },
+  {
+   "stratum": "items",
+   "canton": "NE",
+   "lang": "fr",
+   "number": "633.404",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3
+   ],
+   "population": 365,
+   "item": 59
+  },
+  {
+   "stratum": "items",
+   "canton": "SO",
+   "lang": "de",
+   "number": "725.124.32",
+   "reader": "lexfind-pdf",
+   "reader_answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "population": 365,
+   "item": 60
+  }
+ ]
+}

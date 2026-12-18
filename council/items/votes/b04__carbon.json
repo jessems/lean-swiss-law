@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b04",
+  "answers": [
+    {
+      "item": 31,
+      "answer": "none",
+      "why": "Informational notice referring to external website; no numbered divisions."
+    },
+    {
+      "item": 32,
+      "answer": "none",
+      "why": "Model ballot form and instructions (annex); no operative numbered items."
+    },
+    {
+      "item": 33,
+      "answer": [1, 2],
+      "why": "Operative agreement provisions are divided into numbered items 1 and 2."
+    },
+    {
+      "item": 34,
+      "answer": [1, 2, 3],
+      "why": "Agreement text is divided into Roman items I–III."
+    },
+    {
+      "item": 35,
+      "answer": "none",
+      "why": "Divided into lettered declarations A and B with superscript paragraphs, not top-level numbered items."
+    },
+    {
+      "item": 36,
+      "answer": [1, 2, 3],
+      "why": "Operative decision is divided into Roman items I, II, and III (printed lll)."
+    },
+    {
+      "item": 37,
+      "answer": [1, 2, 3],
+      "why": "Operative decision text is divided into Roman items I–III."
+    },
+    {
+      "item": 38,
+      "answer": "none",
+      "why": "Schematic map annex (Anhang 1); no articles or numbered items."
+    },
+    {
+      "item": 39,
+      "answer": "none",
+      "why": "Single unnumbered operative sentence; neither articles nor numbered items."
+    },
+    {
+      "item": 40,
+      "answer": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "why": "Operative decision text is divided into Roman items I–IX."
+    }
+  ]
+}

@@ -907,6 +907,8 @@ theorem x_991_172_keys : fkeysOk D.AG_de.x_991_172 = true := by decide +kernel
 theorem x_991_172_ok : refReport Index.ix D.AG_de.x_991_172 = ([], 8) := by decide +kernel
 theorem x_991_173_keys : fkeysOk D.AG_de.x_991_173 = true := by decide +kernel
 theorem x_991_173_ok : refReport Index.ix D.AG_de.x_991_173 = ([(2, "[2]", "eli/cc/2022/491", "")], 5) := by decide +kernel
+theorem x_995_010_keys : fkeysOk D.AG_de.x_995_010 = true := by decide +kernel
+theorem x_995_010_ok : refReport Index.ix D.AG_de.x_995_010 = ([], 0) := by decide +kernel
 theorem x_995_011_keys : fkeysOk D.AG_de.x_995_011 = true := by decide +kernel
 theorem x_995_011_ok : refReport Index.ix D.AG_de.x_995_011 = ([], 0) := by decide +kernel
 theorem x_995_030_keys : fkeysOk D.AG_de.x_995_030 = true := by decide +kernel

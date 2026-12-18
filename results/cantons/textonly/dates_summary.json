@@ -1,12 +1,12 @@
 {
  "cantons": {
   "AG/de": {
-   "acts": 6,
-   "acts_status_in_force": 6,
-   "dates": 34,
-   "entries": 33,
-   "entries_body": 11,
-   "entries_note": 20,
+   "acts": 5,
+   "acts_status_in_force": 5,
+   "dates": 15,
+   "entries": 15,
+   "entries_body": 9,
+   "entries_note": 4,
    "entries_title": 2
   },
   "AI/de": {
@@ -55,13 +55,14 @@
    "entries_title": 12
   },
   "GE/fr": {
-   "acts": 22,
-   "acts_status_unknown": 22,
-   "dates": 122,
-   "entries": 98,
-   "entries_body": 43,
-   "entries_note": 12,
-   "entries_title": 43
+   "acts": 20,
+   "acts_status_in_force": 4,
+   "acts_status_unknown": 16,
+   "dates": 101,
+   "entries": 80,
+   "entries_body": 45,
+   "entries_note": 1,
+   "entries_title": 34
   },
   "GL/de": {
    "acts": 1,
@@ -114,13 +115,13 @@
    "entries_title": 1
   },
   "OW/de": {
-   "acts": 10,
-   "acts_status_in_force": 10,
-   "dates": 51,
-   "entries": 49,
+   "acts": 9,
+   "acts_status_in_force": 9,
+   "dates": 46,
+   "entries": 44,
    "entries_body": 19,
-   "entries_note": 12,
-   "entries_title": 18
+   "entries_note": 11,
+   "entries_title": 14
   },
   "SG/de": {
    "acts": 4,
@@ -198,17 +199,17 @@
    "entries_title": 46
   }
  },
- "theorems": 238,
+ "theorems": 234,
  "total": {
-  "acts": 238,
+  "acts": 234,
   "acts_status_abrogated": 8,
-  "acts_status_in_force": 178,
+  "acts_status_in_force": 180,
   "acts_status_not_on_portal": 2,
-  "acts_status_unknown": 50,
-  "dates": 1571,
-  "entries": 1320,
+  "acts_status_unknown": 44,
+  "dates": 1526,
+  "entries": 1279,
   "entries_body": 615,
-  "entries_note": 261,
-  "entries_title": 444
+  "entries_note": 233,
+  "entries_title": 431
  }
 }

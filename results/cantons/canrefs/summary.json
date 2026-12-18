@@ -13,7 +13,7 @@
  },
  "cantons": {
   "AG/de": {
-   "acts": 457,
+   "acts": 458,
    "class_in_preamble": 3,
    "class_in_repeal_amend_or_transition_clause": 21,
    "class_note_in_repeal_amend_or_transition_clause": 1,
@@ -22,10 +22,10 @@
    "class_note_target_repealed": 67,
    "class_ok": 1302,
    "class_target_repealed": 5,
-   "class_unresolved": 255,
+   "class_unresolved": 256,
    "how_abbreviation": 410,
    "how_number": 910,
-   "how_title": 357
+   "how_title": 358
   },
   "AI/de": {
    "acts": 418,
@@ -144,16 +144,16 @@
    "how_title": 2731
   },
   "GE/fr": {
-   "acts": 840,
+   "acts": 842,
    "class_in_preamble": 5,
    "class_in_repeal_amend_or_transition_clause": 165,
    "class_note_target_repealed": 11,
-   "class_ok": 5530,
+   "class_ok": 5517,
    "class_target_repealed": 18,
    "class_unresolved": 913,
    "how_abbreviation": 115,
-   "how_number": 2187,
-   "how_title": 4340
+   "how_number": 2162,
+   "how_title": 4352
   },
   "GL/de": {
    "acts": 487,
@@ -253,19 +253,19 @@
    "how_title": 842
   },
   "OW/de": {
-   "acts": 506,
+   "acts": 507,
    "class_in_preamble": 13,
    "class_in_repeal_amend_or_transition_clause": 33,
    "class_note_recent_lt_1y": 42,
-   "class_note_target_not_found": 19,
+   "class_note_target_not_found": 20,
    "class_note_target_repealed": 17,
-   "class_ok": 1657,
+   "class_ok": 1658,
    "class_recent_lt_1y": 18,
    "class_target_repealed": 5,
-   "class_unresolved": 588,
+   "class_unresolved": 589,
    "how_abbreviation": 38,
-   "how_number": 1270,
-   "how_title": 1084
+   "how_number": 1272,
+   "how_title": 1085
   },
   "SG/de": {
    "acts": 727,
@@ -425,23 +425,23 @@
  "not_checkable": {},
  "snapshot": "2026-12-10",
  "total": {
-  "acts": 19894,
+  "acts": 19898,
   "class_citing_not_in_force": 50,
   "class_in_preamble": 134,
   "class_in_repeal_amend_or_transition_clause": 2959,
   "class_note_in_repeal_amend_or_transition_clause": 84,
   "class_note_recent_lt_1y": 166,
-  "class_note_target_not_found": 1153,
+  "class_note_target_not_found": 1154,
   "class_note_target_not_in_force": 1,
   "class_note_target_repealed": 1230,
-  "class_ok": 84110,
+  "class_ok": 84098,
   "class_recent_lt_1y": 57,
   "class_target_not_found": 146,
   "class_target_not_in_force": 1,
   "class_target_repealed": 446,
-  "class_unresolved": 24908,
+  "class_unresolved": 24910,
   "how_abbreviation": 10941,
-  "how_number": 58280,
-  "how_title": 46224
+  "how_number": 58257,
+  "how_title": 46238
  }
 }

@@ -53,6 +53,8 @@ theorem x_A_20_2_20_24_keys : fkeysOk D.GE_fr.x_A_20_2_20_24 = true := by decide
 theorem x_A_20_2_20_24_ok : refReport Index.ix D.GE_fr.x_A_20_2_20_24 = ([], 10) := by decide +kernel
 theorem x_A_20_2_20_24_01_keys : fkeysOk D.GE_fr.x_A_20_2_20_24_01 = true := by decide +kernel
 theorem x_A_20_2_20_24_01_ok : refReport Index.ix D.GE_fr.x_A_20_2_20_24_01 = ([], 0) := by decide +kernel
+theorem x_A_20_2_20_35_keys : fkeysOk D.GE_fr.x_A_20_2_20_35 = true := by decide +kernel
+theorem x_A_20_2_20_35_ok : refReport Index.ix D.GE_fr.x_A_20_2_20_35 = ([], 0) := by decide +kernel
 theorem x_A_20_2_20_40_keys : fkeysOk D.GE_fr.x_A_20_2_20_40 = true := by decide +kernel
 theorem x_A_20_2_20_40_ok : refReport Index.ix D.GE_fr.x_A_20_2_20_40 = ([], 1) := by decide +kernel
 theorem x_A_20_2_20_55_keys : fkeysOk D.GE_fr.x_A_20_2_20_55 = true := by decide +kernel
@@ -465,8 +467,6 @@ theorem x_D_20_1_20_25_keys : fkeysOk D.GE_fr.x_D_20_1_20_25 = true := by decide
 theorem x_D_20_1_20_25_ok : refReport Index.ix D.GE_fr.x_D_20_1_20_25 = ([], 2) := by decide +kernel
 theorem x_D_20_1_20_30_04_keys : fkeysOk D.GE_fr.x_D_20_1_20_30_04 = true := by decide +kernel
 theorem x_D_20_1_20_30_04_ok : refReport Index.ix D.GE_fr.x_D_20_1_20_30_04 = ([], 0) := by decide +kernel
-theorem x_D_20_1_20_35_05_keys : fkeysOk D.GE_fr.x_D_20_1_20_35_05 = true := by decide +kernel
-theorem x_D_20_1_20_35_05_ok : refReport Index.ix D.GE_fr.x_D_20_1_20_35_05 = ([], 0) := by decide +kernel
 theorem x_D_20_1_20_40_keys : fkeysOk D.GE_fr.x_D_20_1_20_40 = true := by decide +kernel
 theorem x_D_20_1_20_40_ok : refReport Index.ix D.GE_fr.x_D_20_1_20_40 = ([], 1) := by decide +kernel
 theorem x_D_20_1_20_40_0_keys : fkeysOk D.GE_fr.x_D_20_1_20_40_0 = true := by decide +kernel
@@ -765,8 +765,6 @@ theorem x_F_20_1_20_10_0_keys : fkeysOk D.GE_fr.x_F_20_1_20_10_0 = true := by de
 theorem x_F_20_1_20_10_0_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_10_0 = ([], 2) := by decide +kernel
 theorem x_F_20_1_20_15_keys : fkeysOk D.GE_fr.x_F_20_1_20_15 = true := by decide +kernel
 theorem x_F_20_1_20_15_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_15 = ([], 0) := by decide +kernel
-theorem x_F_20_1_20_15_0_keys : fkeysOk D.GE_fr.x_F_20_1_20_15_0 = true := by decide +kernel
-theorem x_F_20_1_20_15_0_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_15_0 = ([], 0) := by decide +kernel
 theorem x_F_20_1_20_20_keys : fkeysOk D.GE_fr.x_F_20_1_20_20 = true := by decide +kernel
 theorem x_F_20_1_20_20_ok : refReport Index.ix D.GE_fr.x_F_20_1_20_20 = ([], 2) := by decide +kernel
 theorem x_F_20_1_20_25_keys : fkeysOk D.GE_fr.x_F_20_1_20_25 = true := by decide +kernel
@@ -931,10 +929,10 @@ theorem x_H_20_2_20_05_keys : fkeysOk D.GE_fr.x_H_20_2_20_05 = true := by decide
 theorem x_H_20_2_20_05_ok : refReport Index.ix D.GE_fr.x_H_20_2_20_05 = ([], 11) := by decide +kernel
 theorem x_H_20_2_20_05_01_keys : fkeysOk D.GE_fr.x_H_20_2_20_05_01 = true := by decide +kernel
 theorem x_H_20_2_20_05_01_ok : refReport Index.ix D.GE_fr.x_H_20_2_20_05_01 = ([], 0) := by decide +kernel
+theorem x_H_20_2_20_05_02_keys : fkeysOk D.GE_fr.x_H_20_2_20_05_02 = true := by decide +kernel
+theorem x_H_20_2_20_05_02_ok : refReport Index.ix D.GE_fr.x_H_20_2_20_05_02 = ([], 0) := by decide +kernel
 theorem x_H_20_2_20_10_keys : fkeysOk D.GE_fr.x_H_20_2_20_10 = true := by decide +kernel
 theorem x_H_20_2_20_10_ok : refReport Index.ix D.GE_fr.x_H_20_2_20_10 = ([], 0) := by decide +kernel
-theorem x_H_20_2_20_15_03_keys : fkeysOk D.GE_fr.x_H_20_2_20_15_03 = true := by decide +kernel
-theorem x_H_20_2_20_15_03_ok : refReport Index.ix D.GE_fr.x_H_20_2_20_15_03 = ([], 1) := by decide +kernel
 theorem x_H_20_3_20_05_02_keys : fkeysOk D.GE_fr.x_H_20_3_20_05_02 = true := by decide +kernel
 theorem x_H_20_3_20_05_02_ok : refReport Index.ix D.GE_fr.x_H_20_3_20_05_02 = ([], 2) := by decide +kernel
 theorem x_H_20_3_20_10_keys : fkeysOk D.GE_fr.x_H_20_3_20_10 = true := by decide +kernel
@@ -1069,6 +1067,8 @@ theorem x_I_20_4_20_45_03_keys : fkeysOk D.GE_fr.x_I_20_4_20_45_03 = true := by 
 theorem x_I_20_4_20_45_03_ok : refReport Index.ix D.GE_fr.x_I_20_4_20_45_03 = ([], 3) := by decide +kernel
 theorem x_I_20_4_20_45_06_keys : fkeysOk D.GE_fr.x_I_20_4_20_45_06 = true := by decide +kernel
 theorem x_I_20_4_20_45_06_ok : refReport Index.ix D.GE_fr.x_I_20_4_20_45_06 = ([], 0) := by decide +kernel
+theorem x_I_20_4_20_45_07_keys : fkeysOk D.GE_fr.x_I_20_4_20_45_07 = true := by decide +kernel
+theorem x_I_20_4_20_45_07_ok : refReport Index.ix D.GE_fr.x_I_20_4_20_45_07 = ([], 0) := by decide +kernel
 theorem x_I_20_4_20_53_keys : fkeysOk D.GE_fr.x_I_20_4_20_53 = true := by decide +kernel
 theorem x_I_20_4_20_53_ok : refReport Index.ix D.GE_fr.x_I_20_4_20_53 = ([], 0) := by decide +kernel
 theorem x_I_20_4_20_53_01_keys : fkeysOk D.GE_fr.x_I_20_4_20_53_01 = true := by decide +kernel
@@ -1469,6 +1469,8 @@ theorem x_L_20_1_20_35_01_keys : fkeysOk D.GE_fr.x_L_20_1_20_35_01 = true := by 
 theorem x_L_20_1_20_35_01_ok : refReport Index.ix D.GE_fr.x_L_20_1_20_35_01 = ([], 1) := by decide +kernel
 theorem x_L_20_1_20_35_04_keys : fkeysOk D.GE_fr.x_L_20_1_20_35_04 = true := by decide +kernel
 theorem x_L_20_1_20_35_04_ok : refReport Index.ix D.GE_fr.x_L_20_1_20_35_04 = ([], 0) := by decide +kernel
+theorem x_L_20_1_20_35_06_keys : fkeysOk D.GE_fr.x_L_20_1_20_35_06 = true := by decide +kernel
+theorem x_L_20_1_20_35_06_ok : refReport Index.ix D.GE_fr.x_L_20_1_20_35_06 = ([], 0) := by decide +kernel
 theorem x_L_20_1_20_40_keys : fkeysOk D.GE_fr.x_L_20_1_20_40 = true := by decide +kernel
 theorem x_L_20_1_20_40_ok : refReport Index.ix D.GE_fr.x_L_20_1_20_40 = ([(4, "Art. 3", "eli/cc/2017/762", "art_6/para_12")], 0) := by decide +kernel
 theorem x_L_20_1_20_40_01_keys : fkeysOk D.GE_fr.x_L_20_1_20_40_01 = true := by decide +kernel
@@ -1511,6 +1513,8 @@ theorem x_L_20_2_20_30_keys : fkeysOk D.GE_fr.x_L_20_2_20_30 = true := by decide
 theorem x_L_20_2_20_30_ok : refReport Index.ix D.GE_fr.x_L_20_2_20_30 = ([], 0) := by decide +kernel
 theorem x_L_20_2_20_30_01_keys : fkeysOk D.GE_fr.x_L_20_2_20_30_01 = true := by decide +kernel
 theorem x_L_20_2_20_30_01_ok : refReport Index.ix D.GE_fr.x_L_20_2_20_30_01 = ([], 5) := by decide +kernel
+theorem x_L_20_2_20_30_03_keys : fkeysOk D.GE_fr.x_L_20_2_20_30_03 = true := by decide +kernel
+theorem x_L_20_2_20_30_03_ok : refReport Index.ix D.GE_fr.x_L_20_2_20_30_03 = ([], 0) := by decide +kernel
 theorem x_L_20_2_20_30_08_keys : fkeysOk D.GE_fr.x_L_20_2_20_30_08 = true := by decide +kernel
 theorem x_L_20_2_20_30_08_ok : refReport Index.ix D.GE_fr.x_L_20_2_20_30_08 = ([], 0) := by decide +kernel
 theorem x_L_20_2_20_30_09_keys : fkeysOk D.GE_fr.x_L_20_2_20_30_09 = true := by decide +kernel
@@ -1581,12 +1585,12 @@ theorem x_L_20_5_20_07_0_keys : fkeysOk D.GE_fr.x_L_20_5_20_07_0 = true := by de
 theorem x_L_20_5_20_07_0_ok : refReport Index.ix D.GE_fr.x_L_20_5_20_07_0 = ([], 0) := by decide +kernel
 theorem x_L_20_5_20_11_keys : fkeysOk D.GE_fr.x_L_20_5_20_11 = true := by decide +kernel
 theorem x_L_20_5_20_11_ok : refReport Index.ix D.GE_fr.x_L_20_5_20_11 = ([], 0) := by decide +kernel
-theorem x_L_20_5_20_15_keys : fkeysOk D.GE_fr.x_L_20_5_20_15 = true := by decide +kernel
-theorem x_L_20_5_20_15_ok : refReport Index.ix D.GE_fr.x_L_20_5_20_15 = ([], 0) := by decide +kernel
 theorem x_L_20_5_20_20_keys : fkeysOk D.GE_fr.x_L_20_5_20_20 = true := by decide +kernel
 theorem x_L_20_5_20_20_ok : refReport Index.ix D.GE_fr.x_L_20_5_20_20 = ([], 1) := by decide +kernel
 theorem x_L_20_5_20_20_01_keys : fkeysOk D.GE_fr.x_L_20_5_20_20_01 = true := by decide +kernel
 theorem x_L_20_5_20_20_01_ok : refReport Index.ix D.GE_fr.x_L_20_5_20_20_01 = ([], 1) := by decide +kernel
+theorem x_L_20_5_20_20_03_keys : fkeysOk D.GE_fr.x_L_20_5_20_20_03 = true := by decide +kernel
+theorem x_L_20_5_20_20_03_ok : refReport Index.ix D.GE_fr.x_L_20_5_20_20_03 = ([], 0) := by decide +kernel
 theorem x_L_20_5_20_25_keys : fkeysOk D.GE_fr.x_L_20_5_20_25 = true := by decide +kernel
 theorem x_L_20_5_20_25_ok : refReport Index.ix D.GE_fr.x_L_20_5_20_25 = ([], 1) := by decide +kernel
 theorem x_L_20_5_20_25_01_keys : fkeysOk D.GE_fr.x_L_20_5_20_25_01 = true := by decide +kernel

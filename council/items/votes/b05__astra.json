@@ -1,0 +1,89 @@
+{
+  "seat": "astra",
+  "model": "gpt-6.3-astra",
+  "batch": "b05",
+  "answers": [
+    {
+      "item": 41,
+      "answer": "none",
+      "why": "Unnumbered notice links to the education conference’s publications."
+    },
+    {
+      "item": 42,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Three numbered clauses govern accession, withdrawal and referendum."
+    },
+    {
+      "item": 43,
+      "answer": "none",
+      "why": "The exemption and withdrawal paragraphs are unnumbered."
+    },
+    {
+      "item": 44,
+      "answer": "none",
+      "why": "One unnumbered resolution introduces the oath."
+    },
+    {
+      "item": 45,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "why": "Foundation provisions 1–7 contain subordinate paragraph numbers."
+    },
+    {
+      "item": 46,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "why": "Roman divisions I–VIII include numbered paragraphs within individual divisions."
+    },
+    {
+      "item": 47,
+      "answer": [
+        1,
+        2
+      ],
+      "why": "Two numbered clauses acknowledge and reciprocate Uri’s declaration."
+    },
+    {
+      "item": 48,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Three numbered decisions cover accession, implementation and referendum."
+    },
+    {
+      "item": 49,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Standalone numbers 1–3 introduce subscription, remaining quota and implementation."
+    },
+    {
+      "item": 50,
+      "answer": "none",
+      "why": "The supplied material belongs to the chemical alarm annex."
+    }
+  ]
+}

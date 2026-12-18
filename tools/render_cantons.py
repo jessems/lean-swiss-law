@@ -43,6 +43,7 @@ def load():
            "tocan": j("results/cantons/textonly/canrefs_summary.json"),
            "neportal": {k: v for k, v in j("results/cantons/consistency/ne_portal.json").items() if not k.endswith("items")},
            "layout": j("results/cantons/pdf_layout/calibration.json").get("total", {}),
+           "items": j("council/items/precision.json").get("strata", {}),
            "lexfind": (lambda t: {"agree": f"{t.get('agree', 0):,}", "acts": f"{t.get('agree', 0) + t.get('disagree', 0):,}"})(
                j("results/cantons/lexfind/agreement.json").get("total", {}))}
     snap = (ROOT / "SNAPSHOT_CANTONS").read_text().splitlines()

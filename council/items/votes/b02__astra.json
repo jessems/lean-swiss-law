@@ -1,0 +1,104 @@
+{
+  "seat": "astra",
+  "model": "gpt-6.3-astra",
+  "batch": "b02",
+  "answers": [
+    {
+      "item": 11,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "The accession decision contains three numbered clauses before the notes."
+    },
+    {
+      "item": 12,
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "why": "Three numbered clauses conclude with entry into force."
+    },
+    {
+      "item": 13,
+      "answer": [
+        1,
+        2
+      ],
+      "why": "Roman headings I and II encompass the decision. Arabic conditions are nested."
+    },
+    {
+      "item": 14,
+      "answer": "none",
+      "why": "Publication information and amendment references only."
+    },
+    {
+      "item": 15,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "why": "Roman clauses I–VI contain subordinate requirements under I."
+    },
+    {
+      "item": 16,
+      "answer": [
+        1,
+        2
+      ],
+      "why": "I sets fishing charges and II contains repeal and commencement provisions."
+    },
+    {
+      "item": 17,
+      "answer": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "why": "Four Roman divisions I–IV structure the concession decision."
+    },
+    {
+      "item": 18,
+      "answer": [
+        1,
+        2
+      ],
+      "why": "Two numbered provisions govern exemptions and withdrawal."
+    },
+    {
+      "item": 19,
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "why": "Headings 1–12 run from name and seat through entry into force, before signatures and authentication."
+    },
+    {
+      "item": 20,
+      "answer": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "why": "Clauses 1–4 precede the annex."
+    }
+  ]
+}

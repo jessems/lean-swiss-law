@@ -21,6 +21,7 @@ A 2 20,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2
 A 2 20.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2_20p01.htm,in_force,,,status line: Texte en vigueur
 A 2 24,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2_24.htm,in_force,,,status line: Texte en vigueur
 A 2 24.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2_24p01.htm,in_force,,,status line: Texte en vigueur
+A 2 35,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/31045,in_force,,,LexFind lists a version in force (PDF only)
 A 2 40,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2_40.htm,in_force,,,status line: Texte en vigueur
 A 2 55,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2_55.htm,in_force,,,status line: Texte en vigueur
 A 2 55.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a2_55p01.htm,in_force,,,status line: Texte en vigueur
@@ -227,7 +228,6 @@ D 1 15.03,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg
 D 1 20.04,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d1_20p04.htm,in_force,,,status line: Texte en vigueur
 D 1 25,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d1_25.htm,in_force,,,status line: Texte en vigueur
 D 1 30.04,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d1_30p04.htm,in_force,,,status line: Texte en vigueur
-D 1 35.05,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/31412,in_force,,,LexFind lists a version in force (PDF only)
 D 1 40,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d1_40.htm,in_force,,,status line: Texte en vigueur
 D 1 40.0,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d1_40p0.htm,in_force,,,status line: Texte en vigueur
 D 1 45,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/35431,in_force,,,LexFind lists a version in force (PDF only)
@@ -377,7 +377,6 @@ F 1 07.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg
 F 1 10,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_f1_10.htm,in_force,,,status line: Texte en vigueur
 F 1 10.0,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_f1_10p0.htm,in_force,,,status line: Texte en vigueur
 F 1 15,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_f1_15.htm,in_force,,,status line: Texte en vigueur
-F 1 15.0,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/30953,in_force,,,LexFind lists a version in force (PDF only)
 F 1 20,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_f1_20.htm,in_force,,,status line: Texte en vigueur
 F 1 25,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_f1_25.htm,in_force,,,status line: Texte en vigueur
 F 1 25.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_f1_25p01.htm,in_force,,,status line: Texte en vigueur
@@ -460,8 +459,8 @@ H 1 80,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h1
 H 1 80.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h1_80p01.htm,in_force,,,status line: Texte en vigueur
 H 2 05,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h2_05.htm,in_force,,,status line: Texte en vigueur
 H 2 05.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h2_05p01.htm,in_force,,,status line: Texte en vigueur
+H 2 05.02,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/35336,in_force,,,LexFind lists a version in force (PDF only)
 H 2 10,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h2_10.htm,in_force,,,status line: Texte en vigueur
-H 2 15.03,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/31336,in_force,,,LexFind lists a version in force (PDF only)
 H 3 05.02,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h3_05p02.htm,in_force,,,status line: Texte en vigueur
 H 3 10,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h3_10.htm,in_force,,,status line: Texte en vigueur
 H 3 15.03,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h3_15p03.htm,in_force,,,status line: Texte en vigueur
@@ -529,6 +528,7 @@ I 4 10.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg
 I 4 40,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_i4_40.htm,in_force,,,status line: Texte en vigueur
 I 4 45.03,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_i4_45p03.htm,in_force,,,status line: Texte en vigueur
 I 4 45.06,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_i4_45p06.htm,in_force,,,status line: Texte en vigueur
+I 4 45.07,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/31538,in_force,,,LexFind lists a version in force (PDF only)
 I 4 53,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_i4_53.htm,in_force,,,status line: Texte en vigueur
 I 4 53.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_i4_53p01.htm,in_force,,,status line: Texte en vigueur
 I 4 55,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_i4_55.htm,in_force,,,status line: Texte en vigueur
@@ -729,6 +729,7 @@ L 1 30.04,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg
 L 1 35,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l1_35.htm,in_force,,,status line: Texte en vigueur
 L 1 35.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l1_35p01.htm,in_force,,,status line: Texte en vigueur
 L 1 35.04,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l1_35p04.htm,in_force,,,status line: Texte en vigueur
+L 1 35.06,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/32047,in_force,,,LexFind lists a version in force (PDF only)
 L 1 40,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l1_40.htm,in_force,,,status line: Texte en vigueur
 L 1 40.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l1_40p01.htm,in_force,,,status line: Texte en vigueur
 L 1 45,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l1_45.htm,in_force,,,status line: Texte en vigueur
@@ -750,6 +751,7 @@ L 2 15.0,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_
 L 2 15.03,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_15p03.htm,in_force,,,status line: Texte en vigueur
 L 2 30,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_30.htm,in_force,,,status line: Texte en vigueur
 L 2 30.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_30p01.htm,in_force,,,status line: Texte en vigueur
+L 2 30.03,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/31861,in_force,,,LexFind lists a version in force (PDF only)
 L 2 30.08,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_30p08.htm,in_force,,,status line: Texte en vigueur
 L 2 30.09,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_30p09.htm,in_force,,,status line: Texte en vigueur
 L 2 35,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_35.htm,in_force,,,status line: Texte en vigueur
@@ -785,9 +787,9 @@ L 5 05.24,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg
 L 5 07,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_07.htm,in_force,,,status line: Texte en vigueur
 L 5 07.0,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_07p0.htm,in_force,,,status line: Texte en vigueur
 L 5 11,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_11.htm,in_force,,,status line: Texte en vigueur
-L 5 15,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/31528,in_force,,,LexFind lists a version in force (PDF only)
 L 5 20,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_20.htm,in_force,,,status line: Texte en vigueur
 L 5 20.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_20p01.htm,in_force,,,status line: Texte en vigueur
+L 5 20.03,in_force,,lexfind,https://www.lexfind.ch/fe/de/tol/31206,in_force,,,LexFind lists a version in force (PDF only)
 L 5 25,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_25.htm,in_force,,,status line: Texte en vigueur
 L 5 25.01,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_25p01.htm,in_force,,,status line: Texte en vigueur
 L 5 30.02,in_force,,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l5_30p02.htm,in_force,,,status line: Texte en vigueur

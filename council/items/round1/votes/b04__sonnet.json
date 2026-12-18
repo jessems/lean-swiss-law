@@ -1,0 +1,12 @@
+{"seat":"sonnet","model":"claude-sonnet-5-5","batch":"b04","answers":[
+{"item":31,"answer":[1,2],"why":"Roman items I and II top level; arabic numbers are sub-items."},
+{"item":32,"answer":[1,2,3,4],"why":"Agreement divided into numbered items 1-4."},
+{"item":33,"answer":[1,2,3,4,5],"why":"Formula annex text itself is divided into numbered items 1-5."},
+{"item":34,"answer":[1,2,3,4],"why":"Operative items 1-4 after 'beschliesst:'."},
+{"item":35,"answer":[1,2,3,4],"why":"Agreement divided into numbered items 1-4."},
+{"item":36,"answer":[1,2,3],"why":"Operative items 1-3; a., b. are sub-items."},
+{"item":37,"answer":"none","why":"Single unnumbered operative sentence plus a table of rates."},
+{"item":38,"answer":[1,2,3,4,5],"why":"Guidelines divided into numbered headings 1-5."},
+{"item":39,"answer":"none","why":"Single paragraph describing the historical border treaty."},
+{"item":40,"answer":[1,2,3],"why":"Operative items 1-3 after 'beschliesst:'."}
+]}

@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b06",
+  "answers": [
+    {
+      "item": 51,
+      "answer": [1, 2],
+      "why": "Decision text is divided into numbered items 1–2."
+    },
+    {
+      "item": 52,
+      "answer": [1, 2, 3],
+      "why": "Bilingual columns: excluding preamble 1–2 and second language, operative agreement has numbered items 1–3."
+    },
+    {
+      "item": 53,
+      "answer": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+      "why": "Agreement is divided into top-level numbered sections 1–15 (with sub-items)."
+    },
+    {
+      "item": 54,
+      "answer": [1, 2, 3],
+      "why": "Agreement text is divided into numbered items 1–3."
+    },
+    {
+      "item": 55,
+      "answer": "none",
+      "why": "Unnumbered prose boundary description; neither articles nor numbered items."
+    },
+    {
+      "item": 56,
+      "answer": "none",
+      "why": "Three unnumbered paragraphs; neither articles nor numbered items."
+    },
+    {
+      "item": 57,
+      "answer": [1, 2, 3],
+      "why": "Decision is divided into top-level numbered sections 1–3 (with sub-items)."
+    },
+    {
+      "item": 58,
+      "answer": [1, 2, 3, 4],
+      "why": "Decision text is divided into Roman items I–IV."
+    },
+    {
+      "item": 59,
+      "answer": "articles",
+      "why": "Divided into §§ 1–12 (grouped under Roman section headings I–VI)."
+    },
+    {
+      "item": 60,
+      "answer": "none",
+      "why": "Three unnumbered paragraphs; neither articles nor numbered items."
+    }
+  ]
+}

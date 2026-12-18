@@ -933,6 +933,8 @@ theorem x_880_1_keys : linkKeysOk D.CR_OW_de.x_880_1 = true := by decide +kernel
 theorem x_880_1_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_880_1 = ([], 2) := by decide +kernel
 theorem x_880_11_keys : linkKeysOk D.CR_OW_de.x_880_11 = true := by decide +kernel
 theorem x_880_11_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_880_11 = ([], 3) := by decide +kernel
+theorem x_880_211_keys : linkKeysOk D.CR_OW_de.x_880_211 = true := by decide +kernel
+theorem x_880_211_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_880_211 = ([(0, "[4]", "880.21")], 1) := by decide +kernel
 theorem x_910_1_keys : linkKeysOk D.CR_OW_de.x_910_1 = true := by decide +kernel
 theorem x_910_1_ok : linkReport Cantons.IX_OW.ix D.CR_OW_de.x_910_1 = ([], 2) := by decide +kernel
 theorem x_910_11_keys : linkKeysOk D.CR_OW_de.x_910_11 = true := by decide +kernel

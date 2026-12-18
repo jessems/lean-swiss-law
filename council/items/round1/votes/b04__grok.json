@@ -1,0 +1,57 @@
+{
+  "seat": "grok",
+  "model": "grok-4.7",
+  "batch": "b04",
+  "answers": [
+    {
+      "item": 31,
+      "answer": [1, 2],
+      "why": "Roman sections I and II; arabic points are sub-items."
+    },
+    {
+      "item": 32,
+      "answer": [1, 2, 3, 4],
+      "why": "Clauses 1 to 4; the second paragraph of clause 3 is internal."
+    },
+    {
+      "item": 33,
+      "answer": [1, 2, 3, 4, 5],
+      "why": "Five numbered estimation rules; footnote markers are not items."
+    },
+    {
+      "item": 34,
+      "answer": [1, 2, 3, 4],
+      "why": "Beitrittsbeschluss points 1 to 4."
+    },
+    {
+      "item": 35,
+      "answer": [1, 2, 3, 4],
+      "why": "Accordo clauses 1 to 4; footnotes excluded."
+    },
+    {
+      "item": 36,
+      "answer": [1, 2, 3],
+      "why": "Beschluss points 1 to 3; letters a and b are sub-items."
+    },
+    {
+      "item": 37,
+      "answer": "none",
+      "why": "Single approving sentence and a rate table, no numbered items."
+    },
+    {
+      "item": 38,
+      "answer": [1, 2, 3, 4, 5],
+      "why": "Guideline sections numbered 1 to 5."
+    },
+    {
+      "item": 39,
+      "answer": "none",
+      "why": "Historical note only; treaty text is not printed."
+    },
+    {
+      "item": 40,
+      "answer": [1, 2, 3],
+      "why": "Beschluss points 1 to 3."
+    }
+  ]
+}

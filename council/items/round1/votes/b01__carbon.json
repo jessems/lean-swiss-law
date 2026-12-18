@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b01",
+  "answers": [
+    {
+      "item": 1,
+      "answer": [1, 2, 3],
+      "why": "Top-level Roman numerals I to III; Arabic items 1 to 3 are nested inside II."
+    },
+    {
+      "item": 2,
+      "answer": [1, 2, 3],
+      "why": "Operative text of the agreement is divided into Roman numerals I, II, and III."
+    },
+    {
+      "item": 3,
+      "answer": [1, 2, 3, 4],
+      "why": "Agreement divided into top-level numbered items 1 to 4."
+    },
+    {
+      "item": 4,
+      "answer": [1, 2, 3],
+      "why": "Operative text after 'decide:' is divided into numbered items 1, 2, and 3."
+    },
+    {
+      "item": 5,
+      "answer": [1, 2, 3, 4, 5],
+      "why": "Reciprocity declaration divided into top-level numbered items 1 through 5."
+    },
+    {
+      "item": 6,
+      "answer": [1, 2],
+      "why": "Operative text after 'arrête :' is divided into numbered items 1 and 2."
+    },
+    {
+      "item": 7,
+      "answer": "none",
+      "why": "Single unnumbered operative sentence (1 and 2 are footnote markers)."
+    },
+    {
+      "item": 8,
+      "answer": [1, 2],
+      "why": "Top-level Roman numerals I and II; Arabic items 1 to 5 are nested under I."
+    },
+    {
+      "item": 9,
+      "answer": "articles",
+      "why": "Operative text is divided into paragraphs (§ 1 and § 2)."
+    },
+    {
+      "item": 10,
+      "answer": "none",
+      "why": "Operative text consists of a single unnumbered sentence."
+    }
+  ]
+}

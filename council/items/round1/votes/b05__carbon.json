@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b05",
+  "answers": [
+    {
+      "item": 41,
+      "answer": [1, 2],
+      "why": "Divided into top-level Roman numerals I and II (numbers 1 to 3 are table rows inside I)."
+    },
+    {
+      "item": 42,
+      "answer": "articles",
+      "why": "Operative text is structured as a single article ('Article unique')."
+    },
+    {
+      "item": 43,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into top-level numbered items 1, 2, and 3."
+    },
+    {
+      "item": 44,
+      "answer": "none",
+      "why": "Annex consisting of budget and contribution tables without articles or numbered items."
+    },
+    {
+      "item": 45,
+      "answer": "none",
+      "why": "Top-level divisions are lettered sections A–F; Arabic items 1–5 are nested sub-items restarting in each section."
+    },
+    {
+      "item": 46,
+      "answer": [1, 2, 3, 4, 5],
+      "why": "Treaty divided into Roman numerals I through V."
+    },
+    {
+      "item": 47,
+      "answer": [1, 2],
+      "why": "Reciprocity agreement divided into top-level numbered items 1 and 2."
+    },
+    {
+      "item": 48,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into Roman numerals I, II, and III."
+    },
+    {
+      "item": 49,
+      "answer": "none",
+      "why": "List of abbreviations with neither articles nor numbered items."
+    },
+    {
+      "item": 50,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into top-level numbered items 1, 2, and 3."
+    }
+  ]
+}

@@ -18,7 +18,5 @@ def x_633_180 : List Link := []
 def x_633_190 : List Link := []
 /-- AG 958.011 -/
 def x_958_011 : List Link := []
-/-- AG 995.010 -/
-def x_995_010 : List Link := []
 
 end ChLaw.Refs.D.CRT_AG_de

@@ -1,0 +1,12 @@
+{"seat":"sonnet","model":"claude-sonnet-5-5","batch":"b04","answers":[
+{"item":31,"answer":"none","why":"Notice only."},
+{"item":32,"answer":"none","why":"Ballot form template, no articles or items."},
+{"item":33,"answer":[1,2],"why":"Numbered items 1 (Aargau) and 2 (Freiburg)."},
+{"item":34,"answer":[1,2,3],"why":"Roman I-III."},
+{"item":35,"answer":"none","why":"Lettered sections A and B; numbers are paragraphs."},
+{"item":36,"answer":[1,2,3],"why":"Roman I-III."},
+{"item":37,"answer":[1,2,3],"why":"Roman I-III; letters are sub-items."},
+{"item":38,"answer":"none","why":"Schematic diagram annex only."},
+{"item":39,"answer":"none","why":"Single operative paragraph."},
+{"item":40,"answer":[1,2,3,4,5,6,7,8,9],"why":"Roman I to IX."}
+]}

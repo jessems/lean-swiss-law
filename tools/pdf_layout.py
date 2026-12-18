@@ -487,6 +487,7 @@ def read_pdf(pdf, lang="de"):
 
 
 ZIFF = re.compile(r"^(?P<n>\d{1,2}|[IVX]{1,6})\.(?:\d{1,2}\.?)?(?=\s|$)\s*(?P<w>\S*)")  # "2.1." shows item 2
+BARE = re.compile(r"^(?P<n>\d{1,2})\s+[A-ZÄÖÜÉÈÀ]")  # "1 Bemessungsgrundlage": an item heading without a full stop
 ROMAN = {r: i for i, r in enumerate("I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX".split(), 1)}
 
 
@@ -504,8 +505,14 @@ def read_ziffern(pdf):
     act is not read (`ziffern_unreadable`)."""
     import cantonal_dates as D
     months = {m for lang in ("de", "fr", "it") for m in D.MONTHS_BY_LANG[lang]}
-    rows_by_page, size, edges, _, _ = layout(pdf)
+    rows_by_page, size, edges, heights, _ = layout(pdf)
+    # a page with too few rows to tell its column edge (and none of its parity) has edge 0: take the other pages'
+    known = [e for e, _ in edges if e]
+    edges = [(e or (min(known) if known else 0), h) for e, h in edges]
     rows = [(i, r) for i, page in enumerate(rows_by_page) for r in page if not r["small"]]
+    # Geneva's PDFs end with the act's history, its rows numbered "1. n.t. : intitulé ...": not the act's items
+    end = next((j for j, (i, r) in enumerate(rows) if re.match(r"Modifications\s*:\s*$", r["text"])), len(rows))
+    rows = rows[:end]
     cands = [(i, r, m) for i, r in rows for m in [ZIFF.match(r["text"])]
              if m and m["w"].strip(",.;:").lower() not in months]
     spots = Counter(round(r["left"] / 3) for i, r, m in cands)
@@ -536,7 +543,35 @@ def read_ziffern(pdf):
         if seq and (v == 1 or v < seq[-1]):
             break  # another list
         seq.append(v)
+    if top == "arabic" and any(b == a + 2 for a, b in zip(seq, seq[1:])):
+        # a number set in a smaller size than its heading ("5." scanned at 8.6 pt before "FOLGEN" at 12 pt) is not
+        # body text and drops out of the rows: an item skipped once is looked for among the page's raw runs, set
+        # apart at the items' column
+        col = [r["left"] for i, r, m in cands if ZIFF.match(r["text"])]
+        runs = [r for lines in pages_of(stext(pdf)) for ln in lines for r in ln["runs"]]
+        for j in range(len(seq) - 1, 0, -1):
+            a, b = seq[j - 1], seq[j]
+            if b == a + 2 and any(r["text"].strip() == f"{a + 1}." and any(abs(r["x0"] - x) <= 1.5 for x in col)
+                                  for r in runs):
+                seq.insert(j, a + 1)
     if len(seq) < 2:
+        # no "1." items: numbers without a full stop, read only where they are unmistakable and run 1, 2, 3, ...
+        # with no gap: item headings in bold at the column's edge ("1      Bemessungsgrundlage") or, in an act of a
+        # single unheaded article (no item and no heading anywhere), its paragraph numbers ("¹ Il y a pénurie ...":
+        # at most nine, none at the foot of a page, where footnotes set at the body's size look the same)
+        single = not cands and not any(art_match(r["text"]) for i, r in rows)
+        for pick, most in ((lambda i, r: r["lead_bold"] and not r["sup"] and BARE.match(r["text"])
+                            and abs(r["left"] - edges[i][0]) <= 1.5 * size, 99),
+                           (lambda i, r: single and r["sup"] and re.fullmatch(r"\d", r["sup"]) and not r["lead_bold"]
+                            and abs(r["sup_x"] - edges[i][0]) <= 1.5 * size and r["top"] < 0.85 * heights[i], 9)):
+            nums = []
+            for i, r in rows:
+                if pick(i, r):
+                    v = int(r["sup"] or BARE.match(r["text"])["n"])
+                    if not nums or v != nums[-1]:
+                        nums.append(v)
+            if 2 <= len(nums) <= most and nums == list(range(1, len(nums) + 1)):
+                return nums, None
         return None, "no_articles"
     if seq[0] != 1 or sum(b != a + 1 for a, b in zip(seq, seq[1:])) > 1 or any(b > a + 3 for a, b in zip(seq, seq[1:])):
         return None, "ziffern_unreadable"  # its start not read, or a row of a table or a footnote read as an item

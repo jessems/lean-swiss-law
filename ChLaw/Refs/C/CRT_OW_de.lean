@@ -27,7 +27,5 @@ theorem x_816_262_keys : linkKeysOk D.CRT_OW_de.x_816_262 = true := by decide +k
 theorem x_816_262_ok : linkReport Cantons.IX_OW.ix D.CRT_OW_de.x_816_262 = ([], 3) := by decide +kernel
 theorem x_816_264_keys : linkKeysOk D.CRT_OW_de.x_816_264 = true := by decide +kernel
 theorem x_816_264_ok : linkReport Cantons.IX_OW.ix D.CRT_OW_de.x_816_264 = ([], 3) := by decide +kernel
-theorem x_880_211_keys : linkKeysOk D.CRT_OW_de.x_880_211 = true := by decide +kernel
-theorem x_880_211_ok : linkReport Cantons.IX_OW.ix D.CRT_OW_de.x_880_211 = ([(0, "[2]", "880.21")], 2) := by decide +kernel
 
 end ChLaw.Refs.C.CRT_OW_de

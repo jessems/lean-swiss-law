@@ -1,0 +1,12 @@
+{"seat":"sonnet","model":"claude-sonnet-5-5","batch":"b03","answers":[
+{"item":21,"answer":"none","why":"Only a note that the text exists in French; no articles or items."},
+{"item":22,"answer":[1,2,3,4,5,6,7],"why":"Contract divided into numbered items 1-7; the annex is excluded."},
+{"item":23,"answer":[1,2,3],"why":"Roman numerals I-III are top level; arabic numbers are sub-items."},
+{"item":24,"answer":[1,2,3,4,5,6,7,8,9,10],"why":"Top-level numbered Ziffern 1-10 with sub-items 1.1 etc."},
+{"item":25,"answer":"none","why":"Unnumbered agreement text with letters a), b) only."},
+{"item":26,"answer":[1,2],"why":"Two decisions, each with items 1 and 2; number printed once."},
+{"item":27,"answer":[1,2,3],"why":"Operative decision after 'beschliesst:' has items 1-3."},
+{"item":28,"answer":[1,2],"why":"Decision with numbered items 1 and 2."},
+{"item":29,"answer":[1,2,3,4],"why":"Operative items 1-4 after 'beschliesst:'."},
+{"item":30,"answer":[1,2],"why":"Roman numerals I and II after 'beschliesst:'."}
+]}

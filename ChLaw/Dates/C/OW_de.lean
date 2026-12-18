@@ -469,6 +469,7 @@ theorem x_874_1_ok : invalid D.OW_de.x_874_1 = [] := by decide +kernel
 theorem x_874_3_ok : invalid D.OW_de.x_874_3 = [] := by decide +kernel
 theorem x_880_1_ok : invalid D.OW_de.x_880_1 = [] := by decide +kernel
 theorem x_880_11_ok : invalid D.OW_de.x_880_11 = [] := by decide +kernel
+theorem x_880_211_ok : invalid D.OW_de.x_880_211 = [] := by decide +kernel
 theorem x_910_1_ok : invalid D.OW_de.x_910_1 = [] := by decide +kernel
 theorem x_910_11_ok : invalid D.OW_de.x_910_11 = [] := by decide +kernel
 theorem x_910_114_ok : invalid D.OW_de.x_910_114 = [] := by decide +kernel

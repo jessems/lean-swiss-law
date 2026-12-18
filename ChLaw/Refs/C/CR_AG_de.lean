@@ -907,6 +907,8 @@ theorem x_991_172_keys : linkKeysOk D.CR_AG_de.x_991_172 = true := by decide +ke
 theorem x_991_172_ok : linkReport Cantons.IX_AG.ix D.CR_AG_de.x_991_172 = ([], 0) := by decide +kernel
 theorem x_991_173_keys : linkKeysOk D.CR_AG_de.x_991_173 = true := by decide +kernel
 theorem x_991_173_ok : linkReport Cantons.IX_AG.ix D.CR_AG_de.x_991_173 = ([], 0) := by decide +kernel
+theorem x_995_010_keys : linkKeysOk D.CR_AG_de.x_995_010 = true := by decide +kernel
+theorem x_995_010_ok : linkReport Cantons.IX_AG.ix D.CR_AG_de.x_995_010 = ([], 0) := by decide +kernel
 theorem x_995_011_keys : linkKeysOk D.CR_AG_de.x_995_011 = true := by decide +kernel
 theorem x_995_011_ok : linkReport Cantons.IX_AG.ix D.CR_AG_de.x_995_011 = ([], 0) := by decide +kernel
 theorem x_995_030_keys : linkKeysOk D.CR_AG_de.x_995_030 = true := by decide +kernel

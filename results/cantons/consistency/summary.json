@@ -1,18 +1,17 @@
 {
  "cantons": {
   "AG/de": {
-   "acts": 457,
-   "acts_with_findings": 7,
+   "acts": 458,
+   "acts_with_findings": 6,
    "article_gap": 1,
-   "articles": 10282,
-   "item_gap": 1,
+   "articles": 10294,
    "label_gap": 2,
    "label_order": 1,
    "paragraph_gap": 2,
    "pdf_derived_skipped": 60,
-   "supplement_acts": 56,
-   "supplement_items": 22,
-   "supplement_skipped_no_articles": 5,
+   "supplement_acts": 57,
+   "supplement_items": 23,
+   "supplement_skipped_no_articles": 4,
    "supplement_skipped_ziffern_unreadable": 1
   },
   "AI/de": {
@@ -103,16 +102,16 @@
    "supplement_skipped_no_articles": 18
   },
   "GE/fr": {
-   "acts": 840,
+   "acts": 842,
    "acts_with_findings": 64,
    "article_gap": 6,
    "article_order": 3,
-   "articles": 21891,
+   "articles": 21867,
    "label_gap": 31,
    "paragraph_gap": 81,
-   "supplement_acts": 9,
-   "supplement_items": 7,
-   "supplement_skipped_no_articles": 19,
+   "supplement_acts": 11,
+   "supplement_items": 9,
+   "supplement_skipped_no_articles": 17,
    "supplement_skipped_ziffern_unreadable": 1
   },
   "GL/de": {
@@ -129,7 +128,7 @@
   "GR/de": {
    "acts": 416,
    "acts_with_findings": 3,
-   "articles": 9584,
+   "articles": 9585,
    "label_gap": 3,
    "paragraph_gap": 1,
    "pdf_derived_skipped": 50,
@@ -141,7 +140,7 @@
   "GR/it": {
    "acts": 409,
    "acts_with_findings": 3,
-   "articles": 9404,
+   "articles": 9405,
    "label_gap": 2,
    "label_order": 2,
    "paragraph_gap": 1,
@@ -201,17 +200,17 @@
    "supplement_skipped_no_articles": 1
   },
   "OW/de": {
-   "acts": 506,
+   "acts": 507,
    "acts_with_findings": 17,
    "article_gap": 2,
-   "articles": 8445,
+   "articles": 8454,
    "label_gap": 12,
    "label_order": 3,
    "paragraph_gap": 2,
    "skipped_not_fetched": 121,
-   "supplement_acts": 116,
-   "supplement_items": 43,
-   "supplement_skipped_no_articles": 9,
+   "supplement_acts": 117,
+   "supplement_items": 44,
+   "supplement_skipped_no_articles": 8,
    "supplement_skipped_ziffern_unreadable": 1
   },
   "SG/de": {
@@ -362,7 +361,7 @@
  },
  "not_checkable": {},
  "not_numbered": {
-  "no_articles": 190,
+  "no_articles": 186,
   "ziffern_unreadable": 10
  },
  "sources": {
@@ -399,12 +398,12 @@
  },
  "supplements": {
   "AG/de": {
-   "acts": 56,
+   "acts": 57,
    "by_reader": {
-    "lexfind-pdf": 54,
+    "lexfind-pdf": 55,
     "lexwork": 2
    },
-   "items": 22,
+   "items": 23,
    "readers": [
     "lexfind-pdf",
     "lexwork"
@@ -487,11 +486,11 @@
    ]
   },
   "GE/fr": {
-   "acts": 9,
+   "acts": 11,
    "by_reader": {
-    "lexfind-pdf": 9
+    "lexfind-pdf": 11
    },
-   "items": 7,
+   "items": 9,
    "readers": [
     "lexfind-pdf"
    ]
@@ -577,12 +576,12 @@
    ]
   },
   "OW/de": {
-   "acts": 116,
+   "acts": 117,
    "by_reader": {
-    "lexfind-pdf": 111,
+    "lexfind-pdf": 112,
     "lexwork": 5
    },
-   "items": 43,
+   "items": 44,
    "readers": [
     "lexfind-pdf",
     "lexwork"
@@ -705,6 +704,6 @@
    ]
   }
  },
- "theorems": 19894,
- "total_findings": 765
+ "theorems": 19898,
+ "total_findings": 764
 }

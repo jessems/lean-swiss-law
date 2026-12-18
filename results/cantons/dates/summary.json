@@ -1,13 +1,13 @@
 {
  "cantons": {
   "AG/de": {
-   "acts": 457,
-   "acts_status_in_force": 457,
-   "dates": 4050,
-   "entries": 3898,
-   "entries_body": 1785,
+   "acts": 458,
+   "acts_status_in_force": 458,
+   "dates": 4069,
+   "entries": 3913,
+   "entries_body": 1798,
    "entries_note": 380,
-   "entries_title": 1733
+   "entries_title": 1735
   },
   "AI/de": {
    "acts": 418,
@@ -86,13 +86,14 @@
    "entries_title": 3931
   },
   "GE/fr": {
-   "acts": 840,
-   "acts_status_in_force": 840,
-   "dates": 12109,
-   "entries": 11213,
-   "entries_body": 3184,
-   "entries_note": 1067,
-   "entries_title": 6962
+   "acts": 842,
+   "acts_status_in_force": 836,
+   "acts_status_unknown": 6,
+   "dates": 12130,
+   "entries": 11226,
+   "entries_body": 3188,
+   "entries_note": 1068,
+   "entries_title": 6970
   },
   "GL/de": {
    "acts": 487,
@@ -160,13 +161,13 @@
    "entries_title": 1083
   },
   "OW/de": {
-   "acts": 506,
-   "acts_status_in_force": 506,
-   "dates": 6439,
-   "entries": 5986,
-   "entries_body": 3344,
+   "acts": 507,
+   "acts_status_in_force": 507,
+   "dates": 6444,
+   "entries": 5991,
+   "entries_body": 3347,
    "entries_note": 874,
-   "entries_title": 1768
+   "entries_title": 1770
   },
   "SG/de": {
    "acts": 727,
@@ -277,16 +278,17 @@
    "entries_title": 2432
   }
  },
- "theorems": 19894,
+ "theorems": 19898,
  "total": {
-  "acts": 19894,
+  "acts": 19898,
   "acts_status_abrogated": 45,
-  "acts_status_in_force": 19849,
-  "dates": 185664,
-  "entries": 161772,
-  "entries_body": 58674,
-  "entries_note": 29314,
-  "entries_title": 73784,
+  "acts_status_in_force": 19847,
+  "acts_status_unknown": 6,
+  "dates": 185709,
+  "entries": 161805,
+  "entries_body": 58694,
+  "entries_note": 29315,
+  "entries_title": 73796,
   "invalid_body": 2
  }
 }

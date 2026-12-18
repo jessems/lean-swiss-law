@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b03",
+  "answers": [
+    {
+      "item": 21,
+      "answer": "none",
+      "why": "Editorial note stating the text exists only in French; no articles or numbered items."
+    },
+    {
+      "item": 22,
+      "answer": [1, 2, 3, 4, 5, 6, 7],
+      "why": "Contract divided into top-level numbered items 1 to 7 (stopping before 'Anhang')."
+    },
+    {
+      "item": 23,
+      "answer": [1, 2, 3],
+      "why": "Top-level Roman numerals I to III, each containing nested Arabic sub-items restarting at 1."
+    },
+    {
+      "item": 24,
+      "answer": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "why": "Agreement divided into top-level numbered sections 1 through 10 with decimal sub-items."
+    },
+    {
+      "item": 25,
+      "answer": "none",
+      "why": "Unnumbered prose agreement with lettered sub-clauses a) and b), no articles or numbered items."
+    },
+    {
+      "item": 26,
+      "answer": [1, 2],
+      "why": "First Landsgemeinde decision has items 1 and 2; stop where second 2009 decision begins."
+    },
+    {
+      "item": 27,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into top-level numbered items 1, 2, and 3."
+    },
+    {
+      "item": 28,
+      "answer": [1, 2],
+      "why": "Decision divided into top-level numbered items 1 and 2."
+    },
+    {
+      "item": 29,
+      "answer": [1, 2, 3, 4],
+      "why": "Decision divided into top-level numbered items 1, 2, 3, and 4."
+    },
+    {
+      "item": 30,
+      "answer": [1, 2],
+      "why": "Decision divided into Roman numerals I and II."
+    }
+  ]
+}

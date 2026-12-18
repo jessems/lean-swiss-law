@@ -4,7 +4,6 @@ AG,de,633.050,no_articles,lexfind-pdf
 AG,de,633.180,no_articles,lexfind-pdf
 AG,de,633.190,no_articles,lexfind-pdf
 AG,de,958.011,no_articles,lexfind-pdf
-AG,de,995.010,no_articles,lexfind-pdf
 AI,de,175.220,ziffern_unreadable,lexfind-pdf
 AI,de,175.240,no_articles,lexfind-pdf
 AI,de,175.250,no_articles,lexfind-pdf
@@ -58,16 +57,14 @@ GE,fr,A 1 07,no_articles,lexfind-pdf
 GE,fr,A 1 09,no_articles,lexfind-pdf
 GE,fr,A 2 10,no_articles,lexfind-pdf
 GE,fr,A 2 30,no_articles,lexfind-pdf
-GE,fr,A 2 35,no_articles,lexfind-pdf
+GE,fr,D 1 35.05,no_articles,lexfind-pdf
 GE,fr,D 3 05.30,no_articles,lexfind-pdf
 GE,fr,D 3 25.09,no_articles,lexfind-pdf
+GE,fr,F 1 15.0,no_articles,lexfind-pdf
 GE,fr,F 2 12.0,no_articles,lexfind-pdf
-GE,fr,H 2 05.02,no_articles,lexfind-pdf
-GE,fr,I 4 45.07,no_articles,lexfind-pdf
-GE,fr,L 1 35.06,no_articles,lexfind-pdf
-GE,fr,L 2 30.03,no_articles,lexfind-pdf
+GE,fr,H 2 15.03,no_articles,lexfind-pdf
 GE,fr,L 2 32,no_articles,lexfind-pdf
-GE,fr,L 5 20.03,no_articles,lexfind-pdf
+GE,fr,L 5 15,no_articles,lexfind-pdf
 GE,fr,L 5 20.05,no_articles,lexfind-pdf
 GL,de,VII A/1/4,no_articles,lexfind-pdf
 GR,de,421.150,no_articles,lexfind-pdf
@@ -92,7 +89,6 @@ OW,de,665.1,no_articles,lexfind-pdf
 OW,de,710.41,no_articles,lexfind-pdf
 OW,de,816.262,no_articles,lexfind-pdf
 OW,de,816.264,no_articles,lexfind-pdf
-OW,de,880.211,no_articles,lexfind-pdf
 SG,de,311.3,no_articles,lexfind-pdf
 SG,de,514.211,ziffern_unreadable,lexfind-pdf
 SG,de,718.1,ziffern_unreadable,lexfind-pdf

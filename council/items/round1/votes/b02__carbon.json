@@ -1,0 +1,57 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "batch": "b02",
+  "answers": [
+    {
+      "item": 11,
+      "answer": "articles",
+      "why": "Operative text is structured as a single article ('Einziger Artikel')."
+    },
+    {
+      "item": 12,
+      "answer": [1, 2, 3, 4],
+      "why": "Operative text divided into Roman numerals I to IV (followed by an annex table)."
+    },
+    {
+      "item": 13,
+      "answer": "none",
+      "why": "Publication notice with title, dates, and footnotes only; no articles or numbered items."
+    },
+    {
+      "item": 14,
+      "answer": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "why": "Framework agreement divided into top-level numbered items 1 through 9."
+    },
+    {
+      "item": 15,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into top-level numbered items 1, 2, and 3."
+    },
+    {
+      "item": 16,
+      "answer": [1, 2, 3, 4],
+      "why": "Numbered items 1, 1a, 2 (repealed placeholder), 3, and 4; integer top-level numbers are 1 to 4."
+    },
+    {
+      "item": 17,
+      "answer": "none",
+      "why": "Unnumbered prose promulgation decree without articles or numbered items."
+    },
+    {
+      "item": 18,
+      "answer": "none",
+      "why": "Introductory sentence followed by an unnumbered publication table."
+    },
+    {
+      "item": 19,
+      "answer": [1, 2, 3],
+      "why": "Decision divided into top-level numbered items 1, 2, and 3."
+    },
+    {
+      "item": 20,
+      "answer": [1, 2],
+      "why": "Operative text after 'arrête :' is divided into numbered items 1 and 2."
+    }
+  ]
+}
