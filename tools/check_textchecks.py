@@ -14,7 +14,8 @@ Checks:
      ChLaw/Refs/C/T_*.lean, matches results/cantons/textonly/fedrefs_{refs.csv.gz, summary.json}.
   3. ChLaw/Refs/C/CR_*.lean and ChLaw/Refs/Cantons/*.lean: theorem counts match
      results/cantons/textchecks.json; every linkReport claim (bad tuples + ok count) matches
-     deduplicated resolved rows of results/cantons/canrefs/refs.csv.gz (status != 3 vs status == 3).
+     deduplicated resolved rows of results/cantons/canrefs/refs.csv.gz (status != 3 vs status == 3). The
+     text-only layer, ChLaw/Refs/C/CRT_*.lean, matches results/cantons/textonly/canrefs_{refs.csv.gz, summary.json}.
   4. Precision rule: no class in fedrefs or canrefs is marked published_as == "findings" below
      90.0% precision or with population < 10.
 """
@@ -184,15 +185,12 @@ def check_fedrefs(tc, bad):
     return n_th, sum(claims.values()), ok_total
 
 
-def check_canrefs(tc, bad):
+def canrefs_claims(pattern, refs_csv, label, bad):
+    """(theorems, claims, ok) of the modules matching `pattern`, compared with `refs_csv`."""
     n_th = 0
     ok_total = 0
     claims = Counter()
-    for p in sorted((ROOT / "ChLaw" / "Refs" / "Cantons").glob("*.lean")):
-        for line in p.read_text(encoding="utf-8").splitlines():
-            if line.startswith("theorem "):
-                n_th += 1
-    for p in sorted((ROOT / "ChLaw" / "Refs" / "C").glob("CR_*.lean")):
+    for p in sorted((ROOT / "ChLaw" / "Refs" / "C").glob(pattern)):
         _, ct, lang = p.stem.split("_", 2)
         for line in p.read_text(encoding="utf-8").splitlines():
             if not line.startswith("theorem "):
@@ -212,13 +210,10 @@ def check_canrefs(tc, bad):
                 st, site, tgt = tup(item, 3)
                 claims[(ct, lang, int(st), site, tgt)] += 1
 
-    if n_th != tc["lean"]["canrefs"]:
-        bad.append(f"canrefs theorems {n_th} != textchecks.json {tc['lean']['canrefs']}")
-
     csv_claims = Counter()
     csv_ok = 0
     seen = set()
-    with gzip.open(ROOT / "results" / "cantons" / "canrefs" / "refs.csv.gz", "rt", encoding="utf-8") as f:
+    with gzip.open(refs_csv, "rt", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["status"] == "":
                 continue
@@ -233,10 +228,30 @@ def check_canrefs(tc, bad):
                 csv_claims[(r["canton"], r["lang"], st, r["where"], r["target"])] += 1
 
     if ok_total != csv_ok:
-        bad.append(f"canrefs ok count {ok_total} != dedup CSV {csv_ok}")
+        bad.append(f"{label} ok count {ok_total} != dedup CSV {csv_ok}")
     if claims != csv_claims:
-        bad.append(f"canrefs bad claims {sum(claims.values())} != dedup CSV {sum(csv_claims.values())}; "
+        bad.append(f"{label} bad claims {sum(claims.values())} != dedup CSV {sum(csv_claims.values())}; "
                    f"only_lean={list((claims - csv_claims).items())[:2]}, only_csv={list((csv_claims - claims).items())[:2]}")
+    return n_th, claims, ok_total
+
+
+def check_canrefs(tc, bad):
+    n_ix = 0
+    for p in sorted((ROOT / "ChLaw" / "Refs" / "Cantons").glob("*.lean")):
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if line.startswith("theorem "):
+                n_ix += 1
+    n_th, claims, ok_total = canrefs_claims("CR_*.lean", ROOT / "results" / "cantons" / "canrefs" / "refs.csv.gz", "canrefs", bad)
+    n_th += n_ix
+    if n_th != tc["lean"]["canrefs"]:
+        bad.append(f"canrefs theorems {n_th} != textchecks.json {tc['lean']['canrefs']}")
+    # text-only layer (modules CRT_<CT>_<lang>): its own refs and summary; two theorems per act
+    tdir = ROOT / "results" / "cantons" / "textonly"
+    if (tdir / "canrefs_summary.json").exists() or list((ROOT / "ChLaw" / "Refs" / "C").glob("CRT_*.lean")):
+        t_th, _, _ = canrefs_claims("CRT_*.lean", tdir / "canrefs_refs.csv.gz", "canrefs text-only", bad)
+        acts = json.loads((tdir / "canrefs_summary.json").read_text(encoding="utf-8"))["total"].get("acts", 0)
+        if t_th != 2 * acts:
+            bad.append(f"canrefs text-only theorems {t_th} != 2 x summary acts {acts}")
     return n_th, sum(claims.values()), ok_total
 
 

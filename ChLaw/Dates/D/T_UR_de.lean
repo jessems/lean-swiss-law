@@ -8,9 +8,7 @@ set_option maxRecDepth 100000
 namespace ChLaw.Dates.D.T_UR_de
 open ChLaw.Dates
 
-/-- UR 10.8111 -/
-def x_10_8111 : List DateRef := [("[1]", 1, 1, 1, 2022), ("[1]", 1, 29, 10, 2021)]
-/-- UR 3.6301 -/
-def x_3_6301 : List DateRef := [("Art. 10", 0, 1, 1, 2001)]
+/-- UR 10.2917 -/
+def x_10_2917 : List DateRef := []
 
 end ChLaw.Dates.D.T_UR_de

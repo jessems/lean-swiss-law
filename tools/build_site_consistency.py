@@ -100,13 +100,17 @@ def main():
             gaps[r["canton"]].append({"lang": r["lang"], "number": r["number"], "from": int(r["from"]),
                                       "to": int(r["to"]), "portal": v, "portal_page": page})
             acts_gap[r["canton"]].add(r["number"])
+    numbers = defaultdict(set)
+    for r in csv.DictReader(open(RES / "acts.csv", encoding="utf8")):
+        numbers[r["canton"]].add(r["number"])
     out = {"threshold": THRESHOLD, "kinds": kinds, "cantons": {}}
     for ct in ALL:
         langs = {k.split("/")[1]: v for k, v in summ["cantons"].items() if k.split("/")[0] == ct}
         if not langs:
             out["cantons"][ct] = {"status": "not_checkable", "reason": summ["not_checkable"].get(ct, "not in the source")}
             continue
-        acts = max(v.get("acts", 0) for v in langs.values())
+        # an act counts once even when only one language was read (VS: 13 French acts from LexWork)
+        acts = len(numbers[ct])
         n_gap = len(acts_gap[ct])
         srcs = sorted({summ.get("sources", {}).get(f"{ct}/{l}", "arfa") for l in langs})
         out["cantons"][ct] = {

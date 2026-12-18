@@ -570,6 +570,16 @@ def sequences_from_keys(keys, lang="de"):
     return filled, para_out, let_out
 
 
+def lexwork_keys(tol):
+    """The structure keys of a LexWork record's text (`text_of_law`), or None when it has no structured text."""
+    x = (tol.get("selected_version") or {}).get("xhtml_tol") or ""
+    if not x:
+        return None
+    # keep dotted article numbers ("Art. 8.1") distinct: portal_check would read them as 81
+    x = re.sub(r"(<span class='number'>\s*\d+)\.(\d+)", r"\1_\2", x)
+    return list(pc.parse_xhtml(x).keys())
+
+
 def cmd_read(args):
     out_dir = OFF / "sequences"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -667,13 +677,10 @@ def cmd_read(args):
             if tol.get("abrogated"):
                 skipped["abrogated_on_portal"] += 1
                 continue
-            x = (tol.get("selected_version") or {}).get("xhtml_tol") or ""
-            if not x:
+            keys = lexwork_keys(tol)
+            if keys is None:
                 skipped["no_structured_text"] += 1
                 continue
-            # keep dotted article numbers ("Art. 8.1") distinct: portal_check would read them as 81
-            x = re.sub(r"(<span class='number'>\s*\d+)\.(\d+)", r"\1_\2", x)
-            keys = list(pc.parse_xhtml(x).keys())
             arts, paras, lets = sequences_from_keys(keys)
             acts.append({"number": nr, "version": tol.get("publication_enactment"),
                          "page": f"{host}/app/{lang}/texts_of_law/{nr}",

@@ -85,6 +85,7 @@ def art_match(text):
 LET = re.compile(r"^(?:([a-z])\)|([a-z])\.|(\d{1,2})\.|(\d{1,2})\))(?=\s|$)")
 STOP = re.compile(r"^(?:Anhang|Anhänge|Annexe|Annexes|Allegato|Allegati|Änderungstabelle|Tabelle der Änderungen|"
                   r"Tableau des modifications|Tabella delle modifiche|Modifications?\s*:?$|Änderungen\s*:?$)", re.I)
+ANNEX_ROW = re.compile(r"(?:Anhang|Anhänge|Annexe|Annexes|Allegato|Allegati)(?:\s+[\dIVX]{1,4})?", re.I)
 SUP = re.compile(r"(?:(?P<call>\d{1,3}\)?)\s+)?(?P<num>\d{1,3}[a-z]{0,6}(?:\s*(?:[–−-]|à|a|bis|e)\s*\d{1,3}[a-z]{0,6})?)")
 # a provision that amends other acts introduces the quoted text with these words and a colon;
 # the quoted articles, paragraphs and items are not the act's own
@@ -339,6 +340,7 @@ def layout(pdf):
         # stop after the number, one without it is a reference; and the headings all use one word
         # ("Art. 1 Name" against a wrapped "Artikel 530 OR mit Sitz in Bern")
         offsets, dots, words = Counter(), Counter(), Counter()
+        alone = 0  # headings set on a row of their own anywhere across the column (centred: "Art. 1")
         for i, rows in enumerate(rows_by_page):
             for r in rows:
                 m = None if r["small"] else candidate(r, size, edges[i], False)
@@ -346,10 +348,15 @@ def layout(pdf):
                     offsets[round(r["left"] - edges[i])] += 1
                     dots[bool(m["d1"] or m["d2"])] += 1
                     words[head_word(r["text"])] += 1
+                elif not r["small"] and standalone(r["text"]):
+                    alone += 1
         if offsets:
             need_dot = dots[True] >= 0.9 * sum(dots.values()) and dots[True] >= 3
             word, n = words.most_common(1)[0]
-            heading = (offsets.most_common(1)[0][0], need_dot, word if n >= 0.9 * sum(words.values()) and n >= 3 else None)
+            heading = (offsets.most_common(1)[0][0], need_dot, word if n >= 0.9 * sum(words.values()) and n >= 3 else None,
+                       alone >= 3 and alone >= sum(offsets.values()))
+        elif alone >= 3:
+            heading = (None, False, None, True)
             # a page whose column edge was misjudged (nearly all its lines indented) is set right
             # by a heading at the learnt indent from a line that does start at the edge
             for i, rows in enumerate(rows_by_page):
@@ -369,6 +376,8 @@ def candidate(r, size, left_edge, bold, heading=None):
     """The row's ART match if the row can be an article heading. `heading` is the (indent,
     full stop required) learnt for acts without bold headings."""
     m = art_match(r["text"])
+    if m and heading is not None and heading[3] and standalone(r["text"]) and not r["sup"]:
+        return m  # the act sets its headings on rows of their own, centred
     if not m or abs(r["left"] - left_edge) > 2.5 * size:
         return None
     if r["sup"] and r["sup_x"] < r["body_x"]:  # "⁴ § 93 gilt sinngemäss": a paragraph, not a heading
@@ -380,10 +389,17 @@ def candidate(r, size, left_edge, bold, heading=None):
         return None
     if re.match(r"(?:Abs\.|Absatz|Ziff\.|Bst\.|lit\.|al\.|let\.|cpv\.|ch\.)", rest):
         return None  # a wrapped reference: "Art. 24 Abs. 2 JStG"
-    if heading is not None and (abs(r["left"] - left_edge - heading[0]) > 2.5 or (heading[1] and not (m["d1"] or m["d2"]))
+    if heading is not None and ((heading[0] is None or abs(r["left"] - left_edge - heading[0]) > 2.5)
+                                or (heading[1] and not (m["d1"] or m["d2"]))
                                 or (heading[2] and head_word(r["text"]) != heading[2])):
         return None
     return m
+
+
+def standalone(text):
+    """A row that is an article heading and nothing else ("Art. 12", "§ 3.")."""
+    m = art_match(text)
+    return bool(m) and not m.string[m.end():].strip(" .")
 
 
 def head_word(text):
@@ -419,7 +435,8 @@ def read_pdf(pdf, lang="de"):
             ptext += " " + text
             if not quoting and ptext.rstrip().endswith(":") and AMEND.search(ptext):
                 pending = True
-            if art is not None and STOP.match(text) and (r["lead_bold"] or not has_bold_heading):
+            # an annex title: in bold where the headings are, or on a row of its own ("ANNEXE")
+            if art is not None and STOP.match(text) and (r["lead_bold"] or not has_bold_heading or ANNEX_ROW.fullmatch(text)):
                 stopped = True
                 break
             # a heading starts a row near the body column's left edge (tables and quoted
@@ -467,6 +484,63 @@ def read_pdf(pdf, lang="de"):
         if stopped:
             break
     return keys, {"body_size": size, "pages": len(rows_by_page), "bold": has_bold_heading, "stopped_at_annex": stopped}
+
+
+ZIFF = re.compile(r"^(?P<n>\d{1,2}|[IVX]{1,6})\.(?:\d{1,2}\.?)?(?=\s|$)\s*(?P<w>\S*)")  # "2.1." shows item 2
+ROMAN = {r: i for i, r in enumerate("I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX".split(), 1)}
+
+
+def read_ziffern(pdf):
+    """An act without article headings (a decision, an agreement, a tariff) numbered by items ("1.", "2." or "I.",
+    "II." at the start of a row; "1. Januar" is a date): the numbers of its top-level items, read like article
+    numbers (consecutive repeats are one item: a heading repeated on the next page; "2.1." shows item 2), or
+    (None, why) when it has none or the layout is not readable.
+
+    Roman items, where there are two or more, are the top level, else the arabic items. The items stand at one or
+    two positions (odd and even pages) at the column's edge or hanging left of it ("1. Zweck" in bold at the
+    margin). The top level is the first list: it ends where the numbering starts again at 1 or goes down (a
+    second agreement in the file, the text in another language, a table). A list with more than one jump is a
+    table or a two-column page read across, as is one that does not start at 1 or jumps over more than two items: the
+    act is not read (`ziffern_unreadable`)."""
+    import cantonal_dates as D
+    months = {m for lang in ("de", "fr", "it") for m in D.MONTHS_BY_LANG[lang]}
+    rows_by_page, size, edges, _, _ = layout(pdf)
+    rows = [(i, r) for i, page in enumerate(rows_by_page) for r in page if not r["small"]]
+    cands = [(i, r, m) for i, r in rows for m in [ZIFF.match(r["text"])]
+             if m and m["w"].strip(",.;:").lower() not in months]
+    spots = Counter(round(r["left"] / 3) for i, r, m in cands)
+    keep = {k for k, n in spots.items() if n >= 2}
+    items = []
+    for i, r, m in cands:
+        k = round(r["left"] / 3)
+        if not ({k - 1, k, k + 1} & keep or abs(r["left"] - edges[i][0]) <= 2.5 * size):
+            continue
+        if r["left"] - edges[i][0] > 2.5 * size:
+            continue
+        n = m["n"]
+        kind = "roman" if n in ROMAN else "arabic" if n.isdigit() else None
+        if not kind:
+            continue
+        v = ROMAN[n] if kind == "roman" else int(n)
+        items.append((kind, v))
+        # "I. und II." / "1. et 2.": two items on one row
+        m2 = re.match(r"(?:und|et|e|bis|à|–|-)\s+(\d{1,2}|[IVX]{1,6})\.", m.string[m.end("n") + 1:].strip())
+        if m2 and (m2.group(1) in ROMAN if kind == "roman" else m2.group(1).isdigit()):
+            w = ROMAN[m2.group(1)] if kind == "roman" else int(m2.group(1))
+            items.extend((kind, x) for x in range(v + 1, w + 1) if w - v <= 5)
+    top = "roman" if sum(k == "roman" for k, _ in items) >= 2 else "arabic"
+    seq = []
+    for k, v in items:
+        if k != top or (seq and v == seq[-1]):
+            continue
+        if seq and (v == 1 or v < seq[-1]):
+            break  # another list
+        seq.append(v)
+    if len(seq) < 2:
+        return None, "no_articles"
+    if seq[0] != 1 or sum(b != a + 1 for a, b in zip(seq, seq[1:])) > 1 or any(b > a + 3 for a, b in zip(seq, seq[1:])):
+        return None, "ziffern_unreadable"  # its start not read, or a row of a table or a footnote read as an item
+    return seq, None
 
 
 def follows(prev, key):
@@ -575,6 +649,14 @@ def pdf_acts(ct):
 
 def _read_one(item):
     number, lang, path, page, reader = item
+    if reader == "lexwork":  # the portal's structured text (a record the main source lacks)
+        import official_reader as OR
+        keys = OR.lexwork_keys(json.loads(path.read_bytes()).get("text_of_law") or {})
+        return number, lang, page, reader, keys or [], {"bold": None}
+    if reader == "ne-html":  # rsn.ne.ch page of an act the main reader's list lacks
+        import official_reader as OR
+        keys = OR.ne_html_keys(path.read_bytes().decode("cp1252", errors="replace"))
+        return number, lang, page, reader, keys or [], {"bold": None}
     try:
         keys, info = read_pdf(path, lang)
     except Exception as e:  # noqa: BLE001 - recorded as skipped
@@ -619,20 +701,24 @@ def cmd_read(args):
 
 
 def supplement_acts(cantons=None):
-    """[(number, lang, pdf path, page, reader)] of the text-only acts (results/cantons/textonly/acts.csv: in force,
-    no structured text in the canton's main source) whose PDF we hold: the canton's official PDF for Zurich and
-    Jura, LexFind's copy otherwise. Only acts the canton's status table lists in force, and only in cantons whose
-    checks can run again with them: a LexWork canton needs its cached portal index for the same-canton
-    reference check (Graubünden's portal does not answer)."""
+    """[(number, lang, path, page, reader, canton)] of the text-only acts (results/cantons/textonly/acts.csv: in
+    force, no structured text in the canton's main source) whose text we hold in a form that shows their
+    structure: the portal's structured record (reader `lexwork`: acts the snapshot lacks or marks repealed while
+    the portal lists them in force), the canton's official PDF for Zurich and Jura, LexFind's copy of the PDF
+    otherwise. Only acts the canton's status table lists in force, and only in cantons whose checks can run again
+    with them: a LexWork canton needs its portal index (cached, or as its status table records it)."""
     import cantonal_status as S
     out = []
     official = S.load()
-    waiting = {ct.upper() for ct in S.LEXWORK if not S.index_path(ct, S.LEXWORK[ct][1]).exists()}
+    waiting = {ct.upper() for ct in S.LEXWORK if S.portal_index(ct, table_fallback=True) is None}
     pages = {}
     # the text-only list as it is without any supplement (acts an earlier supplement added stay candidates)
     import io
     import textonly_acts
     cands = [r for r in csv.DictReader(io.StringIO(textonly_acts.build(main_only=True))) if r["status"] == "read"]
+    import gzip
+    with gzip.open(ROOT / "data" / "coverage" / "coverage_catalogues.csv.gz", "rt", newline="", encoding="utf8") as f:
+        catalogue = {(r["canton"], r["number"]) for r in csv.DictReader(f)}
     idx = {}
     for ct in {r["canton"] for r in cands}:
         p = ROOT / "results" / "cantons" / "lexfind" / f"{ct}.csv"
@@ -647,20 +733,44 @@ def supplement_acts(cantons=None):
             if r["status"] != "read" or (cantons and ct not in cantons) or ct in waiting:
                 continue
             st = official.get((ct, number))
-            if (STATUS_DIR / f"{ct}.csv").exists() and (st or {}).get("official_status") != "in_force":
+            if ct in S.PAGE_CANTONS and (st or {}).get("source") == "lexfind":
+                st = None  # a row the last supplement added (cantonal_status.py pages): decided again here
+            if st is None and ct in S.PAGE_CANTONS:
+                pass  # Geneva's and Vaud's tables list the acts with an official page; a PDF-only act: LexFind's flag
+            elif (STATUS_DIR / f"{ct}.csv").exists() and (st or {}).get("official_status") != "in_force":
                 continue
             off = OFF / "pdf" / ct.lower() / lang / f"{safe(number)}.pdf"
             lf = LEXFIND / ct.lower() / lang / f"{safe(number)}.pdf"
-            if ct in ("ZH", "JU") and off.exists():
+            raw = OFF / "raw" / ct.lower() / lang / f"{safe(number)}.json"
+            htm = OFF / "raw" / "ne" / "fr" / f"{safe(number)}.htm"
+            if r["source"] == "lexwork" and raw.exists():
+                out.append((number, lang, raw, r["page"], "lexwork", ct))
+            elif r["source"] == "ne-html" and htm.exists():  # Neuchâtel's official page, the main reader's source
+                out.append((number, lang, htm, r["page"], "ne-html", ct))
+            elif st is None and ct in S.PAGE_CANTONS and ((ct, number) not in idx or (ct, number) not in catalogue):
+                continue  # PDF-only Geneva/Vaud act: LexFind lists it in force and the official catalogue lists it
+            elif ct in ("ZH", "JU") and off.exists():
                 out.append((number, lang, off, r["page"] or pages.get((ct, lang, number), ""), "pdf-layout", ct))
             elif lf.exists() and (ct, number) in idx:
                 out.append((number, lang, lf, f"https://www.lexfind.ch/fe/de/tol/{idx[(ct, number)]}/{lang}", "lexfind-pdf", ct))
     return sorted(out, key=lambda x: (x[5], x[1], x[0]))
 
 
+STRUCTURED = ("lexwork", "ne-html")  # supplement readers of an official structured text, not of a PDF
+
+
 def _read_supp(item):
     *rest, ct = item
-    return (ct,) + _read_one(tuple(rest))
+    number, lang, page, reader, keys, info = _read_one(tuple(rest))
+    heads = [k for k in keys or [] if k.startswith("art_") and "/" not in k]
+    if reader not in STRUCTURED and 0 < len(heads) < 3 and not re.match(r"art_1(?!\d)", heads[0]):
+        keys = []  # one or two wrapped references ("Art. 41 Baureglement") in a plan or a report: no headings
+    if keys is not None and reader not in STRUCTURED and not any(k.startswith("art_") and "/" not in k for k in keys):
+        try:
+            info["ziffern"], info["why"] = read_ziffern(rest[2])
+        except Exception as e:  # noqa: BLE001 - recorded as skipped
+            info["ziffern"], info["why"] = None, "read_error"
+    return ct, number, lang, page, reader, keys, info
 
 
 def cmd_supplement(args):
@@ -672,14 +782,22 @@ def cmd_supplement(args):
     items = supplement_acts({c.upper() for c in args.canton} or None)
     with Pool(args.jobs) as pool:
         results = pool.map(_read_supp, items, chunksize=4)
-    by = defaultdict(lambda: {"acts": [], "skipped": Counter(), "readers": Counter()})
+    by = defaultdict(lambda: {"acts": [], "skipped": Counter(), "readers": Counter(), "ziffern": 0, "skipped_acts": []})
     for ct, number, lang, page, reader, keys, info in results:
         d = by[(ct, lang)]
         if keys is None:
             d["skipped"]["read_error"] += 1
+            d["skipped_acts"].append([number, "read_error", reader])
             continue
         if not any(k.startswith("art_") and "/" not in k for k in keys):
-            d["skipped"]["no_articles"] += 1
+            if info.get("ziffern"):  # no article headings: its numbered items
+                d["readers"][reader] += 1
+                d["ziffern"] += 1
+                d["acts"].append({"number": number, "page": page, "reader": reader, "arts": info["ziffern"], "paras": [],
+                                  "lets": [], "units": "ziffern", "bold": info["bold"]})
+            else:
+                d["skipped"][info.get("why") or "no_articles"] += 1
+                d["skipped_acts"].append([number, info.get("why") or "no_articles", reader])
             continue
         arts, paras, lets = OR.sequences_from_keys(keys, lang)
         d["readers"][reader] += 1
@@ -692,8 +810,10 @@ def cmd_supplement(args):
             old.unlink()
     for (ct, lang), d in sorted(by.items()):
         doc = {"canton": ct, "lang": lang, "note": "acts published as PDF only; structure read from the PDF's layout "
-               "(tools/pdf_layout.py supplement)", "acts": sorted(d["acts"], key=lambda a: a["number"]),
-               "skipped": dict(sorted(d["skipped"].items()))}
+               "(tools/pdf_layout.py supplement); acts without article headings by their numbered items (units: "
+               "ziffern)", "acts": sorted(d["acts"], key=lambda a: a["number"]),
+               "skipped": dict(sorted(d["skipped"].items())), "ziffern": d["ziffern"],
+               "skipped_acts": sorted(d["skipped_acts"])}
         (out_dir / f"{ct}_{lang}.json").write_text(json.dumps(doc, ensure_ascii=False, sort_keys=True) + "\n")
         print(ct, lang, len(d["acts"]), "acts read;", dict(d["readers"]), dict(d["skipped"]), flush=True)
 

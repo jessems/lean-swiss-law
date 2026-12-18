@@ -18,12 +18,19 @@ and are not in the numbering check. The official site decides whether each is re
   VD  BLV API: the current version, read only when its status is in force (EN_VIGUEUR), as in
       tools/official_reader.py: .cache/official/raw/vd/fr/<number>.html (source `vd-akn`).
 
-Acts that a LexWork canton's official index lists in force while the snapshot has no file for them
-(results/cantons/status/<CT>.csv: official_status in_force, rendering_flag not_in_rendering) and
+Neuchâtel acts LexFind lists in force that neither the numbering check nor the text-only layer reads
+(the snapshot's structured file has no article: an arrêté of one clause) are read from rsn.ne.ch too.
+
+Acts that a LexWork canton's official index lists in force while the snapshot has no file for them or
+marks its file repealed (results/cantons/status/<CT>.csv: official_status in_force, rendering_flag
+not_in_rendering or repealed) and
 that are not in the numbering check are read through the portal's API (/api/<lang>/texts_of_law/
 <number>; robots.txt only excludes quick_search): .cache/official/raw/<ct>/<lang>/<number>.json
 (source `lexwork`, the reader of the numbering check); an act published there as PDF only is read
 from that PDF (`pdftotext -layout`, .cache/official/raw/<ct>/<lang>/<number>.txt, source `lexwork-pdf`).
+When the portal does not answer this server (Bern and Graubünden time out), the act is read from
+LexFind's copy of the portal's PDF (tools/lexfind.py, .cache/lexfind/pdf/; source `lexfind-pdf`) if
+LexFind lists it in force; the portal is not asked again for that act.
 
 GET only, generic User-Agent, at most 1 request per second per host. The URL, size and SHA-256 of
 each file read are recorded in results/cantons/textonly/missing_official.csv; PDFs are not kept.
@@ -79,17 +86,39 @@ def acts():
             if p.exists() and not re.search(r"^is_active:\s*false", p.read_text(encoding="utf-8", errors="replace"), re.M):
                 continue
             out.append((ct, r["language"], r["number"], SOURCE[ct], r["page"]))
+    listed = {(o[0], o[1], o[2]) for o in out}
+    with open(STATUS / "NE.csv", newline="") as fh:  # Neuchâtel: in force by LexFind, in neither layer
+        for r in csv.DictReader(fh):
+            key = ("NE", "fr", r["number"])
+            if r["official_status"] == "in_force" and key not in numbering and key not in listed and not textonly(key):
+                out.append((*key, "ne-html", NE_PAGE + r["number"] + ".htm"))
     for f in sorted(STATUS.glob("*.csv")):
         with open(f, newline="") as fh:
             for r in csv.DictReader(fh):
                 m = re.match(r"(https://[^/]+)/app/(de|fr|it)/texts_of_law/", r["page"])
                 if (r["source"] != "lexwork" or r["official_status"] != "in_force"
-                        or r["rendering_flag"] != "not_in_rendering" or not m):
+                        or r["rendering_flag"] not in ("not_in_rendering", "repealed") or not m):
                     continue
                 if any((f.stem, lang, r["number"]) in numbering for lang in ("de", "fr", "it")):
                     continue
                 out.append((f.stem, m.group(2), r["number"], "lexwork", r["page"]))
     return sorted(out)
+
+
+NE_PAGE = "https://rsn.ne.ch/DATA/program/books/rsne/htm/"
+
+
+def textonly(key):
+    """Whether the text-only layer reads the act from its snapshot file (an arfa file that is PDF text)."""
+    p = ARFA / key[0].lower() / key[1] / f"{key[2]}.md"
+    if not p.exists():
+        return False
+    sys.path.insert(0, str(ROOT / "tools"))
+    import consistency_pilot as CP
+    import parse_md_arfa as P
+    text = p.read_text(encoding="utf-8", errors="replace")
+    fm, _, _ = P.split_front_matter(text)
+    return str(fm.get("is_active")).lower() != "false" and not CP.structured(fm, text)
 
 
 def get(url, accept="*/*"):
@@ -162,13 +191,26 @@ def fetch_lexwork(number, page):
     return (raw, pdf_text(raw)), pdf, "pdf"
 
 
+def fetch_lexfind(ct, lang, number):
+    """LexFind's copy of the act's current PDF (tools/lexfind.py, cached in .cache/lexfind/pdf/): (url, bytes,
+    sha256) or None when LexFind lists no version in force or has no PDF in that language."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import lexfind as L
+    rows = [r for r in L.load_index(ct) if L.norm(r["number"]) == number and r["is_active"] == "true"]
+    for r in rows[:1]:
+        for lg, path, _ in L.fetch_pdf(ct, r, [lang]):
+            data = path.read_bytes()
+            return f"{L.HOST}/tol/{r['lexfind_id']}/{lg}", len(data), hashlib.sha256(data).hexdigest()
+    return None
+
+
 def fetch_page(number, page):
     data = get(page, "text/html")
     return (data, data), page, "ok"
 
 
 def fetch():
-    done = {}
+    done, dead = {}, {}
     if LOG.exists():
         with open(LOG, newline="") as f:
             done = {(r["canton"], r.get("lang") or "fr", r["number"]): {"lang": "fr", **r} for r in csv.DictReader(f)}
@@ -177,17 +219,34 @@ def fetch():
         prev = done.get((ct, lang, number), {})
         if prev.get("status") == "ok" and raw_path(ct, lang, number, prev["source"]).exists():
             continue
-        if prev.get("status") and prev["status"] != "ok" and not prev["status"].startswith("error"):
-            continue  # the official site already said repealed, not in force or no text
+        if prev.get("status") and prev["status"] != "ok" and (not prev["status"].startswith("error") or "404" in prev["status"]):
+            continue  # the official site already said repealed, not in force, no text, or that the page does not exist
         fetcher = fetch_lexwork if source == "lexwork" else {"JU": fetch_ju, "VD": fetch_vd}.get(ct, fetch_page)
-        try:
-            res, url, status = fetcher(number, page)
-        except Exception as e:  # noqa: BLE001 - recorded, not retried
-            res, url, status = None, page, f"error: {e}"
+        host = urllib.parse.urlsplit(page).netloc
+        if "timed out" in prev.get("status", "") or prev.get("source") == "lexfind-pdf":
+            dead.setdefault(host, prev["status"] if "timed out" in prev["status"] else "timed out earlier")
+        if host in dead:  # a host that timed out in this run is not asked again (BE and GR block this server)
+            res, url, status = None, page, f"error: {dead[host]}"
+        else:
+            try:
+                res, url, status = fetcher(number, page)
+            except Exception as e:  # noqa: BLE001 - recorded, retried in the next run
+                res, url, status = None, page, f"error: {e}"
+                if "timed out" in str(e):
+                    dead[host] = str(e)
+        if source == "lexwork" and status.startswith("error") and "timed out" in status:
+            # the portal does not answer this server (BE, GR): LexFind's copy of the portal's PDF, when LexFind
+            # lists the act in force. The host is not asked again in later runs.
+            lf = fetch_lexfind(ct, lang, number)
+            if lf:
+                source, url, status, res = "lexfind-pdf", lf[0], "ok", None
+                row_extra = {"bytes": lf[1], "sha256": lf[2]}
         if status == "pdf":  # a LexWork act published as PDF only
             source, status = "lexwork-pdf", "ok"
             p = raw_path(ct, lang, number, source)
         row = {"canton": ct, "lang": lang, "number": number, "source": source, "url": url, "bytes": "", "sha256": "", "status": status}
+        if source == "lexfind-pdf":
+            row.update(row_extra)
         if res:
             original, text = res
             p.parent.mkdir(parents=True, exist_ok=True)

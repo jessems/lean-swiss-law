@@ -116,6 +116,7 @@ theorem x_188_120_ok : invalid D.TI_it.x_188_120 = [] := by decide +kernel
 theorem x_188_200_ok : invalid D.TI_it.x_188_200 = [] := by decide +kernel
 theorem x_191_100_ok : invalid D.TI_it.x_191_100 = [] := by decide +kernel
 theorem x_191_110_ok : invalid D.TI_it.x_191_110 = [] := by decide +kernel
+theorem x_191_115_ok : invalid D.TI_it.x_191_115 = [] := by decide +kernel
 theorem x_191_150_ok : invalid D.TI_it.x_191_150 = [] := by decide +kernel
 theorem x_191_160_ok : invalid D.TI_it.x_191_160 = [] := by decide +kernel
 theorem x_192_100_ok : invalid D.TI_it.x_192_100 = [] := by decide +kernel
@@ -143,6 +144,7 @@ theorem x_216_120_ok : invalid D.TI_it.x_216_120 = [] := by decide +kernel
 theorem x_216_200_ok : invalid D.TI_it.x_216_200 = [] := by decide +kernel
 theorem x_216_300_ok : invalid D.TI_it.x_216_300 = [] := by decide +kernel
 theorem x_216_310_ok : invalid D.TI_it.x_216_310 = [] := by decide +kernel
+theorem x_216_330_ok : invalid D.TI_it.x_216_330 = [] := by decide +kernel
 theorem x_222_100_ok : invalid D.TI_it.x_222_100 = [] := by decide +kernel
 theorem x_222_110_ok : invalid D.TI_it.x_222_110 = [] := by decide +kernel
 theorem x_224_100_ok : invalid D.TI_it.x_224_100 = [] := by decide +kernel
@@ -313,6 +315,9 @@ theorem x_643_110_ok : invalid D.TI_it.x_643_110 = [] := by decide +kernel
 theorem x_651_150_ok : invalid D.TI_it.x_651_150 = [] := by decide +kernel
 theorem x_653_100_ok : invalid D.TI_it.x_653_100 = [] := by decide +kernel
 theorem x_671_100_ok : invalid D.TI_it.x_671_100 = [] := by decide +kernel
+theorem x_672_110_ok : invalid D.TI_it.x_672_110 = [] := by decide +kernel
+theorem x_672_120_ok : invalid D.TI_it.x_672_120 = [] := by decide +kernel
+theorem x_672_130_ok : invalid D.TI_it.x_672_130 = [] := by decide +kernel
 theorem x_672_140_ok : invalid D.TI_it.x_672_140 = [] := by decide +kernel
 theorem x_701_100_ok : invalid D.TI_it.x_701_100 = [] := by decide +kernel
 theorem x_701_110_ok : invalid D.TI_it.x_701_110 = [] := by decide +kernel
@@ -414,6 +419,8 @@ theorem x_811_350_ok : invalid D.TI_it.x_811_350 = [] := by decide +kernel
 theorem x_811_400_ok : invalid D.TI_it.x_811_400 = [] := by decide +kernel
 theorem x_811_410_ok : invalid D.TI_it.x_811_410 = [] := by decide +kernel
 theorem x_811_550_ok : invalid D.TI_it.x_811_550 = [] := by decide +kernel
+theorem x_811_715_ok : invalid D.TI_it.x_811_715 = [] := by decide +kernel
+theorem x_811_716_ok : invalid D.TI_it.x_811_716 = [] := by decide +kernel
 theorem x_811_850_ok : invalid D.TI_it.x_811_850 = [] := by decide +kernel
 theorem x_812_100_ok : invalid D.TI_it.x_812_100 = [] := by decide +kernel
 theorem x_812_110_ok : invalid D.TI_it.x_812_110 = [] := by decide +kernel
@@ -507,6 +514,7 @@ theorem x_856_100_ok : invalid D.TI_it.x_856_100 = [] := by decide +kernel
 theorem x_856_110_ok : invalid D.TI_it.x_856_110 = [] := by decide +kernel
 theorem x_856_130_ok : invalid D.TI_it.x_856_130 = [] := by decide +kernel
 theorem x_856_310_ok : invalid D.TI_it.x_856_310 = [] := by decide +kernel
+theorem x_856_455_ok : invalid D.TI_it.x_856_455 = [] := by decide +kernel
 theorem x_857_100_ok : invalid D.TI_it.x_857_100 = [] := by decide +kernel
 theorem x_857_110_ok : invalid D.TI_it.x_857_110 = [] := by decide +kernel
 theorem x_857_120_ok : invalid D.TI_it.x_857_120 = [] := by decide +kernel

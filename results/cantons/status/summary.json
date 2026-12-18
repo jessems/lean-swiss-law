@@ -227,16 +227,16 @@
  "not_readable": {},
  "page_cantons": {
   "GE": {
-   "acts": 831,
-   "compared": 831,
+   "acts": 840,
+   "compared": 840,
    "disagree_rendering_repealed_official_in_force": 8,
-   "official_in_force": 831
+   "official_in_force": 840
   },
   "VD": {
-   "acts": 1988,
-   "compared": 951,
+   "acts": 1989,
+   "compared": 952,
    "disagree_rendering_repealed_official_in_force": 79,
-   "official_in_force": 1988
+   "official_in_force": 1989
   }
  }
 }

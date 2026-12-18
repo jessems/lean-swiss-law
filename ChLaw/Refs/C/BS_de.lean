@@ -97,6 +97,8 @@ theorem x_152_100_keys : fkeysOk D.BS_de.x_152_100 = true := by decide +kernel
 theorem x_152_100_ok : refReport Index.ix D.BS_de.x_152_100 = ([], 3) := by decide +kernel
 theorem x_152_110_keys : fkeysOk D.BS_de.x_152_110 = true := by decide +kernel
 theorem x_152_110_ok : refReport Index.ix D.BS_de.x_152_110 = ([], 0) := by decide +kernel
+theorem x_152_150_keys : fkeysOk D.BS_de.x_152_150 = true := by decide +kernel
+theorem x_152_150_ok : refReport Index.ix D.BS_de.x_152_150 = ([], 0) := by decide +kernel
 theorem x_152_250_keys : fkeysOk D.BS_de.x_152_250 = true := by decide +kernel
 theorem x_152_250_ok : refReport Index.ix D.BS_de.x_152_250 = ([], 0) := by decide +kernel
 theorem x_152_330_keys : fkeysOk D.BS_de.x_152_330 = true := by decide +kernel

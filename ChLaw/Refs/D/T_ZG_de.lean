@@ -14,8 +14,6 @@ open ChLaw ChLaw.Refs
 
 /-- ZG 131.2-A1 -/
 noncomputable def x_131_2_2d_A1 : List FRef := []
-/-- ZG 131.2-A2 -/
-noncomputable def x_131_2_2d_A2 : List FRef := []
 /-- ZG 131.2-A3 -/
 noncomputable def x_131_2_2d_A3 : List FRef := []
 /-- ZG 131.2-A4 -/
@@ -38,30 +36,20 @@ noncomputable def x_215_711_2d_A2 : List FRef := [⟨"Art. 61", "de", "eli/cc/20
   ⟨"Art. 61", "de", "eli/cc/2019/787", 458485619668339019198787923757915727776714025596922632506756280118265740954093055639607, "", 0, noAct⟩,
   ⟨"Art. 61", "de", "eli/cc/1966/1637_1694_1679", 1505022839630979900713791208503811850033528047402144992621427389290672948507264269136975666588374277662846740207055459567187766155450202733456518015287353, "", 0, noAct⟩,
   ⟨"Art. 61", "de", "eli/cc/1991/249_249_249", 1088319810556514339026054071478704768111182800035715937259811826356947172224955734781785048353857071146257869236110226023135049116024889, "", 0, noAct⟩]
-/-- ZG 332.31-A1 -/
-noncomputable def x_332_31_2d_A1 : List FRef := []
 /-- ZG 332.33-A1 -/
 noncomputable def x_332_33_2d_A1 : List FRef := []
 /-- ZG 411.1-A1 -/
 noncomputable def x_411_1_2d_A1 : List FRef := []
-/-- ZG 411.2-A2 -/
-noncomputable def x_411_2_2d_A2 : List FRef := []
 /-- ZG 411.5-A1 -/
 noncomputable def x_411_5_2d_A1 : List FRef := []
-/-- ZG 413.41-A2 -/
-noncomputable def x_413_41_2d_A2 : List FRef := []
 /-- ZG 414.362-A1 -/
 noncomputable def x_414_362_2d_A1 : List FRef := []
-/-- ZG 421.3-A3 -/
-noncomputable def x_421_3_2d_A3 : List FRef := []
-/-- ZG 423.311-A1 -/
-noncomputable def x_423_311_2d_A1 : List FRef := []
-/-- ZG 423.311-A2 -/
-noncomputable def x_423_311_2d_A2 : List FRef := []
 /-- ZG 423.311-A3 -/
 noncomputable def x_423_311_2d_A3 : List FRef := []
 /-- ZG 423.311-A4 -/
 noncomputable def x_423_311_2d_A4 : List FRef := []
+/-- ZG 442.1 -/
+noncomputable def x_442_1 : List FRef := []
 /-- ZG 511.1-A1 -/
 noncomputable def x_511_1_2d_A1 : List FRef := []
 /-- ZG 511.2-A1 -/
@@ -86,18 +74,8 @@ noncomputable def x_531_14_2d_A2 : List FRef := []
 noncomputable def x_531_14_2d_A3 : List FRef := []
 /-- ZG 531.14-A4 -/
 noncomputable def x_531_14_2d_A4 : List FRef := []
-/-- ZG 633.1-A1 -/
-noncomputable def x_633_1_2d_A1 : List FRef := []
-/-- ZG 633.5 -/
-noncomputable def x_633_5 : List FRef := []
-/-- ZG 661.1-A1 -/
-noncomputable def x_661_1_2d_A1 : List FRef := []
-/-- ZG 711.31 -/
-noncomputable def x_711_31 : List FRef := []
 /-- ZG 711.32 -/
 noncomputable def x_711_32 : List FRef := []
-/-- ZG 721.7-A1 -/
-noncomputable def x_721_7_2d_A1 : List FRef := []
 /-- ZG 753.5-A1 -/
 noncomputable def x_753_5_2d_A1 : List FRef := []
 /-- ZG 753.6-A1 -/
@@ -106,8 +84,6 @@ noncomputable def x_753_6_2d_A1 : List FRef := []
 noncomputable def x_753_6_2d_A2 : List FRef := []
 /-- ZG 811.15-A1 -/
 noncomputable def x_811_15_2d_A1 : List FRef := []
-/-- ZG 933.11-A1 -/
-noncomputable def x_933_11_2d_A1 : List FRef := []
 /-- ZG 933.14-A1 -/
 noncomputable def x_933_14_2d_A1 : List FRef := []
 /-- ZG 933.15-A1 -/

@@ -9,58 +9,14 @@ set_option maxHeartbeats 0
 namespace ChLaw.Refs.D.T_AG_de
 open ChLaw ChLaw.Refs
 
-/-- AG 181.141 -/
-noncomputable def x_181_141 : List FRef := []
 /-- AG 495.223 -/
 noncomputable def x_495_223 : List FRef := []
-/-- AG 495.233 -/
-noncomputable def x_495_233 : List FRef := []
-/-- AG 495.235 -/
-noncomputable def x_495_235 : List FRef := []
-/-- AG 495.237 -/
-noncomputable def x_495_237 : List FRef := []
-/-- AG 495.239 -/
-noncomputable def x_495_239 : List FRef := []
-/-- AG 495.241 -/
-noncomputable def x_495_241 : List FRef := []
-/-- AG 495.243 -/
-noncomputable def x_495_243 : List FRef := []
-/-- AG 530.037 -/
-noncomputable def x_530_037 : List FRef := []
-/-- AG 633.010 -/
-noncomputable def x_633_010 : List FRef := []
-/-- AG 633.020 -/
-noncomputable def x_633_020 : List FRef := []
-/-- AG 633.030 -/
-noncomputable def x_633_030 : List FRef := []
 /-- AG 633.050 -/
 noncomputable def x_633_050 : List FRef := []
-/-- AG 633.070 -/
-noncomputable def x_633_070 : List FRef := []
-/-- AG 633.090 -/
-noncomputable def x_633_090 : List FRef := []
-/-- AG 633.110 -/
-noncomputable def x_633_110 : List FRef := []
-/-- AG 633.120 -/
-noncomputable def x_633_120 : List FRef := []
-/-- AG 633.150 -/
-noncomputable def x_633_150 : List FRef := []
-/-- AG 633.160 -/
-noncomputable def x_633_160 : List FRef := []
 /-- AG 633.180 -/
 noncomputable def x_633_180 : List FRef := []
 /-- AG 633.190 -/
 noncomputable def x_633_190 : List FRef := []
-/-- AG 633.220 -/
-noncomputable def x_633_220 : List FRef := []
-/-- AG 633.230 -/
-noncomputable def x_633_230 : List FRef := []
-/-- AG 633.250 -/
-noncomputable def x_633_250 : List FRef := []
-/-- AG 633.260 -/
-noncomputable def x_633_260 : List FRef := []
-/-- AG 633.270 -/
-noncomputable def x_633_270 : List FRef := []
 /-- AG 958.011 -/
 noncomputable def x_958_011 : List FRef := []
 /-- AG 995.010 -/

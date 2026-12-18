@@ -1,21 +1,21 @@
 {
- "act_versions": 19319,
+ "act_versions": 19894,
  "canrefs": {
   "age_days": {
-   "1_5y": 574,
-   "5_10y": 997,
-   "ge_10y": 2164,
-   "lt_1y": 258,
+   "1_5y": 573,
+   "5_10y": 1000,
+   "ge_10y": 2220,
+   "lt_1y": 309,
    "median": 3995,
-   "n": 3993,
-   "p10": 892,
-   "p25": 2291,
+   "n": 4102,
+   "p10": 708,
+   "p25": 2169,
    "p75": 5732,
    "p90": 6552
   },
   "cantons": {
    "AG": {
-    "acts": 433,
+    "acts": 457,
     "classes": {
      "in_preamble": 3,
      "in_repeal_amend_or_transition_clause": 21,
@@ -23,26 +23,26 @@
      "note_recent_lt_1y": 12,
      "note_target_not_found": 11,
      "note_target_repealed": 67,
-     "ok": 1279,
+     "ok": 1302,
      "target_repealed": 5,
-     "unresolved": 241
+     "unresolved": 255
     },
-    "references": 1640,
-    "resolved": 1399
+    "references": 1677,
+    "resolved": 1422
    },
    "AI": {
-    "acts": 389,
+    "acts": 418,
     "classes": {
      "in_preamble": 2,
-     "in_repeal_amend_or_transition_clause": 2,
-     "ok": 222,
-     "unresolved": 188
+     "in_repeal_amend_or_transition_clause": 4,
+     "ok": 247,
+     "unresolved": 207
     },
-    "references": 414,
-    "resolved": 226
+    "references": 460,
+    "resolved": 253
    },
    "AR": {
-    "acts": 329,
+    "acts": 330,
     "classes": {
      "in_preamble": 3,
      "in_repeal_amend_or_transition_clause": 12,
@@ -57,7 +57,7 @@
     "resolved": 1283
    },
    "BE": {
-    "acts": 1358,
+    "acts": 1361,
     "classes": {
      "citing_not_in_force": 2,
      "in_preamble": 1,
@@ -66,32 +66,32 @@
      "note_recent_lt_1y": 8,
      "note_target_not_found": 32,
      "note_target_repealed": 113,
-     "ok": 9845,
+     "ok": 9864,
      "recent_lt_1y": 1,
      "target_repealed": 24,
-     "unresolved": 3521
+     "unresolved": 3529
     },
-    "references": 14074,
-    "resolved": 10553
+    "references": 14101,
+    "resolved": 10572
    },
    "BL": {
-    "acts": 859,
+    "acts": 864,
     "classes": {
      "citing_not_in_force": 5,
      "in_preamble": 2,
      "in_repeal_amend_or_transition_clause": 18,
      "note_in_repeal_amend_or_transition_clause": 3,
-     "note_target_not_found": 197,
+     "note_target_not_found": 198,
      "note_target_repealed": 38,
-     "ok": 3914,
+     "ok": 3957,
      "target_repealed": 8,
-     "unresolved": 1205
+     "unresolved": 1209
     },
-    "references": 5390,
-    "resolved": 4185
+    "references": 5438,
+    "resolved": 4229
    },
    "BS": {
-    "acts": 1066,
+    "acts": 1067,
     "classes": {
      "in_preamble": 4,
      "in_repeal_amend_or_transition_clause": 49,
@@ -99,104 +99,105 @@
      "note_recent_lt_1y": 3,
      "note_target_not_found": 10,
      "note_target_repealed": 61,
-     "ok": 2193,
+     "ok": 2194,
      "target_not_found": 5,
      "target_repealed": 6,
      "unresolved": 1028
     },
-    "references": 3360,
-    "resolved": 2332
+    "references": 3361,
+    "resolved": 2333
    },
    "FR": {
-    "acts": 1553,
+    "acts": 1570,
     "classes": {
-     "in_preamble": 40,
-     "in_repeal_amend_or_transition_clause": 997,
+     "in_preamble": 42,
+     "in_repeal_amend_or_transition_clause": 1002,
      "note_recent_lt_1y": 9,
      "note_target_not_found": 3,
-     "ok": 9079,
+     "ok": 9205,
      "recent_lt_1y": 4,
      "target_not_found": 12,
      "target_repealed": 39,
-     "unresolved": 3055
+     "unresolved": 3076
     },
-    "references": 13238,
-    "resolved": 10183
+    "references": 13392,
+    "resolved": 10316
    },
    "GE": {
-    "acts": 831,
+    "acts": 840,
     "classes": {
      "in_preamble": 5,
      "in_repeal_amend_or_transition_clause": 165,
      "note_target_repealed": 11,
-     "ok": 5495,
+     "ok": 5530,
      "target_repealed": 18,
-     "unresolved": 910
+     "unresolved": 913
     },
-    "references": 6604,
-    "resolved": 5694
+    "references": 6642,
+    "resolved": 5729
    },
    "GL": {
-    "acts": 470,
+    "acts": 487,
     "classes": {
      "in_repeal_amend_or_transition_clause": 16,
      "note_in_repeal_amend_or_transition_clause": 1,
      "note_target_not_found": 8,
      "note_target_repealed": 14,
-     "ok": 1101,
+     "ok": 1140,
      "target_repealed": 3,
-     "unresolved": 234
+     "unresolved": 242
     },
-    "references": 1377,
-    "resolved": 1143
+    "references": 1424,
+    "resolved": 1182
    },
    "GR": {
-    "acts": 722,
+    "acts": 825,
     "classes": {
      "in_preamble": 1,
-     "in_repeal_amend_or_transition_clause": 112,
+     "in_repeal_amend_or_transition_clause": 117,
      "note_target_not_found": 48,
-     "note_target_repealed": 45,
-     "ok": 2267,
+     "note_target_repealed": 59,
+     "ok": 2388,
+     "recent_lt_1y": 2,
      "target_repealed": 4,
-     "unresolved": 314
+     "unresolved": 381
     },
-    "references": 2791,
-    "resolved": 2477
+    "references": 3000,
+    "resolved": 2619
    },
    "JU": {
-    "acts": 829,
+    "acts": 834,
     "classes": {
      "in_repeal_amend_or_transition_clause": 179,
      "note_in_repeal_amend_or_transition_clause": 1,
      "note_recent_lt_1y": 2,
-     "note_target_not_found": 37,
+     "note_target_not_found": 38,
      "note_target_repealed": 127,
-     "ok": 3226,
+     "ok": 3261,
      "recent_lt_1y": 1,
      "target_not_found": 2,
      "target_repealed": 80,
-     "unresolved": 921
+     "unresolved": 928
     },
-    "references": 4576,
-    "resolved": 3655
+    "references": 4619,
+    "resolved": 3691
    },
    "LU": {
-    "acts": 621,
+    "acts": 630,
     "classes": {
      "in_repeal_amend_or_transition_clause": 22,
      "note_recent_lt_1y": 1,
      "note_target_not_found": 141,
-     "note_target_repealed": 49,
-     "ok": 3124,
+     "note_target_repealed": 50,
+     "ok": 3178,
      "target_repealed": 6,
-     "unresolved": 1046
+     "unresolved": 1057
     },
-    "references": 4389,
-    "resolved": 3343
+    "references": 4455,
+    "resolved": 3398
    },
    "NE": {
-    "acts": 795,
+    "acts": 820,
     "classes": {
      "in_preamble": 13,
      "in_repeal_amend_or_transition_clause": 104,
@@ -204,143 +205,144 @@
      "note_recent_lt_1y": 1,
      "note_target_not_found": 29,
      "note_target_repealed": 98,
-     "ok": 3473,
-     "target_repealed": 19,
-     "unresolved": 737
+     "ok": 3517,
+     "target_repealed": 18,
+     "unresolved": 746
     },
-    "references": 4475,
-    "resolved": 3738
+    "references": 4527,
+    "resolved": 3781
    },
    "NW": {
-    "acts": 377,
+    "acts": 400,
     "classes": {
      "in_repeal_amend_or_transition_clause": 7,
      "note_in_repeal_amend_or_transition_clause": 3,
      "note_recent_lt_1y": 9,
-     "note_target_not_found": 111,
+     "note_target_not_found": 116,
      "note_target_repealed": 3,
-     "ok": 1894,
-     "unresolved": 390
+     "ok": 1950,
+     "unresolved": 408
     },
-    "references": 2417,
-    "resolved": 2027
+    "references": 2496,
+    "resolved": 2088
    },
    "OW": {
-    "acts": 458,
+    "acts": 506,
     "classes": {
-     "in_preamble": 12,
+     "in_preamble": 13,
      "in_repeal_amend_or_transition_clause": 33,
-     "note_recent_lt_1y": 22,
+     "note_recent_lt_1y": 42,
      "note_target_not_found": 19,
      "note_target_repealed": 17,
-     "ok": 1566,
+     "ok": 1657,
+     "recent_lt_1y": 18,
      "target_repealed": 5,
-     "unresolved": 558
+     "unresolved": 588
     },
-    "references": 2232,
-    "resolved": 1674
+    "references": 2392,
+    "resolved": 1804
    },
    "SG": {
-    "acts": 723,
+    "acts": 727,
     "classes": {
      "in_preamble": 3,
      "in_repeal_amend_or_transition_clause": 16,
      "note_in_repeal_amend_or_transition_clause": 35,
      "note_target_not_found": 261,
      "note_target_repealed": 135,
-     "ok": 3767,
+     "ok": 3784,
      "target_repealed": 20,
-     "unresolved": 1028
+     "unresolved": 1032
     },
-    "references": 5265,
-    "resolved": 4237
+    "references": 5286,
+    "resolved": 4254
    },
    "SH": {
-    "acts": 429,
+    "acts": 432,
     "classes": {
      "in_repeal_amend_or_transition_clause": 5,
      "note_in_repeal_amend_or_transition_clause": 1,
      "note_target_not_found": 22,
-     "ok": 684,
+     "ok": 691,
      "target_not_found": 1,
      "unresolved": 465
     },
-    "references": 1178,
-    "resolved": 713
+    "references": 1185,
+    "resolved": 720
    },
    "SO": {
-    "acts": 475,
+    "acts": 535,
     "classes": {
      "citing_not_in_force": 43,
      "in_preamble": 14,
      "in_repeal_amend_or_transition_clause": 104,
      "note_in_repeal_amend_or_transition_clause": 1,
      "note_recent_lt_1y": 3,
-     "note_target_not_found": 61,
-     "note_target_repealed": 206,
-     "ok": 1835,
+     "note_target_not_found": 63,
+     "note_target_repealed": 207,
+     "ok": 1866,
      "recent_lt_1y": 1,
      "target_repealed": 11,
-     "unresolved": 542
+     "unresolved": 572
     },
-    "references": 2821,
-    "resolved": 2279
+    "references": 2885,
+    "resolved": 2313
    },
    "SZ": {
-    "acts": 361,
+    "acts": 423,
     "classes": {
      "in_repeal_amend_or_transition_clause": 37,
      "note_target_not_found": 8,
-     "note_target_repealed": 68,
-     "ok": 1577,
-     "target_repealed": 3,
-     "unresolved": 426
+     "note_target_repealed": 84,
+     "ok": 1612,
+     "target_repealed": 4,
+     "unresolved": 445
     },
-    "references": 2119,
-    "resolved": 1693
+    "references": 2190,
+    "resolved": 1745
    },
    "TG": {
-    "acts": 456,
+    "acts": 460,
     "classes": {
      "in_repeal_amend_or_transition_clause": 1,
      "note_in_repeal_amend_or_transition_clause": 2,
      "note_target_not_found": 1,
      "note_target_repealed": 9,
-     "ok": 795,
+     "ok": 803,
      "unresolved": 130
     },
-    "references": 938,
-    "resolved": 808
+    "references": 946,
+    "resolved": 816
    },
    "TI": {
-    "acts": 614,
+    "acts": 622,
     "classes": {
      "in_preamble": 4,
      "in_repeal_amend_or_transition_clause": 48,
      "note_target_not_in_force": 1,
-     "ok": 1327,
+     "ok": 1331,
      "recent_lt_1y": 2,
      "target_not_in_force": 1,
-     "unresolved": 530
+     "unresolved": 532
     },
-    "references": 1913,
-    "resolved": 1383
+    "references": 1919,
+    "resolved": 1387
    },
    "UR": {
-    "acts": 373,
+    "acts": 378,
     "classes": {
      "in_preamble": 4,
      "in_repeal_amend_or_transition_clause": 3,
      "note_target_not_found": 2,
-     "ok": 2085,
+     "ok": 2097,
      "target_not_found": 16,
      "unresolved": 258
     },
-    "references": 2368,
-    "resolved": 2110
+    "references": 2380,
+    "resolved": 2122
    },
    "VD": {
-    "acts": 1988,
+    "acts": 1989,
     "classes": {
      "in_preamble": 10,
      "in_repeal_amend_or_transition_clause": 426,
@@ -353,47 +355,47 @@
     "resolved": 13252
    },
    "VS": {
-    "acts": 1344,
+    "acts": 1357,
     "classes": {
      "in_preamble": 8,
      "in_repeal_amend_or_transition_clause": 8,
-     "ok": 3045,
+     "ok": 3074,
      "target_repealed": 5,
-     "unresolved": 1894
+     "unresolved": 1893
     },
-    "references": 4960,
-    "resolved": 3066
+    "references": 4988,
+    "resolved": 3095
    },
    "ZG": {
-    "acts": 635,
+    "acts": 649,
     "classes": {
      "in_preamble": 2,
      "in_repeal_amend_or_transition_clause": 14,
      "note_target_not_found": 43,
      "note_target_repealed": 34,
-     "ok": 2202,
+     "ok": 2223,
      "target_repealed": 5,
-     "unresolved": 469
+     "unresolved": 470
     },
-    "references": 2769,
-    "resolved": 2300
+    "references": 2791,
+    "resolved": 2321
    },
    "ZH": {
-    "acts": 831,
+    "acts": 913,
     "classes": {
-     "in_repeal_amend_or_transition_clause": 59,
+     "in_repeal_amend_or_transition_clause": 52,
      "note_in_repeal_amend_or_transition_clause": 1,
-     "note_recent_lt_1y": 68,
+     "note_recent_lt_1y": 76,
      "note_target_not_found": 4,
-     "note_target_repealed": 42,
-     "ok": 3476,
-     "recent_lt_1y": 23,
-     "target_not_found": 1,
-     "target_repealed": 13,
-     "unresolved": 805
+     "note_target_repealed": 48,
+     "ok": 3569,
+     "recent_lt_1y": 28,
+     "target_not_found": 11,
+     "target_repealed": 23,
+     "unresolved": 836
     },
-    "references": 4492,
-    "resolved": 3687
+    "references": 4648,
+    "resolved": 3812
    }
   },
   "classes": [
@@ -404,7 +406,7 @@
     "judged": 30,
     "lang": "de",
     "legit": 16,
-    "population": 120,
+    "population": 131,
     "precision": 40.0,
     "published_as": "unverified candidates",
     "real": 12,
@@ -420,7 +422,7 @@
     "judged": 29,
     "lang": "fr",
     "legit": 5,
-    "population": 313,
+    "population": 312,
     "precision": 69.0,
     "published_as": "unverified candidates",
     "real": 20,
@@ -452,7 +454,7 @@
     "judged": 25,
     "lang": "de",
     "legit": 6,
-    "population": 29,
+    "population": 39,
     "precision": 76.0,
     "published_as": "unverified candidates",
     "real": 19,
@@ -500,7 +502,7 @@
     "judged": 4,
     "lang": "de",
     "legit": 1,
-    "population": 27,
+    "population": 51,
     "precision": 50.0,
     "published_as": "unverified candidates",
     "real": 2,
@@ -532,7 +534,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 2,
+    "population": 3,
     "precision": null,
     "published_as": "unverified candidates",
     "real": 0,
@@ -564,7 +566,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 1659,
+    "population": 1664,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -596,7 +598,7 @@
     "judged": 0,
     "lang": "de",
     "legit": 0,
-    "population": 66,
+    "population": 67,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -612,7 +614,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 60,
+    "population": 62,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -660,7 +662,7 @@
     "judged": 0,
     "lang": "de",
     "legit": 0,
-    "population": 14116,
+    "population": 14366,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -676,7 +678,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 9827,
+    "population": 9865,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -692,7 +694,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 660,
+    "population": 677,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -708,7 +710,7 @@
     "judged": 0,
     "lang": "de",
     "legit": 0,
-    "population": 45485,
+    "population": 46154,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -724,7 +726,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 35198,
+    "population": 35451,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -740,7 +742,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 2458,
+    "population": 2505,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -753,31 +755,31 @@
   "not_checkable": {},
   "notes": {
    "note_in_repeal_amend_or_transition_clause": 84,
-   "note_recent_lt_1y": 138,
-   "note_target_not_found": 1144,
+   "note_recent_lt_1y": 166,
+   "note_target_not_found": 1153,
    "note_target_not_in_force": 1,
-   "note_target_repealed": 1192
+   "note_target_repealed": 1230
   },
   "snapshot": "2026-12-10",
   "total": {
-   "acts": 19319,
+   "acts": 19894,
    "class_citing_not_in_force": 50,
-   "class_in_preamble": 131,
-   "class_in_repeal_amend_or_transition_clause": 2954,
+   "class_in_preamble": 134,
+   "class_in_repeal_amend_or_transition_clause": 2959,
    "class_note_in_repeal_amend_or_transition_clause": 84,
-   "class_note_recent_lt_1y": 138,
-   "class_note_target_not_found": 1144,
+   "class_note_recent_lt_1y": 166,
+   "class_note_target_not_found": 1153,
    "class_note_target_not_in_force": 1,
-   "class_note_target_repealed": 1192,
-   "class_ok": 83141,
-   "class_recent_lt_1y": 32,
-   "class_target_not_found": 136,
+   "class_note_target_repealed": 1230,
+   "class_ok": 84110,
+   "class_recent_lt_1y": 57,
+   "class_target_not_found": 146,
    "class_target_not_in_force": 1,
-   "class_target_repealed": 436,
-   "class_unresolved": 24603,
-   "how_abbreviation": 10778,
-   "how_number": 57603,
-   "how_title": 45662
+   "class_target_repealed": 446,
+   "class_unresolved": 24908,
+   "how_abbreviation": 10941,
+   "how_number": 58280,
+   "how_title": 46224
   }
  },
  "cantons_checked": [
@@ -816,49 +818,49 @@
  "dates": {
   "cantons": {
    "AG": {
-    "acts": 433,
+    "acts": 457,
     "confirmed": 0,
-    "dates": 3905,
+    "dates": 4050,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "AI": {
-    "acts": 389,
+    "acts": 418,
     "confirmed": 0,
-    "dates": 1221,
+    "dates": 1391,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "AR": {
-    "acts": 329,
+    "acts": 330,
     "confirmed": 0,
-    "dates": 1780,
+    "dates": 1782,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "BE": {
-    "acts": 1358,
+    "acts": 1361,
     "confirmed": 0,
-    "dates": 14467,
+    "dates": 14491,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "BL": {
-    "acts": 859,
+    "acts": 864,
     "confirmed": 0,
-    "dates": 5429,
+    "dates": 5449,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "BS": {
-    "acts": 1066,
+    "acts": 1067,
     "confirmed": 1,
-    "dates": 8933,
+    "dates": 8937,
     "impossible": 1,
     "impossible_in_force": 1,
     "items": [
@@ -875,25 +877,25 @@
     ]
    },
    "FR": {
-    "acts": 1553,
+    "acts": 1570,
     "confirmed": 0,
-    "dates": 11861,
+    "dates": 12063,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "GE": {
-    "acts": 831,
+    "acts": 840,
     "confirmed": 0,
-    "dates": 12059,
+    "dates": 12109,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "GL": {
-    "acts": 470,
+    "acts": 487,
     "confirmed": 1,
-    "dates": 1627,
+    "dates": 1827,
     "impossible": 1,
     "impossible_in_force": 1,
     "items": [
@@ -910,137 +912,137 @@
     ]
    },
    "GR": {
-    "acts": 722,
+    "acts": 825,
     "confirmed": 0,
-    "dates": 3152,
+    "dates": 4060,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "JU": {
-    "acts": 829,
+    "acts": 834,
     "confirmed": 0,
-    "dates": 8819,
+    "dates": 8870,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "LU": {
-    "acts": 621,
+    "acts": 630,
     "confirmed": 0,
-    "dates": 5661,
+    "dates": 5819,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "NE": {
-    "acts": 795,
+    "acts": 820,
     "confirmed": 0,
-    "dates": 21328,
+    "dates": 21478,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "NW": {
-    "acts": 377,
+    "acts": 400,
     "confirmed": 0,
-    "dates": 2033,
+    "dates": 2142,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "OW": {
-    "acts": 458,
+    "acts": 506,
     "confirmed": 0,
-    "dates": 6089,
+    "dates": 6439,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "SG": {
-    "acts": 723,
+    "acts": 727,
     "confirmed": 0,
-    "dates": 7421,
+    "dates": 7486,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "SH": {
-    "acts": 429,
+    "acts": 432,
     "confirmed": 0,
-    "dates": 2151,
+    "dates": 2154,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "SO": {
-    "acts": 475,
+    "acts": 535,
     "confirmed": 0,
-    "dates": 5198,
+    "dates": 5519,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "SZ": {
-    "acts": 361,
+    "acts": 423,
     "confirmed": 0,
-    "dates": 10584,
+    "dates": 10871,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "TG": {
-    "acts": 456,
+    "acts": 460,
     "confirmed": 0,
-    "dates": 1229,
+    "dates": 1238,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "TI": {
-    "acts": 614,
+    "acts": 622,
     "confirmed": 0,
-    "dates": 5937,
+    "dates": 5993,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "UR": {
-    "acts": 373,
+    "acts": 378,
     "confirmed": 0,
-    "dates": 1595,
+    "dates": 1619,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "VD": {
-    "acts": 1988,
+    "acts": 1989,
     "confirmed": 0,
-    "dates": 14699,
+    "dates": 14705,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "VS": {
-    "acts": 1344,
+    "acts": 1357,
     "confirmed": 0,
-    "dates": 8241,
+    "dates": 8303,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "ZG": {
-    "acts": 635,
+    "acts": 649,
     "confirmed": 0,
-    "dates": 4188,
+    "dates": 4241,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
    },
    "ZH": {
-    "acts": 831,
+    "acts": 913,
     "confirmed": 0,
-    "dates": 12148,
+    "dates": 12628,
     "impossible": 0,
     "impossible_in_force": 0,
     "items": []
@@ -1083,17 +1085,16 @@
   "portal_same": 2,
   "precision": 100.0,
   "published_as": "findings (each checked on the official portal)",
-  "theorems_cantonal": 19319,
+  "theorems_cantonal": 19894,
   "total": {
-   "acts": 19319,
+   "acts": 19894,
    "acts_status_abrogated": 45,
-   "acts_status_in_force": 18479,
-   "acts_status_unknown": 795,
-   "dates": 181755,
-   "entries": 158265,
-   "entries_body": 56971,
-   "entries_note": 28564,
-   "entries_title": 72730,
+   "acts_status_in_force": 19849,
+   "dates": 185664,
+   "entries": 161772,
+   "entries_body": 58674,
+   "entries_note": 29314,
+   "entries_title": 73784,
    "invalid_body": 2
   },
   "wilson_high": 100.0,
@@ -1102,19 +1103,19 @@
  "fedrefs": {
   "age_days": {
    "1_5y": 365,
-   "5_10y": 392,
-   "ge_10y": 1144,
+   "5_10y": 402,
+   "ge_10y": 1167,
    "lt_1y": 110,
    "median": 4361,
-   "n": 2011,
+   "n": 2044,
    "p10": 953,
    "p25": 2169,
-   "p75": 7283,
+   "p75": 7648,
    "p90": 10205
   },
   "cantons": {
    "AG": {
-    "acts": 433,
+    "acts": 457,
     "classes": {
      "act_outside_corpus": 7,
      "act_repealed": 13,
@@ -1126,30 +1127,30 @@
      "note_act_repealed": 9,
      "note_act_status_unknown": 7,
      "note_recent_lt_1y": 1,
-     "ok": 2026,
+     "ok": 2036,
      "recent_lt_1y": 6,
-     "unresolved": 267
+     "unresolved": 268
     },
-    "references": 2392,
-    "resolved": 2125
+    "references": 2403,
+    "resolved": 2135
    },
    "AI": {
-    "acts": 389,
+    "acts": 418,
     "classes": {
      "act_outside_corpus": 2,
-     "act_repealed": 15,
+     "act_repealed": 16,
      "article_absent": 3,
      "article_repealed": 12,
      "in_preamble": 6,
      "in_repeal_amend_or_transition_clause": 2,
-     "ok": 741,
-     "unresolved": 284
+     "ok": 763,
+     "unresolved": 288
     },
-    "references": 1065,
-    "resolved": 781
+    "references": 1092,
+    "resolved": 804
    },
    "AR": {
-    "acts": 329,
+    "acts": 330,
     "classes": {
      "act_outside_corpus": 2,
      "act_repealed": 14,
@@ -1161,13 +1162,13 @@
      "note_act_repealed": 36,
      "note_act_status_unknown": 4,
      "ok": 1449,
-     "unresolved": 335
+     "unresolved": 337
     },
-    "references": 1907,
+    "references": 1909,
     "resolved": 1572
    },
    "BE": {
-    "acts": 1358,
+    "acts": 1361,
     "classes": {
      "act_outside_corpus": 40,
      "act_repealed": 31,
@@ -1180,15 +1181,15 @@
      "note_act_repealed": 31,
      "note_act_status_unknown": 4,
      "note_recent_lt_1y": 6,
-     "ok": 5147,
+     "ok": 5181,
      "recent_lt_1y": 11,
-     "unresolved": 2313
+     "unresolved": 2314
     },
-    "references": 7717,
-    "resolved": 5404
+    "references": 7752,
+    "resolved": 5438
    },
    "BL": {
-    "acts": 859,
+    "acts": 864,
     "classes": {
      "act_outside_corpus": 3,
      "act_repealed": 36,
@@ -1198,17 +1199,17 @@
      "in_repeal_amend_or_transition_clause": 5,
      "note_act_outside_corpus": 28,
      "note_act_repealed": 14,
-     "note_act_status_unknown": 8,
+     "note_act_status_unknown": 10,
      "note_in_repeal_amend_or_transition_clause": 1,
-     "ok": 2130,
+     "ok": 2146,
      "recent_lt_1y": 3,
-     "unresolved": 386
+     "unresolved": 389
     },
-    "references": 2662,
-    "resolved": 2276
+    "references": 2683,
+    "resolved": 2294
    },
    "BS": {
-    "acts": 1066,
+    "acts": 1067,
     "classes": {
      "act_outside_corpus": 7,
      "act_repealed": 21,
@@ -1227,26 +1228,26 @@
     "resolved": 2028
    },
    "FR": {
-    "acts": 1553,
+    "acts": 1570,
     "classes": {
      "act_no_longer_in_sr": 1,
      "act_outside_corpus": 22,
-     "act_repealed": 63,
+     "act_repealed": 68,
      "article_absent": 16,
      "article_repealed": 23,
-     "in_preamble": 104,
+     "in_preamble": 105,
      "in_repeal_amend_or_transition_clause": 45,
      "note_act_outside_corpus": 16,
      "note_act_status_unknown": 4,
-     "ok": 3091,
+     "ok": 3121,
      "recent_lt_1y": 4,
-     "unresolved": 2732
+     "unresolved": 2796
     },
-    "references": 6121,
-    "resolved": 3389
+    "references": 6221,
+    "resolved": 3425
    },
    "GE": {
-    "acts": 831,
+    "acts": 840,
     "classes": {
      "act_outside_corpus": 5,
      "act_repealed": 18,
@@ -1254,16 +1255,16 @@
      "article_repealed": 7,
      "in_preamble": 12,
      "in_repeal_amend_or_transition_clause": 5,
-     "ok": 2110,
-     "unresolved": 1120
+     "ok": 2120,
+     "unresolved": 1121
     },
-    "references": 3287,
-    "resolved": 2167
+    "references": 3298,
+    "resolved": 2177
    },
    "GL": {
-    "acts": 470,
+    "acts": 487,
     "classes": {
-     "act_outside_corpus": 2,
+     "act_outside_corpus": 4,
      "act_repealed": 11,
      "article_absent": 2,
      "article_repealed": 19,
@@ -1272,37 +1273,37 @@
      "note_act_outside_corpus": 6,
      "note_act_repealed": 1,
      "note_act_status_unknown": 2,
-     "ok": 1325,
+     "ok": 1410,
      "recent_lt_1y": 1,
-     "unresolved": 451
+     "unresolved": 463
     },
-    "references": 1825,
-    "resolved": 1374
+    "references": 1924,
+    "resolved": 1461
    },
    "GR": {
-    "acts": 722,
+    "acts": 825,
     "classes": {
-     "act_outside_corpus": 1,
-     "act_repealed": 4,
+     "act_outside_corpus": 20,
+     "act_repealed": 9,
      "article_absent": 12,
      "article_repealed": 4,
      "in_preamble": 8,
-     "in_repeal_amend_or_transition_clause": 2,
-     "note_act_outside_corpus": 16,
-     "note_act_repealed": 48,
+     "in_repeal_amend_or_transition_clause": 21,
+     "note_act_outside_corpus": 25,
+     "note_act_repealed": 49,
      "note_act_status_unknown": 6,
-     "ok": 1940,
+     "ok": 2213,
      "recent_lt_1y": 2,
-     "unresolved": 877
+     "unresolved": 921
     },
-    "references": 2920,
-    "resolved": 2043
+    "references": 3290,
+    "resolved": 2369
    },
    "JU": {
-    "acts": 829,
+    "acts": 834,
     "classes": {
      "act_outside_corpus": 2,
-     "act_repealed": 97,
+     "act_repealed": 98,
      "article_absent": 21,
      "article_repealed": 33,
      "in_repeal_amend_or_transition_clause": 32,
@@ -1310,44 +1311,54 @@
      "note_act_repealed": 32,
      "note_act_status_unknown": 2,
      "note_in_repeal_amend_or_transition_clause": 1,
-     "ok": 2097,
+     "ok": 2100,
      "recent_lt_1y": 3,
-     "unresolved": 1194
+     "unresolved": 1205
     },
-    "references": 3525,
-    "resolved": 2331
+    "references": 3540,
+    "resolved": 2335
    },
    "LU": {
-    "acts": 621,
+    "acts": 630,
     "classes": {
      "act_outside_corpus": 3,
-     "act_repealed": 19,
+     "act_repealed": 17,
      "article_absent": 10,
      "article_repealed": 15,
      "in_preamble": 5,
-     "in_repeal_amend_or_transition_clause": 4,
-     "note_act_outside_corpus": 14,
+     "in_repeal_amend_or_transition_clause": 2,
+     "note_act_outside_corpus": 16,
      "note_act_repealed": 14,
-     "note_act_status_unknown": 8,
-     "ok": 2322,
+     "note_act_status_unknown": 11,
+     "ok": 2373,
      "recent_lt_1y": 2,
      "unresolved": 370
     },
-    "references": 2786,
-    "resolved": 2416
+    "references": 2838,
+    "resolved": 2468
    },
    "NE": {
-    "acts": 795,
+    "acts": 820,
     "classes": {
-     "citing_status_unknown": 127,
-     "ok": 2176,
-     "unresolved": 667
+     "act_outside_corpus": 2,
+     "act_repealed": 23,
+     "article_absent": 7,
+     "article_repealed": 6,
+     "in_preamble": 13,
+     "in_repeal_amend_or_transition_clause": 34,
+     "note_act_no_longer_in_sr": 1,
+     "note_act_outside_corpus": 16,
+     "note_act_repealed": 16,
+     "note_act_status_unknown": 8,
+     "note_recent_lt_1y": 1,
+     "ok": 2185,
+     "unresolved": 699
     },
-    "references": 2970,
-    "resolved": 2303
+    "references": 3011,
+    "resolved": 2312
    },
    "NW": {
-    "acts": 377,
+    "acts": 400,
     "classes": {
      "act_outside_corpus": 9,
      "act_repealed": 12,
@@ -1358,37 +1369,37 @@
      "note_act_outside_corpus": 13,
      "note_act_repealed": 24,
      "note_act_status_unknown": 1,
-     "ok": 2755,
+     "ok": 2809,
      "recent_lt_1y": 3,
-     "unresolved": 436
+     "unresolved": 448
     },
-    "references": 3312,
-    "resolved": 2876
+    "references": 3378,
+    "resolved": 2930
    },
    "OW": {
-    "acts": 458,
+    "acts": 506,
     "classes": {
-     "act_outside_corpus": 8,
-     "act_repealed": 34,
+     "act_outside_corpus": 9,
+     "act_repealed": 35,
      "article_absent": 6,
      "article_repealed": 22,
      "in_preamble": 14,
      "in_repeal_amend_or_transition_clause": 4,
-     "note_act_outside_corpus": 15,
+     "note_act_outside_corpus": 16,
      "note_act_repealed": 12,
      "note_act_status_unknown": 3,
-     "ok": 2267,
+     "ok": 2299,
      "recent_lt_1y": 3,
-     "unresolved": 444
+     "unresolved": 460
     },
-    "references": 2832,
-    "resolved": 2388
+    "references": 2883,
+    "resolved": 2423
    },
    "SG": {
-    "acts": 723,
+    "acts": 727,
     "classes": {
      "act_outside_corpus": 1,
-     "act_repealed": 13,
+     "act_repealed": 14,
      "article_repealed": 14,
      "in_preamble": 10,
      "in_repeal_amend_or_transition_clause": 2,
@@ -1398,14 +1409,14 @@
      "note_act_status_unknown": 8,
      "note_in_repeal_amend_or_transition_clause": 16,
      "note_recent_lt_1y": 2,
-     "ok": 2835,
+     "ok": 2843,
      "unresolved": 1025
     },
-    "references": 3990,
-    "resolved": 2965
+    "references": 3999,
+    "resolved": 2974
    },
    "SH": {
-    "acts": 429,
+    "acts": 432,
     "classes": {
      "act_outside_corpus": 20,
      "act_repealed": 40,
@@ -1416,18 +1427,18 @@
      "note_act_outside_corpus": 12,
      "note_act_repealed": 9,
      "note_act_status_unknown": 2,
-     "ok": 1550,
+     "ok": 1551,
      "recent_lt_1y": 2,
      "unresolved": 482
     },
-    "references": 2170,
-    "resolved": 1688
+    "references": 2171,
+    "resolved": 1689
    },
    "SO": {
-    "acts": 475,
+    "acts": 535,
     "classes": {
      "act_outside_corpus": 4,
-     "act_repealed": 10,
+     "act_repealed": 17,
      "article_absent": 12,
      "article_repealed": 31,
      "citing_not_in_force": 8,
@@ -1438,33 +1449,33 @@
      "note_act_status_unknown": 6,
      "note_in_repeal_amend_or_transition_clause": 1,
      "note_recent_lt_1y": 1,
-     "ok": 2751,
+     "ok": 2791,
      "recent_lt_1y": 7,
-     "unresolved": 323
+     "unresolved": 324
     },
-    "references": 3205,
-    "resolved": 2882
+    "references": 3253,
+    "resolved": 2929
    },
    "SZ": {
-    "acts": 361,
+    "acts": 423,
     "classes": {
      "act_outside_corpus": 20,
-     "act_repealed": 26,
+     "act_repealed": 32,
      "article_absent": 7,
-     "article_repealed": 28,
+     "article_repealed": 29,
      "in_repeal_amend_or_transition_clause": 6,
      "note_act_outside_corpus": 4,
      "note_act_repealed": 9,
      "note_act_status_unknown": 2,
-     "ok": 2559,
+     "ok": 2607,
      "recent_lt_1y": 2,
-     "unresolved": 241
+     "unresolved": 244
     },
-    "references": 2904,
-    "resolved": 2663
+    "references": 2962,
+    "resolved": 2718
    },
    "TG": {
-    "acts": 456,
+    "acts": 460,
     "classes": {
      "act_outside_corpus": 2,
      "act_repealed": 10,
@@ -1482,7 +1493,7 @@
     "resolved": 1462
    },
    "TI": {
-    "acts": 614,
+    "acts": 622,
     "classes": {
      "act_outside_corpus": 3,
      "act_repealed": 8,
@@ -1491,17 +1502,17 @@
      "in_preamble": 1,
      "in_repeal_amend_or_transition_clause": 3,
      "note_act_repealed": 2,
-     "ok": 1719,
+     "ok": 1720,
      "recent_lt_1y": 1,
      "unresolved": 280
     },
-    "references": 2041,
-    "resolved": 1761
+    "references": 2042,
+    "resolved": 1762
    },
    "UR": {
-    "acts": 373,
+    "acts": 378,
     "classes": {
-     "act_outside_corpus": 20,
+     "act_outside_corpus": 22,
      "act_repealed": 30,
      "act_status_unknown": 5,
      "article_absent": 11,
@@ -1509,14 +1520,14 @@
      "in_preamble": 28,
      "in_repeal_amend_or_transition_clause": 5,
      "note_act_repealed": 2,
-     "ok": 1624,
-     "unresolved": 251
+     "ok": 1658,
+     "unresolved": 254
     },
-    "references": 1989,
-    "resolved": 1738
+    "references": 2028,
+    "resolved": 1774
    },
    "VD": {
-    "acts": 1988,
+    "acts": 1989,
     "classes": {
      "act_outside_corpus": 31,
      "act_repealed": 137,
@@ -1526,30 +1537,30 @@
      "in_repeal_amend_or_transition_clause": 74,
      "ok": 7118,
      "recent_lt_1y": 18,
-     "unresolved": 1312
+     "unresolved": 1313
     },
-    "references": 8780,
+    "references": 8781,
     "resolved": 7468
    },
    "VS": {
-    "acts": 1344,
+    "acts": 1357,
     "classes": {
      "act_outside_corpus": 8,
-     "act_repealed": 23,
+     "act_repealed": 25,
      "article_absent": 21,
      "article_repealed": 33,
      "in_preamble": 28,
      "in_repeal_amend_or_transition_clause": 17,
      "note_act_outside_corpus": 2,
-     "ok": 3906,
+     "ok": 3993,
      "recent_lt_1y": 6,
-     "unresolved": 1087
+     "unresolved": 1097
     },
-    "references": 5131,
-    "resolved": 4044
+    "references": 5230,
+    "resolved": 4133
    },
    "ZG": {
-    "acts": 635,
+    "acts": 649,
     "classes": {
      "act_outside_corpus": 3,
      "act_repealed": 16,
@@ -1561,29 +1572,29 @@
      "note_act_repealed": 17,
      "note_act_status_unknown": 10,
      "note_recent_lt_1y": 1,
-     "ok": 2101,
-     "unresolved": 224
+     "ok": 2120,
+     "unresolved": 229
     },
-    "references": 2424,
-    "resolved": 2200
+    "references": 2448,
+    "resolved": 2219
    },
    "ZH": {
-    "acts": 831,
+    "acts": 913,
     "classes": {
      "act_outside_corpus": 22,
      "act_repealed": 24,
      "article_absent": 2,
      "article_repealed": 18,
      "note_act_outside_corpus": 23,
-     "note_act_repealed": 17,
+     "note_act_repealed": 18,
      "note_act_status_unknown": 1,
      "note_recent_lt_1y": 1,
-     "ok": 2326,
+     "ok": 2361,
      "recent_lt_1y": 3,
-     "unresolved": 468
+     "unresolved": 476
     },
-    "references": 2905,
-    "resolved": 2437
+    "references": 2949,
+    "resolved": 2473
    }
   },
   "classes": [
@@ -1594,7 +1605,7 @@
     "judged": 25,
     "lang": "de",
     "legit": 2,
-    "population": 413,
+    "population": 433,
     "precision": 84.0,
     "published_as": "unverified candidates",
     "real": 21,
@@ -1610,7 +1621,7 @@
     "judged": 25,
     "lang": "fr",
     "legit": 3,
-    "population": 301,
+    "population": 330,
     "precision": 84.0,
     "published_as": "unverified candidates",
     "real": 21,
@@ -1626,7 +1637,7 @@
     "judged": 11,
     "lang": "it",
     "legit": 0,
-    "population": 11,
+    "population": 12,
     "precision": 100.0,
     "published_as": "findings",
     "real": 11,
@@ -1674,7 +1685,7 @@
     "judged": 30,
     "lang": "de",
     "legit": 1,
-    "population": 380,
+    "population": 381,
     "precision": 86.7,
     "published_as": "unverified candidates",
     "real": 26,
@@ -1690,7 +1701,7 @@
     "judged": 30,
     "lang": "fr",
     "legit": 0,
-    "population": 80,
+    "population": 86,
     "precision": 96.7,
     "published_as": "findings",
     "real": 29,
@@ -1738,7 +1749,7 @@
     "judged": 29,
     "lang": "fr",
     "legit": 1,
-    "population": 85,
+    "population": 92,
     "precision": 86.2,
     "published_as": "unverified candidates",
     "real": 25,
@@ -1770,7 +1781,7 @@
     "judged": 30,
     "lang": "de",
     "legit": 0,
-    "population": 191,
+    "population": 213,
     "precision": 100.0,
     "published_as": "findings",
     "real": 30,
@@ -1786,7 +1797,7 @@
     "judged": 30,
     "lang": "fr",
     "legit": 0,
-    "population": 53,
+    "population": 55,
     "precision": 90.0,
     "published_as": "findings",
     "real": 27,
@@ -1802,7 +1813,7 @@
     "judged": 3,
     "lang": "it",
     "legit": 0,
-    "population": 3,
+    "population": 5,
     "precision": 100.0,
     "published_as": "unverified candidates",
     "real": 3,
@@ -1866,7 +1877,7 @@
     "judged": 0,
     "lang": "de",
     "legit": 0,
-    "population": 105,
+    "population": 103,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -1882,7 +1893,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 173,
+    "population": 207,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -1898,7 +1909,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 4,
+    "population": 23,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -1914,7 +1925,7 @@
     "judged": 0,
     "lang": "de",
     "legit": 0,
-    "population": 259,
+    "population": 260,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -1930,7 +1941,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 144,
+    "population": 157,
     "precision": null,
     "published_as": "kept apart",
     "real": 0,
@@ -1974,27 +1985,11 @@
    {
     "artefact": 0,
     "cannot": 0,
-    "class": "citing_status_unknown",
-    "judged": 0,
-    "lang": "fr",
-    "legit": 0,
-    "population": 127,
-    "precision": null,
-    "published_as": "kept apart",
-    "real": 0,
-    "sampled": false,
-    "split": 0,
-    "wilson_high": null,
-    "wilson_low": null
-   },
-   {
-    "artefact": 0,
-    "cannot": 0,
     "class": "unresolved",
     "judged": 0,
     "lang": "de",
     "legit": 0,
-    "population": 9491,
+    "population": 9582,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -2010,7 +2005,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 7822,
+    "population": 7939,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -2026,7 +2021,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 816,
+    "population": 842,
     "precision": null,
     "published_as": "unresolved",
     "real": 0,
@@ -2042,7 +2037,7 @@
     "judged": 0,
     "lang": "de",
     "legit": 0,
-    "population": 41851,
+    "population": 42491,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -2058,7 +2053,7 @@
     "judged": 0,
     "lang": "fr",
     "legit": 0,
-    "population": 18879,
+    "population": 19013,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -2074,7 +2069,7 @@
     "judged": 0,
     "lang": "it",
     "legit": 0,
-    "population": 2663,
+    "population": 2791,
     "precision": null,
     "published_as": "ok",
     "real": 0,
@@ -2086,48 +2081,47 @@
   ],
   "not_checkable": {},
   "notes": {
-   "note_act_no_longer_in_sr": 6,
-   "note_act_outside_corpus": 321,
-   "note_act_repealed": 330,
-   "note_act_status_unknown": 81,
+   "note_act_no_longer_in_sr": 7,
+   "note_act_outside_corpus": 349,
+   "note_act_repealed": 348,
+   "note_act_status_unknown": 94,
    "note_in_repeal_amend_or_transition_clause": 19,
-   "note_recent_lt_1y": 12
+   "note_recent_lt_1y": 13
   },
   "snapshot": "2026-12-10",
   "total": {
-   "acts": 19319,
+   "acts": 19894,
    "class_act_no_longer_in_sr": 1,
-   "class_act_outside_corpus": 247,
-   "class_act_repealed": 725,
+   "class_act_outside_corpus": 273,
+   "class_act_repealed": 775,
    "class_act_status_unknown": 5,
-   "class_article_absent": 255,
-   "class_article_repealed": 479,
+   "class_article_absent": 262,
+   "class_article_repealed": 486,
    "class_citing_not_in_force": 11,
-   "class_citing_status_unknown": 127,
-   "class_in_preamble": 405,
-   "class_in_repeal_amend_or_transition_clause": 282,
-   "class_note_act_no_longer_in_sr": 6,
-   "class_note_act_outside_corpus": 321,
-   "class_note_act_repealed": 330,
-   "class_note_act_status_unknown": 81,
+   "class_in_preamble": 419,
+   "class_in_repeal_amend_or_transition_clause": 333,
+   "class_note_act_no_longer_in_sr": 7,
+   "class_note_act_outside_corpus": 349,
+   "class_note_act_repealed": 348,
+   "class_note_act_status_unknown": 94,
    "class_note_in_repeal_amend_or_transition_clause": 19,
-   "class_note_recent_lt_1y": 12,
-   "class_ok": 63393,
+   "class_note_recent_lt_1y": 13,
+   "class_ok": 64295,
    "class_recent_lt_1y": 82,
-   "class_unresolved": 18129,
-   "refs_act": 30941,
-   "refs_article": 53969
+   "class_unresolved": 18363,
+   "refs_act": 31333,
+   "refs_article": 54802
   }
  },
  "lean": {
-  "canrefs": 38664,
-  "dates": 24671,
-  "fedrefs": 38638
+  "canrefs": 39814,
+  "dates": 25246,
+  "fedrefs": 39788
  },
  "status": {
   "AG": {
-   "checked_acts": 433,
-   "checked_in_force": 433,
+   "checked_acts": 457,
+   "checked_in_force": 457,
    "checked_not_in_force": 0,
    "compared": 761,
    "not_on_portal": 220,
@@ -2139,8 +2133,8 @@
    "table_acts": 981
   },
   "AI": {
-   "checked_acts": 389,
-   "checked_in_force": 389,
+   "checked_acts": 418,
+   "checked_in_force": 418,
    "checked_not_in_force": 0,
    "compared": 470,
    "not_on_portal": 14,
@@ -2152,8 +2146,8 @@
    "table_acts": 508
   },
   "AR": {
-   "checked_acts": 329,
-   "checked_in_force": 329,
+   "checked_acts": 330,
+   "checked_in_force": 330,
    "checked_not_in_force": 0,
    "compared": 417,
    "not_on_portal": 24,
@@ -2165,8 +2159,8 @@
    "table_acts": 450
   },
   "BE": {
-   "checked_acts": 720,
-   "checked_in_force": 709,
+   "checked_acts": 723,
+   "checked_in_force": 712,
    "checked_not_in_force": 11,
    "compared": 835,
    "not_on_portal": 253,
@@ -2178,8 +2172,8 @@
    "table_acts": 1089
   },
   "BL": {
-   "checked_acts": 859,
-   "checked_in_force": 855,
+   "checked_acts": 864,
+   "checked_in_force": 860,
    "checked_not_in_force": 4,
    "compared": 982,
    "not_on_portal": 166,
@@ -2191,8 +2185,8 @@
    "table_acts": 1150
   },
   "BS": {
-   "checked_acts": 1066,
-   "checked_in_force": 1065,
+   "checked_acts": 1067,
+   "checked_in_force": 1066,
    "checked_not_in_force": 1,
    "compared": 1407,
    "not_on_portal": 115,
@@ -2204,8 +2198,8 @@
    "table_acts": 1539
   },
   "FR": {
-   "checked_acts": 779,
-   "checked_in_force": 779,
+   "checked_acts": 793,
+   "checked_in_force": 793,
    "checked_not_in_force": 0,
    "compared": 1138,
    "not_on_portal": 460,
@@ -2217,21 +2211,21 @@
    "table_acts": 1602
   },
   "GE": {
-   "checked_acts": 831,
-   "checked_in_force": 831,
+   "checked_acts": 840,
+   "checked_in_force": 840,
    "checked_not_in_force": 0,
-   "compared": 831,
+   "compared": 840,
    "not_on_portal": 0,
    "official_abrogated": 0,
-   "official_in_force": 831,
+   "official_in_force": 840,
    "rendering_in_force_official_repealed": 0,
    "rendering_repealed_official_in_force": 8,
    "source": "page",
-   "table_acts": 831
+   "table_acts": 840
   },
   "GL": {
-   "checked_acts": 470,
-   "checked_in_force": 469,
+   "checked_acts": 487,
+   "checked_in_force": 486,
    "checked_not_in_force": 1,
    "compared": 632,
    "not_on_portal": 100,
@@ -2243,8 +2237,8 @@
    "table_acts": 732
   },
   "GR": {
-   "checked_acts": 361,
-   "checked_in_force": 361,
+   "checked_acts": 417,
+   "checked_in_force": 417,
    "checked_not_in_force": 0,
    "compared": 591,
    "not_on_portal": 78,
@@ -2256,8 +2250,8 @@
    "table_acts": 669
   },
   "JU": {
-   "checked_acts": 829,
-   "checked_in_force": 829,
+   "checked_acts": 834,
+   "checked_in_force": 834,
    "checked_not_in_force": 0,
    "compared": 836,
    "not_on_portal": 0,
@@ -2269,8 +2263,8 @@
    "table_acts": 855
   },
   "LU": {
-   "checked_acts": 621,
-   "checked_in_force": 621,
+   "checked_acts": 630,
+   "checked_in_force": 630,
    "checked_not_in_force": 0,
    "compared": 807,
    "not_on_portal": 212,
@@ -2282,8 +2276,8 @@
    "table_acts": 1019
   },
   "NE": {
-   "checked_acts": 795,
-   "checked_in_force": 795,
+   "checked_acts": 820,
+   "checked_in_force": 820,
    "checked_not_in_force": 0,
    "compared": 1605,
    "not_on_portal": 0,
@@ -2295,8 +2289,8 @@
    "table_acts": 1656
   },
   "NW": {
-   "checked_acts": 377,
-   "checked_in_force": 377,
+   "checked_acts": 400,
+   "checked_in_force": 400,
    "checked_not_in_force": 0,
    "compared": 413,
    "not_on_portal": 293,
@@ -2308,8 +2302,8 @@
    "table_acts": 730
   },
   "OW": {
-   "checked_acts": 458,
-   "checked_in_force": 458,
+   "checked_acts": 506,
+   "checked_in_force": 506,
    "checked_not_in_force": 0,
    "compared": 597,
    "not_on_portal": 273,
@@ -2321,8 +2315,8 @@
    "table_acts": 873
   },
   "SG": {
-   "checked_acts": 723,
-   "checked_in_force": 723,
+   "checked_acts": 727,
+   "checked_in_force": 727,
    "checked_not_in_force": 0,
    "compared": 1077,
    "not_on_portal": 328,
@@ -2334,8 +2328,8 @@
    "table_acts": 1406
   },
   "SH": {
-   "checked_acts": 429,
-   "checked_in_force": 429,
+   "checked_acts": 432,
+   "checked_in_force": 432,
    "checked_not_in_force": 0,
    "compared": 436,
    "not_on_portal": 185,
@@ -2347,8 +2341,8 @@
    "table_acts": 621
   },
   "SO": {
-   "checked_acts": 475,
-   "checked_in_force": 447,
+   "checked_acts": 535,
+   "checked_in_force": 507,
    "checked_not_in_force": 28,
    "compared": 1069,
    "not_on_portal": 29,
@@ -2360,8 +2354,8 @@
    "table_acts": 1520
   },
   "SZ": {
-   "checked_acts": 361,
-   "checked_in_force": 361,
+   "checked_acts": 423,
+   "checked_in_force": 423,
    "checked_not_in_force": 0,
    "compared": 582,
    "not_on_portal": 0,
@@ -2373,8 +2367,8 @@
    "table_acts": 582
   },
   "TG": {
-   "checked_acts": 456,
-   "checked_in_force": 456,
+   "checked_acts": 460,
+   "checked_in_force": 460,
    "checked_not_in_force": 0,
    "compared": 520,
    "not_on_portal": 89,
@@ -2386,8 +2380,8 @@
    "table_acts": 609
   },
   "TI": {
-   "checked_acts": 614,
-   "checked_in_force": 614,
+   "checked_acts": 622,
+   "checked_in_force": 622,
    "checked_not_in_force": 0,
    "compared": 851,
    "not_on_portal": 0,
@@ -2399,8 +2393,8 @@
    "table_acts": 882
   },
   "UR": {
-   "checked_acts": 373,
-   "checked_in_force": 373,
+   "checked_acts": 378,
+   "checked_in_force": 378,
    "checked_not_in_force": 0,
    "compared": 377,
    "not_on_portal": 105,
@@ -2412,21 +2406,21 @@
    "table_acts": 484
   },
   "VD": {
-   "checked_acts": 1988,
-   "checked_in_force": 1988,
+   "checked_acts": 1989,
+   "checked_in_force": 1989,
    "checked_not_in_force": 0,
-   "compared": 951,
+   "compared": 952,
    "not_on_portal": 0,
    "official_abrogated": 0,
-   "official_in_force": 1988,
+   "official_in_force": 1989,
    "rendering_in_force_official_repealed": 0,
    "rendering_repealed_official_in_force": 79,
    "source": "page",
-   "table_acts": 1988
+   "table_acts": 1989
   },
   "VS": {
-   "checked_acts": 680,
-   "checked_in_force": 680,
+   "checked_acts": 693,
+   "checked_in_force": 693,
    "checked_not_in_force": 0,
    "compared": 744,
    "not_on_portal": 156,
@@ -2438,8 +2432,8 @@
    "table_acts": 916
   },
   "ZG": {
-   "checked_acts": 635,
-   "checked_in_force": 635,
+   "checked_acts": 649,
+   "checked_in_force": 649,
    "checked_not_in_force": 0,
    "compared": 832,
    "not_on_portal": 83,
@@ -2451,8 +2445,8 @@
    "table_acts": 915
   },
   "ZH": {
-   "checked_acts": 831,
-   "checked_in_force": 831,
+   "checked_acts": 913,
+   "checked_in_force": 913,
    "checked_not_in_force": 0,
    "compared": 922,
    "not_on_portal": 0,

@@ -9,51 +9,7 @@ set_option maxHeartbeats 0
 namespace ChLaw.Refs.C.T_NW_de
 open ChLaw ChLaw.Refs
 
-theorem x_313_1_keys : fkeysOk D.T_NW_de.x_313_1 = true := by decide +kernel
-theorem x_313_1_ok : refReport Index.ix D.T_NW_de.x_313_1 = ([], 5) := by decide +kernel
-theorem x_313_11_keys : fkeysOk D.T_NW_de.x_313_11 = true := by decide +kernel
-theorem x_313_11_ok : refReport Index.ix D.T_NW_de.x_313_11 = ([], 12) := by decide +kernel
-theorem x_313_113_keys : fkeysOk D.T_NW_de.x_313_113 = true := by decide +kernel
-theorem x_313_113_ok : refReport Index.ix D.T_NW_de.x_313_113 = ([], 0) := by decide +kernel
-theorem x_313_12_keys : fkeysOk D.T_NW_de.x_313_12 = true := by decide +kernel
-theorem x_313_12_ok : refReport Index.ix D.T_NW_de.x_313_12 = ([], 0) := by decide +kernel
-theorem x_313_13_keys : fkeysOk D.T_NW_de.x_313_13 = true := by decide +kernel
-theorem x_313_13_ok : refReport Index.ix D.T_NW_de.x_313_13 = ([], 0) := by decide +kernel
-theorem x_313_22_keys : fkeysOk D.T_NW_de.x_313_22 = true := by decide +kernel
-theorem x_313_22_ok : refReport Index.ix D.T_NW_de.x_313_22 = ([], 0) := by decide +kernel
-theorem x_313_23_keys : fkeysOk D.T_NW_de.x_313_23 = true := by decide +kernel
-theorem x_313_23_ok : refReport Index.ix D.T_NW_de.x_313_23 = ([], 4) := by decide +kernel
-theorem x_313_24_keys : fkeysOk D.T_NW_de.x_313_24 = true := by decide +kernel
-theorem x_313_24_ok : refReport Index.ix D.T_NW_de.x_313_24 = ([], 6) := by decide +kernel
-theorem x_313_53_keys : fkeysOk D.T_NW_de.x_313_53 = true := by decide +kernel
-theorem x_313_53_ok : refReport Index.ix D.T_NW_de.x_313_53 = ([], 2) := by decide +kernel
-theorem x_313_71_keys : fkeysOk D.T_NW_de.x_313_71 = true := by decide +kernel
-theorem x_313_71_ok : refReport Index.ix D.T_NW_de.x_313_71 = ([], 0) := by decide +kernel
 theorem x_611_19_keys : fkeysOk D.T_NW_de.x_611_19 = true := by decide +kernel
 theorem x_611_19_ok : refReport Index.ix D.T_NW_de.x_611_19 = ([], 0) := by decide +kernel
-theorem x_642_1_keys : fkeysOk D.T_NW_de.x_642_1 = true := by decide +kernel
-theorem x_642_1_ok : refReport Index.ix D.T_NW_de.x_642_1 = ([], 5) := by decide +kernel
-theorem x_642_12_keys : fkeysOk D.T_NW_de.x_642_12 = true := by decide +kernel
-theorem x_642_12_ok : refReport Index.ix D.T_NW_de.x_642_12 = ([], 9) := by decide +kernel
-theorem x_642_121_keys : fkeysOk D.T_NW_de.x_642_121 = true := by decide +kernel
-theorem x_642_121_ok : refReport Index.ix D.T_NW_de.x_642_121 = ([], 7) := by decide +kernel
-theorem x_642_31_keys : fkeysOk D.T_NW_de.x_642_31 = true := by decide +kernel
-theorem x_642_31_ok : refReport Index.ix D.T_NW_de.x_642_31 = ([], 0) := by decide +kernel
-theorem x_642_32_keys : fkeysOk D.T_NW_de.x_642_32 = true := by decide +kernel
-theorem x_642_32_ok : refReport Index.ix D.T_NW_de.x_642_32 = ([], 0) := by decide +kernel
-theorem x_642_33_keys : fkeysOk D.T_NW_de.x_642_33 = true := by decide +kernel
-theorem x_642_33_ok : refReport Index.ix D.T_NW_de.x_642_33 = ([], 0) := by decide +kernel
-theorem x_642_34_keys : fkeysOk D.T_NW_de.x_642_34 = true := by decide +kernel
-theorem x_642_34_ok : refReport Index.ix D.T_NW_de.x_642_34 = ([], 0) := by decide +kernel
-theorem x_642_35_keys : fkeysOk D.T_NW_de.x_642_35 = true := by decide +kernel
-theorem x_642_35_ok : refReport Index.ix D.T_NW_de.x_642_35 = ([], 0) := by decide +kernel
-theorem x_642_41_keys : fkeysOk D.T_NW_de.x_642_41 = true := by decide +kernel
-theorem x_642_41_ok : refReport Index.ix D.T_NW_de.x_642_41 = ([], 0) := by decide +kernel
-theorem x_642_42_keys : fkeysOk D.T_NW_de.x_642_42 = true := by decide +kernel
-theorem x_642_42_ok : refReport Index.ix D.T_NW_de.x_642_42 = ([], 0) := by decide +kernel
-theorem x_642_43_keys : fkeysOk D.T_NW_de.x_642_43 = true := by decide +kernel
-theorem x_642_43_ok : refReport Index.ix D.T_NW_de.x_642_43 = ([], 0) := by decide +kernel
-theorem x_742_114_keys : fkeysOk D.T_NW_de.x_742_114 = true := by decide +kernel
-theorem x_742_114_ok : refReport Index.ix D.T_NW_de.x_742_114 = ([], 2) := by decide +kernel
 
 end ChLaw.Refs.C.T_NW_de

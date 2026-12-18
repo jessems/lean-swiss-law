@@ -1,4 +1,8 @@
 canton,lang,number,source,url,bytes,sha256,status
+AG,de,428.511,lexwork,https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511,1865677,36a4cd9e17c2f22056790f28e7661679db7b96d59525567d38039acac54e020f,ok
+AG,de,713.150,lexwork,https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.150,40402,40c90a27b3c9030025e363b698f2b1c14b5ae2980718872a889f646fb116f2c6,ok
+AI,de,412.013,lexwork,https://ai.clex.ch/api/de/texts_of_law/412.013,36042,32ff63ea81c86db094d149cc3bb67cc3e939db3c99fe03d3a165138fcdfeb25b,ok
+AI,de,414.911,lexwork,https://ai.clex.ch/api/de/texts_of_law/414.911,26324,34abdfcb9f0e8aeda55e103cd6f6b101bffeaf412f475e31c69a35aedb50e765,ok
 AI,de,600.000,lexwork,https://ai.clex.ch/api/de/texts_of_law/600.000,38633,c022db3a2af047e3380f5018e35c62a211cf05353ea8ac38fbc1935fbefc21f2,ok
 AI,de,600.010,lexwork,https://ai.clex.ch/api/de/texts_of_law/600.010,103285,89c275f22922473d1da6b16d954d271feda3d78fc3bc61f2c7c4786631bdd56c,ok
 AI,de,700.000,lexwork,https://ai.clex.ch/api/de/texts_of_law/700.000,940798,62efc9bbf9107857843ba92098ffe4b980d028251590549bb5563607f8780322,ok
@@ -19,6 +23,7 @@ AI,de,900.011,lexwork,https://ai.clex.ch/api/de/texts_of_law/900.011,51366,4b95f
 AI,de,900.012,lexwork,https://ai.clex.ch/api/de/texts_of_law/900.012,101366,4b975c7604a5d26ba118d6abe38d6300d8be75a54cf9abe0a81c88901e27b745,ok
 AI,de,900.020,lexwork,https://ai.clex.ch/api/de/texts_of_law/900.020,75228,9474b2643083c5ff001f9d276c07caa2b36652d7a782119e3c3d83bd87d33cc5,ok
 AI,de,900.300,lexwork,https://ai.clex.ch/api/de/texts_of_law/900.300,51896,e0f8cfcaa070b214d65b037a5004271b29255a61651d2d56e8275fd9b8a1243a,ok
+AI,de,910.212,lexwork,https://ai.clex.ch/api/de/texts_of_law/910.212,78918,8895c6f734fa5da5828327385cfe447cf6e078efb404d9556483894648310e1f,ok
 AI,de,916.610,lexwork,https://ai.clex.ch/api/de/texts_of_law/916.610,117522,464d4380f6d66fc402b93e74328a32352dc760cf332bd06ccb738d66cf2f0fa2,ok
 AI,de,916.611,lexwork,https://ai.clex.ch/api/de/texts_of_law/916.611,42638,1a788b0694cf3728b0f07e90f60560968753a32b9f9726fe733b4f96f775b0ba,ok
 AR,de,212.03,lexwork-pdf,https://ar.clex.ch/api/de/versions/1603/pdf_file,283877,110384f12e99c7676147fbba233b6d90fefd9885c6bd4bdac5175a429817241d,ok
@@ -27,11 +32,52 @@ AR,de,413.2,lexwork-pdf,https://ar.clex.ch/api/de/versions/910/pdf_file,44858,75
 AR,de,626.2,lexwork-pdf,https://ar.clex.ch/api/de/versions/62/pdf_file,34805,fdedf906bdbb788e13f7ffba4891d2426014b04f8fb1171973fa0060e4adc7a5,ok
 AR,de,751.212,lexwork-pdf,https://ar.clex.ch/api/de/versions/65/pdf_file,48650,5f78e741da1c1f75cc638a21008e90a6a2eb3b120befd32fc1f963021769b6c2,ok
 AR,de,751.213,lexwork-pdf,https://ar.clex.ch/api/de/versions/66/pdf_file,24726,451686cfa0f41a44c8ae80dae77f00efbfab0b9f24c97d48c084d6d050373415,ok
-BE,de,702.1,lexwork,https://www.belex.sites.be.ch/app/de/texts_of_law/702.1,,,error: <urlopen error timed out>
+BE,de,341.12,lexfind-pdf,https://www.lexfind.ch/tol/33784/de,141757,906b02d53d7b3f78bbe6ad759b24c279d40edf712b2fda8f02e2b3a67706cdb0,ok
+BE,de,521.12,lexfind-pdf,https://www.lexfind.ch/tol/23748/de,474032,89b68b370478ff3b16c13eb477d58964e000e4eed43c5c0a70c8ab0e0b43103d,ok
+BE,de,702.1,lexfind-pdf,https://www.lexfind.ch/tol/35508/de,147899,897fcb6f41225a94a18f635c5e66c87440975fb8e0bb6e7f812621d99b4632e9,ok
+BL,de,109.11,lexwork,https://bl.clex.ch/api/de/texts_of_law/109.11,40543,6c2a35d488583e837c43b2c993fb9af12d710312ca54e1861b064472a621c3c9,ok
+BL,de,156.95,lexwork,https://bl.clex.ch/api/de/texts_of_law/156.95,100419,93a61b189013a306fa7f68548d83f16b52fbcb730fc8706a5de307a8ce0e2350,ok
+BL,de,261.51,lexwork,https://bl.clex.ch/api/de/texts_of_law/261.51,111792,553be8f96aacc5001651a423fc49ff5d7c657d5f178699854669ec562096baa2,ok
+BL,de,915.11,lexwork,https://bl.clex.ch/api/de/texts_of_law/915.11,251247,8641edd6901a83d2a8de6211d066c3eaa91d14b7ba24f0cea6614cfe57fe9cd8,ok
+BL,de,973.111,lexwork,https://bl.clex.ch/api/de/texts_of_law/973.111,79289,808020e7d4b36721572ff77e525d200f7112378295f8026db263863d5ad09362,ok
+BS,de,152.150,lexwork,https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.150,90129,39398e61fd6fdb96b26f94f1e0623a92d1f3fe687ef7408b34812e574896820b,ok
+FR,fr,122.0.14,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14,356898,c33bb2a3aa05556735bf25cfc5d135f53897a89a99eefac8aef42d77a6bfcaf0,ok
+FR,fr,122.70.31,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/122.70.31,175211,ce6b3ba99047b0775cb80bcbfbffff50a2568ab71e4259496a7438c50d220863,ok
+FR,fr,140.61,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/140.61,859337,aa13a4bb31bf0d64fcda72de6a3deb2dbe38b2e17758ea72d95251f95b19d024,ok
+FR,fr,261.12,lexwork-pdf,https://bdlf.fr.ch/api/fr/versions/7770/pdf_file,1591025,c4500c5331d199cf48db7afeb5689ab07cd3e3e2b9a01030b4c0ed8e7751f201,ok
+FR,fr,33.11,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/33.11,843684,d85cd9c56412d23df9749c1f5357526d33319559bae104ef26c0d519ff79a50f,ok
+FR,fr,420.16,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/420.16,416850,bb6267025da9b9feda5c0ab9f440928b887102505a14fd1335144f18aa4b77b9,ok
+FR,fr,430.1,lexwork-pdf,https://bdlf.fr.ch/api/fr/versions/6152/pdf_file,253845,07936a869d11f022004b81d8e6185be6262af67b9196e3b9eac3e4c9190d6ce4,ok
 FR,fr,432.10,lexwork-pdf,https://bdlf.fr.ch/api/fr/versions/7556/pdf_file,314253,04d765c2d8be48b35635912525454d954b8b7ee79ae427d30f9e2c61aed109cc,ok
+FR,fr,721.3.12,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/721.3.12,168772,c4c0eb3bca810e31c1e7085826bc38bf9d567056ee8a3bc03135180865abef7e,ok
+FR,fr,842.1.19,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/842.1.19,82620,d1ccbe2fb01e5a75c70d55eddace986de938c50ede8a54bd27e9a9060b415013,ok
+FR,fr,922.13,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/922.13,1645354,34e53f9628c4a3ac0263334552186cc64e929f3f9f3a0dba5695659e87315935,ok
+FR,fr,922.14,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/922.14,117623,f045358a9a76d39ea1b195cfa46acd1d8277a96a3a89423da57eb18f00b49c1a,ok
+FR,fr,923.13,lexwork,https://bdlf.fr.ch/api/fr/texts_of_law/923.13,83087,3b9d42cf7cc117e51c9a13eaf49093bcca9601279ef09ea9fb4ebb62c1272268,ok
 GE,fr,K 1 15.24,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_k1_15p24.htm,,,error: HTTP Error 404: Not Found
 GE,fr,L 2 05.04,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_05p04.htm,,,error: HTTP Error 404: Not Found
 GE,fr,L 2 05.27,ge-html,https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_05p27.htm,,,error: HTTP Error 404: Not Found
+GL,de,I C/21/3,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/I%20C/21/3,111466,88b03bc503e6a163971a8f75fa2a6270c7e37499c41d885cd9d8e48c981642fe,ok
+GL,de,III B/3/1,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/III%20B/3/1,336072,28b781ce2c093cf73b1301bd7870c15edfa4152d7000fe64c3ffeb843f16586a,ok
+GL,de,III F/7,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/III%20F/7,910642,1e67f08cfeb70399732ec729fcea7759e8fb02efee4316731984fc0910518a9f,ok
+GL,de,IV B/1/4,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/4,115711,ada0bc733fb1dbe64ffb46e09fefbf18d8cf8ea0816e4b8330448199e3007106,ok
+GL,de,IV B/31/2,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/2,361074,36b0691283963f78a3c0c299fbb568a27f4f9b6fcb58642b2969696801b5f4c6,ok
+GL,de,IV B/6/2,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/6/2,156498,2770ea0ccc4093377256c78f86e20bcda4bc24c53693e054c3ac600bfe829bfc,ok
+GL,de,IX B/25/2,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/25/2,167427,423df35c2d206daa4f447a7904a898828ba716140e34ccb64c13b024997f8221,ok
+GL,de,VI A/1/2/1,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/1,93785,a47c38b6ef8d9865d88aa46398c29cdcb745884e3e91ea1e2fc1bc2d96ab16e4,ok
+GL,de,VI C/1/8,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/8,59841,f38d9724113eb10cff0b2f5d04aec0d752d0db00ce4fbcc8ab201006d8840d37,ok
+GL,de,VI D/2,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/VI%20D/2,45698,a614b1f377783b302e0b927c9b15e58b356013a5575ad3f158f2bdcebeef5bfe,ok
+GL,de,VI E/22/7,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/22/7,137074,9a4afa451a62f55a51033fbd90513bce455c99e3901af0c9a671bcb5b22609cc,ok
+GL,de,VI E/31/3,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/3,312286,237ff977a29386b4d548cff8df8cf8a5eb9ecc5ac6772e7ef5076f41be593890,ok
+GL,de,VIII B/21/5,lexwork,https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/21/5,78120,b0ae9a65905d58279761f3d53a10600b118c4a592a06c8ed67d2e630331f0843,ok
+GR,de,320.100,lexfind-pdf,https://www.lexfind.ch/tol/9125/de,796467,36413d767c5e48f13e23f3c266caa5bb22ed13a34d9a8a81c7f60be7c6c6ce5f,ok
+GR,de,350.100,lexfind-pdf,https://www.lexfind.ch/tol/9100/de,876323,92b307b464ca81c880aaad86d72c73372a50210b77d04c0edca19da9c5d2f208,ok
+GR,de,425.170,lexfind-pdf,https://www.lexfind.ch/tol/8864/de,484667,8a0e4f6826041c554e642b64601ec2881a1052ccdd20c63dbd31e6bcc80940c9,ok
+GR,de,427.220,lexfind-pdf,https://www.lexfind.ch/tol/8823/de,555853,6686704851b48f8f5b5dcfa59eab026cb6faea58ec8731e78a5793312f92b095,ok
+GR,de,430.150,lexfind-pdf,https://www.lexfind.ch/tol/8762/de,482791,34657af30311a28c1a458a38f2be0bcc25ba2a6e5ed57f42c5db17c6470b5954,ok
+GR,de,618.200,lexfind-pdf,https://www.lexfind.ch/tol/8160/de,462313,9701191f1fa9dd1b61b1ca00a6a8c90c037517752872be240200488abc1c1da0,ok
+GR,de,710.200,lexfind-pdf,https://www.lexfind.ch/tol/9860/de,763925,db74529821df759835d47deecb43f183a8acf955209cbdf0f6aa69ecd2f24359,ok
+GR,de,710.300,lexfind-pdf,https://www.lexfind.ch/tol/8137/de,637907,ff54a62765ba9b3c4a31bf1a4836e682ed805891f1d1a253d720377c2a329132,ok
 JU,fr,173.111.1,ju-pdf,https://rsju.jura.ch/fr/viewdocument.html?idn=20018&id=39170&download=1,193914,1dd192179c61bfa002e3fa1353c41e1ce1732c6913c586551cc4f5acccddec34,ok
 JU,fr,173.413.202,ju-pdf,https://rsju.jura.ch/fr/viewdocument.html?idn=20018&id=39042&download=1,11997,669dd70d61e85742fb2978497189456fb63fdc9869d09decfb4ba21c921b47e6,ok
 JU,fr,311,ju-pdf,https://rsju.jura.ch/fr/viewdocument.html?idn=20051&id=36864&download=1,175836,da53aa2b6498d4268cbec398e0323c107ff43b44d62e1ddb98db3a82a7d0c355,ok
@@ -42,6 +88,15 @@ JU,fr,702.1,ju-pdf,https://rsju.jura.ch/fr/viewdocument.html?idn=20125&id=31389,
 JU,fr,810.91,ju-pdf,https://rsju.jura.ch/fr/viewdocument.html?idn=20147&id=38908&download=1,140405,7700472d226ba57f2cc96423835793d371d0e09921268ca3e881d6b68f56561b,ok
 JU,fr,810.92,ju-pdf,https://rsju.jura.ch/fr/viewdocument.html?idn=20147&id=39045&download=1,263296,f8bbb64fee16b05a9fd7a059dcdbd84fe85e1954d5f8a3ee90a9b9d8cf705d79,ok
 JU,fr,871.111,ju-pdf,https://rsju.jura.ch/fr/viewdocument.html?idn=20178&id=33613&download=1,118963,1eb46f57b645614230ce3e321e86bf993fdd4f2b18509abfe6b688bc8df715e9,ok
+LU,de,160,lexwork,https://srl.lu.ch/api/de/texts_of_law/160,599195,8abb02d36cb56278112d541fbd0456aaf5280b328f592c6773f0f7625614d01c,ok
+LU,de,353,lexwork-pdf,https://srl.lu.ch/api/de/versions/1869/pdf_file,177666,3e2d24b383c5f4d3a85c01a058c0a7a5d2f9df3e5467d5e792943a434f9eaaa6,ok
+LU,de,372,lexwork,https://srl.lu.ch/api/de/texts_of_law/372,368992,ba6585e750653b0e06515d25c471567202f8a37aac10c892e0a34f913569cd51,ok
+LU,de,404,lexwork-pdf,https://srl.lu.ch/api/de/versions/2042/pdf_file,160814,c0b33d3489a82fef2fd314f8251ca6c39e546365877d34323d2544063d2068cd,ok
+LU,de,520a,lexwork,https://srl.lu.ch/api/de/texts_of_law/520a,113493,0fd79d400c43b9c4cb5cc4fc19fbb4e54d1e9e666190d56d8f6cd0c889ca22f4,ok
+LU,de,520c,lexwork,https://srl.lu.ch/api/de/texts_of_law/520c,282823,7c686ae77db311322990ffbb5b711ba03c94fdfa78b1de848a894cbff392aaab,ok
+LU,de,541q,lexwork,https://srl.lu.ch/api/de/texts_of_law/541q,210192,9dff5c4c1b8664a58c0dbd6da828f91d5cfe1c78afd23562556a92b1fc6e1cba,ok
+LU,de,775b,lexwork,https://srl.lu.ch/api/de/texts_of_law/775b,265415,69c0abcc393bfe94af83d39f3b7b7935a9cdc73e405f0284aaf42b30361aedb0,ok
+LU,de,810,lexwork,https://srl.lu.ch/api/de/texts_of_law/810,144556,10081db35a7bf03248e469582c5a413335a3022da466c00045bfb19098e06e83,ok
 NE,fr,108,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/108.htm,30042,34d58720ce1478aba1561e1ee6d8504a4241e10395499bdfeaa7272d21b0c46f,ok
 NE,fr,150.315,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/150.315.htm,31680,588232c7f5a7a53ffb8ff1563f0da7b93a99fff2609c7d461308a1bb57f2e6f1,ok
 NE,fr,150.50,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/150.50.htm,35234,e32e4a999abab72c8bc431ce2ae3f07e89e8fba31d37a8b725e63e5143c78778,ok
@@ -52,9 +107,12 @@ NE,fr,400.100,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/400.100.htm,
 NE,fr,400.100.1,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/400.100.1.htm,31742,6d0374e699d8c4cff1f4d17a8a0d458bd77b16cca902c21fa760753e095e17d9,ok
 NE,fr,414.110.03,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.03.htm,20782,e01cb99a420bcc9053af743af548df8bb33308173dbc43ce9bb908e0e827c6ee,ok
 NE,fr,451.03,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/451.03.htm,110218,cdf361ee1280e9dd1c34f594fe45391abbb7b3f374cb18ef09270d6ede846cbb,ok
+NE,fr,636.201.0,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/636.201.0.htm,27634,d8f698db31c43d452fc80e5b635fb4cb9b4de8c8b4f01dbc6f3ef16129e6c93b,ok
 NE,fr,701.021,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/701.021.htm,31960,00f2638200ccf1340a116c32802cf685ab08e9f5b7e89b1c646afe4a7dea8b9c,ok
 NE,fr,701.06,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/701.06.htm,32324,dfc81da39f61e52b0bda3c4a2a8e928d0008d9cb4e7e8d1d727a1effe068c568,ok
 NE,fr,861.105,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/861.105.htm,28688,866ad0437764ae44c687e8bbdffc7d3a696509f843f71540793bb738ab688338,ok
+NE,fr,961.102,ne-html,https://rsn.ne.ch/DATA/program/books/rsne/htm/961.102.htm,27542,19a440da37cfb11e4c95dde1fa59a91259ad481b76f5412390699f77435e1590,ok
+NW,de,263.2,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/263.2,139781,31998605b46566f9605e735c66c33f3651921cbfdd2fefbc94bc8f89ac417faa,ok
 NW,de,313.1,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/313.1,358218,780e77bfe438188eef914d477da2f260cfc3c4ce75dffb4d9a2aa91b786ef33d,ok
 NW,de,313.11,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/313.11,479423,b15ed9ace3450bdfb61dfa5d1c7a087cfa7c11592acb015e614d4115a0fa00e8,ok
 NW,de,313.113,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/313.113,63478,d8f70f29e11635b3708eef3e5307cea0c577d913eae0276e1689fde29b097475,ok
@@ -76,7 +134,17 @@ NW,de,642.35,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/642.35,45414,baf3
 NW,de,642.41,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/642.41,35619,9e3812caf6672368c9471703d8ef603bb60c537925024b68a1447f1dd0bec66c,ok
 NW,de,642.42,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/642.42,38922,3f7a2d6e3ade54d7d7dc13e9310d48099208c906b316587de06c8ac93f113acb,ok
 NW,de,642.43,lexwork,https://gesetze.nw.ch/api/de/texts_of_law/642.43,26215,c1fadf7248cfb959cf5de9a1d3d26e679b8a42b22ce4c702ffa2ad1f7897da0f,ok
+OW,de,131.111,lexwork,https://gdb.ow.ch/api/de/texts_of_law/131.111,40322,e8c68a72bb7a1407405a3a198a5b11a2fc24c544508fb9f4ce23c6455bc3aeb4,ok
+OW,de,131.3,lexwork,https://gdb.ow.ch/api/de/texts_of_law/131.3,154622,25d1d7a65b25cc825f016cd7943db31231005aa53746bb93da4ef00af01d7292,ok
+OW,de,641.421,lexwork,https://gdb.ow.ch/api/de/texts_of_law/641.421,209228,c424babb6ade06fea38efd05aa154dcd093e274449ca4c54327a7d473bbf20ba,ok
+OW,de,771.2,lexwork,https://gdb.ow.ch/api/de/texts_of_law/771.2,248647,c4c33dd285065e31cb53ccc885bc445e75e925a5d6556cef339fca3e58dbb799,ok
 OW,de,780.32,lexwork-pdf,http://gdb.ow.ch/api/de/versions/1867/pdf_file,881362,566c4f7db97fa2f9868c6f4e3966b8c2c73050449903903c5736d39df87cd94a,ok
+OW,de,843.3,lexwork,https://gdb.ow.ch/api/de/texts_of_law/843.3,164846,0876329f7e25246d734b7fb21b488832c75bcd702163996a18996dae32a38fc8,ok
+SG,de,331.112,lexwork,https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.112,59422,46f8de9feaba3bf2fc3fabd959963c977dd2f5a40f304aaf57bde34a7b9caaa9,ok
+SG,de,381.19,lexwork,https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.19,172267,9e1e107270f6004f020394c95a5ed6764ae184373b91fbd3fbcbab758247caa5,ok
+SH,de,173.201,lexwork,https://rechtsbuch.sh.ch/api/de/texts_of_law/173.201,61433,2586b61b01921cd700656ef60c95a4a1eca5f7872f5cc63aa185da11aa2d914d,ok
+SH,de,412.105,lexwork,https://rechtsbuch.sh.ch/api/de/texts_of_law/412.105,64936,dfb21f96ba38f32806d2d617006c1a88f77abb1bef55b09bad8b419c33551b1d,ok
+SH,de,850.110,lexwork,https://rechtsbuch.sh.ch/api/de/texts_of_law/850.110,29846,8a129e3ea2ea36075de83f77e725eb16468c16c8dc6a9234452e4e65da206fad,ok
 SO,de,126.3,lexwork-pdf,https://bgs.so.ch/api/de/versions/5590/pdf_file,793560,d6feb30b46113ee824b266081a779a420d44e9881b2a393aee65cc75ee151ff8,ok
 SO,de,225.5,lexwork-pdf,https://bgs.so.ch/api/de/versions/753/pdf_file,81592,e1c15762495fa7b589eb02d8d4a5d9c4aa4d7f739e9b3f450e79fe13e5aef049,ok
 SO,de,225.51,lexwork-pdf,https://bgs.so.ch/api/de/versions/754/pdf_file,80247,e32d5d94ddb60ee1402e0404f207ffcf420a722a5f18991708070bfe60dce0c7,ok
@@ -91,9 +159,32 @@ SO,de,416.118,lexwork-pdf,https://bgs.so.ch/api/de/versions/4058/pdf_file,139635
 SO,de,711.181,lexwork,https://bgs.so.ch/api/de/texts_of_law/711.181,148219,000ce08d58dd1e2cf0460c2eecfdd76c65891c143e0bc853e3af1505802120ce,ok
 SO,de,733.21,lexwork-pdf,https://bgs.so.ch/api/de/versions/791/pdf_file,88187,cc37a7d6d1fb2a9d3559eeefb03f78b1a16d8ee4b4111fba117798fbd178416a,ok
 SO,de,733.31,lexwork-pdf,https://bgs.so.ch/api/de/versions/792/pdf_file,101301,ecfe792fd289c7ee33045bf072b183b093d1f5cba3f67adb6b2db59da860200a,ok
+TG,de,188.252,lexwork,https://www.rechtsbuch.tg.ch/api/de/texts_of_law/188.252,86501,cd1a4f6be3749dfd07fffaeb9d7eb5cf281cb2fe283457063f601eb880b04c37,ok
+TG,de,281.12,lexwork,https://www.rechtsbuch.tg.ch/api/de/texts_of_law/281.12,73673,eb56a3747e7c4a68391778d2ac4ffdec655daba10d6711a9bc2d02b5c1e8ce69,ok
+TG,de,411.75,lexwork,https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.75,79732,8b8fd3f13e1fd2ab062ce603a5989615f1cdd18703f48a04c4d3ebc2177f7c51,ok
+TG,de,413.284,lexwork,https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.284,157922,199cb28705a6cca4705c59f2b091f875271f962db42dca13ff6698f40abbfae7,ok
+UR,de,10.2917,lexwork,https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2917,15310,ed4fcaef708694afe83d5dff57f9d86f1e79d8eb797f1974b11b362c33e2fa3d,ok
 UR,de,10.8111,lexwork,https://rechtsbuch.ur.ch/api/de/texts_of_law/10.8111,124207,f6d6644acd54c5adac61b11116000cf30d55a49b60a296421fdcbebdd49b5796,ok
+UR,de,3.2219,lexwork,https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2219,146800,2051f42dcb9f6b6962b974a57542bd23b754b7fc397b77cc1ba5713a0cae453e,ok
 UR,de,3.6301,lexwork,https://rechtsbuch.ur.ch/api/de/texts_of_law/3.6301,85738,69a8d6a3198a805fe8b6439c42111478a27cf955cc499000a9187c509eb6c51d,ok
+UR,de,50.1165,lexwork,https://rechtsbuch.ur.ch/api/de/texts_of_law/50.1165,36648,3c411ab172e9933707dd70ade75c24aba358dc0fde5096ff74489c23d26c10ae,ok
+UR,de,70.3911,lexwork,https://rechtsbuch.ur.ch/api/de/texts_of_law/70.3911,650740,bda80475f9b7389490f875c9a7bdf100e611dba16f68e3b300b6893542e72179,ok
 VD,fr,172.21.040510.1,vd-akn,https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.21.040510.1?id=fae07b22-a47e-4659-bb00-d47f49835b8e,,,status CADUC
 VD,fr,172.21.231110.1,vd-akn,https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.21.231110.1?id=e3b8e94b-226c-40db-8a69-146794980d55,,,status CADUC
 VD,fr,419.011,vd-akn,https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.011?id=b8a1a941-668b-4a70-9693-9ee9517c6297,,,status none
 VD,fr,832.00.170125.1,vd-akn,https://prestations.vd.ch/pub/blv-publication/actes/consolide/832.00.170125.1?id=85d8e08f-79da-48ea-893d-5ceb6c48f9ce,,,status ABROGE
+VS,fr,211.612,lexwork,https://lex.vs.ch/api/fr/texts_of_law/211.612,585647,1060f6c7400957ba4b6b4e8fe9ffd5246effadbcafffb68db01e501363515a18,ok
+VS,fr,400.108,lexwork,https://lex.vs.ch/api/fr/texts_of_law/400.108,265505,81f932666c18228d452e11976977f53dfdfa60786fe77e7e7b81f022195517f4,ok
+VS,fr,400.110,lexwork,https://lex.vs.ch/api/fr/texts_of_law/400.110,297008,324ca2ddc32704f8b5e73bf256736fbc74ac4055c5985e08a62ed5dd2c8ad4f6,ok
+VS,fr,412.107,lexwork,https://lex.vs.ch/api/fr/texts_of_law/412.107,106869,da9743b9e109758f8a54a5c573e00bc91ad2e2a7bb4cc180cc0c551c0225a162,ok
+VS,fr,414.300,lexwork,https://lex.vs.ch/api/fr/texts_of_law/414.300,653546,3ea28aa9b4f79dce3182e64d54f86821f31db13d0d38a3e0ffe6891e34155bf4,ok
+VS,fr,415.1,lexwork,https://lex.vs.ch/api/fr/texts_of_law/415.1,558138,40eb9ca5fc5c38c85f17deb0c1803a0a64a3874638f82637625cffb9abd68222,ok
+VS,fr,415.100,lexwork,https://lex.vs.ch/api/fr/texts_of_law/415.100,302315,b1d30400a3cfed317cfca1aff725e6c3112d86064fb373fc2e49cf52d2c58005,ok
+VS,fr,419.200,lexwork,https://lex.vs.ch/api/fr/texts_of_law/419.200,1364856,69659308bd84717eab500dcaecffae3d4a8a94c14925fd4da81d86e5ae482602,ok
+VS,fr,550.102,lexwork,https://lex.vs.ch/api/fr/texts_of_law/550.102,316741,8f8bc92b2e21ed2927819bed709b117105ff925c646f05b90a5c01082ded0659,ok
+VS,fr,550.5,lexwork,https://lex.vs.ch/api/fr/texts_of_law/550.5,416852,7455d5b3548187a51a02deb52b24053df62a4db85a2281df25c2956350d3b2b8,ok
+VS,fr,705.101,lexwork,https://lex.vs.ch/api/fr/texts_of_law/705.101,343498,05805dcd1c20b14a432be62870fc712fc0d52cb591dbf50f503f51a423d81150,ok
+VS,fr,725.105,lexwork,https://lex.vs.ch/api/fr/texts_of_law/725.105,169781,f5db15cb0b35b647f236a850a48d0b016a9b63b7c324d0c345bd8be59093c496,ok
+VS,fr,916.400,lexwork,https://lex.vs.ch/api/fr/texts_of_law/916.400,338270,13754ed11e3e03c2a52490b6f0be0906f0ebbb80a0e01423ce4b96a784ef6de8,ok
+ZG,de,861.5,lexwork,https://bgs.zg.ch/api/de/texts_of_law/861.5,407424,254c677b7e02b02f77a14b4fcd6f55219de77426ccf63882082b152d75443b9d,ok
+ZG,de,913.2,lexwork,https://bgs.zg.ch/api/de/texts_of_law/913.2,30498,9f2fb37c359e33555c5ea3cde00e2a09e0cd70663887fa8fd42f7742f9d20462,ok

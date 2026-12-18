@@ -407,6 +407,7 @@ theorem x_635_2_1_ok : check D.FR_de.x_635_2_1 = [] := by decide +kernel
 theorem x_635_2_11_ok : check D.FR_de.x_635_2_11 = [] := by decide +kernel
 theorem x_635_2_14_ok : check D.FR_de.x_635_2_14 = [] := by decide +kernel
 theorem x_635_2_15_ok : check D.FR_de.x_635_2_15 = [] := by decide +kernel
+theorem x_635_2_6_ok : check D.FR_de.x_635_2_6 = [] := by decide +kernel
 theorem x_635_4_1_ok : check D.FR_de.x_635_4_1 = [] := by decide +kernel
 theorem x_635_4_13_ok : check D.FR_de.x_635_4_13 = [] := by decide +kernel
 theorem x_635_4_2_ok : check D.FR_de.x_635_4_2 = [] := by decide +kernel
@@ -570,6 +571,7 @@ theorem x_821_0_41_ok : check D.FR_de.x_821_0_41 = [] := by decide +kernel
 theorem x_821_0_51_ok : check D.FR_de.x_821_0_51 = [] := by decide +kernel
 theorem x_821_0_61_ok : check D.FR_de.x_821_0_61 = [] := by decide +kernel
 theorem x_821_0_81_ok : check D.FR_de.x_821_0_81 = [] := by decide +kernel
+theorem x_821_10_4_ok : check D.FR_de.x_821_10_4 = [] := by decide +kernel
 theorem x_821_10_5_ok : check D.FR_de.x_821_10_5 = [] := by decide +kernel
 theorem x_821_10_51_ok : check D.FR_de.x_821_10_51 = [] := by decide +kernel
 theorem x_821_11_1_ok : check D.FR_de.x_821_11_1 = [] := by decide +kernel
@@ -769,6 +771,7 @@ theorem x_951_11_ok : check D.FR_de.x_951_11 = [] := by decide +kernel
 theorem x_951_16_ok : check D.FR_de.x_951_16 = [] := by decide +kernel
 theorem x_952_1_ok : check D.FR_de.x_952_1 = [] := by decide +kernel
 theorem x_952_11_ok : check D.FR_de.x_952_11 = [] := by decide +kernel
+theorem x_952_171_ok : check D.FR_de.x_952_171 = [] := by decide +kernel
 theorem x_952_81_ok : check D.FR_de.x_952_81 = [] := by decide +kernel
 theorem x_954_1_ok : check D.FR_de.x_954_1 = [] := by decide +kernel
 theorem x_957_11_ok : check D.FR_de.x_957_11 = [] := by decide +kernel

@@ -31,8 +31,6 @@ theorem x_432_12_10_keys : fkeysOk D.T_FR_de.x_432_12_10 = true := by decide +ke
 theorem x_432_12_10_ok : refReport Index.ix D.T_FR_de.x_432_12_10 = ([], 0) := by decide +kernel
 theorem x_559_60_keys : fkeysOk D.T_FR_de.x_559_60 = true := by decide +kernel
 theorem x_559_60_ok : refReport Index.ix D.T_FR_de.x_559_60 = ([], 0) := by decide +kernel
-theorem x_635_2_6_keys : fkeysOk D.T_FR_de.x_635_2_6 = true := by decide +kernel
-theorem x_635_2_6_ok : refReport Index.ix D.T_FR_de.x_635_2_6 = ([], 0) := by decide +kernel
 theorem x_710_32_keys : fkeysOk D.T_FR_de.x_710_32 = true := by decide +kernel
 theorem x_710_32_ok : refReport Index.ix D.T_FR_de.x_710_32 = ([], 0) := by decide +kernel
 theorem x_732_1_10_keys : fkeysOk D.T_FR_de.x_732_1_10 = true := by decide +kernel
@@ -41,8 +39,6 @@ theorem x_743_0_1_keys : fkeysOk D.T_FR_de.x_743_0_1 = true := by decide +kernel
 theorem x_743_0_1_ok : refReport Index.ix D.T_FR_de.x_743_0_1 = ([(1, "", "eli/cc/3/193_180_193", "")], 0) := by decide +kernel
 theorem x_784_20_keys : fkeysOk D.T_FR_de.x_784_20 = true := by decide +kernel
 theorem x_784_20_ok : refReport Index.ix D.T_FR_de.x_784_20 = ([], 0) := by decide +kernel
-theorem x_821_10_4_keys : fkeysOk D.T_FR_de.x_821_10_4 = true := by decide +kernel
-theorem x_821_10_4_ok : refReport Index.ix D.T_FR_de.x_821_10_4 = ([], 0) := by decide +kernel
 theorem x_822_2_10_keys : fkeysOk D.T_FR_de.x_822_2_10 = true := by decide +kernel
 theorem x_822_2_10_ok : refReport Index.ix D.T_FR_de.x_822_2_10 = ([], 0) := by decide +kernel
 theorem x_823_2_keys : fkeysOk D.T_FR_de.x_823_2 = true := by decide +kernel
@@ -55,8 +51,6 @@ theorem x_923_4_keys : fkeysOk D.T_FR_de.x_923_4 = true := by decide +kernel
 theorem x_923_4_ok : refReport Index.ix D.T_FR_de.x_923_4 = ([], 0) := by decide +kernel
 theorem x_940_80_keys : fkeysOk D.T_FR_de.x_940_80 = true := by decide +kernel
 theorem x_940_80_ok : refReport Index.ix D.T_FR_de.x_940_80 = ([], 0) := by decide +kernel
-theorem x_952_171_keys : fkeysOk D.T_FR_de.x_952_171 = true := by decide +kernel
-theorem x_952_171_ok : refReport Index.ix D.T_FR_de.x_952_171 = ([(1, "", "eli/cc/1995/1469_1469_1469", "")], 3) := by decide +kernel
 theorem x_958_60_keys : fkeysOk D.T_FR_de.x_958_60 = true := by decide +kernel
 theorem x_958_60_ok : refReport Index.ix D.T_FR_de.x_958_60 = ([], 0) := by decide +kernel
 

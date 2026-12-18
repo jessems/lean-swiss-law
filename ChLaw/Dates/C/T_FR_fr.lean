@@ -8,6 +8,7 @@ namespace ChLaw.Dates.C.T_FR_fr
 open ChLaw.Dates
 
 theorem x_261_110_ok : invalid D.T_FR_fr.x_261_110 = [] := by decide +kernel
+theorem x_261_12_ok : invalid D.T_FR_fr.x_261_12 = [] := by decide +kernel
 theorem x_28_83_ok : invalid D.T_FR_fr.x_28_83 = [] := by decide +kernel
 theorem x_342_10_ok : invalid D.T_FR_fr.x_342_10 = [] := by decide +kernel
 theorem x_410_20_ok : invalid D.T_FR_fr.x_410_20 = [] := by decide +kernel
@@ -17,16 +18,13 @@ theorem x_431_0_10_ok : invalid D.T_FR_fr.x_431_0_10 = [] := by decide +kernel
 theorem x_432_10_ok : invalid D.T_FR_fr.x_432_10 = [] := by decide +kernel
 theorem x_432_12_10_ok : invalid D.T_FR_fr.x_432_12_10 = [] := by decide +kernel
 theorem x_559_60_ok : invalid D.T_FR_fr.x_559_60 = [] := by decide +kernel
-theorem x_635_2_6_ok : invalid D.T_FR_fr.x_635_2_6 = [] := by decide +kernel
 theorem x_710_32_ok : invalid D.T_FR_fr.x_710_32 = [] := by decide +kernel
 theorem x_732_1_10_ok : invalid D.T_FR_fr.x_732_1_10 = [] := by decide +kernel
 theorem x_743_0_1_ok : invalid D.T_FR_fr.x_743_0_1 = [] := by decide +kernel
 theorem x_784_20_ok : invalid D.T_FR_fr.x_784_20 = [] := by decide +kernel
-theorem x_821_10_4_ok : invalid D.T_FR_fr.x_821_10_4 = [] := by decide +kernel
 theorem x_822_2_10_ok : invalid D.T_FR_fr.x_822_2_10 = [] := by decide +kernel
 theorem x_834_0_40_ok : invalid D.T_FR_fr.x_834_0_40 = [] := by decide +kernel
 theorem x_940_80_ok : invalid D.T_FR_fr.x_940_80 = [] := by decide +kernel
-theorem x_952_171_ok : invalid D.T_FR_fr.x_952_171 = [] := by decide +kernel
 theorem x_958_60_ok : invalid D.T_FR_fr.x_958_60 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_FR_fr

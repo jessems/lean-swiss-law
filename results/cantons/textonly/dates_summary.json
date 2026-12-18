@@ -1,29 +1,28 @@
 {
  "cantons": {
   "AG/de": {
-   "acts": 28,
-   "acts_status_in_force": 28,
-   "dates": 159,
-   "entries": 137,
-   "entries_body": 89,
-   "entries_note": 24,
-   "entries_title": 24
+   "acts": 6,
+   "acts_status_in_force": 6,
+   "dates": 34,
+   "entries": 33,
+   "entries_body": 11,
+   "entries_note": 20,
+   "entries_title": 2
   },
   "AI/de": {
-   "acts": 29,
-   "acts_status_in_force": 29,
-   "dates": 206,
-   "entries": 171,
-   "entries_body": 76,
-   "entries_note": 50,
-   "entries_title": 45
-  },
-  "AR/de": {
    "acts": 3,
    "acts_status_in_force": 3,
-   "dates": 31,
-   "entries": 23,
-   "entries_body": 19,
+   "dates": 61,
+   "entries": 38,
+   "entries_body": 11,
+   "entries_note": 27
+  },
+  "AR/de": {
+   "acts": 2,
+   "acts_status_in_force": 2,
+   "dates": 29,
+   "entries": 21,
+   "entries_body": 17,
    "entries_title": 4
   },
   "BS/de": {
@@ -36,115 +35,117 @@
    "entries_title": 20
   },
   "FR/de": {
-   "acts": 25,
-   "acts_status_in_force": 24,
+   "acts": 22,
+   "acts_status_in_force": 21,
    "acts_status_not_on_portal": 1,
-   "dates": 61,
-   "entries": 59,
-   "entries_body": 20,
-   "entries_note": 4,
-   "entries_title": 35
+   "dates": 14,
+   "entries": 14,
+   "entries_body": 2,
+   "entries_note": 1,
+   "entries_title": 11
   },
   "FR/fr": {
-   "acts": 21,
-   "acts_status_in_force": 20,
+   "acts": 19,
+   "acts_status_in_force": 18,
    "acts_status_not_on_portal": 1,
-   "dates": 60,
-   "entries": 58,
-   "entries_body": 21,
-   "entries_note": 4,
-   "entries_title": 33
+   "dates": 15,
+   "entries": 15,
+   "entries_body": 2,
+   "entries_note": 1,
+   "entries_title": 12
   },
   "GE/fr": {
-   "acts": 31,
-   "acts_status_unknown": 31,
-   "dates": 172,
-   "entries": 144,
-   "entries_body": 68,
-   "entries_note": 14,
-   "entries_title": 62
+   "acts": 22,
+   "acts_status_unknown": 22,
+   "dates": 122,
+   "entries": 98,
+   "entries_body": 43,
+   "entries_note": 12,
+   "entries_title": 43
+  },
+  "GL/de": {
+   "acts": 1,
+   "acts_status_in_force": 1,
+   "dates": 1,
+   "entries": 1,
+   "entries_body": 1
   },
   "GR/de": {
-   "acts": 50,
-   "acts_status_in_force": 50,
-   "dates": 452,
-   "entries": 390,
-   "entries_body": 179,
-   "entries_note": 99,
-   "entries_title": 112
+   "acts": 3,
+   "acts_status_in_force": 3,
+   "dates": 10,
+   "entries": 9,
+   "entries_body": 2,
+   "entries_note": 5,
+   "entries_title": 2
   },
   "GR/it": {
-   "acts": 50,
-   "acts_status_in_force": 50,
-   "dates": 453,
-   "entries": 391,
-   "entries_body": 170,
-   "entries_note": 104,
-   "entries_title": 117
+   "acts": 2,
+   "acts_status_in_force": 2,
+   "dates": 6,
+   "entries": 6,
+   "entries_note": 3,
+   "entries_title": 3
   },
   "JU/fr": {
-   "acts": 26,
-   "acts_status_in_force": 9,
+   "acts": 21,
+   "acts_status_in_force": 4,
    "acts_status_unknown": 17,
-   "dates": 203,
-   "entries": 184,
-   "entries_body": 74,
-   "entries_note": 28,
-   "entries_title": 82
+   "dates": 150,
+   "entries": 135,
+   "entries_body": 59,
+   "entries_note": 20,
+   "entries_title": 56
   },
   "NE/fr": {
-   "acts": 26,
-   "acts_status_in_force": 26,
-   "dates": 164,
-   "entries": 144,
-   "entries_body": 58,
-   "entries_note": 21,
-   "entries_title": 65
+   "acts": 3,
+   "acts_status_in_force": 3,
+   "dates": 8,
+   "entries": 8,
+   "entries_body": 4,
+   "entries_title": 4
   },
   "NW/de": {
-   "acts": 23,
-   "acts_status_in_force": 23,
-   "dates": 128,
-   "entries": 111,
-   "entries_body": 41,
-   "entries_note": 24,
-   "entries_title": 46
+   "acts": 1,
+   "acts_status_in_force": 1,
+   "dates": 6,
+   "entries": 6,
+   "entries_body": 5,
+   "entries_title": 1
   },
   "OW/de": {
-   "acts": 53,
-   "acts_status_in_force": 53,
-   "dates": 342,
-   "entries": 284,
-   "entries_body": 117,
-   "entries_note": 23,
-   "entries_title": 144
+   "acts": 10,
+   "acts_status_in_force": 10,
+   "dates": 51,
+   "entries": 49,
+   "entries_body": 19,
+   "entries_note": 12,
+   "entries_title": 18
   },
   "SG/de": {
-   "acts": 6,
-   "acts_status_in_force": 6,
-   "dates": 336,
-   "entries": 300,
-   "entries_body": 89,
-   "entries_note": 75,
-   "entries_title": 136
+   "acts": 4,
+   "acts_status_in_force": 4,
+   "dates": 282,
+   "entries": 247,
+   "entries_body": 83,
+   "entries_note": 30,
+   "entries_title": 134
   },
   "SO/de": {
-   "acts": 91,
-   "acts_status_in_force": 91,
-   "dates": 433,
-   "entries": 359,
-   "entries_body": 230,
-   "entries_note": 10,
-   "entries_title": 119
+   "acts": 31,
+   "acts_status_in_force": 31,
+   "dates": 94,
+   "entries": 89,
+   "entries_body": 59,
+   "entries_title": 30
   },
   "SZ/de": {
-   "acts": 69,
-   "acts_status_in_force": 69,
-   "dates": 317,
-   "entries": 287,
-   "entries_body": 215,
-   "entries_note": 7,
-   "entries_title": 65
+   "acts": 7,
+   "acts_status_in_force": 7,
+   "dates": 30,
+   "entries": 27,
+   "entries_body": 20,
+   "entries_title": 7
   },
   "TG/de": {
    "acts": 1,
@@ -155,63 +156,59 @@
    "entries_title": 1
   },
   "TI/it": {
-   "acts": 9,
-   "acts_status_in_force": 9,
-   "dates": 51,
-   "entries": 49,
-   "entries_body": 17,
-   "entries_note": 19,
-   "entries_title": 13
+   "acts": 1,
+   "acts_status_in_force": 1,
+   "dates": 2,
+   "entries": 2,
+   "entries_body": 2
   },
   "UR/de": {
-   "acts": 2,
-   "acts_status_in_force": 2,
-   "dates": 3,
-   "entries": 3,
-   "entries_body": 1,
-   "entries_note": 2
+   "acts": 1,
+   "acts_status_in_force": 1,
+   "dates": 0,
+   "entries": 0
   },
   "VD/fr": {
-   "acts": 11,
-   "acts_status_unknown": 11,
-   "dates": 60,
-   "entries": 56,
-   "entries_body": 13,
+   "acts": 10,
+   "acts_status_unknown": 10,
+   "dates": 54,
+   "entries": 51,
+   "entries_body": 10,
    "entries_note": 17,
-   "entries_title": 26
+   "entries_title": 24
   },
   "ZG/de": {
-   "acts": 48,
-   "acts_status_in_force": 48,
-   "dates": 104,
-   "entries": 96,
-   "entries_body": 49,
-   "entries_note": 2,
-   "entries_title": 45
+   "acts": 36,
+   "acts_status_in_force": 36,
+   "dates": 60,
+   "entries": 56,
+   "entries_body": 29,
+   "entries_note": 1,
+   "entries_title": 26
   },
   "ZH/de": {
-   "acts": 113,
+   "acts": 31,
    "acts_status_abrogated": 7,
-   "acts_status_in_force": 105,
+   "acts_status_in_force": 23,
    "acts_status_unknown": 1,
-   "dates": 867,
-   "entries": 763,
-   "entries_body": 346,
-   "entries_note": 270,
-   "entries_title": 147
+   "dates": 388,
+   "entries": 313,
+   "entries_body": 156,
+   "entries_note": 111,
+   "entries_title": 46
   }
  },
- "theorems": 716,
+ "theorems": 238,
  "total": {
-  "acts": 716,
+  "acts": 238,
   "acts_status_abrogated": 8,
-  "acts_status_in_force": 646,
+  "acts_status_in_force": 178,
   "acts_status_not_on_portal": 2,
-  "acts_status_unknown": 60,
-  "dates": 4756,
-  "entries": 4111,
-  "entries_body": 1972,
-  "entries_note": 798,
-  "entries_title": 1341
+  "acts_status_unknown": 50,
+  "dates": 1571,
+  "entries": 1320,
+  "entries_body": 615,
+  "entries_note": 261,
+  "entries_title": 444
  }
 }

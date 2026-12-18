@@ -97,6 +97,8 @@ theorem x_152_100_keys : linkKeysOk D.CR_BS_de.x_152_100 = true := by decide +ke
 theorem x_152_100_ok : linkReport Cantons.IX_BS.ix D.CR_BS_de.x_152_100 = ([], 4) := by decide +kernel
 theorem x_152_110_keys : linkKeysOk D.CR_BS_de.x_152_110 = true := by decide +kernel
 theorem x_152_110_ok : linkReport Cantons.IX_BS.ix D.CR_BS_de.x_152_110 = ([], 3) := by decide +kernel
+theorem x_152_150_keys : linkKeysOk D.CR_BS_de.x_152_150 = true := by decide +kernel
+theorem x_152_150_ok : linkReport Cantons.IX_BS.ix D.CR_BS_de.x_152_150 = ([], 1) := by decide +kernel
 theorem x_152_250_keys : linkKeysOk D.CR_BS_de.x_152_250 = true := by decide +kernel
 theorem x_152_250_ok : linkReport Cantons.IX_BS.ix D.CR_BS_de.x_152_250 = ([], 1) := by decide +kernel
 theorem x_152_330_keys : linkKeysOk D.CR_BS_de.x_152_330 = true := by decide +kernel

@@ -13,6 +13,8 @@ number,lang,lexfind_id,url,original_url,bytes,sha256
 192.6,fr,4369,https://www.lexfind.ch/tol/4369/fr,https://bdlf.fr.ch/data/192.6/fr,237894,777a999c7dfb7ceaec61a812f654385ed1f314c19c9fe8ba0513f34946b7949f
 261.110,de,34289,https://www.lexfind.ch/tol/34289/de,https://bdlf.fr.ch/data/261.110/de,6938204,6fdcec80b309c88f2c4299c114a30e97b40e74a70445f2d776e2190b0c450f7c
 261.110,fr,34289,https://www.lexfind.ch/tol/34289/fr,https://bdlf.fr.ch/data/261.110/fr,6936280,8ac10b2bd14b2374fe177337193f96ea5f1507b2beaa9fc21bf340434aa8a499
+261.12,de,34290,https://www.lexfind.ch/tol/34290/de,https://bdlf.fr.ch/data/261.12/de,68131,15b7217d01de3fea9a24c9870f27e1b644a7effc0b8ced1eabe6ccc90c1ff7ac
+261.12,fr,34290,https://www.lexfind.ch/tol/34290/fr,https://bdlf.fr.ch/data/261.12/fr,67366,e1de048a389eee0f57213b2d5f1dd70220d5d723a2ee5bda0f1e30b1669c0230
 28.81,de,4721,https://www.lexfind.ch/tol/4721/de,https://bdlf.fr.ch/data/28.81/de,221354,ecf6d201fccb533ee62d7d2c535dc37d981e4f3a35c8761fe4ef6f0aee0767f6
 28.81,fr,4721,https://www.lexfind.ch/tol/4721/fr,https://bdlf.fr.ch/data/28.81/fr,215511,fa69c5a58f30378524832493f45e8a170b650542958878653625ba99e29fcb90
 28.82,de,5576,https://www.lexfind.ch/tol/5576/de,https://bdlf.fr.ch/data/28.82/de,223991,e87d4c0629ac7d0bc9a4a1c9e94081f719ffcb31c95e92fb592bce4912470db7
@@ -61,6 +63,8 @@ number,lang,lexfind_id,url,original_url,bytes,sha256
 427.1,fr,32941,https://www.lexfind.ch/tol/32941/fr,,257166,e5f67c235a340135aaec9df143f9970f9d5fd4c1fd97e17113b52a35a53d44b5
 427.2,de,6581,https://www.lexfind.ch/tol/6581/de,https://bdlf.fr.ch/data/427.2/de,243920,e78a78c23a55449fbd27ee1ab30b26c3090a32c1e3b75bc66a959eda20cb1919
 427.2,fr,6581,https://www.lexfind.ch/tol/6581/fr,https://bdlf.fr.ch/data/427.2/fr,255825,c60b0bcaf9a001cdbaa9f9a1c9fafdc997a4938ef862b127466934166b1a9ef9
+430.1,de,4761,https://www.lexfind.ch/tol/4761/de,https://bdlf.fr.ch/data/430.1/de,262921,bb7413d681572cb14254f0b83d927bb54f17d88ecce24a9809d6e4af8c32f013
+430.1,fr,4761,https://www.lexfind.ch/tol/4761/fr,https://bdlf.fr.ch/data/430.1/fr,261653,c98c76957a7a672f7a48a892e44cd9b00d9c4316dec1ddaf1217d0f1d62d8e42
 431.0.10,de,32311,https://www.lexfind.ch/tol/32311/de,https://bdlf.fr.ch/data/431.0.10/de,114104,871893f68fc2daf603b5d58c2349901bf65314163d91aeb38bc61aa7b72b7b00
 431.0.10,fr,32311,https://www.lexfind.ch/tol/32311/fr,https://bdlf.fr.ch/data/431.0.10/fr,113590,0675c40b7740cfde2ff1f1f075d5231295f52bdc9ef6c7563a59202c5fd1ca7c
 431.0.18,de,6598,https://www.lexfind.ch/tol/6598/de,https://bdlf.fr.ch/data/431.0.18/de,763881,b39d9fe0e35e1972e60ba6dd1d9deb9132875d0e4d65752a597e4e29943fe3cd

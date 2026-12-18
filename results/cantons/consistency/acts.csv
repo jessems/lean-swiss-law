@@ -73,6 +73,7 @@ AG,de,171.180,11,5,8,0,arfa
 AG,de,171.200,19,10,6,0,arfa
 AG,de,181.100,18,14,1,0,lexfind-pdf
 AG,de,181.131,24,15,12,0,arfa
+AG,de,181.141,8,0,0,0,lexfind-pdf
 AG,de,181.200,36,32,19,0,arfa
 AG,de,181.300,14,10,1,0,lexfind-pdf
 AG,de,181.400,38,31,18,0,arfa
@@ -204,6 +205,7 @@ AG,de,427.400,27,20,6,0,arfa
 AG,de,427.600,4,3,1,0,arfa
 AG,de,428.030,43,34,11,0,arfa
 AG,de,428.500,41,36,11,0,arfa
+AG,de,428.511,64,49,28,0,lexwork
 AG,de,428.514,8,6,4,0,arfa
 AG,de,453.113,12,5,1,0,arfa
 AG,de,453.151,24,17,3,0,arfa
@@ -221,6 +223,12 @@ AG,de,495.200,56,31,16,0,arfa
 AG,de,495.211,41,25,17,0,arfa
 AG,de,495.222,14,9,2,0,arfa
 AG,de,495.228,24,19,8,0,arfa
+AG,de,495.233,6,0,0,0,lexfind-pdf
+AG,de,495.235,6,0,0,0,lexfind-pdf
+AG,de,495.237,6,0,0,0,lexfind-pdf
+AG,de,495.239,6,0,0,0,lexfind-pdf
+AG,de,495.241,6,0,0,0,lexfind-pdf
+AG,de,495.243,6,0,0,0,lexfind-pdf
 AG,de,495.245,10,8,0,0,arfa
 AG,de,495.351,8,10,8,0,arfa
 AG,de,511.712,18,12,6,0,arfa
@@ -231,6 +239,7 @@ AG,de,515.213,11,6,9,0,arfa
 AG,de,515.215,18,10,9,0,arfa
 AG,de,530.033,29,6,9,0,arfa
 AG,de,530.035,13,7,0,0,arfa
+AG,de,530.037,5,0,0,1,lexfind-pdf
 AG,de,530.041,17,9,4,0,arfa
 AG,de,530.043,0,0,0,0,arfa
 AG,de,530.100,12,11,1,0,lexfind-pdf
@@ -266,9 +275,23 @@ AG,de,623.313,3,0,0,0,arfa
 AG,de,623.321,4,1,1,0,arfa
 AG,de,630.100,5,4,0,0,lexfind-pdf
 AG,de,631.100,5,4,2,0,lexfind-pdf
+AG,de,633.010,3,0,0,0,lexfind-pdf
+AG,de,633.020,4,0,0,0,lexfind-pdf
+AG,de,633.030,3,0,0,0,lexfind-pdf
+AG,de,633.070,5,0,0,0,lexfind-pdf
+AG,de,633.090,2,0,0,0,lexfind-pdf
+AG,de,633.110,5,0,0,0,lexfind-pdf
+AG,de,633.120,5,0,0,0,lexfind-pdf
 AG,de,633.130,5,0,1,0,lexfind-pdf
+AG,de,633.150,3,0,0,0,lexfind-pdf
+AG,de,633.160,3,0,0,0,lexfind-pdf
 AG,de,633.170,4,0,1,0,lexfind-pdf
 AG,de,633.210,6,1,1,0,lexfind-pdf
+AG,de,633.220,2,0,0,0,lexfind-pdf
+AG,de,633.230,2,0,0,0,lexfind-pdf
+AG,de,633.250,3,0,0,0,lexfind-pdf
+AG,de,633.260,2,0,0,0,lexfind-pdf
+AG,de,633.270,4,0,0,0,lexfind-pdf
 AG,de,651.100,276,249,130,0,arfa
 AG,de,651.110,6,4,0,0,arfa
 AG,de,651.111,98,57,6,0,arfa
@@ -317,6 +340,7 @@ AG,de,713.115,4,2,0,0,arfa
 AG,de,713.116,11,6,5,0,arfa
 AG,de,713.121,64,54,40,0,arfa
 AG,de,713.140,0,0,0,0,arfa
+AG,de,713.150,5,0,0,0,lexwork
 AG,de,713.160,12,6,3,0,arfa
 AG,de,713.170,13,6,1,0,arfa
 AG,de,713.180,1,0,0,0,arfa
@@ -434,6 +458,7 @@ AG,de,997.100,21,9,9,0,arfa
 AG,de,997.111,46,26,15,0,arfa
 AI,de,101.000,48,35,4,0,lexwork
 AI,de,132.100,2,1,0,0,lexwork
+AI,de,132.200,25,0,0,0,lexfind-pdf
 AI,de,141.000,3,1,0,0,lexwork
 AI,de,141.010,18,10,3,0,lexwork
 AI,de,142.001,15,6,2,0,lexwork
@@ -484,6 +509,7 @@ AI,de,173.700,46,30,7,0,lexwork
 AI,de,173.710,4,0,0,0,lexwork
 AI,de,173.810,28,10,11,0,lexwork
 AI,de,175.210,3,1,0,0,lexwork
+AI,de,175.230,20,0,0,0,lexfind-pdf
 AI,de,175.600,15,11,1,0,lexwork
 AI,de,175.610,15,13,2,0,lexwork
 AI,de,177.000,17,11,3,0,lexwork
@@ -535,6 +561,8 @@ AI,de,340.910,27,18,1,0,lexwork
 AI,de,340.911,4,0,0,0,lexwork
 AI,de,340.920,18,12,12,0,lexwork
 AI,de,340.921,4,0,0,0,lexwork
+AI,de,351.910,26,0,1,0,lexfind-pdf
+AI,de,351.911,3,1,0,0,lexfind-pdf
 AI,de,410.610,3,0,0,0,lexwork
 AI,de,410.611,6,5,1,0,lexwork
 AI,de,411.000,79,61,9,0,lexwork
@@ -549,6 +577,7 @@ AI,de,411.911,2,0,0,0,lexwork
 AI,de,412.010,40,26,3,0,lexwork
 AI,de,412.011,23,22,3,0,lexwork
 AI,de,412.012,65,45,16,0,lexwork
+AI,de,412.013,5,0,1,0,lexwork
 AI,de,412.014,5,4,0,0,lexwork
 AI,de,412.015,7,2,1,0,lexwork
 AI,de,412.016,17,11,1,0,lexwork
@@ -565,6 +594,7 @@ AI,de,413.920,20,15,4,0,lexwork
 AI,de,413.921,3,0,0,0,lexwork
 AI,de,414.100,4,0,0,0,lexwork
 AI,de,414.910,23,11,4,0,lexwork
+AI,de,414.911,3,0,0,0,lexwork
 AI,de,414.920,20,10,6,0,lexwork
 AI,de,414.921,3,0,0,0,lexwork
 AI,de,414.930,27,20,6,0,lexwork
@@ -620,6 +650,8 @@ AI,de,550.911,3,1,0,1,lexwork
 AI,de,550.912,17,9,4,0,lexwork
 AI,de,560.100,20,9,3,0,lexwork
 AI,de,560.110,13,5,2,0,lexwork
+AI,de,600.000,4,2,1,0,lexwork
+AI,de,600.010,13,7,3,0,lexwork
 AI,de,611.001,16,14,3,0,lexwork
 AI,de,613.000,11,4,1,0,lexwork
 AI,de,613.010,13,6,1,0,lexwork
@@ -652,6 +684,15 @@ AI,de,685.010,10,4,0,0,lexwork
 AI,de,688.000,7,3,0,0,lexwork
 AI,de,690.910,12,6,4,0,lexwork
 AI,de,690.911,3,0,0,0,lexwork
+AI,de,700.000,95,74,17,0,lexwork
+AI,de,700.010,90,66,19,0,lexwork
+AI,de,700.011,15,9,0,0,lexwork
+AI,de,700.012,8,3,0,0,lexwork
+AI,de,700.014,3,0,0,0,lexwork
+AI,de,700.015,3,2,2,0,lexwork
+AI,de,700.016,5,3,1,0,lexwork
+AI,de,700.910,8,4,2,0,lexwork
+AI,de,700.911,4,0,0,0,lexwork
 AI,de,702.010,4,1,0,0,lexwork
 AI,de,710.000,52,32,4,0,lexwork
 AI,de,721.000,38,22,0,0,lexwork
@@ -685,6 +726,9 @@ AI,de,743.911,3,0,0,0,lexwork
 AI,de,744.301,10,3,0,0,lexwork
 AI,de,746.010,4,2,0,0,lexwork
 AI,de,748.010,5,0,1,0,lexwork
+AI,de,800.000,45,34,15,0,lexwork
+AI,de,800.010,14,14,6,0,lexwork
+AI,de,800.011,7,5,3,0,lexwork
 AI,de,801.300,15,2,0,0,lexwork
 AI,de,801.301,7,2,4,0,lexwork
 AI,de,801.302,5,2,0,0,lexwork
@@ -748,9 +792,16 @@ AI,de,850.000,30,18,1,0,lexwork
 AI,de,850.010,22,15,4,0,lexwork
 AI,de,850.350,13,8,5,0,lexwork
 AI,de,850.511,6,1,2,0,lexwork
+AI,de,900.000,8,3,2,0,lexwork
+AI,de,900.010,9,5,1,0,lexwork
+AI,de,900.011,6,3,1,0,lexwork
+AI,de,900.012,13,6,3,0,lexwork
+AI,de,900.020,10,6,1,0,lexwork
+AI,de,900.300,5,1,1,0,lexwork
 AI,de,910.000,37,21,5,0,lexwork
 AI,de,910.210,11,6,0,0,lexwork
 AI,de,910.211,17,8,2,0,lexwork
+AI,de,910.212,9,6,2,0,lexwork
 AI,de,911.000,13,3,0,0,lexwork
 AI,de,913.000,47,26,1,0,lexwork
 AI,de,913.010,37,19,5,0,lexwork
@@ -767,6 +818,8 @@ AI,de,916.421,12,6,4,0,lexwork
 AI,de,916.500,18,6,0,0,lexwork
 AI,de,916.510,11,1,1,0,lexwork
 AI,de,916.520,21,12,4,0,lexwork
+AI,de,916.610,16,7,6,0,lexwork
+AI,de,916.611,7,1,0,0,lexwork
 AI,de,921.000,35,19,5,0,lexwork
 AI,de,921.010,48,30,8,0,lexwork
 AI,de,921.910,12,0,8,0,lexwork
@@ -1120,6 +1173,7 @@ AR,de,911.11,9,6,6,0,arfa
 AR,de,920.1,31,24,7,0,arfa
 AR,de,920.11,10,5,0,0,arfa
 AR,de,920.12,13,11,1,0,arfa
+AR,de,920.121,6,0,0,0,lexfind-pdf
 AR,de,920.13,15,6,0,0,arfa
 AR,de,920.14,8,3,0,0,arfa
 AR,de,920.16,14,5,6,0,arfa
@@ -1418,6 +1472,7 @@ BE,de,326.1,17,6,2,0,arfa
 BE,de,326.111,0,4,2,0,arfa
 BE,de,341.1,68,51,45,0,arfa
 BE,de,341.11,155,118,62,0,arfa
+BE,de,341.12,13,8,0,0,lexfind-pdf
 BE,de,341.13,27,18,8,0,arfa
 BE,de,349.1,6,0,0,0,arfa
 BE,de,349.1-1,24,18,11,0,arfa
@@ -1601,6 +1656,7 @@ BE,de,515.81,5,3,0,0,arfa
 BE,de,515.811,10,5,2,0,arfa
 BE,de,521.1,86,49,35,0,arfa
 BE,de,521.10,118,69,33,0,arfa
+BE,de,521.12,16,10,0,0,lexfind-pdf
 BE,de,521.14,26,19,19,0,arfa
 BE,de,521.91,2,0,0,0,arfa
 BE,de,521.91-1,3,1,1,0,arfa
@@ -1674,6 +1730,7 @@ BE,de,669.811.1,14,9,1,0,arfa
 BE,de,682.1,6,3,1,0,arfa
 BE,de,682.2,3,1,0,0,arfa
 BE,de,682.2-1,12,5,4,0,arfa
+BE,de,702.1,15,7,0,0,lexfind-pdf
 BE,de,704.1,0,8,3,0,arfa
 BE,de,704.111,25,20,4,0,arfa
 BE,de,706.111,17,15,6,0,arfa
@@ -2525,6 +2582,7 @@ BL,de,108,23,11,2,0,arfa
 BL,de,108.11,13,3,0,0,arfa
 BL,de,108.31,23,15,7,0,arfa
 BL,de,109,16,12,5,0,arfa
+BL,de,109.11,3,2,0,0,lexwork
 BL,de,109.21,4,3,0,0,arfa
 BL,de,110,36,30,14,0,arfa
 BL,de,111,24,23,10,0,arfa
@@ -2634,6 +2692,7 @@ BL,de,153.17,11,7,2,0,arfa
 BL,de,153.18,35,19,12,0,arfa
 BL,de,155.11,17,6,1,0,arfa
 BL,de,156.12,6,4,0,0,arfa
+BL,de,156.95,9,5,2,0,lexwork
 BL,de,157.22,6,3,0,0,arfa
 BL,de,157.24,6,3,0,0,arfa
 BL,de,157.31,16,6,0,0,arfa
@@ -2736,6 +2795,7 @@ BL,de,261.2,24,18,11,0,arfa
 BL,de,261.31,8,4,1,0,arfa
 BL,de,261.41,25,16,2,0,arfa
 BL,de,261.42,9,7,4,0,arfa
+BL,de,261.51,13,8,4,0,lexwork
 BL,de,261.61,25,22,3,0,arfa
 BL,de,265.111,22,10,5,0,arfa
 BL,de,266.11,43,31,11,0,arfa
@@ -3330,6 +3390,7 @@ BL,de,913.11,53,41,19,0,arfa
 BL,de,914.12,38,20,14,0,arfa
 BL,de,914.13,8,5,2,0,arfa
 BL,de,915,15,11,7,0,arfa
+BL,de,915.11,18,16,9,0,lexwork
 BL,de,915.111,16,8,2,0,arfa
 BL,de,921.14,3,1,0,0,arfa
 BL,de,921.91,13,4,0,0,arfa
@@ -3365,6 +3426,7 @@ BL,de,961.121,3,0,3,0,arfa
 BL,de,963.13,6,1,1,0,arfa
 BL,de,971.11,3,3,2,0,arfa
 BL,de,972.11,14,3,5,0,arfa
+BL,de,973.111,7,4,3,0,lexwork
 BL,de,980.11,43,27,6,1,arfa
 BL,de,980.112,8,5,0,0,arfa
 BS,de,111.100,150,106,23,0,arfa
@@ -3411,6 +3473,7 @@ BS,de,151.200,13,8,0,0,arfa
 BS,de,151.210,16,12,3,0,arfa
 BS,de,152.100,89,65,9,0,arfa
 BS,de,152.110,58,42,8,0,arfa
+BS,de,152.150,6,5,1,0,lexwork
 BS,de,152.250,4,4,0,0,arfa
 BS,de,152.330,5,2,0,0,arfa
 BS,de,152.400,4,4,1,0,arfa
@@ -4833,6 +4896,7 @@ FR,de,635.2.1,82,54,17,0,arfa
 FR,de,635.2.11,5,2,2,0,arfa
 FR,de,635.2.14,3,2,5,0,arfa
 FR,de,635.2.15,3,0,0,0,arfa
+FR,de,635.2.6,12,0,0,0,lexfind-pdf
 FR,de,635.4.1,19,12,2,0,arfa
 FR,de,635.4.13,7,5,2,0,arfa
 FR,de,635.4.2,15,10,1,0,arfa
@@ -4996,6 +5060,7 @@ FR,de,821.0.41,5,1,0,0,arfa
 FR,de,821.0.51,5,3,1,0,arfa
 FR,de,821.0.61,7,3,9,0,arfa
 FR,de,821.0.81,11,5,2,0,arfa
+FR,de,821.10.4,2,0,0,0,lexfind-pdf
 FR,de,821.10.5,26,11,0,0,lexfind-pdf
 FR,de,821.10.51,5,2,0,0,arfa
 FR,de,821.11.1,11,10,2,0,arfa
@@ -5195,6 +5260,7 @@ FR,de,951.11,65,30,13,0,arfa
 FR,de,951.16,10,3,6,0,arfa
 FR,de,952.1,0,50,19,0,arfa
 FR,de,952.11,0,48,18,0,arfa
+FR,de,952.171,4,0,0,0,lexfind-pdf
 FR,de,952.81,3,0,0,0,arfa
 FR,de,954.1,10,7,3,0,arfa
 FR,de,957.11,6,2,1,0,arfa
@@ -5255,6 +5321,7 @@ FR,fr,122.0.1,79,65,18,0,arfa
 FR,fr,122.0.11,3,2,3,0,arfa
 FR,fr,122.0.12,12,0,1,0,arfa
 FR,fr,122.0.13,11,8,13,0,arfa
+FR,fr,122.0.14,13,12,4,0,lexwork
 FR,fr,122.0.15,38,19,4,0,arfa
 FR,fr,122.0.16,17,12,2,0,arfa
 FR,fr,122.0.17,42,32,8,0,arfa
@@ -5287,6 +5354,7 @@ FR,fr,122.70.18,8,3,0,0,arfa
 FR,fr,122.70.19,15,10,1,0,arfa
 FR,fr,122.70.21,19,15,2,0,arfa
 FR,fr,122.70.23,17,13,3,0,arfa
+FR,fr,122.70.31,13,12,1,0,lexwork
 FR,fr,122.70.43,11,9,3,0,arfa
 FR,fr,122.70.51,9,3,5,0,arfa
 FR,fr,122.70.72,4,1,3,0,arfa
@@ -5355,6 +5423,7 @@ FR,fr,140.2,8,5,2,0,arfa
 FR,fr,140.21,3,2,0,0,arfa
 FR,fr,140.22,3,1,0,0,arfa
 FR,fr,140.6,86,59,15,0,arfa
+FR,fr,140.61,46,30,15,0,lexwork
 FR,fr,140.71,1,1,0,0,arfa
 FR,fr,141.1.1,18,20,4,0,arfa
 FR,fr,142.1,42,11,6,0,arfa
@@ -5432,6 +5501,7 @@ FR,fr,28.84,3,0,0,0,lexfind-pdf
 FR,fr,31.1,24,12,7,0,arfa
 FR,fr,31.16,2,1,0,0,arfa
 FR,fr,33.1,24,12,8,0,arfa
+FR,fr,33.11,8,3,4,0,lexwork
 FR,fr,340.1,84,62,10,0,arfa
 FR,fr,340.11,58,41,8,0,arfa
 FR,fr,341.1.13,10,7,3,0,arfa
@@ -5482,6 +5552,7 @@ FR,fr,416.5,16,6,6,0,lexfind-pdf
 FR,fr,416.6,18,10,5,0,lexfind-pdf
 FR,fr,420.1,84,63,11,0,arfa
 FR,fr,420.11,69,56,11,0,arfa
+FR,fr,420.16,17,11,10,0,lexwork
 FR,fr,420.24,57,41,12,0,arfa
 FR,fr,420.81,12,8,7,0,arfa
 FR,fr,420.82,18,13,5,0,arfa
@@ -5490,6 +5561,7 @@ FR,fr,422.16,7,4,3,0,arfa
 FR,fr,426.11,19,12,3,0,arfa
 FR,fr,427.1,14,9,5,0,lexfind-pdf
 FR,fr,427.2,20,15,5,0,lexfind-pdf
+FR,fr,430.1,17,12,5,0,lexfind-pdf
 FR,fr,430.11,13,5,6,0,arfa
 FR,fr,431.0.1,52,47,23,0,arfa
 FR,fr,431.0.16,10,1,1,0,arfa
@@ -5609,6 +5681,7 @@ FR,fr,635.2.1,82,54,17,0,arfa
 FR,fr,635.2.11,5,2,2,0,arfa
 FR,fr,635.2.14,3,2,5,0,arfa
 FR,fr,635.2.15,3,0,0,0,arfa
+FR,fr,635.2.6,12,0,0,0,lexfind-pdf
 FR,fr,635.4.1,19,12,2,0,arfa
 FR,fr,635.4.13,7,5,2,0,arfa
 FR,fr,635.4.2,15,10,1,0,arfa
@@ -5635,6 +5708,7 @@ FR,fr,721.1.52,6,2,0,0,arfa
 FR,fr,721.1.53,6,2,0,0,arfa
 FR,fr,721.2.31,10,4,1,0,arfa
 FR,fr,721.2.51,11,2,3,0,arfa
+FR,fr,721.3.12,7,4,2,0,lexwork
 FR,fr,721.3.13,3,2,1,0,arfa
 FR,fr,721.3.14,3,2,1,0,arfa
 FR,fr,721.3.15,3,2,2,0,arfa
@@ -5772,6 +5846,7 @@ FR,fr,821.0.41,5,1,0,0,arfa
 FR,fr,821.0.51,5,3,1,0,arfa
 FR,fr,821.0.61,7,3,9,0,arfa
 FR,fr,821.0.81,11,5,2,0,arfa
+FR,fr,821.10.4,6,0,0,0,lexfind-pdf
 FR,fr,821.10.5,26,11,0,0,lexfind-pdf
 FR,fr,821.10.51,5,2,0,0,arfa
 FR,fr,821.11.1,11,10,2,0,arfa
@@ -5861,6 +5936,7 @@ FR,fr,842.1.1,39,21,4,0,arfa
 FR,fr,842.1.13,10,6,11,0,arfa
 FR,fr,842.1.15,9,3,2,0,arfa
 FR,fr,842.1.18,2,1,0,0,arfa
+FR,fr,842.1.19,3,2,0,0,lexwork
 FR,fr,842.1.20,7,2,2,0,arfa
 FR,fr,842.1.21,2,1,0,0,arfa
 FR,fr,842.1.23,1,0,1,0,arfa
@@ -5935,6 +6011,8 @@ FR,fr,922.111,21,12,12,0,arfa
 FR,fr,922.112,3,0,0,0,arfa
 FR,fr,922.12,27,15,7,0,arfa
 FR,fr,922.121,16,15,8,0,arfa
+FR,fr,922.13,57,33,23,0,lexwork
+FR,fr,922.14,8,5,0,0,lexwork
 FR,fr,922.15,5,5,1,0,arfa
 FR,fr,922.21,64,37,9,0,arfa
 FR,fr,922.212,3,0,0,0,arfa
@@ -5944,6 +6022,7 @@ FR,fr,922.5,32,23,6,0,lexfind-pdf
 FR,fr,922.6,32,22,6,0,lexfind-pdf
 FR,fr,923.1,52,37,15,0,arfa
 FR,fr,923.12,70,41,32,0,arfa
+FR,fr,923.13,5,3,2,0,lexwork
 FR,fr,923.15,24,17,4,0,arfa
 FR,fr,923.17,5,1,0,0,arfa
 FR,fr,923.171,16,10,2,0,arfa
@@ -5974,6 +6053,7 @@ FR,fr,951.11,65,30,13,0,arfa
 FR,fr,951.16,10,3,6,0,arfa
 FR,fr,952.1,0,50,19,0,arfa
 FR,fr,952.11,0,48,18,0,arfa
+FR,fr,952.171,4,0,0,0,lexfind-pdf
 FR,fr,952.81,3,0,0,0,arfa
 FR,fr,954.1,10,7,3,0,arfa
 FR,fr,957.11,6,2,1,0,arfa
@@ -6214,8 +6294,10 @@ GE,fr,D 1 15.03,4,0,0,0,ge-html
 GE,fr,D 1 20.04,10,0,0,0,ge-html
 GE,fr,D 1 25,4,0,0,0,ge-html
 GE,fr,D 1 30.04,5,1,1,0,ge-html
+GE,fr,D 1 35.05,18,0,0,0,lexfind-pdf
 GE,fr,D 1 40,38,26,2,0,ge-html
 GE,fr,D 1 40.0,2,0,0,0,ge-html
+GE,fr,D 1 45,4,0,1,0,lexfind-pdf
 GE,fr,D 1 45.0,3,1,0,0,ge-html
 GE,fr,D 2 05,28,19,5,0,ge-html
 GE,fr,D 2 10,22,8,4,0,ge-html
@@ -6313,6 +6395,7 @@ GE,fr,E 3 10.03,9,6,3,0,ge-html
 GE,fr,E 3 15,9,4,0,0,ge-html
 GE,fr,E 3 60,21,13,4,0,ge-html
 GE,fr,E 3 60.03,4,1,1,0,ge-html
+GE,fr,E 3 60.04,7,0,0,0,lexfind-pdf
 GE,fr,E 4 05,15,7,9,0,ge-html
 GE,fr,E 4 05.03,45,10,17,0,ge-html
 GE,fr,E 4 10,88,42,44,1,ge-html
@@ -6361,6 +6444,7 @@ GE,fr,F 1 07.01,20,8,6,0,ge-html
 GE,fr,F 1 10,18,12,3,0,ge-html
 GE,fr,F 1 10.0,7,1,0,0,ge-html
 GE,fr,F 1 15,22,10,3,1,ge-html
+GE,fr,F 1 15.0,2,0,0,0,lexfind-pdf
 GE,fr,F 1 20,4,1,2,0,ge-html
 GE,fr,F 1 25,19,14,2,0,ge-html
 GE,fr,F 1 25.01,8,1,3,0,ge-html
@@ -6444,6 +6528,7 @@ GE,fr,H 1 80.01,8,6,1,0,ge-html
 GE,fr,H 2 05,49,33,20,0,ge-html
 GE,fr,H 2 05.01,55,44,20,0,ge-html
 GE,fr,H 2 10,5,4,1,0,ge-html
+GE,fr,H 2 15.03,9,0,0,0,lexfind-pdf
 GE,fr,H 3 05.02,11,5,3,0,ge-html
 GE,fr,H 3 10,5,3,1,0,ge-html
 GE,fr,H 3 15.03,4,1,0,0,ge-html
@@ -6636,6 +6721,7 @@ GE,fr,K 1 21,17,9,8,0,ge-html
 GE,fr,K 1 21.01,12,9,8,0,ge-html
 GE,fr,K 1 21.03,6,4,0,0,ge-html
 GE,fr,K 1 21.04,20,13,3,0,ge-html
+GE,fr,K 1 22,15,0,0,0,lexfind-pdf
 GE,fr,K 1 22.0,2,0,0,0,ge-html
 GE,fr,K 1 36,60,35,22,0,ge-html
 GE,fr,K 1 36.01,40,19,8,0,ge-html
@@ -6693,6 +6779,7 @@ GE,fr,L 1 10,99,61,10,0,ge-html
 GE,fr,L 1 10.03,5,0,0,0,ge-html
 GE,fr,L 1 10.04,23,8,2,0,ge-html
 GE,fr,L 1 10.06,34,20,5,1,ge-html
+GE,fr,L 1 10.09,2,0,0,0,lexfind-pdf
 GE,fr,L 1 10.12,61,23,3,0,ge-html
 GE,fr,L 1 10.15,23,12,4,0,ge-html
 GE,fr,L 1 10.18,8,3,0,0,ge-html
@@ -6719,6 +6806,7 @@ GE,fr,L 1 55,8,7,0,0,ge-html
 GE,fr,L 1 55.03,12,4,1,0,ge-html
 GE,fr,L 1 57,5,1,1,0,ge-html
 GE,fr,L 1 60,19,14,0,0,ge-html
+GE,fr,L 1 60.02,7,0,0,0,lexfind-pdf
 GE,fr,L 2 05,110,83,36,1,ge-html
 GE,fr,L 2 05.01,112,93,28,0,ge-html
 GE,fr,L 2 05.21,16,10,5,0,ge-html
@@ -6764,6 +6852,7 @@ GE,fr,L 5 05.24,6,1,0,0,ge-html
 GE,fr,L 5 07,13,9,5,0,ge-html
 GE,fr,L 5 07.0,3,0,0,0,ge-html
 GE,fr,L 5 11,4,0,0,0,ge-html
+GE,fr,L 5 15,10,0,0,0,lexfind-pdf
 GE,fr,L 5 20,50,30,18,0,ge-html
 GE,fr,L 5 20.01,19,14,2,0,ge-html
 GE,fr,L 5 25,20,13,3,0,ge-html
@@ -6823,6 +6912,7 @@ GL,de,I A/3/1,7,1,0,0,arfa
 GL,de,I C/12/2,24,17,1,0,arfa
 GL,de,I C/12/4,23,21,8,0,arfa
 GL,de,I C/21/2,25,14,0,0,arfa
+GL,de,I C/21/3,8,4,1,0,lexwork
 GL,de,I C/23/2,19,11,0,0,arfa
 GL,de,I C/23/3,8,2,1,0,arfa
 GL,de,I C/3/2,9,2,0,0,arfa
@@ -6853,6 +6943,7 @@ GL,de,II D/2/2,4,1,2,0,arfa
 GL,de,II E/2,134,94,27,0,arfa
 GL,de,II E/2/1,10,8,5,0,arfa
 GL,de,II F/2,27,21,5,0,arfa
+GL,de,II G/1/1,2,0,0,0,lexfind-pdf
 GL,de,II G/1/1/1,4,0,1,0,arfa
 GL,de,II G/1/2,22,18,13,0,arfa
 GL,de,II G/1/2/1,65,53,37,0,arfa
@@ -6881,6 +6972,7 @@ GL,de,III B/1/6,21,19,4,1,arfa
 GL,de,III B/1/8,5,4,1,0,arfa
 GL,de,III B/2/1,39,10,3,0,arfa
 GL,de,III B/2/4,5,1,0,0,arfa
+GL,de,III B/3/1,38,27,8,0,lexwork
 GL,de,III B/3/2,23,11,5,0,arfa
 GL,de,III B/3/3,16,7,1,0,arfa
 GL,de,III B/4/1,16,9,5,0,arfa
@@ -6903,6 +6995,7 @@ GL,de,III F/4,1,0,0,0,arfa
 GL,de,III F/4/1,18,14,15,0,arfa
 GL,de,III F/5,16,7,1,0,arfa
 GL,de,III F/6,16,7,0,0,arfa
+GL,de,III F/7,30,28,7,0,lexwork
 GL,de,III G/1,142,119,51,0,arfa
 GL,de,III G/2,14,10,2,0,arfa
 GL,de,III G/3,3,2,0,0,arfa
@@ -6918,11 +7011,13 @@ GL,de,IV A/1/6,30,14,2,0,arfa
 GL,de,IV A/21/1,239,118,25,2,arfa
 GL,de,IV A/21/2,36,26,3,0,arfa
 GL,de,IV A/22/1,7,6,3,0,arfa
+GL,de,IV B/1/12/1,3,0,0,0,lexfind-pdf
 GL,de,IV B/1/12/2,14,14,5,0,arfa
 GL,de,IV B/1/13,15,7,5,0,arfa
 GL,de,IV B/1/14,5,3,3,0,arfa
 GL,de,IV B/1/15,21,17,4,0,arfa
 GL,de,IV B/1/3,119,56,6,0,arfa
+GL,de,IV B/1/4,13,4,0,0,lexwork
 GL,de,IV B/1/5,28,17,7,0,arfa
 GL,de,IV B/1/6,13,7,6,0,arfa
 GL,de,IV B/1/7,16,6,6,0,arfa
@@ -6932,6 +7027,7 @@ GL,de,IV B/11/1,17,9,2,0,arfa
 GL,de,IV B/11/5,7,3,1,0,arfa
 GL,de,IV B/11/6,7,3,1,0,arfa
 GL,de,IV B/31/1,27,15,5,0,arfa
+GL,de,IV B/31/2,24,12,5,0,lexwork
 GL,de,IV B/31/3,14,9,5,0,arfa
 GL,de,IV B/33/1,17,10,3,0,arfa
 GL,de,IV B/4/1,21,14,4,0,arfa
@@ -6947,6 +7043,7 @@ GL,de,IV B/51/6,26,18,1,0,arfa
 GL,de,IV B/51/8,12,10,1,0,arfa
 GL,de,IV B/51/9,17,15,5,0,arfa
 GL,de,IV B/6/1,8,3,0,0,arfa
+GL,de,IV B/6/2,15,15,7,0,lexwork
 GL,de,IV B/7/1,3,0,0,0,arfa
 GL,de,IV B/7/2,27,20,6,0,arfa
 GL,de,IV B/7/3,17,12,5,0,arfa
@@ -7001,6 +7098,7 @@ GL,de,IX B/24/2,31,27,9,0,arfa
 GL,de,IX B/24/3,73,52,20,0,arfa
 GL,de,IX B/24/4,11,6,1,0,arfa
 GL,de,IX B/25/1,26,15,2,0,arfa
+GL,de,IX B/25/2,15,11,4,0,lexwork
 GL,de,IX B/25/5,9,4,4,0,arfa
 GL,de,IX B/25/8,6,1,2,0,arfa
 GL,de,IX B/26/1,10,5,2,0,arfa
@@ -7060,6 +7158,7 @@ GL,de,V G/2,17,15,5,0,arfa
 GL,de,V H/1,10,6,1,0,arfa
 GL,de,V H/4,6,3,1,0,arfa
 GL,de,VI A/1/2,102,73,26,0,arfa
+GL,de,VI A/1/2/1,7,7,2,0,lexwork
 GL,de,VI A/1/2/2,16,12,11,0,arfa
 GL,de,VI A/2/1,16,11,5,0,arfa
 GL,de,VI C/1/1,261,210,95,0,arfa
@@ -7073,10 +7172,12 @@ GL,de,VI C/1/5/1,2,1,0,0,arfa
 GL,de,VI C/1/6,5,2,1,0,arfa
 GL,de,VI C/1/7,13,9,3,0,arfa
 GL,de,VI C/1/7/1,4,1,0,0,arfa
+GL,de,VI C/1/8,6,6,0,0,lexwork
 GL,de,VI C/2/1,30,10,6,0,arfa
 GL,de,VI C/2/2,16,9,2,0,arfa
 GL,de,VI C/2/3,4,1,0,0,arfa
 GL,de,VI C/4/7,10,1,1,0,arfa
+GL,de,VI D/2,1,0,0,0,lexwork
 GL,de,VI D/4,5,4,2,0,arfa
 GL,de,VI E/1/1,3,0,1,0,arfa
 GL,de,VI E/1/2,12,5,4,0,arfa
@@ -7096,9 +7197,11 @@ GL,de,VI E/22/3,0,0,0,0,arfa
 GL,de,VI E/22/4,0,0,0,0,arfa
 GL,de,VI E/22/5,3,1,2,0,arfa
 GL,de,VI E/22/6,0,0,0,0,arfa
+GL,de,VI E/22/7,12,4,2,0,lexwork
 GL,de,VI E/22/8,2,2,0,0,arfa
 GL,de,VI E/31/1,29,14,7,0,arfa
 GL,de,VI E/31/2,15,12,4,0,arfa
+GL,de,VI E/31/3,19,12,10,0,lexwork
 GL,de,VI E/31/4,4,3,2,0,arfa
 GL,de,VI E/331/1,21,10,2,0,arfa
 GL,de,VI E/331/3,21,8,6,0,arfa
@@ -7108,6 +7211,8 @@ GL,de,VI E/332/1,7,0,0,0,arfa
 GL,de,VI F/1,0,0,0,0,arfa
 GL,de,VI F/2,26,21,14,0,arfa
 GL,de,VII A/1/2,0,0,0,0,arfa
+GL,de,VII A/1/3,3,0,0,0,lexfind-pdf
+GL,de,VII A/1/6,2,0,0,0,lexfind-pdf
 GL,de,VII A/2/1,30,23,9,0,arfa
 GL,de,VII A/2/3,41,36,9,0,arfa
 GL,de,VII A/2/4,11,5,2,0,arfa
@@ -7229,6 +7334,7 @@ GL,de,VIII B/1/5,8,4,0,0,arfa
 GL,de,VIII B/1/6,3,0,1,0,arfa
 GL,de,VIII B/21/1,26,25,4,0,arfa
 GL,de,VIII B/21/4,19,11,4,0,arfa
+GL,de,VIII B/21/5,8,5,2,0,lexwork
 GL,de,VIII B/21/5/1,4,2,0,0,arfa
 GL,de,VIII B/21/6,6,4,2,0,arfa
 GL,de,VIII B/22/1/1,12,5,0,0,arfa
@@ -7370,6 +7476,8 @@ GR,de,217.340,19,14,5,0,arfa
 GR,de,217.600,21,5,1,0,arfa
 GR,de,219.050,23,14,9,0,arfa
 GR,de,219.100,15,4,7,0,arfa
+GR,de,219.130,4,0,0,0,lexfind-pdf
+GR,de,219.140,36,21,8,0,lexfind-pdf
 GR,de,219.210,5,3,1,0,arfa
 GR,de,219.300,11,1,5,0,arfa
 GR,de,219.400,8,2,0,0,arfa
@@ -7379,13 +7487,17 @@ GR,de,310.100,22,16,4,0,arfa
 GR,de,310.200,6,4,3,0,arfa
 GR,de,310.210,14,11,3,0,arfa
 GR,de,310.250,9,5,2,0,arfa
+GR,de,320.100,22,19,8,0,lexfind-pdf
 GR,de,320.110,4,2,1,0,arfa
 GR,de,320.210,19,12,0,0,arfa
+GR,de,350.100,56,49,15,0,lexfind-pdf
 GR,de,350.110,19,15,13,0,arfa
 GR,de,350.150,6,3,1,0,arfa
 GR,de,350.210,13,8,2,0,arfa
 GR,de,350.325,6,3,1,0,arfa
 GR,de,350.345,4,2,1,0,arfa
+GR,de,350.395,4,0,0,0,lexfind-pdf
+GR,de,350.400,18,14,10,0,lexfind-pdf
 GR,de,350.500,52,52,13,0,arfa
 GR,de,350.510,37,24,3,0,arfa
 GR,de,350.520,77,51,14,0,arfa
@@ -7397,10 +7509,13 @@ GR,de,370.140,1,0,0,0,arfa
 GR,de,370.300,16,14,2,0,arfa
 GR,de,370.310,4,2,1,0,arfa
 GR,de,410.100,2,0,0,0,arfa
+GR,de,420.570,4,0,0,0,lexfind-pdf
+GR,de,420.575,14,11,5,0,lexfind-pdf
 GR,de,421.000,104,68,17,0,arfa
 GR,de,421.010,75,47,18,0,arfa
 GR,de,421.030,15,11,9,0,arfa
 GR,de,421.040,23,10,7,0,arfa
+GR,de,421.160,11,5,4,0,lexfind-pdf
 GR,de,421.800,10,5,5,0,arfa
 GR,de,421.850,15,5,1,0,arfa
 GR,de,425.000,35,21,7,0,arfa
@@ -7413,12 +7528,17 @@ GR,de,425.110,27,14,2,0,arfa
 GR,de,425.130,20,12,6,0,arfa
 GR,de,425.140,26,17,8,0,arfa
 GR,de,425.150,22,13,5,0,arfa
+GR,de,425.170,18,11,3,0,lexfind-pdf
 GR,de,425.185,1,0,0,0,arfa
 GR,de,425.500,6,3,1,0,arfa
+GR,de,427.000,3,0,0,0,lexfind-pdf
+GR,de,427.010,17,12,5,0,lexfind-pdf
 GR,de,427.200,35,21,8,0,arfa
 GR,de,427.210,31,21,4,0,arfa
+GR,de,427.220,15,10,3,0,lexfind-pdf
 GR,de,430.000,56,29,7,0,arfa
 GR,de,430.100,15,6,5,0,arfa
+GR,de,430.150,15,5,3,0,lexfind-pdf
 GR,de,430.180,5,2,1,0,arfa
 GR,de,430.200,9,3,1,0,arfa
 GR,de,430.300,18,9,5,0,arfa
@@ -7431,6 +7551,8 @@ GR,de,433.150,13,4,1,0,arfa
 GR,de,433.170,4,0,4,0,arfa
 GR,de,440.100,48,31,1,0,arfa
 GR,de,440.110,33,26,8,0,arfa
+GR,de,450.100,3,0,0,0,lexfind-pdf
+GR,de,450.110,26,17,11,0,lexfind-pdf
 GR,de,450.200,27,15,5,0,arfa
 GR,de,450.250,44,26,13,0,arfa
 GR,de,470.000,16,3,3,0,arfa
@@ -7461,6 +7583,8 @@ GR,de,502.100,16,9,2,0,arfa
 GR,de,504.300,16,6,2,0,arfa
 GR,de,506.000,61,44,29,0,arfa
 GR,de,506.060,47,29,27,0,arfa
+GR,de,506.800,3,0,0,0,lexfind-pdf
+GR,de,506.810,17,9,1,1,lexfind-pdf
 GR,de,507.100,20,8,1,0,arfa
 GR,de,507.310,7,2,1,0,arfa
 GR,de,507.400,19,3,0,0,arfa
@@ -7495,8 +7619,11 @@ GR,de,546.100,16,11,2,0,arfa
 GR,de,546.250,21,17,5,0,arfa
 GR,de,546.270,15,13,8,0,arfa
 GR,de,546.500,6,3,1,0,arfa
+GR,de,546.700,3,0,0,0,lexfind-pdf
+GR,de,546.710,43,33,8,0,lexfind-pdf
 GR,de,548.100,28,16,2,0,arfa
 GR,de,548.120,19,11,3,0,arfa
+GR,de,548.130,7,2,2,0,lexfind-pdf
 GR,de,548.200,15,6,2,0,arfa
 GR,de,548.210,12,5,1,0,arfa
 GR,de,548.300,22,18,7,0,arfa
@@ -7505,12 +7632,17 @@ GR,de,549.100,9,8,0,0,arfa
 GR,de,613.000,40,64,40,0,arfa
 GR,de,613.100,44,41,13,0,arfa
 GR,de,613.140,40,25,30,0,arfa
+GR,de,613.150,3,1,0,0,lexfind-pdf
+GR,de,613.160,10,6,1,0,lexfind-pdf
+GR,de,613.170,4,0,0,0,lexfind-pdf
+GR,de,613.180,17,13,6,0,lexfind-pdf
 GR,de,613.190,5,1,0,0,arfa
 GR,de,615.100,10,6,0,0,arfa
 GR,de,618.100,33,23,1,0,arfa
 GR,de,618.110,50,36,5,0,arfa
 GR,de,618.150,9,2,2,0,arfa
 GR,de,618.170,6,0,2,0,arfa
+GR,de,618.200,8,4,2,0,lexfind-pdf
 GR,de,620.100,3,1,2,0,arfa
 GR,de,630.000,28,24,17,0,arfa
 GR,de,630.010,20,11,9,0,arfa
@@ -7520,11 +7652,26 @@ GR,de,640.110,15,5,2,0,arfa
 GR,de,710.100,56,41,11,0,arfa
 GR,de,710.110,55,48,24,0,arfa
 GR,de,710.150,11,8,8,2,arfa
+GR,de,710.200,34,27,21,0,lexfind-pdf
+GR,de,710.300,24,18,4,0,lexfind-pdf
 GR,de,710.400,13,9,4,0,arfa
 GR,de,710.600,15,12,2,0,arfa
 GR,de,720.000,193,217,112,1,arfa
 GR,de,720.015,70,52,19,0,arfa
+GR,de,720.110,5,4,2,0,lexfind-pdf
 GR,de,720.200,34,26,7,0,arfa
+GR,de,720.250,4,0,0,0,lexfind-pdf
+GR,de,720.255,4,0,0,0,lexfind-pdf
+GR,de,720.260,4,0,0,0,lexfind-pdf
+GR,de,720.265,5,0,0,0,lexfind-pdf
+GR,de,720.270,4,0,0,0,lexfind-pdf
+GR,de,720.275,4,0,0,0,lexfind-pdf
+GR,de,720.280,4,0,0,0,lexfind-pdf
+GR,de,720.290,6,1,1,0,lexfind-pdf
+GR,de,720.300,6,1,1,0,lexfind-pdf
+GR,de,720.310,6,1,1,0,lexfind-pdf
+GR,de,730.100,3,0,0,0,lexfind-pdf
+GR,de,730.110,38,27,2,0,lexfind-pdf
 GR,de,730.200,24,14,9,0,arfa
 GR,de,730.220,22,17,2,0,arfa
 GR,de,740.000,55,42,16,0,arfa
@@ -7551,6 +7698,7 @@ GR,de,760.180,7,4,4,0,arfa
 GR,de,760.300,8,5,0,0,arfa
 GR,de,780.100,7,2,0,0,arfa
 GR,de,780.110,3,2,0,0,arfa
+GR,de,780.200,12,6,3,0,lexfind-pdf
 GR,de,800.110,10,4,6,0,arfa
 GR,de,801.100,109,132,19,0,arfa
 GR,de,801.110,62,79,15,0,arfa
@@ -7559,8 +7707,12 @@ GR,de,803.100,36,29,4,0,arfa
 GR,de,803.110,23,17,2,0,arfa
 GR,de,803.200,22,14,1,0,arfa
 GR,de,803.210,17,4,0,0,arfa
+GR,de,803.500,5,0,0,0,lexfind-pdf
+GR,de,803.510,22,17,13,0,lexfind-pdf
 GR,de,803.600,6,1,1,0,arfa
 GR,de,803.610,16,13,4,0,arfa
+GR,de,803.700,4,0,0,0,lexfind-pdf
+GR,de,803.710,65,0,19,0,lexfind-pdf
 GR,de,807.100,67,60,10,0,arfa
 GR,de,807.110,43,33,20,0,arfa
 GR,de,807.700,32,29,2,0,arfa
@@ -7576,6 +7728,8 @@ GR,de,815.200,18,7,6,0,arfa
 GR,de,815.210,3,2,1,0,arfa
 GR,de,815.350,9,7,0,0,arfa
 GR,de,815.500,20,13,1,0,arfa
+GR,de,815.700,12,5,1,0,lexfind-pdf
+GR,de,815.710,12,4,1,0,lexfind-pdf
 GR,de,820.100,61,45,6,0,arfa
 GR,de,820.110,40,29,4,0,arfa
 GR,de,820.150,12,9,2,0,arfa
@@ -7598,6 +7752,8 @@ GR,de,870.130,19,16,21,0,arfa
 GR,de,870.300,7,0,0,0,arfa
 GR,de,872.100,41,32,5,0,arfa
 GR,de,872.150,36,27,15,0,arfa
+GR,de,873.350,2,0,0,0,lexfind-pdf
+GR,de,873.400,18,15,3,0,lexfind-pdf
 GR,de,873.450,5,2,2,0,arfa
 GR,de,875.100,8,3,2,0,arfa
 GR,de,877.100,21,9,4,0,arfa
@@ -7626,6 +7782,7 @@ GR,de,920.100,66,52,3,0,arfa
 GR,de,920.110,54,28,4,0,arfa
 GR,de,920.150,18,9,2,0,arfa
 GR,de,920.600,20,11,8,0,arfa
+GR,de,920.750,25,11,6,0,lexfind-pdf
 GR,de,920.800,10,4,1,0,arfa
 GR,de,932.100,34,13,8,0,arfa
 GR,de,932.160,27,17,22,0,arfa
@@ -7637,6 +7794,10 @@ GR,de,935.310,7,2,7,0,arfa
 GR,de,935.400,27,11,1,0,arfa
 GR,de,935.500,15,8,0,0,arfa
 GR,de,935.510,9,4,3,0,arfa
+GR,de,935.700,3,0,0,0,lexfind-pdf
+GR,de,935.710,73,52,11,0,lexfind-pdf
+GR,de,935.800,3,0,0,0,lexfind-pdf
+GR,de,935.810,11,6,1,0,lexfind-pdf
 GR,de,938.200,28,16,3,0,arfa
 GR,de,938.220,2,0,0,0,arfa
 GR,de,945.100,30,14,7,0,arfa
@@ -7731,6 +7892,8 @@ GR,it,217.340,19,14,5,0,arfa
 GR,it,217.600,21,5,1,0,arfa
 GR,it,219.050,23,14,9,0,arfa
 GR,it,219.100,15,4,7,0,arfa
+GR,it,219.130,4,0,0,0,lexfind-pdf
+GR,it,219.140,36,21,8,0,lexfind-pdf
 GR,it,219.210,5,3,1,0,arfa
 GR,it,219.300,11,1,5,0,arfa
 GR,it,219.400,8,2,0,0,arfa
@@ -7747,6 +7910,8 @@ GR,it,350.150,6,3,1,0,arfa
 GR,it,350.210,13,8,2,0,arfa
 GR,it,350.325,6,3,1,0,arfa
 GR,it,350.345,4,2,1,0,arfa
+GR,it,350.395,4,0,0,0,lexfind-pdf
+GR,it,350.400,18,14,10,0,lexfind-pdf
 GR,it,350.500,52,52,13,0,arfa
 GR,it,350.510,37,24,3,0,arfa
 GR,it,350.520,77,51,14,0,arfa
@@ -7758,10 +7923,13 @@ GR,it,370.140,1,0,0,0,arfa
 GR,it,370.300,16,14,2,0,arfa
 GR,it,370.310,4,2,1,0,arfa
 GR,it,410.100,2,0,0,0,arfa
+GR,it,420.570,4,0,0,0,lexfind-pdf
+GR,it,420.575,14,11,5,0,lexfind-pdf
 GR,it,421.000,104,68,17,0,arfa
 GR,it,421.010,75,47,18,0,arfa
 GR,it,421.030,15,11,9,0,arfa
 GR,it,421.040,23,10,7,0,arfa
+GR,it,421.160,11,5,4,0,lexfind-pdf
 GR,it,421.800,10,5,5,0,arfa
 GR,it,421.850,15,5,1,0,arfa
 GR,it,425.000,35,21,7,0,arfa
@@ -7776,6 +7944,8 @@ GR,it,425.140,26,17,8,0,arfa
 GR,it,425.150,22,13,5,0,arfa
 GR,it,425.185,1,0,0,0,arfa
 GR,it,425.500,6,3,1,0,arfa
+GR,it,427.000,3,0,0,0,lexfind-pdf
+GR,it,427.010,17,12,5,0,lexfind-pdf
 GR,it,427.200,35,21,8,0,arfa
 GR,it,427.210,31,21,4,0,arfa
 GR,it,430.000,56,29,7,0,arfa
@@ -7792,6 +7962,8 @@ GR,it,433.150,13,4,1,0,arfa
 GR,it,433.170,4,0,4,0,arfa
 GR,it,440.100,48,31,1,0,arfa
 GR,it,440.110,33,26,8,0,arfa
+GR,it,450.100,3,0,0,0,lexfind-pdf
+GR,it,450.110,26,17,11,0,lexfind-pdf
 GR,it,450.200,27,15,5,0,arfa
 GR,it,450.250,44,26,13,0,arfa
 GR,it,470.000,16,3,3,0,arfa
@@ -7822,6 +7994,8 @@ GR,it,502.100,16,9,2,0,arfa
 GR,it,504.300,16,6,2,0,arfa
 GR,it,506.000,61,44,29,0,arfa
 GR,it,506.060,47,29,27,0,arfa
+GR,it,506.800,3,0,0,0,lexfind-pdf
+GR,it,506.810,17,9,1,1,lexfind-pdf
 GR,it,507.100,20,8,1,0,arfa
 GR,it,507.310,7,2,1,0,arfa
 GR,it,507.400,19,3,0,0,arfa
@@ -7856,8 +8030,11 @@ GR,it,546.100,16,11,2,0,arfa
 GR,it,546.250,21,17,5,0,arfa
 GR,it,546.270,15,13,8,0,arfa
 GR,it,546.500,6,3,1,0,arfa
+GR,it,546.700,3,0,0,0,lexfind-pdf
+GR,it,546.710,43,33,7,0,lexfind-pdf
 GR,it,548.100,28,16,2,0,arfa
 GR,it,548.120,19,11,3,0,arfa
+GR,it,548.130,7,2,2,0,lexfind-pdf
 GR,it,548.200,15,6,2,0,arfa
 GR,it,548.210,12,5,1,0,arfa
 GR,it,548.300,22,18,7,0,arfa
@@ -7866,6 +8043,10 @@ GR,it,549.100,9,8,0,0,arfa
 GR,it,613.000,40,64,40,0,arfa
 GR,it,613.100,44,41,13,0,arfa
 GR,it,613.140,40,25,30,0,arfa
+GR,it,613.150,3,1,0,0,lexfind-pdf
+GR,it,613.160,10,6,1,0,lexfind-pdf
+GR,it,613.170,4,0,0,0,lexfind-pdf
+GR,it,613.180,17,13,6,0,lexfind-pdf
 GR,it,613.190,5,1,0,0,arfa
 GR,it,615.100,10,6,0,0,arfa
 GR,it,618.100,33,23,1,0,arfa
@@ -7885,7 +8066,20 @@ GR,it,710.400,13,9,4,0,arfa
 GR,it,710.600,15,12,2,0,arfa
 GR,it,720.000,193,217,108,0,arfa
 GR,it,720.015,70,52,19,0,arfa
+GR,it,720.110,5,4,2,0,lexfind-pdf
 GR,it,720.200,34,26,7,0,arfa
+GR,it,720.250,4,0,0,0,lexfind-pdf
+GR,it,720.255,4,0,0,0,lexfind-pdf
+GR,it,720.260,4,0,0,0,lexfind-pdf
+GR,it,720.265,5,0,0,0,lexfind-pdf
+GR,it,720.270,4,0,0,0,lexfind-pdf
+GR,it,720.275,3,0,0,0,lexfind-pdf
+GR,it,720.280,4,0,0,0,lexfind-pdf
+GR,it,720.290,6,1,1,0,lexfind-pdf
+GR,it,720.300,6,1,1,0,lexfind-pdf
+GR,it,720.310,6,1,1,0,lexfind-pdf
+GR,it,730.100,3,0,0,0,lexfind-pdf
+GR,it,730.110,38,27,2,0,lexfind-pdf
 GR,it,730.200,24,14,9,0,arfa
 GR,it,730.220,22,17,2,0,arfa
 GR,it,740.000,55,42,16,0,arfa
@@ -7912,6 +8106,7 @@ GR,it,760.180,7,4,4,0,arfa
 GR,it,760.300,8,5,0,0,arfa
 GR,it,780.100,7,2,0,0,arfa
 GR,it,780.110,3,2,0,0,arfa
+GR,it,780.200,12,6,3,0,lexfind-pdf
 GR,it,800.110,10,4,6,0,arfa
 GR,it,801.100,109,132,19,0,arfa
 GR,it,801.110,62,79,15,0,arfa
@@ -7920,8 +8115,12 @@ GR,it,803.100,36,29,3,0,arfa
 GR,it,803.110,23,17,2,0,arfa
 GR,it,803.200,22,14,1,0,arfa
 GR,it,803.210,17,4,0,0,arfa
+GR,it,803.500,5,0,0,0,lexfind-pdf
+GR,it,803.510,22,17,13,2,lexfind-pdf
 GR,it,803.600,6,1,1,0,arfa
 GR,it,803.610,16,13,4,0,arfa
+GR,it,803.700,5,0,0,0,lexfind-pdf
+GR,it,803.710,65,0,19,0,lexfind-pdf
 GR,it,807.100,67,60,10,0,arfa
 GR,it,807.110,43,33,20,0,arfa
 GR,it,807.700,32,29,2,0,arfa
@@ -7937,6 +8136,8 @@ GR,it,815.200,18,7,6,0,arfa
 GR,it,815.210,3,2,1,0,arfa
 GR,it,815.350,9,7,0,0,arfa
 GR,it,815.500,20,13,1,0,arfa
+GR,it,815.700,12,5,1,0,lexfind-pdf
+GR,it,815.710,12,4,1,0,lexfind-pdf
 GR,it,820.100,61,45,6,0,arfa
 GR,it,820.110,40,29,4,0,arfa
 GR,it,820.150,12,9,2,0,arfa
@@ -7959,6 +8160,8 @@ GR,it,870.130,19,16,21,0,arfa
 GR,it,870.300,7,0,0,0,arfa
 GR,it,872.100,41,32,5,0,arfa
 GR,it,872.150,36,27,15,0,arfa
+GR,it,873.350,2,0,0,0,lexfind-pdf
+GR,it,873.400,18,15,3,0,lexfind-pdf
 GR,it,873.450,5,2,2,0,arfa
 GR,it,875.100,8,3,2,0,arfa
 GR,it,877.100,21,9,4,0,arfa
@@ -7987,6 +8190,8 @@ GR,it,920.100,66,52,3,0,arfa
 GR,it,920.110,54,28,4,0,arfa
 GR,it,920.150,18,9,2,0,arfa
 GR,it,920.600,20,11,8,0,arfa
+GR,it,920.750,25,11,5,0,lexfind-pdf
+GR,it,920.760,12,0,0,0,lexfind-pdf
 GR,it,920.800,10,4,1,0,arfa
 GR,it,932.100,34,13,8,0,arfa
 GR,it,932.160,27,17,22,0,arfa
@@ -7998,6 +8203,10 @@ GR,it,935.310,7,2,7,0,arfa
 GR,it,935.400,27,11,1,0,arfa
 GR,it,935.500,15,8,0,0,arfa
 GR,it,935.510,9,4,3,0,arfa
+GR,it,935.700,3,0,0,0,lexfind-pdf
+GR,it,935.710,73,52,12,0,lexfind-pdf
+GR,it,935.800,3,0,0,0,lexfind-pdf
+GR,it,935.810,11,6,1,0,lexfind-pdf
 GR,it,938.200,28,16,3,0,arfa
 GR,it,938.220,2,0,0,0,arfa
 GR,it,945.100,30,14,7,0,arfa
@@ -8143,6 +8352,7 @@ JU,fr,176.21,31,9,4,0,pdf-layout
 JU,fr,176.210.1,3,1,0,0,pdf-layout
 JU,fr,176.210.10,2,0,0,0,pdf-layout
 JU,fr,176.210.11,2,0,0,0,pdf-layout
+JU,fr,176.210.12,2,0,0,0,lexfind-pdf
 JU,fr,176.210.2,3,1,0,0,pdf-layout
 JU,fr,176.210.3,3,1,0,0,pdf-layout
 JU,fr,176.210.4,3,1,0,0,pdf-layout
@@ -8157,6 +8367,7 @@ JU,fr,176.421,14,7,0,0,pdf-layout
 JU,fr,176.481,5,0,0,0,pdf-layout
 JU,fr,176.511,36,16,10,0,pdf-layout
 JU,fr,178.1,3,0,0,0,pdf-layout
+JU,fr,178.11,8,0,0,0,pdf-layout
 JU,fr,181.1,78,43,12,0,pdf-layout
 JU,fr,181.110,3,0,0,0,pdf-layout
 JU,fr,181.111,8,3,0,0,pdf-layout
@@ -8244,6 +8455,7 @@ JU,fr,312.5,32,19,2,0,pdf-layout
 JU,fr,312.51,12,3,0,0,pdf-layout
 JU,fr,321.1,61,15,11,0,pdf-layout
 JU,fr,324.1,17,5,2,0,pdf-layout
+JU,fr,324.111,11,0,0,0,pdf-layout
 JU,fr,325.1,20,13,3,0,pdf-layout
 JU,fr,329.1,4,0,1,0,pdf-layout
 JU,fr,329.111,2,1,0,0,pdf-layout
@@ -8504,6 +8716,7 @@ JU,fr,649.551,2,0,0,0,pdf-layout
 JU,fr,649.721,11,3,0,0,pdf-layout
 JU,fr,649.751,4,1,0,0,pdf-layout
 JU,fr,649.751.1,7,2,0,0,pdf-layout
+JU,fr,649.751.2,6,1,2,0,lexfind-pdf
 JU,fr,649.791,8,3,0,0,pdf-layout
 JU,fr,651,46,27,7,0,pdf-layout
 JU,fr,651.11,29,14,4,0,pdf-layout
@@ -8791,6 +9004,7 @@ JU,fr,935.591,3,0,0,0,pdf-layout
 JU,fr,935.91,16,7,3,0,pdf-layout
 JU,fr,935.921.1,17,8,5,0,pdf-layout
 JU,fr,935.976.1,3,1,0,0,pdf-layout
+JU,fr,935.991.1,16,0,0,0,pdf-layout
 JU,fr,935.991.2,7,4,2,0,pdf-layout
 JU,fr,935.993.1,23,9,1,0,pdf-layout
 JU,fr,935.993.2,15,9,4,0,pdf-layout
@@ -8855,6 +9069,7 @@ LU,de,150,117,62,29,0,arfa
 LU,de,151,2,0,0,0,arfa
 LU,de,152,11,4,1,0,arfa
 LU,de,155,11,4,0,0,arfa
+LU,de,160,72,54,21,0,lexwork
 LU,de,161,51,33,14,0,arfa
 LU,de,170,78,63,24,0,arfa
 LU,de,172,0,0,0,0,arfa
@@ -8991,6 +9206,7 @@ LU,de,35,25,19,3,0,arfa
 LU,de,350,35,43,25,0,arfa
 LU,de,351,16,12,18,0,arfa
 LU,de,352,45,30,6,0,lexfind-pdf
+LU,de,353,17,13,6,0,lexfind-pdf
 LU,de,354,21,16,6,0,lexfind-pdf
 LU,de,355,45,30,5,0,lexfind-pdf
 LU,de,356,7,5,4,0,arfa
@@ -9002,6 +9218,7 @@ LU,de,36c,17,11,2,0,arfa
 LU,de,37,10,0,8,0,arfa
 LU,de,370,19,12,0,0,arfa
 LU,de,371,13,11,5,0,arfa
+LU,de,372,19,14,6,0,lexwork
 LU,de,372a,21,19,2,0,arfa
 LU,de,372c,3,0,0,0,arfa
 LU,de,373,11,2,1,0,arfa
@@ -9020,6 +9237,7 @@ LU,de,401,11,4,4,0,lexfind-pdf
 LU,de,401d,16,6,6,0,lexfind-pdf
 LU,de,401m,14,12,5,0,lexfind-pdf
 LU,de,402,10,8,5,0,arfa
+LU,de,404,17,12,5,0,lexfind-pdf
 LU,de,405,35,39,11,0,arfa
 LU,de,405a,29,18,3,0,arfa
 LU,de,405b,34,19,9,0,arfa
@@ -9054,7 +9272,9 @@ LU,de,518,7,4,0,0,arfa
 LU,de,518a,5,3,3,0,arfa
 LU,de,52,89,77,19,0,arfa
 LU,de,520,43,37,10,0,lexfind-pdf
+LU,de,520a,12,8,1,0,lexwork
 LU,de,520b,43,31,12,0,arfa
+LU,de,520c,27,15,2,0,lexwork
 LU,de,520e,13,8,4,0,arfa
 LU,de,520f,18,12,4,0,arfa
 LU,de,521,52,37,16,0,arfa
@@ -9112,6 +9332,7 @@ LU,de,541m,25,16,1,0,arfa
 LU,de,541n,25,17,1,0,arfa
 LU,de,541o,17,14,9,0,arfa
 LU,de,541p,25,16,1,0,arfa
+LU,de,541q,24,19,3,0,lexwork
 LU,de,541r,25,17,2,0,arfa
 LU,de,541s,25,17,2,0,arfa
 LU,de,541t,25,17,2,0,arfa
@@ -9309,6 +9530,7 @@ LU,de,774a,18,8,6,0,arfa
 LU,de,774b,4,0,0,0,arfa
 LU,de,775,35,24,12,0,arfa
 LU,de,775a,22,12,8,0,arfa
+LU,de,775b,21,15,2,0,lexwork
 LU,de,776,21,9,12,0,arfa
 LU,de,777,29,25,10,0,arfa
 LU,de,778,30,18,16,0,arfa
@@ -9337,6 +9559,7 @@ LU,de,805,23,18,16,0,arfa
 LU,de,806,49,34,32,0,arfa
 LU,de,806a,15,11,5,0,arfa
 LU,de,806b,15,6,3,0,arfa
+LU,de,810,14,10,4,0,lexwork
 LU,de,810a,15,12,3,0,arfa
 LU,de,830,44,22,7,0,arfa
 LU,de,832,18,10,4,0,lexfind-pdf
@@ -9461,9 +9684,11 @@ LU,de,993,17,13,5,0,arfa
 LU,de,994,25,11,7,0,arfa
 NE,fr,101,107,72,8,0,ne-html
 NE,fr,102,8,1,0,0,ne-html
+NE,fr,104,2,0,0,0,lexfind-pdf
 NE,fr,104.0,3,1,0,0,ne-html
 NE,fr,104.1,2,1,0,0,ne-html
 NE,fr,107,2,0,0,0,ne-html
+NE,fr,108,13,8,6,0,ne-html
 NE,fr,120,8,4,1,0,ne-html
 NE,fr,131.0,52,17,8,0,ne-html
 NE,fr,131.1,20,6,3,0,ne-html
@@ -9489,12 +9714,14 @@ NE,fr,150.10,43,21,2,0,ne-html
 NE,fr,150.20,19,11,2,0,ne-html
 NE,fr,150.22,10,9,3,0,ne-html
 NE,fr,150.30,87,69,28,0,ne-html
+NE,fr,150.315,9,1,1,0,ne-html
 NE,fr,150.32,15,9,5,0,ne-html
 NE,fr,150.33,19,7,3,0,ne-html
 NE,fr,150.40,33,23,13,0,ne-html
 NE,fr,150.401,26,19,11,0,ne-html
 NE,fr,150.401.2,6,4,0,0,ne-html
 NE,fr,150.5,18,12,3,0,ne-html
+NE,fr,150.50,12,9,2,0,ne-html
 NE,fr,150.501,9,8,1,0,ne-html
 NE,fr,150.51,6,6,6,0,ne-html
 NE,fr,150.6,28,20,5,0,ne-html
@@ -9543,6 +9770,7 @@ NE,fr,152.511.100,5,2,0,0,ne-html
 NE,fr,152.511.102,7,4,1,0,ne-html
 NE,fr,152.511.103,5,2,0,0,ne-html
 NE,fr,152.511.104,2,1,0,0,ne-html
+NE,fr,152.511.105,11,9,1,0,ne-html
 NE,fr,152.511.106,6,3,0,0,ne-html
 NE,fr,152.511.14,21,13,1,0,ne-html
 NE,fr,152.511.16,4,3,1,0,ne-html
@@ -9562,6 +9790,7 @@ NE,fr,161.1,101,64,13,1,ne-html
 NE,fr,161.12,14,12,1,0,ne-html
 NE,fr,161.13,8,5,0,0,ne-html
 NE,fr,161.2,44,33,6,0,ne-html
+NE,fr,161.3,27,15,4,0,ne-html
 NE,fr,161.30,33,19,2,0,ne-html
 NE,fr,162.104,32,22,9,0,ne-html
 NE,fr,162.105,20,14,3,1,ne-html
@@ -9643,6 +9872,7 @@ NE,fr,323.11,16,6,1,0,ne-html
 NE,fr,340,8,3,2,0,ne-html
 NE,fr,351.0,111,87,17,1,ne-html
 NE,fr,351.01,74,48,3,0,ne-html
+NE,fr,351.4,7,2,1,0,ne-html
 NE,fr,354.2,37,25,8,0,ne-html
 NE,fr,354.21,24,19,17,0,ne-html
 NE,fr,354.22,22,15,7,0,ne-html
@@ -9650,6 +9880,8 @@ NE,fr,354.23,26,18,7,0,ne-html
 NE,fr,354.24,30,15,8,0,ne-html
 NE,fr,400.1,51,28,12,1,ne-html
 NE,fr,400.10,75,38,13,1,ne-html
+NE,fr,400.100,21,11,2,0,ne-html
+NE,fr,400.100.1,9,5,0,0,ne-html
 NE,fr,410.10,68,38,9,0,ne-html
 NE,fr,410.101,45,25,9,0,ne-html
 NE,fr,410.102,16,6,6,0,ne-html
@@ -9703,6 +9935,7 @@ NE,fr,414.11,3,3,1,0,ne-html
 NE,fr,414.110,108,96,10,0,ne-html
 NE,fr,414.110.01,52,40,11,0,ne-html
 NE,fr,414.110.02,10,9,0,0,ne-html
+NE,fr,414.110.03,10,7,0,0,ne-html
 NE,fr,414.110.06,8,4,1,0,ne-html
 NE,fr,414.110.07,5,3,0,1,ne-html
 NE,fr,414.110.1,68,47,11,1,ne-html
@@ -9772,6 +10005,7 @@ NE,fr,442.41,8,6,1,0,ne-html
 NE,fr,442.411,8,0,1,0,ne-html
 NE,fr,451.01,23,15,6,0,ne-html
 NE,fr,451.02,13,3,1,0,ne-html
+NE,fr,451.03,41,30,13,0,ne-html
 NE,fr,451.20,19,13,4,0,ne-html
 NE,fr,451.21,46,24,9,0,ne-html
 NE,fr,461.031,13,6,3,0,ne-html
@@ -9866,7 +10100,18 @@ NE,fr,631.10,3,1,0,0,ne-html
 NE,fr,631.2,4,3,2,0,ne-html
 NE,fr,631.31,28,18,5,0,ne-html
 NE,fr,633.0,53,27,10,0,ne-html
+NE,fr,633.402,4,0,0,0,lexfind-pdf
+NE,fr,633.403,3,0,0,0,lexfind-pdf
+NE,fr,633.404,3,0,0,0,lexfind-pdf
+NE,fr,633.405,5,0,0,0,lexfind-pdf
+NE,fr,633.406,4,0,0,0,lexfind-pdf
+NE,fr,633.407,6,0,0,0,lexfind-pdf
+NE,fr,633.408,3,0,0,0,lexfind-pdf
+NE,fr,633.409,3,0,0,0,lexfind-pdf
 NE,fr,633.410,4,0,1,0,ne-html
+NE,fr,633.411,4,0,0,0,lexfind-pdf
+NE,fr,633.412,4,0,0,0,lexfind-pdf
+NE,fr,633.413,3,0,0,0,lexfind-pdf
 NE,fr,633.414,5,1,1,0,ne-html
 NE,fr,635.0,30,13,5,0,ne-html
 NE,fr,635.01,5,3,0,0,ne-html
@@ -9891,7 +10136,9 @@ NE,fr,701.0,143,139,41,2,ne-html
 NE,fr,701.01,6,3,0,0,ne-html
 NE,fr,701.012,3,1,0,0,ne-html
 NE,fr,701.02,66,71,12,1,ne-html
+NE,fr,701.021,4,1,0,0,ne-html
 NE,fr,701.05,13,8,1,0,ne-html
+NE,fr,701.06,5,4,1,0,ne-html
 NE,fr,701.07,5,3,2,0,ne-html
 NE,fr,701.2,25,20,6,0,ne-html
 NE,fr,701.20,8,4,1,0,ne-html
@@ -10170,6 +10417,7 @@ NE,fr,861.101,4,3,1,0,ne-html
 NE,fr,861.102,24,16,4,0,ne-html
 NE,fr,861.103,8,2,2,0,ne-html
 NE,fr,861.104,20,5,4,0,ne-html
+NE,fr,861.105,2,2,1,0,ne-html
 NE,fr,861.106,8,3,0,0,ne-html
 NE,fr,863.10,94,53,18,0,ne-html
 NE,fr,863.102,84,50,14,0,ne-html
@@ -10344,6 +10592,7 @@ NW,de,261.31,4,4,5,0,lexwork
 NW,de,263.11,2,0,0,0,lexwork
 NW,de,263.13,4,0,0,0,lexwork
 NW,de,263.14,2,1,0,0,lexwork
+NW,de,263.2,14,8,3,0,lexwork
 NW,de,263.31,8,2,1,0,lexwork
 NW,de,263.4,13,8,1,0,lexwork
 NW,de,264.1,30,15,3,0,lexwork
@@ -10382,6 +10631,16 @@ NW,de,312.1,86,70,17,0,lexwork
 NW,de,312.11,146,106,39,0,lexwork
 NW,de,312.31,2,0,1,0,lexwork
 NW,de,312.32,2,0,0,0,lexwork
+NW,de,313.1,42,27,12,0,lexwork
+NW,de,313.11,63,39,12,0,lexwork
+NW,de,313.113,8,4,2,0,lexwork
+NW,de,313.12,24,12,5,0,lexwork
+NW,de,313.13,13,6,9,0,lexwork
+NW,de,313.22,6,3,3,0,lexwork
+NW,de,313.23,25,12,6,0,lexwork
+NW,de,313.24,14,9,5,0,lexwork
+NW,de,313.53,20,15,5,0,lexwork
+NW,de,313.71,13,8,3,0,lexwork
 NW,de,314.1,33,20,10,0,lexwork
 NW,de,314.11,91,54,18,0,lexwork
 NW,de,314.111,13,11,7,0,lexwork
@@ -10467,6 +10726,17 @@ NW,de,632.1,16,15,2,0,lexwork
 NW,de,641.1,38,35,11,0,lexwork
 NW,de,641.11,47,25,22,0,lexwork
 NW,de,641.2,17,12,2,0,lexwork
+NW,de,642.1,25,18,7,0,lexwork
+NW,de,642.12,15,12,6,0,lexwork
+NW,de,642.121,24,18,6,0,lexwork
+NW,de,642.31,2,1,0,0,lexwork
+NW,de,642.32,4,2,0,0,lexwork
+NW,de,642.33,16,12,1,0,lexwork
+NW,de,642.34,15,11,1,0,lexwork
+NW,de,642.35,2,1,1,0,lexwork
+NW,de,642.41,4,1,0,0,lexwork
+NW,de,642.42,5,1,0,0,lexwork
+NW,de,642.43,3,0,0,0,lexwork
 NW,de,651.1,24,12,9,0,lexwork
 NW,de,651.112,11,9,6,1,lexwork
 NW,de,651.121,16,7,2,0,lexwork
@@ -10526,6 +10796,7 @@ NW,de,742.1,39,38,19,0,lexwork
 NW,de,742.111,5,2,0,0,lexwork
 NW,de,742.112,14,12,5,0,lexwork
 NW,de,742.113,17,10,4,0,lexwork
+NW,de,742.114,4,0,0,0,lexfind-pdf
 NW,de,742.114.1,2,0,0,0,lexwork
 NW,de,742.115,6,3,4,0,lexwork
 NW,de,742.116,4,0,1,0,lexwork
@@ -10633,6 +10904,7 @@ NW,de,932.2,73,52,14,0,lexwork
 NW,de,932.3,11,6,1,0,lexwork
 OW,de,101.0,122,75,21,1,lexwork
 OW,de,101.1,2,0,0,0,lexwork
+OW,de,101.2,4,0,0,0,lexfind-pdf
 OW,de,101.3,2,0,0,0,lexwork
 OW,de,111.2,33,21,2,0,lexwork
 OW,de,111.21,28,23,14,0,lexwork
@@ -10655,7 +10927,9 @@ OW,de,130.3,22,13,2,0,lexwork
 OW,de,130.4,16,13,4,0,lexwork
 OW,de,130.41,16,2,2,0,lexwork
 OW,de,131.1,18,15,7,0,lexwork
+OW,de,131.111,4,3,0,0,lexwork
 OW,de,131.21,17,10,4,0,lexwork
+OW,de,131.3,13,12,8,0,lexwork
 OW,de,131.314,9,7,1,0,lexwork
 OW,de,131.4,17,15,2,0,lexwork
 OW,de,131.411,12,4,3,0,lexwork
@@ -10795,6 +11069,7 @@ OW,de,416.213,8,7,2,0,lexwork
 OW,de,416.214,8,3,0,0,lexwork
 OW,de,416.71,14,9,5,0,lexfind-pdf
 OW,de,416.72,8,4,0,0,lexfind-pdf
+OW,de,416.76,4,0,0,0,lexfind-pdf
 OW,de,416.77,6,3,1,0,lexfind-pdf
 OW,de,416.78,6,3,1,0,lexfind-pdf
 OW,de,416.88,25,12,6,0,lexfind-pdf
@@ -10809,6 +11084,17 @@ OW,de,419.311,9,6,2,0,lexwork
 OW,de,451.1,25,14,13,0,lexwork
 OW,de,451.111,8,7,5,0,lexwork
 OW,de,451.21,35,21,3,0,lexwork
+OW,de,451.311,2,0,0,0,lexfind-pdf
+OW,de,451.312,2,0,0,0,lexfind-pdf
+OW,de,451.313,2,0,0,0,lexfind-pdf
+OW,de,451.314,2,0,0,0,lexfind-pdf
+OW,de,451.315,3,0,0,0,lexfind-pdf
+OW,de,451.316,3,0,0,0,lexfind-pdf
+OW,de,451.317,3,0,0,0,lexfind-pdf
+OW,de,451.318,3,0,0,0,lexfind-pdf
+OW,de,451.319,3,0,0,0,lexfind-pdf
+OW,de,451.320,3,0,0,0,lexfind-pdf
+OW,de,451.411,4,0,0,0,lexfind-pdf
 OW,de,451.511,11,5,3,0,lexwork
 OW,de,454.111,15,2,5,0,lexwork
 OW,de,510.1,63,49,27,0,lexwork
@@ -10866,10 +11152,14 @@ OW,de,641.416,9,3,0,0,lexwork
 OW,de,641.418,6,1,0,0,lexwork
 OW,de,641.419,8,3,2,0,lexwork
 OW,de,641.420,14,6,1,0,lexwork
+OW,de,641.421,24,16,6,0,lexwork
 OW,de,641.422,6,3,3,0,lexfind-pdf
 OW,de,641.427,11,9,2,0,lexwork
 OW,de,641.428,3,2,0,0,lexwork
 OW,de,641.51,5,4,2,0,lexfind-pdf
+OW,de,641.52,2,0,0,0,lexfind-pdf
+OW,de,641.53,2,0,0,0,lexfind-pdf
+OW,de,641.54,3,0,0,0,lexfind-pdf
 OW,de,643.1,26,11,4,0,lexwork
 OW,de,643.11,10,6,4,0,lexwork
 OW,de,643.111,10,7,4,0,lexwork
@@ -10897,6 +11187,8 @@ OW,de,661.112,14,0,0,0,lexfind-pdf
 OW,de,661.2,10,1,2,0,lexwork
 OW,de,663.1,25,19,13,0,lexwork
 OW,de,663.111,15,9,2,0,lexwork
+OW,de,665.11,2,0,0,0,lexfind-pdf
+OW,de,665.2,2,0,0,0,lexfind-pdf
 OW,de,710.1,133,116,33,0,lexwork
 OW,de,710.111,9,4,1,0,lexwork
 OW,de,710.112,9,4,4,0,lexwork
@@ -10910,6 +11202,7 @@ OW,de,710.53,3,0,1,0,lexwork
 OW,de,710.54,3,0,1,0,lexwork
 OW,de,720.11,75,46,7,0,lexwork
 OW,de,720.115,4,2,3,0,lexwork
+OW,de,720.21,3,0,0,0,lexfind-pdf
 OW,de,720.3,15,5,0,0,lexwork
 OW,de,720.31,12,7,2,0,lexwork
 OW,de,720.51,20,12,3,0,lexwork
@@ -10939,16 +11232,21 @@ OW,de,752.60,16,6,2,0,lexfind-pdf
 OW,de,752.61,16,10,2,0,lexfind-pdf
 OW,de,760.1,22,17,4,0,lexwork
 OW,de,771.1,20,7,9,0,lexwork
+OW,de,771.2,23,14,5,0,lexwork
 OW,de,771.4,28,16,11,0,lexwork
+OW,de,771.411,2,0,0,0,lexfind-pdf
 OW,de,772.1,15,13,6,0,lexwork
 OW,de,772.111,2,1,3,0,lexwork
 OW,de,772.2,5,4,0,0,lexwork
+OW,de,772.42,2,0,0,0,lexfind-pdf
+OW,de,772.51,2,0,0,0,lexfind-pdf
 OW,de,772.611,5,1,1,0,lexwork
 OW,de,774.11,27,18,6,0,lexwork
 OW,de,774.111,10,7,0,0,lexwork
 OW,de,774.115,10,8,1,0,lexwork
 OW,de,774.2,15,8,3,0,lexwork
 OW,de,774.3,16,9,2,0,lexwork
+OW,de,774.4,4,0,0,0,lexfind-pdf
 OW,de,775.111,8,1,4,1,lexwork
 OW,de,775.211,4,1,0,0,lexfind-pdf
 OW,de,776.1,18,14,6,0,lexwork
@@ -10965,20 +11263,34 @@ OW,de,783.112,6,4,3,0,lexwork
 OW,de,783.113,5,3,2,0,lexwork
 OW,de,783.114,11,6,3,0,lexwork
 OW,de,783.21,19,15,1,0,lexwork
+OW,de,783.3,6,0,0,0,lexfind-pdf
+OW,de,783.5,4,0,0,0,lexfind-pdf
 OW,de,786.11,43,28,6,0,lexwork
 OW,de,786.111,24,14,7,0,lexwork
 OW,de,786.112,9,7,0,0,lexwork
 OW,de,786.21,9,2,1,0,lexwork
+OW,de,786.41,3,0,0,0,lexfind-pdf
 OW,de,786.42,3,0,1,0,lexwork
+OW,de,786.43,3,0,0,0,lexfind-pdf
+OW,de,786.45,3,0,0,0,lexfind-pdf
+OW,de,786.46,3,0,0,0,lexfind-pdf
 OW,de,786.47,3,0,0,0,lexwork
+OW,de,786.48,3,0,0,0,lexfind-pdf
 OW,de,786.49,3,0,1,0,lexwork
+OW,de,786.50,5,0,0,0,lexfind-pdf
+OW,de,786.51,3,0,0,0,lexfind-pdf
 OW,de,786.52,3,0,1,0,lexwork
+OW,de,786.53,3,0,0,0,lexfind-pdf
+OW,de,786.54,3,0,0,0,lexfind-pdf
+OW,de,786.55,3,0,0,0,lexfind-pdf
+OW,de,786.56,3,0,0,0,lexfind-pdf
 OW,de,786.57,3,0,1,0,lexwork
 OW,de,786.58,3,0,1,0,lexwork
 OW,de,786.59,3,0,1,0,lexwork
 OW,de,810.1,81,67,39,1,lexwork
 OW,de,810.111,23,19,18,0,lexwork
 OW,de,810.12,7,3,1,0,lexwork
+OW,de,810.13,4,0,0,0,lexfind-pdf
 OW,de,810.211,17,13,2,0,lexwork
 OW,de,811.111,2,1,0,0,lexwork
 OW,de,811.6,12,5,2,0,lexwork
@@ -10989,6 +11301,9 @@ OW,de,814.411,3,2,0,0,lexwork
 OW,de,816.11,11,8,4,0,lexwork
 OW,de,816.2,24,22,6,0,lexfind-pdf
 OW,de,816.27,4,0,0,0,lexwork
+OW,de,816.271,2,0,0,0,lexfind-pdf
+OW,de,816.272,2,0,0,0,lexfind-pdf
+OW,de,816.273,2,0,0,0,lexfind-pdf
 OW,de,817.11,24,12,3,0,lexwork
 OW,de,818.1,41,25,10,0,lexwork
 OW,de,818.111,9,2,4,0,lexwork
@@ -11010,6 +11325,7 @@ OW,de,841.11,11,1,1,0,lexwork
 OW,de,841.311,7,1,1,0,lexwork
 OW,de,843.11,7,4,0,0,lexwork
 OW,de,843.21,12,5,4,0,lexwork
+OW,de,843.3,14,12,2,0,lexwork
 OW,de,844.1,28,17,7,0,lexfind-pdf
 OW,de,844.2,29,17,7,0,lexfind-pdf
 OW,de,851.1,8,4,1,0,lexwork
@@ -11039,6 +11355,9 @@ OW,de,870.111,4,2,0,0,lexwork
 OW,de,870.12,8,5,2,0,lexwork
 OW,de,870.125,1,0,0,0,lexwork
 OW,de,870.2,7,2,0,0,lexfind-pdf
+OW,de,870.31,3,0,0,0,lexfind-pdf
+OW,de,870.41,5,0,0,0,lexfind-pdf
+OW,de,870.61,4,0,0,0,lexfind-pdf
 OW,de,870.7,12,7,2,0,lexwork
 OW,de,870.711,7,4,0,0,lexwork
 OW,de,874.1,24,11,8,0,lexwork
@@ -11205,6 +11524,7 @@ SG,de,215.1,89,46,15,0,arfa
 SG,de,215.11,50,27,8,0,arfa
 SG,de,215.110,32,24,18,0,arfa
 SG,de,215.111,19,8,5,0,arfa
+SG,de,215.15,4,0,0,0,lexfind-pdf
 SG,de,215.180,11,6,0,0,arfa
 SG,de,215.351,9,4,1,0,arfa
 SG,de,215.352,8,5,2,0,arfa
@@ -11360,6 +11680,7 @@ SG,de,326.310,0,0,0,0,arfa
 SG,de,326.311,17,10,7,0,arfa
 SG,de,331.11,22,20,14,0,arfa
 SG,de,331.111,51,32,14,0,arfa
+SG,de,331.112,4,3,2,0,lexwork
 SG,de,331.2,25,14,8,0,arfa
 SG,de,331.21,17,11,4,0,arfa
 SG,de,331.41,1,1,0,0,arfa
@@ -11393,6 +11714,7 @@ SG,de,381.11,14,4,10,0,arfa
 SG,de,381.12,23,15,10,0,arfa
 SG,de,381.18,19,7,9,0,arfa
 SG,de,381.181,5,1,0,0,arfa
+SG,de,381.19,18,5,9,0,lexwork
 SG,de,381.21,10,7,3,0,arfa
 SG,de,381.3,0,0,0,0,arfa
 SG,de,381.30,0,0,0,0,arfa
@@ -11727,6 +12049,7 @@ SG,de,853.163,5,2,0,0,arfa
 SG,de,853.164,5,2,0,0,arfa
 SG,de,854.1,49,31,23,0,arfa
 SG,de,854.11,35,18,9,0,arfa
+SG,de,854.2,2,0,0,0,lexfind-pdf
 SG,de,854.311,13,3,1,0,arfa
 SG,de,854.312,27,19,7,0,arfa
 SG,de,854.350,0,0,0,0,arfa
@@ -11863,6 +12186,7 @@ SH,de,173.100,2,0,0,0,lexwork
 SH,de,173.122,9,3,1,0,lexwork
 SH,de,173.151,11,11,2,0,lexwork
 SH,de,173.200,111,84,31,0,lexwork
+SH,de,173.201,6,3,1,0,lexwork
 SH,de,173.800,16,11,0,0,lexwork
 SH,de,173.811,5,4,0,0,lexwork
 SH,de,173.812,18,15,6,0,lexwork
@@ -11993,6 +12317,7 @@ SH,de,412.101,75,53,21,0,lexwork
 SH,de,412.102,10,10,6,0,lexwork
 SH,de,412.103,6,4,0,0,lexwork
 SH,de,412.104,14,9,5,0,lexwork
+SH,de,412.105,6,4,3,0,lexwork
 SH,de,412.108,20,15,5,0,lexwork
 SH,de,412.110,2,1,0,0,lexwork
 SH,de,412.120,2,0,0,0,lexwork
@@ -12195,6 +12520,7 @@ SH,de,837.302,6,3,2,0,lexwork
 SH,de,842.110,8,3,0,0,lexwork
 SH,de,843.110,11,4,1,0,lexwork
 SH,de,850.100,61,50,10,0,lexwork
+SH,de,850.110,1,0,1,0,lexwork
 SH,de,850.111,78,61,10,0,lexwork
 SH,de,850.130,43,34,10,0,lexwork
 SH,de,857.501,5,3,1,0,lexwork
@@ -12243,10 +12569,13 @@ SH,de,960.112,4,1,0,0,lexwork
 SH,de,970.110,5,0,0,0,lexwork
 SO,de,111.1,149,101,28,1,arfa
 SO,de,111.23,2,0,0,0,arfa
+SO,de,111.24,3,0,0,0,lexfind-pdf
 SO,de,111.31,18,15,3,0,arfa
 SO,de,111.32,18,10,4,0,arfa
 SO,de,111.51,18,0,1,0,lexfind-pdf
+SO,de,111.52,4,0,0,0,lexfind-pdf
 SO,de,111.53,15,5,1,0,lexfind-pdf
+SO,de,111.531,4,0,0,0,lexfind-pdf
 SO,de,112.11,34,19,6,0,arfa
 SO,de,112.12,13,9,4,0,arfa
 SO,de,113.111,174,126,32,0,arfa
@@ -12300,6 +12629,7 @@ SO,de,125.415,8,6,2,0,arfa
 SO,de,125.432.2,2,0,0,0,arfa
 SO,de,125.434.1,2,0,0,0,arfa
 SO,de,125.71,38,24,5,0,arfa
+SO,de,125.751.3,2,0,0,0,lexfind-pdf
 SO,de,125.81,9,7,1,0,arfa
 SO,de,125.922,16,11,2,0,arfa
 SO,de,125.932,28,23,5,0,arfa
@@ -12362,11 +12692,17 @@ SO,de,212.477.2,1,0,0,0,arfa
 SO,de,212.478.3,6,1,0,0,arfa
 SO,de,212.478.31,3,0,0,0,arfa
 SO,de,212.478.41,45,23,8,0,arfa
+SO,de,212.478.411,5,0,0,0,lexfind-pdf
 SO,de,212.478.42,41,29,3,0,arfa
 SO,de,212.478.43,5,0,0,0,arfa
 SO,de,212.478.451,12,8,23,0,arfa
+SO,de,212.478.452,3,0,0,0,lexfind-pdf
 SO,de,212.555,11,5,1,0,arfa
 SO,de,221.2,26,18,7,0,arfa
+SO,de,225.51,2,0,0,0,lexfind-pdf
+SO,de,225.53,2,0,0,0,lexfind-pdf
+SO,de,225.54,2,0,0,0,lexfind-pdf
+SO,de,225.55,2,0,0,0,lexfind-pdf
 SO,de,227.1,3,1,0,0,lexfind-pdf
 SO,de,233.21,7,0,0,0,lexfind-pdf
 SO,de,233.23,3,0,0,0,lexfind-pdf
@@ -12386,15 +12722,18 @@ SO,de,331.17,61,51,12,0,arfa
 SO,de,331.231,2,2,0,0,lexfind-pdf
 SO,de,333.111,24,4,8,0,lexfind-pdf
 SO,de,411.211,11,6,4,0,lexfind-pdf
+SO,de,411.212,5,0,0,0,lexfind-pdf
 SO,de,411.214.1,17,10,3,0,arfa
-SO,de,411.214.2,1,0,0,0,lexfind-pdf
+SO,de,411.214.2,2,0,0,0,lexfind-pdf
 SO,de,411.241,21,12,3,1,lexfind-pdf
 SO,de,411.251,14,13,5,0,arfa
+SO,de,411.252,2,0,0,0,lexfind-pdf
 SO,de,411.254,14,12,4,0,arfa
 SO,de,411.261,27,20,6,0,arfa
 SO,de,411.263.2,20,15,5,0,arfa
 SO,de,411.264,23,11,4,0,lexfind-pdf
 SO,de,411.265,17,12,5,0,arfa
+SO,de,411.265.1,3,0,0,0,lexfind-pdf
 SO,de,411.271,11,6,1,0,arfa
 SO,de,411.29,18,10,5,0,arfa
 SO,de,413.111,120,81,46,0,arfa
@@ -12466,7 +12805,13 @@ SO,de,419.12,36,21,14,0,arfa
 SO,de,423.31,15,0,0,1,lexfind-pdf
 SO,de,423.32,41,13,3,1,lexfind-pdf
 SO,de,423.33,44,0,0,0,lexfind-pdf
+SO,de,423.355.1,3,0,0,0,lexfind-pdf
+SO,de,423.373.11,3,0,0,0,lexfind-pdf
+SO,de,423.373.21,2,0,0,0,lexfind-pdf
+SO,de,423.378.1,2,0,0,0,lexfind-pdf
+SO,de,423.378.21,5,0,0,0,lexfind-pdf
 SO,de,423.541,3,1,0,0,arfa
+SO,de,423.543,6,0,0,0,lexfind-pdf
 SO,de,423.581.1,0,0,0,0,arfa
 SO,de,423.581.2,2,1,1,1,arfa
 SO,de,423.582.1,5,0,0,0,arfa
@@ -12475,9 +12820,11 @@ SO,de,423.751,5,0,0,0,arfa
 SO,de,423.761,4,0,0,0,arfa
 SO,de,423.771,15,5,1,2,lexfind-pdf
 SO,de,423.772,7,3,4,0,arfa
+SO,de,424.542,6,0,0,0,lexfind-pdf
 SO,de,424.581.1,20,8,4,0,arfa
 SO,de,425.131,12,5,0,0,lexfind-pdf
 SO,de,425.131.1,6,0,0,0,lexfind-pdf
+SO,de,425.132,3,0,0,0,lexfind-pdf
 SO,de,431.11,6,8,6,0,arfa
 SO,de,431.115,20,14,10,0,arfa
 SO,de,431.117,7,4,1,0,arfa
@@ -12489,8 +12836,13 @@ SO,de,435.146,14,5,1,0,arfa
 SO,de,435.148.5,1,0,0,0,arfa
 SO,de,436.11,42,26,7,0,arfa
 SO,de,436.911,14,11,2,2,lexfind-pdf
+SO,de,436.912,6,0,0,0,lexfind-pdf
+SO,de,436.913,5,0,0,0,lexfind-pdf
 SO,de,436.914.1,15,6,4,0,lexfind-pdf
-SO,de,436.914.3,1,0,0,0,lexfind-pdf
+SO,de,436.914.2,3,0,0,0,lexfind-pdf
+SO,de,436.914.3,9,0,0,0,lexfind-pdf
+SO,de,436.915,7,0,0,0,lexfind-pdf
+SO,de,436.916,6,0,0,0,lexfind-pdf
 SO,de,436.931,7,1,1,1,lexfind-pdf
 SO,de,436.932,8,3,2,2,lexfind-pdf
 SO,de,511.11,53,61,25,0,arfa
@@ -12502,9 +12854,12 @@ SO,de,511.155.1,20,14,1,0,arfa
 SO,de,511.511,17,9,4,0,arfa
 SO,de,511.513,25,9,2,0,arfa
 SO,de,511.514,17,13,6,0,arfa
+SO,de,511.514.1,4,0,0,0,lexfind-pdf
 SO,de,511.515,21,16,6,0,lexfind-pdf
+SO,de,511.515.1,5,0,0,0,lexfind-pdf
 SO,de,511.516,45,30,5,0,lexfind-pdf
 SO,de,511.541,12,11,1,0,lexfind-pdf
+SO,de,511.541.1,2,0,0,0,lexfind-pdf
 SO,de,511.551.1,16,7,0,1,lexfind-pdf
 SO,de,511.551.11,16,8,0,1,lexfind-pdf
 SO,de,511.551.2,18,5,2,0,arfa
@@ -12515,6 +12870,7 @@ SO,de,512.115.2,6,0,0,0,lexfind-pdf
 SO,de,512.153,16,7,2,0,arfa
 SO,de,512.211,23,15,3,0,arfa
 SO,de,512.251,10,3,2,0,arfa
+SO,de,512.351.1,21,0,0,0,lexfind-pdf
 SO,de,512.351.2,9,2,0,0,lexfind-pdf
 SO,de,512.354,2,0,0,0,arfa
 SO,de,512.41,9,5,2,0,arfa
@@ -12565,7 +12921,16 @@ SO,de,614.175.51,3,0,0,0,arfa
 SO,de,614.175.61,6,0,0,1,lexfind-pdf
 SO,de,614.175.611,11,6,1,0,arfa
 SO,de,614.175.62,3,0,0,0,arfa
+SO,de,614.352.1,2,0,0,0,lexfind-pdf
 SO,de,614.352.103,5,0,1,0,arfa
+SO,de,614.352.105,2,0,0,0,lexfind-pdf
+SO,de,614.352.108,2,0,0,0,lexfind-pdf
+SO,de,614.352.109,2,0,0,0,lexfind-pdf
+SO,de,614.352.110,3,0,0,0,lexfind-pdf
+SO,de,614.352.111,2,0,0,0,lexfind-pdf
+SO,de,614.352.112,3,0,0,0,lexfind-pdf
+SO,de,614.352.113,2,0,0,0,lexfind-pdf
+SO,de,614.352.115,2,0,0,0,lexfind-pdf
 SO,de,614.352.21,4,1,0,0,lexfind-pdf
 SO,de,614.51,4,3,1,0,arfa
 SO,de,614.61,7,3,0,0,arfa
@@ -12574,9 +12939,11 @@ SO,de,614.71,18,10,5,0,arfa
 SO,de,614.72,8,5,7,0,arfa
 SO,de,614.81,16,6,4,0,arfa
 SO,de,615.11,162,48,131,0,arfa
+SO,de,615.157.5,2,0,0,0,lexfind-pdf
 SO,de,617.11,4,4,1,0,arfa
 SO,de,618.111,100,82,31,0,arfa
 SO,de,618.112,75,47,20,0,arfa
+SO,de,618.112.1,2,0,0,0,lexfind-pdf
 SO,de,618.112.21,4,0,0,0,arfa
 SO,de,618.112.23,3,0,0,0,arfa
 SO,de,618.112.24,14,11,4,0,arfa
@@ -12593,7 +12960,9 @@ SO,de,625.11,26,18,8,0,arfa
 SO,de,625.12,29,26,11,0,arfa
 SO,de,625.711,11,0,0,0,arfa
 SO,de,625.721,11,2,0,0,arfa
+SO,de,625.731,3,0,0,0,lexfind-pdf
 SO,de,625.732,9,0,0,0,lexfind-pdf
+SO,de,625.733,10,0,0,0,lexfind-pdf
 SO,de,626.11,42,34,14,0,arfa
 SO,de,626.12,59,43,19,0,arfa
 SO,de,626.15,21,8,2,0,arfa
@@ -12602,6 +12971,7 @@ SO,de,711.1,164,128,24,0,arfa
 SO,de,711.15,18,17,2,0,arfa
 SO,de,711.16,15,5,1,0,arfa
 SO,de,711.18,16,11,0,0,arfa
+SO,de,711.181,12,6,7,0,lexwork
 SO,de,711.25,15,7,2,0,arfa
 SO,de,711.27,15,5,2,0,arfa
 SO,de,711.271,6,4,3,0,arfa
@@ -12609,15 +12979,19 @@ SO,de,711.31,28,17,10,0,arfa
 SO,de,711.41,56,30,7,0,arfa
 SO,de,711.515,10,4,1,0,arfa
 SO,de,711.61,73,65,11,0,arfa
-SO,de,711.63,1,0,0,0,lexfind-pdf
+SO,de,711.63,3,0,0,0,lexfind-pdf
 SO,de,711.64,8,4,2,0,arfa
 SO,de,711.65,15,10,2,0,arfa
 SO,de,712.14,30,15,7,0,arfa
 SO,de,712.15,182,104,30,0,arfa
 SO,de,712.16,52,34,7,0,arfa
+SO,de,712.591.1,6,0,0,0,lexfind-pdf
+SO,de,712.591.2,2,0,0,0,lexfind-pdf
 SO,de,712.921,7,0,0,0,arfa
 SO,de,712.922,23,13,6,0,arfa
 SO,de,721.521,22,16,13,0,lexfind-pdf
+SO,de,721.53,2,0,0,0,lexfind-pdf
+SO,de,721.531,2,0,0,0,lexfind-pdf
 SO,de,721.532,65,53,37,0,arfa
 SO,de,721.54,7,4,1,0,arfa
 SO,de,721.55,16,11,6,0,arfa
@@ -12625,6 +12999,8 @@ SO,de,725.11,36,25,3,0,arfa
 SO,de,725.112,16,6,3,0,arfa
 SO,de,725.116.1,18,9,4,0,lexfind-pdf
 SO,de,725.118.1,9,0,0,0,lexfind-pdf
+SO,de,725.124.31,2,0,0,0,lexfind-pdf
+SO,de,725.124.32,4,0,0,0,lexfind-pdf
 SO,de,725.126,9,1,1,0,arfa
 SO,de,725.21,25,16,1,0,arfa
 SO,de,728.111,15,5,0,1,lexfind-pdf
@@ -12632,6 +13008,7 @@ SO,de,728.121,14,0,0,0,arfa
 SO,de,732.1,13,11,4,0,arfa
 SO,de,732.11,15,10,12,0,arfa
 SO,de,733.11,42,14,9,0,arfa
+SO,de,733.21,5,0,0,0,lexfind-pdf
 SO,de,733.31,15,3,0,0,lexfind-pdf
 SO,de,734.411,4,0,0,0,arfa
 SO,de,734.421,7,0,0,0,arfa
@@ -12639,16 +13016,22 @@ SO,de,734.431,4,0,0,0,arfa
 SO,de,734.432,3,0,0,0,arfa
 SO,de,734.441,4,0,0,0,arfa
 SO,de,734.451,5,0,0,0,arfa
+SO,de,735.211,12,0,0,0,lexfind-pdf
+SO,de,735.212,4,0,0,0,lexfind-pdf
 SO,de,735.411,5,1,0,0,arfa
 SO,de,735.421,7,2,0,0,lexfind-pdf
+SO,de,735.431,2,0,0,0,lexfind-pdf
+SO,de,735.432,7,0,0,0,lexfind-pdf
 SO,de,735.441,7,1,1,0,arfa
 SO,de,735.451,6,0,1,0,arfa
 SO,de,735.452,3,0,0,0,arfa
 SO,de,735.453,4,0,0,0,arfa
+SO,de,735.454,3,0,0,0,lexfind-pdf
 SO,de,736.12,27,15,9,0,arfa
 SO,de,737.1,7,1,0,0,arfa
 SO,de,737.121,2,0,1,0,arfa
 SO,de,738.1,18,14,3,0,lexfind-pdf
+SO,de,738.2,5,0,0,0,lexfind-pdf
 SO,de,739.1,8,6,0,0,arfa
 SO,de,811.11,66,62,40,0,arfa
 SO,de,811.12,29,24,22,0,arfa
@@ -12685,6 +13068,7 @@ SO,de,832.215,7,5,3,0,arfa
 SO,de,835.1,6,2,0,0,arfa
 SO,de,836.11,8,8,1,0,arfa
 SO,de,837.33,43,34,11,0,arfa
+SO,de,837.331,3,0,0,0,lexfind-pdf
 SO,de,837.531,8,8,3,0,arfa
 SO,de,837.532,10,9,4,0,arfa
 SO,de,837.533,9,7,2,0,arfa
@@ -12706,7 +13090,9 @@ SO,de,926.712.1,3,1,1,0,arfa
 SO,de,931.11,42,35,5,0,arfa
 SO,de,931.12,64,46,23,0,arfa
 SO,de,931.345,19,11,5,0,lexfind-pdf
+SO,de,931.345.1,5,0,0,0,lexfind-pdf
 SO,de,931.72,12,9,2,0,arfa
+SO,de,931.73,2,0,0,0,lexfind-pdf
 SO,de,940.11,106,80,45,0,arfa
 SO,de,940.12,42,28,14,0,arfa
 SO,de,940.20,13,7,4,0,arfa
@@ -12717,6 +13103,7 @@ SO,de,941.25,14,8,0,0,arfa
 SO,de,941.26,2,1,1,0,arfa
 SO,de,943.11,13,8,6,0,arfa
 SZ,de,100.100,92,71,14,0,lexfind-pdf
+SZ,de,100.111,3,0,0,0,lexfind-pdf
 SZ,de,110.100,22,12,3,0,lexfind-pdf
 SZ,de,110.111,23,17,9,0,lexfind-pdf
 SZ,de,111.110,28,17,6,0,lexfind-pdf
@@ -12740,6 +13127,7 @@ SZ,de,140.610,24,18,7,0,lexfind-pdf
 SZ,de,140.611,24,20,3,0,lexfind-pdf
 SZ,de,140.700,17,14,9,0,lexfind-pdf
 SZ,de,142.110,99,83,24,1,lexfind-pdf
+SZ,de,142.120,4,0,0,0,lexfind-pdf
 SZ,de,142.211,3,1,0,0,lexfind-pdf
 SZ,de,143.110,31,24,6,0,lexfind-pdf
 SZ,de,143.111,18,2,9,0,lexfind-pdf
@@ -12760,7 +13148,9 @@ SZ,de,153.111,52,31,24,0,lexfind-pdf
 SZ,de,154.100,21,17,7,0,lexfind-pdf
 SZ,de,154.111,12,9,3,0,lexfind-pdf
 SZ,de,160.110,13,0,2,0,lexfind-pdf
+SZ,de,160.210,2,0,0,0,lexfind-pdf
 SZ,de,160.210.1,40,29,14,0,lexfind-pdf
+SZ,de,160.310,2,0,0,0,lexfind-pdf
 SZ,de,160.310.1,57,36,9,0,lexfind-pdf
 SZ,de,171.111,15,3,0,0,lexfind-pdf
 SZ,de,171.211,17,5,0,0,lexfind-pdf
@@ -12776,12 +13166,15 @@ SZ,de,172.230,22,12,0,0,lexfind-pdf
 SZ,de,172.311,34,25,7,0,lexfind-pdf
 SZ,de,172.410,3,0,0,0,lexfind-pdf
 SZ,de,172.410.1,5,0,2,0,lexfind-pdf
+SZ,de,172.411,2,0,0,0,lexfind-pdf
 SZ,de,172.611,4,4,0,0,lexfind-pdf
 SZ,de,173.111,36,13,1,0,lexfind-pdf
+SZ,de,180.110,2,0,0,0,lexfind-pdf
 SZ,de,180.110.1,38,27,2,0,lexfind-pdf
 SZ,de,210.100,95,73,17,1,lexfind-pdf
 SZ,de,210.210,23,20,5,0,lexfind-pdf
 SZ,de,211.111,18,13,3,0,lexfind-pdf
+SZ,de,211.210,2,0,0,0,lexfind-pdf
 SZ,de,211.210.1,35,23,3,0,lexfind-pdf
 SZ,de,211.210.2,18,9,5,0,lexfind-pdf
 SZ,de,211.210.3,14,10,4,0,lexfind-pdf
@@ -12825,6 +13218,7 @@ SZ,de,234.110,85,53,31,0,lexfind-pdf
 SZ,de,234.111,24,21,9,0,lexfind-pdf
 SZ,de,234.112,15,11,6,0,lexfind-pdf
 SZ,de,250.100,9,6,1,0,lexfind-pdf
+SZ,de,250.210,3,0,0,0,lexfind-pdf
 SZ,de,250.210.1,24,14,8,6,lexfind-pdf
 SZ,de,250.311,56,40,17,1,lexfind-pdf
 SZ,de,270.110,21,10,4,0,lexfind-pdf
@@ -12833,10 +13227,12 @@ SZ,de,280.211,18,11,9,0,lexfind-pdf
 SZ,de,280.411,18,11,2,0,lexfind-pdf
 SZ,de,311.100,8,7,3,0,lexfind-pdf
 SZ,de,311.111,8,7,5,0,lexfind-pdf
+SZ,de,311.410,3,0,0,0,lexfind-pdf
 SZ,de,311.410.1,13,8,5,0,lexfind-pdf
 SZ,de,312.100,42,28,7,0,lexfind-pdf
 SZ,de,312.111,42,28,19,0,lexfind-pdf
 SZ,de,312.310,60,44,6,1,lexfind-pdf
+SZ,de,312.320,3,0,0,0,lexfind-pdf
 SZ,de,312.320.1,42,1,11,1,lexfind-pdf
 SZ,de,312.420,49,34,8,0,lexfind-pdf
 SZ,de,312.421,13,6,11,0,lexfind-pdf
@@ -12845,8 +13241,11 @@ SZ,de,313.110,28,17,3,0,lexfind-pdf
 SZ,de,313.111,20,10,12,0,lexfind-pdf
 SZ,de,313.313.1,5,0,0,0,lexfind-pdf
 SZ,de,314.100,16,10,4,0,lexfind-pdf
+SZ,de,315.110,4,0,0,0,lexfind-pdf
 SZ,de,315.110.1,12,5,3,0,lexfind-pdf
+SZ,de,320.110,3,0,0,0,lexfind-pdf
 SZ,de,321.100,26,14,4,0,lexfind-pdf
+SZ,de,321.120,2,0,0,0,lexfind-pdf
 SZ,de,322.110,16,9,4,0,lexfind-pdf
 SZ,de,330.211,11,7,0,0,lexfind-pdf
 SZ,de,333.100,21,9,9,0,lexfind-pdf
@@ -12880,6 +13279,7 @@ SZ,de,380.100,40,25,7,0,lexfind-pdf
 SZ,de,380.111,32,20,3,0,lexfind-pdf
 SZ,de,380.200,19,14,6,0,lexfind-pdf
 SZ,de,380.300,27,33,10,0,lexfind-pdf
+SZ,de,380.310,3,0,0,0,lexfind-pdf
 SZ,de,380.311.1,43,33,8,0,lexfind-pdf
 SZ,de,380.312,28,26,7,0,lexfind-pdf
 SZ,de,380.313,35,33,33,0,lexfind-pdf
@@ -12904,22 +13304,47 @@ SZ,de,441.110,24,13,0,0,lexfind-pdf
 SZ,de,442.110,69,43,9,0,lexfind-pdf
 SZ,de,442.111,31,24,6,0,lexfind-pdf
 SZ,de,442.411.1,15,0,3,0,lexfind-pdf
+SZ,de,442.412.1,3,0,0,0,lexfind-pdf
 SZ,de,443.110,18,11,0,0,lexfind-pdf
 SZ,de,443.210,23,20,3,0,lexfind-pdf
 SZ,de,444.100,27,20,5,0,lexfind-pdf
 SZ,de,451.100,62,57,12,0,lexfind-pdf
 SZ,de,451.111,61,40,24,1,lexfind-pdf
+SZ,de,452.111,3,0,0,0,lexfind-pdf
+SZ,de,452.111.1,3,0,0,0,lexfind-pdf
+SZ,de,452.111.2,10,0,0,0,lexfind-pdf
+SZ,de,452.111.3,15,0,0,0,lexfind-pdf
+SZ,de,452.310,2,0,0,0,lexfind-pdf
 SZ,de,452.310.1,11,0,2,0,lexfind-pdf
+SZ,de,452.320,2,0,0,0,lexfind-pdf
+SZ,de,452.410,3,0,0,0,lexfind-pdf
 SZ,de,452.410.1,33,0,6,0,lexfind-pdf
+SZ,de,452.420,3,0,0,0,lexfind-pdf
+SZ,de,452.430,3,0,0,0,lexfind-pdf
+SZ,de,452.430.1,4,0,0,0,lexfind-pdf
+SZ,de,452.510,3,0,0,0,lexfind-pdf
+SZ,de,452.520,2,0,0,0,lexfind-pdf
 SZ,de,452.520.1,16,5,1,0,lexfind-pdf
+SZ,de,452.610,2,0,0,0,lexfind-pdf
 SZ,de,452.610.1,2,0,0,0,lexfind-pdf
+SZ,de,452.650,2,0,0,0,lexfind-pdf
 SZ,de,452.650.1,15,4,2,0,lexfind-pdf
+SZ,de,452.660,2,0,0,0,lexfind-pdf
 SZ,de,452.660.1,16,6,1,0,lexfind-pdf
+SZ,de,452.710,3,0,0,0,lexfind-pdf
 SZ,de,452.710.1,11,0,1,0,lexfind-pdf
+SZ,de,452.810,2,0,0,0,lexfind-pdf
 SZ,de,452.810.1,20,0,4,0,lexfind-pdf
+SZ,de,452.910,4,0,0,0,lexfind-pdf
+SZ,de,452.910.1,13,0,0,0,lexfind-pdf
+SZ,de,453.110,4,0,0,0,lexfind-pdf
 SZ,de,453.110.1,17,12,2,0,lexfind-pdf
+SZ,de,453.120,3,0,0,0,lexfind-pdf
 SZ,de,453.120.1,32,14,6,0,lexfind-pdf
+SZ,de,453.210,3,0,0,0,lexfind-pdf
 SZ,de,453.210.1,19,6,0,0,lexfind-pdf
+SZ,de,453.311.1,5,0,0,0,lexfind-pdf
+SZ,de,453.411.1,5,0,0,0,lexfind-pdf
 SZ,de,454.110,16,10,1,0,lexfind-pdf
 SZ,de,470.100,53,36,9,0,lexfind-pdf
 SZ,de,470.111,24,16,1,0,lexfind-pdf
@@ -12930,10 +13355,13 @@ SZ,de,514.211,6,6,1,0,lexfind-pdf
 SZ,de,520.110,32,37,28,0,lexfind-pdf
 SZ,de,520.111,67,54,24,0,lexfind-pdf
 SZ,de,520.112,24,17,11,0,lexfind-pdf
+SZ,de,520.220,3,0,0,0,lexfind-pdf
 SZ,de,520.220.1,45,30,5,0,lexfind-pdf
+SZ,de,520.230,3,0,0,0,lexfind-pdf
 SZ,de,520.230.1,17,13,6,0,lexfind-pdf
 SZ,de,520.240,4,2,1,0,lexfind-pdf
 SZ,de,520.240.1,21,16,6,0,lexfind-pdf
+SZ,de,520.250,3,0,0,0,lexfind-pdf
 SZ,de,520.250.1,45,30,6,0,lexfind-pdf
 SZ,de,520.311.1,19,0,0,0,lexfind-pdf
 SZ,de,530.110,49,44,12,0,lexfind-pdf
@@ -12944,7 +13372,9 @@ SZ,de,541.211,8,4,1,0,lexfind-pdf
 SZ,de,541.320,10,4,3,0,lexfind-pdf
 SZ,de,542.100,19,13,6,0,lexfind-pdf
 SZ,de,542.111,33,25,11,0,lexfind-pdf
+SZ,de,542.210,3,0,0,0,lexfind-pdf
 SZ,de,542.210.1,73,52,14,0,lexfind-pdf
+SZ,de,542.220,3,0,0,0,lexfind-pdf
 SZ,de,542.220.1,11,6,1,0,lexfind-pdf
 SZ,de,543.110,8,4,1,0,lexfind-pdf
 SZ,de,545.110,9,6,1,0,lexfind-pdf
@@ -12958,12 +13388,17 @@ SZ,de,572.211,15,9,5,0,lexfind-pdf
 SZ,de,573.211,24,20,5,0,lexfind-pdf
 SZ,de,573.411,21,13,4,0,lexfind-pdf
 SZ,de,574.110,17,15,4,0,lexfind-pdf
+SZ,de,574.210,3,0,0,0,lexfind-pdf
 SZ,de,574.210.1,17,12,7,0,lexfind-pdf
+SZ,de,574.310,3,0,0,0,lexfind-pdf
 SZ,de,574.310.1,17,10,1,0,lexfind-pdf
+SZ,de,574.400,3,0,0,0,lexfind-pdf
 SZ,de,574.400.1,12,5,1,0,lexfind-pdf
 SZ,de,575.111,29,20,7,0,lexfind-pdf
 SZ,de,580.110,14,10,3,0,lexfind-pdf
+SZ,de,581.220,3,0,0,0,lexfind-pdf
 SZ,de,581.220.1,24,22,6,0,lexfind-pdf
+SZ,de,611.110,3,0,0,0,lexfind-pdf
 SZ,de,611.110.1,11,0,4,1,lexfind-pdf
 SZ,de,611.210,79,66,13,0,lexfind-pdf
 SZ,de,611.211,23,15,5,0,lexfind-pdf
@@ -12980,6 +13415,7 @@ SZ,de,613.211,24,14,7,0,lexfind-pdf
 SZ,de,614.111,16,10,1,0,lexfind-pdf
 SZ,de,614.211,24,12,4,0,lexfind-pdf
 SZ,de,618.111,7,9,1,0,lexfind-pdf
+SZ,de,620.110,3,0,0,0,lexfind-pdf
 SZ,de,620.110.1,14,11,5,0,lexfind-pdf
 SZ,de,620.111,14,11,2,0,lexfind-pdf
 SZ,de,620.211.1,18,12,4,0,lexfind-pdf
@@ -12988,6 +13424,7 @@ SZ,de,622.110,46,41,7,0,lexfind-pdf
 SZ,de,622.111,52,38,14,0,lexfind-pdf
 SZ,de,622.112,11,7,3,0,lexfind-pdf
 SZ,de,622.211,19,10,5,0,lexfind-pdf
+SZ,de,622.420,4,0,0,0,lexfind-pdf
 SZ,de,622.420.1,25,12,6,0,lexfind-pdf
 SZ,de,623.100,8,4,1,0,lexfind-pdf
 SZ,de,623.110,43,32,7,0,lexfind-pdf
@@ -13001,9 +13438,13 @@ SZ,de,624.412,12,9,3,0,lexfind-pdf
 SZ,de,624.413,35,18,7,0,lexfind-pdf
 SZ,de,624.510,3,1,0,0,lexfind-pdf
 SZ,de,625.315,13,11,2,0,lexfind-pdf
+SZ,de,631.110,3,0,0,0,lexfind-pdf
 SZ,de,631.110.1,23,11,4,0,lexfind-pdf
+SZ,de,631.120,3,0,0,0,lexfind-pdf
 SZ,de,631.120.1,43,37,10,1,lexfind-pdf
+SZ,de,631.130,3,0,0,0,lexfind-pdf
 SZ,de,631.130.1,65,42,25,0,lexfind-pdf
+SZ,de,631.230,3,0,0,0,lexfind-pdf
 SZ,de,631.230.1,51,24,0,0,lexfind-pdf
 SZ,de,631.311.1,19,10,3,0,lexfind-pdf
 SZ,de,631.410,35,26,7,0,lexfind-pdf
@@ -13012,7 +13453,9 @@ SZ,de,631.412,18,13,2,0,lexfind-pdf
 SZ,de,631.413,32,30,14,0,lexfind-pdf
 SZ,de,631.414,30,21,8,1,lexfind-pdf
 SZ,de,631.415,26,19,0,0,lexfind-pdf
+SZ,de,631.510,3,0,0,0,lexfind-pdf
 SZ,de,631.510.1,17,12,5,0,lexfind-pdf
+SZ,de,632.110,4,0,0,0,lexfind-pdf
 SZ,de,632.110.1,27,20,6,0,lexfind-pdf
 SZ,de,661.110,24,16,6,0,lexfind-pdf
 SZ,de,661.111,21,13,13,0,lexfind-pdf
@@ -13024,6 +13467,7 @@ SZ,de,681.311,27,11,2,0,lexfind-pdf
 SZ,de,681.312,17,6,1,0,lexfind-pdf
 SZ,de,711.110,40,29,5,0,lexfind-pdf
 SZ,de,711.111,77,51,35,0,lexfind-pdf
+SZ,de,711.510,3,0,0,0,lexfind-pdf
 SZ,de,711.510.1,20,17,1,0,lexfind-pdf
 SZ,de,712.110,54,47,8,0,lexfind-pdf
 SZ,de,720.100,24,23,10,0,lexfind-pdf
@@ -13045,8 +13489,10 @@ SZ,de,771.100,10,8,1,0,lexfind-pdf
 SZ,de,771.110,37,22,11,0,lexfind-pdf
 SZ,de,772.111.1,24,0,0,0,lexfind-pdf
 SZ,de,772.112,30,16,2,1,lexfind-pdf
+SZ,de,772.310,4,0,0,0,lexfind-pdf
 SZ,de,772.310.1,22,0,0,0,lexfind-pdf
 SZ,de,772.311,21,14,3,0,lexfind-pdf
+SZ,de,772.411.1,2,0,0,0,lexfind-pdf
 SZ,de,772.421.1,21,10,1,0,lexfind-pdf
 SZ,de,772.422,31,9,4,0,lexfind-pdf
 SZ,de,772.423,21,8,6,0,lexfind-pdf
@@ -13077,6 +13523,8 @@ SZ,de,784.410,4,0,0,0,lexfind-pdf
 SZ,de,784.410.1,13,0,1,0,lexfind-pdf
 SZ,de,784.410.2,5,0,0,0,lexfind-pdf
 SZ,de,785.111,6,2,1,1,lexfind-pdf
+SZ,de,Benützungshinweise,3,0,0,0,lexfind-pdf
+SZ,de,Link,2,0,0,0,lexfind-pdf
 TG,de,101,100,64,9,0,arfa
 TG,de,110,9,0,1,0,arfa
 TG,de,111,4,0,0,0,arfa
@@ -13189,6 +13637,7 @@ TG,de,188.24,40,37,0,0,arfa
 TG,de,188.241,45,24,9,0,arfa
 TG,de,188.25,29,20,6,0,arfa
 TG,de,188.251,61,38,5,0,arfa
+TG,de,188.252,13,8,1,0,lexwork
 TG,de,188.26,7,4,0,0,arfa
 TG,de,188.27,11,9,2,0,arfa
 TG,de,188.271,5,2,0,0,arfa
@@ -13224,6 +13673,7 @@ TG,de,221.42,6,0,0,0,arfa
 TG,de,271.1,62,40,3,0,arfa
 TG,de,271.11,95,82,6,0,arfa
 TG,de,271.31,31,24,3,0,arfa
+TG,de,281.12,6,2,1,0,lexwork
 TG,de,281.31,7,1,0,0,arfa
 TG,de,281.32,2,0,0,0,arfa
 TG,de,311.1,41,9,6,0,arfa
@@ -13247,6 +13697,7 @@ TG,de,411.661,16,14,3,0,arfa
 TG,de,411.71,7,5,3,0,arfa
 TG,de,411.72,14,9,2,0,arfa
 TG,de,411.74,9,0,1,0,arfa
+TG,de,411.75,11,2,4,0,lexwork
 TG,de,412.211,16,11,8,0,arfa
 TG,de,412.212,40,28,6,1,arfa
 TG,de,412.213,14,5,1,0,arfa
@@ -13275,6 +13726,7 @@ TG,de,413.228,31,18,4,0,arfa
 TG,de,413.253,47,35,23,2,arfa
 TG,de,413.28,19,9,3,0,arfa
 TG,de,413.282,15,8,3,0,arfa
+TG,de,413.284,9,10,6,0,lexwork
 TG,de,414.1,27,20,6,0,arfa
 TG,de,414.2,22,9,5,0,arfa
 TG,de,414.21,40,34,11,0,arfa
@@ -13642,6 +14094,7 @@ TI,it,188.120,23,16,5,0,ti-html
 TI,it,188.200,38,29,6,0,ti-html
 TI,it,191.100,26,15,8,0,ti-html
 TI,it,191.110,25,19,6,0,ti-html
+TI,it,191.115,10,0,0,0,lexfind-pdf
 TI,it,191.150,8,0,0,0,ti-html
 TI,it,191.160,4,0,0,0,ti-html
 TI,it,192.100,8,6,2,0,ti-html
@@ -13669,6 +14122,7 @@ TI,it,216.120,15,0,5,0,ti-html
 TI,it,216.200,41,20,1,0,ti-html
 TI,it,216.300,94,43,3,0,ti-html
 TI,it,216.310,77,37,19,0,ti-html
+TI,it,216.330,5,0,0,0,lexfind-pdf
 TI,it,222.100,14,10,0,0,ti-html
 TI,it,222.110,9,5,0,0,ti-html
 TI,it,224.100,10,1,0,0,ti-html
@@ -13839,6 +14293,9 @@ TI,it,643.110,12,0,1,0,ti-html
 TI,it,651.150,10,5,0,0,ti-html
 TI,it,653.100,59,36,7,0,ti-html
 TI,it,671.100,5,4,2,0,ti-html
+TI,it,672.110,2,0,0,0,lexfind-pdf
+TI,it,672.120,2,0,0,0,lexfind-pdf
+TI,it,672.130,2,0,0,0,lexfind-pdf
 TI,it,672.140,6,0,0,0,ti-html
 TI,it,701.100,123,102,29,2,ti-html
 TI,it,701.110,119,103,45,1,ti-html
@@ -13940,6 +14397,8 @@ TI,it,811.350,27,7,4,0,ti-html
 TI,it,811.400,9,5,1,0,ti-html
 TI,it,811.410,10,7,1,0,ti-html
 TI,it,811.550,16,10,5,0,ti-html
+TI,it,811.715,2,0,0,0,lexfind-pdf
+TI,it,811.716,2,0,0,0,lexfind-pdf
 TI,it,811.850,22,15,5,0,ti-html
 TI,it,812.100,32,20,7,0,ti-html
 TI,it,812.110,15,7,0,0,ti-html
@@ -14033,6 +14492,7 @@ TI,it,856.100,78,58,38,0,ti-html
 TI,it,856.110,52,45,16,0,ti-html
 TI,it,856.130,2,0,1,0,ti-html
 TI,it,856.310,2,0,0,0,ti-html
+TI,it,856.455,4,0,0,0,lexfind-pdf
 TI,it,857.100,34,24,9,0,ti-html
 TI,it,857.110,21,25,13,1,ti-html
 TI,it,857.120,8,5,1,0,ti-html
@@ -14230,6 +14690,7 @@ UR,de,10.6115,5,2,0,0,lexwork
 UR,de,10.6212,15,8,4,0,lexwork
 UR,de,10.6240,10,10,4,0,lexwork
 UR,de,10.7111,21,6,6,0,lexwork
+UR,de,10.8111,15,6,6,0,lexwork
 UR,de,10.8211,8,4,2,0,lexwork
 UR,de,2.1201,92,74,17,0,lexwork
 UR,de,2.1203,7,3,2,0,lexwork
@@ -14331,6 +14792,7 @@ UR,de,3.2213,8,1,1,0,lexwork
 UR,de,3.2214,34,20,4,0,lexwork
 UR,de,3.2217,9,4,2,0,lexwork
 UR,de,3.2218,9,5,4,0,lexwork
+UR,de,3.2219,12,9,3,0,lexwork
 UR,de,3.2225,22,11,1,0,lexwork
 UR,de,3.2227,18,10,7,0,lexwork
 UR,de,3.2402,14,6,1,0,lexwork
@@ -14348,6 +14810,7 @@ UR,de,3.6115,13,5,0,0,lexwork
 UR,de,3.6201,28,20,2,0,lexwork
 UR,de,3.6205,39,16,11,0,lexwork
 UR,de,3.6207,12,6,6,0,lexwork
+UR,de,3.6301,10,8,1,0,lexwork
 UR,de,3.8111,69,61,37,0,lexwork
 UR,de,3.8115,16,13,6,0,lexwork
 UR,de,3.8127,31,19,6,0,lexwork
@@ -14441,6 +14904,7 @@ UR,de,50.1135,15,7,5,0,lexwork
 UR,de,50.1138,14,5,6,0,lexwork
 UR,de,50.1151,6,3,0,0,lexwork
 UR,de,50.1161,21,18,1,0,lexwork
+UR,de,50.1165,5,3,0,0,lexwork
 UR,de,50.1311,29,22,7,0,lexwork
 UR,de,50.1315,11,1,1,0,lexwork
 UR,de,50.1411,14,8,3,0,lexwork
@@ -14489,6 +14953,7 @@ UR,de,70.2411,24,12,5,0,lexwork
 UR,de,70.2415,19,9,6,0,lexwork
 UR,de,70.2431,16,3,2,0,lexwork
 UR,de,70.3121,6,1,0,0,lexwork
+UR,de,70.3911,73,52,14,0,lexwork
 UR,de,70.3912,11,6,1,0,lexwork
 UR,de,70.3915,19,12,5,0,lexwork
 UR,de,70.3917,33,21,16,0,lexwork
@@ -14941,6 +15406,7 @@ VD,fr,222.57.1,18,8,0,0,vd-akn
 VD,fr,222.58.1,8,5,2,0,vd-akn
 VD,fr,270.11.5,100,67,3,0,vd-akn
 VD,fr,270.11.6,26,9,1,0,vd-akn
+VD,fr,276.93,2,0,0,0,lexfind-pdf
 VD,fr,280.05,81,34,5,0,vd-akn
 VD,fr,280.05.1,24,8,4,0,vd-akn
 VD,fr,280.05.2,19,6,3,0,vd-akn
@@ -17305,6 +17771,7 @@ VS,fr,211.6,0,32,10,0,arfa
 VS,fr,211.600,0,30,10,0,arfa
 VS,fr,211.610,25,14,4,0,arfa
 VS,fr,211.611,42,19,7,0,arfa
+VS,fr,211.612,9,9,2,0,lexwork
 VS,fr,211.613,10,5,2,0,arfa
 VS,fr,211.7,27,20,2,0,arfa
 VS,fr,211.700,17,12,8,0,arfa
@@ -17358,7 +17825,9 @@ VS,fr,400.104,7,5,3,0,arfa
 VS,fr,400.105,8,2,1,0,arfa
 VS,fr,400.106,8,2,1,0,arfa
 VS,fr,400.107,18,11,4,0,arfa
+VS,fr,400.108,10,8,5,0,lexwork
 VS,fr,400.109,10,2,1,0,arfa
+VS,fr,400.110,9,7,2,0,lexwork
 VS,fr,400.120,15,7,3,0,arfa
 VS,fr,400.2,0,61,19,0,arfa
 VS,fr,400.20,32,31,7,0,arfa
@@ -17396,6 +17865,7 @@ VS,fr,412.103,32,25,18,0,arfa
 VS,fr,412.104,19,16,6,0,arfa
 VS,fr,412.105,13,10,3,0,arfa
 VS,fr,412.106,0,28,8,0,arfa
+VS,fr,412.107,9,6,0,0,lexwork
 VS,fr,412.309,27,14,11,0,arfa
 VS,fr,412.310,18,12,7,0,arfa
 VS,fr,412.5,21,15,5,0,arfa
@@ -17421,6 +17891,7 @@ VS,fr,413.21,14,13,5,0,arfa
 VS,fr,413.210,0,5,3,0,arfa
 VS,fr,414.1,20,15,5,0,arfa
 VS,fr,414.2,17,12,5,0,arfa
+VS,fr,414.300,33,28,11,0,lexwork
 VS,fr,414.305,0,32,10,0,arfa
 VS,fr,414.31,27,20,6,0,arfa
 VS,fr,414.7,65,46,15,0,arfa
@@ -17433,6 +17904,8 @@ VS,fr,414.71,23,11,4,0,arfa
 VS,fr,414.720,0,15,13,0,arfa
 VS,fr,414.733,14,10,3,0,arfa
 VS,fr,414.75,9,7,2,0,arfa
+VS,fr,415.1,25,18,6,0,lexwork
+VS,fr,415.100,19,11,10,0,lexwork
 VS,fr,415.102,9,5,9,0,arfa
 VS,fr,415.2,11,6,1,0,arfa
 VS,fr,415.200,25,5,6,0,arfa
@@ -17453,6 +17926,7 @@ VS,fr,419.105,8,9,1,0,arfa
 VS,fr,419.106,18,9,7,0,arfa
 VS,fr,419.107,41,33,20,0,arfa
 VS,fr,419.109,11,7,3,0,arfa
+VS,fr,419.200,89,63,22,0,lexwork
 VS,fr,419.202,0,50,19,0,arfa
 VS,fr,419.204,0,32,7,0,arfa
 VS,fr,419.206,10,7,4,0,arfa
@@ -17545,11 +18019,13 @@ VS,fr,540.103,8,1,1,0,arfa
 VS,fr,550.1,0,76,48,0,arfa
 VS,fr,550.100,0,52,32,0,arfa
 VS,fr,550.101,0,9,7,0,arfa
+VS,fr,550.102,19,8,11,0,lexwork
 VS,fr,550.103,5,2,1,0,arfa
 VS,fr,550.110,17,12,1,0,arfa
 VS,fr,550.2,18,12,3,0,arfa
 VS,fr,550.3,0,31,15,0,arfa
 VS,fr,550.300,12,11,4,0,arfa
+VS,fr,550.5,17,13,6,0,lexwork
 VS,fr,550.500,5,6,0,0,arfa
 VS,fr,550.6,26,20,6,0,arfa
 VS,fr,550.600,23,19,7,0,arfa
@@ -17617,6 +18093,7 @@ VS,fr,704.1,20,13,4,0,arfa
 VS,fr,704.100,18,15,3,0,arfa
 VS,fr,705.1,0,73,14,0,arfa
 VS,fr,705.100,0,44,29,0,arfa
+VS,fr,705.101,8,4,3,0,lexwork
 VS,fr,705.102,5,1,1,0,arfa
 VS,fr,705.104,5,2,2,0,arfa
 VS,fr,705.105,5,1,1,0,arfa
@@ -17636,6 +18113,7 @@ VS,fr,721.805,11,7,0,0,arfa
 VS,fr,725.1,247,153,33,0,arfa
 VS,fr,725.100,0,9,11,0,arfa
 VS,fr,725.101,6,2,4,0,arfa
+VS,fr,725.105,10,7,1,0,lexwork
 VS,fr,725.109,0,4,14,1,arfa
 VS,fr,725.111,12,5,3,0,arfa
 VS,fr,726.1,21,17,4,0,arfa
@@ -17801,6 +18279,7 @@ VS,fr,916.142,116,100,32,0,arfa
 VS,fr,916.148,10,4,3,0,arfa
 VS,fr,916.340,14,9,1,0,arfa
 VS,fr,916.4,32,18,5,0,arfa
+VS,fr,916.400,28,16,4,0,lexwork
 VS,fr,916.403,17,10,0,0,arfa
 VS,fr,916.472,11,6,12,0,arfa
 VS,fr,916.500,32,19,13,0,arfa
@@ -17904,6 +18383,7 @@ ZG,de,122.5,19,13,0,0,arfa
 ZG,de,131.1,73,65,18,0,arfa
 ZG,de,131.11,2,1,0,0,arfa
 ZG,de,131.2,56,32,6,0,arfa
+ZG,de,131.2-A2,2,0,0,0,lexfind-pdf
 ZG,de,131.7,3,3,2,0,arfa
 ZG,de,132.11,4,3,0,0,arfa
 ZG,de,141.1,91,78,17,0,arfa
@@ -18067,6 +18547,7 @@ ZG,de,331.31,3,1,0,0,arfa
 ZG,de,331.71,13,9,1,0,arfa
 ZG,de,332.1,22,10,6,0,arfa
 ZG,de,332.31,22,9,2,0,arfa
+ZG,de,332.31-A1,6,2,0,0,lexfind-pdf
 ZG,de,332.311,22,15,0,0,arfa
 ZG,de,332.312,41,37,3,0,arfa
 ZG,de,332.313,12,7,0,0,arfa
@@ -18074,6 +18555,7 @@ ZG,de,332.33,24,18,11,0,arfa
 ZG,de,411.1,0,0,0,0,arfa
 ZG,de,411.2,14,14,5,0,arfa
 ZG,de,411.2-A1,1,0,0,0,arfa
+ZG,de,411.2-A2,3,0,0,0,lexfind-pdf
 ZG,de,411.2-A3,1,0,0,0,arfa
 ZG,de,411.213,0,0,0,0,arfa
 ZG,de,411.218,0,0,0,0,arfa
@@ -18116,6 +18598,7 @@ ZG,de,413.21,3,1,1,0,arfa
 ZG,de,413.30,14,9,5,0,arfa
 ZG,de,413.41,25,11,6,0,arfa
 ZG,de,413.41-A1,1,0,0,0,arfa
+ZG,de,413.41-A2,4,0,0,0,lexfind-pdf
 ZG,de,414.11,33,19,10,0,arfa
 ZG,de,414.113,25,19,7,0,arfa
 ZG,de,414.121,17,13,7,0,arfa
@@ -18172,10 +18655,13 @@ ZG,de,421.2,2,1,0,0,arfa
 ZG,de,421.3,0,0,0,0,arfa
 ZG,de,421.3-A1,0,0,0,0,arfa
 ZG,de,421.3-A2,0,0,0,0,arfa
+ZG,de,421.3-A3,3,1,0,0,lexfind-pdf
 ZG,de,423.11,44,28,6,0,arfa
 ZG,de,423.31,9,5,1,0,arfa
 ZG,de,423.31-A1,2,1,1,0,arfa
 ZG,de,423.311,15,10,8,0,arfa
+ZG,de,423.311-A1,14,0,0,0,lexfind-pdf
+ZG,de,423.311-A2,2,0,0,0,lexfind-pdf
 ZG,de,423.51,3,1,1,0,arfa
 ZG,de,424.1,5,2,0,0,arfa
 ZG,de,432.1,28,19,3,0,arfa
@@ -18184,7 +18670,6 @@ ZG,de,432.2,9,3,0,0,arfa
 ZG,de,436.1,16,9,3,0,arfa
 ZG,de,436.1-A1,1,1,3,0,arfa
 ZG,de,439.1,4,3,0,0,arfa
-ZG,de,442.1,1,0,0,0,lexfind-pdf
 ZG,de,442.2,42,14,3,0,arfa
 ZG,de,446.1,7,1,0,0,arfa
 ZG,de,446.21,8,7,6,0,arfa
@@ -18256,6 +18741,8 @@ ZG,de,632.15,10,3,1,0,arfa
 ZG,de,632.15-A1,1,0,1,0,arfa
 ZG,de,632.2,4,2,0,0,arfa
 ZG,de,633.1,5,4,2,0,arfa
+ZG,de,633.1-A1,4,0,0,0,lexfind-pdf
+ZG,de,633.5,4,0,0,0,lexfind-pdf
 ZG,de,641.1,13,1,7,0,arfa
 ZG,de,641.7,7,5,3,0,arfa
 ZG,de,651.1,18,10,1,0,arfa
@@ -18263,11 +18750,13 @@ ZG,de,651.2,2,0,0,0,arfa
 ZG,de,651.2-A1,10,0,0,0,arfa
 ZG,de,651.31,4,1,2,0,arfa
 ZG,de,661.1,12,6,4,0,arfa
+ZG,de,661.1-A1,4,0,0,0,lexfind-pdf
 ZG,de,661.2,4,2,0,0,arfa
 ZG,de,671.1,5,2,0,0,arfa
 ZG,de,671.2,5,4,1,0,arfa
 ZG,de,711.11,12,6,4,0,arfa
 ZG,de,711.3,4,1,1,0,arfa
+ZG,de,711.31,5,0,0,0,lexfind-pdf
 ZG,de,711.7,4,0,0,0,arfa
 ZG,de,711.9,4,3,1,0,arfa
 ZG,de,721.11,77,84,42,0,arfa
@@ -18279,6 +18768,7 @@ ZG,de,721.53,7,2,5,0,arfa
 ZG,de,721.6,19,16,11,0,arfa
 ZG,de,721.61,6,5,2,0,arfa
 ZG,de,721.7,8,4,2,0,arfa
+ZG,de,721.7-A1,8,0,0,0,lexfind-pdf
 ZG,de,722.11,45,38,11,0,arfa
 ZG,de,722.111,17,9,3,0,arfa
 ZG,de,722.114,4,3,0,0,arfa
@@ -18419,6 +18909,7 @@ ZG,de,861.41,26,17,4,0,arfa
 ZG,de,861.42,15,8,4,0,arfa
 ZG,de,861.421,0,0,0,0,arfa
 ZG,de,861.422,8,8,4,0,arfa
+ZG,de,861.5,38,28,15,0,lexwork
 ZG,de,861.51,4,0,1,0,arfa
 ZG,de,861.512,41,29,13,0,arfa
 ZG,de,861.512-A1,1,1,0,0,arfa
@@ -18432,6 +18923,7 @@ ZG,de,868.7,2,2,1,0,arfa
 ZG,de,868.73,3,2,0,0,arfa
 ZG,de,911.1,11,8,2,0,arfa
 ZG,de,913.1,2,1,0,0,arfa
+ZG,de,913.2,3,1,0,0,lexwork
 ZG,de,913.3,3,1,0,0,arfa
 ZG,de,913.4,3,1,1,0,arfa
 ZG,de,913.5,4,1,1,0,arfa
@@ -18464,6 +18956,7 @@ ZG,de,932.11,43,30,13,0,arfa
 ZG,de,932.111,20,18,7,0,arfa
 ZG,de,932.13,16,11,3,0,arfa
 ZG,de,933.11,22,7,3,0,arfa
+ZG,de,933.11-A1,3,0,0,0,lexfind-pdf
 ZG,de,933.111,21,15,5,0,arfa
 ZG,de,933.112,6,4,1,0,arfa
 ZG,de,933.14,8,1,1,0,arfa
@@ -18490,6 +18983,7 @@ ZG,de,944.2,10,7,2,0,arfa
 ZH,de,101,145,105,0,0,pdf-layout
 ZH,de,111.1,4,0,1,0,pdf-layout
 ZH,de,111.2,2,0,0,0,pdf-layout
+ZH,de,112,6,0,0,0,pdf-layout
 ZH,de,113.1,6,2,0,0,pdf-layout
 ZH,de,113.2,14,4,0,0,pdf-layout
 ZH,de,113.21,9,1,0,0,pdf-layout
@@ -18507,6 +19001,7 @@ ZH,de,141.11,36,18,8,0,pdf-layout
 ZH,de,142.1,34,20,17,0,pdf-layout
 ZH,de,142.11,16,12,5,0,pdf-layout
 ZH,de,142.20,1,1,0,0,pdf-layout
+ZH,de,142.21,6,0,0,0,pdf-layout
 ZH,de,142.31,5,5,1,0,pdf-layout
 ZH,de,142.51,11,8,6,0,pdf-layout
 ZH,de,161,166,127,54,0,pdf-layout
@@ -18536,6 +19031,8 @@ ZH,de,172.110.6,25,15,19,1,pdf-layout
 ZH,de,172.110.7,13,8,5,0,pdf-layout
 ZH,de,172.15,6,4,0,0,pdf-layout
 ZH,de,172.16,18,11,2,0,pdf-layout
+ZH,de,172.18,4,0,0,0,pdf-layout
+ZH,de,172.181,9,0,0,0,pdf-layout
 ZH,de,172.311,9,4,2,0,pdf-layout
 ZH,de,172.4,6,7,5,0,pdf-layout
 ZH,de,172.5,19,14,6,0,pdf-layout
@@ -18544,10 +19041,13 @@ ZH,de,172.71,5,4,0,0,pdf-layout
 ZH,de,172.8,10,6,1,0,pdf-layout
 ZH,de,173.1,15,5,2,0,pdf-layout
 ZH,de,173.4,7,3,0,0,pdf-layout
+ZH,de,173.41,3,0,0,0,pdf-layout
 ZH,de,173.42,4,2,1,0,pdf-layout
 ZH,de,175.2,103,80,32,0,pdf-layout
 ZH,de,175.21,22,17,9,0,pdf-layout
 ZH,de,175.211,9,6,4,0,pdf-layout
+ZH,de,175.213,3,0,0,0,pdf-layout
+ZH,de,175.22,9,0,0,0,pdf-layout
 ZH,de,175.252,12,9,0,0,pdf-layout
 ZH,de,176.5,5,1,1,0,pdf-layout
 ZH,de,177.10,59,51,15,0,pdf-layout
@@ -18556,6 +19056,7 @@ ZH,de,177.111,169,147,38,0,pdf-layout
 ZH,de,177.115,16,8,6,0,pdf-layout
 ZH,de,177.12,10,5,1,0,pdf-layout
 ZH,de,177.201.1,14,6,3,0,pdf-layout
+ZH,de,177.25,4,0,0,0,pdf-layout
 ZH,de,180.1,33,26,12,0,pdf-layout
 ZH,de,180.11,36,21,2,0,pdf-layout
 ZH,de,181.10,254,201,0,0,pdf-layout
@@ -18572,6 +19073,10 @@ ZH,de,181.222,15,10,3,0,pdf-layout
 ZH,de,181.23,17,12,5,0,pdf-layout
 ZH,de,181.25,21,9,4,0,pdf-layout
 ZH,de,181.31,3,0,0,0,pdf-layout
+ZH,de,181.32,6,0,0,0,pdf-layout
+ZH,de,181.33,4,0,0,0,pdf-layout
+ZH,de,181.34,5,0,0,0,pdf-layout
+ZH,de,181.35,5,0,0,0,pdf-layout
 ZH,de,181.40,112,83,22,0,pdf-layout
 ZH,de,181.401,62,51,19,2,pdf-layout
 ZH,de,181.402,95,71,32,1,pdf-layout
@@ -18585,7 +19090,9 @@ ZH,de,181.416,22,13,1,0,pdf-layout
 ZH,de,181.43,30,21,9,0,pdf-layout
 ZH,de,181.44,41,25,12,0,pdf-layout
 ZH,de,181.50,21,13,7,1,pdf-layout
+ZH,de,181.621,9,0,0,0,pdf-layout
 ZH,de,182.10,76,47,1,0,pdf-layout
+ZH,de,182.11,22,0,0,0,pdf-layout
 ZH,de,182.14,23,12,7,0,pdf-layout
 ZH,de,182.15,20,10,0,0,pdf-layout
 ZH,de,182.21,41,27,3,0,pdf-layout
@@ -18620,13 +19127,23 @@ ZH,de,211.23,12,6,1,0,pdf-layout
 ZH,de,211.25,32,17,3,0,pdf-layout
 ZH,de,211.251,25,10,5,0,pdf-layout
 ZH,de,211.56,14,6,2,1,pdf-layout
+ZH,de,212.22,2,0,0,0,pdf-layout
+ZH,de,212.23,2,0,0,0,pdf-layout
+ZH,de,212.24,2,0,0,0,pdf-layout
 ZH,de,212.51,34,18,8,0,pdf-layout
 ZH,de,212.511,12,6,0,0,pdf-layout
 ZH,de,212.513,14,8,3,0,pdf-layout
+ZH,de,212.521,3,0,0,0,pdf-layout
+ZH,de,212.53,8,0,0,0,pdf-layout
+ZH,de,212.61,2,0,0,0,pdf-layout
 ZH,de,212.81,53,39,12,0,pdf-layout
 ZH,de,212.811,18,17,5,0,pdf-layout
 ZH,de,212.812,10,7,2,0,pdf-layout
 ZH,de,212.814,4,2,2,0,pdf-layout
+ZH,de,212.82,2,0,0,0,pdf-layout
+ZH,de,212.83,9,0,0,0,pdf-layout
+ZH,de,212.84,5,0,0,0,pdf-layout
+ZH,de,213.12,6,0,0,0,pdf-layout
 ZH,de,213.21,31,8,7,0,pdf-layout
 ZH,de,213.23,14,10,5,0,pdf-layout
 ZH,de,213.231,32,13,2,0,pdf-layout
@@ -18653,12 +19170,15 @@ ZH,de,234.12,4,2,0,0,pdf-layout
 ZH,de,234.3,9,7,2,0,pdf-layout
 ZH,de,235.15,28,21,3,0,pdf-layout
 ZH,de,235.3,4,1,0,0,pdf-layout
+ZH,de,235.41,2,0,0,0,pdf-layout
+ZH,de,235.52,2,0,0,0,pdf-layout
 ZH,de,242,40,22,9,0,pdf-layout
 ZH,de,242.1,46,23,9,0,pdf-layout
 ZH,de,242.15,22,6,3,0,pdf-layout
 ZH,de,242.2,187,86,7,0,pdf-layout
 ZH,de,242.25,37,12,1,0,pdf-layout
 ZH,de,242.26,15,5,1,0,pdf-layout
+ZH,de,242.5,4,0,0,0,pdf-layout
 ZH,de,243,10,3,2,0,pdf-layout
 ZH,de,244,16,6,0,0,pdf-layout
 ZH,de,245,7,0,0,0,pdf-layout
@@ -18669,6 +19189,7 @@ ZH,de,281,28,14,7,0,pdf-layout
 ZH,de,281.1,46,25,14,0,pdf-layout
 ZH,de,281.11,4,1,1,0,pdf-layout
 ZH,de,281.2,20,5,4,0,pdf-layout
+ZH,de,281.41,4,0,0,0,pdf-layout
 ZH,de,281.51,19,15,8,0,pdf-layout
 ZH,de,283.1,7,1,0,0,pdf-layout
 ZH,de,312,6,4,1,0,pdf-layout
@@ -18680,7 +19201,9 @@ ZH,de,321.4,30,19,17,0,pdf-layout
 ZH,de,321.5,10,3,1,0,pdf-layout
 ZH,de,321.6,12,6,2,0,pdf-layout
 ZH,de,322,43,28,11,0,pdf-layout
+ZH,de,322.2,3,0,0,0,pdf-layout
 ZH,de,323.1,14,11,7,0,pdf-layout
+ZH,de,326,12,0,0,0,pdf-layout
 ZH,de,331,42,24,21,0,pdf-layout
 ZH,de,331.1,170,115,47,0,pdf-layout
 ZH,de,331.5,7,3,2,0,pdf-layout
@@ -18708,6 +19231,7 @@ ZH,de,410.61,20,18,13,0,pdf-layout
 ZH,de,410.8,5,2,1,0,pdf-layout
 ZH,de,410.9,19,9,2,0,pdf-layout
 ZH,de,412.100,81,73,24,0,pdf-layout
+ZH,de,412.100.1,7,0,0,0,pdf-layout
 ZH,de,412.101,150,79,28,1,pdf-layout
 ZH,de,412.101.21,6,5,0,0,pdf-layout
 ZH,de,412.101.3,4,1,1,0,pdf-layout
@@ -18723,6 +19247,8 @@ ZH,de,412.121.31,18,9,0,0,pdf-layout
 ZH,de,412.138.1,22,13,0,0,pdf-layout
 ZH,de,412.14,7,3,2,0,pdf-layout
 ZH,de,412.141,10,2,0,0,pdf-layout
+ZH,de,412.21,8,0,0,0,pdf-layout
+ZH,de,412.222,9,0,0,0,pdf-layout
 ZH,de,412.223,17,9,1,0,pdf-layout
 ZH,de,412.31,31,32,3,0,pdf-layout
 ZH,de,412.311,33,42,26,0,pdf-layout
@@ -18732,6 +19258,7 @@ ZH,de,412.412,10,7,3,0,pdf-layout
 ZH,de,413.111,6,3,1,0,pdf-layout
 ZH,de,413.112,32,10,6,0,pdf-layout
 ZH,de,413.112.5,5,2,0,0,pdf-layout
+ZH,de,413.113,5,0,0,0,pdf-layout
 ZH,de,413.116.1,2,0,1,0,pdf-layout
 ZH,de,413.21,43,34,7,0,pdf-layout
 ZH,de,413.211,41,31,8,0,pdf-layout
@@ -18741,6 +19268,7 @@ ZH,de,413.212,7,3,2,0,pdf-layout
 ZH,de,413.222,29,0,1,0,pdf-layout
 ZH,de,413.227,14,2,0,0,pdf-layout
 ZH,de,413.228,27,0,2,0,pdf-layout
+ZH,de,413.231,5,0,0,0,pdf-layout
 ZH,de,413.232,6,3,0,0,pdf-layout
 ZH,de,413.250.1,23,22,2,0,pdf-layout
 ZH,de,413.250.2,67,48,18,0,pdf-layout
@@ -18782,6 +19310,7 @@ ZH,de,414.101,27,14,6,0,pdf-layout
 ZH,de,414.102,20,7,2,0,pdf-layout
 ZH,de,414.112,41,23,15,0,pdf-layout
 ZH,de,414.113,22,14,1,0,pdf-layout
+ZH,de,414.114,4,0,0,0,pdf-layout
 ZH,de,414.12,23,11,0,0,pdf-layout
 ZH,de,414.15,19,0,3,0,pdf-layout
 ZH,de,414.153,20,14,0,0,pdf-layout
@@ -18968,10 +19497,12 @@ ZH,de,432.21,13,7,1,0,pdf-layout
 ZH,de,432.211,12,8,3,0,pdf-layout
 ZH,de,432.212,13,7,3,0,pdf-layout
 ZH,de,432.22,10,7,4,0,pdf-layout
+ZH,de,432.311,6,0,0,0,pdf-layout
 ZH,de,440.1,6,2,1,0,pdf-layout
 ZH,de,440.11,10,8,1,0,pdf-layout
 ZH,de,440.2,6,6,1,0,pdf-layout
 ZH,de,440.6,17,13,0,0,pdf-layout
+ZH,de,511.11,7,0,0,0,pdf-layout
 ZH,de,514.1,7,3,0,0,pdf-layout
 ZH,de,520,28,17,15,0,pdf-layout
 ZH,de,522,25,18,10,0,pdf-layout
@@ -19029,6 +19560,9 @@ ZH,de,631.11,80,31,5,0,pdf-layout
 ZH,de,631.121,14,8,1,0,pdf-layout
 ZH,de,631.122,13,7,4,0,pdf-layout
 ZH,de,631.19,2,1,0,0,pdf-layout
+ZH,de,631.32,6,0,0,0,pdf-layout
+ZH,de,631.322,4,0,0,0,pdf-layout
+ZH,de,631.33,5,0,0,0,pdf-layout
 ZH,de,631.41,42,23,7,0,pdf-layout
 ZH,de,631.42,42,16,7,0,pdf-layout
 ZH,de,631.421,7,2,1,0,pdf-layout
@@ -19037,14 +19571,31 @@ ZH,de,631.424,2,0,0,0,pdf-layout
 ZH,de,631.43,11,7,2,0,pdf-layout
 ZH,de,631.51,23,2,13,0,pdf-layout
 ZH,de,631.53,22,21,14,0,pdf-layout
+ZH,de,631.531,3,0,0,0,pdf-layout
+ZH,de,631.55,2,0,0,0,pdf-layout
+ZH,de,631.61,6,0,0,0,pdf-layout
+ZH,de,631.611,4,0,0,0,pdf-layout
+ZH,de,631.62,3,0,0,0,pdf-layout
 ZH,de,632.1,79,48,15,0,pdf-layout
 ZH,de,632.11,13,6,1,0,pdf-layout
+ZH,de,632.111,3,0,0,0,pdf-layout
 ZH,de,634.1,34,9,13,1,pdf-layout
 ZH,de,634.2,21,11,4,0,pdf-layout
 ZH,de,634.3,10,4,1,0,pdf-layout
 ZH,de,634.41,13,4,0,0,pdf-layout
 ZH,de,634.5,5,3,2,0,pdf-layout
 ZH,de,671.1,5,4,2,0,pdf-layout
+ZH,de,672.601,2,0,0,0,pdf-layout
+ZH,de,672.603,3,0,0,0,pdf-layout
+ZH,de,672.606,2,0,0,0,pdf-layout
+ZH,de,672.610,3,0,0,0,pdf-layout
+ZH,de,672.614,4,0,0,0,pdf-layout
+ZH,de,672.615,4,0,0,0,pdf-layout
+ZH,de,672.616,4,0,0,0,pdf-layout
+ZH,de,672.617,4,0,0,0,pdf-layout
+ZH,de,672.621,6,0,0,0,pdf-layout
+ZH,de,672.622,2,0,0,0,pdf-layout
+ZH,de,672.625,2,0,0,0,pdf-layout
 ZH,de,673.12,5,0,0,0,pdf-layout
 ZH,de,682,14,7,3,0,pdf-layout
 ZH,de,691,12,6,0,0,pdf-layout
@@ -19059,6 +19610,7 @@ ZH,de,700.4,29,16,17,0,pdf-layout
 ZH,de,700.5,8,4,5,0,pdf-layout
 ZH,de,700.6,25,30,12,0,pdf-layout
 ZH,de,700.7,23,16,10,1,pdf-layout
+ZH,de,700.71,3,0,0,0,pdf-layout
 ZH,de,700.8,14,11,9,0,pdf-layout
 ZH,de,700.9,29,19,6,0,pdf-layout
 ZH,de,700.91,48,27,14,0,pdf-layout
@@ -19073,9 +19625,13 @@ ZH,de,702.15,6,2,0,0,pdf-layout
 ZH,de,702.21,7,4,3,0,pdf-layout
 ZH,de,702.22,10,7,5,0,pdf-layout
 ZH,de,702.25,11,6,5,0,pdf-layout
+ZH,de,702.311,4,0,0,0,pdf-layout
+ZH,de,702.315,3,0,0,0,pdf-layout
 ZH,de,702.332,15,5,0,0,pdf-layout
 ZH,de,702.411,14,5,0,0,pdf-layout
 ZH,de,702.422,24,9,0,0,pdf-layout
+ZH,de,702.435,4,0,0,0,pdf-layout
+ZH,de,702.476,4,0,0,0,pdf-layout
 ZH,de,702.541,23,9,0,0,pdf-layout
 ZH,de,702.581,15,6,0,0,pdf-layout
 ZH,de,702.615,18,10,0,0,pdf-layout
@@ -19094,6 +19650,7 @@ ZH,de,710.2,12,2,2,0,pdf-layout
 ZH,de,710.3,57,15,1,0,pdf-layout
 ZH,de,710.31,33,10,0,0,pdf-layout
 ZH,de,710.6,7,3,0,0,pdf-layout
+ZH,de,711.13,3,0,0,0,pdf-layout
 ZH,de,711.511,8,4,0,0,pdf-layout
 ZH,de,711.532,11,5,0,0,pdf-layout
 ZH,de,711.533,11,5,0,0,pdf-layout
@@ -19119,8 +19676,14 @@ ZH,de,722.61,7,5,2,0,pdf-layout
 ZH,de,724.1,132,104,42,0,pdf-layout
 ZH,de,724.11,255,151,108,2,pdf-layout
 ZH,de,724.12,32,13,6,0,pdf-layout
+ZH,de,724.31,5,0,0,0,pdf-layout
 ZH,de,724.32,23,10,1,0,pdf-layout
+ZH,de,724.321,23,0,0,0,pdf-layout
+ZH,de,724.322,12,0,0,0,pdf-layout
+ZH,de,724.323,14,0,0,0,pdf-layout
+ZH,de,724.33,9,0,0,0,pdf-layout
 ZH,de,724.34,50,24,5,1,pdf-layout
+ZH,de,724.35,7,0,0,0,pdf-layout
 ZH,de,724.42,9,4,0,0,pdf-layout
 ZH,de,725.1,37,24,14,0,pdf-layout
 ZH,de,725.11,9,4,7,0,pdf-layout
@@ -19129,7 +19692,9 @@ ZH,de,730.11,18,9,1,0,pdf-layout
 ZH,de,732.1,16,13,3,0,pdf-layout
 ZH,de,732.11,12,6,2,0,pdf-layout
 ZH,de,732.15,26,0,0,0,pdf-layout
+ZH,de,732.17,8,0,0,0,pdf-layout
 ZH,de,732.2,11,5,0,0,pdf-layout
+ZH,de,732.212,4,0,0,0,pdf-layout
 ZH,de,740.1,37,22,3,0,pdf-layout
 ZH,de,740.3,15,12,6,0,pdf-layout
 ZH,de,740.35,23,14,3,0,pdf-layout
@@ -19138,6 +19703,7 @@ ZH,de,740.6,16,7,2,0,pdf-layout
 ZH,de,740.7,2,2,0,0,pdf-layout
 ZH,de,741.1,20,12,3,0,pdf-layout
 ZH,de,741.11,8,8,6,0,pdf-layout
+ZH,de,741.3,4,0,0,0,pdf-layout
 ZH,de,741.4,2,0,0,0,pdf-layout
 ZH,de,743.1,18,14,3,0,pdf-layout
 ZH,de,743.2,13,3,2,0,pdf-layout
@@ -19158,12 +19724,14 @@ ZH,de,754.2,5,4,3,0,pdf-layout
 ZH,de,781,65,19,3,0,pdf-layout
 ZH,de,781.1,16,9,0,0,pdf-layout
 ZH,de,781.2,27,17,3,0,pdf-layout
+ZH,de,782,5,0,0,0,pdf-layout
 ZH,de,810.1,71,55,22,0,pdf-layout
 ZH,de,810.11,10,7,1,0,pdf-layout
 ZH,de,810.4,9,6,2,0,pdf-layout
 ZH,de,810.5,17,10,1,0,pdf-layout
 ZH,de,810.6,12,4,0,0,pdf-layout
 ZH,de,811.11,32,18,13,0,pdf-layout
+ZH,de,811.121,3,0,0,0,pdf-layout
 ZH,de,811.21,36,6,12,0,pdf-layout
 ZH,de,811.241,27,18,6,0,pdf-layout
 ZH,de,811.242,17,13,3,0,pdf-layout
@@ -19277,6 +19845,7 @@ ZH,de,861.34,5,2,0,0,pdf-layout
 ZH,de,861.51,11,3,0,0,pdf-layout
 ZH,de,862.1,83,47,2,0,pdf-layout
 ZH,de,862.11,37,17,2,0,pdf-layout
+ZH,de,862.111,3,0,0,0,pdf-layout
 ZH,de,901.2,13,5,1,0,pdf-layout
 ZH,de,901.21,4,0,0,0,pdf-layout
 ZH,de,910.1,184,117,13,0,pdf-layout
@@ -19288,13 +19857,18 @@ ZH,de,916.22,25,22,7,0,pdf-layout
 ZH,de,916.32,3,2,0,0,pdf-layout
 ZH,de,921.1,42,20,9,0,pdf-layout
 ZH,de,921.11,17,9,7,0,pdf-layout
+ZH,de,921.2,2,0,0,0,pdf-layout
 ZH,de,921.51,12,7,0,0,pdf-layout
 ZH,de,922.1,42,35,14,0,pdf-layout
 ZH,de,922.11,74,58,18,0,pdf-layout
 ZH,de,923.1,43,19,2,0,pdf-layout
 ZH,de,923.11,13,7,1,0,pdf-layout
+ZH,de,923.71,2,0,0,0,pdf-layout
 ZH,de,923.72,21,10,1,0,pdf-layout
 ZH,de,923.721,31,11,5,0,pdf-layout
+ZH,de,923.73,7,0,0,0,pdf-layout
+ZH,de,923.74,8,0,0,0,pdf-layout
+ZH,de,923.741,5,0,0,0,pdf-layout
 ZH,de,923.75,3,1,0,0,pdf-layout
 ZH,de,930.1,11,7,6,0,pdf-layout
 ZH,de,935.11,44,20,6,0,pdf-layout
@@ -19312,6 +19886,7 @@ ZH,de,935.513,6,1,1,0,pdf-layout
 ZH,de,941.1,15,6,1,0,pdf-layout
 ZH,de,946,13,8,0,0,pdf-layout
 ZH,de,951.1,28,17,2,0,pdf-layout
+ZH,de,951.101,2,0,0,0,pdf-layout
 ZH,de,951.11,11,8,1,0,pdf-layout
 ZH,de,951.12,16,0,0,0,pdf-layout
 ZH,de,951.13,17,5,0,0,pdf-layout

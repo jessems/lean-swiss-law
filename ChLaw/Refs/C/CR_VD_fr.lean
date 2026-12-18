@@ -851,6 +851,8 @@ theorem x_270_11_5_keys : linkKeysOk D.CR_VD_fr.x_270_11_5 = true := by decide +
 theorem x_270_11_5_ok : linkReport Cantons.IX_VD.ix D.CR_VD_fr.x_270_11_5 = ([(1, "Art. 100", "211.01")], 11) := by decide +kernel
 theorem x_270_11_6_keys : linkKeysOk D.CR_VD_fr.x_270_11_6 = true := by decide +kernel
 theorem x_270_11_6_ok : linkReport Cantons.IX_VD.ix D.CR_VD_fr.x_270_11_6 = ([], 6) := by decide +kernel
+theorem x_276_93_keys : linkKeysOk D.CR_VD_fr.x_276_93 = true := by decide +kernel
+theorem x_276_93_ok : linkReport Cantons.IX_VD.ix D.CR_VD_fr.x_276_93 = ([], 0) := by decide +kernel
 theorem x_280_05_keys : linkKeysOk D.CR_VD_fr.x_280_05 = true := by decide +kernel
 theorem x_280_05_ok : linkReport Cantons.IX_VD.ix D.CR_VD_fr.x_280_05 = ([(0, "Art. 81", "285.05.1"), (1, "Art. 81", "221.01")], 7) := by decide +kernel
 theorem x_280_05_1_keys : linkKeysOk D.CR_VD_fr.x_280_05_1 = true := by decide +kernel

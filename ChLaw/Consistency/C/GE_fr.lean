@@ -235,8 +235,10 @@ theorem x_D_20_1_20_15_03_ok : check D.GE_fr.x_D_20_1_20_15_03 = [] := by decide
 theorem x_D_20_1_20_20_04_ok : check D.GE_fr.x_D_20_1_20_20_04 = [] := by decide +kernel
 theorem x_D_20_1_20_25_ok : check D.GE_fr.x_D_20_1_20_25 = [] := by decide +kernel
 theorem x_D_20_1_20_30_04_ok : check D.GE_fr.x_D_20_1_20_30_04 = [] := by decide +kernel
+theorem x_D_20_1_20_35_05_ok : check D.GE_fr.x_D_20_1_20_35_05 = [] := by decide +kernel
 theorem x_D_20_1_20_40_ok : check D.GE_fr.x_D_20_1_20_40 = [] := by decide +kernel
 theorem x_D_20_1_20_40_0_ok : check D.GE_fr.x_D_20_1_20_40_0 = [] := by decide +kernel
+theorem x_D_20_1_20_45_ok : check D.GE_fr.x_D_20_1_20_45 = [] := by decide +kernel
 theorem x_D_20_1_20_45_0_ok : check D.GE_fr.x_D_20_1_20_45_0 = [] := by decide +kernel
 theorem x_D_20_2_20_05_ok : check D.GE_fr.x_D_20_2_20_05 = [] := by decide +kernel
 theorem x_D_20_2_20_10_ok : check D.GE_fr.x_D_20_2_20_10 = [] := by decide +kernel
@@ -334,6 +336,7 @@ theorem x_E_20_3_20_10_03_ok : check D.GE_fr.x_E_20_3_20_10_03 = [] := by decide
 theorem x_E_20_3_20_15_ok : check D.GE_fr.x_E_20_3_20_15 = [] := by decide +kernel
 theorem x_E_20_3_20_60_ok : check D.GE_fr.x_E_20_3_20_60 = [] := by decide +kernel
 theorem x_E_20_3_20_60_03_ok : check D.GE_fr.x_E_20_3_20_60_03 = [] := by decide +kernel
+theorem x_E_20_3_20_60_04_ok : check D.GE_fr.x_E_20_3_20_60_04 = [] := by decide +kernel
 theorem x_E_20_4_20_05_ok : check D.GE_fr.x_E_20_4_20_05 = [] := by decide +kernel
 theorem x_E_20_4_20_05_03_ok : check D.GE_fr.x_E_20_4_20_05_03 = [] := by decide +kernel
 theorem x_E_20_4_20_10_ok : check D.GE_fr.x_E_20_4_20_10 = [("art_5/para_1", 1, 3)] := by decide +kernel
@@ -382,6 +385,7 @@ theorem x_F_20_1_20_07_01_ok : check D.GE_fr.x_F_20_1_20_07_01 = [] := by decide
 theorem x_F_20_1_20_10_ok : check D.GE_fr.x_F_20_1_20_10 = [] := by decide +kernel
 theorem x_F_20_1_20_10_0_ok : check D.GE_fr.x_F_20_1_20_10_0 = [] := by decide +kernel
 theorem x_F_20_1_20_15_ok : check D.GE_fr.x_F_20_1_20_15 = [("art_4", 2, 4)] := by decide +kernel
+theorem x_F_20_1_20_15_0_ok : check D.GE_fr.x_F_20_1_20_15_0 = [] := by decide +kernel
 theorem x_F_20_1_20_20_ok : check D.GE_fr.x_F_20_1_20_20 = [] := by decide +kernel
 theorem x_F_20_1_20_25_ok : check D.GE_fr.x_F_20_1_20_25 = [] := by decide +kernel
 theorem x_F_20_1_20_25_01_ok : check D.GE_fr.x_F_20_1_20_25_01 = [] := by decide +kernel
@@ -465,6 +469,7 @@ theorem x_H_20_1_20_80_01_ok : check D.GE_fr.x_H_20_1_20_80_01 = [] := by decide
 theorem x_H_20_2_20_05_ok : check D.GE_fr.x_H_20_2_20_05 = [] := by decide +kernel
 theorem x_H_20_2_20_05_01_ok : check D.GE_fr.x_H_20_2_20_05_01 = [] := by decide +kernel
 theorem x_H_20_2_20_10_ok : check D.GE_fr.x_H_20_2_20_10 = [] := by decide +kernel
+theorem x_H_20_2_20_15_03_ok : check D.GE_fr.x_H_20_2_20_15_03 = [] := by decide +kernel
 theorem x_H_20_3_20_05_02_ok : check D.GE_fr.x_H_20_3_20_05_02 = [] := by decide +kernel
 theorem x_H_20_3_20_10_ok : check D.GE_fr.x_H_20_3_20_10 = [] := by decide +kernel
 theorem x_H_20_3_20_15_03_ok : check D.GE_fr.x_H_20_3_20_15_03 = [] := by decide +kernel
@@ -657,6 +662,7 @@ theorem x_K_20_1_20_21_ok : check D.GE_fr.x_K_20_1_20_21 = [] := by decide +kern
 theorem x_K_20_1_20_21_01_ok : check D.GE_fr.x_K_20_1_20_21_01 = [] := by decide +kernel
 theorem x_K_20_1_20_21_03_ok : check D.GE_fr.x_K_20_1_20_21_03 = [] := by decide +kernel
 theorem x_K_20_1_20_21_04_ok : check D.GE_fr.x_K_20_1_20_21_04 = [] := by decide +kernel
+theorem x_K_20_1_20_22_ok : check D.GE_fr.x_K_20_1_20_22 = [] := by decide +kernel
 theorem x_K_20_1_20_22_0_ok : check D.GE_fr.x_K_20_1_20_22_0 = [] := by decide +kernel
 theorem x_K_20_1_20_36_ok : check D.GE_fr.x_K_20_1_20_36 = [] := by decide +kernel
 theorem x_K_20_1_20_36_01_ok : check D.GE_fr.x_K_20_1_20_36_01 = [] := by decide +kernel
@@ -714,6 +720,7 @@ theorem x_L_20_1_20_10_ok : check D.GE_fr.x_L_20_1_20_10 = [] := by decide +kern
 theorem x_L_20_1_20_10_03_ok : check D.GE_fr.x_L_20_1_20_10_03 = [] := by decide +kernel
 theorem x_L_20_1_20_10_04_ok : check D.GE_fr.x_L_20_1_20_10_04 = [] := by decide +kernel
 theorem x_L_20_1_20_10_06_ok : check D.GE_fr.x_L_20_1_20_10_06 = [("art_7", 4, 6)] := by decide +kernel
+theorem x_L_20_1_20_10_09_ok : check D.GE_fr.x_L_20_1_20_10_09 = [] := by decide +kernel
 theorem x_L_20_1_20_10_12_ok : check D.GE_fr.x_L_20_1_20_10_12 = [] := by decide +kernel
 theorem x_L_20_1_20_10_15_ok : check D.GE_fr.x_L_20_1_20_10_15 = [] := by decide +kernel
 theorem x_L_20_1_20_10_18_ok : check D.GE_fr.x_L_20_1_20_10_18 = [] := by decide +kernel
@@ -740,6 +747,7 @@ theorem x_L_20_1_20_55_ok : check D.GE_fr.x_L_20_1_20_55 = [] := by decide +kern
 theorem x_L_20_1_20_55_03_ok : check D.GE_fr.x_L_20_1_20_55_03 = [] := by decide +kernel
 theorem x_L_20_1_20_57_ok : check D.GE_fr.x_L_20_1_20_57 = [] := by decide +kernel
 theorem x_L_20_1_20_60_ok : check D.GE_fr.x_L_20_1_20_60 = [] := by decide +kernel
+theorem x_L_20_1_20_60_02_ok : check D.GE_fr.x_L_20_1_20_60_02 = [] := by decide +kernel
 theorem x_L_20_2_20_05_ok : check D.GE_fr.x_L_20_2_20_05 = [("art_91", 2, 4)] := by decide +kernel
 theorem x_L_20_2_20_05_01_ok : check D.GE_fr.x_L_20_2_20_05_01 = [] := by decide +kernel
 theorem x_L_20_2_20_05_21_ok : check D.GE_fr.x_L_20_2_20_05_21 = [] := by decide +kernel
@@ -785,6 +793,7 @@ theorem x_L_20_5_20_05_24_ok : check D.GE_fr.x_L_20_5_20_05_24 = [] := by decide
 theorem x_L_20_5_20_07_ok : check D.GE_fr.x_L_20_5_20_07 = [] := by decide +kernel
 theorem x_L_20_5_20_07_0_ok : check D.GE_fr.x_L_20_5_20_07_0 = [] := by decide +kernel
 theorem x_L_20_5_20_11_ok : check D.GE_fr.x_L_20_5_20_11 = [] := by decide +kernel
+theorem x_L_20_5_20_15_ok : check D.GE_fr.x_L_20_5_20_15 = [] := by decide +kernel
 theorem x_L_20_5_20_20_ok : check D.GE_fr.x_L_20_5_20_20 = [] := by decide +kernel
 theorem x_L_20_5_20_20_01_ok : check D.GE_fr.x_L_20_5_20_20_01 = [] := by decide +kernel
 theorem x_L_20_5_20_25_ok : check D.GE_fr.x_L_20_5_20_25 = [] := by decide +kernel

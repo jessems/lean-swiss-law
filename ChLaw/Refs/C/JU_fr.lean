@@ -277,6 +277,8 @@ theorem x_176_210_10_keys : fkeysOk D.JU_fr.x_176_210_10 = true := by decide +ke
 theorem x_176_210_10_ok : refReport Index.ix D.JU_fr.x_176_210_10 = ([], 0) := by decide +kernel
 theorem x_176_210_11_keys : fkeysOk D.JU_fr.x_176_210_11 = true := by decide +kernel
 theorem x_176_210_11_ok : refReport Index.ix D.JU_fr.x_176_210_11 = ([], 0) := by decide +kernel
+theorem x_176_210_12_keys : fkeysOk D.JU_fr.x_176_210_12 = true := by decide +kernel
+theorem x_176_210_12_ok : refReport Index.ix D.JU_fr.x_176_210_12 = ([], 0) := by decide +kernel
 theorem x_176_210_2_keys : fkeysOk D.JU_fr.x_176_210_2 = true := by decide +kernel
 theorem x_176_210_2_ok : refReport Index.ix D.JU_fr.x_176_210_2 = ([], 0) := by decide +kernel
 theorem x_176_210_3_keys : fkeysOk D.JU_fr.x_176_210_3 = true := by decide +kernel
@@ -305,6 +307,8 @@ theorem x_176_511_keys : fkeysOk D.JU_fr.x_176_511 = true := by decide +kernel
 theorem x_176_511_ok : refReport Index.ix D.JU_fr.x_176_511 = ([], 0) := by decide +kernel
 theorem x_178_1_keys : fkeysOk D.JU_fr.x_178_1 = true := by decide +kernel
 theorem x_178_1_ok : refReport Index.ix D.JU_fr.x_178_1 = ([], 0) := by decide +kernel
+theorem x_178_11_keys : fkeysOk D.JU_fr.x_178_11 = true := by decide +kernel
+theorem x_178_11_ok : refReport Index.ix D.JU_fr.x_178_11 = ([], 0) := by decide +kernel
 theorem x_181_1_keys : fkeysOk D.JU_fr.x_181_1 = true := by decide +kernel
 theorem x_181_1_ok : refReport Index.ix D.JU_fr.x_181_1 = ([], 0) := by decide +kernel
 theorem x_181_110_keys : fkeysOk D.JU_fr.x_181_110 = true := by decide +kernel
@@ -479,6 +483,8 @@ theorem x_321_1_keys : fkeysOk D.JU_fr.x_321_1 = true := by decide +kernel
 theorem x_321_1_ok : refReport Index.ix D.JU_fr.x_321_1 = ([], 26) := by decide +kernel
 theorem x_324_1_keys : fkeysOk D.JU_fr.x_324_1 = true := by decide +kernel
 theorem x_324_1_ok : refReport Index.ix D.JU_fr.x_324_1 = ([(1, "Art. 15", "eli/cc/1972/734_742_666", "")], 18) := by decide +kernel
+theorem x_324_111_keys : fkeysOk D.JU_fr.x_324_111 = true := by decide +kernel
+theorem x_324_111_ok : refReport Index.ix D.JU_fr.x_324_111 = ([], 1) := by decide +kernel
 theorem x_325_1_keys : fkeysOk D.JU_fr.x_325_1 = true := by decide +kernel
 theorem x_325_1_ok : refReport Index.ix D.JU_fr.x_325_1 = ([(4, "Art. 11", "eli/cc/54/757_781_799", "art_36/para_3"), (4, "Art. 11", "eli/cc/54/757_781_799", "art_36/para_5")], 5) := by decide +kernel
 theorem x_329_1_keys : fkeysOk D.JU_fr.x_329_1 = true := by decide +kernel
@@ -999,6 +1005,8 @@ theorem x_649_751_keys : fkeysOk D.JU_fr.x_649_751 = true := by decide +kernel
 theorem x_649_751_ok : refReport Index.ix D.JU_fr.x_649_751 = ([], 0) := by decide +kernel
 theorem x_649_751_1_keys : fkeysOk D.JU_fr.x_649_751_1 = true := by decide +kernel
 theorem x_649_751_1_ok : refReport Index.ix D.JU_fr.x_649_751_1 = ([], 0) := by decide +kernel
+theorem x_649_751_2_keys : fkeysOk D.JU_fr.x_649_751_2 = true := by decide +kernel
+theorem x_649_751_2_ok : refReport Index.ix D.JU_fr.x_649_751_2 = ([], 0) := by decide +kernel
 theorem x_649_791_keys : fkeysOk D.JU_fr.x_649_791 = true := by decide +kernel
 theorem x_649_791_ok : refReport Index.ix D.JU_fr.x_649_791 = ([], 2) := by decide +kernel
 theorem x_651_keys : fkeysOk D.JU_fr.x_651 = true := by decide +kernel
@@ -1573,6 +1581,8 @@ theorem x_935_921_1_keys : fkeysOk D.JU_fr.x_935_921_1 = true := by decide +kern
 theorem x_935_921_1_ok : refReport Index.ix D.JU_fr.x_935_921_1 = ([], 2) := by decide +kernel
 theorem x_935_976_1_keys : fkeysOk D.JU_fr.x_935_976_1 = true := by decide +kernel
 theorem x_935_976_1_ok : refReport Index.ix D.JU_fr.x_935_976_1 = ([], 0) := by decide +kernel
+theorem x_935_991_1_keys : fkeysOk D.JU_fr.x_935_991_1 = true := by decide +kernel
+theorem x_935_991_1_ok : refReport Index.ix D.JU_fr.x_935_991_1 = ([(1, "", "eli/cc/1967/2042_2086_2100", "")], 2) := by decide +kernel
 theorem x_935_991_2_keys : fkeysOk D.JU_fr.x_935_991_2 = true := by decide +kernel
 theorem x_935_991_2_ok : refReport Index.ix D.JU_fr.x_935_991_2 = ([], 0) := by decide +kernel
 theorem x_935_993_1_keys : fkeysOk D.JU_fr.x_935_993_1 = true := by decide +kernel

@@ -7,31 +7,8 @@ set_option maxRecDepth 100000
 namespace ChLaw.Dates.C.T_NE_fr
 open ChLaw.Dates
 
-theorem x_104_ok : invalid D.T_NE_fr.x_104 = [] := by decide +kernel
-theorem x_108_ok : invalid D.T_NE_fr.x_108 = [] := by decide +kernel
-theorem x_150_315_ok : invalid D.T_NE_fr.x_150_315 = [] := by decide +kernel
-theorem x_150_50_ok : invalid D.T_NE_fr.x_150_50 = [] := by decide +kernel
-theorem x_152_511_105_ok : invalid D.T_NE_fr.x_152_511_105 = [] := by decide +kernel
-theorem x_161_3_ok : invalid D.T_NE_fr.x_161_3 = [] := by decide +kernel
-theorem x_351_4_ok : invalid D.T_NE_fr.x_351_4 = [] := by decide +kernel
-theorem x_400_100_ok : invalid D.T_NE_fr.x_400_100 = [] := by decide +kernel
-theorem x_400_100_1_ok : invalid D.T_NE_fr.x_400_100_1 = [] := by decide +kernel
-theorem x_414_110_03_ok : invalid D.T_NE_fr.x_414_110_03 = [] := by decide +kernel
-theorem x_451_03_ok : invalid D.T_NE_fr.x_451_03 = [] := by decide +kernel
 theorem x_633_401_ok : invalid D.T_NE_fr.x_633_401 = [] := by decide +kernel
-theorem x_633_402_ok : invalid D.T_NE_fr.x_633_402 = [] := by decide +kernel
-theorem x_633_403_ok : invalid D.T_NE_fr.x_633_403 = [] := by decide +kernel
-theorem x_633_404_ok : invalid D.T_NE_fr.x_633_404 = [] := by decide +kernel
-theorem x_633_405_ok : invalid D.T_NE_fr.x_633_405 = [] := by decide +kernel
-theorem x_633_406_ok : invalid D.T_NE_fr.x_633_406 = [] := by decide +kernel
-theorem x_633_407_ok : invalid D.T_NE_fr.x_633_407 = [] := by decide +kernel
-theorem x_633_408_ok : invalid D.T_NE_fr.x_633_408 = [] := by decide +kernel
-theorem x_633_409_ok : invalid D.T_NE_fr.x_633_409 = [] := by decide +kernel
-theorem x_633_411_ok : invalid D.T_NE_fr.x_633_411 = [] := by decide +kernel
-theorem x_633_412_ok : invalid D.T_NE_fr.x_633_412 = [] := by decide +kernel
-theorem x_633_413_ok : invalid D.T_NE_fr.x_633_413 = [] := by decide +kernel
-theorem x_701_021_ok : invalid D.T_NE_fr.x_701_021 = [] := by decide +kernel
-theorem x_701_06_ok : invalid D.T_NE_fr.x_701_06 = [] := by decide +kernel
-theorem x_861_105_ok : invalid D.T_NE_fr.x_861_105 = [] := by decide +kernel
+theorem x_636_201_0_ok : invalid D.T_NE_fr.x_636_201_0 = [] := by decide +kernel
+theorem x_961_102_ok : invalid D.T_NE_fr.x_961_102 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_NE_fr

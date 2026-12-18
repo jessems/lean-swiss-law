@@ -465,10 +465,14 @@ theorem x_D_20_1_20_25_keys : linkKeysOk D.CR_GE_fr.x_D_20_1_20_25 = true := by 
 theorem x_D_20_1_20_25_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_D_20_1_20_25 = ([], 0) := by decide +kernel
 theorem x_D_20_1_20_30_04_keys : linkKeysOk D.CR_GE_fr.x_D_20_1_20_30_04 = true := by decide +kernel
 theorem x_D_20_1_20_30_04_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_D_20_1_20_30_04 = ([], 1) := by decide +kernel
+theorem x_D_20_1_20_35_05_keys : linkKeysOk D.CR_GE_fr.x_D_20_1_20_35_05 = true := by decide +kernel
+theorem x_D_20_1_20_35_05_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_D_20_1_20_35_05 = ([], 2) := by decide +kernel
 theorem x_D_20_1_20_40_keys : linkKeysOk D.CR_GE_fr.x_D_20_1_20_40 = true := by decide +kernel
 theorem x_D_20_1_20_40_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_D_20_1_20_40 = ([], 0) := by decide +kernel
 theorem x_D_20_1_20_40_0_keys : linkKeysOk D.CR_GE_fr.x_D_20_1_20_40_0 = true := by decide +kernel
 theorem x_D_20_1_20_40_0_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_D_20_1_20_40_0 = ([], 1) := by decide +kernel
+theorem x_D_20_1_20_45_keys : linkKeysOk D.CR_GE_fr.x_D_20_1_20_45 = true := by decide +kernel
+theorem x_D_20_1_20_45_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_D_20_1_20_45 = ([], 0) := by decide +kernel
 theorem x_D_20_1_20_45_0_keys : linkKeysOk D.CR_GE_fr.x_D_20_1_20_45_0 = true := by decide +kernel
 theorem x_D_20_1_20_45_0_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_D_20_1_20_45_0 = ([], 0) := by decide +kernel
 theorem x_D_20_2_20_05_keys : linkKeysOk D.CR_GE_fr.x_D_20_2_20_05 = true := by decide +kernel
@@ -663,6 +667,8 @@ theorem x_E_20_3_20_60_keys : linkKeysOk D.CR_GE_fr.x_E_20_3_20_60 = true := by 
 theorem x_E_20_3_20_60_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_E_20_3_20_60 = ([(1, "Art. 20", "E 6 20")], 5) := by decide +kernel
 theorem x_E_20_3_20_60_03_keys : linkKeysOk D.CR_GE_fr.x_E_20_3_20_60_03 = true := by decide +kernel
 theorem x_E_20_3_20_60_03_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_E_20_3_20_60_03 = ([(1, "Art. 3", "E 6 20.01"), (1, "Art. 3", "E 6 20.03")], 0) := by decide +kernel
+theorem x_E_20_3_20_60_04_keys : linkKeysOk D.CR_GE_fr.x_E_20_3_20_60_04 = true := by decide +kernel
+theorem x_E_20_3_20_60_04_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_E_20_3_20_60_04 = ([], 0) := by decide +kernel
 theorem x_E_20_4_20_05_keys : linkKeysOk D.CR_GE_fr.x_E_20_4_20_05 = true := by decide +kernel
 theorem x_E_20_4_20_05_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_E_20_4_20_05 = ([], 1) := by decide +kernel
 theorem x_E_20_4_20_05_03_keys : linkKeysOk D.CR_GE_fr.x_E_20_4_20_05_03 = true := by decide +kernel
@@ -759,6 +765,8 @@ theorem x_F_20_1_20_10_0_keys : linkKeysOk D.CR_GE_fr.x_F_20_1_20_10_0 = true :=
 theorem x_F_20_1_20_10_0_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_F_20_1_20_10_0 = ([], 1) := by decide +kernel
 theorem x_F_20_1_20_15_keys : linkKeysOk D.CR_GE_fr.x_F_20_1_20_15 = true := by decide +kernel
 theorem x_F_20_1_20_15_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_F_20_1_20_15 = ([], 0) := by decide +kernel
+theorem x_F_20_1_20_15_0_keys : linkKeysOk D.CR_GE_fr.x_F_20_1_20_15_0 = true := by decide +kernel
+theorem x_F_20_1_20_15_0_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_F_20_1_20_15_0 = ([], 1) := by decide +kernel
 theorem x_F_20_1_20_20_keys : linkKeysOk D.CR_GE_fr.x_F_20_1_20_20 = true := by decide +kernel
 theorem x_F_20_1_20_20_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_F_20_1_20_20 = ([], 0) := by decide +kernel
 theorem x_F_20_1_20_25_keys : linkKeysOk D.CR_GE_fr.x_F_20_1_20_25 = true := by decide +kernel
@@ -925,6 +933,8 @@ theorem x_H_20_2_20_05_01_keys : linkKeysOk D.CR_GE_fr.x_H_20_2_20_05_01 = true 
 theorem x_H_20_2_20_05_01_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_H_20_2_20_05_01 = ([], 8) := by decide +kernel
 theorem x_H_20_2_20_10_keys : linkKeysOk D.CR_GE_fr.x_H_20_2_20_10 = true := by decide +kernel
 theorem x_H_20_2_20_10_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_H_20_2_20_10 = ([], 5) := by decide +kernel
+theorem x_H_20_2_20_15_03_keys : linkKeysOk D.CR_GE_fr.x_H_20_2_20_15_03 = true := by decide +kernel
+theorem x_H_20_2_20_15_03_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_H_20_2_20_15_03 = ([], 1) := by decide +kernel
 theorem x_H_20_3_20_05_02_keys : linkKeysOk D.CR_GE_fr.x_H_20_3_20_05_02 = true := by decide +kernel
 theorem x_H_20_3_20_05_02_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_H_20_3_20_05_02 = ([], 1) := by decide +kernel
 theorem x_H_20_3_20_10_keys : linkKeysOk D.CR_GE_fr.x_H_20_3_20_10 = true := by decide +kernel
@@ -1309,6 +1319,8 @@ theorem x_K_20_1_20_21_03_keys : linkKeysOk D.CR_GE_fr.x_K_20_1_20_21_03 = true 
 theorem x_K_20_1_20_21_03_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_K_20_1_20_21_03 = ([], 2) := by decide +kernel
 theorem x_K_20_1_20_21_04_keys : linkKeysOk D.CR_GE_fr.x_K_20_1_20_21_04 = true := by decide +kernel
 theorem x_K_20_1_20_21_04_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_K_20_1_20_21_04 = ([], 7) := by decide +kernel
+theorem x_K_20_1_20_22_keys : linkKeysOk D.CR_GE_fr.x_K_20_1_20_22 = true := by decide +kernel
+theorem x_K_20_1_20_22_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_K_20_1_20_22 = ([], 1) := by decide +kernel
 theorem x_K_20_1_20_22_0_keys : linkKeysOk D.CR_GE_fr.x_K_20_1_20_22_0 = true := by decide +kernel
 theorem x_K_20_1_20_22_0_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_K_20_1_20_22_0 = ([], 1) := by decide +kernel
 theorem x_K_20_1_20_36_keys : linkKeysOk D.CR_GE_fr.x_K_20_1_20_36 = true := by decide +kernel
@@ -1423,6 +1435,8 @@ theorem x_L_20_1_20_10_04_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_10_04 = true 
 theorem x_L_20_1_20_10_04_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_1_20_10_04 = ([], 3) := by decide +kernel
 theorem x_L_20_1_20_10_06_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_10_06 = true := by decide +kernel
 theorem x_L_20_1_20_10_06_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_1_20_10_06 = ([], 10) := by decide +kernel
+theorem x_L_20_1_20_10_09_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_10_09 = true := by decide +kernel
+theorem x_L_20_1_20_10_09_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_1_20_10_09 = ([], 1) := by decide +kernel
 theorem x_L_20_1_20_10_12_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_10_12 = true := by decide +kernel
 theorem x_L_20_1_20_10_12_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_1_20_10_12 = ([], 16) := by decide +kernel
 theorem x_L_20_1_20_10_15_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_10_15 = true := by decide +kernel
@@ -1475,6 +1489,8 @@ theorem x_L_20_1_20_57_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_57 = true := by 
 theorem x_L_20_1_20_57_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_1_20_57 = ([], 2) := by decide +kernel
 theorem x_L_20_1_20_60_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_60 = true := by decide +kernel
 theorem x_L_20_1_20_60_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_1_20_60 = ([], 5) := by decide +kernel
+theorem x_L_20_1_20_60_02_keys : linkKeysOk D.CR_GE_fr.x_L_20_1_20_60_02 = true := by decide +kernel
+theorem x_L_20_1_20_60_02_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_1_20_60_02 = ([], 1) := by decide +kernel
 theorem x_L_20_2_20_05_keys : linkKeysOk D.CR_GE_fr.x_L_20_2_20_05 = true := by decide +kernel
 theorem x_L_20_2_20_05_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_2_20_05 = ([], 18) := by decide +kernel
 theorem x_L_20_2_20_05_01_keys : linkKeysOk D.CR_GE_fr.x_L_20_2_20_05_01 = true := by decide +kernel
@@ -1565,6 +1581,8 @@ theorem x_L_20_5_20_07_0_keys : linkKeysOk D.CR_GE_fr.x_L_20_5_20_07_0 = true :=
 theorem x_L_20_5_20_07_0_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_5_20_07_0 = ([], 3) := by decide +kernel
 theorem x_L_20_5_20_11_keys : linkKeysOk D.CR_GE_fr.x_L_20_5_20_11 = true := by decide +kernel
 theorem x_L_20_5_20_11_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_5_20_11 = ([], 0) := by decide +kernel
+theorem x_L_20_5_20_15_keys : linkKeysOk D.CR_GE_fr.x_L_20_5_20_15 = true := by decide +kernel
+theorem x_L_20_5_20_15_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_5_20_15 = ([], 1) := by decide +kernel
 theorem x_L_20_5_20_20_keys : linkKeysOk D.CR_GE_fr.x_L_20_5_20_20 = true := by decide +kernel
 theorem x_L_20_5_20_20_ok : linkReport Cantons.IX_GE.ix D.CR_GE_fr.x_L_20_5_20_20 = ([], 17) := by decide +kernel
 theorem x_L_20_5_20_20_01_keys : linkKeysOk D.CR_GE_fr.x_L_20_5_20_20_01 = true := by decide +kernel

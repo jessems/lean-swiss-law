@@ -15,8 +15,6 @@ theorem x_172_117_5f_2020_keys : fkeysOk D.T_VD_fr.x_172_117_5f_2020 = true := b
 theorem x_172_117_5f_2020_ok : refReport Index.ix D.T_VD_fr.x_172_117_5f_2020 = ([], 0) := by decide +kernel
 theorem x_221_317_1_5f_2014_keys : fkeysOk D.T_VD_fr.x_221_317_1_5f_2014 = true := by decide +kernel
 theorem x_221_317_1_5f_2014_ok : refReport Index.ix D.T_VD_fr.x_221_317_1_5f_2014 = ([], 1) := by decide +kernel
-theorem x_276_93_keys : fkeysOk D.T_VD_fr.x_276_93 = true := by decide +kernel
-theorem x_276_93_ok : refReport Index.ix D.T_VD_fr.x_276_93 = ([], 0) := by decide +kernel
 theorem x_280_92_keys : fkeysOk D.T_VD_fr.x_280_92 = true := by decide +kernel
 theorem x_280_92_ok : refReport Index.ix D.T_VD_fr.x_280_92 = ([], 0) := by decide +kernel
 theorem x_726_91_5f_1994_keys : fkeysOk D.T_VD_fr.x_726_91_5f_1994 = true := by decide +kernel

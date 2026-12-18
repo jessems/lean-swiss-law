@@ -851,6 +851,8 @@ theorem x_270_11_5_keys : fkeysOk D.VD_fr.x_270_11_5 = true := by decide +kernel
 theorem x_270_11_5_ok : refReport Index.ix D.VD_fr.x_270_11_5 = ([(4, "Art. 50b", "eli/cc/24/233_245_233", "art_265/para_3")], 110) := by decide +kernel
 theorem x_270_11_6_keys : fkeysOk D.VD_fr.x_270_11_6 = true := by decide +kernel
 theorem x_270_11_6_ok : refReport Index.ix D.VD_fr.x_270_11_6 = ([], 5) := by decide +kernel
+theorem x_276_93_keys : fkeysOk D.VD_fr.x_276_93 = true := by decide +kernel
+theorem x_276_93_ok : refReport Index.ix D.VD_fr.x_276_93 = ([], 0) := by decide +kernel
 theorem x_280_05_keys : fkeysOk D.VD_fr.x_280_05 = true := by decide +kernel
 theorem x_280_05_ok : refReport Index.ix D.VD_fr.x_280_05 = ([(5, "Art. 42c", "eli/cc/11/529_488_529", "art_350")], 70) := by decide +kernel
 theorem x_280_05_1_keys : fkeysOk D.VD_fr.x_280_05_1 = true := by decide +kernel

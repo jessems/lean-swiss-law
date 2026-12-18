@@ -11,18 +11,10 @@ open ChLaw ChLaw.Refs
 
 theorem x_105_1_keys : fkeysOk D.T_JU_fr.x_105_1 = true := by decide +kernel
 theorem x_105_1_ok : refReport Index.ix D.T_JU_fr.x_105_1 = ([], 0) := by decide +kernel
-theorem x_176_210_12_keys : fkeysOk D.T_JU_fr.x_176_210_12 = true := by decide +kernel
-theorem x_176_210_12_ok : refReport Index.ix D.T_JU_fr.x_176_210_12 = ([], 0) := by decide +kernel
-theorem x_178_11_keys : fkeysOk D.T_JU_fr.x_178_11 = true := by decide +kernel
-theorem x_178_11_ok : refReport Index.ix D.T_JU_fr.x_178_11 = ([], 0) := by decide +kernel
-theorem x_324_111_keys : fkeysOk D.T_JU_fr.x_324_111 = true := by decide +kernel
-theorem x_324_111_ok : refReport Index.ix D.T_JU_fr.x_324_111 = ([], 1) := by decide +kernel
 theorem x_479_13_keys : fkeysOk D.T_JU_fr.x_479_13 = true := by decide +kernel
 theorem x_479_13_ok : refReport Index.ix D.T_JU_fr.x_479_13 = ([], 0) := by decide +kernel
 theorem x_611_13_keys : fkeysOk D.T_JU_fr.x_611_13 = true := by decide +kernel
 theorem x_611_13_ok : refReport Index.ix D.T_JU_fr.x_611_13 = ([], 0) := by decide +kernel
-theorem x_649_751_2_keys : fkeysOk D.T_JU_fr.x_649_751_2 = true := by decide +kernel
-theorem x_649_751_2_ok : refReport Index.ix D.T_JU_fr.x_649_751_2 = ([], 0) := by decide +kernel
 theorem x_701_1_keys : fkeysOk D.T_JU_fr.x_701_1 = true := by decide +kernel
 theorem x_701_1_ok : refReport Index.ix D.T_JU_fr.x_701_1 = ([], 25) := by decide +kernel
 theorem x_701_11_keys : fkeysOk D.T_JU_fr.x_701_11 = true := by decide +kernel
@@ -59,7 +51,5 @@ theorem x_922_111_1_keys : fkeysOk D.T_JU_fr.x_922_111_1 = true := by decide +ke
 theorem x_922_111_1_ok : refReport Index.ix D.T_JU_fr.x_922_111_1 = ([], 0) := by decide +kernel
 theorem x_923_961_keys : fkeysOk D.T_JU_fr.x_923_961 = true := by decide +kernel
 theorem x_923_961_ok : refReport Index.ix D.T_JU_fr.x_923_961 = ([], 0) := by decide +kernel
-theorem x_935_991_1_keys : fkeysOk D.T_JU_fr.x_935_991_1 = true := by decide +kernel
-theorem x_935_991_1_ok : refReport Index.ix D.T_JU_fr.x_935_991_1 = ([], 2) := by decide +kernel
 
 end ChLaw.Refs.C.T_JU_fr

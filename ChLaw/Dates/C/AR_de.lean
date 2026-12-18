@@ -306,6 +306,7 @@ theorem x_911_11_ok : invalid D.AR_de.x_911_11 = [] := by decide +kernel
 theorem x_920_1_ok : invalid D.AR_de.x_920_1 = [] := by decide +kernel
 theorem x_920_11_ok : invalid D.AR_de.x_920_11 = [] := by decide +kernel
 theorem x_920_12_ok : invalid D.AR_de.x_920_12 = [] := by decide +kernel
+theorem x_920_121_ok : invalid D.AR_de.x_920_121 = [] := by decide +kernel
 theorem x_920_13_ok : invalid D.AR_de.x_920_13 = [] := by decide +kernel
 theorem x_920_14_ok : invalid D.AR_de.x_920_14 = [] := by decide +kernel
 theorem x_920_16_ok : invalid D.AR_de.x_920_16 = [] := by decide +kernel

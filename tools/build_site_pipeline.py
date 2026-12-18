@@ -35,6 +35,7 @@ FED_MAIN = ["act_repealed", "act_no_longer_in_sr", "act_status_unknown", "articl
             "act_outside_corpus", "recent_lt_1y"]
 CAN_MAIN = ["target_repealed", "target_not_found", "target_not_in_force", "recent_lt_1y"]
 LEXWORK_TEXT = "lexwork"
+PORTAL_READERS = {"lexwork", "ne-html"}  # supplement acts read from the portal's structured text
 
 
 def load(p):
@@ -237,8 +238,14 @@ def cantonal():
                        if src in ("pdf-layout", "lexfind-pdf")},
             "layout_calibration": {k: calib["total"][k] for k in ("acts", "findings_equal")},
             # PDF-only acts of the other cantons added to their canton's module (tools/pdf_layout.py supplement)
-            "layout_supplement": {"acts": sum(v["acts"] for v in cons.get("supplements", {}).values()),
-                                  "cantons": len({k.split("/")[0] for k in cons.get("supplements", {})})},
+            # (read from PDFs, of which by numbered items; read from the portal's structured record)
+            "layout_supplement": {"acts": sum(n for v in cons.get("supplements", {}).values()
+                                              for r, n in v.get("by_reader", {}).items() if r not in PORTAL_READERS),
+                                  "cantons": len({k.split("/")[0] for k, v in cons.get("supplements", {}).items()
+                                                  if set(v.get("by_reader", {})) - PORTAL_READERS}),
+                                  "items": sum(v.get("items", 0) for v in cons.get("supplements", {}).values()),
+                                  "portal": sum(n for v in cons.get("supplements", {}).values()
+                                                for r, n in v.get("by_reader", {}).items() if r in PORTAL_READERS)},
         },
         "status": {
             "cantons": len(st) + len(status["page_cantons"]),

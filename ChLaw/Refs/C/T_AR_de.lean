@@ -13,7 +13,5 @@ theorem x_212_031_keys : fkeysOk D.T_AR_de.x_212_031 = true := by decide +kernel
 theorem x_212_031_ok : refReport Index.ix D.T_AR_de.x_212_031 = ([], 2) := by decide +kernel
 theorem x_626_2_keys : fkeysOk D.T_AR_de.x_626_2 = true := by decide +kernel
 theorem x_626_2_ok : refReport Index.ix D.T_AR_de.x_626_2 = ([], 0) := by decide +kernel
-theorem x_920_121_keys : fkeysOk D.T_AR_de.x_920_121 = true := by decide +kernel
-theorem x_920_121_ok : refReport Index.ix D.T_AR_de.x_920_121 = ([(1, "", "eli/cc/1998/3092_3092_3092", "")], 0) := by decide +kernel
 
 end ChLaw.Refs.C.T_AR_de

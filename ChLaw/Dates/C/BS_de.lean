@@ -51,6 +51,7 @@ theorem x_151_200_ok : invalid D.BS_de.x_151_200 = [] := by decide +kernel
 theorem x_151_210_ok : invalid D.BS_de.x_151_210 = [] := by decide +kernel
 theorem x_152_100_ok : invalid D.BS_de.x_152_100 = [] := by decide +kernel
 theorem x_152_110_ok : invalid D.BS_de.x_152_110 = [] := by decide +kernel
+theorem x_152_150_ok : invalid D.BS_de.x_152_150 = [] := by decide +kernel
 theorem x_152_250_ok : invalid D.BS_de.x_152_250 = [] := by decide +kernel
 theorem x_152_330_ok : invalid D.BS_de.x_152_330 = [] := by decide +kernel
 theorem x_152_400_ok : invalid D.BS_de.x_152_400 = [] := by decide +kernel

@@ -158,12 +158,15 @@ def put(p, data):
     tmp.replace(p)
 
 
-def portal_index(ct):
-    """[(number, title, abrogated)] from the cached portal index."""
+def portal_index(ct, table_fallback=False):
+    """{number: (title, abrogated)} from the cached portal index. table_fallback: when the index is not cached (BE
+    and GR do not answer this server), the status table written while it was (results/cantons/status/<CT>.csv),
+    whose in-force and abrogated rows are the index's entries with their titles (the same for every canton whose
+    index is cached)."""
     host, lang = LEXWORK[ct]
     p = index_path(ct, lang)
     if not p.exists():
-        return None
+        return table_index(ct) if table_fallback else None
     d = json.loads(p.read_bytes())
     out = {}
     for v in d.values() if isinstance(d, dict) else []:
@@ -172,6 +175,16 @@ def portal_index(ct):
             if nr:
                 out[nr] = (e.get("title") or "", bool(e.get("abrogated")))
     return out
+
+
+def table_index(ct):
+    """The portal index as the committed status table records it, or None without a table."""
+    p = OUT / f"{ct.upper()}.csv"
+    if not p.exists():
+        return None
+    with open(p, newline="") as f:
+        return {r["number"]: (r["title"], r["official_status"] == "abrogated") for r in csv.DictReader(f)
+                if r["source"] == "lexwork" and r["official_status"] in ("in_force", "abrogated")}
 
 
 def fetch_canton(ct, limit=None):
@@ -274,6 +287,56 @@ def page_status(ct, number, source):
     return "in_force", "", "listed; no repeal mark in the act's markup"
 
 
+def lexfind_active(CT):
+    """{number: (lexfind_id, title)} of the acts LexFind lists with a version in force (results/cantons/lexfind/<CT>.csv)."""
+    p = ROOT / "results" / "cantons" / "lexfind" / f"{CT}.csv"
+    out = {}
+    if p.exists():
+        with open(p, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r["is_active"] == "true":
+                    out.setdefault(r["number"], (r["lexfind_id"], r["title"]))
+    return out
+
+
+def write_pages(summ):
+    """The tables of PAGE_CANTONS (GE, VD): one row per act the numbering check read. An act read from a PDF
+    (tools/pdf_layout.py supplement: the canton publishes it as PDF only, no page with a status line) takes its
+    status from LexFind, which lists it in force (the supplement reads only such acts)."""
+    pages = T.official_pages()
+    for CT, src in sorted(PAGE_CANTONS.items()):
+        rows, c = [], Counter()
+        lexfind = lexfind_active(CT)
+        flags = rendering_acts(CT.lower(), {"GE": "fr", "VD": "fr", "TI": "it"}[CT])
+        for ct_, lang, nr, source in T.act_list():
+            if ct_ != CT:
+                continue
+            page, title = pages.get((CT, lang, nr), ""), ""
+            if source in ("ge-html", "vd-akn"):
+                st, date, note = page_status(CT, nr, source)
+                src_ = source
+            else:
+                assert nr in lexfind, (CT, nr, source)
+                st, date, note, src_ = "in_force", "", "LexFind lists a version in force (PDF only)", "lexfind"
+                page = f"https://www.lexfind.ch/fe/de/tol/{lexfind[nr][0]}"  # the title comes from the catalogue
+            flag = flags.get(nr, ("", ""))
+            rend = "repealed" if flag[0].lower() == "false" else ("in_force" if nr in flags else "not_in_rendering")
+            rows.append([nr, st, date, src_, page, rend, flag[1], title, note])
+            c["acts"] += 1
+            c[f"official_{st}"] += 1
+            if st in ("in_force", "abrogated") and rend != "not_in_rendering":
+                c["compared"] += 1
+                off = "repealed" if st == "abrogated" else "in_force"
+                if off != rend:
+                    c[f"disagree_rendering_{rend}_official_{off}"] += 1
+        with open(OUT / f"{CT}.csv", "w", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(["number", "official_status", "abrogation_date", "source", "page", "rendering_flag",
+                        "rendering_repealed_date", "title", "note"])
+            w.writerows(sorted(rows))
+        summ["page_cantons"][CT] = dict(sorted(c.items()))
+
+
 def cmd_table(args):
     OUT.mkdir(parents=True, exist_ok=True)
     summ = {"cantons": {}, "not_readable": NOT_READABLE, "page_cantons": {}}
@@ -281,6 +344,14 @@ def cmd_table(args):
         host, lang = LEXWORK[ct]
         acts = rendering_acts(ct, lang)
         idx = portal_index(ct)
+        if idx is None and (OUT / f"{ct.upper()}.csv").exists():
+            # the portal does not answer (BE, GR): the table of the last time it did stays as it is
+            with open(OUT / f"{ct.upper()}.csv", newline="") as f:
+                kept = list(csv.DictReader(f))
+            old = json.loads((OUT / "summary.json").read_text()).get("cantons", {}).get(ct.upper(), {}) \
+                if (OUT / "summary.json").exists() else {}
+            summ["cantons"][ct.upper()] = {**old, "kept_portal_unreachable": len(kept)}
+            continue
         rows, c = [], Counter()
         for nr in sorted(set(acts) | set(idx or {})):
             flag, rdate = acts.get(nr, ("", ""))
@@ -307,30 +378,7 @@ def cmd_table(args):
                         "rendering_repealed_date", "title", "note"])
             w.writerows(rows)
         summ["cantons"][ct.upper()] = dict(sorted(c.items()))
-    pages = T.official_pages()
-    for CT, src in sorted(PAGE_CANTONS.items()):
-        rows, c = [], Counter()
-        flags = rendering_acts(CT.lower(), {"GE": "fr", "VD": "fr", "TI": "it"}[CT])
-        for ct_, lang, nr, source in T.act_list():
-            if ct_ != CT:
-                continue
-            st, date, note = page_status(CT, nr, source)
-            flag = flags.get(nr, ("", ""))
-            rend = "repealed" if flag[0].lower() == "false" else ("in_force" if nr in flags else "not_in_rendering")
-            rows.append([nr, st, date, source, pages.get((CT, lang, nr), ""), rend, flag[1], "", note])
-            c["acts"] += 1
-            c[f"official_{st}"] += 1
-            if st in ("in_force", "abrogated") and rend != "not_in_rendering":
-                c["compared"] += 1
-                off = "repealed" if st == "abrogated" else "in_force"
-                if off != rend:
-                    c[f"disagree_rendering_{rend}_official_{off}"] += 1
-        with open(OUT / f"{CT}.csv", "w", newline="") as f:
-            w = csv.writer(f, lineterminator="\n")
-            w.writerow(["number", "official_status", "abrogation_date", "source", "page", "rendering_flag",
-                        "rendering_repealed_date", "title", "note"])
-            w.writerows(sorted(rows))
-        summ["page_cantons"][CT] = dict(sorted(c.items()))
+    write_pages(summ)
     write_ti(summ)
     merge_external(summ)
     (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
@@ -451,6 +499,14 @@ def load():
     return out
 
 
+def cmd_pages(args):
+    """Rewrite only the tables of GE and VD (after the numbering check's act list changed)."""
+    summ = json.loads((OUT / "summary.json").read_text())
+    write_pages(summ)
+    (OUT / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    print(json.dumps(summ["page_cantons"], indent=1))
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -460,8 +516,9 @@ def main():
     sub.add_parser("table")
     sub.add_parser("ti")
     sub.add_parser("merge")
+    sub.add_parser("pages")
     args = ap.parse_args()
-    {"fetch": cmd_fetch, "table": cmd_table, "ti": cmd_ti, "merge": cmd_merge}[args.cmd](args)
+    {"fetch": cmd_fetch, "table": cmd_table, "ti": cmd_ti, "merge": cmd_merge, "pages": cmd_pages}[args.cmd](args)
 
 
 if __name__ == "__main__":

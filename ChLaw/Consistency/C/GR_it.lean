@@ -90,6 +90,8 @@ theorem x_217_340_ok : check D.GR_it.x_217_340 = [] := by decide +kernel
 theorem x_217_600_ok : check D.GR_it.x_217_600 = [] := by decide +kernel
 theorem x_219_050_ok : check D.GR_it.x_219_050 = [] := by decide +kernel
 theorem x_219_100_ok : check D.GR_it.x_219_100 = [] := by decide +kernel
+theorem x_219_130_ok : check D.GR_it.x_219_130 = [] := by decide +kernel
+theorem x_219_140_ok : check D.GR_it.x_219_140 = [] := by decide +kernel
 theorem x_219_210_ok : check D.GR_it.x_219_210 = [] := by decide +kernel
 theorem x_219_300_ok : check D.GR_it.x_219_300 = [] := by decide +kernel
 theorem x_219_400_ok : check D.GR_it.x_219_400 = [] := by decide +kernel
@@ -106,6 +108,8 @@ theorem x_350_150_ok : check D.GR_it.x_350_150 = [] := by decide +kernel
 theorem x_350_210_ok : check D.GR_it.x_350_210 = [] := by decide +kernel
 theorem x_350_325_ok : check D.GR_it.x_350_325 = [] := by decide +kernel
 theorem x_350_345_ok : check D.GR_it.x_350_345 = [] := by decide +kernel
+theorem x_350_395_ok : check D.GR_it.x_350_395 = [] := by decide +kernel
+theorem x_350_400_ok : check D.GR_it.x_350_400 = [] := by decide +kernel
 theorem x_350_500_ok : check D.GR_it.x_350_500 = [] := by decide +kernel
 theorem x_350_510_ok : check D.GR_it.x_350_510 = [] := by decide +kernel
 theorem x_350_520_ok : check D.GR_it.x_350_520 = [] := by decide +kernel
@@ -117,10 +121,13 @@ theorem x_370_140_ok : check D.GR_it.x_370_140 = [] := by decide +kernel
 theorem x_370_300_ok : check D.GR_it.x_370_300 = [] := by decide +kernel
 theorem x_370_310_ok : check D.GR_it.x_370_310 = [] := by decide +kernel
 theorem x_410_100_ok : check D.GR_it.x_410_100 = [] := by decide +kernel
+theorem x_420_570_ok : check D.GR_it.x_420_570 = [] := by decide +kernel
+theorem x_420_575_ok : check D.GR_it.x_420_575 = [] := by decide +kernel
 theorem x_421_000_ok : check D.GR_it.x_421_000 = [] := by decide +kernel
 theorem x_421_010_ok : check D.GR_it.x_421_010 = [] := by decide +kernel
 theorem x_421_030_ok : check D.GR_it.x_421_030 = [] := by decide +kernel
 theorem x_421_040_ok : check D.GR_it.x_421_040 = [] := by decide +kernel
+theorem x_421_160_ok : check D.GR_it.x_421_160 = [] := by decide +kernel
 theorem x_421_800_ok : check D.GR_it.x_421_800 = [] := by decide +kernel
 theorem x_421_850_ok : check D.GR_it.x_421_850 = [] := by decide +kernel
 theorem x_425_000_ok : check D.GR_it.x_425_000 = [] := by decide +kernel
@@ -135,6 +142,8 @@ theorem x_425_140_ok : check D.GR_it.x_425_140 = [] := by decide +kernel
 theorem x_425_150_ok : check D.GR_it.x_425_150 = [] := by decide +kernel
 theorem x_425_185_ok : check D.GR_it.x_425_185 = [] := by decide +kernel
 theorem x_425_500_ok : check D.GR_it.x_425_500 = [] := by decide +kernel
+theorem x_427_000_ok : check D.GR_it.x_427_000 = [] := by decide +kernel
+theorem x_427_010_ok : check D.GR_it.x_427_010 = [] := by decide +kernel
 theorem x_427_200_ok : check D.GR_it.x_427_200 = [] := by decide +kernel
 theorem x_427_210_ok : check D.GR_it.x_427_210 = [] := by decide +kernel
 theorem x_430_000_ok : check D.GR_it.x_430_000 = [] := by decide +kernel
@@ -151,6 +160,8 @@ theorem x_433_150_ok : check D.GR_it.x_433_150 = [] := by decide +kernel
 theorem x_433_170_ok : check D.GR_it.x_433_170 = [] := by decide +kernel
 theorem x_440_100_ok : check D.GR_it.x_440_100 = [] := by decide +kernel
 theorem x_440_110_ok : check D.GR_it.x_440_110 = [] := by decide +kernel
+theorem x_450_100_ok : check D.GR_it.x_450_100 = [] := by decide +kernel
+theorem x_450_110_ok : check D.GR_it.x_450_110 = [] := by decide +kernel
 theorem x_450_200_ok : check D.GR_it.x_450_200 = [] := by decide +kernel
 theorem x_450_250_ok : check D.GR_it.x_450_250 = [] := by decide +kernel
 theorem x_470_000_ok : check D.GR_it.x_470_000 = [] := by decide +kernel
@@ -181,6 +192,8 @@ theorem x_502_100_ok : check D.GR_it.x_502_100 = [] := by decide +kernel
 theorem x_504_300_ok : check D.GR_it.x_504_300 = [] := by decide +kernel
 theorem x_506_000_ok : check D.GR_it.x_506_000 = [] := by decide +kernel
 theorem x_506_060_ok : check D.GR_it.x_506_060 = [] := by decide +kernel
+theorem x_506_800_ok : check D.GR_it.x_506_800 = [] := by decide +kernel
+theorem x_506_810_ok : check D.GR_it.x_506_810 = [("art_4", 2, 4)] := by decide +kernel
 theorem x_507_100_ok : check D.GR_it.x_507_100 = [] := by decide +kernel
 theorem x_507_310_ok : check D.GR_it.x_507_310 = [] := by decide +kernel
 theorem x_507_400_ok : check D.GR_it.x_507_400 = [] := by decide +kernel
@@ -215,8 +228,11 @@ theorem x_546_100_ok : check D.GR_it.x_546_100 = [] := by decide +kernel
 theorem x_546_250_ok : check D.GR_it.x_546_250 = [] := by decide +kernel
 theorem x_546_270_ok : check D.GR_it.x_546_270 = [] := by decide +kernel
 theorem x_546_500_ok : check D.GR_it.x_546_500 = [] := by decide +kernel
+theorem x_546_700_ok : check D.GR_it.x_546_700 = [] := by decide +kernel
+theorem x_546_710_ok : check D.GR_it.x_546_710 = [] := by decide +kernel
 theorem x_548_100_ok : check D.GR_it.x_548_100 = [] := by decide +kernel
 theorem x_548_120_ok : check D.GR_it.x_548_120 = [] := by decide +kernel
+theorem x_548_130_ok : check D.GR_it.x_548_130 = [] := by decide +kernel
 theorem x_548_200_ok : check D.GR_it.x_548_200 = [] := by decide +kernel
 theorem x_548_210_ok : check D.GR_it.x_548_210 = [] := by decide +kernel
 theorem x_548_300_ok : check D.GR_it.x_548_300 = [] := by decide +kernel
@@ -225,6 +241,10 @@ theorem x_549_100_ok : check D.GR_it.x_549_100 = [] := by decide +kernel
 theorem x_613_000_ok : check D.GR_it.x_613_000 = [] := by decide +kernel
 theorem x_613_100_ok : check D.GR_it.x_613_100 = [] := by decide +kernel
 theorem x_613_140_ok : check D.GR_it.x_613_140 = [] := by decide +kernel
+theorem x_613_150_ok : check D.GR_it.x_613_150 = [] := by decide +kernel
+theorem x_613_160_ok : check D.GR_it.x_613_160 = [] := by decide +kernel
+theorem x_613_170_ok : check D.GR_it.x_613_170 = [] := by decide +kernel
+theorem x_613_180_ok : check D.GR_it.x_613_180 = [] := by decide +kernel
 theorem x_613_190_ok : check D.GR_it.x_613_190 = [] := by decide +kernel
 theorem x_615_100_ok : check D.GR_it.x_615_100 = [] := by decide +kernel
 theorem x_618_100_ok : check D.GR_it.x_618_100 = [] := by decide +kernel
@@ -244,7 +264,20 @@ theorem x_710_400_ok : check D.GR_it.x_710_400 = [] := by decide +kernel
 theorem x_710_600_ok : check D.GR_it.x_710_600 = [] := by decide +kernel
 theorem x_720_000_ok : check D.GR_it.x_720_000 = [] := by decide +kernel
 theorem x_720_015_ok : check D.GR_it.x_720_015 = [] := by decide +kernel
+theorem x_720_110_ok : check D.GR_it.x_720_110 = [] := by decide +kernel
 theorem x_720_200_ok : check D.GR_it.x_720_200 = [] := by decide +kernel
+theorem x_720_250_ok : check D.GR_it.x_720_250 = [] := by decide +kernel
+theorem x_720_255_ok : check D.GR_it.x_720_255 = [] := by decide +kernel
+theorem x_720_260_ok : check D.GR_it.x_720_260 = [] := by decide +kernel
+theorem x_720_265_ok : check D.GR_it.x_720_265 = [] := by decide +kernel
+theorem x_720_270_ok : check D.GR_it.x_720_270 = [] := by decide +kernel
+theorem x_720_275_ok : check D.GR_it.x_720_275 = [] := by decide +kernel
+theorem x_720_280_ok : check D.GR_it.x_720_280 = [] := by decide +kernel
+theorem x_720_290_ok : check D.GR_it.x_720_290 = [] := by decide +kernel
+theorem x_720_300_ok : check D.GR_it.x_720_300 = [] := by decide +kernel
+theorem x_720_310_ok : check D.GR_it.x_720_310 = [] := by decide +kernel
+theorem x_730_100_ok : check D.GR_it.x_730_100 = [] := by decide +kernel
+theorem x_730_110_ok : check D.GR_it.x_730_110 = [] := by decide +kernel
 theorem x_730_200_ok : check D.GR_it.x_730_200 = [] := by decide +kernel
 theorem x_730_220_ok : check D.GR_it.x_730_220 = [] := by decide +kernel
 theorem x_740_000_ok : check D.GR_it.x_740_000 = [] := by decide +kernel
@@ -271,6 +304,7 @@ theorem x_760_180_ok : check D.GR_it.x_760_180 = [] := by decide +kernel
 theorem x_760_300_ok : check D.GR_it.x_760_300 = [] := by decide +kernel
 theorem x_780_100_ok : check D.GR_it.x_780_100 = [] := by decide +kernel
 theorem x_780_110_ok : check D.GR_it.x_780_110 = [] := by decide +kernel
+theorem x_780_200_ok : check D.GR_it.x_780_200 = [] := by decide +kernel
 theorem x_800_110_ok : check D.GR_it.x_800_110 = [] := by decide +kernel
 theorem x_801_100_ok : check D.GR_it.x_801_100 = [] := by decide +kernel
 theorem x_801_110_ok : check D.GR_it.x_801_110 = [] := by decide +kernel
@@ -279,8 +313,12 @@ theorem x_803_100_ok : check D.GR_it.x_803_100 = [] := by decide +kernel
 theorem x_803_110_ok : check D.GR_it.x_803_110 = [] := by decide +kernel
 theorem x_803_200_ok : check D.GR_it.x_803_200 = [] := by decide +kernel
 theorem x_803_210_ok : check D.GR_it.x_803_210 = [] := by decide +kernel
+theorem x_803_500_ok : check D.GR_it.x_803_500 = [] := by decide +kernel
+theorem x_803_510_ok : check D.GR_it.x_803_510 = [("art_4/para_2", 3, 3), ("art_12/para_1", 2, 2)] := by decide +kernel
 theorem x_803_600_ok : check D.GR_it.x_803_600 = [] := by decide +kernel
 theorem x_803_610_ok : check D.GR_it.x_803_610 = [] := by decide +kernel
+theorem x_803_700_ok : check D.GR_it.x_803_700 = [] := by decide +kernel
+theorem x_803_710_ok : check D.GR_it.x_803_710 = [] := by decide +kernel
 theorem x_807_100_ok : check D.GR_it.x_807_100 = [] := by decide +kernel
 theorem x_807_110_ok : check D.GR_it.x_807_110 = [] := by decide +kernel
 theorem x_807_700_ok : check D.GR_it.x_807_700 = [] := by decide +kernel
@@ -296,6 +334,8 @@ theorem x_815_200_ok : check D.GR_it.x_815_200 = [] := by decide +kernel
 theorem x_815_210_ok : check D.GR_it.x_815_210 = [] := by decide +kernel
 theorem x_815_350_ok : check D.GR_it.x_815_350 = [] := by decide +kernel
 theorem x_815_500_ok : check D.GR_it.x_815_500 = [] := by decide +kernel
+theorem x_815_700_ok : check D.GR_it.x_815_700 = [] := by decide +kernel
+theorem x_815_710_ok : check D.GR_it.x_815_710 = [] := by decide +kernel
 theorem x_820_100_ok : check D.GR_it.x_820_100 = [] := by decide +kernel
 theorem x_820_110_ok : check D.GR_it.x_820_110 = [] := by decide +kernel
 theorem x_820_150_ok : check D.GR_it.x_820_150 = [] := by decide +kernel
@@ -318,6 +358,8 @@ theorem x_870_130_ok : check D.GR_it.x_870_130 = [] := by decide +kernel
 theorem x_870_300_ok : check D.GR_it.x_870_300 = [] := by decide +kernel
 theorem x_872_100_ok : check D.GR_it.x_872_100 = [] := by decide +kernel
 theorem x_872_150_ok : check D.GR_it.x_872_150 = [] := by decide +kernel
+theorem x_873_350_ok : check D.GR_it.x_873_350 = [] := by decide +kernel
+theorem x_873_400_ok : check D.GR_it.x_873_400 = [] := by decide +kernel
 theorem x_873_450_ok : check D.GR_it.x_873_450 = [] := by decide +kernel
 theorem x_875_100_ok : check D.GR_it.x_875_100 = [] := by decide +kernel
 theorem x_877_100_ok : check D.GR_it.x_877_100 = [] := by decide +kernel
@@ -346,6 +388,8 @@ theorem x_920_100_ok : check D.GR_it.x_920_100 = [] := by decide +kernel
 theorem x_920_110_ok : check D.GR_it.x_920_110 = [] := by decide +kernel
 theorem x_920_150_ok : check D.GR_it.x_920_150 = [] := by decide +kernel
 theorem x_920_600_ok : check D.GR_it.x_920_600 = [] := by decide +kernel
+theorem x_920_750_ok : check D.GR_it.x_920_750 = [] := by decide +kernel
+theorem x_920_760_ok : check D.GR_it.x_920_760 = [] := by decide +kernel
 theorem x_920_800_ok : check D.GR_it.x_920_800 = [] := by decide +kernel
 theorem x_932_100_ok : check D.GR_it.x_932_100 = [] := by decide +kernel
 theorem x_932_160_ok : check D.GR_it.x_932_160 = [] := by decide +kernel
@@ -357,6 +401,10 @@ theorem x_935_310_ok : check D.GR_it.x_935_310 = [] := by decide +kernel
 theorem x_935_400_ok : check D.GR_it.x_935_400 = [] := by decide +kernel
 theorem x_935_500_ok : check D.GR_it.x_935_500 = [] := by decide +kernel
 theorem x_935_510_ok : check D.GR_it.x_935_510 = [] := by decide +kernel
+theorem x_935_700_ok : check D.GR_it.x_935_700 = [] := by decide +kernel
+theorem x_935_710_ok : check D.GR_it.x_935_710 = [] := by decide +kernel
+theorem x_935_800_ok : check D.GR_it.x_935_800 = [] := by decide +kernel
+theorem x_935_810_ok : check D.GR_it.x_935_810 = [] := by decide +kernel
 theorem x_938_200_ok : check D.GR_it.x_938_200 = [] := by decide +kernel
 theorem x_938_220_ok : check D.GR_it.x_938_220 = [] := by decide +kernel
 theorem x_945_100_ok : check D.GR_it.x_945_100 = [] := by decide +kernel

@@ -59,6 +59,7 @@ theorem x_122_5_ok : invalid D.ZG_de.x_122_5 = [] := by decide +kernel
 theorem x_131_1_ok : invalid D.ZG_de.x_131_1 = [] := by decide +kernel
 theorem x_131_11_ok : invalid D.ZG_de.x_131_11 = [] := by decide +kernel
 theorem x_131_2_ok : invalid D.ZG_de.x_131_2 = [] := by decide +kernel
+theorem x_131_2_2d_A2_ok : invalid D.ZG_de.x_131_2_2d_A2 = [] := by decide +kernel
 theorem x_131_7_ok : invalid D.ZG_de.x_131_7 = [] := by decide +kernel
 theorem x_132_11_ok : invalid D.ZG_de.x_132_11 = [] := by decide +kernel
 theorem x_141_1_ok : invalid D.ZG_de.x_141_1 = [] := by decide +kernel
@@ -222,6 +223,7 @@ theorem x_331_31_ok : invalid D.ZG_de.x_331_31 = [] := by decide +kernel
 theorem x_331_71_ok : invalid D.ZG_de.x_331_71 = [] := by decide +kernel
 theorem x_332_1_ok : invalid D.ZG_de.x_332_1 = [] := by decide +kernel
 theorem x_332_31_ok : invalid D.ZG_de.x_332_31 = [] := by decide +kernel
+theorem x_332_31_2d_A1_ok : invalid D.ZG_de.x_332_31_2d_A1 = [] := by decide +kernel
 theorem x_332_311_ok : invalid D.ZG_de.x_332_311 = [] := by decide +kernel
 theorem x_332_312_ok : invalid D.ZG_de.x_332_312 = [] := by decide +kernel
 theorem x_332_313_ok : invalid D.ZG_de.x_332_313 = [] := by decide +kernel
@@ -229,6 +231,7 @@ theorem x_332_33_ok : invalid D.ZG_de.x_332_33 = [] := by decide +kernel
 theorem x_411_1_ok : invalid D.ZG_de.x_411_1 = [] := by decide +kernel
 theorem x_411_2_ok : invalid D.ZG_de.x_411_2 = [] := by decide +kernel
 theorem x_411_2_2d_A1_ok : invalid D.ZG_de.x_411_2_2d_A1 = [] := by decide +kernel
+theorem x_411_2_2d_A2_ok : invalid D.ZG_de.x_411_2_2d_A2 = [] := by decide +kernel
 theorem x_411_2_2d_A3_ok : invalid D.ZG_de.x_411_2_2d_A3 = [] := by decide +kernel
 theorem x_411_213_ok : invalid D.ZG_de.x_411_213 = [] := by decide +kernel
 theorem x_411_218_ok : invalid D.ZG_de.x_411_218 = [] := by decide +kernel
@@ -271,6 +274,7 @@ theorem x_413_21_ok : invalid D.ZG_de.x_413_21 = [] := by decide +kernel
 theorem x_413_30_ok : invalid D.ZG_de.x_413_30 = [] := by decide +kernel
 theorem x_413_41_ok : invalid D.ZG_de.x_413_41 = [] := by decide +kernel
 theorem x_413_41_2d_A1_ok : invalid D.ZG_de.x_413_41_2d_A1 = [] := by decide +kernel
+theorem x_413_41_2d_A2_ok : invalid D.ZG_de.x_413_41_2d_A2 = [] := by decide +kernel
 theorem x_414_11_ok : invalid D.ZG_de.x_414_11 = [] := by decide +kernel
 theorem x_414_113_ok : invalid D.ZG_de.x_414_113 = [] := by decide +kernel
 theorem x_414_121_ok : invalid D.ZG_de.x_414_121 = [] := by decide +kernel
@@ -327,10 +331,13 @@ theorem x_421_2_ok : invalid D.ZG_de.x_421_2 = [] := by decide +kernel
 theorem x_421_3_ok : invalid D.ZG_de.x_421_3 = [] := by decide +kernel
 theorem x_421_3_2d_A1_ok : invalid D.ZG_de.x_421_3_2d_A1 = [] := by decide +kernel
 theorem x_421_3_2d_A2_ok : invalid D.ZG_de.x_421_3_2d_A2 = [] := by decide +kernel
+theorem x_421_3_2d_A3_ok : invalid D.ZG_de.x_421_3_2d_A3 = [] := by decide +kernel
 theorem x_423_11_ok : invalid D.ZG_de.x_423_11 = [] := by decide +kernel
 theorem x_423_31_ok : invalid D.ZG_de.x_423_31 = [] := by decide +kernel
 theorem x_423_31_2d_A1_ok : invalid D.ZG_de.x_423_31_2d_A1 = [] := by decide +kernel
 theorem x_423_311_ok : invalid D.ZG_de.x_423_311 = [] := by decide +kernel
+theorem x_423_311_2d_A1_ok : invalid D.ZG_de.x_423_311_2d_A1 = [] := by decide +kernel
+theorem x_423_311_2d_A2_ok : invalid D.ZG_de.x_423_311_2d_A2 = [] := by decide +kernel
 theorem x_423_51_ok : invalid D.ZG_de.x_423_51 = [] := by decide +kernel
 theorem x_424_1_ok : invalid D.ZG_de.x_424_1 = [] := by decide +kernel
 theorem x_432_1_ok : invalid D.ZG_de.x_432_1 = [] := by decide +kernel
@@ -339,7 +346,6 @@ theorem x_432_2_ok : invalid D.ZG_de.x_432_2 = [] := by decide +kernel
 theorem x_436_1_ok : invalid D.ZG_de.x_436_1 = [] := by decide +kernel
 theorem x_436_1_2d_A1_ok : invalid D.ZG_de.x_436_1_2d_A1 = [] := by decide +kernel
 theorem x_439_1_ok : invalid D.ZG_de.x_439_1 = [] := by decide +kernel
-theorem x_442_1_ok : invalid D.ZG_de.x_442_1 = [] := by decide +kernel
 theorem x_442_2_ok : invalid D.ZG_de.x_442_2 = [] := by decide +kernel
 theorem x_446_1_ok : invalid D.ZG_de.x_446_1 = [] := by decide +kernel
 theorem x_446_21_ok : invalid D.ZG_de.x_446_21 = [] := by decide +kernel
@@ -411,6 +417,8 @@ theorem x_632_15_ok : invalid D.ZG_de.x_632_15 = [] := by decide +kernel
 theorem x_632_15_2d_A1_ok : invalid D.ZG_de.x_632_15_2d_A1 = [] := by decide +kernel
 theorem x_632_2_ok : invalid D.ZG_de.x_632_2 = [] := by decide +kernel
 theorem x_633_1_ok : invalid D.ZG_de.x_633_1 = [] := by decide +kernel
+theorem x_633_1_2d_A1_ok : invalid D.ZG_de.x_633_1_2d_A1 = [] := by decide +kernel
+theorem x_633_5_ok : invalid D.ZG_de.x_633_5 = [] := by decide +kernel
 theorem x_641_1_ok : invalid D.ZG_de.x_641_1 = [] := by decide +kernel
 theorem x_641_7_ok : invalid D.ZG_de.x_641_7 = [] := by decide +kernel
 theorem x_651_1_ok : invalid D.ZG_de.x_651_1 = [] := by decide +kernel
@@ -418,11 +426,13 @@ theorem x_651_2_ok : invalid D.ZG_de.x_651_2 = [] := by decide +kernel
 theorem x_651_2_2d_A1_ok : invalid D.ZG_de.x_651_2_2d_A1 = [] := by decide +kernel
 theorem x_651_31_ok : invalid D.ZG_de.x_651_31 = [] := by decide +kernel
 theorem x_661_1_ok : invalid D.ZG_de.x_661_1 = [] := by decide +kernel
+theorem x_661_1_2d_A1_ok : invalid D.ZG_de.x_661_1_2d_A1 = [] := by decide +kernel
 theorem x_661_2_ok : invalid D.ZG_de.x_661_2 = [] := by decide +kernel
 theorem x_671_1_ok : invalid D.ZG_de.x_671_1 = [] := by decide +kernel
 theorem x_671_2_ok : invalid D.ZG_de.x_671_2 = [] := by decide +kernel
 theorem x_711_11_ok : invalid D.ZG_de.x_711_11 = [] := by decide +kernel
 theorem x_711_3_ok : invalid D.ZG_de.x_711_3 = [] := by decide +kernel
+theorem x_711_31_ok : invalid D.ZG_de.x_711_31 = [] := by decide +kernel
 theorem x_711_7_ok : invalid D.ZG_de.x_711_7 = [] := by decide +kernel
 theorem x_711_9_ok : invalid D.ZG_de.x_711_9 = [] := by decide +kernel
 theorem x_721_11_ok : invalid D.ZG_de.x_721_11 = [] := by decide +kernel
@@ -434,6 +444,7 @@ theorem x_721_53_ok : invalid D.ZG_de.x_721_53 = [] := by decide +kernel
 theorem x_721_6_ok : invalid D.ZG_de.x_721_6 = [] := by decide +kernel
 theorem x_721_61_ok : invalid D.ZG_de.x_721_61 = [] := by decide +kernel
 theorem x_721_7_ok : invalid D.ZG_de.x_721_7 = [] := by decide +kernel
+theorem x_721_7_2d_A1_ok : invalid D.ZG_de.x_721_7_2d_A1 = [] := by decide +kernel
 theorem x_722_11_ok : invalid D.ZG_de.x_722_11 = [] := by decide +kernel
 theorem x_722_111_ok : invalid D.ZG_de.x_722_111 = [] := by decide +kernel
 theorem x_722_114_ok : invalid D.ZG_de.x_722_114 = [] := by decide +kernel
@@ -574,6 +585,7 @@ theorem x_861_41_ok : invalid D.ZG_de.x_861_41 = [] := by decide +kernel
 theorem x_861_42_ok : invalid D.ZG_de.x_861_42 = [] := by decide +kernel
 theorem x_861_421_ok : invalid D.ZG_de.x_861_421 = [] := by decide +kernel
 theorem x_861_422_ok : invalid D.ZG_de.x_861_422 = [] := by decide +kernel
+theorem x_861_5_ok : invalid D.ZG_de.x_861_5 = [] := by decide +kernel
 theorem x_861_51_ok : invalid D.ZG_de.x_861_51 = [] := by decide +kernel
 theorem x_861_512_ok : invalid D.ZG_de.x_861_512 = [] := by decide +kernel
 theorem x_861_512_2d_A1_ok : invalid D.ZG_de.x_861_512_2d_A1 = [] := by decide +kernel
@@ -587,6 +599,7 @@ theorem x_868_7_ok : invalid D.ZG_de.x_868_7 = [] := by decide +kernel
 theorem x_868_73_ok : invalid D.ZG_de.x_868_73 = [] := by decide +kernel
 theorem x_911_1_ok : invalid D.ZG_de.x_911_1 = [] := by decide +kernel
 theorem x_913_1_ok : invalid D.ZG_de.x_913_1 = [] := by decide +kernel
+theorem x_913_2_ok : invalid D.ZG_de.x_913_2 = [] := by decide +kernel
 theorem x_913_3_ok : invalid D.ZG_de.x_913_3 = [] := by decide +kernel
 theorem x_913_4_ok : invalid D.ZG_de.x_913_4 = [] := by decide +kernel
 theorem x_913_5_ok : invalid D.ZG_de.x_913_5 = [] := by decide +kernel
@@ -619,6 +632,7 @@ theorem x_932_11_ok : invalid D.ZG_de.x_932_11 = [] := by decide +kernel
 theorem x_932_111_ok : invalid D.ZG_de.x_932_111 = [] := by decide +kernel
 theorem x_932_13_ok : invalid D.ZG_de.x_932_13 = [] := by decide +kernel
 theorem x_933_11_ok : invalid D.ZG_de.x_933_11 = [] := by decide +kernel
+theorem x_933_11_2d_A1_ok : invalid D.ZG_de.x_933_11_2d_A1 = [] := by decide +kernel
 theorem x_933_111_ok : invalid D.ZG_de.x_933_111 = [] := by decide +kernel
 theorem x_933_112_ok : invalid D.ZG_de.x_933_112 = [] := by decide +kernel
 theorem x_933_14_ok : invalid D.ZG_de.x_933_14 = [] := by decide +kernel

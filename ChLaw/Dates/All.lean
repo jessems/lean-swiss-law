@@ -37,6 +37,7 @@ import ChLaw.Dates.C.T_BS_de
 import ChLaw.Dates.C.T_FR_de
 import ChLaw.Dates.C.T_FR_fr
 import ChLaw.Dates.C.T_GE_fr
+import ChLaw.Dates.C.T_GL_de
 import ChLaw.Dates.C.T_GR_de
 import ChLaw.Dates.C.T_GR_it
 import ChLaw.Dates.C.T_JU_fr

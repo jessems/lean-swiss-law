@@ -82,7 +82,7 @@ def act_list():
 
 
 TEXTONLY = ROOT / "results" / "cantons" / "textonly" / "acts.csv"
-TEXTONLY_SOURCES = {"pdf-copy", "zh-pdf", "ju-pdf", "ne-html", "lexwork", "lexwork-pdf"}
+TEXTONLY_SOURCES = {"pdf-copy", "zh-pdf", "ju-pdf", "ne-html", "lexwork", "lexwork-pdf", "lexfind-pdf"}
 
 
 def textonly_list():

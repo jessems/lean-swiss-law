@@ -11,8 +11,6 @@ open ChLaw ChLaw.Refs
 
 theorem x_131_2_2d_A1_keys : fkeysOk D.T_ZG_de.x_131_2_2d_A1 = true := by decide +kernel
 theorem x_131_2_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_131_2_2d_A1 = ([], 0) := by decide +kernel
-theorem x_131_2_2d_A2_keys : fkeysOk D.T_ZG_de.x_131_2_2d_A2 = true := by decide +kernel
-theorem x_131_2_2d_A2_ok : refReport Index.ix D.T_ZG_de.x_131_2_2d_A2 = ([], 0) := by decide +kernel
 theorem x_131_2_2d_A3_keys : fkeysOk D.T_ZG_de.x_131_2_2d_A3 = true := by decide +kernel
 theorem x_131_2_2d_A3_ok : refReport Index.ix D.T_ZG_de.x_131_2_2d_A3 = ([], 0) := by decide +kernel
 theorem x_131_2_2d_A4_keys : fkeysOk D.T_ZG_de.x_131_2_2d_A4 = true := by decide +kernel
@@ -29,30 +27,20 @@ theorem x_215_711_2d_A1_keys : fkeysOk D.T_ZG_de.x_215_711_2d_A1 = true := by de
 theorem x_215_711_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_215_711_2d_A1 = ([], 2) := by decide +kernel
 theorem x_215_711_2d_A2_keys : fkeysOk D.T_ZG_de.x_215_711_2d_A2 = true := by decide +kernel
 theorem x_215_711_2d_A2_ok : refReport Index.ix D.T_ZG_de.x_215_711_2d_A2 = ([(5, "Art. 61", "eli/cc/2019/787", "art_3")], 5) := by decide +kernel
-theorem x_332_31_2d_A1_keys : fkeysOk D.T_ZG_de.x_332_31_2d_A1 = true := by decide +kernel
-theorem x_332_31_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_332_31_2d_A1 = ([], 0) := by decide +kernel
 theorem x_332_33_2d_A1_keys : fkeysOk D.T_ZG_de.x_332_33_2d_A1 = true := by decide +kernel
 theorem x_332_33_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_332_33_2d_A1 = ([], 0) := by decide +kernel
 theorem x_411_1_2d_A1_keys : fkeysOk D.T_ZG_de.x_411_1_2d_A1 = true := by decide +kernel
 theorem x_411_1_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_411_1_2d_A1 = ([], 0) := by decide +kernel
-theorem x_411_2_2d_A2_keys : fkeysOk D.T_ZG_de.x_411_2_2d_A2 = true := by decide +kernel
-theorem x_411_2_2d_A2_ok : refReport Index.ix D.T_ZG_de.x_411_2_2d_A2 = ([], 0) := by decide +kernel
 theorem x_411_5_2d_A1_keys : fkeysOk D.T_ZG_de.x_411_5_2d_A1 = true := by decide +kernel
 theorem x_411_5_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_411_5_2d_A1 = ([], 0) := by decide +kernel
-theorem x_413_41_2d_A2_keys : fkeysOk D.T_ZG_de.x_413_41_2d_A2 = true := by decide +kernel
-theorem x_413_41_2d_A2_ok : refReport Index.ix D.T_ZG_de.x_413_41_2d_A2 = ([], 0) := by decide +kernel
 theorem x_414_362_2d_A1_keys : fkeysOk D.T_ZG_de.x_414_362_2d_A1 = true := by decide +kernel
 theorem x_414_362_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_414_362_2d_A1 = ([], 0) := by decide +kernel
-theorem x_421_3_2d_A3_keys : fkeysOk D.T_ZG_de.x_421_3_2d_A3 = true := by decide +kernel
-theorem x_421_3_2d_A3_ok : refReport Index.ix D.T_ZG_de.x_421_3_2d_A3 = ([], 0) := by decide +kernel
-theorem x_423_311_2d_A1_keys : fkeysOk D.T_ZG_de.x_423_311_2d_A1 = true := by decide +kernel
-theorem x_423_311_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_423_311_2d_A1 = ([], 0) := by decide +kernel
-theorem x_423_311_2d_A2_keys : fkeysOk D.T_ZG_de.x_423_311_2d_A2 = true := by decide +kernel
-theorem x_423_311_2d_A2_ok : refReport Index.ix D.T_ZG_de.x_423_311_2d_A2 = ([], 0) := by decide +kernel
 theorem x_423_311_2d_A3_keys : fkeysOk D.T_ZG_de.x_423_311_2d_A3 = true := by decide +kernel
 theorem x_423_311_2d_A3_ok : refReport Index.ix D.T_ZG_de.x_423_311_2d_A3 = ([], 0) := by decide +kernel
 theorem x_423_311_2d_A4_keys : fkeysOk D.T_ZG_de.x_423_311_2d_A4 = true := by decide +kernel
 theorem x_423_311_2d_A4_ok : refReport Index.ix D.T_ZG_de.x_423_311_2d_A4 = ([], 0) := by decide +kernel
+theorem x_442_1_keys : fkeysOk D.T_ZG_de.x_442_1 = true := by decide +kernel
+theorem x_442_1_ok : refReport Index.ix D.T_ZG_de.x_442_1 = ([], 0) := by decide +kernel
 theorem x_511_1_2d_A1_keys : fkeysOk D.T_ZG_de.x_511_1_2d_A1 = true := by decide +kernel
 theorem x_511_1_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_511_1_2d_A1 = ([], 0) := by decide +kernel
 theorem x_511_2_2d_A1_keys : fkeysOk D.T_ZG_de.x_511_2_2d_A1 = true := by decide +kernel
@@ -77,18 +65,8 @@ theorem x_531_14_2d_A3_keys : fkeysOk D.T_ZG_de.x_531_14_2d_A3 = true := by deci
 theorem x_531_14_2d_A3_ok : refReport Index.ix D.T_ZG_de.x_531_14_2d_A3 = ([], 0) := by decide +kernel
 theorem x_531_14_2d_A4_keys : fkeysOk D.T_ZG_de.x_531_14_2d_A4 = true := by decide +kernel
 theorem x_531_14_2d_A4_ok : refReport Index.ix D.T_ZG_de.x_531_14_2d_A4 = ([], 0) := by decide +kernel
-theorem x_633_1_2d_A1_keys : fkeysOk D.T_ZG_de.x_633_1_2d_A1 = true := by decide +kernel
-theorem x_633_1_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_633_1_2d_A1 = ([], 0) := by decide +kernel
-theorem x_633_5_keys : fkeysOk D.T_ZG_de.x_633_5 = true := by decide +kernel
-theorem x_633_5_ok : refReport Index.ix D.T_ZG_de.x_633_5 = ([], 0) := by decide +kernel
-theorem x_661_1_2d_A1_keys : fkeysOk D.T_ZG_de.x_661_1_2d_A1 = true := by decide +kernel
-theorem x_661_1_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_661_1_2d_A1 = ([], 0) := by decide +kernel
-theorem x_711_31_keys : fkeysOk D.T_ZG_de.x_711_31 = true := by decide +kernel
-theorem x_711_31_ok : refReport Index.ix D.T_ZG_de.x_711_31 = ([], 0) := by decide +kernel
 theorem x_711_32_keys : fkeysOk D.T_ZG_de.x_711_32 = true := by decide +kernel
 theorem x_711_32_ok : refReport Index.ix D.T_ZG_de.x_711_32 = ([], 0) := by decide +kernel
-theorem x_721_7_2d_A1_keys : fkeysOk D.T_ZG_de.x_721_7_2d_A1 = true := by decide +kernel
-theorem x_721_7_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_721_7_2d_A1 = ([], 0) := by decide +kernel
 theorem x_753_5_2d_A1_keys : fkeysOk D.T_ZG_de.x_753_5_2d_A1 = true := by decide +kernel
 theorem x_753_5_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_753_5_2d_A1 = ([], 0) := by decide +kernel
 theorem x_753_6_2d_A1_keys : fkeysOk D.T_ZG_de.x_753_6_2d_A1 = true := by decide +kernel
@@ -97,8 +75,6 @@ theorem x_753_6_2d_A2_keys : fkeysOk D.T_ZG_de.x_753_6_2d_A2 = true := by decide
 theorem x_753_6_2d_A2_ok : refReport Index.ix D.T_ZG_de.x_753_6_2d_A2 = ([], 0) := by decide +kernel
 theorem x_811_15_2d_A1_keys : fkeysOk D.T_ZG_de.x_811_15_2d_A1 = true := by decide +kernel
 theorem x_811_15_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_811_15_2d_A1 = ([], 0) := by decide +kernel
-theorem x_933_11_2d_A1_keys : fkeysOk D.T_ZG_de.x_933_11_2d_A1 = true := by decide +kernel
-theorem x_933_11_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_933_11_2d_A1 = ([], 0) := by decide +kernel
 theorem x_933_14_2d_A1_keys : fkeysOk D.T_ZG_de.x_933_14_2d_A1 = true := by decide +kernel
 theorem x_933_14_2d_A1_ok : refReport Index.ix D.T_ZG_de.x_933_14_2d_A1 = ([], 0) := by decide +kernel
 theorem x_933_15_2d_A1_keys : fkeysOk D.T_ZG_de.x_933_15_2d_A1 = true := by decide +kernel

@@ -13,6 +13,7 @@ theorem x_I_20_A_2f_3_2f_1_ok : invalid D.GL_de.x_I_20_A_2f_3_2f_1 = [] := by de
 theorem x_I_20_C_2f_12_2f_2_ok : invalid D.GL_de.x_I_20_C_2f_12_2f_2 = [] := by decide +kernel
 theorem x_I_20_C_2f_12_2f_4_ok : invalid D.GL_de.x_I_20_C_2f_12_2f_4 = [] := by decide +kernel
 theorem x_I_20_C_2f_21_2f_2_ok : invalid D.GL_de.x_I_20_C_2f_21_2f_2 = [] := by decide +kernel
+theorem x_I_20_C_2f_21_2f_3_ok : invalid D.GL_de.x_I_20_C_2f_21_2f_3 = [] := by decide +kernel
 theorem x_I_20_C_2f_23_2f_2_ok : invalid D.GL_de.x_I_20_C_2f_23_2f_2 = [] := by decide +kernel
 theorem x_I_20_C_2f_23_2f_3_ok : invalid D.GL_de.x_I_20_C_2f_23_2f_3 = [] := by decide +kernel
 theorem x_I_20_C_2f_3_2f_2_ok : invalid D.GL_de.x_I_20_C_2f_3_2f_2 = [] := by decide +kernel
@@ -43,6 +44,7 @@ theorem x_II_20_D_2f_2_2f_2_ok : invalid D.GL_de.x_II_20_D_2f_2_2f_2 = [] := by 
 theorem x_II_20_E_2f_2_ok : invalid D.GL_de.x_II_20_E_2f_2 = [] := by decide +kernel
 theorem x_II_20_E_2f_2_2f_1_ok : invalid D.GL_de.x_II_20_E_2f_2_2f_1 = [] := by decide +kernel
 theorem x_II_20_F_2f_2_ok : invalid D.GL_de.x_II_20_F_2f_2 = [] := by decide +kernel
+theorem x_II_20_G_2f_1_2f_1_ok : invalid D.GL_de.x_II_20_G_2f_1_2f_1 = [] := by decide +kernel
 theorem x_II_20_G_2f_1_2f_1_2f_1_ok : invalid D.GL_de.x_II_20_G_2f_1_2f_1_2f_1 = [] := by decide +kernel
 theorem x_II_20_G_2f_1_2f_2_ok : invalid D.GL_de.x_II_20_G_2f_1_2f_2 = [] := by decide +kernel
 theorem x_II_20_G_2f_1_2f_2_2f_1_ok : invalid D.GL_de.x_II_20_G_2f_1_2f_2_2f_1 = [] := by decide +kernel
@@ -71,6 +73,7 @@ theorem x_III_20_B_2f_1_2f_6_ok : invalid D.GL_de.x_III_20_B_2f_1_2f_6 = [] := b
 theorem x_III_20_B_2f_1_2f_8_ok : invalid D.GL_de.x_III_20_B_2f_1_2f_8 = [] := by decide +kernel
 theorem x_III_20_B_2f_2_2f_1_ok : invalid D.GL_de.x_III_20_B_2f_2_2f_1 = [] := by decide +kernel
 theorem x_III_20_B_2f_2_2f_4_ok : invalid D.GL_de.x_III_20_B_2f_2_2f_4 = [] := by decide +kernel
+theorem x_III_20_B_2f_3_2f_1_ok : invalid D.GL_de.x_III_20_B_2f_3_2f_1 = [] := by decide +kernel
 theorem x_III_20_B_2f_3_2f_2_ok : invalid D.GL_de.x_III_20_B_2f_3_2f_2 = [] := by decide +kernel
 theorem x_III_20_B_2f_3_2f_3_ok : invalid D.GL_de.x_III_20_B_2f_3_2f_3 = [] := by decide +kernel
 theorem x_III_20_B_2f_4_2f_1_ok : invalid D.GL_de.x_III_20_B_2f_4_2f_1 = [] := by decide +kernel
@@ -93,6 +96,7 @@ theorem x_III_20_F_2f_4_ok : invalid D.GL_de.x_III_20_F_2f_4 = [] := by decide +
 theorem x_III_20_F_2f_4_2f_1_ok : invalid D.GL_de.x_III_20_F_2f_4_2f_1 = [] := by decide +kernel
 theorem x_III_20_F_2f_5_ok : invalid D.GL_de.x_III_20_F_2f_5 = [] := by decide +kernel
 theorem x_III_20_F_2f_6_ok : invalid D.GL_de.x_III_20_F_2f_6 = [] := by decide +kernel
+theorem x_III_20_F_2f_7_ok : invalid D.GL_de.x_III_20_F_2f_7 = [] := by decide +kernel
 theorem x_III_20_G_2f_1_ok : invalid D.GL_de.x_III_20_G_2f_1 = [] := by decide +kernel
 theorem x_III_20_G_2f_2_ok : invalid D.GL_de.x_III_20_G_2f_2 = [] := by decide +kernel
 theorem x_III_20_G_2f_3_ok : invalid D.GL_de.x_III_20_G_2f_3 = [] := by decide +kernel
@@ -108,11 +112,13 @@ theorem x_IV_20_A_2f_1_2f_6_ok : invalid D.GL_de.x_IV_20_A_2f_1_2f_6 = [] := by 
 theorem x_IV_20_A_2f_21_2f_1_ok : invalid D.GL_de.x_IV_20_A_2f_21_2f_1 = [] := by decide +kernel
 theorem x_IV_20_A_2f_21_2f_2_ok : invalid D.GL_de.x_IV_20_A_2f_21_2f_2 = [] := by decide +kernel
 theorem x_IV_20_A_2f_22_2f_1_ok : invalid D.GL_de.x_IV_20_A_2f_22_2f_1 = [] := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_12_2f_1_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_12_2f_1 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_12_2f_2_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_12_2f_2 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_13_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_13 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_14_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_14 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_15_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_15 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_3_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_3 = [] := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_4_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_4 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_5_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_5 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_6_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_6 = [] := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_7_ok : invalid D.GL_de.x_IV_20_B_2f_1_2f_7 = [] := by decide +kernel
@@ -122,6 +128,7 @@ theorem x_IV_20_B_2f_11_2f_1_ok : invalid D.GL_de.x_IV_20_B_2f_11_2f_1 = [] := b
 theorem x_IV_20_B_2f_11_2f_5_ok : invalid D.GL_de.x_IV_20_B_2f_11_2f_5 = [] := by decide +kernel
 theorem x_IV_20_B_2f_11_2f_6_ok : invalid D.GL_de.x_IV_20_B_2f_11_2f_6 = [] := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_1_ok : invalid D.GL_de.x_IV_20_B_2f_31_2f_1 = [] := by decide +kernel
+theorem x_IV_20_B_2f_31_2f_2_ok : invalid D.GL_de.x_IV_20_B_2f_31_2f_2 = [] := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_3_ok : invalid D.GL_de.x_IV_20_B_2f_31_2f_3 = [] := by decide +kernel
 theorem x_IV_20_B_2f_33_2f_1_ok : invalid D.GL_de.x_IV_20_B_2f_33_2f_1 = [] := by decide +kernel
 theorem x_IV_20_B_2f_4_2f_1_ok : invalid D.GL_de.x_IV_20_B_2f_4_2f_1 = [] := by decide +kernel
@@ -137,6 +144,7 @@ theorem x_IV_20_B_2f_51_2f_6_ok : invalid D.GL_de.x_IV_20_B_2f_51_2f_6 = [] := b
 theorem x_IV_20_B_2f_51_2f_8_ok : invalid D.GL_de.x_IV_20_B_2f_51_2f_8 = [] := by decide +kernel
 theorem x_IV_20_B_2f_51_2f_9_ok : invalid D.GL_de.x_IV_20_B_2f_51_2f_9 = [] := by decide +kernel
 theorem x_IV_20_B_2f_6_2f_1_ok : invalid D.GL_de.x_IV_20_B_2f_6_2f_1 = [] := by decide +kernel
+theorem x_IV_20_B_2f_6_2f_2_ok : invalid D.GL_de.x_IV_20_B_2f_6_2f_2 = [] := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_1_ok : invalid D.GL_de.x_IV_20_B_2f_7_2f_1 = [] := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_2_ok : invalid D.GL_de.x_IV_20_B_2f_7_2f_2 = [] := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_3_ok : invalid D.GL_de.x_IV_20_B_2f_7_2f_3 = [] := by decide +kernel
@@ -191,6 +199,7 @@ theorem x_IX_20_B_2f_24_2f_2_ok : invalid D.GL_de.x_IX_20_B_2f_24_2f_2 = [] := b
 theorem x_IX_20_B_2f_24_2f_3_ok : invalid D.GL_de.x_IX_20_B_2f_24_2f_3 = [] := by decide +kernel
 theorem x_IX_20_B_2f_24_2f_4_ok : invalid D.GL_de.x_IX_20_B_2f_24_2f_4 = [] := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_1_ok : invalid D.GL_de.x_IX_20_B_2f_25_2f_1 = [] := by decide +kernel
+theorem x_IX_20_B_2f_25_2f_2_ok : invalid D.GL_de.x_IX_20_B_2f_25_2f_2 = [] := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_5_ok : invalid D.GL_de.x_IX_20_B_2f_25_2f_5 = [] := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_8_ok : invalid D.GL_de.x_IX_20_B_2f_25_2f_8 = [] := by decide +kernel
 theorem x_IX_20_B_2f_26_2f_1_ok : invalid D.GL_de.x_IX_20_B_2f_26_2f_1 = [] := by decide +kernel
@@ -250,6 +259,7 @@ theorem x_V_20_G_2f_2_ok : invalid D.GL_de.x_V_20_G_2f_2 = [] := by decide +kern
 theorem x_V_20_H_2f_1_ok : invalid D.GL_de.x_V_20_H_2f_1 = [] := by decide +kernel
 theorem x_V_20_H_2f_4_ok : invalid D.GL_de.x_V_20_H_2f_4 = [] := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_ok : invalid D.GL_de.x_VI_20_A_2f_1_2f_2 = [] := by decide +kernel
+theorem x_VI_20_A_2f_1_2f_2_2f_1_ok : invalid D.GL_de.x_VI_20_A_2f_1_2f_2_2f_1 = [] := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_2f_2_ok : invalid D.GL_de.x_VI_20_A_2f_1_2f_2_2f_2 = [] := by decide +kernel
 theorem x_VI_20_A_2f_2_2f_1_ok : invalid D.GL_de.x_VI_20_A_2f_2_2f_1 = [] := by decide +kernel
 theorem x_VI_20_C_2f_1_2f_1_ok : invalid D.GL_de.x_VI_20_C_2f_1_2f_1 = [] := by decide +kernel
@@ -263,10 +273,12 @@ theorem x_VI_20_C_2f_1_2f_5_2f_1_ok : invalid D.GL_de.x_VI_20_C_2f_1_2f_5_2f_1 =
 theorem x_VI_20_C_2f_1_2f_6_ok : invalid D.GL_de.x_VI_20_C_2f_1_2f_6 = [] := by decide +kernel
 theorem x_VI_20_C_2f_1_2f_7_ok : invalid D.GL_de.x_VI_20_C_2f_1_2f_7 = [] := by decide +kernel
 theorem x_VI_20_C_2f_1_2f_7_2f_1_ok : invalid D.GL_de.x_VI_20_C_2f_1_2f_7_2f_1 = [] := by decide +kernel
+theorem x_VI_20_C_2f_1_2f_8_ok : invalid D.GL_de.x_VI_20_C_2f_1_2f_8 = [] := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_1_ok : invalid D.GL_de.x_VI_20_C_2f_2_2f_1 = [] := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_2_ok : invalid D.GL_de.x_VI_20_C_2f_2_2f_2 = [] := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_3_ok : invalid D.GL_de.x_VI_20_C_2f_2_2f_3 = [] := by decide +kernel
 theorem x_VI_20_C_2f_4_2f_7_ok : invalid D.GL_de.x_VI_20_C_2f_4_2f_7 = [] := by decide +kernel
+theorem x_VI_20_D_2f_2_ok : invalid D.GL_de.x_VI_20_D_2f_2 = [] := by decide +kernel
 theorem x_VI_20_D_2f_4_ok : invalid D.GL_de.x_VI_20_D_2f_4 = [] := by decide +kernel
 theorem x_VI_20_E_2f_1_2f_1_ok : invalid D.GL_de.x_VI_20_E_2f_1_2f_1 = [] := by decide +kernel
 theorem x_VI_20_E_2f_1_2f_2_ok : invalid D.GL_de.x_VI_20_E_2f_1_2f_2 = [] := by decide +kernel
@@ -286,9 +298,11 @@ theorem x_VI_20_E_2f_22_2f_3_ok : invalid D.GL_de.x_VI_20_E_2f_22_2f_3 = [] := b
 theorem x_VI_20_E_2f_22_2f_4_ok : invalid D.GL_de.x_VI_20_E_2f_22_2f_4 = [] := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_5_ok : invalid D.GL_de.x_VI_20_E_2f_22_2f_5 = [] := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_6_ok : invalid D.GL_de.x_VI_20_E_2f_22_2f_6 = [] := by decide +kernel
+theorem x_VI_20_E_2f_22_2f_7_ok : invalid D.GL_de.x_VI_20_E_2f_22_2f_7 = [] := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_8_ok : invalid D.GL_de.x_VI_20_E_2f_22_2f_8 = [] := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_1_ok : invalid D.GL_de.x_VI_20_E_2f_31_2f_1 = [] := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_2_ok : invalid D.GL_de.x_VI_20_E_2f_31_2f_2 = [] := by decide +kernel
+theorem x_VI_20_E_2f_31_2f_3_ok : invalid D.GL_de.x_VI_20_E_2f_31_2f_3 = [] := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_4_ok : invalid D.GL_de.x_VI_20_E_2f_31_2f_4 = [] := by decide +kernel
 theorem x_VI_20_E_2f_331_2f_1_ok : invalid D.GL_de.x_VI_20_E_2f_331_2f_1 = [] := by decide +kernel
 theorem x_VI_20_E_2f_331_2f_3_ok : invalid D.GL_de.x_VI_20_E_2f_331_2f_3 = [] := by decide +kernel
@@ -298,6 +312,8 @@ theorem x_VI_20_E_2f_332_2f_1_ok : invalid D.GL_de.x_VI_20_E_2f_332_2f_1 = [] :=
 theorem x_VI_20_F_2f_1_ok : invalid D.GL_de.x_VI_20_F_2f_1 = [] := by decide +kernel
 theorem x_VI_20_F_2f_2_ok : invalid D.GL_de.x_VI_20_F_2f_2 = [] := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_2_ok : invalid D.GL_de.x_VII_20_A_2f_1_2f_2 = [] := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_3_ok : invalid D.GL_de.x_VII_20_A_2f_1_2f_3 = [] := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_6_ok : invalid D.GL_de.x_VII_20_A_2f_1_2f_6 = [] := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_1_ok : invalid D.GL_de.x_VII_20_A_2f_2_2f_1 = [] := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_3_ok : invalid D.GL_de.x_VII_20_A_2f_2_2f_3 = [] := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_4_ok : invalid D.GL_de.x_VII_20_A_2f_2_2f_4 = [] := by decide +kernel
@@ -419,6 +435,7 @@ theorem x_VIII_20_B_2f_1_2f_5_ok : invalid D.GL_de.x_VIII_20_B_2f_1_2f_5 = [] :=
 theorem x_VIII_20_B_2f_1_2f_6_ok : invalid D.GL_de.x_VIII_20_B_2f_1_2f_6 = [] := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_1_ok : invalid D.GL_de.x_VIII_20_B_2f_21_2f_1 = [] := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_4_ok : invalid D.GL_de.x_VIII_20_B_2f_21_2f_4 = [] := by decide +kernel
+theorem x_VIII_20_B_2f_21_2f_5_ok : invalid D.GL_de.x_VIII_20_B_2f_21_2f_5 = [] := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_5_2f_1_ok : invalid D.GL_de.x_VIII_20_B_2f_21_2f_5_2f_1 = [] := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_6_ok : invalid D.GL_de.x_VIII_20_B_2f_21_2f_6 = [] := by decide +kernel
 theorem x_VIII_20_B_2f_22_2f_1_2f_1_ok : invalid D.GL_de.x_VIII_20_B_2f_22_2f_1_2f_1 = [] := by decide +kernel

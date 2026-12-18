@@ -21,6 +21,8 @@ theorem x_I_20_C_2f_12_2f_4_keys : fkeysOk D.GL_de.x_I_20_C_2f_12_2f_4 = true :=
 theorem x_I_20_C_2f_12_2f_4_ok : refReport Index.ix D.GL_de.x_I_20_C_2f_12_2f_4 = ([], 18) := by decide +kernel
 theorem x_I_20_C_2f_21_2f_2_keys : fkeysOk D.GL_de.x_I_20_C_2f_21_2f_2 = true := by decide +kernel
 theorem x_I_20_C_2f_21_2f_2_ok : refReport Index.ix D.GL_de.x_I_20_C_2f_21_2f_2 = ([], 4) := by decide +kernel
+theorem x_I_20_C_2f_21_2f_3_keys : fkeysOk D.GL_de.x_I_20_C_2f_21_2f_3 = true := by decide +kernel
+theorem x_I_20_C_2f_21_2f_3_ok : refReport Index.ix D.GL_de.x_I_20_C_2f_21_2f_3 = ([], 1) := by decide +kernel
 theorem x_I_20_C_2f_23_2f_2_keys : fkeysOk D.GL_de.x_I_20_C_2f_23_2f_2 = true := by decide +kernel
 theorem x_I_20_C_2f_23_2f_2_ok : refReport Index.ix D.GL_de.x_I_20_C_2f_23_2f_2 = ([], 4) := by decide +kernel
 theorem x_I_20_C_2f_23_2f_3_keys : fkeysOk D.GL_de.x_I_20_C_2f_23_2f_3 = true := by decide +kernel
@@ -81,6 +83,8 @@ theorem x_II_20_E_2f_2_2f_1_keys : fkeysOk D.GL_de.x_II_20_E_2f_2_2f_1 = true :=
 theorem x_II_20_E_2f_2_2f_1_ok : refReport Index.ix D.GL_de.x_II_20_E_2f_2_2f_1 = ([], 2) := by decide +kernel
 theorem x_II_20_F_2f_2_keys : fkeysOk D.GL_de.x_II_20_F_2f_2 = true := by decide +kernel
 theorem x_II_20_F_2f_2_ok : refReport Index.ix D.GL_de.x_II_20_F_2f_2 = ([], 0) := by decide +kernel
+theorem x_II_20_G_2f_1_2f_1_keys : fkeysOk D.GL_de.x_II_20_G_2f_1_2f_1 = true := by decide +kernel
+theorem x_II_20_G_2f_1_2f_1_ok : refReport Index.ix D.GL_de.x_II_20_G_2f_1_2f_1 = ([], 0) := by decide +kernel
 theorem x_II_20_G_2f_1_2f_1_2f_1_keys : fkeysOk D.GL_de.x_II_20_G_2f_1_2f_1_2f_1 = true := by decide +kernel
 theorem x_II_20_G_2f_1_2f_1_2f_1_ok : refReport Index.ix D.GL_de.x_II_20_G_2f_1_2f_1_2f_1 = ([], 0) := by decide +kernel
 theorem x_II_20_G_2f_1_2f_2_keys : fkeysOk D.GL_de.x_II_20_G_2f_1_2f_2 = true := by decide +kernel
@@ -137,6 +141,8 @@ theorem x_III_20_B_2f_2_2f_1_keys : fkeysOk D.GL_de.x_III_20_B_2f_2_2f_1 = true 
 theorem x_III_20_B_2f_2_2f_1_ok : refReport Index.ix D.GL_de.x_III_20_B_2f_2_2f_1 = ([], 23) := by decide +kernel
 theorem x_III_20_B_2f_2_2f_4_keys : fkeysOk D.GL_de.x_III_20_B_2f_2_2f_4 = true := by decide +kernel
 theorem x_III_20_B_2f_2_2f_4_ok : refReport Index.ix D.GL_de.x_III_20_B_2f_2_2f_4 = ([], 0) := by decide +kernel
+theorem x_III_20_B_2f_3_2f_1_keys : fkeysOk D.GL_de.x_III_20_B_2f_3_2f_1 = true := by decide +kernel
+theorem x_III_20_B_2f_3_2f_1_ok : refReport Index.ix D.GL_de.x_III_20_B_2f_3_2f_1 = ([], 1) := by decide +kernel
 theorem x_III_20_B_2f_3_2f_2_keys : fkeysOk D.GL_de.x_III_20_B_2f_3_2f_2 = true := by decide +kernel
 theorem x_III_20_B_2f_3_2f_2_ok : refReport Index.ix D.GL_de.x_III_20_B_2f_3_2f_2 = ([], 1) := by decide +kernel
 theorem x_III_20_B_2f_3_2f_3_keys : fkeysOk D.GL_de.x_III_20_B_2f_3_2f_3 = true := by decide +kernel
@@ -181,6 +187,8 @@ theorem x_III_20_F_2f_5_keys : fkeysOk D.GL_de.x_III_20_F_2f_5 = true := by deci
 theorem x_III_20_F_2f_5_ok : refReport Index.ix D.GL_de.x_III_20_F_2f_5 = ([], 3) := by decide +kernel
 theorem x_III_20_F_2f_6_keys : fkeysOk D.GL_de.x_III_20_F_2f_6 = true := by decide +kernel
 theorem x_III_20_F_2f_6_ok : refReport Index.ix D.GL_de.x_III_20_F_2f_6 = ([], 13) := by decide +kernel
+theorem x_III_20_F_2f_7_keys : fkeysOk D.GL_de.x_III_20_F_2f_7 = true := by decide +kernel
+theorem x_III_20_F_2f_7_ok : refReport Index.ix D.GL_de.x_III_20_F_2f_7 = ([], 13) := by decide +kernel
 theorem x_III_20_G_2f_1_keys : fkeysOk D.GL_de.x_III_20_G_2f_1 = true := by decide +kernel
 theorem x_III_20_G_2f_1_ok : refReport Index.ix D.GL_de.x_III_20_G_2f_1 = ([], 7) := by decide +kernel
 theorem x_III_20_G_2f_2_keys : fkeysOk D.GL_de.x_III_20_G_2f_2 = true := by decide +kernel
@@ -211,6 +219,8 @@ theorem x_IV_20_A_2f_21_2f_2_keys : fkeysOk D.GL_de.x_IV_20_A_2f_21_2f_2 = true 
 theorem x_IV_20_A_2f_21_2f_2_ok : refReport Index.ix D.GL_de.x_IV_20_A_2f_21_2f_2 = ([], 1) := by decide +kernel
 theorem x_IV_20_A_2f_22_2f_1_keys : fkeysOk D.GL_de.x_IV_20_A_2f_22_2f_1 = true := by decide +kernel
 theorem x_IV_20_A_2f_22_2f_1_ok : refReport Index.ix D.GL_de.x_IV_20_A_2f_22_2f_1 = ([], 0) := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_12_2f_1_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_12_2f_1 = true := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_12_2f_1_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_1_2f_12_2f_1 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_12_2f_2_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_12_2f_2 = true := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_12_2f_2_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_1_2f_12_2f_2 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", "")], 1) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_13_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_13 = true := by decide +kernel
@@ -221,6 +231,8 @@ theorem x_IV_20_B_2f_1_2f_15_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_15 = true 
 theorem x_IV_20_B_2f_1_2f_15_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_1_2f_15 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_3_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_3 = true := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_3_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_1_2f_3 = ([], 0) := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_4_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_4 = true := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_4_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_1_2f_4 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_5_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_5 = true := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_5_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_1_2f_5 = ([], 4) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_6_keys : fkeysOk D.GL_de.x_IV_20_B_2f_1_2f_6 = true := by decide +kernel
@@ -239,6 +251,8 @@ theorem x_IV_20_B_2f_11_2f_6_keys : fkeysOk D.GL_de.x_IV_20_B_2f_11_2f_6 = true 
 theorem x_IV_20_B_2f_11_2f_6_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_11_2f_6 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_1_keys : fkeysOk D.GL_de.x_IV_20_B_2f_31_2f_1 = true := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_1_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_31_2f_1 = ([], 0) := by decide +kernel
+theorem x_IV_20_B_2f_31_2f_2_keys : fkeysOk D.GL_de.x_IV_20_B_2f_31_2f_2 = true := by decide +kernel
+theorem x_IV_20_B_2f_31_2f_2_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_31_2f_2 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_3_keys : fkeysOk D.GL_de.x_IV_20_B_2f_31_2f_3 = true := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_3_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_31_2f_3 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_33_2f_1_keys : fkeysOk D.GL_de.x_IV_20_B_2f_33_2f_1 = true := by decide +kernel
@@ -269,6 +283,8 @@ theorem x_IV_20_B_2f_51_2f_9_keys : fkeysOk D.GL_de.x_IV_20_B_2f_51_2f_9 = true 
 theorem x_IV_20_B_2f_51_2f_9_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_51_2f_9 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_6_2f_1_keys : fkeysOk D.GL_de.x_IV_20_B_2f_6_2f_1 = true := by decide +kernel
 theorem x_IV_20_B_2f_6_2f_1_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_6_2f_1 = ([], 0) := by decide +kernel
+theorem x_IV_20_B_2f_6_2f_2_keys : fkeysOk D.GL_de.x_IV_20_B_2f_6_2f_2 = true := by decide +kernel
+theorem x_IV_20_B_2f_6_2f_2_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_6_2f_2 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_1_keys : fkeysOk D.GL_de.x_IV_20_B_2f_7_2f_1 = true := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_1_ok : refReport Index.ix D.GL_de.x_IV_20_B_2f_7_2f_1 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_2_keys : fkeysOk D.GL_de.x_IV_20_B_2f_7_2f_2 = true := by decide +kernel
@@ -377,6 +393,8 @@ theorem x_IX_20_B_2f_24_2f_4_keys : fkeysOk D.GL_de.x_IX_20_B_2f_24_2f_4 = true 
 theorem x_IX_20_B_2f_24_2f_4_ok : refReport Index.ix D.GL_de.x_IX_20_B_2f_24_2f_4 = ([], 7) := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_1_keys : fkeysOk D.GL_de.x_IX_20_B_2f_25_2f_1 = true := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_1_ok : refReport Index.ix D.GL_de.x_IX_20_B_2f_25_2f_1 = ([], 0) := by decide +kernel
+theorem x_IX_20_B_2f_25_2f_2_keys : fkeysOk D.GL_de.x_IX_20_B_2f_25_2f_2 = true := by decide +kernel
+theorem x_IX_20_B_2f_25_2f_2_ok : refReport Index.ix D.GL_de.x_IX_20_B_2f_25_2f_2 = ([], 1) := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_5_keys : fkeysOk D.GL_de.x_IX_20_B_2f_25_2f_5 = true := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_5_ok : refReport Index.ix D.GL_de.x_IX_20_B_2f_25_2f_5 = ([], 12) := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_8_keys : fkeysOk D.GL_de.x_IX_20_B_2f_25_2f_8 = true := by decide +kernel
@@ -495,6 +513,8 @@ theorem x_V_20_H_2f_4_keys : fkeysOk D.GL_de.x_V_20_H_2f_4 = true := by decide +
 theorem x_V_20_H_2f_4_ok : refReport Index.ix D.GL_de.x_V_20_H_2f_4 = ([], 0) := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_keys : fkeysOk D.GL_de.x_VI_20_A_2f_1_2f_2 = true := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_ok : refReport Index.ix D.GL_de.x_VI_20_A_2f_1_2f_2 = ([], 7) := by decide +kernel
+theorem x_VI_20_A_2f_1_2f_2_2f_1_keys : fkeysOk D.GL_de.x_VI_20_A_2f_1_2f_2_2f_1 = true := by decide +kernel
+theorem x_VI_20_A_2f_1_2f_2_2f_1_ok : refReport Index.ix D.GL_de.x_VI_20_A_2f_1_2f_2_2f_1 = ([], 0) := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_2f_2_keys : fkeysOk D.GL_de.x_VI_20_A_2f_1_2f_2_2f_2 = true := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_2f_2_ok : refReport Index.ix D.GL_de.x_VI_20_A_2f_1_2f_2_2f_2 = ([], 1) := by decide +kernel
 theorem x_VI_20_A_2f_2_2f_1_keys : fkeysOk D.GL_de.x_VI_20_A_2f_2_2f_1 = true := by decide +kernel
@@ -521,6 +541,8 @@ theorem x_VI_20_C_2f_1_2f_7_keys : fkeysOk D.GL_de.x_VI_20_C_2f_1_2f_7 = true :=
 theorem x_VI_20_C_2f_1_2f_7_ok : refReport Index.ix D.GL_de.x_VI_20_C_2f_1_2f_7 = ([], 0) := by decide +kernel
 theorem x_VI_20_C_2f_1_2f_7_2f_1_keys : fkeysOk D.GL_de.x_VI_20_C_2f_1_2f_7_2f_1 = true := by decide +kernel
 theorem x_VI_20_C_2f_1_2f_7_2f_1_ok : refReport Index.ix D.GL_de.x_VI_20_C_2f_1_2f_7_2f_1 = ([], 0) := by decide +kernel
+theorem x_VI_20_C_2f_1_2f_8_keys : fkeysOk D.GL_de.x_VI_20_C_2f_1_2f_8 = true := by decide +kernel
+theorem x_VI_20_C_2f_1_2f_8_ok : refReport Index.ix D.GL_de.x_VI_20_C_2f_1_2f_8 = ([], 0) := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_1_keys : fkeysOk D.GL_de.x_VI_20_C_2f_2_2f_1 = true := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_1_ok : refReport Index.ix D.GL_de.x_VI_20_C_2f_2_2f_1 = ([(5, "Art. 1", "eli/cc/1991/1184_1184_1184", "art_208_220"), (5, "Art. 5", "eli/cc/1991/1184_1184_1184", "art_102/para_4"), (5, "Art. 9", "eli/cc/1991/1184_1184_1184", "art_101"), (5, "Art. 9", "eli/cc/1991/1184_1184_1184", "art_102/para_4")], 50) := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_2_keys : fkeysOk D.GL_de.x_VI_20_C_2f_2_2f_2 = true := by decide +kernel
@@ -529,6 +551,8 @@ theorem x_VI_20_C_2f_2_2f_3_keys : fkeysOk D.GL_de.x_VI_20_C_2f_2_2f_3 = true :=
 theorem x_VI_20_C_2f_2_2f_3_ok : refReport Index.ix D.GL_de.x_VI_20_C_2f_2_2f_3 = ([], 1) := by decide +kernel
 theorem x_VI_20_C_2f_4_2f_7_keys : fkeysOk D.GL_de.x_VI_20_C_2f_4_2f_7 = true := by decide +kernel
 theorem x_VI_20_C_2f_4_2f_7_ok : refReport Index.ix D.GL_de.x_VI_20_C_2f_4_2f_7 = ([], 7) := by decide +kernel
+theorem x_VI_20_D_2f_2_keys : fkeysOk D.GL_de.x_VI_20_D_2f_2 = true := by decide +kernel
+theorem x_VI_20_D_2f_2_ok : refReport Index.ix D.GL_de.x_VI_20_D_2f_2 = ([], 0) := by decide +kernel
 theorem x_VI_20_D_2f_4_keys : fkeysOk D.GL_de.x_VI_20_D_2f_4 = true := by decide +kernel
 theorem x_VI_20_D_2f_4_ok : refReport Index.ix D.GL_de.x_VI_20_D_2f_4 = ([], 0) := by decide +kernel
 theorem x_VI_20_E_2f_1_2f_1_keys : fkeysOk D.GL_de.x_VI_20_E_2f_1_2f_1 = true := by decide +kernel
@@ -567,12 +591,16 @@ theorem x_VI_20_E_2f_22_2f_5_keys : fkeysOk D.GL_de.x_VI_20_E_2f_22_2f_5 = true 
 theorem x_VI_20_E_2f_22_2f_5_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_22_2f_5 = ([], 0) := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_6_keys : fkeysOk D.GL_de.x_VI_20_E_2f_22_2f_6 = true := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_6_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_22_2f_6 = ([], 0) := by decide +kernel
+theorem x_VI_20_E_2f_22_2f_7_keys : fkeysOk D.GL_de.x_VI_20_E_2f_22_2f_7 = true := by decide +kernel
+theorem x_VI_20_E_2f_22_2f_7_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_22_2f_7 = ([], 1) := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_8_keys : fkeysOk D.GL_de.x_VI_20_E_2f_22_2f_8 = true := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_8_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_22_2f_8 = ([], 2) := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_1_keys : fkeysOk D.GL_de.x_VI_20_E_2f_31_2f_1 = true := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_1_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_31_2f_1 = ([], 0) := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_2_keys : fkeysOk D.GL_de.x_VI_20_E_2f_31_2f_2 = true := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_2_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_31_2f_2 = ([], 0) := by decide +kernel
+theorem x_VI_20_E_2f_31_2f_3_keys : fkeysOk D.GL_de.x_VI_20_E_2f_31_2f_3 = true := by decide +kernel
+theorem x_VI_20_E_2f_31_2f_3_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_31_2f_3 = ([], 1) := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_4_keys : fkeysOk D.GL_de.x_VI_20_E_2f_31_2f_4 = true := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_4_ok : refReport Index.ix D.GL_de.x_VI_20_E_2f_31_2f_4 = ([], 0) := by decide +kernel
 theorem x_VI_20_E_2f_331_2f_1_keys : fkeysOk D.GL_de.x_VI_20_E_2f_331_2f_1 = true := by decide +kernel
@@ -591,6 +619,10 @@ theorem x_VI_20_F_2f_2_keys : fkeysOk D.GL_de.x_VI_20_F_2f_2 = true := by decide
 theorem x_VI_20_F_2f_2_ok : refReport Index.ix D.GL_de.x_VI_20_F_2f_2 = ([], 4) := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_2_keys : fkeysOk D.GL_de.x_VII_20_A_2f_1_2f_2 = true := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_2_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_1_2f_2 = ([], 0) := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_3_keys : fkeysOk D.GL_de.x_VII_20_A_2f_1_2f_3 = true := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_3_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_1_2f_3 = ([(2, "", "eli/cc/1983/1600_1600_1600", ""), (2, "", "eli/cc/2002/360", "")], 34) := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_6_keys : fkeysOk D.GL_de.x_VII_20_A_2f_1_2f_6 = true := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_6_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_1_2f_6 = ([], 15) := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_1_keys : fkeysOk D.GL_de.x_VII_20_A_2f_2_2f_1 = true := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_1_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_2_2f_1 = ([], 2) := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_3_keys : fkeysOk D.GL_de.x_VII_20_A_2f_2_2f_3 = true := by decide +kernel
@@ -833,6 +865,8 @@ theorem x_VIII_20_B_2f_21_2f_1_keys : fkeysOk D.GL_de.x_VIII_20_B_2f_21_2f_1 = t
 theorem x_VIII_20_B_2f_21_2f_1_ok : refReport Index.ix D.GL_de.x_VIII_20_B_2f_21_2f_1 = ([], 2) := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_4_keys : fkeysOk D.GL_de.x_VIII_20_B_2f_21_2f_4 = true := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_4_ok : refReport Index.ix D.GL_de.x_VIII_20_B_2f_21_2f_4 = ([], 1) := by decide +kernel
+theorem x_VIII_20_B_2f_21_2f_5_keys : fkeysOk D.GL_de.x_VIII_20_B_2f_21_2f_5 = true := by decide +kernel
+theorem x_VIII_20_B_2f_21_2f_5_ok : refReport Index.ix D.GL_de.x_VIII_20_B_2f_21_2f_5 = ([], 0) := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_5_2f_1_keys : fkeysOk D.GL_de.x_VIII_20_B_2f_21_2f_5_2f_1 = true := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_5_2f_1_ok : refReport Index.ix D.GL_de.x_VIII_20_B_2f_21_2f_5_2f_1 = ([], 0) := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_6_keys : fkeysOk D.GL_de.x_VIII_20_B_2f_21_2f_6 = true := by decide +kernel

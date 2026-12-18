@@ -9,6 +9,5 @@ open ChLaw.Dates
 
 theorem x_212_031_ok : invalid D.T_AR_de.x_212_031 = [] := by decide +kernel
 theorem x_626_2_ok : invalid D.T_AR_de.x_626_2 = [] := by decide +kernel
-theorem x_920_121_ok : invalid D.T_AR_de.x_920_121 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_AR_de

@@ -243,6 +243,8 @@ theorem x_211_610_keys : fkeysOk D.VS_fr.x_211_610 = true := by decide +kernel
 theorem x_211_610_ok : refReport Index.ix D.VS_fr.x_211_610 = ([], 2) := by decide +kernel
 theorem x_211_611_keys : fkeysOk D.VS_fr.x_211_611 = true := by decide +kernel
 theorem x_211_611_ok : refReport Index.ix D.VS_fr.x_211_611 = ([], 5) := by decide +kernel
+theorem x_211_612_keys : fkeysOk D.VS_fr.x_211_612 = true := by decide +kernel
+theorem x_211_612_ok : refReport Index.ix D.VS_fr.x_211_612 = ([], 34) := by decide +kernel
 theorem x_211_613_keys : fkeysOk D.VS_fr.x_211_613 = true := by decide +kernel
 theorem x_211_613_ok : refReport Index.ix D.VS_fr.x_211_613 = ([], 0) := by decide +kernel
 theorem x_211_7_keys : fkeysOk D.VS_fr.x_211_7 = true := by decide +kernel
@@ -349,8 +351,12 @@ theorem x_400_106_keys : fkeysOk D.VS_fr.x_400_106 = true := by decide +kernel
 theorem x_400_106_ok : refReport Index.ix D.VS_fr.x_400_106 = ([], 0) := by decide +kernel
 theorem x_400_107_keys : fkeysOk D.VS_fr.x_400_107 = true := by decide +kernel
 theorem x_400_107_ok : refReport Index.ix D.VS_fr.x_400_107 = ([], 0) := by decide +kernel
+theorem x_400_108_keys : fkeysOk D.VS_fr.x_400_108 = true := by decide +kernel
+theorem x_400_108_ok : refReport Index.ix D.VS_fr.x_400_108 = ([], 0) := by decide +kernel
 theorem x_400_109_keys : fkeysOk D.VS_fr.x_400_109 = true := by decide +kernel
 theorem x_400_109_ok : refReport Index.ix D.VS_fr.x_400_109 = ([], 0) := by decide +kernel
+theorem x_400_110_keys : fkeysOk D.VS_fr.x_400_110 = true := by decide +kernel
+theorem x_400_110_ok : refReport Index.ix D.VS_fr.x_400_110 = ([], 0) := by decide +kernel
 theorem x_400_120_keys : fkeysOk D.VS_fr.x_400_120 = true := by decide +kernel
 theorem x_400_120_ok : refReport Index.ix D.VS_fr.x_400_120 = ([], 0) := by decide +kernel
 theorem x_400_2_keys : fkeysOk D.VS_fr.x_400_2 = true := by decide +kernel
@@ -425,6 +431,8 @@ theorem x_412_105_keys : fkeysOk D.VS_fr.x_412_105 = true := by decide +kernel
 theorem x_412_105_ok : refReport Index.ix D.VS_fr.x_412_105 = ([], 0) := by decide +kernel
 theorem x_412_106_keys : fkeysOk D.VS_fr.x_412_106 = true := by decide +kernel
 theorem x_412_106_ok : refReport Index.ix D.VS_fr.x_412_106 = ([], 4) := by decide +kernel
+theorem x_412_107_keys : fkeysOk D.VS_fr.x_412_107 = true := by decide +kernel
+theorem x_412_107_ok : refReport Index.ix D.VS_fr.x_412_107 = ([], 0) := by decide +kernel
 theorem x_412_309_keys : fkeysOk D.VS_fr.x_412_309 = true := by decide +kernel
 theorem x_412_309_ok : refReport Index.ix D.VS_fr.x_412_309 = ([], 0) := by decide +kernel
 theorem x_412_310_keys : fkeysOk D.VS_fr.x_412_310 = true := by decide +kernel
@@ -475,6 +483,8 @@ theorem x_414_1_keys : fkeysOk D.VS_fr.x_414_1 = true := by decide +kernel
 theorem x_414_1_ok : refReport Index.ix D.VS_fr.x_414_1 = ([], 5) := by decide +kernel
 theorem x_414_2_keys : fkeysOk D.VS_fr.x_414_2 = true := by decide +kernel
 theorem x_414_2_ok : refReport Index.ix D.VS_fr.x_414_2 = ([], 8) := by decide +kernel
+theorem x_414_300_keys : fkeysOk D.VS_fr.x_414_300 = true := by decide +kernel
+theorem x_414_300_ok : refReport Index.ix D.VS_fr.x_414_300 = ([], 0) := by decide +kernel
 theorem x_414_305_keys : fkeysOk D.VS_fr.x_414_305 = true := by decide +kernel
 theorem x_414_305_ok : refReport Index.ix D.VS_fr.x_414_305 = ([], 0) := by decide +kernel
 theorem x_414_31_keys : fkeysOk D.VS_fr.x_414_31 = true := by decide +kernel
@@ -499,6 +509,10 @@ theorem x_414_733_keys : fkeysOk D.VS_fr.x_414_733 = true := by decide +kernel
 theorem x_414_733_ok : refReport Index.ix D.VS_fr.x_414_733 = ([], 0) := by decide +kernel
 theorem x_414_75_keys : fkeysOk D.VS_fr.x_414_75 = true := by decide +kernel
 theorem x_414_75_ok : refReport Index.ix D.VS_fr.x_414_75 = ([], 0) := by decide +kernel
+theorem x_415_1_keys : fkeysOk D.VS_fr.x_415_1 = true := by decide +kernel
+theorem x_415_1_ok : refReport Index.ix D.VS_fr.x_415_1 = ([], 0) := by decide +kernel
+theorem x_415_100_keys : fkeysOk D.VS_fr.x_415_100 = true := by decide +kernel
+theorem x_415_100_ok : refReport Index.ix D.VS_fr.x_415_100 = ([], 0) := by decide +kernel
 theorem x_415_102_keys : fkeysOk D.VS_fr.x_415_102 = true := by decide +kernel
 theorem x_415_102_ok : refReport Index.ix D.VS_fr.x_415_102 = ([], 0) := by decide +kernel
 theorem x_415_2_keys : fkeysOk D.VS_fr.x_415_2 = true := by decide +kernel
@@ -539,6 +553,8 @@ theorem x_419_107_keys : fkeysOk D.VS_fr.x_419_107 = true := by decide +kernel
 theorem x_419_107_ok : refReport Index.ix D.VS_fr.x_419_107 = ([], 0) := by decide +kernel
 theorem x_419_109_keys : fkeysOk D.VS_fr.x_419_109 = true := by decide +kernel
 theorem x_419_109_ok : refReport Index.ix D.VS_fr.x_419_109 = ([], 0) := by decide +kernel
+theorem x_419_200_keys : fkeysOk D.VS_fr.x_419_200 = true := by decide +kernel
+theorem x_419_200_ok : refReport Index.ix D.VS_fr.x_419_200 = ([], 2) := by decide +kernel
 theorem x_419_202_keys : fkeysOk D.VS_fr.x_419_202 = true := by decide +kernel
 theorem x_419_202_ok : refReport Index.ix D.VS_fr.x_419_202 = ([], 4) := by decide +kernel
 theorem x_419_204_keys : fkeysOk D.VS_fr.x_419_204 = true := by decide +kernel
@@ -723,6 +739,8 @@ theorem x_550_100_keys : fkeysOk D.VS_fr.x_550_100 = true := by decide +kernel
 theorem x_550_100_ok : refReport Index.ix D.VS_fr.x_550_100 = ([], 0) := by decide +kernel
 theorem x_550_101_keys : fkeysOk D.VS_fr.x_550_101 = true := by decide +kernel
 theorem x_550_101_ok : refReport Index.ix D.VS_fr.x_550_101 = ([], 1) := by decide +kernel
+theorem x_550_102_keys : fkeysOk D.VS_fr.x_550_102 = true := by decide +kernel
+theorem x_550_102_ok : refReport Index.ix D.VS_fr.x_550_102 = ([], 0) := by decide +kernel
 theorem x_550_103_keys : fkeysOk D.VS_fr.x_550_103 = true := by decide +kernel
 theorem x_550_103_ok : refReport Index.ix D.VS_fr.x_550_103 = ([], 0) := by decide +kernel
 theorem x_550_110_keys : fkeysOk D.VS_fr.x_550_110 = true := by decide +kernel
@@ -733,6 +751,8 @@ theorem x_550_3_keys : fkeysOk D.VS_fr.x_550_3 = true := by decide +kernel
 theorem x_550_3_ok : refReport Index.ix D.VS_fr.x_550_3 = ([], 1) := by decide +kernel
 theorem x_550_300_keys : fkeysOk D.VS_fr.x_550_300 = true := by decide +kernel
 theorem x_550_300_ok : refReport Index.ix D.VS_fr.x_550_300 = ([], 0) := by decide +kernel
+theorem x_550_5_keys : fkeysOk D.VS_fr.x_550_5 = true := by decide +kernel
+theorem x_550_5_ok : refReport Index.ix D.VS_fr.x_550_5 = ([], 41) := by decide +kernel
 theorem x_550_500_keys : fkeysOk D.VS_fr.x_550_500 = true := by decide +kernel
 theorem x_550_500_ok : refReport Index.ix D.VS_fr.x_550_500 = ([], 0) := by decide +kernel
 theorem x_550_6_keys : fkeysOk D.VS_fr.x_550_6 = true := by decide +kernel
@@ -867,6 +887,8 @@ theorem x_705_1_keys : fkeysOk D.VS_fr.x_705_1 = true := by decide +kernel
 theorem x_705_1_ok : refReport Index.ix D.VS_fr.x_705_1 = ([], 0) := by decide +kernel
 theorem x_705_100_keys : fkeysOk D.VS_fr.x_705_100 = true := by decide +kernel
 theorem x_705_100_ok : refReport Index.ix D.VS_fr.x_705_100 = ([], 0) := by decide +kernel
+theorem x_705_101_keys : fkeysOk D.VS_fr.x_705_101 = true := by decide +kernel
+theorem x_705_101_ok : refReport Index.ix D.VS_fr.x_705_101 = ([], 0) := by decide +kernel
 theorem x_705_102_keys : fkeysOk D.VS_fr.x_705_102 = true := by decide +kernel
 theorem x_705_102_ok : refReport Index.ix D.VS_fr.x_705_102 = ([], 0) := by decide +kernel
 theorem x_705_104_keys : fkeysOk D.VS_fr.x_705_104 = true := by decide +kernel
@@ -905,6 +927,8 @@ theorem x_725_100_keys : fkeysOk D.VS_fr.x_725_100 = true := by decide +kernel
 theorem x_725_100_ok : refReport Index.ix D.VS_fr.x_725_100 = ([], 0) := by decide +kernel
 theorem x_725_101_keys : fkeysOk D.VS_fr.x_725_101 = true := by decide +kernel
 theorem x_725_101_ok : refReport Index.ix D.VS_fr.x_725_101 = ([], 0) := by decide +kernel
+theorem x_725_105_keys : fkeysOk D.VS_fr.x_725_105 = true := by decide +kernel
+theorem x_725_105_ok : refReport Index.ix D.VS_fr.x_725_105 = ([], 8) := by decide +kernel
 theorem x_725_109_keys : fkeysOk D.VS_fr.x_725_109 = true := by decide +kernel
 theorem x_725_109_ok : refReport Index.ix D.VS_fr.x_725_109 = ([], 0) := by decide +kernel
 theorem x_725_111_keys : fkeysOk D.VS_fr.x_725_111 = true := by decide +kernel
@@ -1235,6 +1259,8 @@ theorem x_916_340_keys : fkeysOk D.VS_fr.x_916_340 = true := by decide +kernel
 theorem x_916_340_ok : refReport Index.ix D.VS_fr.x_916_340 = ([], 7) := by decide +kernel
 theorem x_916_4_keys : fkeysOk D.VS_fr.x_916_4 = true := by decide +kernel
 theorem x_916_4_ok : refReport Index.ix D.VS_fr.x_916_4 = ([], 0) := by decide +kernel
+theorem x_916_400_keys : fkeysOk D.VS_fr.x_916_400 = true := by decide +kernel
+theorem x_916_400_ok : refReport Index.ix D.VS_fr.x_916_400 = ([(1, "Art. 2", "eli/cc/2004/399", ""), (1, "Art. 6", "eli/cc/2004/399", "")], 0) := by decide +kernel
 theorem x_916_403_keys : fkeysOk D.VS_fr.x_916_403 = true := by decide +kernel
 theorem x_916_403_ok : refReport Index.ix D.VS_fr.x_916_403 = ([], 0) := by decide +kernel
 theorem x_916_472_keys : fkeysOk D.VS_fr.x_916_472 = true := by decide +kernel

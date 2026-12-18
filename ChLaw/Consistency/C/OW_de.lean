@@ -9,6 +9,7 @@ open ChLaw.Consistency
 
 theorem x_101_0_ok : check D.OW_de.x_101_0 = [("art_69/para_2", 3, 6)] := by decide +kernel
 theorem x_101_1_ok : check D.OW_de.x_101_1 = [] := by decide +kernel
+theorem x_101_2_ok : check D.OW_de.x_101_2 = [] := by decide +kernel
 theorem x_101_3_ok : check D.OW_de.x_101_3 = [] := by decide +kernel
 theorem x_111_2_ok : check D.OW_de.x_111_2 = [] := by decide +kernel
 theorem x_111_21_ok : check D.OW_de.x_111_21 = [] := by decide +kernel
@@ -31,7 +32,9 @@ theorem x_130_3_ok : check D.OW_de.x_130_3 = [] := by decide +kernel
 theorem x_130_4_ok : check D.OW_de.x_130_4 = [] := by decide +kernel
 theorem x_130_41_ok : check D.OW_de.x_130_41 = [] := by decide +kernel
 theorem x_131_1_ok : check D.OW_de.x_131_1 = [] := by decide +kernel
+theorem x_131_111_ok : check D.OW_de.x_131_111 = [] := by decide +kernel
 theorem x_131_21_ok : check D.OW_de.x_131_21 = [] := by decide +kernel
+theorem x_131_3_ok : check D.OW_de.x_131_3 = [] := by decide +kernel
 theorem x_131_314_ok : check D.OW_de.x_131_314 = [] := by decide +kernel
 theorem x_131_4_ok : check D.OW_de.x_131_4 = [] := by decide +kernel
 theorem x_131_411_ok : check D.OW_de.x_131_411 = [] := by decide +kernel
@@ -171,6 +174,7 @@ theorem x_416_213_ok : check D.OW_de.x_416_213 = [] := by decide +kernel
 theorem x_416_214_ok : check D.OW_de.x_416_214 = [] := by decide +kernel
 theorem x_416_71_ok : check D.OW_de.x_416_71 = [] := by decide +kernel
 theorem x_416_72_ok : check D.OW_de.x_416_72 = [] := by decide +kernel
+theorem x_416_76_ok : check D.OW_de.x_416_76 = [] := by decide +kernel
 theorem x_416_77_ok : check D.OW_de.x_416_77 = [] := by decide +kernel
 theorem x_416_78_ok : check D.OW_de.x_416_78 = [] := by decide +kernel
 theorem x_416_88_ok : check D.OW_de.x_416_88 = [] := by decide +kernel
@@ -185,6 +189,17 @@ theorem x_419_311_ok : check D.OW_de.x_419_311 = [] := by decide +kernel
 theorem x_451_1_ok : check D.OW_de.x_451_1 = [] := by decide +kernel
 theorem x_451_111_ok : check D.OW_de.x_451_111 = [] := by decide +kernel
 theorem x_451_21_ok : check D.OW_de.x_451_21 = [] := by decide +kernel
+theorem x_451_311_ok : check D.OW_de.x_451_311 = [] := by decide +kernel
+theorem x_451_312_ok : check D.OW_de.x_451_312 = [] := by decide +kernel
+theorem x_451_313_ok : check D.OW_de.x_451_313 = [] := by decide +kernel
+theorem x_451_314_ok : check D.OW_de.x_451_314 = [] := by decide +kernel
+theorem x_451_315_ok : check D.OW_de.x_451_315 = [] := by decide +kernel
+theorem x_451_316_ok : check D.OW_de.x_451_316 = [] := by decide +kernel
+theorem x_451_317_ok : check D.OW_de.x_451_317 = [] := by decide +kernel
+theorem x_451_318_ok : check D.OW_de.x_451_318 = [] := by decide +kernel
+theorem x_451_319_ok : check D.OW_de.x_451_319 = [] := by decide +kernel
+theorem x_451_320_ok : check D.OW_de.x_451_320 = [] := by decide +kernel
+theorem x_451_411_ok : check D.OW_de.x_451_411 = [] := by decide +kernel
 theorem x_451_511_ok : check D.OW_de.x_451_511 = [] := by decide +kernel
 theorem x_454_111_ok : check D.OW_de.x_454_111 = [] := by decide +kernel
 theorem x_510_1_ok : check D.OW_de.x_510_1 = [] := by decide +kernel
@@ -242,10 +257,14 @@ theorem x_641_416_ok : check D.OW_de.x_641_416 = [] := by decide +kernel
 theorem x_641_418_ok : check D.OW_de.x_641_418 = [] := by decide +kernel
 theorem x_641_419_ok : check D.OW_de.x_641_419 = [] := by decide +kernel
 theorem x_641_420_ok : check D.OW_de.x_641_420 = [] := by decide +kernel
+theorem x_641_421_ok : check D.OW_de.x_641_421 = [] := by decide +kernel
 theorem x_641_422_ok : check D.OW_de.x_641_422 = [] := by decide +kernel
 theorem x_641_427_ok : check D.OW_de.x_641_427 = [] := by decide +kernel
 theorem x_641_428_ok : check D.OW_de.x_641_428 = [] := by decide +kernel
 theorem x_641_51_ok : check D.OW_de.x_641_51 = [] := by decide +kernel
+theorem x_641_52_ok : check D.OW_de.x_641_52 = [] := by decide +kernel
+theorem x_641_53_ok : check D.OW_de.x_641_53 = [] := by decide +kernel
+theorem x_641_54_ok : check D.OW_de.x_641_54 = [] := by decide +kernel
 theorem x_643_1_ok : check D.OW_de.x_643_1 = [] := by decide +kernel
 theorem x_643_11_ok : check D.OW_de.x_643_11 = [] := by decide +kernel
 theorem x_643_111_ok : check D.OW_de.x_643_111 = [] := by decide +kernel
@@ -273,6 +292,8 @@ theorem x_661_112_ok : check D.OW_de.x_661_112 = [] := by decide +kernel
 theorem x_661_2_ok : check D.OW_de.x_661_2 = [] := by decide +kernel
 theorem x_663_1_ok : check D.OW_de.x_663_1 = [] := by decide +kernel
 theorem x_663_111_ok : check D.OW_de.x_663_111 = [] := by decide +kernel
+theorem x_665_11_ok : check D.OW_de.x_665_11 = [] := by decide +kernel
+theorem x_665_2_ok : check D.OW_de.x_665_2 = [] := by decide +kernel
 theorem x_710_1_ok : check D.OW_de.x_710_1 = [] := by decide +kernel
 theorem x_710_111_ok : check D.OW_de.x_710_111 = [] := by decide +kernel
 theorem x_710_112_ok : check D.OW_de.x_710_112 = [] := by decide +kernel
@@ -286,6 +307,7 @@ theorem x_710_53_ok : check D.OW_de.x_710_53 = [] := by decide +kernel
 theorem x_710_54_ok : check D.OW_de.x_710_54 = [] := by decide +kernel
 theorem x_720_11_ok : check D.OW_de.x_720_11 = [] := by decide +kernel
 theorem x_720_115_ok : check D.OW_de.x_720_115 = [] := by decide +kernel
+theorem x_720_21_ok : check D.OW_de.x_720_21 = [] := by decide +kernel
 theorem x_720_3_ok : check D.OW_de.x_720_3 = [] := by decide +kernel
 theorem x_720_31_ok : check D.OW_de.x_720_31 = [] := by decide +kernel
 theorem x_720_51_ok : check D.OW_de.x_720_51 = [] := by decide +kernel
@@ -315,16 +337,21 @@ theorem x_752_60_ok : check D.OW_de.x_752_60 = [] := by decide +kernel
 theorem x_752_61_ok : check D.OW_de.x_752_61 = [] := by decide +kernel
 theorem x_760_1_ok : check D.OW_de.x_760_1 = [] := by decide +kernel
 theorem x_771_1_ok : check D.OW_de.x_771_1 = [] := by decide +kernel
+theorem x_771_2_ok : check D.OW_de.x_771_2 = [] := by decide +kernel
 theorem x_771_4_ok : check D.OW_de.x_771_4 = [] := by decide +kernel
+theorem x_771_411_ok : check D.OW_de.x_771_411 = [] := by decide +kernel
 theorem x_772_1_ok : check D.OW_de.x_772_1 = [] := by decide +kernel
 theorem x_772_111_ok : check D.OW_de.x_772_111 = [] := by decide +kernel
 theorem x_772_2_ok : check D.OW_de.x_772_2 = [] := by decide +kernel
+theorem x_772_42_ok : check D.OW_de.x_772_42 = [] := by decide +kernel
+theorem x_772_51_ok : check D.OW_de.x_772_51 = [] := by decide +kernel
 theorem x_772_611_ok : check D.OW_de.x_772_611 = [] := by decide +kernel
 theorem x_774_11_ok : check D.OW_de.x_774_11 = [] := by decide +kernel
 theorem x_774_111_ok : check D.OW_de.x_774_111 = [] := by decide +kernel
 theorem x_774_115_ok : check D.OW_de.x_774_115 = [] := by decide +kernel
 theorem x_774_2_ok : check D.OW_de.x_774_2 = [] := by decide +kernel
 theorem x_774_3_ok : check D.OW_de.x_774_3 = [] := by decide +kernel
+theorem x_774_4_ok : check D.OW_de.x_774_4 = [] := by decide +kernel
 theorem x_775_111_ok : check D.OW_de.x_775_111 = [("", 4, 6)] := by decide +kernel
 theorem x_775_211_ok : check D.OW_de.x_775_211 = [] := by decide +kernel
 theorem x_776_1_ok : check D.OW_de.x_776_1 = [] := by decide +kernel
@@ -341,20 +368,34 @@ theorem x_783_112_ok : check D.OW_de.x_783_112 = [] := by decide +kernel
 theorem x_783_113_ok : check D.OW_de.x_783_113 = [] := by decide +kernel
 theorem x_783_114_ok : check D.OW_de.x_783_114 = [] := by decide +kernel
 theorem x_783_21_ok : check D.OW_de.x_783_21 = [] := by decide +kernel
+theorem x_783_3_ok : check D.OW_de.x_783_3 = [] := by decide +kernel
+theorem x_783_5_ok : check D.OW_de.x_783_5 = [] := by decide +kernel
 theorem x_786_11_ok : check D.OW_de.x_786_11 = [] := by decide +kernel
 theorem x_786_111_ok : check D.OW_de.x_786_111 = [] := by decide +kernel
 theorem x_786_112_ok : check D.OW_de.x_786_112 = [] := by decide +kernel
 theorem x_786_21_ok : check D.OW_de.x_786_21 = [] := by decide +kernel
+theorem x_786_41_ok : check D.OW_de.x_786_41 = [] := by decide +kernel
 theorem x_786_42_ok : check D.OW_de.x_786_42 = [] := by decide +kernel
+theorem x_786_43_ok : check D.OW_de.x_786_43 = [] := by decide +kernel
+theorem x_786_45_ok : check D.OW_de.x_786_45 = [] := by decide +kernel
+theorem x_786_46_ok : check D.OW_de.x_786_46 = [] := by decide +kernel
 theorem x_786_47_ok : check D.OW_de.x_786_47 = [] := by decide +kernel
+theorem x_786_48_ok : check D.OW_de.x_786_48 = [] := by decide +kernel
 theorem x_786_49_ok : check D.OW_de.x_786_49 = [] := by decide +kernel
+theorem x_786_50_ok : check D.OW_de.x_786_50 = [] := by decide +kernel
+theorem x_786_51_ok : check D.OW_de.x_786_51 = [] := by decide +kernel
 theorem x_786_52_ok : check D.OW_de.x_786_52 = [] := by decide +kernel
+theorem x_786_53_ok : check D.OW_de.x_786_53 = [] := by decide +kernel
+theorem x_786_54_ok : check D.OW_de.x_786_54 = [] := by decide +kernel
+theorem x_786_55_ok : check D.OW_de.x_786_55 = [] := by decide +kernel
+theorem x_786_56_ok : check D.OW_de.x_786_56 = [] := by decide +kernel
 theorem x_786_57_ok : check D.OW_de.x_786_57 = [] := by decide +kernel
 theorem x_786_58_ok : check D.OW_de.x_786_58 = [] := by decide +kernel
 theorem x_786_59_ok : check D.OW_de.x_786_59 = [] := by decide +kernel
 theorem x_810_1_ok : check D.OW_de.x_810_1 = [("art_9/para_2", 6, 9)] := by decide +kernel
 theorem x_810_111_ok : check D.OW_de.x_810_111 = [] := by decide +kernel
 theorem x_810_12_ok : check D.OW_de.x_810_12 = [] := by decide +kernel
+theorem x_810_13_ok : check D.OW_de.x_810_13 = [] := by decide +kernel
 theorem x_810_211_ok : check D.OW_de.x_810_211 = [] := by decide +kernel
 theorem x_811_111_ok : check D.OW_de.x_811_111 = [] := by decide +kernel
 theorem x_811_6_ok : check D.OW_de.x_811_6 = [] := by decide +kernel
@@ -365,6 +406,9 @@ theorem x_814_411_ok : check D.OW_de.x_814_411 = [] := by decide +kernel
 theorem x_816_11_ok : check D.OW_de.x_816_11 = [] := by decide +kernel
 theorem x_816_2_ok : check D.OW_de.x_816_2 = [] := by decide +kernel
 theorem x_816_27_ok : check D.OW_de.x_816_27 = [] := by decide +kernel
+theorem x_816_271_ok : check D.OW_de.x_816_271 = [] := by decide +kernel
+theorem x_816_272_ok : check D.OW_de.x_816_272 = [] := by decide +kernel
+theorem x_816_273_ok : check D.OW_de.x_816_273 = [] := by decide +kernel
 theorem x_817_11_ok : check D.OW_de.x_817_11 = [] := by decide +kernel
 theorem x_818_1_ok : check D.OW_de.x_818_1 = [] := by decide +kernel
 theorem x_818_111_ok : check D.OW_de.x_818_111 = [] := by decide +kernel
@@ -386,6 +430,7 @@ theorem x_841_11_ok : check D.OW_de.x_841_11 = [] := by decide +kernel
 theorem x_841_311_ok : check D.OW_de.x_841_311 = [] := by decide +kernel
 theorem x_843_11_ok : check D.OW_de.x_843_11 = [] := by decide +kernel
 theorem x_843_21_ok : check D.OW_de.x_843_21 = [] := by decide +kernel
+theorem x_843_3_ok : check D.OW_de.x_843_3 = [] := by decide +kernel
 theorem x_844_1_ok : check D.OW_de.x_844_1 = [] := by decide +kernel
 theorem x_844_2_ok : check D.OW_de.x_844_2 = [] := by decide +kernel
 theorem x_851_1_ok : check D.OW_de.x_851_1 = [] := by decide +kernel
@@ -415,6 +460,9 @@ theorem x_870_111_ok : check D.OW_de.x_870_111 = [] := by decide +kernel
 theorem x_870_12_ok : check D.OW_de.x_870_12 = [] := by decide +kernel
 theorem x_870_125_ok : check D.OW_de.x_870_125 = [] := by decide +kernel
 theorem x_870_2_ok : check D.OW_de.x_870_2 = [] := by decide +kernel
+theorem x_870_31_ok : check D.OW_de.x_870_31 = [] := by decide +kernel
+theorem x_870_41_ok : check D.OW_de.x_870_41 = [] := by decide +kernel
+theorem x_870_61_ok : check D.OW_de.x_870_61 = [] := by decide +kernel
 theorem x_870_7_ok : check D.OW_de.x_870_7 = [] := by decide +kernel
 theorem x_870_711_ok : check D.OW_de.x_870_711 = [] := by decide +kernel
 theorem x_874_1_ok : check D.OW_de.x_874_1 = [] := by decide +kernel

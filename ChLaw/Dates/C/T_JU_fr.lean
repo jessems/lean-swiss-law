@@ -8,12 +8,8 @@ namespace ChLaw.Dates.C.T_JU_fr
 open ChLaw.Dates
 
 theorem x_105_1_ok : invalid D.T_JU_fr.x_105_1 = [] := by decide +kernel
-theorem x_176_210_12_ok : invalid D.T_JU_fr.x_176_210_12 = [] := by decide +kernel
-theorem x_178_11_ok : invalid D.T_JU_fr.x_178_11 = [] := by decide +kernel
-theorem x_324_111_ok : invalid D.T_JU_fr.x_324_111 = [] := by decide +kernel
 theorem x_479_13_ok : invalid D.T_JU_fr.x_479_13 = [] := by decide +kernel
 theorem x_611_13_ok : invalid D.T_JU_fr.x_611_13 = [] := by decide +kernel
-theorem x_649_751_2_ok : invalid D.T_JU_fr.x_649_751_2 = [] := by decide +kernel
 theorem x_701_1_ok : invalid D.T_JU_fr.x_701_1 = [] := by decide +kernel
 theorem x_701_11_ok : invalid D.T_JU_fr.x_701_11 = [] := by decide +kernel
 theorem x_701_111_ok : invalid D.T_JU_fr.x_701_111 = [] := by decide +kernel
@@ -32,6 +28,5 @@ theorem x_702_61_ok : invalid D.T_JU_fr.x_702_61 = [] := by decide +kernel
 theorem x_748_11_ok : invalid D.T_JU_fr.x_748_11 = [] := by decide +kernel
 theorem x_922_111_1_ok : invalid D.T_JU_fr.x_922_111_1 = [] := by decide +kernel
 theorem x_923_961_ok : invalid D.T_JU_fr.x_923_961 = [] := by decide +kernel
-theorem x_935_991_1_ok : invalid D.T_JU_fr.x_935_991_1 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_JU_fr

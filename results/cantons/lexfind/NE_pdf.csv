@@ -1,11 +1,14 @@
 number,lang,lexfind_id,url,original_url,bytes,sha256
 101,fr,9978,https://www.lexfind.ch/tol/9978/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/101.pdf,304890,077612821de716e3af26973ec6f344c3e1fd44b826dd2ab03dbbdee7c81419f3
 104,fr,11464,https://www.lexfind.ch/tol/11464/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/104.pdf,119221,1071cb75ea650d85d4b79b4b456b50d0aa12dcc2812259abe763a6b6f9631185
+108,fr,35456,https://www.lexfind.ch/tol/35456/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/108.pdf,9080,db7575da10d2ddd3745b20f8b3d04c9b8363b823367e7dd559c2eb5168dbba08
 132.09,fr,11885,https://www.lexfind.ch/tol/11885/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/132.09.pdf,201081,d0be89f8244bd83126ee6846f33d4926d3672db925efc13d7886d711d7f9c579
 150.6,fr,12288,https://www.lexfind.ch/tol/12288/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/150.6.pdf,169308,33ca5ce925881cc8c45e9472d4af0518386f618549f014e094c9989d5d85f0f1
 152.100.02,fr,12243,https://www.lexfind.ch/tol/12243/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/152.100.02.pdf,178371,8a58164ab98592accda93fbbd990512e64ccdf410e87e51e643432a817cce2fb
 152.323.0,fr,11021,https://www.lexfind.ch/tol/11021/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/152.323.0.pdf,136969,e7170f2832ea04e7e7c6a12ae6c9979d040ec56eef62a5923b7e316965c47d0b
+152.511.105,fr,35041,https://www.lexfind.ch/tol/35041/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/152.511.105.pdf,164374,dc2f9ef2951b889cef135f9e8d55f01512c0756b18488a1145045a1fccc3f296
 152.513.1,fr,10981,https://www.lexfind.ch/tol/10981/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/152.513.1.pdf,111931,a3a822f670d568dd01e95ba4ef38fa647a8f546165ec6daeb44396dce2744f40
+161.3,fr,34956,https://www.lexfind.ch/tol/34956/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/161.3.pdf,87051,a2c1d0feca5a978e5cd433ed9b3aefb9e10293a8fbbf33348bdae1f9329ccd89
 166.101,fr,11624,https://www.lexfind.ch/tol/11624/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/166.101.pdf,362335,14eb7b06840b23df6451f549ad466d1fe5556ea51b70523f5eb482e7b0b5145c
 213.221,fr,11549,https://www.lexfind.ch/tol/11549/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/213.221.pdf,171912,e2cb3e55391941c19bb8be163f794f9ce0d803294ce4d5b06cf8ce35c2829483
 223.10,fr,10756,https://www.lexfind.ch/tol/10756/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/223.10.pdf,7489,0494e208ed0da9ce41f05f998472cc2bc2c7e49eb1a544eef9b35b29bf1c69fd
@@ -17,6 +20,7 @@ number,lang,lexfind_id,url,original_url,bytes,sha256
 414.231.01,fr,10846,https://www.lexfind.ch/tol/10846/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/414.231.01.pdf,152859,dfbe9d541f6c8fbcbfde143f15e97ded329d1dd5c9fe3936571ccc9ad6142d47
 416.633.3,fr,11361,https://www.lexfind.ch/tol/11361/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/416.633.3.pdf,11282,e411df2c0fe29fffab4f989765ff93754f365ddf41de4c9d188e4af5dd512a9d
 442.17,fr,10392,https://www.lexfind.ch/tol/10392/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/442.17.pdf,173144,b341a968cca87a033e14a147be1555b67797d45c2c02d030c355a7252d1e141f
+451.03,fr,35527,https://www.lexfind.ch/tol/35527/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/451.03.pdf,221413,9038747dab86e7b37b8629f1da216cf6446131343b6860498c56f831ace2b7d8
 461.107,fr,11649,https://www.lexfind.ch/tol/11649/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/461.107.pdf,81551,9dda1d0a7b9b3b9df49bf4693913b7ae1dd05d0c85e7cf49cae664a8d2797ca5
 503.5,fr,11308,https://www.lexfind.ch/tol/11308/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/503.5.pdf,148145,9e806770c7acaec0b465588c1f3c26c5d8a5895c599315ed67b8b1f7ab46bdb3
 561.160.1,fr,12250,https://www.lexfind.ch/tol/12250/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/561.160.1.pdf,12040,6a68e15eb59bfe84798115b0abf7bdf1be7f4eac6f6c549820d312e2f1af8efe
@@ -34,7 +38,9 @@ number,lang,lexfind_id,url,original_url,bytes,sha256
 633.411,fr,11890,https://www.lexfind.ch/tol/11890/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/633.411.pdf,8066,34b63af2e8fb5895cfe183d504409203e8ae84f07583fa067d91016c31bf524a
 633.412,fr,11736,https://www.lexfind.ch/tol/11736/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/633.412.pdf,6482,5735dd07097bc9be35f741498bdc4416642bd01def812b7087eedd59f8bf3e14
 633.413,fr,10550,https://www.lexfind.ch/tol/10550/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/633.413.pdf,6767,bcb06c3f4b81af45c185ddcc00e084e91c4fafb8c8658c714714386891ce9aaa
+636.201.0,fr,10013,https://www.lexfind.ch/tol/10013/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/636.201.0.pdf,6391,392700a43942e39af678f942862dd3be37923cd45e9507a23d1e4fb7b3f6f2c3
 637.20,fr,10880,https://www.lexfind.ch/tol/10880/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/637.20.pdf,117152,90a91f08b71ab3ea93f1f73b2a5a25dd7a3ee95e559e83fdbbee09701d2bd0c5
+701.021,fr,34957,https://www.lexfind.ch/tol/34957/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/701.021.pdf,274934,6517f7ba0db22b80f547aa6f1f0f4de6048a0b58309badf52182b9a4e90e58a0
 701.5,fr,10586,https://www.lexfind.ch/tol/10586/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/701.5.pdf,15547,c1af5942a79fcd95986860cb500eb36428ba82a07c6888361134744324f3cba1
 720.13,fr,34764,https://www.lexfind.ch/tol/34764/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/720.13.pdf,190210,8d717aceeadeaa680a3a64940edc27ae62ca17bad1c2c8d6e23c995831fadeff
 731.250.1,fr,11420,https://www.lexfind.ch/tol/11420/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/731.250.1.pdf,149946,df0acc7187480cdf6a6604360f4c0ea6ecc6e2add08ac067aa760c65564d0024
@@ -52,3 +58,4 @@ number,lang,lexfind_id,url,original_url,bytes,sha256
 846.01,fr,11104,https://www.lexfind.ch/tol/11104/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/846.01.pdf,155533,0d24cfcf3cfb240c8836c9986cab3f49345c802a45d597a92a236c89e166f91b
 910.11,fr,33300,https://www.lexfind.ch/tol/33300/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/910.11.pdf,289349,d243facf1a933cbc5e91ff2f59d7c1e3b51575564c6b89798eed18c93835d8a4
 916.423,fr,10777,https://www.lexfind.ch/tol/10777/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/916.423.pdf,200367,8103c1d769fab403ddb011b688903c2e50c025afbd1048c527057be13131b032
+961.102,fr,11188,https://www.lexfind.ch/tol/11188/fr,https://rsn.ne.ch/DATA/program/books/rsne/pdf/961.102.pdf,6648,ca8e7b7802e3884d0cd6120c7b5397fee317db171006c6f84e96fee0aeb1af0d

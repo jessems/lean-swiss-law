@@ -4,6 +4,8 @@
     python3 -I tools/cantonal_canrefs.py pilot     3 acts per canton (fixed seed), every reference printed
     python3 -I tools/cantonal_canrefs.py all       every act of the checkable cantons -> Lean + results
     python3 -I tools/cantonal_canrefs.py only TI_it   redo these canton/language pairs and merge into the results
+    python3 -I tools/cantonal_canrefs.py textonly  the text-only layer (results/cantons/textonly/acts.csv): modules
+                                                   CRT_<CT>_<lang>, results/cantons/textonly/canrefs_*
 
 Checked: the cantons whose official status source is readable with repealed acts and dates (the LexWork
 portals, tools/cantonal_status.py), and Ticino. Ticino's official index (RLeggi "elenco atti") lists the acts in
@@ -61,6 +63,7 @@ import cantonal_status as S  # noqa: E402
 
 LEAN = ROOT / "ChLaw" / "Refs"
 RES = ROOT / "results" / "cantons" / "canrefs"
+RES_T = ROOT / "results" / "cantons" / "textonly"
 ARFA = ROOT / ".cache" / "swiss-law-arfa" / "ch"
 SNAPSHOT = datetime.date.fromisoformat((ROOT / "SNAPSHOT").read_text().strip())
 SEED = 20261211
@@ -150,17 +153,28 @@ class Canton:
             self.lexfind_index()
         else:
             host, self.plang = S.LEXWORK[CT.lower()]
-            idx = S.portal_index(CT.lower())
+            idx = S.portal_index(CT.lower(), table_fallback=True)
             st = {k[1]: v for k, v in S.load().items() if k[0] == CT}
             for nr, (title, ab) in sorted(idx.items()):
                 r = st.get(nr, {})
                 self.index[nr] = (not ab, r.get("abrogation_date", "") if ab else "", title)
         # enactment dates and abbreviations (rendering front matter of every language; portal records)
+        import cantonal_dates as D
+        heading_date = {}  # the rendering's copy of the portal's date line ("vom 02.11.2011 (Stand 01.03.2021)")
         for lang_dir in sorted((ARFA / CT.lower()).iterdir()) if (ARFA / CT.lower()).is_dir() else []:
             for p in lang_dir.rglob("*.md"):
                 head = p.read_text(encoding="utf-8", errors="replace")[:3000]
                 m = re.search(r"^systematic_number: '?([^'\n]+)'?", head, re.M)
                 nr = m.group(1).strip() if m else str(p.relative_to(lang_dir).with_suffix(""))
+                if lang_dir.name == self.plang:
+                    m = re.search(r"^(?:vom|du|del) (\d{1,2})\.(\d{1,2})\.(\d{4}) \((?:Stand|état au|stato)", head, re.M | re.I)
+                    if m:
+                        heading_date[nr] = tuple(map(int, m.groups()))
+                    elif self.plang == "de":  # a PDF's heading: "von der Regierung erlassen am 18. April 2006"
+                        m = re.search(r"\b(?:erlassen|angenommen|beschlossen)\s+am\s+(\d{1,2})\.\s*([A-Za-zä]+)\s+(\d{4})", head)
+                        mon = D.MONTHS_BY_LANG["de"].get(m.group(2).lower()) if m else None
+                        if mon:
+                            heading_date[nr] = (int(m.group(1)), mon, int(m.group(3)))
                 m = re.search(r"^enactment_date: '?(\d{4})-(\d\d)-(\d\d)", head, re.M)
                 if m:
                     self.dates[(int(m.group(3)), int(m.group(2)), int(m.group(1)))].add(nr)
@@ -174,6 +188,10 @@ class Canton:
                     self.titles[nr].add(m.group(1))
         for nr in self.index:
             p = S.raw_path(CT.lower(), self.plang, nr)
+            if not p.exists() and nr in heading_date and CT.lower() in S.LEXWORK and not self.index[nr][0]:
+                # the status table caches the portal record of each repealed act; where it is missing (BE, GR do not
+                # answer this server), the same date line as the rendering prints it
+                self.dates[heading_date[nr]].add(nr)
             if p.exists():
                 try:
                     t = (json.loads(p.read_bytes()).get("text_of_law") or {})
@@ -434,7 +452,9 @@ def fed_abbreviations():
     return out
 
 
-def run(acts, write=True, show=False):
+def run(acts, write=True, show=False, prefix="", front_acts=()):
+    """prefix "T": the text-only layer (modules CRT_<CT>_<lang>; the canton indexes are the main run's). front_acts:
+    acts whose headings are read for enactment dates and abbreviations besides `acts` (LEXFIND_INDEX cantons)."""
     status = S.load()
     pages = T.official_pages()
     fed_abbrs = fed_abbreviations()
@@ -450,7 +470,8 @@ def run(acts, write=True, show=False):
         lean_acts = []
         texts = [(a, T.read_act(*a)) for a in by[(CT, lang)]]
         if CT in LEXFIND_INDEX:  # each act's heading gives its enactment date and abbreviation
-            for a, segs in texts:
+            more = [(a, T.read_act(*a)) for a in front_acts if (a[0], a[1]) == (CT, lang)]
+            for a, segs in more + texts:
                 if segs:
                     C.front(a[2], segs)
             C.build_abbr_re()
@@ -519,10 +540,10 @@ def run(acts, write=True, show=False):
             lean_acts.append((number, rows))
             rows_all.extend(rows)
         if write:
-            write_lean(C, lang, lean_acts)
+            write_lean(C, lang, lean_acts, prefix)
         summ["cantons"][f"{CT}/{lang}"] = dict(sorted(c.items()))
         print(CT, lang, dict(sorted(c.items())), flush=True)
-    if write:
+    if write and not prefix:
         for C in cantons.values():
             write_index(C)
     return rows_all, summ
@@ -561,10 +582,11 @@ def write_index(C):
         f"end ChLaw.Refs.Cantons.IX_{C.CT}\n")
 
 
-def write_lean(C, lang, acts):
-    mod = f"CR_{C.CT}_{lang}"
+def write_lean(C, lang, acts, prefix=""):
+    mod = f"CR{prefix}_{C.CT}_{lang}"
+    which = " read for the text checks only (results/cantons/textonly/acts.csv)" if prefix else ""
     dl = [f"import ChLaw.Basic\n\n/-! GENERATED by `python3 -I tools/cantonal_canrefs.py` -- do not edit.\n"
-          f"Resolved references to acts of {C.CT} in the acts of {C.CT} ({lang}). -/\n\n"
+          f"Resolved references to acts of {C.CT} in the acts of {C.CT} ({lang}){which}. -/\n\n"
           f"set_option maxRecDepth 100000\n\nnamespace ChLaw.Refs.D.{mod}\nopen ChLaw\n"]
     cl = [f"import ChLaw.Refs.D.{mod}\nimport ChLaw.Refs.Cantons.IX_{C.CT}\n\n/-! GENERATED by `python3 -I tools/cantonal_canrefs.py` -- do not edit. -/\n\n"
           f"set_option maxRecDepth 100000\nset_option maxHeartbeats 0\n\nnamespace ChLaw.Refs.C.{mod}\nopen ChLaw\n"]
@@ -593,8 +615,8 @@ def write_lean(C, lang, acts):
     (LEAN / "C" / f"{mod}.lean").write_text("\n".join(cl))
 
 
-def write_results(rows, summ):
-    RES.mkdir(parents=True, exist_ok=True)
+def write_results(rows, summ, res=RES, stem=""):
+    res.mkdir(parents=True, exist_ok=True)
     rows.sort(key=lambda r: (r["canton"], r["lang"], r["number"], r["where"], r["span"], r["target"]))
 
     def dump(rs):
@@ -604,9 +626,9 @@ def write_results(rows, summ):
         for r in rs:
             w.writerow([r.get(k, "") for k in COLS])
         return buf.getvalue()
-    with gzip.GzipFile(RES / "refs.csv.gz", "wb", mtime=0) as f:
+    with gzip.GzipFile(res / f"{stem}refs.csv.gz", "wb", mtime=0) as f:
         f.write(dump(rows).encode())
-    (RES / "findings.csv").write_text(dump([r for r in rows if r["class"] not in ("ok", "unresolved")]))
+    (res / f"{stem}findings.csv").write_text(dump([r for r in rows if r["class"] not in ("ok", "unresolved")]))
     tot = collections.Counter()
     for v in summ["cantons"].values():
         tot.update(v)
@@ -618,7 +640,20 @@ def write_results(rows, summ):
                             "p90": q(0.9), "lt_1y": sum(a < 365 for a in ages), "1_5y": sum(365 <= a < 1825 for a in ages),
                             "5_10y": sum(1825 <= a < 3650 for a in ages), "ge_10y": sum(a >= 3650 for a in ages)}
     summ["snapshot"] = SNAPSHOT.isoformat()
-    (RES / "summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    (res / f"{stem}summary.json").write_text(json.dumps(summ, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+
+
+def cmd_textonly():
+    """The acts read for the text checks only (PDF text, official pages): the same check, its own modules and results;
+    the headings of the numbering corpus still give enactment dates and abbreviations."""
+    for p in (LEAN / "D").glob("CRT_*.lean"):
+        p.unlink()
+        (LEAN / "C" / p.name).unlink(missing_ok=True)
+    rows, summ = run(T.textonly_list(), prefix="T", front_acts=T.act_list())
+    write_results(rows, summ, RES_T, "canrefs_")
+    import cantonal_fedrefs as F
+    F.write_all()
+    print("textonly", json.dumps(summ["total"], indent=1))
 
 
 def cmd_only(keys):
@@ -651,11 +686,12 @@ def main():
     elif cmd == "all":
         rows, summ = run(T.act_list())
         write_results(rows, summ)
-        import cantonal_fedrefs as F
-        F.write_all()
+        cmd_textonly()
         print(json.dumps(summ["total"], indent=1))
     elif cmd == "only":
         cmd_only(sys.argv[2:])
+    elif cmd == "textonly":
+        cmd_textonly()
     else:
         raise SystemExit(__doc__)
 

@@ -545,6 +545,8 @@ theorem x_341_1_keys : fkeysOk D.BE_de.x_341_1 = true := by decide +kernel
 theorem x_341_1_ok : refReport Index.ix D.BE_de.x_341_1 = ([], 19) := by decide +kernel
 theorem x_341_11_keys : fkeysOk D.BE_de.x_341_11 = true := by decide +kernel
 theorem x_341_11_ok : refReport Index.ix D.BE_de.x_341_11 = ([], 6) := by decide +kernel
+theorem x_341_12_keys : fkeysOk D.BE_de.x_341_12 = true := by decide +kernel
+theorem x_341_12_ok : refReport Index.ix D.BE_de.x_341_12 = ([], 11) := by decide +kernel
 theorem x_341_13_keys : fkeysOk D.BE_de.x_341_13 = true := by decide +kernel
 theorem x_341_13_ok : refReport Index.ix D.BE_de.x_341_13 = ([], 10) := by decide +kernel
 theorem x_349_1_keys : fkeysOk D.BE_de.x_349_1 = true := by decide +kernel
@@ -911,6 +913,8 @@ theorem x_521_1_keys : fkeysOk D.BE_de.x_521_1 = true := by decide +kernel
 theorem x_521_1_ok : refReport Index.ix D.BE_de.x_521_1 = ([], 9) := by decide +kernel
 theorem x_521_10_keys : fkeysOk D.BE_de.x_521_10 = true := by decide +kernel
 theorem x_521_10_ok : refReport Index.ix D.BE_de.x_521_10 = ([], 11) := by decide +kernel
+theorem x_521_12_keys : fkeysOk D.BE_de.x_521_12 = true := by decide +kernel
+theorem x_521_12_ok : refReport Index.ix D.BE_de.x_521_12 = ([], 5) := by decide +kernel
 theorem x_521_14_keys : fkeysOk D.BE_de.x_521_14 = true := by decide +kernel
 theorem x_521_14_ok : refReport Index.ix D.BE_de.x_521_14 = ([], 0) := by decide +kernel
 theorem x_521_91_keys : fkeysOk D.BE_de.x_521_91 = true := by decide +kernel
@@ -1057,6 +1061,8 @@ theorem x_682_2_keys : fkeysOk D.BE_de.x_682_2 = true := by decide +kernel
 theorem x_682_2_ok : refReport Index.ix D.BE_de.x_682_2 = ([], 0) := by decide +kernel
 theorem x_682_2_2d_1_keys : fkeysOk D.BE_de.x_682_2_2d_1 = true := by decide +kernel
 theorem x_682_2_2d_1_ok : refReport Index.ix D.BE_de.x_682_2_2d_1 = ([], 0) := by decide +kernel
+theorem x_702_1_keys : fkeysOk D.BE_de.x_702_1 = true := by decide +kernel
+theorem x_702_1_ok : refReport Index.ix D.BE_de.x_702_1 = ([], 17) := by decide +kernel
 theorem x_704_1_keys : fkeysOk D.BE_de.x_704_1 = true := by decide +kernel
 theorem x_704_1_ok : refReport Index.ix D.BE_de.x_704_1 = ([], 0) := by decide +kernel
 theorem x_704_111_keys : fkeysOk D.BE_de.x_704_111 = true := by decide +kernel

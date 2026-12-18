@@ -90,6 +90,7 @@ theorem x_10_6115_ok : check D.UR_de.x_10_6115 = [] := by decide +kernel
 theorem x_10_6212_ok : check D.UR_de.x_10_6212 = [] := by decide +kernel
 theorem x_10_6240_ok : check D.UR_de.x_10_6240 = [] := by decide +kernel
 theorem x_10_7111_ok : check D.UR_de.x_10_7111 = [] := by decide +kernel
+theorem x_10_8111_ok : check D.UR_de.x_10_8111 = [] := by decide +kernel
 theorem x_10_8211_ok : check D.UR_de.x_10_8211 = [] := by decide +kernel
 theorem x_2_1201_ok : check D.UR_de.x_2_1201 = [] := by decide +kernel
 theorem x_2_1203_ok : check D.UR_de.x_2_1203 = [] := by decide +kernel
@@ -191,6 +192,7 @@ theorem x_3_2213_ok : check D.UR_de.x_3_2213 = [] := by decide +kernel
 theorem x_3_2214_ok : check D.UR_de.x_3_2214 = [] := by decide +kernel
 theorem x_3_2217_ok : check D.UR_de.x_3_2217 = [] := by decide +kernel
 theorem x_3_2218_ok : check D.UR_de.x_3_2218 = [] := by decide +kernel
+theorem x_3_2219_ok : check D.UR_de.x_3_2219 = [] := by decide +kernel
 theorem x_3_2225_ok : check D.UR_de.x_3_2225 = [] := by decide +kernel
 theorem x_3_2227_ok : check D.UR_de.x_3_2227 = [] := by decide +kernel
 theorem x_3_2402_ok : check D.UR_de.x_3_2402 = [] := by decide +kernel
@@ -208,6 +210,7 @@ theorem x_3_6115_ok : check D.UR_de.x_3_6115 = [] := by decide +kernel
 theorem x_3_6201_ok : check D.UR_de.x_3_6201 = [] := by decide +kernel
 theorem x_3_6205_ok : check D.UR_de.x_3_6205 = [] := by decide +kernel
 theorem x_3_6207_ok : check D.UR_de.x_3_6207 = [] := by decide +kernel
+theorem x_3_6301_ok : check D.UR_de.x_3_6301 = [] := by decide +kernel
 theorem x_3_8111_ok : check D.UR_de.x_3_8111 = [] := by decide +kernel
 theorem x_3_8115_ok : check D.UR_de.x_3_8115 = [] := by decide +kernel
 theorem x_3_8127_ok : check D.UR_de.x_3_8127 = [] := by decide +kernel
@@ -301,6 +304,7 @@ theorem x_50_1135_ok : check D.UR_de.x_50_1135 = [] := by decide +kernel
 theorem x_50_1138_ok : check D.UR_de.x_50_1138 = [] := by decide +kernel
 theorem x_50_1151_ok : check D.UR_de.x_50_1151 = [] := by decide +kernel
 theorem x_50_1161_ok : check D.UR_de.x_50_1161 = [] := by decide +kernel
+theorem x_50_1165_ok : check D.UR_de.x_50_1165 = [] := by decide +kernel
 theorem x_50_1311_ok : check D.UR_de.x_50_1311 = [] := by decide +kernel
 theorem x_50_1315_ok : check D.UR_de.x_50_1315 = [] := by decide +kernel
 theorem x_50_1411_ok : check D.UR_de.x_50_1411 = [] := by decide +kernel
@@ -349,6 +353,7 @@ theorem x_70_2411_ok : check D.UR_de.x_70_2411 = [] := by decide +kernel
 theorem x_70_2415_ok : check D.UR_de.x_70_2415 = [] := by decide +kernel
 theorem x_70_2431_ok : check D.UR_de.x_70_2431 = [] := by decide +kernel
 theorem x_70_3121_ok : check D.UR_de.x_70_3121 = [] := by decide +kernel
+theorem x_70_3911_ok : check D.UR_de.x_70_3911 = [] := by decide +kernel
 theorem x_70_3912_ok : check D.UR_de.x_70_3912 = [] := by decide +kernel
 theorem x_70_3915_ok : check D.UR_de.x_70_3915 = [] := by decide +kernel
 theorem x_70_3917_ok : check D.UR_de.x_70_3917 = [] := by decide +kernel

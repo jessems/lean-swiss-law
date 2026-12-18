@@ -428,6 +428,7 @@ theorem x_222_57_1_ok : check D.VD_fr.x_222_57_1 = [] := by decide +kernel
 theorem x_222_58_1_ok : check D.VD_fr.x_222_58_1 = [] := by decide +kernel
 theorem x_270_11_5_ok : check D.VD_fr.x_270_11_5 = [] := by decide +kernel
 theorem x_270_11_6_ok : check D.VD_fr.x_270_11_6 = [] := by decide +kernel
+theorem x_276_93_ok : check D.VD_fr.x_276_93 = [] := by decide +kernel
 theorem x_280_05_ok : check D.VD_fr.x_280_05 = [] := by decide +kernel
 theorem x_280_05_1_ok : check D.VD_fr.x_280_05_1 = [] := by decide +kernel
 theorem x_280_05_2_ok : check D.VD_fr.x_280_05_2 = [] := by decide +kernel

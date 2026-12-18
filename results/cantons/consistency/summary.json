@@ -1,47 +1,56 @@
 {
  "cantons": {
   "AG/de": {
-   "acts": 433,
-   "acts_with_findings": 6,
+   "acts": 457,
+   "acts_with_findings": 7,
    "article_gap": 1,
-   "articles": 10118,
+   "articles": 10282,
+   "item_gap": 1,
    "label_gap": 2,
    "label_order": 1,
    "paragraph_gap": 2,
    "pdf_derived_skipped": 60,
-   "supplement_acts": 32,
-   "supplement_skipped_no_articles": 28
+   "supplement_acts": 56,
+   "supplement_items": 22,
+   "supplement_skipped_no_articles": 5,
+   "supplement_skipped_ziffern_unreadable": 1
   },
   "AI/de": {
-   "acts": 389,
+   "acts": 418,
    "acts_with_findings": 6,
    "article_gap": 2,
-   "articles": 6211,
+   "articles": 6690,
    "label_gap": 3,
    "paragraph_gap": 1,
    "skipped_not_fetched": 7,
-   "supplement_acts": 0,
-   "supplement_skipped_no_articles": 7
+   "supplement_acts": 29,
+   "supplement_items": 2,
+   "supplement_skipped_no_articles": 2,
+   "supplement_skipped_ziffern_unreadable": 1
   },
   "AR/de": {
-   "acts": 329,
+   "acts": 330,
    "acts_with_findings": 12,
    "article_gap": 1,
    "article_order": 1,
-   "articles": 7149,
+   "articles": 7155,
    "label_gap": 12,
    "label_order": 1,
    "paragraph_gap": 1,
    "pdf_derived_skipped": 60,
-   "supplement_acts": 63,
-   "supplement_skipped_no_articles": 3
+   "supplement_acts": 64,
+   "supplement_items": 1,
+   "supplement_skipped_no_articles": 1,
+   "supplement_skipped_ziffern_unreadable": 1
   },
   "BE/de": {
-   "acts": 720,
+   "acts": 723,
    "acts_with_findings": 33,
-   "articles": 11974,
+   "articles": 12018,
    "label_gap": 53,
-   "paragraph_gap": 1
+   "paragraph_gap": 1,
+   "supplement_acts": 3,
+   "supplement_items": 0
   },
   "BE/fr": {
    "acts": 638,
@@ -50,217 +59,259 @@
    "label_gap": 52
   },
   "BL/de": {
-   "acts": 859,
+   "acts": 864,
    "acts_with_findings": 15,
    "article_gap": 8,
-   "articles": 14795,
+   "articles": 14845,
    "label_gap": 7,
-   "paragraph_gap": 4
+   "paragraph_gap": 4,
+   "supplement_acts": 5,
+   "supplement_items": 0
   },
   "BS/de": {
-   "acts": 1066,
+   "acts": 1067,
    "acts_with_findings": 15,
    "article_gap": 2,
-   "articles": 16322,
+   "articles": 16328,
    "label_gap": 10,
    "paragraph_gap": 5,
    "pdf_derived_skipped": 2,
-   "supplement_acts": 1
+   "supplement_acts": 2,
+   "supplement_items": 0
   },
   "FR/de": {
-   "acts": 774,
+   "acts": 777,
    "acts_with_findings": 7,
    "article_order": 1,
-   "articles": 17900,
+   "articles": 17918,
    "paragraph_gap": 6,
    "pdf_derived_skipped": 92,
-   "supplement_acts": 67,
-   "supplement_skipped_no_articles": 24
+   "supplement_acts": 70,
+   "supplement_items": 3,
+   "supplement_skipped_no_articles": 21
   },
   "FR/fr": {
-   "acts": 779,
+   "acts": 793,
    "acts_with_findings": 5,
    "article_order": 1,
-   "articles": 17965,
+   "articles": 18181,
    "label_gap": 1,
    "paragraph_gap": 3,
    "pdf_derived_skipped": 92,
-   "supplement_acts": 72,
-   "supplement_skipped_no_articles": 20
+   "supplement_acts": 86,
+   "supplement_items": 3,
+   "supplement_skipped_no_articles": 18
   },
   "GE/fr": {
-   "acts": 831,
+   "acts": 840,
    "acts_with_findings": 64,
    "article_gap": 6,
    "article_order": 3,
-   "articles": 21817,
+   "articles": 21891,
    "label_gap": 31,
-   "paragraph_gap": 81
+   "paragraph_gap": 81,
+   "supplement_acts": 9,
+   "supplement_items": 7,
+   "supplement_skipped_no_articles": 19,
+   "supplement_skipped_ziffern_unreadable": 1
   },
   "GL/de": {
-   "acts": 470,
+   "acts": 487,
    "acts_with_findings": 12,
-   "articles": 9352,
+   "articles": 9558,
    "label_gap": 14,
    "paragraph_gap": 2,
-   "pdf_derived_skipped": 7
+   "pdf_derived_skipped": 7,
+   "supplement_acts": 17,
+   "supplement_items": 4,
+   "supplement_skipped_no_articles": 1
   },
   "GR/de": {
-   "acts": 361,
-   "acts_with_findings": 2,
-   "articles": 8785,
+   "acts": 416,
+   "acts_with_findings": 3,
+   "articles": 9584,
    "label_gap": 3,
-   "pdf_derived_skipped": 50
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 50,
+   "supplement_acts": 55,
+   "supplement_items": 20,
+   "supplement_skipped_no_articles": 2,
+   "supplement_skipped_ziffern_unreadable": 1
   },
   "GR/it": {
-   "acts": 361,
-   "acts_with_findings": 1,
-   "articles": 8785,
+   "acts": 409,
+   "acts_with_findings": 3,
+   "articles": 9404,
    "label_gap": 2,
-   "pdf_derived_skipped": 50
+   "label_order": 2,
+   "paragraph_gap": 1,
+   "pdf_derived_skipped": 50,
+   "supplement_acts": 48,
+   "supplement_items": 21,
+   "supplement_skipped_no_articles": 2
   },
   "JU/fr": {
-   "acts": 829,
+   "acts": 834,
    "acts_with_findings": 27,
    "article_gap": 12,
    "article_order": 1,
-   "articles": 15933,
+   "articles": 15976,
    "label_gap": 2,
    "label_order": 2,
    "paragraph_gap": 17,
    "skipped_no_articles": 7,
-   "supplement_acts": 0,
-   "supplement_skipped_no_articles": 7
+   "supplement_acts": 5,
+   "supplement_items": 3,
+   "supplement_skipped_no_articles": 4
   },
   "LU/de": {
-   "acts": 621,
+   "acts": 630,
    "acts_with_findings": 18,
    "article_order": 1,
-   "articles": 13293,
+   "articles": 13516,
    "label_gap": 17,
    "paragraph_gap": 6,
    "pdf_derived_skipped": 38,
-   "supplement_acts": 38
+   "supplement_acts": 47,
+   "supplement_items": 0
   },
   "NE/fr": {
-   "acts": 795,
+   "acts": 820,
    "acts_with_findings": 55,
    "article_gap": 14,
    "article_order": 12,
-   "articles": 18697,
+   "articles": 18912,
    "label_gap": 11,
    "label_order": 1,
    "paragraph_gap": 23,
    "skipped_no_articles": 15,
-   "supplement_acts": 0,
-   "supplement_skipped_no_articles": 13
+   "supplement_acts": 25,
+   "supplement_items": 12,
+   "supplement_skipped_no_articles": 3
   },
   "NW/de": {
-   "acts": 377,
+   "acts": 400,
    "acts_with_findings": 7,
-   "articles": 10221,
+   "articles": 10582,
    "label_gap": 6,
    "paragraph_gap": 1,
    "skipped_not_fetched": 2,
-   "supplement_acts": 0,
-   "supplement_skipped_no_articles": 2
+   "supplement_acts": 23,
+   "supplement_items": 1,
+   "supplement_skipped_no_articles": 1
   },
   "OW/de": {
-   "acts": 458,
+   "acts": 506,
    "acts_with_findings": 17,
    "article_gap": 2,
-   "articles": 8238,
+   "articles": 8445,
    "label_gap": 12,
    "label_order": 3,
    "paragraph_gap": 2,
    "skipped_not_fetched": 121,
-   "supplement_acts": 68,
-   "supplement_skipped_no_articles": 53
+   "supplement_acts": 116,
+   "supplement_items": 43,
+   "supplement_skipped_no_articles": 9,
+   "supplement_skipped_ziffern_unreadable": 1
   },
   "SG/de": {
-   "acts": 723,
+   "acts": 727,
    "acts_with_findings": 7,
    "article_gap": 3,
-   "articles": 13869,
+   "articles": 13897,
    "label_gap": 3,
    "paragraph_gap": 1,
    "pdf_derived_skipped": 10,
-   "supplement_acts": 4,
-   "supplement_skipped_no_articles": 6
+   "supplement_acts": 8,
+   "supplement_items": 2,
+   "supplement_skipped_no_articles": 1,
+   "supplement_skipped_ziffern_unreadable": 3
   },
   "SH/de": {
-   "acts": 429,
+   "acts": 432,
    "acts_with_findings": 13,
    "article_gap": 1,
-   "articles": 8764,
+   "articles": 8777,
    "label_gap": 10,
-   "paragraph_gap": 3
+   "paragraph_gap": 3,
+   "supplement_acts": 3,
+   "supplement_items": 0
   },
   "SO/de": {
-   "acts": 475,
+   "acts": 535,
    "acts_with_findings": 21,
    "article_gap": 14,
    "article_order": 1,
-   "articles": 10714,
+   "articles": 10968,
    "label_gap": 6,
    "label_order": 2,
    "paragraph_gap": 3,
    "pdf_derived_skipped": 138,
-   "supplement_acts": 59,
-   "supplement_skipped_no_articles": 90
+   "supplement_acts": 119,
+   "supplement_items": 62,
+   "supplement_skipped_no_articles": 31
   },
   "SZ/de": {
-   "acts": 361,
+   "acts": 423,
    "acts_with_findings": 25,
    "article_gap": 7,
-   "articles": 9088,
+   "articles": 9300,
    "label_gap": 2,
    "label_order": 4,
    "paragraph_gap": 17,
    "skipped_no_articles": 69,
-   "supplement_acts": 0,
-   "supplement_skipped_no_articles": 69
+   "supplement_acts": 62,
+   "supplement_items": 62,
+   "supplement_skipped_no_articles": 7
   },
   "TG/de": {
-   "acts": 456,
+   "acts": 460,
    "acts_with_findings": 10,
    "article_gap": 3,
-   "articles": 10371,
+   "articles": 10410,
    "label_gap": 6,
    "paragraph_gap": 5,
    "pdf_derived_skipped": 1,
-   "supplement_acts": 0,
+   "supplement_acts": 4,
+   "supplement_items": 0,
    "supplement_skipped_no_articles": 1
   },
   "TI/it": {
-   "acts": 614,
+   "acts": 622,
    "acts_with_findings": 52,
    "article_gap": 9,
    "article_order": 14,
-   "articles": 15870,
+   "articles": 15899,
    "label_gap": 14,
    "label_order": 26,
    "paragraph_gap": 34,
    "skipped_no_articles": 12,
-   "supplement_acts": 3,
-   "supplement_skipped_no_articles": 9
+   "supplement_acts": 11,
+   "supplement_items": 8,
+   "supplement_skipped_no_articles": 1
   },
   "UR/de": {
-   "acts": 373,
+   "acts": 378,
    "acts_with_findings": 6,
    "article_gap": 2,
-   "articles": 7658,
+   "articles": 7773,
    "label_gap": 2,
-   "paragraph_gap": 3
+   "paragraph_gap": 3,
+   "supplement_acts": 5,
+   "supplement_items": 0,
+   "supplement_skipped_no_articles": 1
   },
   "VD/fr": {
-   "acts": 1988,
+   "acts": 1989,
    "acts_with_findings": 18,
    "article_gap": 14,
    "article_order": 2,
-   "articles": 25468,
+   "articles": 25470,
    "label_order": 1,
-   "paragraph_gap": 1
+   "paragraph_gap": 1,
+   "supplement_acts": 1,
+   "supplement_items": 1,
+   "supplement_skipped_no_articles": 2
   },
   "VS/de": {
    "acts": 680,
@@ -271,40 +322,49 @@
    "paragraph_gap": 6
   },
   "VS/fr": {
-   "acts": 664,
+   "acts": 677,
    "acts_with_findings": 11,
    "article_gap": 2,
-   "articles": 12115,
+   "articles": 12400,
    "label_gap": 3,
-   "paragraph_gap": 6
+   "paragraph_gap": 6,
+   "supplement_acts": 13,
+   "supplement_items": 0
   },
   "ZG/de": {
-   "acts": 635,
+   "acts": 649,
    "acts_with_findings": 10,
    "article_gap": 3,
    "article_order": 1,
-   "articles": 8732,
+   "articles": 8834,
    "label_gap": 4,
    "paragraph_gap": 3,
    "pdf_derived_skipped": 60,
-   "supplement_acts": 7,
-   "supplement_skipped_no_articles": 48
+   "supplement_acts": 21,
+   "supplement_items": 6,
+   "supplement_skipped_no_articles": 36
   },
   "ZH/de": {
-   "acts": 831,
+   "acts": 913,
    "acts_with_findings": 34,
    "article_gap": 15,
    "article_order": 11,
-   "articles": 21867,
+   "articles": 22297,
    "label_gap": 4,
    "label_order": 1,
    "paragraph_gap": 14,
    "skipped_no_articles": 105,
-   "supplement_acts": 0,
-   "supplement_skipped_no_articles": 105
+   "supplement_acts": 82,
+   "supplement_items": 82,
+   "supplement_skipped_no_articles": 22,
+   "supplement_skipped_ziffern_unreadable": 1
   }
  },
  "not_checkable": {},
+ "not_numbered": {
+  "no_articles": 190,
+  "ziffern_unreadable": 10
+ },
  "sources": {
   "AG/de": "arfa",
   "AI/de": "lexwork",
@@ -339,72 +399,312 @@
  },
  "supplements": {
   "AG/de": {
-   "acts": 32,
+   "acts": 56,
+   "by_reader": {
+    "lexfind-pdf": 54,
+    "lexwork": 2
+   },
+   "items": 22,
    "readers": [
-    "lexfind-pdf"
+    "lexfind-pdf",
+    "lexwork"
+   ]
+  },
+  "AI/de": {
+   "acts": 29,
+   "by_reader": {
+    "lexfind-pdf": 4,
+    "lexwork": 25
+   },
+   "items": 2,
+   "readers": [
+    "lexfind-pdf",
+    "lexwork"
    ]
   },
   "AR/de": {
-   "acts": 63,
+   "acts": 64,
+   "by_reader": {
+    "lexfind-pdf": 64
+   },
+   "items": 1,
    "readers": [
     "lexfind-pdf"
+   ]
+  },
+  "BE/de": {
+   "acts": 3,
+   "by_reader": {
+    "lexfind-pdf": 3
+   },
+   "items": 0,
+   "readers": [
+    "lexfind-pdf"
+   ]
+  },
+  "BL/de": {
+   "acts": 5,
+   "by_reader": {
+    "lexwork": 5
+   },
+   "items": 0,
+   "readers": [
+    "lexwork"
    ]
   },
   "BS/de": {
-   "acts": 1,
+   "acts": 2,
+   "by_reader": {
+    "lexfind-pdf": 1,
+    "lexwork": 1
+   },
+   "items": 0,
    "readers": [
-    "lexfind-pdf"
+    "lexfind-pdf",
+    "lexwork"
    ]
   },
   "FR/de": {
-   "acts": 67,
+   "acts": 70,
+   "by_reader": {
+    "lexfind-pdf": 70
+   },
+   "items": 3,
    "readers": [
     "lexfind-pdf"
    ]
   },
   "FR/fr": {
-   "acts": 72,
+   "acts": 86,
+   "by_reader": {
+    "lexfind-pdf": 76,
+    "lexwork": 10
+   },
+   "items": 3,
+   "readers": [
+    "lexfind-pdf",
+    "lexwork"
+   ]
+  },
+  "GE/fr": {
+   "acts": 9,
+   "by_reader": {
+    "lexfind-pdf": 9
+   },
+   "items": 7,
    "readers": [
     "lexfind-pdf"
+   ]
+  },
+  "GL/de": {
+   "acts": 17,
+   "by_reader": {
+    "lexfind-pdf": 4,
+    "lexwork": 13
+   },
+   "items": 4,
+   "readers": [
+    "lexfind-pdf",
+    "lexwork"
+   ]
+  },
+  "GR/de": {
+   "acts": 55,
+   "by_reader": {
+    "lexfind-pdf": 55
+   },
+   "items": 20,
+   "readers": [
+    "lexfind-pdf"
+   ]
+  },
+  "GR/it": {
+   "acts": 48,
+   "by_reader": {
+    "lexfind-pdf": 48
+   },
+   "items": 21,
+   "readers": [
+    "lexfind-pdf"
+   ]
+  },
+  "JU/fr": {
+   "acts": 5,
+   "by_reader": {
+    "lexfind-pdf": 2,
+    "pdf-layout": 3
+   },
+   "items": 3,
+   "readers": [
+    "lexfind-pdf",
+    "pdf-layout"
    ]
   },
   "LU/de": {
-   "acts": 38,
+   "acts": 47,
+   "by_reader": {
+    "lexfind-pdf": 40,
+    "lexwork": 7
+   },
+   "items": 0,
    "readers": [
-    "lexfind-pdf"
+    "lexfind-pdf",
+    "lexwork"
+   ]
+  },
+  "NE/fr": {
+   "acts": 25,
+   "by_reader": {
+    "lexfind-pdf": 12,
+    "ne-html": 13
+   },
+   "items": 12,
+   "readers": [
+    "lexfind-pdf",
+    "ne-html"
+   ]
+  },
+  "NW/de": {
+   "acts": 23,
+   "by_reader": {
+    "lexfind-pdf": 1,
+    "lexwork": 22
+   },
+   "items": 1,
+   "readers": [
+    "lexfind-pdf",
+    "lexwork"
    ]
   },
   "OW/de": {
-   "acts": 68,
+   "acts": 116,
+   "by_reader": {
+    "lexfind-pdf": 111,
+    "lexwork": 5
+   },
+   "items": 43,
    "readers": [
-    "lexfind-pdf"
+    "lexfind-pdf",
+    "lexwork"
    ]
   },
   "SG/de": {
-   "acts": 4,
+   "acts": 8,
+   "by_reader": {
+    "lexfind-pdf": 6,
+    "lexwork": 2
+   },
+   "items": 2,
    "readers": [
-    "lexfind-pdf"
+    "lexfind-pdf",
+    "lexwork"
+   ]
+  },
+  "SH/de": {
+   "acts": 3,
+   "by_reader": {
+    "lexwork": 3
+   },
+   "items": 0,
+   "readers": [
+    "lexwork"
    ]
   },
   "SO/de": {
-   "acts": 59,
+   "acts": 119,
+   "by_reader": {
+    "lexfind-pdf": 118,
+    "lexwork": 1
+   },
+   "items": 62,
+   "readers": [
+    "lexfind-pdf",
+    "lexwork"
+   ]
+  },
+  "SZ/de": {
+   "acts": 62,
+   "by_reader": {
+    "lexfind-pdf": 62
+   },
+   "items": 62,
    "readers": [
     "lexfind-pdf"
+   ]
+  },
+  "TG/de": {
+   "acts": 4,
+   "by_reader": {
+    "lexwork": 4
+   },
+   "items": 0,
+   "readers": [
+    "lexwork"
    ]
   },
   "TI/it": {
-   "acts": 3,
+   "acts": 11,
+   "by_reader": {
+    "lexfind-pdf": 11
+   },
+   "items": 8,
    "readers": [
     "lexfind-pdf"
    ]
   },
-  "ZG/de": {
-   "acts": 7,
+  "UR/de": {
+   "acts": 5,
+   "by_reader": {
+    "lexwork": 5
+   },
+   "items": 0,
+   "readers": [
+    "lexwork"
+   ]
+  },
+  "VD/fr": {
+   "acts": 1,
+   "by_reader": {
+    "lexfind-pdf": 1
+   },
+   "items": 1,
    "readers": [
     "lexfind-pdf"
    ]
+  },
+  "VS/fr": {
+   "acts": 13,
+   "by_reader": {
+    "lexwork": 13
+   },
+   "items": 0,
+   "readers": [
+    "lexwork"
+   ]
+  },
+  "ZG/de": {
+   "acts": 21,
+   "by_reader": {
+    "lexfind-pdf": 19,
+    "lexwork": 2
+   },
+   "items": 6,
+   "readers": [
+    "lexfind-pdf",
+    "lexwork"
+   ]
+  },
+  "ZH/de": {
+   "acts": 82,
+   "by_reader": {
+    "pdf-layout": 82
+   },
+   "items": 82,
+   "readers": [
+    "pdf-layout"
+   ]
   }
  },
- "theorems": 19319,
- "total_findings": 760
+ "theorems": 19894,
+ "total_findings": 765
 }

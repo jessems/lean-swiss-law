@@ -40,6 +40,7 @@ def load():
            "tc": j("results/cantons/textchecks.json"),
            "textonly": j("results/cantons/textonly/dates_summary.json"),
            "tofed": j("results/cantons/textonly/fedrefs_summary.json"),
+           "tocan": j("results/cantons/textonly/canrefs_summary.json"),
            "neportal": {k: v for k, v in j("results/cantons/consistency/ne_portal.json").items() if not k.endswith("items")},
            "layout": j("results/cantons/pdf_layout/calibration.json").get("total", {}),
            "lexfind": (lambda t: {"agree": f"{t.get('agree', 0):,}", "acts": f"{t.get('agree', 0) + t.get('disagree', 0):,}"})(
@@ -65,6 +66,10 @@ def load():
         "cons_not_checkable": len(src["cons"].get("not_checkable", {})),
         "cons_supplement": sum(v["acts"] for v in src["cons"].get("supplements", {}).values()),
         "cons_supplement_cantons": len({k.split("/")[0] for k in src["cons"].get("supplements", {})}),
+        # acts without article headings read by their numbered items; acts with neither (nothing to check)
+        "cons_items": sum(v.get("supplement_items", 0) for v in src["cons"].get("cantons", {}).values()),
+        "cons_nothing": src["cons"].get("not_numbered", {}).get("no_articles", 0),
+        "cons_unreadable": sum(v for k, v in src["cons"].get("not_numbered", {}).items() if k != "no_articles"),
     }
     to = src["textonly"]
     if to:  # date check on text read from PDFs (acts with no structured text)
@@ -83,6 +88,16 @@ def load():
             "to_fr_ok": t.get("class_ok", 0), "to_fr_unresolved": t.get("class_unresolved", 0),
             "to_fr_alerts": sum(c in ("act_repealed", "article_repealed", "article_absent") for c in cls),
             "to_fr_theorems": 2 * t.get("acts", 0),
+        })
+    tcr = src["tocan"]
+    if tcr:  # Check 3 on the same text
+        t = tcr["total"]
+        src["derived"].update({
+            "to_cr_acts": t.get("acts", 0),
+            "to_cr_refs": sum(v for k, v in t.items() if k.startswith("class_")),
+            "to_cr_ok": t.get("class_ok", 0), "to_cr_unresolved": t.get("class_unresolved", 0),
+            "to_cr_alerts": t.get("class_target_repealed", 0) + t.get("class_target_not_in_force", 0),
+            "to_cr_theorems": 2 * t.get("acts", 0),
         })
     tc = src["tc"]
     if tc:

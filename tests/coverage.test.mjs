@@ -76,7 +76,13 @@ test("catalogue records do not inflate portal denominators or imply an audit", (
   assert.ok(scope.catalogue.length > 0);
   assert.ok(
     scope.catalogue.every(
-      (r) => r.progress === "none" && r.status === "unknown" && !r.languages && !r.indexed && !r.flagged,
+      (r) =>
+        r.progress === "none" &&
+        // the official site shows a few no longer in force (missing_official.csv): repealed, outside the tests
+        (r.status === "unknown" || (r.status === "abrogated" && r.reason === "officialNotInForce")) &&
+        !r.languages &&
+        !r.indexed &&
+        !r.flagged,
     ),
   );
 });

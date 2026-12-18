@@ -10,7 +10,6 @@ open ChLaw.Dates
 theorem x_111_11_ok : invalid D.T_VD_fr.x_111_11 = [] := by decide +kernel
 theorem x_172_117_5f_2020_ok : invalid D.T_VD_fr.x_172_117_5f_2020 = [] := by decide +kernel
 theorem x_221_317_1_5f_2014_ok : invalid D.T_VD_fr.x_221_317_1_5f_2014 = [] := by decide +kernel
-theorem x_276_93_ok : invalid D.T_VD_fr.x_276_93 = [] := by decide +kernel
 theorem x_280_92_ok : invalid D.T_VD_fr.x_280_92 = [] := by decide +kernel
 theorem x_726_91_5f_1994_ok : invalid D.T_VD_fr.x_726_91_5f_1994 = [] := by decide +kernel
 theorem x_818_22_1_ok : invalid D.T_VD_fr.x_818_22_1 = [] := by decide +kernel

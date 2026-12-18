@@ -7,58 +7,15 @@ set_option maxRecDepth 100000
 namespace ChLaw.Dates.C.T_OW_de
 open ChLaw.Dates
 
-theorem x_101_2_ok : invalid D.T_OW_de.x_101_2 = [] := by decide +kernel
 theorem x_111_1_ok : invalid D.T_OW_de.x_111_1 = [] := by decide +kernel
 theorem x_141_116_ok : invalid D.T_OW_de.x_141_116 = [] := by decide +kernel
 theorem x_151_1_ok : invalid D.T_OW_de.x_151_1 = [] := by decide +kernel
 theorem x_250_4_ok : invalid D.T_OW_de.x_250_4 = [] := by decide +kernel
 theorem x_413_111_ok : invalid D.T_OW_de.x_413_111 = [] := by decide +kernel
-theorem x_416_76_ok : invalid D.T_OW_de.x_416_76 = [] := by decide +kernel
-theorem x_451_311_ok : invalid D.T_OW_de.x_451_311 = [] := by decide +kernel
-theorem x_451_312_ok : invalid D.T_OW_de.x_451_312 = [] := by decide +kernel
-theorem x_451_313_ok : invalid D.T_OW_de.x_451_313 = [] := by decide +kernel
-theorem x_451_314_ok : invalid D.T_OW_de.x_451_314 = [] := by decide +kernel
-theorem x_451_315_ok : invalid D.T_OW_de.x_451_315 = [] := by decide +kernel
-theorem x_451_316_ok : invalid D.T_OW_de.x_451_316 = [] := by decide +kernel
-theorem x_451_317_ok : invalid D.T_OW_de.x_451_317 = [] := by decide +kernel
-theorem x_451_318_ok : invalid D.T_OW_de.x_451_318 = [] := by decide +kernel
-theorem x_451_319_ok : invalid D.T_OW_de.x_451_319 = [] := by decide +kernel
-theorem x_451_320_ok : invalid D.T_OW_de.x_451_320 = [] := by decide +kernel
-theorem x_451_411_ok : invalid D.T_OW_de.x_451_411 = [] := by decide +kernel
-theorem x_641_52_ok : invalid D.T_OW_de.x_641_52 = [] := by decide +kernel
-theorem x_641_53_ok : invalid D.T_OW_de.x_641_53 = [] := by decide +kernel
-theorem x_641_54_ok : invalid D.T_OW_de.x_641_54 = [] := by decide +kernel
 theorem x_665_1_ok : invalid D.T_OW_de.x_665_1 = [] := by decide +kernel
-theorem x_665_11_ok : invalid D.T_OW_de.x_665_11 = [] := by decide +kernel
-theorem x_665_2_ok : invalid D.T_OW_de.x_665_2 = [] := by decide +kernel
 theorem x_710_41_ok : invalid D.T_OW_de.x_710_41 = [] := by decide +kernel
-theorem x_720_21_ok : invalid D.T_OW_de.x_720_21 = [] := by decide +kernel
-theorem x_771_411_ok : invalid D.T_OW_de.x_771_411 = [] := by decide +kernel
-theorem x_772_42_ok : invalid D.T_OW_de.x_772_42 = [] := by decide +kernel
-theorem x_772_51_ok : invalid D.T_OW_de.x_772_51 = [] := by decide +kernel
-theorem x_774_4_ok : invalid D.T_OW_de.x_774_4 = [] := by decide +kernel
-theorem x_783_3_ok : invalid D.T_OW_de.x_783_3 = [] := by decide +kernel
-theorem x_783_5_ok : invalid D.T_OW_de.x_783_5 = [] := by decide +kernel
-theorem x_786_41_ok : invalid D.T_OW_de.x_786_41 = [] := by decide +kernel
-theorem x_786_43_ok : invalid D.T_OW_de.x_786_43 = [] := by decide +kernel
-theorem x_786_45_ok : invalid D.T_OW_de.x_786_45 = [] := by decide +kernel
-theorem x_786_46_ok : invalid D.T_OW_de.x_786_46 = [] := by decide +kernel
-theorem x_786_48_ok : invalid D.T_OW_de.x_786_48 = [] := by decide +kernel
-theorem x_786_50_ok : invalid D.T_OW_de.x_786_50 = [] := by decide +kernel
-theorem x_786_51_ok : invalid D.T_OW_de.x_786_51 = [] := by decide +kernel
-theorem x_786_53_ok : invalid D.T_OW_de.x_786_53 = [] := by decide +kernel
-theorem x_786_54_ok : invalid D.T_OW_de.x_786_54 = [] := by decide +kernel
-theorem x_786_55_ok : invalid D.T_OW_de.x_786_55 = [] := by decide +kernel
-theorem x_786_56_ok : invalid D.T_OW_de.x_786_56 = [] := by decide +kernel
-theorem x_810_13_ok : invalid D.T_OW_de.x_810_13 = [] := by decide +kernel
 theorem x_816_262_ok : invalid D.T_OW_de.x_816_262 = [] := by decide +kernel
 theorem x_816_264_ok : invalid D.T_OW_de.x_816_264 = [] := by decide +kernel
-theorem x_816_271_ok : invalid D.T_OW_de.x_816_271 = [] := by decide +kernel
-theorem x_816_272_ok : invalid D.T_OW_de.x_816_272 = [] := by decide +kernel
-theorem x_816_273_ok : invalid D.T_OW_de.x_816_273 = [] := by decide +kernel
-theorem x_870_31_ok : invalid D.T_OW_de.x_870_31 = [] := by decide +kernel
-theorem x_870_41_ok : invalid D.T_OW_de.x_870_41 = [] := by decide +kernel
-theorem x_870_61_ok : invalid D.T_OW_de.x_870_61 = [] := by decide +kernel
 theorem x_880_211_ok : invalid D.T_OW_de.x_880_211 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_OW_de

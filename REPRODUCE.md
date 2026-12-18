@@ -265,22 +265,39 @@ Schwyz's findings are facts about LexFind's copy of its PDFs until confirmed in 
 Neuchâtel's and Schwyz's status comes from LexFind, not from the canton.
 
 PDF-only acts of the other cantons (in the text-only layer because their rendering is text extracted
-from a PDF) join the numbering check when their PDF prints article headings: LexFind's copy of the
-canton's PDF is read from its layout and added to the canton's module, each act marked with its
-source (`/-- CT number [lexfind-pdf] -/`); acts without article headings stay text-only. Only acts
-the canton's status table lists in force are added, and only in cantons whose reference checks can
-run again with them (a LexWork canton needs its cached portal index: Graubünden's portal does not
-answer, so its PDF-only acts stay text-only for now). The candidates are the text-only list as it is
-without any supplement (`textonly_acts.build(main_only=True)`), so the command gives the same result
-when run again. The calibration leaves out sequences that were themselves read from a PDF.
+from a PDF) join the numbering check: LexFind's copy of the canton's PDF (Zurich and Jura: the official PDF)
+is read from its layout and added to the canton's module, each act marked with its source
+(`/-- CT number [lexfind-pdf] -/`). An act that prints no article headings is read by its numbered items
+("1.", "2." or "I.", "II." at the start of a row, at one or two positions across the act; "1. Januar" is a
+date), which stand in for its article numbers (`/-- ZH 173.41 [pdf-layout, items] -/`, a jump is an
+`item_gap`); a list of items that does not start at 1, jumps over more than two items or jumps more than once
+is a table or a page read across and the act is not read (`ziffern_unreadable`). Acts with neither are listed
+in `results/cantons/consistency/not_numbered.csv` (reason `no_articles`) and the coverage table shows
+"nothing to check" for their numbering. Acts the arfa snapshot lacks or marks repealed while the LexWork
+portal lists them in force are read from the portal's structured record (reader `lexwork`, fetched by
+`tools/missing_official.py`); when the portal does not answer this server (Bern, Graubünden), from LexFind's
+copy of the portal's PDF (`lexfind-pdf`, byte-identical where both were compared). Neuchâtel acts the main
+reader's list lacks are read from their rsn.ne.ch page (reader `ne-html`). Only acts the canton's status
+table lists in force are added; Geneva's and Vaud's tables list the acts with an official page, so an act
+they publish only as PDF is added when LexFind lists it in force and the official catalogue lists it
+(`cantonal_status.py pages` then writes its row, source `lexfind`). Bern and
+Graubünden do not answer this server: their portal index is the committed status table
+(`cantonal_status.portal_index(ct, table_fallback=True)`; for every canton whose index is cached the two are
+the same), `cantonal_status.py table` keeps their tables as they are, and the reference check reads the date
+of a repealed act from its rendering's heading where the portal record is not cached. The candidates are the
+text-only list as it is without any supplement (`textonly_acts.build(main_only=True)`, which also leaves out
+the acts listed in the supplement files), so the command gives the same result when run again. The
+calibration leaves out sequences that were themselves read from a PDF.
 
 ```sh
+python3 -I tools/missing_official.py fetch         # acts the snapshot lacks or marks repealed (LexWork: in force)
+python3 -I tools/textonly_acts.py
 python3 -I tools/lexfind.py pdf <CT> --number ...  # the PDFs of the text-only acts (results/cantons/textonly/acts.csv)
 python3 -I tools/pdf_layout.py supplement          # -> .cache/official/sequences/supplement/<CT>_<lang>.json
 python3 -I tools/consistency_build.py
 python3 -I tools/textonly_acts.py
-python3 -I tools/cantonal_dates.py only <CT_lang ...> && python3 -I tools/cantonal_dates.py textonly
-python3 -I tools/cantonal_fedrefs.py only <CT_lang ...> && python3 -I tools/cantonal_fedrefs.py textonly
+python3 -I tools/cantonal_status.py pages          # Geneva's and Vaud's tables with the PDF-only acts added
+python3 -I tools/cantonal_dates.py all && python3 -I tools/cantonal_fedrefs.py all && python3 -I tools/cantonal_canrefs.py all
 ```
 
 References to acts of the same canton in Geneva, Vaud, Neuchâtel, Zurich, Jura and Schwyz: the index
@@ -292,13 +309,15 @@ python3 -I tools/lexfind.py versions GE --inactive   # likewise VD, ZH, JU (NE a
 python3 -I tools/cantonal_canrefs.py only GE_fr VD_fr NE_fr ZH_de JU_fr SZ_de
 ```
 
-### Text-only layer: dates in acts published as PDF (all cantons)
+### Text-only layer: dates and references in acts published as PDF (all cantons)
 
 Acts whose benjamin-arfa/swiss-law file is text extracted from a PDF and that no structured or
-PDF-layout reader covers (the PDF-only acts of the other cantons, Zurich and Schwyz acts without
-article headings) are not in the numbering check. The date check reads words, not numbering sequences, and runs on that text
-(`pdf_segments` in `tools/cantonal_text.py` removes page furniture, side headings and footnote calls,
-and joins words hyphenated across lines). Numbering and the two reference checks do not run on it.
+PDF-layout reader covers (acts with neither article headings nor numbered items, acts whose PDF we do not
+hold) are not in the numbering check. The date check and both reference checks read words, not numbering
+sequences, and run on that text (`pdf_segments` in `tools/cantonal_text.py` removes page furniture, side
+headings and footnote calls, and joins words hyphenated across lines): modules `T_<CT>_<lang>` (dates,
+federal references) and `CRT_<CT>_<lang>` (references to the canton's own acts, against the same canton
+index as the numbering corpus), results in `results/cantons/textonly/{dates,fedrefs,canrefs}_*`.
 
 ```sh
 # Zurich acts whose rendering is the ZHLex page only: the official PDF (GET only, max 1 req/s,
@@ -306,6 +325,8 @@ and joins words hyphenated across lines). Numbering and the two reference checks
 python3 -I tools/zh_pdf.py fetch
 python3 -I tools/textonly_acts.py                 # results/cantons/textonly/acts.csv
 python3 -I tools/cantonal_dates.py textonly       # ChLaw/Dates/{D,C}/T_<CT>_<lang>.lean, results/cantons/textonly/dates_*
+python3 -I tools/cantonal_fedrefs.py textonly     # ChLaw/Refs/{D,C}/T_<CT>_<lang>.lean, results/cantons/textonly/fedrefs_*
+python3 -I tools/cantonal_canrefs.py textonly     # ChLaw/Refs/{D,C}/CRT_<CT>_<lang>.lean, results/cantons/textonly/canrefs_*
 LEAN_NUM_THREADS=3 lake build ChLawDates
 python3 -I tools/check_textchecks.py
 python3 -I tools/build_site_coverage.py           # fills the dates cell of those acts on the dashboard
@@ -319,8 +340,9 @@ Acts the arfa snapshot lacks are read from the official site when it shows them 
 catalogue-only acts of Jura, Neuchâtel, Geneva and Vaud (listed by the second reader's index, absent
 from the snapshot or marked inactive there; Jura: the RSJU page says "Texte en vigueur actuellement";
 Vaud: BLV status EN_VIGUEUR; Geneva and Neuchâtel: the page exists), and acts a LexWork canton's
-official index lists in force without a snapshot file (the portal API; an act published there as
-PDF only is read from that PDF). GET only, at most 1 request per second, Geneva 5 s apart:
+official index lists in force without a snapshot file or with one marked repealed (the portal API; an
+act published there as PDF only is read from that PDF; a host that times out is not asked again in the
+same run). GET only, at most 1 request per second, Geneva 5 s apart:
 
     python3 -I tools/missing_official.py fetch   # -> results/cantons/textonly/missing_official.csv
     python3 -I tools/textonly_acts.py && python3 -I tools/cantonal_dates.py textonly

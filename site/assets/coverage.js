@@ -237,6 +237,7 @@ function details(r, model, s, num, lang, t) {
     if (r.text === "catalogue") reasons.push(s(["pdf", "blocked"].includes(r.scope) ? r.scope : "catalogueHelp"));
     else if (r.text === "absent") reasons.push(s("missingCopy"));
     else if (r.text === "pdfText") reasons.push(s("pdfTextHelp"));
+    else if (extra.emptyText) reasons.push(s("emptyTextHelp"));
     else if (r.checks[2] === MISSING) reasons.push(s("noParseRun"));
     if (!r.reason && r.checks[1] === MISSING) reasons.push(s("noComparisonRun"));
     if (r.scope !== "index") reasons.push(s("noLocal"));

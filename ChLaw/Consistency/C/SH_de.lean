@@ -58,6 +58,7 @@ theorem x_173_100_ok : check D.SH_de.x_173_100 = [] := by decide +kernel
 theorem x_173_122_ok : check D.SH_de.x_173_122 = [] := by decide +kernel
 theorem x_173_151_ok : check D.SH_de.x_173_151 = [] := by decide +kernel
 theorem x_173_200_ok : check D.SH_de.x_173_200 = [] := by decide +kernel
+theorem x_173_201_ok : check D.SH_de.x_173_201 = [] := by decide +kernel
 theorem x_173_800_ok : check D.SH_de.x_173_800 = [] := by decide +kernel
 theorem x_173_811_ok : check D.SH_de.x_173_811 = [] := by decide +kernel
 theorem x_173_812_ok : check D.SH_de.x_173_812 = [] := by decide +kernel
@@ -188,6 +189,7 @@ theorem x_412_101_ok : check D.SH_de.x_412_101 = [] := by decide +kernel
 theorem x_412_102_ok : check D.SH_de.x_412_102 = [] := by decide +kernel
 theorem x_412_103_ok : check D.SH_de.x_412_103 = [] := by decide +kernel
 theorem x_412_104_ok : check D.SH_de.x_412_104 = [] := by decide +kernel
+theorem x_412_105_ok : check D.SH_de.x_412_105 = [] := by decide +kernel
 theorem x_412_108_ok : check D.SH_de.x_412_108 = [] := by decide +kernel
 theorem x_412_110_ok : check D.SH_de.x_412_110 = [] := by decide +kernel
 theorem x_412_120_ok : check D.SH_de.x_412_120 = [] := by decide +kernel
@@ -390,6 +392,7 @@ theorem x_837_302_ok : check D.SH_de.x_837_302 = [] := by decide +kernel
 theorem x_842_110_ok : check D.SH_de.x_842_110 = [] := by decide +kernel
 theorem x_843_110_ok : check D.SH_de.x_843_110 = [] := by decide +kernel
 theorem x_850_100_ok : check D.SH_de.x_850_100 = [] := by decide +kernel
+theorem x_850_110_ok : check D.SH_de.x_850_110 = [] := by decide +kernel
 theorem x_850_111_ok : check D.SH_de.x_850_111 = [] := by decide +kernel
 theorem x_850_130_ok : check D.SH_de.x_850_130 = [] := by decide +kernel
 theorem x_857_501_ok : check D.SH_de.x_857_501 = [] := by decide +kernel

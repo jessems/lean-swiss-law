@@ -1,0 +1,186 @@
+{
+ "age_days": {
+  "1_5y": 1,
+  "5_10y": 0,
+  "ge_10y": 9,
+  "lt_1y": 6,
+  "median": 3965,
+  "n": 16,
+  "p10": 39,
+  "p25": 284,
+  "p75": 6187,
+  "p90": 6858
+ },
+ "cantons": {
+  "AG/de": {
+   "acts": 6,
+   "class_ok": 2,
+   "how_number": 2
+  },
+  "AI/de": {
+   "acts": 3,
+   "class_ok": 1,
+   "how_title": 1
+  },
+  "AR/de": {
+   "acts": 2
+  },
+  "BS/de": {
+   "acts": 1,
+   "class_ok": 13,
+   "class_unresolved": 23,
+   "how_number": 13,
+   "how_title": 23
+  },
+  "FR/de": {
+   "acts": 22,
+   "class_unresolved": 10,
+   "how_title": 10
+  },
+  "FR/fr": {
+   "acts": 19,
+   "class_ok": 3,
+   "class_unresolved": 7,
+   "how_abbreviation": 1,
+   "how_number": 1,
+   "how_title": 8
+  },
+  "GE/fr": {
+   "acts": 22,
+   "class_citing_not_in_force": 2,
+   "class_ok": 29,
+   "class_unresolved": 2,
+   "how_abbreviation": 9,
+   "how_number": 1,
+   "how_title": 23
+  },
+  "GL/de": {
+   "acts": 1
+  },
+  "GR/de": {
+   "acts": 3,
+   "class_ok": 6,
+   "class_unresolved": 1,
+   "how_number": 6,
+   "how_title": 1
+  },
+  "GR/it": {
+   "acts": 2,
+   "class_ok": 3,
+   "how_number": 3
+  },
+  "JU/fr": {
+   "acts": 21,
+   "class_citing_not_in_force": 6,
+   "class_ok": 71,
+   "class_unresolved": 20,
+   "how_number": 51,
+   "how_title": 46
+  },
+  "NE/fr": {
+   "acts": 3,
+   "class_ok": 6,
+   "how_number": 3,
+   "how_title": 3
+  },
+  "NW/de": {
+   "acts": 1,
+   "class_unresolved": 1,
+   "how_title": 1
+  },
+  "OW/de": {
+   "acts": 10,
+   "class_in_preamble": 1,
+   "class_note_target_not_found": 11,
+   "class_ok": 12,
+   "class_recent_lt_1y": 1,
+   "class_unresolved": 10,
+   "how_number": 18,
+   "how_title": 17
+  },
+  "SG/de": {
+   "acts": 4,
+   "class_in_repeal_amend_or_transition_clause": 20,
+   "class_note_target_not_found": 10,
+   "class_ok": 151,
+   "class_target_not_found": 17,
+   "class_unresolved": 43,
+   "how_abbreviation": 13,
+   "how_number": 143,
+   "how_title": 85
+  },
+  "SO/de": {
+   "acts": 31,
+   "class_in_preamble": 1,
+   "class_ok": 6,
+   "class_target_repealed": 2,
+   "class_unresolved": 12,
+   "how_number": 7,
+   "how_title": 14
+  },
+  "SZ/de": {
+   "acts": 7,
+   "class_unresolved": 6,
+   "how_abbreviation": 3,
+   "how_title": 3
+  },
+  "TG/de": {
+   "acts": 1,
+   "class_unresolved": 1,
+   "how_title": 1
+  },
+  "TI/it": {
+   "acts": 1
+  },
+  "UR/de": {
+   "acts": 1,
+   "class_ok": 2,
+   "how_number": 2
+  },
+  "VD/fr": {
+   "acts": 10,
+   "class_citing_not_in_force": 4,
+   "class_ok": 4,
+   "class_unresolved": 4,
+   "how_number": 5,
+   "how_title": 7
+  },
+  "ZG/de": {
+   "acts": 36,
+   "class_ok": 238,
+   "class_target_not_found": 1,
+   "class_unresolved": 4,
+   "how_number": 233,
+   "how_title": 10
+  },
+  "ZH/de": {
+   "acts": 31,
+   "class_citing_not_in_force": 2,
+   "class_note_recent_lt_1y": 1,
+   "class_note_target_not_found": 1,
+   "class_ok": 56,
+   "class_unresolved": 11,
+   "how_abbreviation": 8,
+   "how_number": 38,
+   "how_title": 25
+  }
+ },
+ "not_checkable": {},
+ "snapshot": "2026-12-10",
+ "total": {
+  "acts": 238,
+  "class_citing_not_in_force": 14,
+  "class_in_preamble": 2,
+  "class_in_repeal_amend_or_transition_clause": 20,
+  "class_note_recent_lt_1y": 1,
+  "class_note_target_not_found": 22,
+  "class_ok": 603,
+  "class_recent_lt_1y": 1,
+  "class_target_not_found": 18,
+  "class_target_repealed": 2,
+  "class_unresolved": 155,
+  "how_abbreviation": 34,
+  "how_number": 526,
+  "how_title": 278
+ }
+}

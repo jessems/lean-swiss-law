@@ -42,6 +42,7 @@ OUT = ROOT / "results" / "cantons" / "textonly" / "acts.csv"
 ZH_LOG = ROOT / "results" / "cantons" / "textonly" / "zh_pdf.csv"
 CAT_LOG = ROOT / "results" / "cantons" / "textonly" / "missing_official.csv"
 NUMBERING = ROOT / "results" / "cantons" / "consistency" / "acts.csv"
+SUPPLEMENT = ROOT / ".cache" / "official" / "sequences" / "supplement"
 CANTONS = ["AG", "AI", "AR", "BE", "BL", "BS", "FR", "GE", "GL", "GR", "JU", "LU", "NE", "NW", "OW",
            "SG", "SH", "SO", "SZ", "TG", "TI", "UR", "VD", "VS", "ZG", "ZH"]
 COLS = ["canton", "lang", "number", "source", "status", "chars", "page"]
@@ -54,8 +55,14 @@ def build(main_only=False):
     with open(NUMBERING, newline="") as f:
         rows_ = list(csv.DictReader(f))
     if main_only:
+        # the supplement's acts (in its files; an act numbered by its items may carry the main reader's name)
+        added = set()
+        for p in sorted(SUPPLEMENT.glob("*.json")) if SUPPLEMENT.is_dir() else []:
+            d = json.loads(p.read_text())
+            added |= {(d["canton"], d["lang"], a["number"]) for a in d["acts"]}
         main = json.loads((NUMBERING.parent / "summary.json").read_text())["sources"]
-        rows_ = [r for r in rows_ if r["source"] == main.get(f"{r['canton']}/{r['lang']}")]
+        rows_ = [r for r in rows_ if r["source"] == main.get(f"{r['canton']}/{r['lang']}")
+                 and (r["canton"], r["lang"], r["number"]) not in added]
     numbering = {(r["canton"], r["lang"], r["number"]) for r in rows_}
     zh = {}
     if ZH_LOG.exists():
@@ -67,8 +74,8 @@ def build(main_only=False):
             d = ARFA / CT.lower() / lang
             if not d.is_dir():
                 continue
-            for p in sorted(d.glob("*.md")):
-                number = p.stem
+            for p in sorted(d.rglob("*.md")):  # Glarus numbers have slashes ("II G/1/1"): nested files
+                number = str(p.relative_to(d).with_suffix(""))
                 if (CT, lang, number) in numbering:
                     continue
                 text = p.read_text(encoding="utf-8", errors="replace")

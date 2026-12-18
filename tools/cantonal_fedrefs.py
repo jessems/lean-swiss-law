@@ -580,7 +580,7 @@ def excerpt(text, a, b, n=110):
     return ("…" if s else "") + " ".join(text[s:e].split()) + ("…" if e < len(text) else "")
 
 
-PDF_TEXT = {"pdf-copy", "zh-pdf", "ju-pdf", "lexwork-pdf"}  # text extracted from a PDF (tools/cantonal_text.py)
+PDF_TEXT = {"pdf-copy", "zh-pdf", "ju-pdf", "lexwork-pdf", "lexfind-pdf"}  # text extracted from a PDF (tools/cantonal_text.py)
 
 
 def act_refs(R, segs, abbrs, numbers, cnames=frozenset(), pdf=False):

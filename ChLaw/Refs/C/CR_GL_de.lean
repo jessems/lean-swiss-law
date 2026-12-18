@@ -21,6 +21,8 @@ theorem x_I_20_C_2f_12_2f_4_keys : linkKeysOk D.CR_GL_de.x_I_20_C_2f_12_2f_4 = t
 theorem x_I_20_C_2f_12_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_I_20_C_2f_12_2f_4 = ([], 3) := by decide +kernel
 theorem x_I_20_C_2f_21_2f_2_keys : linkKeysOk D.CR_GL_de.x_I_20_C_2f_21_2f_2 = true := by decide +kernel
 theorem x_I_20_C_2f_21_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_I_20_C_2f_21_2f_2 = ([], 2) := by decide +kernel
+theorem x_I_20_C_2f_21_2f_3_keys : linkKeysOk D.CR_GL_de.x_I_20_C_2f_21_2f_3 = true := by decide +kernel
+theorem x_I_20_C_2f_21_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_I_20_C_2f_21_2f_3 = ([], 2) := by decide +kernel
 theorem x_I_20_C_2f_23_2f_2_keys : linkKeysOk D.CR_GL_de.x_I_20_C_2f_23_2f_2 = true := by decide +kernel
 theorem x_I_20_C_2f_23_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_I_20_C_2f_23_2f_2 = ([(0, "[1]", "VIII E/21")], 1) := by decide +kernel
 theorem x_I_20_C_2f_23_2f_3_keys : linkKeysOk D.CR_GL_de.x_I_20_C_2f_23_2f_3 = true := by decide +kernel
@@ -81,6 +83,8 @@ theorem x_II_20_E_2f_2_2f_1_keys : linkKeysOk D.CR_GL_de.x_II_20_E_2f_2_2f_1 = t
 theorem x_II_20_E_2f_2_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_II_20_E_2f_2_2f_1 = ([], 4) := by decide +kernel
 theorem x_II_20_F_2f_2_keys : linkKeysOk D.CR_GL_de.x_II_20_F_2f_2 = true := by decide +kernel
 theorem x_II_20_F_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_II_20_F_2f_2 = ([], 2) := by decide +kernel
+theorem x_II_20_G_2f_1_2f_1_keys : linkKeysOk D.CR_GL_de.x_II_20_G_2f_1_2f_1 = true := by decide +kernel
+theorem x_II_20_G_2f_1_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_II_20_G_2f_1_2f_1 = ([], 1) := by decide +kernel
 theorem x_II_20_G_2f_1_2f_1_2f_1_keys : linkKeysOk D.CR_GL_de.x_II_20_G_2f_1_2f_1_2f_1 = true := by decide +kernel
 theorem x_II_20_G_2f_1_2f_1_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_II_20_G_2f_1_2f_1_2f_1 = ([], 1) := by decide +kernel
 theorem x_II_20_G_2f_1_2f_2_keys : linkKeysOk D.CR_GL_de.x_II_20_G_2f_1_2f_2 = true := by decide +kernel
@@ -137,10 +141,12 @@ theorem x_III_20_B_2f_2_2f_1_keys : linkKeysOk D.CR_GL_de.x_III_20_B_2f_2_2f_1 =
 theorem x_III_20_B_2f_2_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_B_2f_2_2f_1 = ([], 4) := by decide +kernel
 theorem x_III_20_B_2f_2_2f_4_keys : linkKeysOk D.CR_GL_de.x_III_20_B_2f_2_2f_4 = true := by decide +kernel
 theorem x_III_20_B_2f_2_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_B_2f_2_2f_4 = ([], 10) := by decide +kernel
+theorem x_III_20_B_2f_3_2f_1_keys : linkKeysOk D.CR_GL_de.x_III_20_B_2f_3_2f_1 = true := by decide +kernel
+theorem x_III_20_B_2f_3_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_B_2f_3_2f_1 = ([], 5) := by decide +kernel
 theorem x_III_20_B_2f_3_2f_2_keys : linkKeysOk D.CR_GL_de.x_III_20_B_2f_3_2f_2 = true := by decide +kernel
 theorem x_III_20_B_2f_3_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_B_2f_3_2f_2 = ([], 1) := by decide +kernel
 theorem x_III_20_B_2f_3_2f_3_keys : linkKeysOk D.CR_GL_de.x_III_20_B_2f_3_2f_3 = true := by decide +kernel
-theorem x_III_20_B_2f_3_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_B_2f_3_2f_3 = ([], 4) := by decide +kernel
+theorem x_III_20_B_2f_3_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_B_2f_3_2f_3 = ([], 5) := by decide +kernel
 theorem x_III_20_B_2f_4_2f_1_keys : linkKeysOk D.CR_GL_de.x_III_20_B_2f_4_2f_1 = true := by decide +kernel
 theorem x_III_20_B_2f_4_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_B_2f_4_2f_1 = ([], 3) := by decide +kernel
 theorem x_III_20_B_2f_4_2f_2_keys : linkKeysOk D.CR_GL_de.x_III_20_B_2f_4_2f_2 = true := by decide +kernel
@@ -181,6 +187,8 @@ theorem x_III_20_F_2f_5_keys : linkKeysOk D.CR_GL_de.x_III_20_F_2f_5 = true := b
 theorem x_III_20_F_2f_5_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_F_2f_5 = ([], 4) := by decide +kernel
 theorem x_III_20_F_2f_6_keys : linkKeysOk D.CR_GL_de.x_III_20_F_2f_6 = true := by decide +kernel
 theorem x_III_20_F_2f_6_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_F_2f_6 = ([], 0) := by decide +kernel
+theorem x_III_20_F_2f_7_keys : linkKeysOk D.CR_GL_de.x_III_20_F_2f_7 = true := by decide +kernel
+theorem x_III_20_F_2f_7_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_F_2f_7 = ([], 8) := by decide +kernel
 theorem x_III_20_G_2f_1_keys : linkKeysOk D.CR_GL_de.x_III_20_G_2f_1 = true := by decide +kernel
 theorem x_III_20_G_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_III_20_G_2f_1 = ([], 4) := by decide +kernel
 theorem x_III_20_G_2f_2_keys : linkKeysOk D.CR_GL_de.x_III_20_G_2f_2 = true := by decide +kernel
@@ -211,6 +219,8 @@ theorem x_IV_20_A_2f_21_2f_2_keys : linkKeysOk D.CR_GL_de.x_IV_20_A_2f_21_2f_2 =
 theorem x_IV_20_A_2f_21_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_A_2f_21_2f_2 = ([], 2) := by decide +kernel
 theorem x_IV_20_A_2f_22_2f_1_keys : linkKeysOk D.CR_GL_de.x_IV_20_A_2f_22_2f_1 = true := by decide +kernel
 theorem x_IV_20_A_2f_22_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_A_2f_22_2f_1 = ([], 0) := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_12_2f_1_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_12_2f_1 = true := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_12_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_1_2f_12_2f_1 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_12_2f_2_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_12_2f_2 = true := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_12_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_1_2f_12_2f_2 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_13_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_13 = true := by decide +kernel
@@ -221,6 +231,8 @@ theorem x_IV_20_B_2f_1_2f_15_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_15 =
 theorem x_IV_20_B_2f_1_2f_15_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_1_2f_15 = ([], 4) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_3_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_3 = true := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_1_2f_3 = ([(1, "[5]", "IV B/31/4")], 15) := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_4_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_4 = true := by decide +kernel
+theorem x_IV_20_B_2f_1_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_1_2f_4 = ([], 2) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_5_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_5 = true := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_5_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_1_2f_5 = ([(1, "Art. 28", "IV B/4/4"), (1, "Art. 28", "IV B/4/8"), (1, "Art. 28", "IV B/4/10")], 7) := by decide +kernel
 theorem x_IV_20_B_2f_1_2f_6_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_1_2f_6 = true := by decide +kernel
@@ -239,6 +251,8 @@ theorem x_IV_20_B_2f_11_2f_6_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_11_2f_6 =
 theorem x_IV_20_B_2f_11_2f_6_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_11_2f_6 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_1_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_31_2f_1 = true := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_31_2f_1 = ([], 1) := by decide +kernel
+theorem x_IV_20_B_2f_31_2f_2_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_31_2f_2 = true := by decide +kernel
+theorem x_IV_20_B_2f_31_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_31_2f_2 = ([], 2) := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_3_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_31_2f_3 = true := by decide +kernel
 theorem x_IV_20_B_2f_31_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_31_2f_3 = ([], 2) := by decide +kernel
 theorem x_IV_20_B_2f_33_2f_1_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_33_2f_1 = true := by decide +kernel
@@ -269,6 +283,8 @@ theorem x_IV_20_B_2f_51_2f_9_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_51_2f_9 =
 theorem x_IV_20_B_2f_51_2f_9_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_51_2f_9 = ([], 3) := by decide +kernel
 theorem x_IV_20_B_2f_6_2f_1_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_6_2f_1 = true := by decide +kernel
 theorem x_IV_20_B_2f_6_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_6_2f_1 = ([], 1) := by decide +kernel
+theorem x_IV_20_B_2f_6_2f_2_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_6_2f_2 = true := by decide +kernel
+theorem x_IV_20_B_2f_6_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_6_2f_2 = ([], 1) := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_1_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_7_2f_1 = true := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IV_20_B_2f_7_2f_1 = ([], 0) := by decide +kernel
 theorem x_IV_20_B_2f_7_2f_2_keys : linkKeysOk D.CR_GL_de.x_IV_20_B_2f_7_2f_2 = true := by decide +kernel
@@ -377,6 +393,8 @@ theorem x_IX_20_B_2f_24_2f_4_keys : linkKeysOk D.CR_GL_de.x_IX_20_B_2f_24_2f_4 =
 theorem x_IX_20_B_2f_24_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IX_20_B_2f_24_2f_4 = ([], 2) := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_1_keys : linkKeysOk D.CR_GL_de.x_IX_20_B_2f_25_2f_1 = true := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IX_20_B_2f_25_2f_1 = ([], 0) := by decide +kernel
+theorem x_IX_20_B_2f_25_2f_2_keys : linkKeysOk D.CR_GL_de.x_IX_20_B_2f_25_2f_2 = true := by decide +kernel
+theorem x_IX_20_B_2f_25_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IX_20_B_2f_25_2f_2 = ([], 3) := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_5_keys : linkKeysOk D.CR_GL_de.x_IX_20_B_2f_25_2f_5 = true := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_5_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_IX_20_B_2f_25_2f_5 = ([], 1) := by decide +kernel
 theorem x_IX_20_B_2f_25_2f_8_keys : linkKeysOk D.CR_GL_de.x_IX_20_B_2f_25_2f_8 = true := by decide +kernel
@@ -495,6 +513,8 @@ theorem x_V_20_H_2f_4_keys : linkKeysOk D.CR_GL_de.x_V_20_H_2f_4 = true := by de
 theorem x_V_20_H_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_V_20_H_2f_4 = ([], 0) := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_keys : linkKeysOk D.CR_GL_de.x_VI_20_A_2f_1_2f_2 = true := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_A_2f_1_2f_2 = ([], 5) := by decide +kernel
+theorem x_VI_20_A_2f_1_2f_2_2f_1_keys : linkKeysOk D.CR_GL_de.x_VI_20_A_2f_1_2f_2_2f_1 = true := by decide +kernel
+theorem x_VI_20_A_2f_1_2f_2_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_A_2f_1_2f_2_2f_1 = ([], 1) := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_2f_2_keys : linkKeysOk D.CR_GL_de.x_VI_20_A_2f_1_2f_2_2f_2 = true := by decide +kernel
 theorem x_VI_20_A_2f_1_2f_2_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_A_2f_1_2f_2_2f_2 = ([], 4) := by decide +kernel
 theorem x_VI_20_A_2f_2_2f_1_keys : linkKeysOk D.CR_GL_de.x_VI_20_A_2f_2_2f_1 = true := by decide +kernel
@@ -521,6 +541,8 @@ theorem x_VI_20_C_2f_1_2f_7_keys : linkKeysOk D.CR_GL_de.x_VI_20_C_2f_1_2f_7 = t
 theorem x_VI_20_C_2f_1_2f_7_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_C_2f_1_2f_7 = ([], 1) := by decide +kernel
 theorem x_VI_20_C_2f_1_2f_7_2f_1_keys : linkKeysOk D.CR_GL_de.x_VI_20_C_2f_1_2f_7_2f_1 = true := by decide +kernel
 theorem x_VI_20_C_2f_1_2f_7_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_C_2f_1_2f_7_2f_1 = ([], 3) := by decide +kernel
+theorem x_VI_20_C_2f_1_2f_8_keys : linkKeysOk D.CR_GL_de.x_VI_20_C_2f_1_2f_8 = true := by decide +kernel
+theorem x_VI_20_C_2f_1_2f_8_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_C_2f_1_2f_8 = ([], 1) := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_1_keys : linkKeysOk D.CR_GL_de.x_VI_20_C_2f_2_2f_1 = true := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_C_2f_2_2f_1 = ([], 3) := by decide +kernel
 theorem x_VI_20_C_2f_2_2f_2_keys : linkKeysOk D.CR_GL_de.x_VI_20_C_2f_2_2f_2 = true := by decide +kernel
@@ -529,6 +551,8 @@ theorem x_VI_20_C_2f_2_2f_3_keys : linkKeysOk D.CR_GL_de.x_VI_20_C_2f_2_2f_3 = t
 theorem x_VI_20_C_2f_2_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_C_2f_2_2f_3 = ([], 1) := by decide +kernel
 theorem x_VI_20_C_2f_4_2f_7_keys : linkKeysOk D.CR_GL_de.x_VI_20_C_2f_4_2f_7 = true := by decide +kernel
 theorem x_VI_20_C_2f_4_2f_7_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_C_2f_4_2f_7 = ([], 3) := by decide +kernel
+theorem x_VI_20_D_2f_2_keys : linkKeysOk D.CR_GL_de.x_VI_20_D_2f_2 = true := by decide +kernel
+theorem x_VI_20_D_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_D_2f_2 = ([], 0) := by decide +kernel
 theorem x_VI_20_D_2f_4_keys : linkKeysOk D.CR_GL_de.x_VI_20_D_2f_4 = true := by decide +kernel
 theorem x_VI_20_D_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_D_2f_4 = ([], 0) := by decide +kernel
 theorem x_VI_20_E_2f_1_2f_1_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_1_2f_1 = true := by decide +kernel
@@ -567,12 +591,16 @@ theorem x_VI_20_E_2f_22_2f_5_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_22_2f_5 =
 theorem x_VI_20_E_2f_22_2f_5_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_22_2f_5 = ([], 0) := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_6_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_22_2f_6 = true := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_6_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_22_2f_6 = ([], 0) := by decide +kernel
+theorem x_VI_20_E_2f_22_2f_7_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_22_2f_7 = true := by decide +kernel
+theorem x_VI_20_E_2f_22_2f_7_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_22_2f_7 = ([], 4) := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_8_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_22_2f_8 = true := by decide +kernel
 theorem x_VI_20_E_2f_22_2f_8_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_22_2f_8 = ([], 2) := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_1_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_31_2f_1 = true := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_31_2f_1 = ([], 2) := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_2_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_31_2f_2 = true := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_31_2f_2 = ([], 3) := by decide +kernel
+theorem x_VI_20_E_2f_31_2f_3_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_31_2f_3 = true := by decide +kernel
+theorem x_VI_20_E_2f_31_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_31_2f_3 = ([], 2) := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_4_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_31_2f_4 = true := by decide +kernel
 theorem x_VI_20_E_2f_31_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_E_2f_31_2f_4 = ([], 2) := by decide +kernel
 theorem x_VI_20_E_2f_331_2f_1_keys : linkKeysOk D.CR_GL_de.x_VI_20_E_2f_331_2f_1 = true := by decide +kernel
@@ -591,6 +619,10 @@ theorem x_VI_20_F_2f_2_keys : linkKeysOk D.CR_GL_de.x_VI_20_F_2f_2 = true := by 
 theorem x_VI_20_F_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VI_20_F_2f_2 = ([], 3) := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_2_keys : linkKeysOk D.CR_GL_de.x_VII_20_A_2f_1_2f_2 = true := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_2_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VII_20_A_2f_1_2f_2 = ([], 5) := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_3_keys : linkKeysOk D.CR_GL_de.x_VII_20_A_2f_1_2f_3 = true := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_3_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VII_20_A_2f_1_2f_3 = ([], 1) := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_6_keys : linkKeysOk D.CR_GL_de.x_VII_20_A_2f_1_2f_6 = true := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_6_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VII_20_A_2f_1_2f_6 = ([], 1) := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_1_keys : linkKeysOk D.CR_GL_de.x_VII_20_A_2f_2_2f_1 = true := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VII_20_A_2f_2_2f_1 = ([], 4) := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_3_keys : linkKeysOk D.CR_GL_de.x_VII_20_A_2f_2_2f_3 = true := by decide +kernel
@@ -833,6 +865,8 @@ theorem x_VIII_20_B_2f_21_2f_1_keys : linkKeysOk D.CR_GL_de.x_VIII_20_B_2f_21_2f
 theorem x_VIII_20_B_2f_21_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VIII_20_B_2f_21_2f_1 = ([(0, "[6]", "VI A/1")], 7) := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_4_keys : linkKeysOk D.CR_GL_de.x_VIII_20_B_2f_21_2f_4 = true := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_4_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VIII_20_B_2f_21_2f_4 = ([(1, "Art. 18", "VIII B/21/2")], 3) := by decide +kernel
+theorem x_VIII_20_B_2f_21_2f_5_keys : linkKeysOk D.CR_GL_de.x_VIII_20_B_2f_21_2f_5 = true := by decide +kernel
+theorem x_VIII_20_B_2f_21_2f_5_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VIII_20_B_2f_21_2f_5 = ([], 3) := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_5_2f_1_keys : linkKeysOk D.CR_GL_de.x_VIII_20_B_2f_21_2f_5_2f_1 = true := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_5_2f_1_ok : linkReport Cantons.IX_GL.ix D.CR_GL_de.x_VIII_20_B_2f_21_2f_5_2f_1 = ([], 1) := by decide +kernel
 theorem x_VIII_20_B_2f_21_2f_6_keys : linkKeysOk D.CR_GL_de.x_VIII_20_B_2f_21_2f_6 = true := by decide +kernel

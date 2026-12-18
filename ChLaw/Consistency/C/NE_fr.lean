@@ -9,9 +9,11 @@ open ChLaw.Consistency
 
 theorem x_101_ok : check D.NE_fr.x_101 = [] := by decide +kernel
 theorem x_102_ok : check D.NE_fr.x_102 = [] := by decide +kernel
+theorem x_104_ok : check D.NE_fr.x_104 = [] := by decide +kernel
 theorem x_104_0_ok : check D.NE_fr.x_104_0 = [] := by decide +kernel
 theorem x_104_1_ok : check D.NE_fr.x_104_1 = [] := by decide +kernel
 theorem x_107_ok : check D.NE_fr.x_107 = [] := by decide +kernel
+theorem x_108_ok : check D.NE_fr.x_108 = [] := by decide +kernel
 theorem x_120_ok : check D.NE_fr.x_120 = [] := by decide +kernel
 theorem x_131_0_ok : check D.NE_fr.x_131_0 = [] := by decide +kernel
 theorem x_131_1_ok : check D.NE_fr.x_131_1 = [] := by decide +kernel
@@ -37,12 +39,14 @@ theorem x_150_10_ok : check D.NE_fr.x_150_10 = [] := by decide +kernel
 theorem x_150_20_ok : check D.NE_fr.x_150_20 = [] := by decide +kernel
 theorem x_150_22_ok : check D.NE_fr.x_150_22 = [] := by decide +kernel
 theorem x_150_30_ok : check D.NE_fr.x_150_30 = [] := by decide +kernel
+theorem x_150_315_ok : check D.NE_fr.x_150_315 = [] := by decide +kernel
 theorem x_150_32_ok : check D.NE_fr.x_150_32 = [] := by decide +kernel
 theorem x_150_33_ok : check D.NE_fr.x_150_33 = [] := by decide +kernel
 theorem x_150_40_ok : check D.NE_fr.x_150_40 = [] := by decide +kernel
 theorem x_150_401_ok : check D.NE_fr.x_150_401 = [] := by decide +kernel
 theorem x_150_401_2_ok : check D.NE_fr.x_150_401_2 = [] := by decide +kernel
 theorem x_150_5_ok : check D.NE_fr.x_150_5 = [] := by decide +kernel
+theorem x_150_50_ok : check D.NE_fr.x_150_50 = [] := by decide +kernel
 theorem x_150_501_ok : check D.NE_fr.x_150_501 = [] := by decide +kernel
 theorem x_150_51_ok : check D.NE_fr.x_150_51 = [] := by decide +kernel
 theorem x_150_6_ok : check D.NE_fr.x_150_6 = [] := by decide +kernel
@@ -91,6 +95,7 @@ theorem x_152_511_100_ok : check D.NE_fr.x_152_511_100 = [] := by decide +kernel
 theorem x_152_511_102_ok : check D.NE_fr.x_152_511_102 = [] := by decide +kernel
 theorem x_152_511_103_ok : check D.NE_fr.x_152_511_103 = [] := by decide +kernel
 theorem x_152_511_104_ok : check D.NE_fr.x_152_511_104 = [] := by decide +kernel
+theorem x_152_511_105_ok : check D.NE_fr.x_152_511_105 = [] := by decide +kernel
 theorem x_152_511_106_ok : check D.NE_fr.x_152_511_106 = [] := by decide +kernel
 theorem x_152_511_14_ok : check D.NE_fr.x_152_511_14 = [] := by decide +kernel
 theorem x_152_511_16_ok : check D.NE_fr.x_152_511_16 = [] := by decide +kernel
@@ -110,6 +115,7 @@ theorem x_161_1_ok : check D.NE_fr.x_161_1 = [("art_63", 2, 4)] := by decide +ke
 theorem x_161_12_ok : check D.NE_fr.x_161_12 = [] := by decide +kernel
 theorem x_161_13_ok : check D.NE_fr.x_161_13 = [] := by decide +kernel
 theorem x_161_2_ok : check D.NE_fr.x_161_2 = [] := by decide +kernel
+theorem x_161_3_ok : check D.NE_fr.x_161_3 = [] := by decide +kernel
 theorem x_161_30_ok : check D.NE_fr.x_161_30 = [] := by decide +kernel
 theorem x_162_104_ok : check D.NE_fr.x_162_104 = [] := by decide +kernel
 theorem x_162_105_ok : check D.NE_fr.x_162_105 = [("art_8", 4, 6)] := by decide +kernel
@@ -191,6 +197,7 @@ theorem x_323_11_ok : check D.NE_fr.x_323_11 = [] := by decide +kernel
 theorem x_340_ok : check D.NE_fr.x_340 = [] := by decide +kernel
 theorem x_351_0_ok : check D.NE_fr.x_351_0 = [("art_27", 0, 2)] := by decide +kernel
 theorem x_351_01_ok : check D.NE_fr.x_351_01 = [] := by decide +kernel
+theorem x_351_4_ok : check D.NE_fr.x_351_4 = [] := by decide +kernel
 theorem x_354_2_ok : check D.NE_fr.x_354_2 = [] := by decide +kernel
 theorem x_354_21_ok : check D.NE_fr.x_354_21 = [] := by decide +kernel
 theorem x_354_22_ok : check D.NE_fr.x_354_22 = [] := by decide +kernel
@@ -198,6 +205,8 @@ theorem x_354_23_ok : check D.NE_fr.x_354_23 = [] := by decide +kernel
 theorem x_354_24_ok : check D.NE_fr.x_354_24 = [] := by decide +kernel
 theorem x_400_1_ok : check D.NE_fr.x_400_1 = [("art_7", 0, 2)] := by decide +kernel
 theorem x_400_10_ok : check D.NE_fr.x_400_10 = [("", 17, 19)] := by decide +kernel
+theorem x_400_100_ok : check D.NE_fr.x_400_100 = [] := by decide +kernel
+theorem x_400_100_1_ok : check D.NE_fr.x_400_100_1 = [] := by decide +kernel
 theorem x_410_10_ok : check D.NE_fr.x_410_10 = [] := by decide +kernel
 theorem x_410_101_ok : check D.NE_fr.x_410_101 = [] := by decide +kernel
 theorem x_410_102_ok : check D.NE_fr.x_410_102 = [] := by decide +kernel
@@ -251,6 +260,7 @@ theorem x_414_11_ok : check D.NE_fr.x_414_11 = [] := by decide +kernel
 theorem x_414_110_ok : check D.NE_fr.x_414_110 = [] := by decide +kernel
 theorem x_414_110_01_ok : check D.NE_fr.x_414_110_01 = [] := by decide +kernel
 theorem x_414_110_02_ok : check D.NE_fr.x_414_110_02 = [] := by decide +kernel
+theorem x_414_110_03_ok : check D.NE_fr.x_414_110_03 = [] := by decide +kernel
 theorem x_414_110_06_ok : check D.NE_fr.x_414_110_06 = [] := by decide +kernel
 theorem x_414_110_07_ok : check D.NE_fr.x_414_110_07 = [("art_5", 1, 3)] := by decide +kernel
 theorem x_414_110_1_ok : check D.NE_fr.x_414_110_1 = [("art_52d", 1, 4)] := by decide +kernel
@@ -320,6 +330,7 @@ theorem x_442_41_ok : check D.NE_fr.x_442_41 = [] := by decide +kernel
 theorem x_442_411_ok : check D.NE_fr.x_442_411 = [] := by decide +kernel
 theorem x_451_01_ok : check D.NE_fr.x_451_01 = [] := by decide +kernel
 theorem x_451_02_ok : check D.NE_fr.x_451_02 = [] := by decide +kernel
+theorem x_451_03_ok : check D.NE_fr.x_451_03 = [] := by decide +kernel
 theorem x_451_20_ok : check D.NE_fr.x_451_20 = [] := by decide +kernel
 theorem x_451_21_ok : check D.NE_fr.x_451_21 = [] := by decide +kernel
 theorem x_461_031_ok : check D.NE_fr.x_461_031 = [] := by decide +kernel
@@ -414,7 +425,18 @@ theorem x_631_10_ok : check D.NE_fr.x_631_10 = [] := by decide +kernel
 theorem x_631_2_ok : check D.NE_fr.x_631_2 = [] := by decide +kernel
 theorem x_631_31_ok : check D.NE_fr.x_631_31 = [] := by decide +kernel
 theorem x_633_0_ok : check D.NE_fr.x_633_0 = [] := by decide +kernel
+theorem x_633_402_ok : check D.NE_fr.x_633_402 = [] := by decide +kernel
+theorem x_633_403_ok : check D.NE_fr.x_633_403 = [] := by decide +kernel
+theorem x_633_404_ok : check D.NE_fr.x_633_404 = [] := by decide +kernel
+theorem x_633_405_ok : check D.NE_fr.x_633_405 = [] := by decide +kernel
+theorem x_633_406_ok : check D.NE_fr.x_633_406 = [] := by decide +kernel
+theorem x_633_407_ok : check D.NE_fr.x_633_407 = [] := by decide +kernel
+theorem x_633_408_ok : check D.NE_fr.x_633_408 = [] := by decide +kernel
+theorem x_633_409_ok : check D.NE_fr.x_633_409 = [] := by decide +kernel
 theorem x_633_410_ok : check D.NE_fr.x_633_410 = [] := by decide +kernel
+theorem x_633_411_ok : check D.NE_fr.x_633_411 = [] := by decide +kernel
+theorem x_633_412_ok : check D.NE_fr.x_633_412 = [] := by decide +kernel
+theorem x_633_413_ok : check D.NE_fr.x_633_413 = [] := by decide +kernel
 theorem x_633_414_ok : check D.NE_fr.x_633_414 = [] := by decide +kernel
 theorem x_635_0_ok : check D.NE_fr.x_635_0 = [] := by decide +kernel
 theorem x_635_01_ok : check D.NE_fr.x_635_01 = [] := by decide +kernel
@@ -439,7 +461,9 @@ theorem x_701_0_ok : check D.NE_fr.x_701_0 = [("art_16", 0, 2), ("art_103", 0, 2
 theorem x_701_01_ok : check D.NE_fr.x_701_01 = [] := by decide +kernel
 theorem x_701_012_ok : check D.NE_fr.x_701_012 = [] := by decide +kernel
 theorem x_701_02_ok : check D.NE_fr.x_701_02 = [("", 22, 38)] := by decide +kernel
+theorem x_701_021_ok : check D.NE_fr.x_701_021 = [] := by decide +kernel
 theorem x_701_05_ok : check D.NE_fr.x_701_05 = [] := by decide +kernel
+theorem x_701_06_ok : check D.NE_fr.x_701_06 = [] := by decide +kernel
 theorem x_701_07_ok : check D.NE_fr.x_701_07 = [] := by decide +kernel
 theorem x_701_2_ok : check D.NE_fr.x_701_2 = [] := by decide +kernel
 theorem x_701_20_ok : check D.NE_fr.x_701_20 = [] := by decide +kernel
@@ -718,6 +742,7 @@ theorem x_861_101_ok : check D.NE_fr.x_861_101 = [] := by decide +kernel
 theorem x_861_102_ok : check D.NE_fr.x_861_102 = [] := by decide +kernel
 theorem x_861_103_ok : check D.NE_fr.x_861_103 = [] := by decide +kernel
 theorem x_861_104_ok : check D.NE_fr.x_861_104 = [] := by decide +kernel
+theorem x_861_105_ok : check D.NE_fr.x_861_105 = [] := by decide +kernel
 theorem x_861_106_ok : check D.NE_fr.x_861_106 = [] := by decide +kernel
 theorem x_863_10_ok : check D.NE_fr.x_863_10 = [] := by decide +kernel
 theorem x_863_102_ok : check D.NE_fr.x_863_102 = [] := by decide +kernel

@@ -607,6 +607,8 @@ theorem x_920_11_keys : linkKeysOk D.CR_AR_de.x_920_11 = true := by decide +kern
 theorem x_920_11_ok : linkReport Cantons.IX_AR.ix D.CR_AR_de.x_920_11 = ([(0, "[15]", "925.11")], 2) := by decide +kernel
 theorem x_920_12_keys : linkKeysOk D.CR_AR_de.x_920_12 = true := by decide +kernel
 theorem x_920_12_ok : linkReport Cantons.IX_AR.ix D.CR_AR_de.x_920_12 = ([(0, "[15]", "143.5"), (0, "[16]", "923.1")], 4) := by decide +kernel
+theorem x_920_121_keys : linkKeysOk D.CR_AR_de.x_920_121 = true := by decide +kernel
+theorem x_920_121_ok : linkReport Cantons.IX_AR.ix D.CR_AR_de.x_920_121 = ([], 0) := by decide +kernel
 theorem x_920_13_keys : linkKeysOk D.CR_AR_de.x_920_13 = true := by decide +kernel
 theorem x_920_13_ok : linkReport Cantons.IX_AR.ix D.CR_AR_de.x_920_13 = ([], 4) := by decide +kernel
 theorem x_920_14_keys : linkKeysOk D.CR_AR_de.x_920_14 = true := by decide +kernel

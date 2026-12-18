@@ -607,6 +607,8 @@ theorem x_920_11_keys : fkeysOk D.AR_de.x_920_11 = true := by decide +kernel
 theorem x_920_11_ok : refReport Index.ix D.AR_de.x_920_11 = ([], 4) := by decide +kernel
 theorem x_920_12_keys : fkeysOk D.AR_de.x_920_12 = true := by decide +kernel
 theorem x_920_12_ok : refReport Index.ix D.AR_de.x_920_12 = ([], 3) := by decide +kernel
+theorem x_920_121_keys : fkeysOk D.AR_de.x_920_121 = true := by decide +kernel
+theorem x_920_121_ok : refReport Index.ix D.AR_de.x_920_121 = ([], 0) := by decide +kernel
 theorem x_920_13_keys : fkeysOk D.AR_de.x_920_13 = true := by decide +kernel
 theorem x_920_13_ok : refReport Index.ix D.AR_de.x_920_13 = ([], 5) := by decide +kernel
 theorem x_920_14_keys : fkeysOk D.AR_de.x_920_14 = true := by decide +kernel

@@ -359,6 +359,8 @@ noncomputable def x_152_100 : List FRef := [⟨"§ 53", "de", "eli/cc/1999/404",
   ⟨"[3]", "de", "eli/cc/2010/267", 458485619668339019198787923757915727776714025596922632506756266252051134925227680989239, "", 0, noAct⟩]
 /-- BS 152.110 -/
 noncomputable def x_152_110 : List FRef := []
+/-- BS 152.150 -/
+noncomputable def x_152_150 : List FRef := []
 /-- BS 152.250 -/
 noncomputable def x_152_250 : List FRef := []
 /-- BS 152.330 -/

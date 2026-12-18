@@ -300,6 +300,29 @@ def cantons(index):
         yield code, out
 
 
+def not_in_force():
+    """{(CT, number): evidence} of catalogue-only acts the official site shows not in force
+    (tools/missing_official.py: Vaud's BLV status ABROGE, CADUC or none, Jura's page not marked in force, a
+    LexWork record marked abrogated; a Geneva page that no longer exists counts when LexFind lists no
+    version in force either). The checks apply to acts in force: such an act is outside them."""
+    log = RESULTS / "cantons/textonly/missing_official.csv"
+    if not log.exists():
+        return {}
+    inactive = defaultdict(set)
+    for p in sorted((RESULTS / "cantons/lexfind").glob("[A-Z][A-Z].csv")):
+        active = defaultdict(bool)
+        for r in records(p):
+            active[r["number"]] |= r["is_active"] == "true"
+        inactive[p.stem] = {n for n, a in active.items() if not a}
+    out = {}
+    for r in records(log):
+        st = r["status"]
+        if (st.startswith("status ") and st != "status EN_VIGUEUR") or st in ("not marked in force", "abrogated") \
+                or ("404" in st and r["number"] in inactive[r["canton"]]):
+            out[r["canton"], r["number"]] = st
+    return out
+
+
 def add_catalogues(collections):
     """Fill missing titles. Keep unmatched catalogue keys separate from audit evidence.
 
@@ -309,6 +332,7 @@ def add_catalogues(collections):
     index of acts in force, which is also its status index: there it only
     cross-checks that every listed act has a row marked in force.
     """
+    repealed = not_in_force()
     catalogues = defaultdict(dict)
     for meta in records(COVERAGE / "coverage_catalogues.csv.gz"):
         entries = catalogues[meta["canton"]]
@@ -339,20 +363,24 @@ def add_catalogues(collections):
                 act = by_number[number]
                 assert not act[1] and act[3] == "read"
                 if code in {"GE", "VD"}:
+                    if act[6].startswith("https://www.lexfind.ch/"):  # a PDF-only act read from LexFind's copy
+                        act[6] = meta["page"]  # link the official page, as for the other acts
                     assert act[6] == meta["page"]
                 act[1] = title
                 continue
             checks = {key: OUTSIDE for key in TESTS}
-            for key in ("dates", "numbering", "references", "local"):
-                checks[key] = MISSING
+            gone = repealed.get((code, number))
+            if not gone:
+                for key in ("dates", "numbering", "references", "local"):
+                    checks[key] = MISSING
             items["rows"].append(
                 [
                     number,
                     title,
                     "",
                     "catalogue",
-                    "unknown",
-                    "",
+                    "abrogated" if gone else "unknown",
+                    "officialNotInForce" if gone else "",
                     meta["page"],
                     [checks[t] for t in TESTS],
                     {"origin": meta["source"], "format": meta["format"]},
@@ -375,10 +403,13 @@ def add_textonly(collections):
 
     It fills the dates cell of the listed act and, from the federal-reference check on the same text
     (fedrefs_*), its references cell: the references to a repealed federal act or article or to an
-    absent article, as for the acts of the numbering check. It adds the language read and marks the
-    row's text as `pdfText` when nothing else had read it. Numbering and the references to the
-    canton's own acts stay as they were: they did not run on this text. Acts the collection does not
-    list are counted, not added.
+    absent article, as for the acts of the numbering check; from the check of references to the
+    canton's own acts on the same text (canrefs_*), its local cell. It adds the language read and marks
+    the row's text as `pdfText` when nothing else had read it. Numbering stays as it was: an act the
+    numbering check read is in its corpus; one that prints neither article headings nor numbered items
+    (results/cantons/consistency/not_numbered.csv) has nothing to check there. Acts the collection does
+    not list are counted, not added. An act whose whole text is under 200 characters (its title and a
+    line: an annex that is a drawing, a tariff kept at an office) has nothing to check in any of these.
     """
     base = RESULTS / "cantons/textonly"
     if not (base / "acts.csv").exists():
@@ -392,15 +423,38 @@ def add_textonly(collections):
         for r in records(base / "fedrefs_findings.csv"):
             if r["class"] in ALERTS:
                 refs[r["canton"], r["number"], r["lang"]] += 1
+    can_run = set()
+    local = Counter()
+    if (base / "canrefs_summary.json").exists():
+        can_run = set(load(base / "canrefs_summary.json")["cantons"])
+        for r in records(base / "canrefs_findings.csv"):
+            if r["class"] in ("target_repealed", "target_not_in_force"):
+                local[r["canton"], r["number"], r["lang"]] += 1
+    nothing = set()
+    if (RESULTS / "cantons/consistency/not_numbered.csv").exists():
+        nothing = {(r["canton"], r["number"], r["lang"]) for r in records(RESULTS / "cantons/consistency/not_numbered.csv")
+                   if r["reason"] == "no_articles"}
     first = {}
     for r in records(base / "dates_findings.csv"):
         first.setdefault((r["canton"], r["number"]), (r["written"], r["where"]))
     rows_by = {code: {row[0]: row for row in group["rows"]} for code, group in collections.items()}
     unmatched = Counter()
     for a in records(base / "acts.csv"):
+        code, number, lang = a["canton"], a["number"], a["lang"]
+        if a["status"] == "empty" and int(a["chars"]) > 0 and number in rows_by.get(code, {}):
+            # the act's text is its title and a line or two (an annex that is a drawing or a form, a tariff
+            # "available from the tax office", a coat of arms): no date, reference or numbering to check.
+            # A PDF with no text at all (a scan) stays missing.
+            row = rows_by[code][number]
+            for t in ("dates", "references", "local", "numbering"):
+                if row[7][TESTS.index(t)] == MISSING:
+                    row[7][TESTS.index(t)] = NO_INPUT
+            if len(row) < 9:
+                row.append({})
+            row[8]["emptyText"] = int(a["chars"])
+            continue
         if a["status"] != "read":
             continue
-        code, number, lang = a["canton"], a["number"], a["lang"]
         row = rows_by.get(code, {}).get(number)
         if row is None:
             unmatched[code] += 1
@@ -411,9 +465,15 @@ def add_textonly(collections):
         if fed_run:
             k = TESTS.index("references")
             checks[k] = refs[code, number, lang] + max(checks[k], 0)
+        if f"{code}/{lang}" in can_run:
+            k = TESTS.index("local")
+            checks[k] = local[code, number, lang] + max(checks[k], 0)
+        k = TESTS.index("numbering")
+        if (code, number, lang) in nothing and checks[k] == MISSING:
+            checks[k] = NO_INPUT
         row[2] = " ".join(sorted(set(row[2].split()) | {lang}))
         if row[3] != "read":
-            row[3] = "pdfText" if a["source"] in ("pdf-copy", "zh-pdf", "ju-pdf", "lexwork-pdf") else "read"  # official HTML/JSON is not PDF text
+            row[3] = "pdfText" if a["source"] in ("pdf-copy", "zh-pdf", "ju-pdf", "lexwork-pdf", "lexfind-pdf") else "read"  # official HTML/JSON is not PDF text
         if len(row) < 9:
             row.append({})
         extra = row[8]

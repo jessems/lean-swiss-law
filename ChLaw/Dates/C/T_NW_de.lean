@@ -7,28 +7,6 @@ set_option maxRecDepth 100000
 namespace ChLaw.Dates.C.T_NW_de
 open ChLaw.Dates
 
-theorem x_313_1_ok : invalid D.T_NW_de.x_313_1 = [] := by decide +kernel
-theorem x_313_11_ok : invalid D.T_NW_de.x_313_11 = [] := by decide +kernel
-theorem x_313_113_ok : invalid D.T_NW_de.x_313_113 = [] := by decide +kernel
-theorem x_313_12_ok : invalid D.T_NW_de.x_313_12 = [] := by decide +kernel
-theorem x_313_13_ok : invalid D.T_NW_de.x_313_13 = [] := by decide +kernel
-theorem x_313_22_ok : invalid D.T_NW_de.x_313_22 = [] := by decide +kernel
-theorem x_313_23_ok : invalid D.T_NW_de.x_313_23 = [] := by decide +kernel
-theorem x_313_24_ok : invalid D.T_NW_de.x_313_24 = [] := by decide +kernel
-theorem x_313_53_ok : invalid D.T_NW_de.x_313_53 = [] := by decide +kernel
-theorem x_313_71_ok : invalid D.T_NW_de.x_313_71 = [] := by decide +kernel
 theorem x_611_19_ok : invalid D.T_NW_de.x_611_19 = [] := by decide +kernel
-theorem x_642_1_ok : invalid D.T_NW_de.x_642_1 = [] := by decide +kernel
-theorem x_642_12_ok : invalid D.T_NW_de.x_642_12 = [] := by decide +kernel
-theorem x_642_121_ok : invalid D.T_NW_de.x_642_121 = [] := by decide +kernel
-theorem x_642_31_ok : invalid D.T_NW_de.x_642_31 = [] := by decide +kernel
-theorem x_642_32_ok : invalid D.T_NW_de.x_642_32 = [] := by decide +kernel
-theorem x_642_33_ok : invalid D.T_NW_de.x_642_33 = [] := by decide +kernel
-theorem x_642_34_ok : invalid D.T_NW_de.x_642_34 = [] := by decide +kernel
-theorem x_642_35_ok : invalid D.T_NW_de.x_642_35 = [] := by decide +kernel
-theorem x_642_41_ok : invalid D.T_NW_de.x_642_41 = [] := by decide +kernel
-theorem x_642_42_ok : invalid D.T_NW_de.x_642_42 = [] := by decide +kernel
-theorem x_642_43_ok : invalid D.T_NW_de.x_642_43 = [] := by decide +kernel
-theorem x_742_114_ok : invalid D.T_NW_de.x_742_114 = [] := by decide +kernel
 
 end ChLaw.Dates.C.T_NW_de
