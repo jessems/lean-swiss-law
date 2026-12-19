@@ -323,7 +323,8 @@ export function squarify(items, x, y, w, h) {
 }
 
 const tint = (share) => `color-mix(in srgb, var(--teal) ${Math.round(12 + 78 * share)}%, var(--surface))`;
-const pct = (v, lang) => fmtNum(Math.round(v * 100), lang) + "%";
+// 100 % only when every act was checked; otherwise one decimal, capped at 99.9 % (as coverage.js).
+const pct = (v, lang) => fmtNum(v >= 1 ? 100 : Math.min(99.9, Math.round(v * 1000) / 10), lang) + "%";
 
 function summary(node, lang, t) {
   const st = node.stats;

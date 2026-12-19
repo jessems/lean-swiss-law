@@ -50,7 +50,7 @@ const percent = (n, d, lang) =>
 const chart = (parts, total) =>
   `<span class="cv-bar" aria-hidden="true">${parts.map(([cls, n]) => (n ? `<span class="${cls}" style="flex:${n}"></span>` : "")).join("")}${total ? "" : '<span class="cv-off"></span>'}</span>`;
 
-function inventoryPanel({ code, heading, subtitle, rows, num, s }) {
+function inventoryPanel({ code, heading, subtitle, rows, num, s, note = "" }) {
   const v = inventory(rows);
   const parts = ["complete", "partial", "none"];
   const subset = (filter, text) =>
@@ -58,7 +58,7 @@ function inventoryPanel({ code, heading, subtitle, rows, num, s }) {
   const footer =
     code === "CH"
       ? `${num(v.read)} ${s("markup")} · ${num(v.parsed)} ${s("parse")}`
-      : `${num(v.parsed)} ${s("parseCt")} · ${num(v.comparisonOnly)} ${s("compOnly")}`;
+      : `${num(v.parsed)} ${s("parseCt")}${v.comparisonOnly ? ` · ${num(v.comparisonOnly)} ${s("compOnly")}` : ""}${note ? `<br>${note}` : ""}`;
   return `<article class="cv-inventory">
     <h2>${heading}</h2><p>${subtitle}</p>
     <div class="cv-total">${subset("all", `<strong>${num(v.total)}</strong> ${s("listedShort")} ↘`)}</div>
@@ -110,7 +110,7 @@ function overview(data, model, s, num, t, lang) {
     })
     .join("");
   return `<header class="cv-header">
-    <div><div class="cv-label">${s("snapshot")} · ${data.federal} / ${data.cantonal}</div>
+    <div><div class="cv-label">${s("snapshot")} · ${s("snapshotBoth").replace("{f}", data.federal).replace("{c}", data.cantonal)}</div>
     <h1>${s("title").split("|")[0]} <em>${s("title").split("|")[1]}</em></h1>
   <div class="cv-shortcuts">
     <button data-list="all" data-show="all"><b>${num(count.total)}</b> ${s("total")} ↓</button>
@@ -123,7 +123,19 @@ function overview(data, model, s, num, t, lang) {
   </header>
   <section class="cv-top">
     ${inventoryPanel({ code: "CH", heading: s("federal"), subtitle: s("nationalScope"), rows: scope.CH, num, s })}
-    ${inventoryPanel({ code: "indexed", heading: s("lists"), subtitle: indexed + " / " + codes.length + " " + s("cantons") + " · " + s("live"), rows: scope.indexed, num, s })}
+    ${inventoryPanel({
+      code: "indexed",
+      heading: s("lists"),
+      subtitle: s("indexScope").replace("{n}", indexed),
+      rows: scope.indexed,
+      num,
+      s,
+      note: s("reconcile")
+        .replace("{without}", `<button type="button" data-list="other" data-show="all">${num(scope.other.length)}</button>`)
+        .replace("{codes}", incomplete.join(", "))
+        .replace("{extra}", `<button type="button" data-list="extra" data-show="all">${num(scope.extra.length)}</button>`)
+        .replace("{all}", num(scope.cantons.length)),
+    })}
     <article class="cv-errors">
       <div class="cv-error-head"><strong>${num(errors.length)}</strong><h2>${s("verified")}</h2></div>
       <p>${s("dateNote")}</p>
