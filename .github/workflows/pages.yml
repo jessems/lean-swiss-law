@@ -42,6 +42,10 @@ jobs:
           sed -i -E "s#(src=\"\./assets/[A-Za-z0-9_]+\.js)\"#\1?v=$V\"#; s#(href=\"\./assets/[A-Za-z0-9_]+\.css)\"#\1?v=$V\"#" site/index.html site/404.html
           sed -i -E "s#(from \"\./[A-Za-z0-9_]+\.js)\"#\1?v=$V\"#g; s#(import\(\"\./[A-Za-z0-9_]+\.js)\"\)#\1?v=$V\")#g" site/assets/*.js
           sed -i -E "s#^const ASSET_VERSION = \"dev\";#const ASSET_VERSION = \"$V\";#" site/assets/*.js
+          # The front page's masthead date: the commit date of the deployed commit (YYYY-MM-DD).
+          D="$(git log -1 --format=%cs)"
+          sed -i -E "s#^const EDITION = \"dev\";#const EDITION = \"$D\";#" site/assets/front.js
+          grep -c "^const EDITION = \"$D\";" site/assets/front.js
           grep -c "?v=$V" site/index.html site/assets/*.js
       - name: Setup Pages
         uses: actions/configure-pages@v5

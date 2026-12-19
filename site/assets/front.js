@@ -5,7 +5,7 @@ const copy = {
   en: {
     topic:"Forest Ordinance", title:"One article.", accent:"A tenfold gap.",
     lead:"What’s the smallest loan a Swiss forestry project can get? Article 63 says **CHF 10,000** in German and Italian. In French, it says **CHF 1,000**.",
-    read:"Check the evidence", share:"Share story", date:"10 Dec 2026",
+    read:"Check the evidence", share:"Share story",
     caption:"Official texts", hint:"Each excerpt opens its Fedlex PDF.", caveat:"The texts differ. Which amount do cantons actually use?",
     more:"More leads", all:"All 41 provisions", next:"What to ask", press:"Reporter’s notes",
     cards:[
@@ -20,7 +20,7 @@ const copy = {
   de: {
     topic:"Waldverordnung", title:"Ein Artikel.", accent:"Faktor zehn.",
     lead:"Wie hoch ist das kleinste Darlehen für ein Waldprojekt? Laut Artikel 63 sind es auf Deutsch und Italienisch **10 000 Franken**. Auf Französisch sind es **1000 Franken**.",
-    read:"Belege prüfen", share:"Teilen", date:"10. Dez. 2026",
+    read:"Belege prüfen", share:"Teilen",
     caption:"Amtliche Texte", hint:"Jeder Auszug öffnet das PDF auf Fedlex.", caveat:"Welchen Betrag wenden die Kantone tatsächlich an?",
     more:"Weitere Fälle", all:"Alle 41 Bestimmungen", next:"Frage für die Recherche", press:"Für die Medien",
     cards:[
@@ -35,7 +35,7 @@ const copy = {
   fr: {
     topic:"Ordonnance sur les forêts", title:"Un article.", accent:"Du simple au décuple.",
     lead:"Quel est le montant minimal d’un prêt forestier en Suisse ? L’article 63 indique **10 000 francs** en allemand et en italien. En français, il indique **1 000 francs**.",
-    read:"Voir les sources", share:"Partager", date:"10 déc. 2026",
+    read:"Voir les sources", share:"Partager",
     caption:"Textes officiels", hint:"Chaque extrait ouvre le PDF sur Fedlex.", caveat:"Quel montant les cantons appliquent-ils en pratique ?",
     more:"Autres pistes", all:"Les 41 dispositions", next:"Question à poser", press:"Pour la presse",
     cards:[
@@ -50,7 +50,7 @@ const copy = {
   it: {
     topic:"Ordinanza sulle foreste", title:"Un articolo.", accent:"Dieci volte tanto.",
     lead:"Qual è il mutuo minimo per un progetto forestale svizzero? L’articolo 63 indica **10 000 franchi** in tedesco e italiano. In francese ne indica **1000**.",
-    read:"Verifica le fonti", share:"Condividi", date:"10 dic. 2026",
+    read:"Verifica le fonti", share:"Condividi",
     caption:"Testi ufficiali", hint:"Ogni estratto apre il PDF su Fedlex.", caveat:"Quale importo applicano i Cantoni nella pratica?",
     more:"Altri spunti", all:"Tutte le 41 disposizioni", next:"Domanda da porre", press:"Per la stampa",
     cards:[
@@ -64,21 +64,33 @@ const copy = {
   },
 };
 
+// The masthead date is the date of the deployed commit, stamped by pages.yml (as ASSET_VERSION
+// is); a local checkout shows today's date.
+const EDITION = "dev";
+const locales = {en:"en-GB", de:"de-CH", fr:"fr-CH", it:"it-CH"};
+// The story's federal texts come from the 2026-12-10 Fedlex snapshot; the citation names that date.
+const SNAPSHOT = "2026-12-10";
+function edition(lang, iso = EDITION) {
+  const d = iso === "dev" ? new Date() : new Date(iso + "T12:00:00Z");
+  return {iso: d.toISOString().slice(0,10),
+    text: new Intl.DateTimeFormat(locales[lang], {day:"numeric", month:"short", year:"numeric", timeZone:"UTC"}).format(d)};
+}
+
 const related = [["152.31","15", "CH-f5d86969bbdccb"], ["412.101.221.90","12","CH-204e9dadebbd74"], ["951.311","122b","CH-4a3b81ec0f4e3b"]];
 const arrow = '<span aria-hidden="true">↗</span>';
 const icon = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5L15.4 6.5M8.6 13.5l6.8 4"/></svg>';
 
 export function renderFront(root,ctx) {
  const {lang,t}=ctx;
- const s=copy[lang], evidence="#/findings?view=reviewed&id="+storyId;
+ const s=copy[lang], ed=edition(lang), evidence="#/findings?view=reviewed&id="+storyId;
  const card="./assets/forest-card"+(lang==="en"?"":"-"+lang)+".png";
  const collection=lang==="it"||lang==="fr"?"RS":"SR";
  document.title=s.title+" "+s.accent+" · Lean Swiss Law";
  const reference=s.topic+" · "+collection+" 921.01 · Art. 63 (3)";
  const link=new URL("./?lang="+lang,location.href).href;
- const citation=[reference,"Lean Swiss Law · "+s.date,...sources.map(([l,b,v,a,p])=>l.toUpperCase()+" — "+b+v+a+"\n"+pdf(l,p)),s.caveat,link+evidence].join("\n\n");
+ const citation=[reference,"Lean Swiss Law · "+edition(lang,SNAPSHOT).text,...sources.map(([l,b,v,a,p])=>l.toUpperCase()+" — "+b+v+a+"\n"+pdf(l,p)),s.caveat,link+evidence].join("\n\n");
  root.innerHTML=`<div class="container desk">
-   <div class="edition"><span>${s.section}</span><time datetime="2026-12-10">${s.date}</time></div>
+   <div class="edition"><span>${s.section}</span><time datetime="${ed.iso}">${ed.text}</time></div>
    <article class="scoop">
      <div class="scoop-copy">
        <div class="rubric">${s.topic} &nbsp; / &nbsp; Art. 63 (3)</div>
