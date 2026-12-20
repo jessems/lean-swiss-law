@@ -32,6 +32,7 @@ const L = {
   search: ["Search canton, act or text", "Kanton, Erlass oder Text suchen", "Rechercher canton, acte ou texte", "Cerca Cantone, atto o testo"],
   all: ["All verdicts", "Alle Bewertungen", "Tous les verdicts", "Tutte le valutazioni"],
   shown: ["federal acts shown", "Bundeserlasse angezeigt", "actes fédéraux affichés", "atti federali mostrati"],
+  shown1: ["federal act shown", "Bundeserlass angezeigt", "acte fédéral affiché", "atto federale mostrato"],
   method: ["How this list was made", "Wie die Liste entstand", "Méthode", "Metodo"],
   methodText: [
     "Source: the federal reference check over all cantonal acts (class “act repealed”, citing act in force, federal act repealed at least {y} years before the snapshot), grouped by federal act and kept when acts of three or more cantons cite it. Every citing act was looked up on LexFind on {d}: in force, current version date, and whether the cited words are still in the current official PDF. Each reference was then read and sorted by hand. Rows marked “our misreading” led to three fixes in the reference reader.",
@@ -90,7 +91,7 @@ export function renderStale(root, { lang }, params, data) {
     const shown = data.federal
       .map((g) => ({ ...g, acts: g.acts.filter((a) => (!v || a.verdict === v) && (!f || foldText([g.sr, g.title, a.canton, a.number, title(a.title), cantonName(a.canton, lang), ...a.refs.map((r) => r.excerpt)].join(" ")).includes(f))) }))
       .filter((g) => g.acts.length);
-    root.querySelector("#stale-count").textContent = `${num(shown.length)} ${s("shown")}`;
+    root.querySelector("#stale-count").textContent = `${num(shown.length)} ${s(shown.length === 1 ? "shown1" : "shown")}`;
     root.querySelector("#stale-groups").innerHTML = shown
       .map((g) => `<article class="panel review-item">
         <div class="eyebrow">SR ${h(g.sr)} · ${s("repealed")} ${h(g.repealed)}${g.cantons.length ? ` · ${num(g.cantons.length)} ${s("cantons")}: ${g.cantons.map(h).join(", ")}` : ""}</div>
