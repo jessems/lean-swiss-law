@@ -383,11 +383,12 @@ const HUB_TEXT = {
   method_method: ["Facts & method", "Fakten & Methode", "Faits & méthode", "Fatti & metodo"],
   method_proof: ["How it’s proved", "Wie es bewiesen wird", "Comment c’est prouvé", "Come è dimostrato"],
   method_downloads: ["Downloads", "Downloads", "Téléchargements", "Download"],
+  method_roadmap: ["Roadmap", "Roadmap", "Feuille de route", "Tabella di marcia"],
 };
 const hubText = (key) => HUB_TEXT[key][Math.max(0, ["en", "de", "fr", "it"].indexOf(uiLang))];
 const HUBS = {
   findings: ["reviewed", "stale", "candidates", "numbering", "classes", "offices"],
-  method: ["method", "proof", "downloads"],
+  method: ["method", "proof", "downloads", "roadmap"],
 };
 // Findings explorer links carry these filters without a view.
 const CANDIDATE_KEYS = ["class", "pair", "odd", "sr1", "ctx", "auth", "q", "sort", "dir", "scope"];
@@ -639,6 +640,11 @@ async function routeNow() {
       body.classList.add("hub-proof");
       await renderHomeView(body, ctx);
     } else if (view === "downloads") renderDownloadsView(body, ctx);
+    else if (view === "roadmap") {
+      const mod = await import("./roadmap.js");
+      if (seq !== renderSeq) return;
+      mod.renderRoadmap(body, ctx);
+    }
     else renderMethodView(body, ctx);
   } else {
     await renderHomeView(main, ctx);
