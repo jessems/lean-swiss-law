@@ -900,7 +900,7 @@ theorem x_576_150_ok : refReport Index.ix D.BS_de.x_576_150 = ([], 0) := by deci
 theorem x_576_170_keys : fkeysOk D.BS_de.x_576_170 = true := by decide +kernel
 theorem x_576_170_ok : refReport Index.ix D.BS_de.x_576_170 = ([], 0) := by decide +kernel
 theorem x_576_180_keys : fkeysOk D.BS_de.x_576_180 = true := by decide +kernel
-theorem x_576_180_ok : refReport Index.ix D.BS_de.x_576_180 = ([(1, "§ 2", "eli/cc/1968/1025_1065_981", "")], 4) := by decide +kernel
+theorem x_576_180_ok : refReport Index.ix D.BS_de.x_576_180 = ([], 5) := by decide +kernel
 theorem x_576_800_keys : fkeysOk D.BS_de.x_576_800 = true := by decide +kernel
 theorem x_576_800_ok : refReport Index.ix D.BS_de.x_576_800 = ([(1, "Art. 2", "eli/cc/2003/620", "")], 1) := by decide +kernel
 theorem x_576_900_keys : fkeysOk D.BS_de.x_576_900 = true := by decide +kernel

@@ -346,6 +346,22 @@ python3 -I tools/check_textchecks.py
 python3 -I tools/build_site_coverage.py           # fills the dates cell of those acts on the dashboard
 ```
 
+### Stale references: cantonal acts in force citing long-repealed federal law
+
+`tools/stale_refs.py` takes the federal reference check's findings (`results/cantons/fedrefs/findings.csv`,
+acts of the numbering check) of class `act_repealed` in acts in force, to federal acts repealed at least
+ten years before the snapshot, and keeps a federal act when acts of three or more cantons cite it. Every
+citing act is looked up on LexFind (in force today, current version since, cited words still in the current
+official PDF; cached under `.cache/lexfind/stale/<date>/`). Each reference was then read in context and
+given a verdict by hand in `results/cantons/stale/verdicts.csv` (confirmed, shared_agreement, not_an_error,
+our_misreading); a candidate without a verdict stops the build.
+
+```sh
+python3 -I tools/stale_refs.py clusters   # results/cantons/stale/candidates.csv
+python3 -I tools/stale_refs.py verify     # results/cantons/stale/verify.csv (LexFind, 1 request/s)
+python3 -I tools/stale_refs.py build      # site/data/stale.json, site/data/downloads/stale_references.csv
+```
+
 Schwyz is read from the LexFind copy in benjamin-arfa/swiss-law only: www.sz.ch's robots.txt asks AI
 crawlers not to fetch it, and no request is made to it. Findings from a copy are facts about that copy
 until confirmed in the official text. `tools/cantonal_dates.py all` runs the text-only layer as well.

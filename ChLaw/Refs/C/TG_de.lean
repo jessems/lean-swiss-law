@@ -468,7 +468,7 @@ theorem x_442_2_ok : refReport Index.ix D.TG_de.x_442_2 = ([], 0) := by decide +
 theorem x_450_1_keys : fkeysOk D.TG_de.x_450_1 = true := by decide +kernel
 theorem x_450_1_ok : refReport Index.ix D.TG_de.x_450_1 = ([], 0) := by decide +kernel
 theorem x_450_11_keys : fkeysOk D.TG_de.x_450_11 = true := by decide +kernel
-theorem x_450_11_ok : refReport Index.ix D.TG_de.x_450_11 = ([(5, "§ 16a", "eli/cc/2013/765", "art_61_62"), (1, "§ 21", "eli/cc/1986/1974_1974_1974", "")], 10) := by decide +kernel
+theorem x_450_11_ok : refReport Index.ix D.TG_de.x_450_11 = ([(5, "§ 16a", "eli/cc/2013/765", "art_61_62")], 10) := by decide +kernel
 theorem x_450_65_keys : fkeysOk D.TG_de.x_450_65 = true := by decide +kernel
 theorem x_450_65_ok : refReport Index.ix D.TG_de.x_450_65 = ([], 1) := by decide +kernel
 theorem x_511_54_keys : fkeysOk D.TG_de.x_511_54 = true := by decide +kernel

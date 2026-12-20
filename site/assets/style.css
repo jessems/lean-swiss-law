@@ -2807,3 +2807,8 @@ details.panel-details[open] > summary { margin-bottom: 0.85rem; }
 .review-item details { border-top:1px solid var(--border); margin-top:1rem; padding-top:.8rem; }
 .review-item summary { cursor:pointer; font-weight:600; color:var(--accent); margin-bottom:.5rem; }
 @media(max-width:760px) { .review-cols { grid-template-columns:1fr; } }
+/* Findings · stale references (stale.js) */
+.stale .stl-acts { list-style:none; padding:0; margin:0; }
+.stale .stl-act { border-top:1px solid var(--border); padding:.8rem 0; }
+.stale .stl-act blockquote { margin:.5rem 0 0; padding:.6rem .8rem; background:var(--surface-alt); border-left:3px solid var(--accent); font-size:.95rem; }
+.stale details > summary { cursor:pointer; font-weight:600; color:var(--accent); margin-top:.6rem; }

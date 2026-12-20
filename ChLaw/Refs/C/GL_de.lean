@@ -620,7 +620,7 @@ theorem x_VI_20_F_2f_2_ok : refReport Index.ix D.GL_de.x_VI_20_F_2f_2 = ([], 4) 
 theorem x_VII_20_A_2f_1_2f_2_keys : fkeysOk D.GL_de.x_VII_20_A_2f_1_2f_2 = true := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_2_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_1_2f_2 = ([], 0) := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_3_keys : fkeysOk D.GL_de.x_VII_20_A_2f_1_2f_3 = true := by decide +kernel
-theorem x_VII_20_A_2f_1_2f_3_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_1_2f_3 = ([(2, "", "eli/cc/1983/1600_1600_1600", ""), (2, "", "eli/cc/2002/360", "")], 34) := by decide +kernel
+theorem x_VII_20_A_2f_1_2f_3_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_1_2f_3 = ([(2, "", "eli/cc/1983/1600_1600_1600", ""), (2, "", "eli/cc/2002/360", "")], 33) := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_6_keys : fkeysOk D.GL_de.x_VII_20_A_2f_1_2f_6 = true := by decide +kernel
 theorem x_VII_20_A_2f_1_2f_6_ok : refReport Index.ix D.GL_de.x_VII_20_A_2f_1_2f_6 = ([], 15) := by decide +kernel
 theorem x_VII_20_A_2f_2_2f_1_keys : fkeysOk D.GL_de.x_VII_20_A_2f_2_2f_1 = true := by decide +kernel
@@ -952,7 +952,7 @@ theorem x_VIII_20_D_2f_6_2f_3_ok : refReport Index.ix D.GL_de.x_VIII_20_D_2f_6_2
 theorem x_VIII_20_D_2f_6_2f_4_keys : fkeysOk D.GL_de.x_VIII_20_D_2f_6_2f_4 = true := by decide +kernel
 theorem x_VIII_20_D_2f_6_2f_4_ok : refReport Index.ix D.GL_de.x_VIII_20_D_2f_6_2f_4 = ([], 7) := by decide +kernel
 theorem x_VIII_20_D_2f_6_2f_5_keys : fkeysOk D.GL_de.x_VIII_20_D_2f_6_2f_5 = true := by decide +kernel
-theorem x_VIII_20_D_2f_6_2f_5_ok : refReport Index.ix D.GL_de.x_VIII_20_D_2f_6_2f_5 = ([(1, "Art. 2", "eli/cc/1951/1163_1167_1197", "")], 0) := by decide +kernel
+theorem x_VIII_20_D_2f_6_2f_5_ok : refReport Index.ix D.GL_de.x_VIII_20_D_2f_6_2f_5 = ([], 1) := by decide +kernel
 theorem x_VIII_20_D_2f_7_2f_1_keys : fkeysOk D.GL_de.x_VIII_20_D_2f_7_2f_1 = true := by decide +kernel
 theorem x_VIII_20_D_2f_7_2f_1_ok : refReport Index.ix D.GL_de.x_VIII_20_D_2f_7_2f_1 = ([], 0) := by decide +kernel
 theorem x_VIII_20_E_2f_21_2f_10_keys : fkeysOk D.GL_de.x_VIII_20_E_2f_21_2f_10 = true := by decide +kernel

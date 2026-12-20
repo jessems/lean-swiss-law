@@ -1186,7 +1186,7 @@ theorem x_841_104_ok : refReport Index.ix D.VS_de.x_841_104 = ([], 0) := by deci
 theorem x_841_120_keys : fkeysOk D.VS_de.x_841_120 = true := by decide +kernel
 theorem x_841_120_ok : refReport Index.ix D.VS_de.x_841_120 = ([], 0) := by decide +kernel
 theorem x_850_1_keys : fkeysOk D.VS_de.x_850_1 = true := by decide +kernel
-theorem x_850_1_ok : refReport Index.ix D.VS_de.x_850_1 = ([(1, "Art. 56", "eli/cc/1951/1163_1167_1197", ""), (2, "Art. 60", "eli/cc/2022/491", "")], 21) := by decide +kernel
+theorem x_850_1_ok : refReport Index.ix D.VS_de.x_850_1 = ([(2, "Art. 60", "eli/cc/2022/491", "")], 22) := by decide +kernel
 theorem x_850_100_keys : fkeysOk D.VS_de.x_850_100 = true := by decide +kernel
 theorem x_850_100_ok : refReport Index.ix D.VS_de.x_850_100 = ([(2, "Art. 70", "eli/cc/2022/491", "")], 0) := by decide +kernel
 theorem x_850_101_keys : fkeysOk D.VS_de.x_850_101 = true := by decide +kernel

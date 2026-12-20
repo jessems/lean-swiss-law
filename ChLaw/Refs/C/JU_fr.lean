@@ -1240,7 +1240,7 @@ theorem x_822_41_ok : refReport Index.ix D.JU_fr.x_822_41 = ([], 0) := by decide
 theorem x_822_411_keys : fkeysOk D.JU_fr.x_822_411 = true := by decide +kernel
 theorem x_822_411_ok : refReport Index.ix D.JU_fr.x_822_411 = ([], 0) := by decide +kernel
 theorem x_823_112_keys : fkeysOk D.JU_fr.x_823_112 = true := by decide +kernel
-theorem x_823_112_ok : refReport Index.ix D.JU_fr.x_823_112 = ([(1, "", "eli/cc/1977/208_208_208", ""), (1, "Art. 1", "eli/cc/1951/1163_1167_1197", ""), (1, "Art. 6", "eli/cc/1977/208_208_208", ""), (1, "[2]", "eli/cc/1977/208_208_208", "")], 0) := by decide +kernel
+theorem x_823_112_ok : refReport Index.ix D.JU_fr.x_823_112 = ([(1, "", "eli/cc/1977/208_208_208", ""), (1, "Art. 6", "eli/cc/1977/208_208_208", ""), (1, "[2]", "eli/cc/1977/208_208_208", "")], 1) := by decide +kernel
 theorem x_823_12_keys : fkeysOk D.JU_fr.x_823_12 = true := by decide +kernel
 theorem x_823_12_ok : refReport Index.ix D.JU_fr.x_823_12 = ([], 0) := by decide +kernel
 theorem x_823_130_keys : fkeysOk D.JU_fr.x_823_130 = true := by decide +kernel
@@ -1320,11 +1320,11 @@ theorem x_836_1_ok : refReport Index.ix D.JU_fr.x_836_1 = ([], 10) := by decide 
 theorem x_836_11_keys : fkeysOk D.JU_fr.x_836_11 = true := by decide +kernel
 theorem x_836_11_ok : refReport Index.ix D.JU_fr.x_836_11 = ([], 0) := by decide +kernel
 theorem x_837_0_keys : fkeysOk D.JU_fr.x_837_0 = true := by decide +kernel
-theorem x_837_0_ok : refReport Index.ix D.JU_fr.x_837_0 = ([(1, "Art. 7", "eli/cc/1951/1163_1167_1197", ""), (1, "Art. 9", "eli/cc/1951/1163_1167_1197", ""), (1, "Art. 13", "eli/cc/1951/1163_1167_1197", "")], 6) := by decide +kernel
+theorem x_837_0_ok : refReport Index.ix D.JU_fr.x_837_0 = ([], 12) := by decide +kernel
 theorem x_837_021_keys : fkeysOk D.JU_fr.x_837_021 = true := by decide +kernel
-theorem x_837_021_ok : refReport Index.ix D.JU_fr.x_837_021 = ([(1, "Art. 3", "eli/cc/1951/1163_1167_1197", ""), (1, "Art. 4", "eli/cc/1951/1163_1167_1197", "")], 1) := by decide +kernel
+theorem x_837_021_ok : refReport Index.ix D.JU_fr.x_837_021 = ([], 3) := by decide +kernel
 theorem x_837_022_keys : fkeysOk D.JU_fr.x_837_022 = true := by decide +kernel
-theorem x_837_022_ok : refReport Index.ix D.JU_fr.x_837_022 = ([(1, "", "eli/cc/1996/698_698_698", ""), (1, "Art. 1", "eli/cc/1951/1163_1167_1197", ""), (1, "[4]", "eli/cc/1996/698_698_698", "")], 3) := by decide +kernel
+theorem x_837_022_ok : refReport Index.ix D.JU_fr.x_837_022 = ([(1, "", "eli/cc/1996/698_698_698", ""), (1, "[4]", "eli/cc/1996/698_698_698", "")], 4) := by decide +kernel
 theorem x_837_03_keys : fkeysOk D.JU_fr.x_837_03 = true := by decide +kernel
 theorem x_837_03_ok : refReport Index.ix D.JU_fr.x_837_03 = ([(5, "Art. 2", "eli/cc/63/837_843_843", "art_63/para_4")], 2) := by decide +kernel
 theorem x_837_04_keys : fkeysOk D.JU_fr.x_837_04 = true := by decide +kernel

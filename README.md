@@ -308,21 +308,21 @@ Three more checks read the text of the same 19,898 act versions as the numbering
 | ZG | 649 | 4,241 | 0 | 0 |
 | ZH | 913 | 12,628 | 0 | 0 |
 
-**Check 2: references to federal acts.** Citations such as "Art. 682 Abs. 3 ZGB", "art. 41 al. 1 let. a LAVS", "Bundesgesetz vom 20. Dezember 1946 über die AHV" or "SR 832.10" are found with the federal Tier B grammar and resolved against the whole Fedlex index, repealed acts included (titles, short titles and repeal dates from Fedlex). A name, abbreviation or SR number shared by several federal acts is decided by a date written after it, else by the act in force; one that is also the abbreviation, name or collection number of an act of the citing canton is left unresolved. For each act version the kernel proves the exact list of references whose target act is not in force or outside the corpus, or whose cited provision is absent or a repealed stub in the current federal text (`ChLaw/Refs/Basic.lean`: `refStatus`, `refReport`; `refStatus_eq_spec` for all inputs; the federal index and trees are those of the federal layer). 86,130 references were found, 67,769 resolved (64,294 to a provision or act in force) and 18,361 left unresolved. Age of breakage (snapshot 2026-12-10): 2,043 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 4,361 days (10th–90th percentile 953–10,205 days); under 1 year 110, 1–5 years 365, 5–10 years 402, 10 years or more 1,166. On the text-only layer (kept apart, not judged by the council): 394 references, 256 to a provision or act in force, 124 unresolved, **0** to a repealed federal act or article or an absent article in an act in force (468 theorems, `ChLaw/Refs/C/T_*.lean`).
+**Check 2: references to federal acts.** Citations such as "Art. 682 Abs. 3 ZGB", "art. 41 al. 1 let. a LAVS", "Bundesgesetz vom 20. Dezember 1946 über die AHV" or "SR 832.10" are found with the federal Tier B grammar and resolved against the whole Fedlex index, repealed acts included (titles, short titles and repeal dates from Fedlex). A name, abbreviation or SR number shared by several federal acts is decided by a date written after it, else by the act in force; one that is also the abbreviation, name or collection number of an act of the citing canton is left unresolved. For each act version the kernel proves the exact list of references whose target act is not in force or outside the corpus, or whose cited provision is absent or a repealed stub in the current federal text (`ChLaw/Refs/Basic.lean`: `refStatus`, `refReport`; `refStatus_eq_spec` for all inputs; the federal index and trees are those of the federal layer). 86,097 references were found, 67,741 resolved (64,305 to a provision or act in force) and 18,356 left unresolved. Age of breakage (snapshot 2026-12-10): 2,013 references (all classes, kept-apart ones included) whose target was repealed on a known date: median age 4,361 days (10th–90th percentile 953–10,205 days); under 1 year 110, 1–5 years 365, 5–10 years 402, 10 years or more 1,136. On the text-only layer (kept apart, not judged by the council): 394 references, 256 to a provision or act in force, 124 unresolved, **0** to a repealed federal act or article or an absent article in an act in force (468 theorems, `ChLaw/Refs/C/T_*.lean`).
 
 | Canton | Act versions | References | Resolved | Unresolved | Target in force | act no longer in force (Fedlex) | act no longer published in the SR (Fedlex) | provision is a repealed stub | provision absent from the current text | act in force, outside the corpus (treaty, no SR number, no XML) | repealed less than a year before the snapshot (consolidation lag) | Kept apart (notes, ingress, repeal/amendment/transitional clauses, citing act not in force) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| AG | 458 | 2,401 | 2,135 | 266 | 2,036 | 13 | 0 | 18 | 13 | 7 | 6 | 42 |
+| AG | 458 | 2,401 | 2,134 | 267 | 2,036 | 12 | 0 | 18 | 13 | 7 | 6 | 42 |
 | AI | 418 | 1,092 | 804 | 288 | 763 | 16 | 0 | 12 | 3 | 2 | 0 | 8 |
-| AR | 330 | 1,909 | 1,572 | 337 | 1,449 | 14 | 0 | 11 | 16 | 2 | 0 | 80 |
+| AR | 330 | 1,904 | 1,565 | 339 | 1,449 | 9 | 0 | 11 | 16 | 2 | 0 | 78 |
 | BE | 1,361 | 7,752 | 5,438 | 2,314 | 5,181 | 31 | 0 | 27 | 5 | 40 | 11 | 143 |
 | BL | 864 | 2,683 | 2,294 | 389 | 2,146 | 36 | 0 | 23 | 15 | 3 | 3 | 68 |
-| BS | 1,067 | 2,313 | 2,028 | 285 | 1,921 | 21 | 0 | 26 | 9 | 7 | 2 | 42 |
-| FR | 1,570 | 6,221 | 3,425 | 2,796 | 3,121 | 68 | 1 | 23 | 16 | 22 | 4 | 170 |
+| BS | 1,067 | 2,313 | 2,028 | 285 | 1,922 | 20 | 0 | 26 | 9 | 7 | 2 | 42 |
+| FR | 1,570 | 6,199 | 3,413 | 2,786 | 3,121 | 63 | 1 | 23 | 16 | 22 | 4 | 163 |
 | GE | 842 | 3,297 | 2,175 | 1,122 | 2,118 | 18 | 0 | 7 | 10 | 5 | 0 | 17 |
-| GL | 487 | 1,924 | 1,461 | 463 | 1,410 | 11 | 0 | 19 | 2 | 4 | 1 | 14 |
-| GR | 825 | 3,290 | 2,369 | 921 | 2,213 | 9 | 0 | 4 | 12 | 20 | 2 | 109 |
-| JU | 834 | 3,540 | 2,335 | 1,205 | 2,100 | 98 | 0 | 33 | 21 | 2 | 3 | 78 |
+| GL | 487 | 1,922 | 1,459 | 463 | 1,409 | 10 | 0 | 19 | 2 | 4 | 1 | 14 |
+| GR | 825 | 3,290 | 2,368 | 922 | 2,213 | 8 | 0 | 4 | 12 | 20 | 2 | 109 |
+| JU | 834 | 3,541 | 2,336 | 1,205 | 2,110 | 89 | 0 | 33 | 21 | 2 | 3 | 78 |
 | LU | 630 | 2,838 | 2,468 | 370 | 2,373 | 17 | 0 | 15 | 10 | 3 | 2 | 48 |
 | NE | 820 | 3,011 | 2,312 | 699 | 2,185 | 23 | 0 | 6 | 7 | 2 | 0 | 89 |
 | NW | 400 | 3,378 | 2,930 | 448 | 2,809 | 12 | 0 | 17 | 8 | 9 | 3 | 72 |
@@ -330,19 +330,19 @@ Three more checks read the text of the same 19,898 act versions as the numbering
 | SG | 727 | 3,999 | 2,974 | 1,025 | 2,843 | 14 | 0 | 14 | 0 | 1 | 0 | 102 |
 | SH | 432 | 2,171 | 1,689 | 482 | 1,551 | 40 | 0 | 29 | 12 | 20 | 2 | 35 |
 | SO | 535 | 3,253 | 2,929 | 324 | 2,791 | 17 | 0 | 31 | 12 | 4 | 7 | 67 |
-| SZ | 423 | 2,962 | 2,718 | 244 | 2,607 | 32 | 0 | 29 | 7 | 20 | 2 | 21 |
-| TG | 460 | 1,737 | 1,462 | 275 | 1,407 | 10 | 0 | 9 | 3 | 2 | 3 | 28 |
+| SZ | 423 | 2,957 | 2,714 | 243 | 2,607 | 30 | 0 | 29 | 7 | 20 | 2 | 19 |
+| TG | 460 | 1,737 | 1,461 | 276 | 1,407 | 9 | 0 | 9 | 3 | 2 | 3 | 28 |
 | TI | 622 | 2,042 | 1,762 | 280 | 1,720 | 8 | 0 | 17 | 7 | 3 | 1 | 6 |
 | UR | 378 | 2,028 | 1,774 | 254 | 1,658 | 30 | 0 | 13 | 11 | 22 | 0 | 35 |
 | VD | 1,989 | 8,781 | 7,468 | 1,313 | 7,118 | 137 | 0 | 10 | 28 | 31 | 18 | 126 |
-| VS | 1,357 | 5,230 | 4,133 | 1,097 | 3,993 | 25 | 0 | 33 | 21 | 8 | 6 | 47 |
-| ZG | 649 | 2,448 | 2,219 | 229 | 2,120 | 16 | 0 | 20 | 6 | 3 | 0 | 54 |
+| VS | 1,357 | 5,230 | 4,133 | 1,097 | 3,994 | 24 | 0 | 33 | 21 | 8 | 6 | 47 |
+| ZG | 649 | 2,448 | 2,218 | 230 | 2,120 | 15 | 0 | 20 | 6 | 3 | 0 | 54 |
 | ZH | 913 | 2,949 | 2,473 | 476 | 2,361 | 24 | 0 | 18 | 2 | 22 | 3 | 43 |
 
 | Class | Language | In class | Judged | Real | Artefact | Legitimate | Cannot tell | Split | Precision | 95 % interval | Published as |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| act no longer in force (Fedlex) | de | 432 | 25 | 21 | 2 | 2 | 0 | 0 | 84.0 % | 65.3–93.6 % | unverified candidates |
-| act no longer in force (Fedlex) | fr | 330 | 25 | 21 | 1 | 3 | 0 | 1 | 84.0 % | 65.3–93.6 % | unverified candidates |
+| act no longer in force (Fedlex) | de | 413 | 25 | 21 | 2 | 2 | 0 | 0 | 84.0 % | 65.3–93.6 % | unverified candidates |
+| act no longer in force (Fedlex) | fr | 321 | 25 | 21 | 1 | 3 | 0 | 1 | 84.0 % | 65.3–93.6 % | unverified candidates |
 | act no longer in force (Fedlex) | it | 12 | 11 | 11 | 0 | 0 | 0 | 0 | 100.0 % | 74.1–100.0 % | findings |
 | act no longer published in the SR (Fedlex) | de | 1 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | unverified candidates |
 | act without a Fedlex status | de | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0.0 % | 0.0–43.4 % | unverified candidates |
@@ -358,7 +358,7 @@ Three more checks read the text of the same 19,898 act versions as the numbering
 | repealed less than a year before the snapshot (consolidation lag) | de | 50 | 30 | 25 | 5 | 0 | 0 | 0 | 83.3 % | 66.4–92.7 % | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | fr | 30 | 27 | 18 | 9 | 0 | 0 | 0 | 66.7 % | 47.8–81.4 % | unverified candidates |
 | repealed less than a year before the snapshot (consolidation lag) | it | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 100.0 % | 34.2–100.0 % | unverified candidates |
-| kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 102 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
+| kept apart: in a provision that repeals, amends or transitionally keeps the target | de | 91 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | fr | 207 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in a provision that repeals, amends or transitionally keeps the target | it | 23 | – | – | – | – | – | – | – | – | kept apart (not sampled) |
 | kept apart: in the act's ingress (the law it was enacted under) | de | 260 | – | – | – | – | – | – | – | – | kept apart (not sampled) |

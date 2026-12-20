@@ -338,7 +338,7 @@ theorem x_400_510_ok : refReport Index.ix D.AG_de.x_400_510 = ([], 3) := by deci
 theorem x_400_562_keys : fkeysOk D.AG_de.x_400_562 = true := by decide +kernel
 theorem x_400_562_ok : refReport Index.ix D.AG_de.x_400_562 = ([], 3) := by decide +kernel
 theorem x_400_700_keys : fkeysOk D.AG_de.x_400_700 = true := by decide +kernel
-theorem x_400_700_ok : refReport Index.ix D.AG_de.x_400_700 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", ""), (1, "Art. 14", "eli/cc/1990/1943_1943_1943", ""), (1, "[1]", "eli/cc/1996/2588_2588_2588", "")], 6) := by decide +kernel
+theorem x_400_700_ok : refReport Index.ix D.AG_de.x_400_700 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", ""), (1, "[1]", "eli/cc/1996/2588_2588_2588", "")], 6) := by decide +kernel
 theorem x_400_720_keys : fkeysOk D.AG_de.x_400_720 = true := by decide +kernel
 theorem x_400_720_ok : refReport Index.ix D.AG_de.x_400_720 = ([], 1) := by decide +kernel
 theorem x_400_740_keys : fkeysOk D.AG_de.x_400_740 = true := by decide +kernel

@@ -456,7 +456,7 @@ theorem x_411_1_ok : refReport Index.ix D.ZG_de.x_411_1 = ([], 0) := by decide +
 theorem x_411_2_keys : fkeysOk D.ZG_de.x_411_2 = true := by decide +kernel
 theorem x_411_2_ok : refReport Index.ix D.ZG_de.x_411_2 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", ""), (1, "[1]", "eli/cc/1996/2588_2588_2588", "")], 6) := by decide +kernel
 theorem x_411_2_2d_A1_keys : fkeysOk D.ZG_de.x_411_2_2d_A1 = true := by decide +kernel
-theorem x_411_2_2d_A1_ok : refReport Index.ix D.ZG_de.x_411_2_2d_A1 = ([(1, "§ 1", "eli/cc/1990/1943_1943_1943", "")], 0) := by decide +kernel
+theorem x_411_2_2d_A1_ok : refReport Index.ix D.ZG_de.x_411_2_2d_A1 = ([], 0) := by decide +kernel
 theorem x_411_2_2d_A2_keys : fkeysOk D.ZG_de.x_411_2_2d_A2 = true := by decide +kernel
 theorem x_411_2_2d_A2_ok : refReport Index.ix D.ZG_de.x_411_2_2d_A2 = ([], 0) := by decide +kernel
 theorem x_411_2_2d_A3_keys : fkeysOk D.ZG_de.x_411_2_2d_A3 = true := by decide +kernel

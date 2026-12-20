@@ -310,6 +310,14 @@ ABBR_TOK = re.compile(r"(?<![\w])(?=\w*[A-ZÄÖÜ]\w*[A-ZÄÖÜ])[A-ZÄÖÜ][\w-
 SR_ANY = re.compile(r"\b(SR|RS)\s*(\d{1,3}(?:\.\d+)*)\b")
 
 
+CANTON_CODES = frozenset("ZH BE LU UR SZ OW NW GL ZG FR SO BS BL SH AR AI SG GR AG TG TI VD VS NE GE JU".split())
+
+
+def last_tok(tail):
+    toks = [t for t in re.split(r"\s+", tail.strip(" ,();.:")) if t]
+    return toks[-1].strip(" ,();.:") if toks else ""
+
+
 def month_no(lang, word):
     import cantonal_dates as D
     return D.MONTHS_BY_LANG[lang].get(word.lower())
@@ -360,6 +368,46 @@ class Resolver:
             return live[0].actid, True, ""
         return None, False, "several federal acts share this name, abbreviation or SR number"
 
+    def _title_words(self, fed):
+        """Words (4 letters or more) of a title without its date ("vom 22. Juni 1951", "du 22 juin 1951") and
+        without bracketed abbreviations ("(AlVG)")."""
+        t = re.sub(r"\([^()]*\)", " ", TR._DATE_IN_TITLE.sub(" ", fed.title or ""))
+        return frozenset(w.lower() for w in re.findall(r"[^\W\d_]{4,}", t)) - {"vom", "dans"}
+
+    def successor(self, aid, text, start, end):
+        """A written-out name read as an act no longer in force is the act in force whose title has every word
+        of the old title, when exactly one act in force has them all: a shortened title of the later act
+        ("Bundesgesetz über die Arbeitslosenversicherung [und die Insolvenzentschädigung]" is the 1982 act, not
+        the 1951 one; "loi fédérale sur l'assurance-chômage" the same). Dates decide first: a date in the
+        citation or in the 80 characters after it that is the old act's date keeps the old act ("loi fédérale
+        du 19 avril 1978 sur la formation professionnelle"); another date picks the act of that date among those
+        in force whose title has every word ("... bei Katastrophen und Notlagen (KGSG) vom 20. Juni 2014"), else
+        the old act stays (also when the old title carries no date). Abbreviations are not moved (an abbreviation names one act as defined)."""
+        fed = self.fed.get(aid)
+        if fed is None or fed.in_force or not fed.title:
+            return aid
+        cited = text[start:end].strip(" ,;.:()")
+        if ABBR_TOK.fullmatch(gen_tok(cited.split()[-1].strip(" ,;.:()")) if cited.split() else ""):
+            return aid  # "Art. 4 VEP", "article 36 de l'OESPA"
+        dates = [(int(dm.group(1)), dm.group(2).lower(), int(dm.group(3))) for dm in TR._DATE_IN_TITLE.finditer(text[start:end + 80])]
+        if fed.date in dates:
+            return aid
+        words = self._title_words(fed)
+        if len(words) < 2:
+            return aid
+        if not hasattr(self, "_titled"):
+            self._titled = [(a, self._title_words(a)) for a in self.fed.values() if a.title]
+        kind = (fed.title.split() or [""])[0].lower()  # same type of act ("Bundesgesetz", "Loi"); no treaties (SR 0)
+        wider = [a for a, w in self._titled if words <= w and a.actid != aid and not (a.sr or "").startswith("0.")
+                 and (a.title.split() or [""])[0].lower() == kind]
+        if dates and fed.date is None:
+            return aid  # a date the old title does not carry cannot tell the acts apart
+        if dates:
+            hits = [a for a in wider if a.in_force and a.date in dates]
+        else:
+            hits = [a for a in wider if a.in_force]
+        return hits[0].actid if len(hits) == 1 else aid
+
     def dated_title(self, kind_word, d, mon, y, after):
         """A federal act by type word and date in its title; several on one day: by the following words."""
         m = month_no(self.lang, mon)
@@ -402,6 +450,9 @@ def chain_refs(R, text, abbrs, numbers, cnames=frozenset()):
             if CANTONAL_NO.match(text[end:end + 30]):
                 out.append((a, end, None, items, False, f"a cantonal collection number follows: {text[end:end + 20].strip()}"))
                 continue
+            if last_tok(tail) in CANTON_CODES and re.match(r"\s+(?=\w*[A-ZÄÖÜ]\w*[A-ZÄÖÜ])[A-ZÄÖÜ][\w-]{1,15}\b", text[end:end + 18]):
+                out.append((a, end, None, items, False, f"canton code before a cantonal abbreviation: {text[a:end + 18].split()[-2:]}"))
+                continue
             if re.match(r"[-/][A-Za-zÄÖÜ]", text[end:end + 2]):
                 out.append((a, end, None, items, False, f"the abbreviation continues: {text[a:end + 12].split()[-1]}"))
                 continue
@@ -429,10 +480,10 @@ def chain_refs(R, text, abbrs, numbers, cnames=frozenset()):
                 out.append((a, end, None, items, False, f"name without a federal marker (may be cantonal): {tail.strip()}"))
                 continue
             if len(aids) == 1:
-                out.append((a, end, next(iter(aids)), items, False, ""))
+                out.append((a, end, R.successor(next(iter(aids)), text, a, end), items, False, ""))
             else:
                 aid, shared, why = R.choose(aids, text, end, a)
-                out.append((a, end, aid, items, shared, why))
+                out.append((a, end, R.successor(aid, text, a, end) if aid else aid, items, shared, why))
             continue
         if kind == "ambiguous":
             how, _, key = payload.partition(":")
@@ -801,6 +852,18 @@ def write_all():
                                    "import ChLaw.Refs.Basic\n" + "".join(f"import ChLaw.Refs.C.{m}\n" for m in mods))
 
 
+def intercantonal(CT, lang, number, status):
+    """Whether the act is an intercantonal agreement (official title, else the rendering's category). In one,
+    "IKV" is the agreement itself ("Anhang gemäss Art. 12ter Abs. 1 IKV" in the 1993 diploma agreement), not
+    the federal Instruktionskorps ordinance of 1990."""
+    if INTERCANTONAL_TITLE.match((status.get((CT, number)) or {}).get("title") or ""):
+        return True
+    p = ARFA / CT.lower() / lang / f"{number}.md"
+    head = p.read_text(encoding="utf-8", errors="replace")[:1500] if p.exists() else ""
+    title = re.search(r"^title: '?(.*)$", head, re.M)
+    return bool(re.search(r"^category_type: '?Interkantonal", head, re.M) or (title and INTERCANTONAL_TITLE.match(title.group(1))))
+
+
 def run(acts, langs=("de", "fr", "it"), write=True, show=False, prefix=""):
     import cantonal_status as S
     status = S.load()
@@ -824,7 +887,8 @@ def run(acts, langs=("de", "fr", "it"), write=True, show=False, prefix=""):
                 if segs is None:
                     c["text_missing"] += 1
                     continue
-                rows = act_refs(R, segs, abbrs[CT], numbers[CT], cnames.get((CT, lang), frozenset()), pdf=source in PDF_TEXT)
+                own = abbrs[CT] | ({"IKV"} if intercantonal(CT, lang, number, status) else set())
+                rows = act_refs(R, segs, own, numbers[CT], cnames.get((CT, lang), frozenset()), pdf=source in PDF_TEXT)
                 citing = (status.get((CT, number)) or {}).get("official_status", "unknown")
                 page = pages.get((CT, lang, number)) or (f"https://github.com/benjamin-arfa/swiss-law/blob/main/ch/{ct.lower()}/{lang}/{number}.md"
                                                           if source in ("arfa", "ne-rendering") else "")

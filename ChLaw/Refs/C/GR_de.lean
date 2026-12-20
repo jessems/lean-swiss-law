@@ -244,7 +244,7 @@ theorem x_410_100_ok : refReport Index.ix D.GR_de.x_410_100 = ([], 0) := by deci
 theorem x_420_570_keys : fkeysOk D.GR_de.x_420_570 = true := by decide +kernel
 theorem x_420_570_ok : refReport Index.ix D.GR_de.x_420_570 = ([], 0) := by decide +kernel
 theorem x_420_575_keys : fkeysOk D.GR_de.x_420_575 = true := by decide +kernel
-theorem x_420_575_ok : refReport Index.ix D.GR_de.x_420_575 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", ""), (1, "Art. 14", "eli/cc/1990/1943_1943_1943", "")], 5) := by decide +kernel
+theorem x_420_575_ok : refReport Index.ix D.GR_de.x_420_575 = ([(1, "Art. 1", "eli/cc/1996/2588_2588_2588", "")], 5) := by decide +kernel
 theorem x_421_000_keys : fkeysOk D.GR_de.x_421_000 = true := by decide +kernel
 theorem x_421_000_ok : refReport Index.ix D.GR_de.x_421_000 = ([], 0) := by decide +kernel
 theorem x_421_010_keys : fkeysOk D.GR_de.x_421_010 = true := by decide +kernel
