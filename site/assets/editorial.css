@@ -170,3 +170,4 @@ h1{font:550 clamp(2rem,4vw,3.5rem)/1.08 var(--book);letter-spacing:-.04em}
 .roadmap .rm-next{padding-left:1.4em}
 .roadmap .rm-next li{margin:0 0 14px}
 .roadmap .rm-next p{margin:4px 0 0;color:var(--ink-muted)}
+.stale blockquote mark{background:#eac75559;color:inherit;padding:0 1px}

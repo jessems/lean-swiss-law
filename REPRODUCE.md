@@ -362,6 +362,24 @@ python3 -I tools/stale_refs.py verify     # results/cantons/stale/verify.csv (Le
 python3 -I tools/stale_refs.py build      # site/data/stale.json, site/data/downloads/stale_references.csv
 ```
 
+### Wrong dates in citations
+
+`tools/cited_dates.py` takes every reference of the federal reference check (`results/cantons/fedrefs/refs.csv.gz`)
+in an act in force that was resolved to a federal act whose title carries a date, where the citation writes a
+date in the name or right after it and that date is not the act's. Federal acts of any status that carry the
+written date and share two title words are listed as possible predecessors. Every citing act is looked up on
+LexFind (cached under `.cache/lexfind/cited_dates/<date>/`), and each citation was read in context and given a
+verdict by hand in `results/cantons/cited_dates/verdicts.csv`: wrong_date (the cantonal text gives the right act
+a wrong date), predecessor (it cites the earlier federal act, since repealed), and four verdicts that are
+misreadings of the reference reader, not findings about the cantonal text (successor, cantonal_act, unclear,
+not_an_error). The reader itself is not changed by this step.
+
+```sh
+python3 -I tools/cited_dates.py candidates  # results/cantons/cited_dates/candidates.csv
+python3 -I tools/cited_dates.py verify      # results/cantons/cited_dates/verify.csv (LexFind, 1 request/s)
+python3 -I tools/cited_dates.py build       # site/data/cited_dates.json, site/data/downloads/cited_dates.csv
+```
+
 Schwyz is read from the LexFind copy in benjamin-arfa/swiss-law only: www.sz.ch's robots.txt asks AI
 crawlers not to fetch it, and no request is made to it. Findings from a copy are facts about that copy
 until confirmed in the official text. `tools/cantonal_dates.py all` runs the text-only layer as well.

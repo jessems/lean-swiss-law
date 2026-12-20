@@ -375,6 +375,7 @@ const HUB_TEXT = {
   findings: ["Findings", "Befunde", "Constats", "Risultati"],
   method: ["Method & data", "Methode & Daten", "Méthode & données", "Metodo & dati"],
   findings_reviewed: ["Reviewed register", "Geprüftes Register", "Registre examiné", "Registro esaminato"],
+  findings_dates: ["Wrong dates in citations", "Falsche Daten in Zitaten", "Dates erronées dans les citations", "Date errate nelle citazioni"],
   findings_stale: ["Stale references (cantons)", "Veraltete Verweise (Kantone)", "Renvois obsolètes (cantons)", "Rinvii obsoleti (Cantoni)"],
   findings_candidates: ["Language structure", "Struktur im Sprachvergleich", "Structure entre langues", "Struttura tra lingue"],
   findings_numbering: ["Numbering", "Nummerierung", "Numérotation", "Numerazione"],
@@ -387,7 +388,7 @@ const HUB_TEXT = {
 };
 const hubText = (key) => HUB_TEXT[key][Math.max(0, ["en", "de", "fr", "it"].indexOf(uiLang))];
 const HUBS = {
-  findings: ["reviewed", "stale", "candidates", "numbering", "classes", "offices"],
+  findings: ["reviewed", "stale", "dates", "candidates", "numbering", "classes", "offices"],
   method: ["method", "proof", "downloads", "roadmap"],
 };
 // Findings explorer links carry these filters without a view.
@@ -620,6 +621,10 @@ async function routeNow() {
       const [mod, data] = await Promise.all([import("./stale.js"), fetchJson("./data/stale.json")]);
       if (seq !== renderSeq) return;
       mod.renderStale(body, ctx, parsed.params, data);
+    } else if (view === "dates") {
+      const [mod, data] = await Promise.all([import("./citedates.js"), fetchJson("./data/cited_dates.json")]);
+      if (seq !== renderSeq) return;
+      mod.renderCitedDates(body, ctx, parsed.params, data);
     } else if (view === "candidates") await renderFindingsView(body, ctx, parsed.params);
     else if (view === "numbering") {
       const mod = await import("./numbering.js");
