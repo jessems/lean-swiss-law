@@ -151,3 +151,14 @@ h1{font:550 clamp(2rem,4vw,3.5rem)/1.08 var(--book);letter-spacing:-.04em}
 .ac-list .ac-missing{background:var(--surface-alt)}
 .ac-list .ac-missing b,.ac-list .ac-na b,.ac-list .ac-noInput b{color:var(--ink-muted);font-weight:500}
 .ac-note{font-size:12.5px}
+
+.canton-lead{display:grid;grid-template-columns:1.2fr 1fr;gap:7%;border-top:2px solid var(--ink);padding:28px 0 40px}
+.canton-lead h2{margin:18px 0 6px}
+.canton-lead p{color:var(--ink-muted);font-size:15px;margin:12px 0;max-width:60ch}
+.canton-lead .actions{margin-top:20px}
+.canton-lead ul{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--border)}
+.canton-lead li a{display:grid;grid-template-columns:9.5em 1fr auto;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--border);color:var(--ink);text-decoration:none;font-size:14px}
+.canton-lead li b{font:600 13px var(--font-mono)}
+.canton-lead li span{color:var(--ink-muted)}
+.canton-lead li a:hover,.canton-lead li a:hover span{color:var(--accent)}
+@media(max-width:800px){.canton-lead{grid-template-columns:1fr;gap:20px}}

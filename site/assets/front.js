@@ -1,5 +1,6 @@
 import { sources, pdf, storyId } from "./forestry.js";
 import { escHtml as h } from "./state.js";
+import { cantonName } from "./i18n.js";
 
 const copy = {
   en: {
@@ -76,13 +77,44 @@ function edition(lang, iso = EDITION) {
     text: new Intl.DateTimeFormat(locales[lang], {day:"numeric", month:"short", year:"numeric", timeZone:"UTC"}).format(d)};
 }
 
+// Cantonal lead: the eight acts citing the federal job-creation reserves act (ABRG, SR 823.33),
+// confirmed by hand in results/cantons/stale/verdicts.csv and checked on LexFind on 2026-12-20.
+const ABRG = [
+  ["BL","813","2010","https://bl.clex.ch/data/813/de"],
+  ["FR","866.3.3","2003","https://bdlf.fr.ch/data/866.3.3/de"],
+  ["GL","VIII C/33/2","2006","https://gesetze.gl.ch/data/VIII-C.33.2/de"],
+  ["GL","VIII C/33/3","2006","https://gesetze.gl.ch/data/VIII-C.33.3/de"],
+  ["JU","823.33","1989","https://rsju.jura.ch/fr/viewdocument.html?idn=20155&id=26612"],
+  ["JU","823.331","1992","https://rsju.jura.ch/fr/viewdocument.html?idn=20155&id=26611"],
+  ["UR","70.1621","1990","https://rechtsbuch.ur.ch/data/70.1621/de"],
+  ["VD","823.15","2001","https://prestations.vd.ch/pub/blv-publication/actes/consolide/823.15?id=1f285b44-9a0c-4436-b40b-0a221dc9541f"],
+];
+const cantonal = {
+  en: {rubric:"Cantonal law · Stale references", title:"A federal tax break ended in 2016. Six cantons still have laws built on it.",
+    lead:"Basel-Landschaft, Fribourg, Glarus, Jura, Uri and Vaud grant tax relief to companies that set aside reserves under the 1985 federal act on job-creation reserves (ABRG). The federal act has not applied since 1 January 2016. All eight cantonal acts are still in force, and none has been amended since.",
+    ask:"An outdated reference is not necessarily a legal error. Ask a cantonal tax office whether any company still holds such reserves, and why the act has not been repealed.",
+    acts:"The eight acts", since:"version of", open:"See the references", all:"All stale references"},
+  de: {rubric:"Kantonales Recht · Veraltete Verweise", title:"Ein Steuerprivileg des Bundes endete 2016. Sechs Kantone stützen sich weiter darauf.",
+    lead:"Basel-Landschaft, Freiburg, Glarus, Jura, Uri und Waadt gewähren Unternehmen Steuervergünstigungen, die Reserven nach dem Bundesgesetz von 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG) bilden. Das Bundesgesetz ist seit dem 1. Januar 2016 nicht mehr anwendbar. Alle acht kantonalen Erlasse sind in Kraft und seither nicht geändert worden.",
+    ask:"Ein veralteter Verweis ist nicht zwingend ein Rechtsfehler. Fragen Sie eine kantonale Steuerverwaltung, ob noch Unternehmen solche Reserven halten und warum der Erlass nicht aufgehoben wurde.",
+    acts:"Die acht Erlasse", since:"Fassung von", open:"Verweise ansehen", all:"Alle veralteten Verweise"},
+  fr: {rubric:"Droit cantonal · Renvois obsolètes", title:"Un allégement fiscal fédéral a pris fin en 2016. Six cantons s’y réfèrent encore.",
+    lead:"Bâle-Campagne, Fribourg, Glaris, le Jura, Uri et Vaud accordent des allégements fiscaux aux entreprises qui constituent des réserves selon la loi fédérale de 1985 sur la constitution de réserves de crise bénéficiant d’allégements fiscaux. La loi fédérale ne s’applique plus depuis le 1er janvier 2016. Les huit actes cantonaux sont toujours en vigueur et n’ont pas été modifiés depuis.",
+    ask:"Un renvoi obsolète n’est pas forcément une erreur juridique. Demandez à une administration fiscale cantonale si des entreprises détiennent encore de telles réserves et pourquoi l’acte n’a pas été abrogé.",
+    acts:"Les huit actes", since:"version du", open:"Voir les renvois", all:"Tous les renvois obsolètes"},
+  it: {rubric:"Diritto cantonale · Rinvii obsoleti", title:"Un’agevolazione fiscale federale è finita nel 2016. Sei Cantoni vi si richiamano ancora.",
+    lead:"Basilea Campagna, Friburgo, Glarona, Giura, Uri e Vaud concedono agevolazioni fiscali alle imprese che costituiscono riserve secondo la legge federale del 1985 sulla costituzione di riserve di crisi beneficianti di agevolazioni fiscali. La legge federale non si applica più dal 1° gennaio 2016. Gli otto atti cantonali sono tuttora in vigore e da allora non sono stati modificati.",
+    ask:"Un rinvio obsoleto non è necessariamente un errore giuridico. Chiedete a un’amministrazione cantonale delle contribuzioni se vi sono ancora imprese con tali riserve e perché l’atto non è stato abrogato.",
+    acts:"Gli otto atti", since:"versione del", open:"Vedi i rinvii", all:"Tutti i rinvii obsoleti"},
+};
+
 const related = [["152.31","15", "CH-f5d86969bbdccb"], ["412.101.221.90","12","CH-204e9dadebbd74"], ["951.311","122b","CH-4a3b81ec0f4e3b"]];
 const arrow = '<span aria-hidden="true">↗</span>';
 const icon = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5L15.4 6.5M8.6 13.5l6.8 4"/></svg>';
 
 export function renderFront(root,ctx) {
  const {lang,t}=ctx;
- const s=copy[lang], ed=edition(lang), evidence="#/findings?view=reviewed&id="+storyId;
+ const s=copy[lang], c=cantonal[lang], ed=edition(lang), evidence="#/findings?view=reviewed&id="+storyId;
  const card="./assets/forest-card"+(lang==="en"?"":"-"+lang)+".png";
  const collection=lang==="it"||lang==="fr"?"RS":"SR";
  document.title=s.title+" "+s.accent+" · Lean Swiss Law";
@@ -113,6 +145,12 @@ export function renderFront(root,ctx) {
      <div class="story-grid">${s.cards.map(([label,title,desc],i)=>`<a href="#/findings?view=reviewed&id=${related[i][2]}">
        <div class="rubric">${label}</div><h3>${title}</h3><p>${desc}</p>
        <div class="story-ref">${collection} ${related[i][0]} · Art. ${related[i][1]} ${arrow}</div></a>`).join("")}</div>
+   </section>
+   <section class="canton-lead">
+     <div><div class="rubric">${c.rubric} · ${collection} 823.33</div><h2>${c.title}</h2><p>${c.lead}</p><p>${c.ask}</p>
+       <div class="actions"><a class="press-btn" href="#/findings?view=stale&q=823.33">${c.open} →</a>
+       <a class="press-btn subtle" href="#/findings?view=stale">${c.all} →</a></div></div>
+     <div><div class="rubric">${c.acts}</div><ul>${ABRG.map(([ct,n,y,u])=>`<li><a href="${h(u)}" target="_blank" rel="noopener noreferrer"><b>${ct} ${h(n)}</b><span>${h(cantonName(ct,lang))} · ${c.since} ${y}</span>${arrow}</a></li>`).join("")}</ul></div>
    </section>
    <section id="map-teaser" hidden></section>
    <section class="brief"><div><div class="rubric">${s.press} · ${collection} 921.01</div><h2>${s.caveat}</h2><p>${s.ask}</p><a href="#/authority/federal-chancellery-publication">${s.contact} →</a></div>
