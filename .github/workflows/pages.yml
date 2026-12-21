@@ -64,3 +64,21 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  notify-agenticlaw:
+    # agenticlaw.ch serves a copy of this dashboard at /lean/, taken when that site is built. Ask it to
+    # rebuild from the commit just deployed, so both show the same version. Skipped until the
+    # AGENTICLAW_DISPATCH_TOKEN secret exists (fine-grained token, jessems/agentic-law-ch, Contents: write).
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the agenticlaw.ch build
+        env:
+          TOKEN: ${{ secrets.AGENTICLAW_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "AGENTICLAW_DISPATCH_TOKEN is not set; skipping."; exit 0; fi
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/jessems/agentic-law-ch/dispatches \
+            -d "{\"event_type\":\"lean-swiss-law-deployed\",\"client_payload\":{\"sha\":\"$GITHUB_SHA\"}}"
