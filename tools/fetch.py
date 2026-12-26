@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Crawl Fedlex: build the act index (SPARQL) and download AKN XML for de/fr/it.
 
-Resumable and idempotent. Cache under .cache/. Rate limit 2 req/s, backoff on 429/5xx.
+Resumable and idempotent. Cache under .cache/. Rate limit 1 req/s (swiss-law-corpus client), backoff on 429/5xx.
 Only HTTP GET to fedlex.data.admin.ch.
 
   python3 tools/fetch.py index      # SPARQL -> .cache/index/*.csv, data/plan.json
@@ -11,9 +11,12 @@ Only HTTP GET to fedlex.data.admin.ch.
 import csv, hashlib, io, json, os, re, shutil, sys, time, urllib.parse, urllib.request, urllib.error
 from collections import defaultdict
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from corpus import swisslaw  # noqa: E402  (git submodule vendor/swiss-law-corpus)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, ".cache")
-UA = "lean-swiss-law research client (max 2 req/s)"
+UA = swisslaw.net.UA
 EP = "https://fedlex.data.admin.ch/sparqlendpoint"
 SNAPSHOT = open(os.path.join(ROOT, "SNAPSHOT")).read().strip()
 LANGS = {"de": "DEU", "fr": "FRA", "it": "ITA"}
@@ -27,24 +30,12 @@ def log_err(msg):
         f.write(time.strftime("%Y-%m-%dT%H:%M:%S") + " " + msg[:300] + "\n")
 
 def get(url, accept=None, tries=6):
+    """GET through the corpus's polite client (swiss-law-corpus: swisslaw.net, 1 request/second)."""
     assert urllib.parse.urlparse(url).hostname == "fedlex.data.admin.ch", url
-    delay = 2.0
-    for i in range(tries):
-        wait = 0.5 - (time.time() - _last[0])
-        if wait > 0: time.sleep(wait)
-        _last[0] = time.time()
-        req = urllib.request.Request(url, headers={"User-Agent": UA, **({"Accept": accept} if accept else {})})
-        try:
-            with urllib.request.urlopen(req, timeout=120) as r:
-                return r.read()
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504):
-                ra = e.headers.get("Retry-After")
-                time.sleep(float(ra) if ra and ra.isdigit() else delay); delay = min(delay * 2, 120); continue
-            log_err(f"HTTP {e.code} {url}"); return None
-        except Exception as e:
-            time.sleep(delay); delay = min(delay * 2, 120)
-    log_err(f"GAVEUP {url}"); return None
+    body = swisslaw.net.get(url, accept=accept or "*/*", tries=tries)
+    if body is None:
+        log_err(f"GAVEUP {url}")
+    return body
 
 def sparql(q):
     body = get(EP + "?" + urllib.parse.urlencode({"query": q}), accept="text/csv")

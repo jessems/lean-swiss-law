@@ -1,0 +1,3 @@
+[submodule "vendor/swiss-law-corpus"]
+	path = vendor/swiss-law-corpus
+	url = https://github.com/jessems/swiss-law-corpus

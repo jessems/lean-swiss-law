@@ -19,10 +19,13 @@ Columns: abs, sr, lang (de/fr/it), title, short, date_document, date_no_longer_i
 """
 import csv
 import io
+import sys
 import time
 import urllib.parse
-import urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from corpus import swisslaw  # noqa: E402  (git submodule vendor/swiss-law-corpus)
 
 ROOT = Path(__file__).resolve().parent.parent
 IDX = ROOT / ".cache" / "index"
@@ -33,15 +36,11 @@ LANG = {"DEU": "de", "FRA": "fr", "ITA": "it"}
 
 
 def sparql(q):
-    url = EP + "?" + urllib.parse.urlencode({"query": q})
-    for attempt in range(5):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/csv"})
-            with urllib.request.urlopen(req, timeout=180) as r:
-                return list(csv.DictReader(io.StringIO(r.read().decode("utf-8"))))
-        except Exception:  # noqa: BLE001
-            time.sleep(5 * (attempt + 1))
-    raise SystemExit("sparql failed")
+    """One SELECT through the corpus's polite client (swiss-law-corpus: swisslaw.net)."""
+    body = swisslaw.net.get(EP + "?" + urllib.parse.urlencode({"query": q}), accept="text/csv", tries=5, timeout=180)
+    if body is None:
+        raise SystemExit("sparql failed")
+    return list(csv.DictReader(io.StringIO(body.decode("utf-8"))))
 
 
 PARTS = "0123456789a"  # last character of the act URI (digits, or the "a" of "_fga")

@@ -44,10 +44,13 @@ import re
 import sys
 import time
 import urllib.parse
-import urllib.request
-import urllib.robotparser
 from collections import Counter, defaultdict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from corpus import swisslaw  # noqa: E402  (git submodule vendor/swiss-law-corpus)
+
+net = swisslaw.net
 
 ROOT = Path(__file__).resolve().parent.parent
 HOST = "https://www.lexfind.ch"
@@ -60,37 +63,18 @@ CANTONS = ["ZH", "BE", "LU", "UR", "SZ", "OW", "NW", "GL", "ZG", "FR", "SO", "BS
            "SG", "GR", "AG", "TG", "TI", "VD", "VS", "NE", "GE", "JU"]
 COLS = ["number", "lexfind_id", "title", "is_active", "category_id", "languages"]
 NODE_BATCH = 120          # systematic nodes per index request (keeps the URL short)
-_last = [0.0]
-_robots = []
 
 
 def allowed(url):
-    if not _robots:
-        p = CACHE / "robots.txt"
-        if not p.exists():
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_bytes(_get(HOST + "/robots.txt") or b"")
-        rp = urllib.robotparser.RobotFileParser()
-        rp.parse(p.read_text(errors="replace").splitlines())
-        _robots.append(rp)
-    return _robots[0].can_fetch(UA, url)
+    return net.robots_ok(url)
 
 
 def _get(url, accept="*/*"):
-    wait = 1.05 - (time.time() - _last[0])
-    if wait > 0:
-        time.sleep(wait)
-    _last[0] = time.time()
-    status, data = "ok", None
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            data = r.read()
-    except Exception as e:  # noqa: BLE001 - logged; the caller decides
-        status = f"error {e}"
+    """GET through the corpus's polite client (swiss-law-corpus: swisslaw.net); also logged here."""
+    data = net.get(url, accept)
     REQLOG.parent.mkdir(parents=True, exist_ok=True)
     with open(REQLOG, "a") as f:
-        f.write(f"{int(_last[0])} GET {url} {status}\n")
+        f.write(f"{int(time.time())} GET {url} {'ok' if data is not None else 'error'}\n")
     return data
 
 
@@ -172,9 +156,7 @@ def versions(lexfind_id):
     return json.loads(data) if data else None
 
 
-def dmy(s):
-    m = re.fullmatch(r"(\d\d)\.(\d\d)\.(\d{4})", s or "")
-    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else ""
+dmy = swisslaw.lexfind.dmy      # "31.12.2020" -> "2020-12-31"
 
 
 def summary(rec):

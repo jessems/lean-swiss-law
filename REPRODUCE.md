@@ -7,6 +7,7 @@ What you need:
 - macOS or Linux, with `elan` (the Lean version manager). Lean is pinned in [`lean-toolchain`](lean-toolchain), currently `leanprover/lean4:v4.36.0`. No Mathlib.
 - Python 3, standard library only. Every script is run as `python3 -I tools/<script>.py`. Nothing is installed with pip.
 - Network access for the two download steps only. All other steps run offline.
+- The submodule [`vendor/swiss-law-corpus`](https://github.com/jessems/swiss-law-corpus): `git submodule update --init vendor/swiss-law-corpus` (or clone with `--recurse-submodules`). It is the standalone corpus of Swiss federal and cantonal law (every version, scrapers on a schedule, a git history dated to each law's amendments). The download tools (`tools/fetch.py`, `tools/fedlex_meta.py`, `tools/lexfind.py`) send every request through its client `swisslaw.net`, and `tools/corpus.py` makes its package importable (`swisslaw.corpus.text("ZH", "131.1", "de", on="2015-06-30")` reads a dated text from its `laws` branch). The guard `tools/check_corpus.py` checks the link offline.
 - Disk: at least 20 GB free. `tools/run-all.sh` and `tools/build.sh` stop below that. After a full run on the development machine the working tree used about 2 GB: `.cache/` 723 MB, `.lake/` 1.0 GB, `ChLaw/` 243 MB, `results/` 15 MB.
 - Memory: the full build peaked at 2.11 GB resident per Lean process with `LEAN_NUM_THREADS=3` (the variable bounds how many jobs Lake runs at once). The peak of the whole build was not measured.
 

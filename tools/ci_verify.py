@@ -32,8 +32,8 @@ LAYERS = {
 COMMON = ["lakefile.toml", "lean-toolchain", "lake-manifest.json", ".github/workflows/verify.yml",
           "tools/ci_verify.py", "tools/ci_build_layer.sh"]
 # what the guard and mutation jobs read: generated Lean, results, data, tools, tests
-GUARD_DIRS = ["ChLaw", "results", "data", "tools", "tests"]
-GUARD_FILES = ["ChLaw.lean", "SNAPSHOT", "SNAPSHOT_CANTONS"]
+GUARD_DIRS = ["ChLaw", "results", "data", "tools", "tests", "vendor"]
+GUARD_FILES = ["ChLaw.lean", "SNAPSHOT", "SNAPSHOT_CANTONS", ".gitmodules"]
 IMPORT = re.compile(r"^import\s+(\S+)", re.M)
 THEOREM = re.compile(r"^\s*theorem\s", re.M)
 

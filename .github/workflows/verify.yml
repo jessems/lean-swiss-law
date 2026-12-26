@@ -137,6 +137,7 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           fetch-depth: 0 # check_federal_unchanged.py diffs against the last federal commit
+          submodules: true # vendor/swiss-law-corpus (tools/corpus.py, check_corpus guard)
 
       - name: Hash the guards' inputs
         id: h
