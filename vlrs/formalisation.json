@@ -1,0 +1,46 @@
+{
+  "jurisdiction": "CH",
+  "scope": [
+    "Bundesgesetze",
+    "Verordnungen"
+  ],
+  "as_of": "2026-12-10",
+  "as_known_on": "2026-12-11",
+  "sources": [
+    {
+      "name": "lean-swiss-law, German plain-text references",
+      "url": "https://github.com/jessems/lean-swiss-law",
+      "commit": "396d7806313ac73579acebef2570bd91eddd186c",
+      "file": "results/tierb_refs_de.csv.gz",
+      "sha256": "0fad1f704d0c7150247db0db1baf3ac9e614965559aa7d12f882505ba4e289f1",
+      "retrieved": "2026-12-12",
+      "note": "Run at 4a90f959106a69e9a1cebd9beb8e156c5c239f6b; this file and results/acts.csv are byte-identical at 396d7806313ac73579acebef2570bd91eddd186c."
+    },
+    {
+      "name": "Fedlex, SPARQL metadata and Akoma Ntoso XML in German",
+      "register": "fedlex",
+      "url": "https://fedlex.data.admin.ch/sparqlendpoint",
+      "retrieved": "2026-12-11",
+      "note": "A row whose citing act the run read names that act's XML on D and the sha256 of its bytes: 433 of 496 rows."
+    },
+    {
+      "name": "The reader",
+      "url": "https://github.com/checkablelaw/vlrs/tree/main/runs/ch/src",
+      "retrieved": "2026-12-11",
+      "note": "runs/ch/src/run.py unchanged, with two parsers for these columns."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "none (Fedlex version lookups)",
+  "results": "results/",
+  "licence": {
+    "data": "CC0-1.0",
+    "columns": {
+      "their_class": "MIT",
+      "their_ctx": "MIT",
+      "their_reason": "MIT"
+    }
+  }
+}
